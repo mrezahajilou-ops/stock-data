@@ -72,7 +72,8 @@ def main():
     allow = os.environ.get('SEO_GUARD_ALLOW') == '1'
 
     indexable, noindex = set(), set()
-    for root, _, files in os.walk(pub):
+    for root, dirs, files in os.walk(pub):
+        dirs[:] = [d for d in dirs if d not in ('.git', 'node_modules', '.github', 'vendor')]
         for f in files:
             if f.endswith('.html') and f != '404.html':
                 fn = os.path.join(root, f)

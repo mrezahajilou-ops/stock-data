@@ -23,7 +23,8 @@ def build():
             if not os.path.exists(f):
                 continue
             en = json.load(io.open(f, encoding='utf-8'))
-            n = dict(t=t, d=en['d'], q=en['q'], headline=x['headline'], takeaway=x['takeaway'], src=en.get('src'))
+            n = dict(t=t, d=en['d'], q=en.get('qk') or en['q'],   # sites match notes to their results article by the 'Mon/YYYY' key
+                      headline=x['headline'], takeaway=x['takeaway'], src=en.get('src'))
             for k in ('results', 'mgmt', 'view', 'watch'):
                 if x.get(k):
                     n[k] = x[k]

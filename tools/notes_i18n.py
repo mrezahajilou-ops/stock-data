@@ -6,11 +6,12 @@ earn: results / mgmt / view / watch (lists of paragraphs); move: why / context. 
 every language reaches the depth of the English analysis; without them the page shows the headline and takeaway."""
 import glob, io, json, os
 SD = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC_WORD = {'fa': 'منبع', 'es': 'Fuente', 'tr': 'Kaynak', 'ar': 'المصدر'}   # source titles are English: a local label instead
+SRC_WORD = {'fa': 'منبع', 'es': 'Fuente', 'tr': 'Kaynak', 'ar': 'المصدر', 'pt': 'Fonte', 'de': 'Quelle', 'fr': 'Source',
+            'it': 'Fonte', 'ja': '出典', 'ko': '출처', 'id': 'Sumber', 'vi': 'Nguồn'}   # source titles are English: a local label instead
 
 
 def build():
-    for lang in ('fa', 'es', 'tr', 'ar'):
+    for lang in SRC_WORD:
         p = os.path.join(SD, 'content', 'i18n_notes', lang + '.json')
         if not os.path.exists(p):
             continue

@@ -541,9 +541,16 @@ def ttm_tags(facts, tags):
                     return yv, ye
         # the preferred tags only cover the period together (FCX tagged two quarters of parent net income as
         # NetIncomeLossAvailableToCommonStockholdersBasic instead of NetIncomeLoss): fill one with the other
+        # only when the tags report the same number in the quarters they share (same definition; a SPAC's
+        # 'available to common' includes redemption remeasurement and must not be mixed in)
         merged = {}
-        for tag in reversed(tags[:bi]):
-            merged.update({k: v for k, v in quarterly(facts, [tag]).items() if v is not None})
+        for tag in tags[:bi]:
+            q = {k: v for k, v in quarterly(facts, [tag]).items() if v is not None}
+            shared = [k for k in q if k in merged][-4:]
+            if merged and (len(shared) < 2 or any(abs(q[k] - merged[k]) > 0.01 * max(abs(merged[k]), 1) for k in shared)):
+                continue
+            for k, v in q.items():
+                merged.setdefault(k, v)
         mv, me = ttm(merged)
         if mv is not None and me == best[1]:
             return mv, me

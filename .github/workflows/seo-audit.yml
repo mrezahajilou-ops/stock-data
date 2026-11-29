@@ -1,0 +1,13 @@
+name: SEO audit of the live sites (manual)
+on:
+  workflow_dispatch:
+    inputs:
+      indexnow: {description: 'type indexnow to also notify Bing/Yandex about re-opened pages', required: false, default: ''}
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: tools/seo_audit.py, sparse-checkout-cone-mode: false}
+      - run: python3 tools/seo_audit.py ${{ inputs.indexnow }}

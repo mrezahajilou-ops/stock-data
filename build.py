@@ -539,6 +539,14 @@ def ttm_tags(facts, tags):
                 yv, ye = ttm_ytd(facts, tag)
                 if yv is not None and ye == best[1]:
                     return yv, ye
+        # the preferred tags only cover the period together (FCX tagged two quarters of parent net income as
+        # NetIncomeLossAvailableToCommonStockholdersBasic instead of NetIncomeLoss): fill one with the other
+        merged = {}
+        for tag in reversed(tags[:bi]):
+            merged.update({k: v for k, v in quarterly(facts, [tag]).items() if v is not None})
+        mv, me = ttm(merged)
+        if mv is not None and me == best[1]:
+            return mv, me
     return best
 
 
@@ -1076,13 +1084,6 @@ def build_company(cik, entry, facts):
         t_ni, e_ni = ttm(qn)
         if t_ni is None:
             t_ni, e_ni = ttm_tags(facts, CONCEPTS["net_income"][1])
-        elif e_ni:
-            # quarterly() fills a quarter missing from NetIncomeLoss with ProfitLoss (incl. noncontrolling interests),
-            # so the four-quarter sum mixes tags (FCX: 5.03B instead of ~3.4B). The preferred tag's year-to-date TTM
-            # for the same period end wins when it differs.
-            yv, ye = ttm_ytd(facts, CONCEPTS["net_income"][1][0])
-            if yv is not None and ye == e_ni and abs(yv - t_ni) > 0.02 * max(abs(yv), 1):
-                t_ni = yv
         t_cfo, e_cfo = ttm_tags(facts, CONCEPTS["cfo"][1])
         t_cap, e_cap = ttm_tags(facts, CONCEPTS["capex"][1])
         t_op, e_op = ttm_tags(facts, CONCEPTS["op_income"][1])

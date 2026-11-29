@@ -4,10 +4,27 @@ this writes data/earnings_notes/<lang>/ and data/movers/<lang>/ in the same shap
 date, quarter, move size and source links from the English record. The full sections are optional per entry:
 earn: results / mgmt / view / watch (lists of paragraphs); move: why / context. When present they are published, so
 every language reaches the depth of the English analysis; without them the page shows the headline and takeaway."""
-import glob, io, json, os
+import glob, io, json, os, re
 SD = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC_WORD = {'fa': 'منبع', 'es': 'Fuente', 'tr': 'Kaynak', 'ar': 'المصدر', 'pt': 'Fonte', 'de': 'Quelle', 'fr': 'Source',
             'it': 'Fonte', 'ja': '出典', 'ko': '출처', 'id': 'Sumber', 'vi': 'Nguồn'}   # source titles are English: a local label instead
+
+
+# The pt/de/fr/it/id/vi sites run numloc after the build: it reads every number in the page as US-formatted
+# (1,234.5) and rewrites it into the local style, so native text (12,115 bilhões / 7.500 Kunden) would be turned
+# into nonsense, and 3-decimal values are ambiguous either way. These analyses are already written in the local
+# style, so a word joiner (U+2060, invisible) is put before each separator inside a number: numloc then sees no
+# formatted number and leaves the text exactly as written.
+NUMLOC_LANGS = {'pt', 'de', 'fr', 'it', 'id', 'vi'}
+_SEP = re.compile(r'(\d)([.,])(?=\d)')
+
+
+def _us(v):
+    if isinstance(v, list):
+        return [_us(x) for x in v]
+    if not isinstance(v, str):
+        return v
+    return _SEP.sub('\\1\u2060\\2', v)
 
 
 def build():
@@ -28,6 +45,10 @@ def build():
             for k in ('results', 'mgmt', 'view', 'watch'):
                 if x.get(k):
                     n[k] = x[k]
+            if lang in NUMLOC_LANGS:
+                for k in ('headline', 'takeaway', 'results', 'mgmt', 'view', 'watch'):
+                    if n.get(k):
+                        n[k] = _us(n[k])
             io.open(os.path.join(od, t + '.json'), 'w', encoding='utf-8').write(json.dumps({'t': t, 'notes': [n]}, ensure_ascii=False))
             idx[t] = {'d': n['d'], 'q': n['q'], 'headline': n['headline']}
         io.open(os.path.join(od, 'index.json'), 'w', encoding='utf-8').write(json.dumps(idx, ensure_ascii=False))

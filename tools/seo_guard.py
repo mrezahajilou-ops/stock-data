@@ -8,7 +8,8 @@ in one build. Both went live silently. This runs after the build, before deploy,
 
 It compares the new build with the live site (https://<domain>/seo-index.txt, the list of indexable pages written by
 the previous build) and fails the build, so the previous version stays live, when
-  1. more than 3% (and more than 300) of the pages that are indexable on the live site become noindex or disappear
+  0. the indexable count falls more than 5% below the highest count the site ever had (seo-guard.json "peak"), or
+  1. more than 1.5% (and more than 150) of the pages that are indexable on the live site become noindex or disappear
      without a redirect, or
   2. more than 10 URLs of the optional protect list (pages Search Console showed impressions for) carry noindex,
      or more than 8% (and at least 20) of them are gone (fewer are printed as warnings).
@@ -94,9 +95,21 @@ def main():
             elif not covered(u):
                 lost_gone.append(u)
         lost = len(lost_noidx) + len(lost_gone)
-        if lost > 300 and lost > 0.03 * len(old):
+        if lost > 150 and lost > 0.015 * len(old):
             problems.append('%d of %d pages indexable on the live site would be lost: %d become noindex (e.g. %s), %d disappear (e.g. %s)' % (
                 lost, len(old), len(lost_noidx), ', '.join(sorted(lost_noidx)[:6]), len(lost_gone), ', '.join(sorted(lost_gone)[:6])))
+
+    # 1b. against the highest indexable count this site ever had (29 Nov 2026): catches a slow drip that stays
+    # under the per-build limit, build after build
+    peak = 0
+    try:
+        peak = int(json.loads(fetch('https://%s/seo-guard.json' % domain)).get('peak') or 0)
+    except Exception:
+        pass
+    peak = max(peak, len(old) if old else 0)
+    if peak and len(indexable) < 0.95 * peak:
+        problems.append('only %d indexable pages, more than 5%% below this site\'s peak of %d' % (len(indexable), peak))
+    new_peak = max(peak, len(indexable))
 
     # 2. protect list
     prot = []
@@ -121,7 +134,7 @@ def main():
     with open(os.path.join(pub, 'seo-index.txt'), 'w', encoding='utf-8') as fh:
         fh.write('\n'.join(sorted(indexable)) + '\n')
     json.dump({'indexable': len(indexable), 'noindex': len(noindex), 'live_indexable': len(old) if old else None,
-               'lost_noindex': len(lost_noidx), 'lost_gone': len(lost_gone), 'protected': len(prot)},
+               'lost_noindex': len(lost_noidx), 'lost_gone': len(lost_gone), 'protected': len(prot), 'peak': new_peak},
               open(os.path.join(pub, 'seo-guard.json'), 'w'))
     print('seo guard: %d indexable, %d noindex; vs live %s: %d -> noindex, %d gone; protect list %d' % (
         len(indexable), len(noindex), len(old) if old else '-', len(lost_noidx), len(lost_gone), len(prot)))

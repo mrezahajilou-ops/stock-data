@@ -49,39 +49,39 @@
 },
 {
 "t": "BSP",
-"mcap": 30848770506,
+"mcap": 30577923579,
 "why": "no usable annual data",
 "cik": 2004711
 },
 {
 "t": "BIP",
-"mcap": 29858219755,
+"mcap": 29880987460,
 "why": "no usable annual data",
 "cik": 2155396
 },
 {
 "t": "CBRS",
-"mcap": 23534875803,
+"mcap": 23412159104,
 "why": "no usable annual data",
 "cik": 2021728
 },
 {
 "t": "ARXS",
-"mcap": 22897175300,
+"mcap": 23000548552,
 "why": "no usable annual data",
 "cik": 2093536
-},
-{
-"t": "CIB",
-"mcap": 20062785640,
-"why": "no usable annual data",
-"cik": 2058897
 },
 {
 "t": "LEN.B",
 "mcap": 19974104066,
 "why": "not in SEC ticker map",
 "cik": null
+},
+{
+"t": "CIB",
+"mcap": 19944968308,
+"why": "no usable annual data",
+"cik": 2058897
 },
 {
 "t": "SKYD.WS",
@@ -91,7 +91,7 @@
 },
 {
 "t": "MAIR",
-"mcap": 14037540448,
+"mcap": 13978335301,
 "why": "no usable annual data",
 "cik": 2098430
 },

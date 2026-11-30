@@ -1,0 +1,49 @@
+{
+ "t": "AGNC",
+ "what": "AGNC Investment is a mortgage real estate investment trust that invests almost entirely in mortgage-backed securities guaranteed by Fannie Mae, Freddie Mac and Ginnie Mae, funded with short-term borrowing and hedged with interest rate swaps and Treasuries.",
+ "customers": "Income investors who own the shares for the monthly dividend.",
+ "money": [
+  [
+   "Agency mortgage-backed securities",
+   "nearly all income",
+   "Government-guaranteed mortgage bonds bought with leverage"
+  ],
+  [
+   "Hedging results",
+   "swings",
+   "Gains and losses on swaps and Treasury futures used to protect book value"
+  ],
+  [
+   "Credit-risk investments",
+   "small",
+   "A small allocation to non-agency mortgage credit"
+  ]
+ ],
+ "moat": "Scale and a long, disciplined record in hedging an agency-only portfolio, with low operating costs as an internally managed REIT.",
+ "rivals": [
+  "Annaly Capital Management|NLY",
+  "ARMOUR Residential|ARR",
+  "Dynex Capital|DX",
+  "Orchid Island Capital|ORC"
+ ],
+ "risks": [
+  "Book value falls when rates rise sharply or mortgage spreads widen",
+  "Reported net income swings with mark-to-market gains and losses: a loss of $76 million over the last twelve months after $1.67 billion of profit in 2025",
+  "The trailing P/E of about 418 is meaningless because of those swings",
+  "The share count nearly doubled from 530 million in 2021 to 1.02 billion in 2025"
+ ],
+ "opportunities": [
+  "A monthly dividend, yielding about 17.2% at the 27 November price",
+  "Free cash flow of $1.14 billion over the last twelve months",
+  "Agency securities carry no credit risk on principal"
+ ],
+ "watch": "Book value per share, the spread between mortgage bonds and Treasuries, and the economic return each quarter.",
+ "updated": "2026-11",
+ "view": [
+  "AGNC is a pure bet on the spread between government-guaranteed mortgage bonds and the cost of funding and hedging them. There is no credit risk on principal, but there is a lot of rate and spread risk, and leverage magnifies both.",
+  "That is why its income statement is hard to read. Net income went from a $1.19 billion loss in 2022 to a $1.67 billion profit in 2025 and back to a small loss over the last twelve months, which produces a trailing P/E of about 418 that says nothing. Book value of about $11.6 billion against a market value of $10.6 billion means the shares trade a little below book, and the yield is about 17.2%.",
+  "The right way to follow AGNC is its quarterly economic return: the change in book value plus dividends. The near-doubling of the share count since 2021 shows the company issues stock when it can invest at good spreads. Analysts expect earnings to slip about 7% next year."
+ ],
+ "bull": "Rates settle, mortgage spreads stay attractive and book value grows while the monthly dividend is covered.",
+ "bear": "Volatile rates or wider spreads erode book value and lead to another dividend cut."
+}

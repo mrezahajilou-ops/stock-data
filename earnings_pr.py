@@ -18,6 +18,7 @@ import json, os, re, sys, time, html, datetime as dt
 import urllib.request, urllib.error
 
 TOP = int(os.environ.get('PR_TOP', '500'))
+ONLY = set()
 DAYS = int(os.environ.get('PR_DAYS', '12'))
 STOCKS, EARN, OUT = 'data/stocks', 'earnings/e', 'out'
 UA = os.environ.get('SEC_USER_AGENT') or os.environ.get('SEC_UA') or ''
@@ -64,9 +65,9 @@ def universe():
             continue
         seen.add(cik)
         out.append((t, cik, name, mc))
-        if len(out) >= TOP:
+        if len(out) >= TOP and not ONLY:
             break
-    return out
+    return [r for r in out if not ONLY or r[0] in ONLY] if ONLY else out
 
 
 def last_report(t):
@@ -163,6 +164,7 @@ def main():
         sys.exit('SEC_USER_AGENT is not set')
     os.makedirs(os.path.join(OUT, 'pr'), exist_ok=True)
     only = set(a.upper() for a in sys.argv[1:])
+    ONLY.update(only)          # named tickers are fetched even outside the TOP largest companies
     recent, got, miss = [], 0, []
     for t, cik, name, mc in universe():
         d = last_report(t)

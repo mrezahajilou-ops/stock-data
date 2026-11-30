@@ -3,62 +3,230 @@
   "CRWD": {
    "d": "2026-11-23",
    "headline": "CrowdStrike catat rekor pendapatan berulang baru dan sepakat membeli Zscaler senilai US$43,9 miliar dalam saham",
-   "takeaway": "Pendapatan berulang tahunan baru bersih mencetak rekor US$419 juta, naik 58%, dan total ARR tumbuh 27% menjadi US$6,26 miliar, kuartal kelima berturut-turut dengan pertumbuhan yang makin cepat. CrowdStrike juga sepakat mengakuisisi Zscaler senilai sekitar US$43,9 miliar dalam bentuk saham; sahamnya turun 8,9% hari itu."
+   "takeaway": "Pendapatan berulang tahunan baru bersih mencetak rekor US$419 juta, naik 58%, dan total ARR tumbuh 27% menjadi US$6,26 miliar, kuartal kelima berturut-turut dengan pertumbuhan yang makin cepat. CrowdStrike juga sepakat mengakuisisi Zscaler senilai sekitar US$43,9 miliar dalam bentuk saham; sahamnya turun 8,9% hari itu.",
+   "results": [
+    "Pendapatan naik 28% menjadi US$1,58 miliar, dengan pendapatan langganan naik 29% menjadi US$1,50 miliar. Pendapatan berulang tahunan (ARR) mencapai US$6,26 miliar, naik 27%, dan perusahaan menambah ARR baru bersih rekor US$419,2 juta dalam kuartal ini. Margin kotor langganan yang disesuaikan sebesar 82%.",
+    "Berdasarkan standar akuntansi AS (GAAP), CrowdStrike kurang lebih impas, dengan laba bersih US$24,9 juta (US$0,02 per saham) dibandingkan rugi setahun sebelumnya. Laba operasi disesuaikan naik menjadi US$405,5 juta dan laba per saham disesuaikan naik dari US$0,24 menjadi US$0,34. Arus kas operasi mencetak rekor US$665 juta dan arus kas bebas rekor US$474 juta."
+   ],
+   "mgmt": [
+    "CEO George Kurtz menyebut ini kuartal terbaik dalam sejarah CrowdStrike. Menurutnya, pelanggan menyatukan alat keamanan mereka di platform Falcon lewat model lisensi Falcon Flex, dan Falcon Guardian, yang mengamankan agen AI, sudah melewati ARR US$100 juta pada tahun pertamanya. Perusahaan menaikkan proyeksi pertumbuhan ARR baru bersih setahun penuh sebesar 10,6 poin persentase menjadi sekitar 45%.",
+    "Pada hari yang sama, CrowdStrike mengumumkan akuisisi Zscaler senilai sekitar US$43,9 miliar yang seluruhnya dibayar dengan saham: pemegang saham Zscaler akan menerima 1,135 saham CrowdStrike untuk setiap saham Zscaler. Chief financial officer Burt Podbere mengatakan akuisisi ini akan langsung menambah arus kas bebas per saham setelah transaksi rampung, bahkan sebelum penghematan biaya, dan akan meningkatkan pertumbuhan pendapatan, margin operasi, serta margin arus kas bebas dalam tahun pertama setelah rampung jika sinergi diperhitungkan."
+   ],
+   "view": [
+    "Kuartal ini sendiri sangat bagus: pertumbuhan ARR yang makin cepat pada skala sebesar ini jarang terjadi di industri perangkat lunak, dan menegaskan bahwa CrowdStrike sudah pulih sepenuhnya dari gangguan global Juli 2024. Namun berita yang lebih besar adalah akuisisinya. Dengan Zscaler, CrowdStrike mendapatkan platform keamanan jaringan berbasis cloud terdepan yang selama ini tidak dimilikinya, dan menjadi perusahaan keamanan siber dengan cakupan terluas di pasar.",
+    "Investor melepas saham CrowdStrike hingga turun 8,9% menjadi US$208,97 pada hari itu, dan alasannya masuk akal: transaksi yang seluruhnya dibayar dengan saham mendilusi pemegang saham lama secara signifikan, dan menyatukan dua perusahaan yang dipimpin pendirinya dengan budaya berbeda bukan perkara mudah. Pada sekitar 136 kali laba yang diperkirakan, CrowdStrike sudah diperdagangkan dengan premi besar; membayar dengan saham semahal itu efisien bagi pembeli, tetapi menyisakan sedikit ruang untuk kesalahan.",
+    "Logika strategisnya kuat, karena pelanggan ingin bekerja dengan lebih sedikit vendor keamanan dan produk kedua perusahaan nyaris tidak tumpang tindih. Penentunya adalah eksekusi dan otoritas persaingan usaha. Jika integrasi berjalan mulus, perusahaan gabungan seharusnya tumbuh lebih cepat daripada masing-masing secara terpisah; jika tersendat, valuasi setinggi ini menyisakan ruang penurunan yang lebar."
+   ],
+   "watch": "Pemeriksaan otoritas persaingan usaha atas akuisisi Zscaler, ARR baru bersih kuartal keempat, dan kemungkinan hilangnya pelanggan akibat penggabungan."
   },
   "DELL": {
    "d": "2026-11-24",
    "headline": "Pendapatan Dell naik dua kali lipat ke rekor US$54,9 miliar dan proyeksi setahun dinaikkan ke US$202 miliar",
-   "takeaway": "Server AI mengubah Dell: pendapatan naik 103%, laba per saham naik 287%, pesanan AI yang belum dikirim mencapai rekor US$132 miliar, dan proyeksi setahun dinaikkan US$10 miliar. Meski begitu, sahamnya sudah turun 11,8% pada hari laporan bersama seluruh saham perangkat keras AI."
+   "takeaway": "Server AI mengubah Dell: pendapatan naik 103%, laba per saham naik 287%, pesanan AI yang belum dikirim mencapai rekor US$132 miliar, dan proyeksi setahun dinaikkan US$10 miliar. Meski begitu, sahamnya sudah turun 11,8% pada hari laporan bersama seluruh saham perangkat keras AI.",
+   "results": [
+    "Pendapatan mencapai rekor US$54,9 miliar, naik 103% dalam setahun, dan laba per saham dilusian melonjak 287% menjadi US$8,82 (US$9,45 secara disesuaikan). Hampir seluruh pertumbuhan datang dari Infrastructure Solutions Group, yang pendapatannya naik tiga kali lipat menjadi US$42,0 miliar: US$22,0 miliar dari server yang dioptimalkan untuk AI (naik 291%), US$15,0 miliar dari server konvensional dan jaringan, serta US$4,9 miliar dari penyimpanan data. Laba operasi divisi ini melesat 308% menjadi US$7,1 miliar.",
+    "Bisnis PC justru jalan di tempat: Client Solutions Group membukukan pendapatan US$12,9 miliar (naik 3%) dan laba operasinya turun 6% menjadi US$704 juta. Arus kas operasi mencetak rekor US$4,5 miliar dalam kuartal ini dan US$10,8 miliar sejak awal tahun buku, dan Dell mengembalikan rekor US$4,9 miliar kepada pemegang saham; dewan direksi menambah izin pembelian kembali saham sebesar US$25 miliar."
+   ],
+   "mgmt": [
+    "Chief operating officer Jeff Clarke mengatakan Dell kini “sudah menjadi perusahaan yang berbeda”, karena sebagian besar laba dan pertumbuhan kini dihasilkan grup infrastruktur. Perusahaan meraih pesanan AI senilai US$60,2 miliar dalam kuartal ini dan menutupnya dengan simpanan pesanan (backlog) rekor US$132,3 miliar, yang menurut Clarke sudah diperiksa satu per satu dari sisi akses pelanggan ke modal, lahan, dan listrik. Lebih dari 7.500 pelanggan sudah memakai “AI Factory” Dell.",
+    "Dell menaikkan proyeksi pendapatan setahun penuh menjadi US$202 miliar (sebelumnya US$192 miliar), proyeksi server AI menjadi US$78 miliar (sebelumnya US$74 miliar), dan proyeksi laba per saham disesuaikan menjadi US$29,68 (sebelumnya US$25,50). Untuk kuartal keempat, Dell memperkirakan pendapatan US$56,3 miliar, naik 69%, dan laba per saham disesuaikan US$8,40. Chief financial officer David Kennedy menekankan bahwa beban operasi yang disesuaikan turun menjadi 7% dari pendapatan, level terendah dalam 42 tahun sejarah perusahaan."
+   ],
+   "view": [
+    "Ini angka yang luar biasa untuk perusahaan yang dua tahun lalu masih produsen PC dan server yang tumbuh lambat. Yang dikhawatirkan pasar bukan permintaan, karena backlog sudah menunjukkannya dengan jelas, melainkan seberapa besar keuntungan dari server AI. Margin kotor server AI jauh lebih rendah daripada penyimpanan data atau server konvensional, dan sebagian besar nilainya jatuh ke chip Nvidia. Jawaban Dell adalah skala dan kendali biaya, dan beban 7% itu menunjukkan strategi tersebut berhasil: laba tumbuh lebih cepat daripada pendapatan.",
+    "Saham Dell turun 11,8% menjadi US$295,28 pada hari pengumuman, bahkan sebelum angka dirilis, karena saham perangkat keras AI menghapus kenaikan hari sebelumnya dan HPE anjlok setelah laporannya sendiri. Pada harga ini, Dell diperdagangkan sekitar 12 kali laba dua belas bulan terakhir dan sekitar 10 kali proyeksi tahunan yang baru, kelipatan yang mengasumsikan tingkat laba ini tidak akan bertahan.",
+    "Di situlah inti perdebatannya. Jika belanja infrastruktur AI terus naik pada 2027 dan 2028, backlog dan pembelian kembali saham membuat saham ini murah. Jika belanja itu berhenti, pendapatan server bisa turun cepat, dan bisnis PC yang stagnan tidak banyak menahan penurunan. Backlog memberi visibilitas yang jarang ada untuk beberapa kuartal ke depan, tetapi ini tetap bisnis siklikal yang sedang berada di puncak siklus, sehingga wajar jika pasar memberi kelipatan rendah."
+   ],
+   "watch": "Apakah pesanan AI tetap melampaui pengiriman (backlog bertambah), margin kotor grup infrastruktur, dan tanda-tanda pembatalan pesanan."
   },
   "DE": {
    "d": "2026-11-25",
    "headline": "Deere meraup laba US$1,05 miliar saat penjualan alat pertanian besar turun 15%, tetapi menyebut siklus penurunan sudah mencapai dasar",
-   "takeaway": "Penjualan dan pendapatan turun 2% menjadi US$12,115 miliar dan laba bersih turun 1% menjadi US$1,051 miliar, atau US$3,89 per saham. Sepanjang tahun fiskal 2026 Deere meraup laba US$4,86 miliar dari pendapatan US$47,7 miliar, dan memproyeksikan laba bersih 2027 sebesar US$4,5–5,25 miliar, termasuk beban pensiun satu kali."
+   "takeaway": "Penjualan dan pendapatan turun 2% menjadi US$12,115 miliar dan laba bersih turun 1% menjadi US$1,051 miliar, atau US$3,89 per saham. Sepanjang tahun fiskal 2026 Deere meraup laba US$4,86 miliar dari pendapatan US$47,7 miliar, dan memproyeksikan laba bersih 2027 sebesar US$4,5–5,25 miliar, termasuk beban pensiun satu kali.",
+   "results": [
+    "Penjualan dan pendapatan bersih di seluruh dunia mencapai US$12,115 miliar, turun 2% dari US$12,394 miliar setahun sebelumnya, dan penjualan bersih peralatan turun 1% menjadi US$10,514 miliar. Laba bersih yang menjadi hak Deere sebesar US$1,051 miliar, atau US$3,89 per saham dilusian, dibandingkan US$1,065 miliar dan US$3,93. Sepanjang tahun fiskal, pendapatan naik 4% menjadi US$47,704 miliar dan laba bersih turun 3% menjadi US$4,860 miliar, atau US$17,95 per saham.",
+    "Segmen-segmennya bergerak berlawanan arah. Production and Precision Agriculture, yaitu traktor besar dan mesin panen, mencatat penurunan penjualan 15% menjadi sekitar US$4,0 miliar, dan laba operasinya turun sekitar sepertiga menjadi US$406 juta karena pengiriman berkurang. Small Agriculture and Turf menaikkan penjualan 10% menjadi sekitar US$2,7 miliar dan mendongkrak laba operasi dari US$25 juta menjadi US$233 juta, sementara Construction and Forestry menaikkan penjualan 12% menjadi sekitar US$3,8 miliar. Laba bersih Financial Services turun 21% menjadi US$231 juta karena selisih bunga pembiayaan yang menyempit dan cadangan kerugian yang lebih tinggi."
+   ],
+   "mgmt": [
+    "Chairman dan CEO John May mengatakan perusahaan melihat tanda-tanda awal perbaikan pada alat pertanian besar yang dipimpin Amerika Utara, didukung armada mesin petani yang menua dan stok dealer yang tipis, sementara Brasil dan Eropa masih lemah dan margin pertanian yang ketat membatasi laju pemulihan. Deere membukukan pengembalian bea masuk sebesar US$383 juta pada tahun fiskal 2026 dan memperkirakan biaya bea masuk bersih sekitar US$300 juta pada tahun fiskal 2027 tanpa penyeimbang tersebut.",
+    "Untuk tahun fiskal 2027, Deere memproyeksikan laba bersih US$4,5 miliar hingga US$5,25 miliar, termasuk beban penyelesaian program pensiun satu kali sebesar US$0,25 miliar hingga US$0,40 miliar. Perusahaan memperkirakan penjualan Production and Precision Agriculture naik 5% hingga 15%, Small Agriculture and Turf kurang lebih datar, dan Construction and Forestry tumbuh 0% hingga 10%."
+   ],
+   "view": [
+    "Ini laporan dari tahun titik terendah siklus, dan Deere menanganinya dengan baik. Meraup US$4,86 miliar pada tahun ketika penjualan alat pertanian besar sedang turun jauh lebih baik daripada masa-masa sulit sebelumnya, ketika laba anjlok jauh lebih dalam. Peralatan kecil dan konstruksi menopang kuartal ini, sementara bisnis traktor besar, jantung laba Deere, menyusut.",
+    "Berita sesungguhnya adalah proyeksinya. Titik tengah sekitar US$4,9 miliar untuk tahun fiskal 2027, setelah menyerap beban pensiun dan hilangnya pengembalian bea masuk, berarti laba dasar tumbuh, dan perkiraan kenaikan penjualan alat pertanian besar 5–15% adalah proyeksi pertumbuhan pertama untuk segmen itu dalam beberapa tahun. Saham naik sekitar 4% pada hari itu, meski laba per saham di bawah perkiraan analis.",
+    "Pada US$654, saham ini diperdagangkan sekitar 36 kali laba tahun fiskal 2026 dan kelipatan yang hampir sama terhadap titik tengah proyeksi tahun depan. Harga ini sudah memperhitungkan pemulihan: investor membayar laba yang mungkin diraih Deere pada tahun normal, bukan tahun ini. Risikonya adalah pemulihan yang lebih lambat, dengan Brasil dan Eropa masih lemah dan pendapatan petani tertekan."
+   ],
+   "watch": "Pesanan alat pertanian besar dan stok dealer di Amerika Utara, tagihan bea masuk tanpa pengembalian, dan apakah proyeksi tahun fiskal 2027 dinaikkan bersama hasil kuartal pertama pada Februari."
   },
   "ADI": {
    "d": "2026-11-24",
    "headline": "Analog Devices catat rekor pendapatan naik 42%, tetapi proyeksi kuartal pertama yang datar membuat sahamnya anjlok 17%",
-   "takeaway": "Pendapatan kuartal keempat naik 42% menjadi US$4,37 miliar dan pendapatan setahun naik 38% ke rekor US$15,2 miliar, dengan arus kas bebas US$5,5 miliar. Proyeksi kuartal pertama yang datar, pada hari ketika saham cip turun tajam, membuat sahamnya turun 17,4% ke US$312,95."
+   "takeaway": "Pendapatan kuartal keempat naik 42% menjadi US$4,37 miliar dan pendapatan setahun naik 38% ke rekor US$15,2 miliar, dengan arus kas bebas US$5,5 miliar. Proyeksi kuartal pertama yang datar, pada hari ketika saham cip turun tajam, membuat sahamnya turun 17,4% ke US$312,95.",
+   "results": [
+    "Pendapatan tumbuh 42% menjadi US$4,37 miliar, dipimpin chip untuk pusat data dan industri. Margin kotor melonjak menjadi 69,3% dari 63,1% (74,5% disesuaikan), margin operasi menjadi 42,7% dari 30,7%, dan laba per saham dilusian naik lebih dari dua kali lipat menjadi US$3,40 (US$4,06 disesuaikan, naik 80%).",
+    "Untuk tahun fiskal 2026, pendapatan naik 38% menjadi rekor US$15,2 miliar dan laba per saham disesuaikan naik 68% menjadi US$13,05. Arus kas operasi sebesar US$6,2 miliar dan arus kas bebas US$5,5 miliar, atau 36% dari pendapatan. ADI mengembalikan US$5,4 miliar kepada pemegang saham, terdiri dari dividen US$2,1 miliar dan pembelian kembali saham US$3,3 miliar."
+   ],
+   "mgmt": [
+    "CEO Vincent Roche mengatakan investasi AI mendorong pertumbuhan yang luar biasa di bisnis pusat data dan peralatan pengujian, tetapi lebih dari dua pertiga pertumbuhan tahun fiskal 2026 datang dari pasar yang tidak berpusat pada AI, seperti industri dan otomotif. Chief financial officer Richard Puccio mengatakan dana dialokasikan untuk riset, kapasitas produksi guna menjamin pasokan pelanggan, dan imbal hasil yang stabil bagi pemegang saham.",
+    "Untuk kuartal pertama tahun fiskal 2027, ADI memproyeksikan pendapatan US$4,4 miliar, plus atau minus US$150 juta, praktis datar dibanding kuartal keempat, dengan margin operasi disesuaikan sekitar 50,5% dan laba per saham disesuaikan US$3,82, di bawah US$4,06 yang baru dilaporkan."
+   ],
+   "view": [
+    "Tahun ini luar biasa: siklus chip analog berbalik naik tajam, margin melebar 12 poin persentase, dan arus kas melonjak. Reaksi pasar menyangkut langkah berikutnya. Proyeksi pendapatan yang datar dan laba per saham yang lebih rendah untuk kuartal pertama memberi tahu investor bahwa fase pemulihan paling curam sudah lewat, dan pesan itu datang pada hari ketika saham chip turun tajam setelah reli hari Senin.",
+    "Setelah turun 17%, ADI diperdagangkan sekitar 31 kali laba historis dan 17–18 kali perkiraan laba ke depan. Itu tidak lagi mahal untuk produsen chip analog terdepan, dengan margin mendekati rekor dan basis pelanggan yang luas di industri, otomotif, dan pusat data.",
+    "Semuanya bergantung pada apakah siklus ini sedang memuncak atau sekadar jeda. Chip analog mengalami siklus persediaan, dan satu kuartal datar setelah pertumbuhan sekuat itu bisa menjadi awal perlambatan. Namun penegasan manajemen bahwa sebagian besar pertumbuhan datang dari pasar non-AI menunjukkan pemulihan yang luas; aksi jual tampaknya melebih-lebihkan arti proyeksi tersebut, dan dua kuartal ke depan akan menunjukkan pembacaan mana yang benar."
+   ],
+   "watch": "Tren pendapatan kuartal ke kuartal di segmen industri dan otomotif, margin kotor, dan apakah proyeksi kuartal pertama terbukti konservatif."
   },
   "MDT": {
    "d": "2026-11-24",
    "headline": "Medtronic tumbuh 6,5% secara organik berkat ablasi jantung yang naik 58%, tetapi hanya menegaskan proyeksi setahun",
-   "takeaway": "Pendapatan naik 4,5% menjadi US$9,36 miliar, atau 6,5% secara organik, dengan ablasi jantung tumbuh 58%. Laba per saham yang disesuaikan US$1,34 dan proyeksi setahun, pertumbuhan organik 7,25–7,75% serta laba per saham US$5,94–6,00, tidak diubah. Sahamnya turun 4,6% hari itu."
+   "takeaway": "Pendapatan naik 4,5% menjadi US$9,36 miliar, atau 6,5% secara organik, dengan ablasi jantung tumbuh 58%. Laba per saham yang disesuaikan US$1,34 dan proyeksi setahun, pertumbuhan organik 7,25–7,75% serta laba per saham US$5,94–6,00, tidak diubah. Sahamnya turun 4,6% hari itu.",
+   "results": [
+    "Pendapatan sebesar US$9,364 miliar, naik 4,5% secara dilaporkan dan 6,5% secara organik. Ini kuartal pertama setelah bisnis diabetes MiniMed dipisahkan pada 15 Oktober, sehingga angka yang dilaporkan berisi pendapatan diabetes yang lebih kecil dibanding setahun lalu. Laba per saham GAAP sebesar US$2,20, terdongkrak pos-pos terkait pemisahan; laba per saham disesuaikan US$1,34.",
+    "Kardiovaskular menjadi motornya: pendapatan US$3,785 miliar tumbuh 10,4% secara organik, dan Cardiac Ablation Solutions tumbuh 58%, dengan Amerika Serikat naik sekitar 80%. Neuroscience tumbuh 3,2% secara organik menjadi US$2,705 miliar dan Medical Surgical 4,4% menjadi US$2,245 miliar. Medtronic juga mengumumkan rencana mengakuisisi Contego Medical, pembuat perangkat untuk pembuluh karotis dan perifer."
+   ],
+   "mgmt": [
+    "Chairman dan CEO Geoff Martha menyebut kuartal ini kuat dengan kinerja yang merata, dan mengatakan eksekusi yang baik membuatnya yakin momentum ini bisa dipertahankan. Chief financial officer Thierry Piéton mengatakan perusahaan berinvestasi pada peluang pertumbuhan dengan prioritas tertinggi sambil tetap disiplin terhadap biaya.",
+    "Manajemen menegaskan kembali proyeksi tahun fiskal 2027: pertumbuhan pendapatan organik 7,25% hingga 7,75% dan laba per saham disesuaikan US$5,94 hingga US$6,00. Perusahaan mempertahankan rentang ini sambil menyerap dampak pemisahan bisnis diabetes, dan tidak menaikkan kedua angka itu meski kardiovaskular kuat. Kuartal ini juga membawa kode penggantian biaya mulai Januari 2028 untuk sistem denervasi ginjal Symplicity Spyral dan persetujuan baru FDA untuk robot bedah Hugo."
+   ],
+   "view": [
+    "Cerita pertumbuhan Medtronic kini menyempit pada satu lini produk. Ablasi jantung yang tumbuh hampir 60% memang luar biasa, tetapi neuroscience dan bedah, yang jika digabung lebih besar daripada kardiovaskular, hanya tumbuh 3–4%. Laju organik grup cukup terhormat untuk perusahaan sebesar ini, tetapi sangat bergantung pada satu lini yang harus mempertahankan lajunya melawan Boston Scientific dan Johnson & Johnson.",
+    "Penurunan saham 4,6% pada hari itu menjadi US$96,13 menunjukkan investor berharap lonjakan ablasi akan berujung pada proyeksi setahun penuh yang lebih tinggi. Mempertahankan proyeksi setelah kuartal yang kuat mengisyaratkan paruh kedua yang lebih lemah, atau manajemen sengaja menyisakan ruang untuk dilusi dari pemisahan bisnis diabetes dan biaya peluncuran produk baru.",
+    "Pada sekitar 16 kali titik tengah proyeksi laba per saham tahun ini, Medtronic dihargai sebagai perusahaan yang tumbuh lambat dengan dividen yang andal. Itu wajar jika sisa portofolio tetap tumbuh di satu digit rendah. Skenario naik membutuhkan ablasi yang terus melaju serta denervasi ginjal atau bedah robotik yang menjadi pilar kedua; sebelum salah satunya terlihat dalam angka, valuasinya sulit naik banyak."
+   ],
+   "watch": "Apakah ablasi jantung tetap tumbuh di atas 40% saat pesaing meluncurkan kateter baru, pendapatan awal dari denervasi ginjal dan robot bedah Hugo, serta apakah proyeksi setahun penuh dinaikkan pada Februari."
   },
   "HPE": {
    "d": "2026-11-23",
    "headline": "Pendapatan HPE naik 50% ke rekor US$14,5 miliar dan proyeksi dinaikkan, tetapi sahamnya turun 16%",
-   "takeaway": "Pendapatan melonjak 50% dengan penjualan server hampir dua kali lipat, laba melampaui panduan perusahaan sendiri, dan proyeksi tahun fiskal 2027 dinaikkan. Namun margin kotor turun 2,2 poin dari kuartal sebelumnya, perusahaan memperingatkan kekurangan komponen, dan sahamnya turun 16,3% ke US$40,19 keesokan harinya."
+   "takeaway": "Pendapatan melonjak 50% dengan penjualan server hampir dua kali lipat, laba melampaui panduan perusahaan sendiri, dan proyeksi tahun fiskal 2027 dinaikkan. Namun margin kotor turun 2,2 poin dari kuartal sebelumnya, perusahaan memperingatkan kekurangan komponen, dan sahamnya turun 16,3% ke US$40,19 keesokan harinya.",
+   "results": [
+    "Pendapatan naik 50% menjadi US$14,5 miliar. Margin kotor yang disesuaikan sebesar 38,2%, naik 180 basis poin dibanding setahun lalu tetapi turun 220 basis poin dari kuartal sebelumnya; margin operasi disesuaikan naik menjadi 16,9%. Laba per saham dilusian sebesar US$1,26 secara GAAP dan US$1,43 secara disesuaikan, keduanya di atas rentang proyeksi HPE sendiri.",
+    "Pendapatan Cloud & AI tumbuh 68,6% menjadi US$11,3 miliar, dengan server naik 94,7% menjadi US$8,8 miliar dan penyimpanan data naik 33,8%; margin operasi segmen ini naik dua kali lipat menjadi 18,4%. Networking, yang mencakup bisnis Juniper hasil akuisisi, tumbuh 12,3% menjadi US$3,1 miliar dengan margin 22,1%. Arus kas bebas mencapai US$1,9 miliar, dan US$979 juta dikembalikan kepada pemegang saham."
+   ],
+   "mgmt": [
+    "CEO Antonio Neri menyebut tahun fiskal 2026 sebagai tahun yang menentukan, ketika HPE membangun pemimpin baru di bidang jaringan dan memperluas perannya dalam infrastruktur AI, dan mengatakan perusahaan kini memiliki kemampuan menghasilkan laba yang lebih besar. Chief financial officer Marie Myers mengatakan HPE menaikkan proyeksi tahun fiskal 2027 untuk pendapatan, laba operasi, dan arus kas bebas, dan bahwa arus kas bebas tahun ini lebih dari tiga kali lipat dibanding 2025.",
+    "Menurut pemberitaan setelah paparan kinerja, HPE memperingatkan bahwa kekurangan komponen server AI bisa berlanjut hingga 2028, yang menekan sahamnya sendiri dan saham pesaing seperti Dell."
+   ],
+   "view": [
+    "Dari sisi angka, HPE mencatat kuartal yang kuat dan prospek yang lebih baik. Pasar bereaksi terhadap dua hal: turunnya margin kotor dibanding kuartal sebelumnya, yang mengisyaratkan bahwa makin banyak server AI bermargin rendah mengencerkan profitabilitas, dan peringatan bahwa kekurangan komponen bisa membatasi pengiriman selama bertahun-tahun. Ditambah aksi jual luas pada saham perangkat keras AI pada 24 November, saham pun anjlok 16,3%.",
+    "Pada US$40,19, HPE diperdagangkan sekitar 13 kali laba historis dan sekitar 7 kali perkiraan laba ke depan, valuasi termurah di antara pemasok infrastruktur AI besar. Sebagian diskon itu mencerminkan sejarah pertumbuhan yang rendah dan utang yang diambil untuk membeli Juniper; sebagian lagi mencerminkan keraguan bahwa margin server AI bisa bertahan.",
+    "Aksi jual ini tampak berlebihan. Bisnis jaringan memberi HPE lini bermargin lebih tinggi dibanding Dell atau Super Micro, dan kenaikan proyeksi menunjukkan permintaan yang kuat. Risikonya adalah kekurangan komponen dan tekanan harga membuat margin tetap rendah; pada 7 kali laba yang diperkirakan, sebagian besar risiko itu sudah tercermin dalam harga."
+   ],
+   "watch": "Margin kotor kuartal berikutnya, dampak kekurangan komponen terhadap pengiriman, dan pertumbuhan bisnis jaringan."
   },
   "ADSK": {
    "d": "2026-11-24",
    "headline": "Autodesk tumbuh 17% dengan margin operasi 39% dan menaikkan target, tetapi tagihan hanya naik 12%",
-   "takeaway": "Pendapatan naik 17% menjadi US$2,16 miliar (14% dengan kurs tetap), dengan margin operasi yang disesuaikan 39% dan laba per saham yang disesuaikan US$3,20. Tagihan tumbuh lebih lambat, 12%, menjadi US$2,07 miliar. Proyeksi setahun kini memasukkan MaintainX. Sahamnya turun 3,5% keesokan harinya."
+   "takeaway": "Pendapatan naik 17% menjadi US$2,16 miliar (14% dengan kurs tetap), dengan margin operasi yang disesuaikan 39% dan laba per saham yang disesuaikan US$3,20. Tagihan tumbuh lebih lambat, 12%, menjadi US$2,07 miliar. Proyeksi setahun kini memasukkan MaintainX. Sahamnya turun 3,5% keesokan harinya.",
+   "results": [
+    "Pendapatan sebesar US$2,16 miliar, naik 17% secara dilaporkan dan 14% dengan kurs konstan. Arsitektur, rekayasa, dan konstruksi, keluarga produk terbesar, tumbuh 19% menjadi US$1,097 miliar; AutoCAD menghasilkan US$525 juta dan manufaktur US$403 juta. Nilai tagihan (billings) naik 12% menjadi US$2,07 miliar.",
+    "Margin operasi yang disesuaikan mencapai 39%. Laba per saham GAAP sebesar US$2,68, termasuk manfaat pajak sekitar US$105 juta, dan laba per saham disesuaikan US$3,20. Arus kas bebas kuartal ini sebesar US$505 juta."
+   ],
+   "mgmt": [
+    "CEO Andrew Anagnost mengatakan bahwa ketika AI makin mudah diakses semua orang, keunggulan akan datang dari memadukannya dengan perangkat rekayasa yang tepercaya, data proyek, dan alur kerja khas industri, dan itulah strategi yang dijalankan Autodesk. Chief financial officer Janesh Moorjani menyoroti kekuatan sektor konstruksi dan pasar negara berkembang serta tingkat perpanjangan kontrak yang tinggi, dan mengatakan titik tengah target setahun penuh dinaikkan meski dolar menguat.",
+    "Untuk kuartal keempat, Autodesk memperkirakan pendapatan US$2,220 hingga US$2,235 miliar dan laba per saham disesuaikan US$3,21 hingga US$3,26. Untuk setahun penuh, perusahaan memproyeksikan pendapatan US$8,36 hingga US$8,375 miliar, tagihan US$8,60 hingga US$8,65 miliar, laba per saham disesuaikan US$12,70 hingga US$12,76, dan arus kas bebas US$2,725 hingga US$2,75 miliar, termasuk akuisisi MaintainX."
+   ],
+   "view": [
+    "Ini kuartal yang bersih dari sisi pendapatan dan laba. Pertumbuhan 14% dengan kurs konstan tergolong kuat untuk perusahaan perangkat lunak desain sebesar ini, dan margin operasi 39% menunjukkan model penagihan langsung yang baru memberikan efisiensi yang dijanjikan manajemen saat model itu diperkenalkan.",
+    "Pasar berfokus pada nilai tagihan. Tagihan yang tumbuh 12% sementara pendapatan tumbuh 17% berarti bisnis baru yang ditagih lebih sedikit daripada yang diakui, padahal bagi perusahaan berbasis langganan, tagihan adalah petunjuk awal pendapatan. Sebagian selisihnya soal waktu akibat perubahan model transaksi dan kontrak multitahun, tetapi investor yang membayar untuk pertumbuhan stabil di kisaran 15% ingin melihat kedua angka itu bertemu, yang menjelaskan penurunan saham 3,5% menjadi US$246,79.",
+    "Pada sekitar 19 kali proyeksi laba per saham tahun ini dan imbal hasil arus kas bebas di atas 5%, Autodesk dihargai jauh di bawah sebagian besar perusahaan perangkat lunak lain dengan margin serupa. Skenario optimisnya, konstruksi dan manufaktur terus melakukan digitalisasi selama bertahun-tahun dan Autodesk terus merebut pangsa pasar; skenario pesimisnya, perangkat desain berbasis AI menurunkan hambatan masuk dan melambatnya tagihan adalah tanda pertamanya. Valuasinya sudah condong ke sisi hati-hati."
+   ],
+   "watch": "Apakah pertumbuhan tagihan kembali mendekati pertumbuhan pendapatan pada kuartal keempat, kontribusi dan integrasi MaintainX, serta proyeksi pertama untuk tahun fiskal 2028 pada akhir Februari."
   },
   "A": {
    "d": "2026-11-23",
    "headline": "Agilent tumbuh 9,6% dengan margin operasi 30% dan memproyeksikan laba per saham 2027 sebesar US$6,73–6,86",
-   "takeaway": "Pendapatan naik 9,6% menjadi US$2,04 miliar, atau 8,3% secara inti, dan laba per saham yang disesuaikan naik 17% menjadi US$1,86, terbantu pengembalian tarif impor. Ketiga divisi tumbuh. Untuk 2027 Agilent memproyeksikan pertumbuhan inti 5–7% dan laba per saham US$6,73–6,86. Sahamnya naik 4,2% keesokan harinya."
+   "takeaway": "Pendapatan naik 9,6% menjadi US$2,04 miliar, atau 8,3% secara inti, dan laba per saham yang disesuaikan naik 17% menjadi US$1,86, terbantu pengembalian tarif impor. Ketiga divisi tumbuh. Untuk 2027 Agilent memproyeksikan pertumbuhan inti 5–7% dan laba per saham US$6,73–6,86. Sahamnya naik 4,2% keesokan harinya.",
+   "results": [
+    "Pendapatan sebesar US$2,04 miliar, naik 9,6% secara dilaporkan dan 8,3% secara inti (core). Life Sciences and Diagnostics tumbuh 12% menjadi US$843 juta (9% inti) dengan margin 25,9%; CrossLab, lini layanan dan bahan habis pakai, tumbuh 6% menjadi US$799 juta dengan margin 34,5%; dan Applied Markets tumbuh 13% menjadi US$398 juta dengan margin 29,4%.",
+    "Margin operasi yang disesuaikan mencapai 30,0%, naik 2,8 poin persentase dibanding setahun sebelumnya, termasuk sekitar 1,2 poin dari pengembalian bea masuk. Laba per saham GAAP sebesar US$1,59 dan laba per saham disesuaikan US$1,86, naik 17%. Sepanjang tahun, pendapatan tumbuh 8,7% menjadi US$7,55 miliar dan laba per saham disesuaikan naik 13% menjadi US$6,34."
+   ],
+   "mgmt": [
+    "CEO Padraig McDonnell menyebut Ignite, program efisiensi internal Agilent, sebagai pendorong naiknya pertumbuhan sekaligus margin, dan mengatakan perusahaan memasuki 2027 dari posisi kuat dengan keyakinan bisa tumbuh lebih cepat daripada pasarnya, termasuk lewat peluang dari AI dan laboratorium otomatis.",
+    "Untuk tahun fiskal 2027, Agilent memperkirakan pendapatan US$8,00 hingga US$8,15 miliar, pertumbuhan inti 5% hingga 7%, dan laba per saham disesuaikan US$6,73 hingga US$6,86. Tanpa manfaat pengembalian bea masuk pada 2026, itu berarti pertumbuhan laba per saham 8,5% hingga 10,5%. Pendapatan kuartal pertama diproyeksikan US$1,96 hingga US$2,00 miliar dengan laba per saham US$1,54 hingga US$1,57."
+   ],
+   "view": [
+    "Kuartal inilah yang memastikan pemulihan peralatan laboratorium. Setelah dua tahun pesanan instrumen dari industri farmasi dan Tiongkok melemah, Agilent tumbuh di semua divisi, dan pasar aplikasi seperti pengujian pangan, lingkungan, dan kimia tumbuh dua digit. Margin yang melebar hampir tiga poin, sebagian dari pengembalian bea masuk tetapi sebagian besar dari efisiensi biaya, menunjukkan program efisiensinya nyata.",
+    "Proyeksinya sengaja dibuat konservatif. Pertumbuhan inti 5% hingga 7% berada di bawah 8% yang baru dicapai, dan rentang laba per saham tidak memasukkan pengembalian bea masuk lebih lanjut. Itu menyisakan ruang untuk menaikkan proyeksi sepanjang tahun jika penggantian instrumen berlanjut, yang kemungkinan menjelaskan kenaikan saham 4,2% menjadi US$183,52 sebelum sebagian kenaikan itu terhapus keesokan harinya.",
+    "Pada sekitar 26 kali laba tahun depan, Agilent tidak murah, tetapi diperdagangkan setara dengan pesaing berkualitas tinggi seperti Thermo Fisher dan Waters. Sebagian besar pendapatan kini datang dari layanan dan bahan habis pakai yang berulang, sehingga menopang kelipatan tersebut. Risikonya adalah perlambatan baru belanja farmasi, perubahan kebijakan pendanaan riset di AS, dan persaingan di spektrometri massa; imbalannya adalah perusahaan yang labanya tumbuh stabil di satu digit tinggi dengan margin yang terus melebar."
+   ],
+   "watch": "Tren pesanan instrumen dari industri farmasi dan Tiongkok, apakah pertumbuhan inti pada paruh pertama melampaui proyeksi 5–7%, dan perkembangan margin tanpa bantuan pengembalian bea masuk."
   },
   "WDAY": {
    "d": "2026-11-24",
    "headline": "Workday menaikkan margin dan proyeksi langganan, produk AI membawa hampir US$150 juta nilai kontrak baru",
-   "takeaway": "Pendapatan langganan naik 12,8% menjadi US$2,53 miliar dan margin operasi yang disesuaikan mencapai 31,4%. Produk AI menambah hampir US$150 juta nilai kontrak tahunan baru, lebih dari tiga kali lipat setahun sebelumnya. Workday menaikkan proyeksi langganan setahun menjadi US$9,958 miliar dan target margin menjadi 31,5%."
+   "takeaway": "Pendapatan langganan naik 12,8% menjadi US$2,53 miliar dan margin operasi yang disesuaikan mencapai 31,4%. Produk AI menambah hampir US$150 juta nilai kontrak tahunan baru, lebih dari tiga kali lipat setahun sebelumnya. Workday menaikkan proyeksi langganan setahun menjadi US$9,958 miliar dan target margin menjadi 31,5%.",
+   "results": [
+    "Total pendapatan sebesar US$2,705 miliar, naik 11,2%, dan pendapatan langganan US$2,532 miliar, naik 12,8%. Simpanan kontrak langganan 12 bulan ke depan tumbuh 12,3% menjadi US$9,216 miliar, sementara total simpanan kontrak hanya tumbuh 6,1% menjadi US$27,548 miliar.",
+    "Laba operasi GAAP sebesar US$329 juta, atau margin 12,1%, setelah biaya restrukturisasi US$51 juta; margin operasi disesuaikan naik menjadi 31,4% dari 28,5%. Laba per saham disesuaikan sebesar US$2,82 dibandingkan US$2,32 setahun sebelumnya. Arus kas bebas mencapai US$691 juta, dan Workday membeli kembali 3,8 juta saham senilai US$750 juta, sehingga mengakhiri kuartal dengan kas dan surat berharga US$5,64 miliar."
+   ],
+   "mgmt": [
+    "Salah satu pendiri sekaligus CEO Aneel Bhusri mengatakan produk AI menghasilkan nilai kontrak tahunan baru hampir US$150 juta, lebih dari tiga kali lipat tahun lalu, dan fokus sekarang adalah menjalankan lebih banyak agen AI dalam operasi nyata agar pelanggan lebih cepat merasakan manfaatnya. Lebih dari 2.200 pelanggan inti sudah membeli setidaknya satu produk AI.",
+    "Chief financial officer Zane Rowe menaikkan proyeksi pendapatan langganan setahun penuh menjadi US$9,958 miliar, tumbuh 13%, dan margin operasi disesuaikan menjadi 31,5%. Untuk kuartal keempat, Workday memproyeksikan pendapatan langganan US$2,600 miliar, naik 10%, dengan margin 31,7%."
+   ],
+   "view": [
+    "Kuartal ini menjawab salah satu kekhawatiran utama soal Workday: bahwa agen AI akan memangkas jumlah lisensi berbayar dalam perangkat lunak sumber daya manusia. Sejauh ini yang terjadi justru sebaliknya. Produk AI dibeli sebagai tambahan atas paket inti, dan pertumbuhan simpanan kontrak 12 bulan sejalan dengan pertumbuhan langganan, artinya permintaan saat ini tetap terjaga.",
+    "Titik lemahnya ada pada proyeksi. Pertumbuhan langganan 10% pada kuartal keempat akan menjadi perlambatan jelas dari 12,8%, dan total simpanan kontrak yang hanya tumbuh 6% menunjukkan makin sedikit kontrak multitahun berjangka panjang yang ditandatangani dibanding sebelumnya. Workday sedang menjadi perusahaan yang tumbuh stabil di kisaran belasan persen rendah, dengan laba yang naik lebih cepat daripada pendapatan berkat pemangkasan biaya dan pembelian kembali saham. Saham hanya naik 0,7% menjadi US$180,44.",
+    "Pada sekitar 14 hingga 15 kali laba yang diperkirakan, pasar membayar profil pertumbuhan yang lebih lambat itu dan tidak lebih. Jika nilai kontrak AI terus naik tiga kali lipat, dalam dua tahun angkanya akan signifikan dan pertumbuhan bisa kembali melaju; jika tidak, saham ini menjadi cerita margin dan pembelian kembali saham yang imbal hasilnya bergantung pada besarnya pembelian kembali. Dari harga sekarang, kedua skenario tampak dihargai cukup wajar."
+   ],
+   "watch": "Apakah pertumbuhan langganan kuartal keempat mendarat di sekitar 10% atau lebih baik, porsi nilai kontrak baru yang berasal dari produk AI, dan proyeksi pertama untuk tahun fiskal 2028 pada akhir Februari."
   },
   "ZS": {
    "d": "2026-11-23",
    "headline": "Zscaler tumbuh 20% dengan arus kas rekor dan setuju diakuisisi CrowdStrike",
-   "takeaway": "Pendapatan naik 20% menjadi US$949 juta dan pendapatan berulang tahunan naik 21% menjadi US$3,88 miliar, dengan arus kas operasi rekor US$541 juta. Pada hari yang sama Zscaler setuju diakuisisi CrowdStrike senilai sekitar US$43,9 miliar dalam bentuk saham, dan sahamnya melonjak 17,7%."
+   "takeaway": "Pendapatan naik 20% menjadi US$949 juta dan pendapatan berulang tahunan naik 21% menjadi US$3,88 miliar, dengan arus kas operasi rekor US$541 juta. Pada hari yang sama Zscaler setuju diakuisisi CrowdStrike senilai sekitar US$43,9 miliar dalam bentuk saham, dan sahamnya melonjak 17,7%.",
+   "results": [
+    "Pendapatan tumbuh 20% menjadi US$949,3 juta dan ARR naik 21% menjadi US$3,88 miliar. ARR baru bersih sebesar US$111 juta; tanpa kontribusi akuisisi Red Canary setahun sebelumnya, angka itu tumbuh 22%. Margin kotor yang disesuaikan membaik menjadi 80,8% dari 79,9%.",
+    "Secara GAAP, Zscaler masih merugi, dengan rugi bersih US$27,4 juta (US$0,17 per saham) dibandingkan US$11,6 juta setahun sebelumnya, terutama karena kompensasi berbasis saham. Laba operasi disesuaikan naik menjadi US$230,2 juta, atau margin 24,3%, dan laba per saham disesuaikan naik menjadi US$1,23 dari US$0,96. Arus kas operasi mencetak rekor US$541 juta dan arus kas bebas rekor US$416,5 juta."
+   ],
+   "mgmt": [
+    "CEO Jay Chaudhry mengatakan AI sedang memicu transformasi keamanan terbesar sepanjang hidupnya, karena penyerang kini bisa mengotomatiskan serangan dengan kecepatan yang belum pernah ada, dan arsitektur “zero trust” Zscaler menjadi keharusan seiring perusahaan memakai agen AI.",
+    "Ia mengatakan penggabungan dengan CrowdStrike akan menciptakan platform keamanan siber paling luas di era AI, mencakup cloud, jaringan, dan perangkat. Pemegang saham Zscaler akan menerima 1,135 saham CrowdStrike untuk setiap saham Zscaler."
+   ],
+   "view": [
+    "Kuartal ini solid tetapi tidak spektakuler: pertumbuhan 20% sehat untuk perusahaan sebesar ini, meski tertinggal dari pertumbuhan CrowdStrike yang makin cepat, dan margin arus kas bebas turun dari 52% menjadi 44% dari pendapatan. Angka-angka ini membantu menjelaskan mengapa Zscaler menerima tawaran: sebagai perusahaan mandiri, pertumbuhannya lebih lambat daripada pesaing dan sahamnya tertinggal.",
+    "Dengan adanya transaksi ini, saham Zscaler kini bergerak mengikuti harga CrowdStrike dan peluang transaksi rampung. Pada US$231,62 tanggal 24 November, saham Zscaler berada dekat nilai 1,135 saham CrowdStrike, artinya pasar memperkirakan transaksi akan terwujud dan hanya memberi sedikit tambahan risiko.",
+    "Bagi pemegang saham Zscaler, tesis investasinya kini sama dengan tesis CrowdStrike: memiliki Zscaler hari ini berarti nantinya menerima saham CrowdStrike yang diperdagangkan sekitar 136 kali laba yang diperkirakan. Jika otoritas persaingan usaha memblokir transaksi, saham Zscaler kemungkinan turun kembali ke level sebelumnya."
+   ],
+   "watch": "Persetujuan regulator dan pemegang saham atas transaksi dengan CrowdStrike, serta selisih antara harga Zscaler dan nilai rasio pertukaran saham."
   },
   "HPQ": {
    "d": "2026-11-24",
    "headline": "HP tumbuh 9% dengan PC AI hampir 60% dari pengiriman, dan sahamnya naik 11,5% meski proyeksinya hati-hati",
-   "takeaway": "Pendapatan kuartal keempat naik 9,3% menjadi US$16,0 miliar, tetapi laba per saham yang disesuaikan turun 10,8% menjadi US$0,83 karena harga memori menekan margin PC. HP memproyeksikan laba per saham yang disesuaikan 2027 sebesar US$3,15–3,45, menaikkan dividen menjadi US$0,31, dan sahamnya naik 11,5%."
+   "takeaway": "Pendapatan kuartal keempat naik 9,3% menjadi US$16,0 miliar, tetapi laba per saham yang disesuaikan turun 10,8% menjadi US$0,83 karena harga memori menekan margin PC. HP memproyeksikan laba per saham yang disesuaikan 2027 sebesar US$3,15–3,45, menaikkan dividen menjadi US$0,31, dan sahamnya naik 11,5%.",
+   "results": [
+    "Pendapatan kuartal keempat sebesar US$16,0 miliar, naik 9,3%. Pendapatan Personal Systems naik 14% menjadi US$11,8 miliar, dengan PC komersial naik 23% dan PC konsumen turun 7%, sementara jumlah unit turun 29%; selisih antara pendapatan dan unit mencerminkan harga jual yang jauh lebih tinggi karena kenaikan biaya memori dan penyimpanan diteruskan ke pelanggan. Margin operasi Personal Systems hanya 3,0%. Pendapatan Printing turun 1% menjadi US$4,3 miliar dengan margin 19,7%.",
+    "Laba per saham GAAP datar di US$0,84 dan laba per saham disesuaikan turun 10,8% menjadi US$0,83, keduanya sudah termasuk manfaat dari pengembalian bea masuk. Sepanjang tahun fiskal, pendapatan naik 9,5% menjadi US$60,5 miliar, laba per saham disesuaikan naik 6,7% menjadi US$3,33, dan arus kas bebas sebesar US$3,3 miliar, dengan US$2,3 miliar di antaranya dikembalikan kepada pemegang saham."
+   ],
+   "mgmt": [
+    "CEO sementara Bruce Broussard mengatakan PC ber-AI sudah mencapai hampir 60% pengiriman dan HP sedang mengambil langkah untuk mengatasi tekanan biaya memori dan penyimpanan. Ia memperkirakan kemampuan AI baru yang berjalan langsung di perangkat akan memicu beberapa gelombang penggantian perangkat.",
+    "Chief financial officer Karen Parkhill menggambarkan proyeksi tahun fiskal 2027 sebagai pandangan yang hati-hati terhadap tekanan biaya dan permintaan yang berlanjut. HP memperkirakan laba per saham disesuaikan kuartal pertama US$0,66 hingga US$0,76, laba per saham disesuaikan setahun penuh US$3,15 hingga US$3,45, dan arus kas bebas US$2,9 hingga US$3,1 miliar. Mulai tahun depan, kompensasi berbasis saham dikeluarkan dari angka yang disesuaikan, sehingga perbandingannya terlihat lebih baik."
+   ],
+   "view": [
+    "Angkanya sendiri lemah. Unit yang turun hampir 30%, margin 3% di bisnis PC, dan laba disesuaikan yang turun dalam kuartal ini menunjukkan betapa kerasnya lonjakan harga memori memukul produsen perangkat keras. Pertumbuhan pendapatan datang dari harga, bukan volume, dan titik tengah proyeksi setahun penuh kurang lebih sama dengan tahun ini meski ada perubahan perlakuan kompensasi berbasis saham, sehingga laba dasarnya diperkirakan turun.",
+    "Kenaikan saham 11,5% menjadi US$31,15 mencerminkan betapa rendahnya ekspektasi. Sebelum laporan, saham diperdagangkan sekitar 8 hingga 9 kali laba disesuaikan tahun ini, dan rata-rata target harga analis berada di bawah harga saham. Rentang proyeksi yang tidak runtuh, dividen yang lebih tinggi, dan perkiraan arus kas bebas US$3 miliar sudah cukup memicu reli kelegaan pada saham yang tidak diminati.",
+    "Pada sekitar 9,5 kali titik tengah laba per saham tahun depan dan imbal hasil dividen mendekati 4%, HP adalah cerita pengembalian kas dengan lapisan siklikal. Skenario naiknya adalah peremajaan PC komersial seiring perubahan kebutuhan perangkat keras Windows dan AI, sementara biaya memori mereda; skenario turunnya adalah perusahaan kehabisan kekuatan menaikkan harga sebelum biaya kembali normal dan dividen menyerap sebagian besar arus kas. CEO permanen juga belum ditunjuk."
+   ],
+   "watch": "Harga memori dan penyimpanan sepanjang 2027, apakah margin Personal Systems kembali ke rentang target 5–7%, penunjukan CEO permanen, dan laba per saham kuartal pertama dibandingkan rentang US$0,66–0,76."
   },
   "DLTR": {
    "d": "2026-11-24",
    "headline": "Dollar Tree melampaui perkiraan dengan penjualan toko sama naik 4,6% dan menaikkan proyeksi laba; saham naik 11%",
-   "takeaway": "Jumlah pengunjung naik 3,8% dan penjualan toko yang sama naik 4,6%, di atas batas atas kisaran perusahaan, dan proyeksi laba setahun dinaikkan. Margin turun karena Dollar Tree menanamkan kembali pengembalian tarif impor ke harga dan toko, efek satu kali yang juga menggelembungkan proyeksinya. Sahamnya naik 11,2% ke US$154,65."
+   "takeaway": "Jumlah pengunjung naik 3,8% dan penjualan toko yang sama naik 4,6%, di atas batas atas kisaran perusahaan, dan proyeksi laba setahun dinaikkan. Margin turun karena Dollar Tree menanamkan kembali pengembalian tarif impor ke harga dan toko, efek satu kali yang juga menggelembungkan proyeksinya. Sahamnya naik 11,2% ke US$154,65.",
+   "results": [
+    "Total pendapatan naik 6,9% menjadi US$5,1 miliar dan penjualan toko yang sebanding naik 4,6%, dengan jumlah pengunjung naik 3,8% dan rata-rata belanja per transaksi naik 0,8%. Laba per saham dilusian sebesar US$1,24 dan yang disesuaikan US$1,16, keduanya sudah termasuk biaya US$0,42 dari menginvestasikan kembali pengembalian bea masuk; margin operasi menyusut 110 basis poin, termasuk tekanan 195 basis poin dari investasi kembali itu.",
+    "Dollar Tree membuka 84 toko, mengubah atau menambah sekitar 800 toko ke format multi-harga (kini sekitar 7.400 toko), dan menutup kuartal dengan 9.511 toko. Perusahaan menghasilkan arus kas operasi US$375 juta dan arus kas bebas US$122 juta, serta membeli kembali saham senilai US$205 juta."
+   ],
+   "mgmt": [
+    "CEO Mike Creedon mengatakan jumlah pengunjung naik makin cepat ke 3,8% dan mendorong penjualan melampaui batas atas proyeksi, berkat pilihan produk yang lebih luas, toko yang lebih baik, dan keterlibatan pelanggan yang lebih kuat. Fokus musim liburan adalah menjadikan Dollar Tree tujuan utama untuk harga hemat, kemudahan, dan penemuan barang baru.",
+    "Perusahaan menaikkan proyeksi laba per saham disesuaikan tahun fiskal 2026 menjadi US$8,05–8,25, yang mencakup manfaat sekitar US$0,65 dari pengembalian bea masuk, dan memperkirakan penjualan toko sebanding kuartal keempat tumbuh 3–4% dengan laba per saham disesuaikan US$2,46–2,66, termasuk biaya sekitar US$0,25 dari menginvestasikan kembali pengembalian tersebut."
+   ],
+   "view": [
+    "Angka terpenting adalah jumlah pengunjung: 3,8% lebih banyak pembeli adalah hasil kuat untuk jaringan toko yang sudah matang, dan menunjukkan strategi multi-harga, yang menjual barang di atas US$1,25, justru menarik pelanggan alih-alih mengusir mereka. Itulah sebabnya saham melonjak 11%, di pasar yang sedang berotasi dari saham chip ke saham konsumen dan defensif.",
+    "Angka labanya perlu dibaca hati-hati. Proyeksi setahun penuh memuat sekitar US$0,65 per saham dari pengembalian bea masuk yang tidak akan terulang, sementara margin kuartal ini ditekan oleh investasi kembali pengembalian yang sama. Jika keduanya dikeluarkan, pertumbuhan laba dasarnya tergolong sedang, tertahan oleh biaya upah dan pengiriman.",
+    "Pada sekitar 18–19 kali laba, Dollar Tree dihargai wajar untuk bisnis yang akhirnya kembali menambah pengunjung setelah bertahun-tahun bermasalah, dan penjualan Family Dollar membuatnya lebih sederhana. Pemulihannya tampak nyata, tetapi valuasinya sudah mencerminkan hal itu; untuk menyebutnya murah, perlu terlihat margin yang melebar tanpa bantuan pengembalian bea masuk."
+   ],
+   "watch": "Jumlah pengunjung pada kuartal liburan, margin operasi tanpa efek bea masuk, dan laju konversi ke format multi-harga."
   },
   "ZM": {
    "d": "2026-11-23",

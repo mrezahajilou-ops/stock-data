@@ -2415,6 +2415,17 @@ def finish(recs, market):
             r["ttm"]["eps"] = r4(_px / _pe)
             r["ttm"]["eps_src"] = "consensus"
 
+        # ---- reviewed EPS (ttm_fix.json) wins last: the fiscal-year fallback and roll-forwards above
+        # rebuild the TTM block after reconcile_per_share, which dropped the fix for BV and VVOS (30 Nov 2026)
+        _fx = _ttm_fix().get(r.get("ticker"))
+        if _fx and r.get("ttm") and _fx.get("end") == r["ttm"].get("end") and isinstance(_fx.get("eps"), (int, float)):
+            r["ttm"]["eps"] = _fx["eps"]
+            r["ttm"]["eps_src"] = "sec-reviewed"
+            if _fx["eps"] <= 0:
+                r["ratios"]["pe"] = None
+            elif _px:
+                r["ratios"]["pe"] = r4(_px / _fx["eps"])
+
         with open(os.path.join(OUT, "stocks", f"{r['ticker']}.json"), "w") as f:
             json.dump(r, f, separators=(",", ":"))
         last, s = r["annual"][-1], r["summary"]

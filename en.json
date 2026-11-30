@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "2026-11-30-us-close-november-ends-red",
+   "t": "2026-11-30T21:05:00Z",
+   "text": "Closing bell: Nasdaq +1.45% to 24,479.21, S&P 500 +0.65% to 7,344.70, Dow +48.79 pts to 50,823.73, led by AI and cybersecurity names. All three still end November in the red after a month of Nvidia CEO turmoil and $ANT's record IPO.",
+   "src": "Fox Business",
+   "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
+  },
+  {
    "id": "2026-11-30-aaronson-ant-lattice-not-imminent",
    "t": "2026-11-30T19:30:00Z",
    "text": "Computer scientist Scott Aaronson on $ANT's expected lattice paper: if correct, RingLWE and ModuleLWE can no longer be treated as quantum-hard, but it is no imminent threat to today's encryption, since it needs a quantum computer and its constants are too large to be practical.",
@@ -512,5 +519,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-11-30T20:30:43Z"
+ "updated": "2026-11-30T21:30:53Z"
 }

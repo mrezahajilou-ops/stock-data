@@ -965,62 +965,230 @@
   "DELL": {
    "d": "2026-11-24",
    "headline": "Dell geliri ikiye katlayarak rekor 54,9 milyar dolara çıkardı, yıllık beklentiyi 202 milyar dolara yükseltti",
-   "takeaway": "Yapay zekâ sunucuları Dell’i değiştirdi: gelir yüzde 103, hisse başına kâr yüzde 287 arttı, yapay zekâ sipariş birikimi rekor 132 milyar dolara ulaştı ve yıllık beklenti 10 milyar dolar yükseltildi."
+   "takeaway": "Yapay zekâ sunucuları Dell’i değiştirdi: gelir yüzde 103, hisse başına kâr yüzde 287 arttı, yapay zekâ sipariş birikimi rekor 132 milyar dolara ulaştı ve yıllık beklenti 10 milyar dolar yükseltildi.",
+   "results": [
+    "Gelir bir yıl öncesine göre %103 artışla rekor 54,9 milyar dolara ulaştı, seyreltilmiş hisse başı kâr %287 artışla 8,82 dolar oldu (düzeltilmiş bazda 9,45 dolar). Büyümenin neredeyse tamamı Altyapı Çözümleri Grubu’ndan (ISG) geldi: grubun geliri üç katına çıkarak 42,0 milyar dolara yükseldi; bunun 22,0 milyar doları yapay zekâ için optimize edilmiş sunuculardan (%291 artış), 15,0 milyar doları geleneksel sunucu ve ağ ürünlerinden, 4,9 milyar doları depolamadan geldi. Grubun faaliyet kârı %308 artışla 7,1 milyar dolara çıktı.",
+    "Bilgisayar işi ise yerinde saydı: Müşteri Çözümleri Grubu 12,9 milyar dolar gelir elde etti (%3 artış), faaliyet kârı %6 düşüşle 704 milyon dolara geriledi. Faaliyetlerden elde edilen nakit akışı çeyrekte rekor 4,5 milyar dolar, yılbaşından bu yana 10,8 milyar dolar oldu; Dell hissedarlarına rekor 4,9 milyar dolar dağıttı ve yönetim kurulu hisse geri alım yetkisini 25 milyar dolar artırdı."
+   ],
+   "mgmt": [
+    "Operasyon direktörü Jeff Clarke, kârın ve büyümenin büyük kısmını artık altyapı grubu ürettiği için Dell’in “artık farklı bir şirket” olduğunu söyledi. Şirket çeyrekte 60,2 milyar dolarlık yapay zekâ siparişi aldı ve rekor 132,3 milyar dolarlık sipariş birikimiyle çeyreği kapattı; Clarke’a göre bu birikim, müşterilerin sermayeye, araziye ve enerjiye erişimi açısından tek tek kontrol edildi. 7.500’den fazla müşteri Dell’in “AI Factory” çözümlerini kullanıyor.",
+    "Dell yıllık gelir beklentisini 192 milyar dolardan 202 milyar dolara, yapay zekâ sunucu beklentisini 74 milyar dolardan 78 milyar dolara, düzeltilmiş hisse başı kâr beklentisini 25,50 dolardan 29,68 dolara yükseltti. Dördüncü çeyrek için %69 artışla 56,3 milyar dolar gelir ve 8,40 dolar düzeltilmiş hisse başı kâr bekliyor. Finans direktörü David Kennedy, düzeltilmiş faaliyet giderlerinin gelirin %7’sine inerek şirketin 42 yıllık tarihindeki en düşük seviyeye gerilediğini vurguladı."
+   ],
+   "view": [
+    "İki yıl önce yavaş büyüyen bir bilgisayar ve sunucu üreticisi olan bir şirket için olağanüstü rakamlar. Piyasayı endişelendiren talep değil, onu sipariş birikimi zaten açıkça gösteriyor; asıl soru yapay zekâ sunucularının ne kadar kazandırdığı. Bu sunucuların brüt marjı depolama ve geleneksel sunuculardan çok daha düşük ve değerin büyük kısmı Nvidia çiplerine gidiyor. Dell’in cevabı ölçek ve maliyet disiplini; %7’lik gider oranı bunun işe yaradığını gösteriyor: kâr, gelirden daha hızlı büyüyor.",
+    "Hisse, bilanço günü rakamlar açıklanmadan önce bile %11,8 düşüşle 295,28 dolara geriledi; çünkü yapay zekâ donanım hisseleri bir önceki günün kazancını geri verdi ve HPE kendi bilançosunun ardından sert düştü. Bu fiyatla Dell son on iki ayın kârının yaklaşık 12 katından, yeni yıllık beklentinin ise yaklaşık 10 katından işlem görüyor; bu çarpan, bu kâr seviyesinin kalıcı olmayacağını varsayıyor.",
+    "Asıl tartışma burada. Yapay zekâ altyapı harcamaları 2027 ve 2028’de de artmaya devam ederse, sipariş birikimi ve geri alımlar hisseyi ucuz kılar. Harcamalar durursa sunucu gelirleri hızla düşebilir ve yerinde sayan bilgisayar işi pek bir yastık sağlamaz. Sipariş birikimi önümüzdeki çeyrekler için alışılmadık bir görünürlük veriyor, ama bu döngüsel bir iş ve döngünün zirvesinde; piyasanın düşük bir çarpan ödemesi bu açıdan mantıklı."
+   ],
+   "watch": "Yapay zekâ siparişlerinin teslimatları aşmaya devam edip etmediği (birikimin büyümesi), altyapı grubunun brüt marjı ve sipariş iptallerine dair herhangi bir işaret."
   },
   "CRWD": {
    "d": "2026-11-23",
    "headline": "CrowdStrike rekor yeni yinelenen gelir açıkladı ve Zscaler’ı 43,9 milyar dolara almak için anlaştı",
-   "takeaway": "Yeni yıllık yinelenen gelir yüzde 58 artışla rekor kırdı ve büyüme beşinci çeyrek üst üste hızlandı. Zscaler alımı tamamen hisseyle ödenecek."
+   "takeaway": "Yeni yıllık yinelenen gelir yüzde 58 artışla rekor kırdı ve büyüme beşinci çeyrek üst üste hızlandı. Zscaler alımı tamamen hisseyle ödenecek.",
+   "results": [
+    "Gelir %28 artışla 1,58 milyar dolara, abonelik geliri %29 artışla 1,50 milyar dolara yükseldi. Yıllık yinelenen gelir (ARR) %27 artışla 6,26 milyar dolara ulaştı ve şirket çeyrekte rekor 419,2 milyon dolarlık net yeni ARR ekledi. Düzeltilmiş abonelik brüt marjı %82 oldu.",
+    "ABD muhasebe standartlarına (GAAP) göre CrowdStrike, bir yıl önceki zarara karşılık 24,9 milyon dolar net kârla (hisse başı 0,02 dolar) kabaca başabaş noktasında kaldı. Düzeltilmiş faaliyet kârı 405,5 milyon dolara, düzeltilmiş hisse başı kâr 0,24 dolardan 0,34 dolara yükseldi. Faaliyetlerden elde edilen nakit akışı rekor 665 milyon dolar, serbest nakit akışı rekor 474 milyon dolar oldu."
+   ],
+   "mgmt": [
+    "CEO George Kurtz, çeyreği CrowdStrike tarihinin en iyisi olarak nitelendirdi; müşterilerin Falcon Flex lisans modeli sayesinde güvenlik araçlarını Falcon platformunda topladığını ve yapay zekâ ajanlarını koruyan Falcon Guardian’ın ilk yılında 100 milyon dolar ARR’yi aştığını söyledi. Şirket, yıllık net yeni ARR büyüme beklentisini 10,6 puan artırarak yaklaşık %45’e yükseltti.",
+    "CrowdStrike aynı gün Zscaler’ı tamamı hisseyle yaklaşık 43,9 milyar dolara satın alacağını açıkladı: Zscaler hissedarları her bir hisse için 1,135 CrowdStrike hissesi alacak. Finans direktörü Burt Podbere, anlaşmanın tamamlanmasının hemen ardından, maliyet tasarrufları öncesinde bile hisse başı serbest nakit akışını artıracağını; sinerjiler dahil edildiğinde ise ilk yıl içinde gelir büyümesine, faaliyet marjına ve serbest nakit akışı marjına katkı sağlayacağını söyledi."
+   ],
+   "view": [
+    "Çeyreğin kendisi mükemmeldi: bu büyüklükte hızlanan ARR büyümesi yazılımda nadir görülür ve CrowdStrike’ın Temmuz 2024’teki küresel kesintiden tamamen toparlandığını doğruluyor. Ancak asıl haber satın alma. Zscaler ile CrowdStrike, eksik olduğu alanda, bulut tabanlı ağ güvenliğinde lider platformu bünyesine katıyor ve piyasadaki en kapsamlı siber güvenlik şirketi hâline geliyor.",
+    "Yatırımcılar hisseyi gün içinde %8,9 düşüşle 208,97 dolara indirdi ve bunun anlaşılır nedenleri var: tamamı hisseyle yapılan bir anlaşma mevcut hissedarları ciddi biçimde sulandırıyor ve kurucularının yönettiği, kültürleri farklı iki şirketi birleştirmek zor. Beklenen kârın yaklaşık 136 katıyla CrowdStrike zaten çok yüksek bir primle işlem görüyordu; bu kadar pahalı bir hisseyle ödeme yapmak alıcı için verimli, ama hata payını oldukça daraltıyor.",
+    "Stratejik mantık güçlü, çünkü müşteriler daha az güvenlik tedarikçisiyle çalışmak istiyor ve iki ürün neredeyse hiç çakışmıyor. Belirleyici olan uygulama ve rekabet otoriteleri olacak. Entegrasyon sorunsuz giderse birleşik şirket, iki şirketin tek başına olduğundan daha hızlı büyümeli; aksarsa bu kadar yüksek bir değerleme, düşüş için geniş bir alan bırakıyor."
+   ],
+   "watch": "Zscaler anlaşmasının rekabet incelemesi, dördüncü çeyrekteki net yeni ARR ve birleşme nedeniyle olası müşteri kayıpları."
   },
   "ZS": {
    "d": "2026-11-23",
    "headline": "Zscaler yüzde 20 büyüdü, rekor nakit akışı açıkladı ve CrowdStrike’a satılmayı kabul etti",
-   "takeaway": "Gelir yüzde 20, yıllık yinelenen gelir yüzde 21 arttı; serbest nakit akışı rekor kırdı. Aynı gün CrowdStrike tarafından hisse karşılığı satın alınmak için anlaştı."
+   "takeaway": "Gelir yüzde 20, yıllık yinelenen gelir yüzde 21 arttı; serbest nakit akışı rekor kırdı. Aynı gün CrowdStrike tarafından hisse karşılığı satın alınmak için anlaştı.",
+   "results": [
+    "Gelir %20 artışla 949,3 milyon dolara, yıllık yinelenen gelir (ARR) %21 artışla 3,88 milyar dolara yükseldi. Net yeni ARR 111 milyon dolar oldu; bir yıl önceki Red Canary satın alımının katkısı hariç tutulduğunda %22 arttı. Düzeltilmiş brüt marj %79,9’dan %80,8’e iyileşti.",
+    "Zscaler GAAP bazında zarar etmeye devam etti: net zarar, bir yıl önceki 11,6 milyon dolara karşılık başlıca hisse bazlı ödemeler nedeniyle 27,4 milyon dolar (hisse başı 0,17 dolar) oldu. Düzeltilmiş faaliyet kârı %24,3 marjla 230,2 milyon dolara, düzeltilmiş hisse başı kâr 0,96 dolardan 1,23 dolara yükseldi. Faaliyetlerden elde edilen nakit akışı rekor 541 milyon dolar, serbest nakit akışı rekor 416,5 milyon dolar oldu."
+   ],
+   "mgmt": [
+    "CEO Jay Chaudhry, saldırganlar artık saldırıları eşi görülmemiş bir hızla otomatikleştirebildiği için yapay zekânın hayatı boyunca gördüğü en büyük güvenlik dönüşümünü tetiklediğini ve şirketler yapay zekâ ajanlarını devreye aldıkça Zscaler’ın “sıfır güven” mimarisinin vazgeçilmez hâle geldiğini söyledi.",
+    "CrowdStrike ile birleşmenin bulut, ağ ve uç noktaları kapsayan, yapay zekâ çağının en geniş siber güvenlik platformunu yaratacağını söyledi. Zscaler hissedarları her Zscaler hissesi için 1,135 CrowdStrike hissesi alacak."
+   ],
+   "view": [
+    "Çeyrek sağlamdı ama göz kamaştırıcı değildi: %20 büyüme bu büyüklükte bir şirket için sağlıklı, ancak CrowdStrike’ın hızlanan büyümesinin gerisinde kalıyor; serbest nakit akışı marjı da gelirin %52’sinden %44’üne düştü. Bu rakamlar Zscaler’ın neden bir teklifi kabul ettiğini açıklamaya yardımcı oluyor: tek başına rakiplerinden daha yavaş büyüyordu ve hissesi geride kalmıştı.",
+    "Anlaşmayla birlikte Zscaler hissesi artık CrowdStrike’ın fiyatına ve anlaşmanın tamamlanma ihtimaline göre işlem görüyor. 24 Kasım’da 231,62 dolardaki hisse, 1,135 CrowdStrike hissesinin değerine yakındı; yani piyasa anlaşmanın gerçekleşmesini bekliyor ve ona pek ek risk biçmiyor.",
+    "Zscaler hissedarları için yatırım tezi artık CrowdStrike’ın tezi: bugün Zscaler’a sahip olmak, beklenen kârın yaklaşık 136 katından işlem gören CrowdStrike hisselerine sahip olmak anlamına geliyor. Rekabet otoriteleri anlaşmayı engellerse hisse muhtemelen önceki seviyelerine doğru geri düşer."
+   ],
+   "watch": "CrowdStrike anlaşmasının düzenleyici ve hissedar onayları ile Zscaler fiyatı ile değişim oranının değeri arasındaki fark."
   },
   "ADI": {
    "d": "2026-11-24",
    "headline": "Analog Devices rekor gelir açıkladı ama yatay ilk çeyrek beklentisi hisseyi yüzde 17 düşürdü",
-   "takeaway": "Çeyrek geliri yüzde 42, yıllık gelir yüzde 38 arttı; serbest nakit akışı 5,5 milyar dolar oldu. Çip hisselerinin düştüğü günde yatay ilk çeyrek beklentisi hisseyi yüzde 17,4 düşürdü."
+   "takeaway": "Çeyrek geliri yüzde 42, yıllık gelir yüzde 38 arttı; serbest nakit akışı 5,5 milyar dolar oldu. Çip hisselerinin düştüğü günde yatay ilk çeyrek beklentisi hisseyi yüzde 17,4 düşürdü.",
+   "results": [
+    "Gelir, veri merkezi ve endüstriyel çiplerin öncülüğünde %42 artışla 4,37 milyar dolara yükseldi. Brüt marj %63,1’den %69,3’e (düzeltilmiş bazda %74,5), faaliyet marjı %30,7’den %42,7’ye çıktı; seyreltilmiş hisse başı kâr iki katından fazla artarak 3,40 dolar oldu (düzeltilmiş 4,06 dolar, %80 artış).",
+    "2026 mali yılında gelir %38 artışla rekor 15,2 milyar dolara, düzeltilmiş hisse başı kâr %68 artışla 13,05 dolara ulaştı. Faaliyetlerden elde edilen nakit akışı 6,2 milyar dolar, serbest nakit akışı gelirin %36’sına denk gelen 5,5 milyar dolar oldu. ADI hissedarlarına 2,1 milyar dolar temettü ve 3,3 milyar dolar hisse geri alımı olmak üzere toplam 5,4 milyar dolar dağıttı."
+   ],
+   "mgmt": [
+    "CEO Vincent Roche, yapay zekâ yatırımlarının veri merkezi ve test ekipmanı işlerinde muazzam bir büyüme yarattığını, ancak 2026 büyümesinin üçte ikisinden fazlasının endüstri ve otomotiv gibi yapay zekâ odaklı olmayan pazarlardan geldiğini söyledi. Finans direktörü Richard Puccio, kaynakların araştırmaya, müşterilerin tedarikini güvenceye alacak kapasiteye ve istikrarlı hissedar getirisine ayrıldığını belirtti.",
+    "ADI, 2027 mali yılının ilk çeyreği için artı eksi 150 milyon dolarla 4,4 milyar dolar gelir öngörüyor; bu, dördüncü çeyrekle hemen hemen aynı seviye. Düzeltilmiş faaliyet marjının yaklaşık %50,5, düzeltilmiş hisse başı kârın ise az önce açıklanan 4,06 doların altında, 3,82 dolar olmasını bekliyor."
+   ],
+   "view": [
+    "Yıl olağanüstüydü: analog çip döngüsü keskin biçimde yukarı döndü, marjlar 12 puan genişledi ve nakit akışı patladı. Piyasanın tepkisi bir sonraki adımla ilgiliydi. İlk çeyrek için yatay gelir ve daha düşük hisse başı kâr beklentisi, yatırımcılara toparlanmanın en dik kısmının geride kaldığını söylüyor; üstelik bu mesaj, pazartesi günkü yükselişin ardından çip hisselerinin sert düştüğü bir güne denk geldi.",
+    "%17’lik düşüşün ardından ADI geçmiş kârın yaklaşık 31 katından, ileriye dönük tahminlerin ise 17–18 katından işlem görüyor. Rekora yakın marjları ve endüstri, otomotiv ve veri merkezine yayılan geniş müşteri tabanıyla lider analog çip üreticisi için bu artık pahalı bir değerleme değil.",
+    "Mesele, döngünün zirve mi yaptığı yoksa yalnızca mola mı verdiği. Analog çipler stok döngülerinden geçer ve bu kadar güçlü bir büyümenin ardından gelen yatay bir çeyrek bir yavaşlamanın başlangıcı olabilir. Ancak yönetimin, büyümenin çoğunun yapay zekâ dışı pazarlardan geldiğine dikkat çekmesi toparlanmanın geniş tabanlı olduğunu düşündürüyor; satış dalgası beklentinin önemini abartıyor gibi görünüyor ve önümüzdeki iki çeyrek hangi okumanın doğru olduğunu gösterecek."
+   ],
+   "watch": "Endüstri ve otomotivde çeyrekten çeyreğe gelir eğilimi, brüt marj ve ilk çeyrek beklentisinin temkinli çıkıp çıkmayacağı."
   },
   "HPE": {
    "d": "2026-11-23",
    "headline": "HPE geliri yüzde 50 artırıp beklentiyi yükseltti ama hisse yüzde 16 düştü",
-   "takeaway": "Gelir yüzde 50 arttı ve kâr şirketin kendi beklentisini aştı; ancak brüt marj önceki çeyreğe göre geriledi ve şirket parça sıkıntısı konusunda uyardı."
+   "takeaway": "Gelir yüzde 50 arttı ve kâr şirketin kendi beklentisini aştı; ancak brüt marj önceki çeyreğe göre geriledi ve şirket parça sıkıntısı konusunda uyardı.",
+   "results": [
+    "Gelir %50 artışla 14,5 milyar dolara yükseldi. Düzeltilmiş brüt marj %38,2 oldu; bir yıl öncesine göre 180 baz puan yüksek, bir önceki çeyreğe göre ise 220 baz puan düşük. Düzeltilmiş faaliyet marjı %16,9’a çıktı. Seyreltilmiş hisse başı kâr GAAP bazında 1,26 dolar, düzeltilmiş bazda 1,43 dolar oldu; her ikisi de HPE’nin kendi beklenti aralıklarının üzerindeydi.",
+    "Bulut ve Yapay Zekâ bölümünün geliri %68,6 artışla 11,3 milyar dolara ulaştı; sunucular %94,7 artışla 8,8 milyar dolara, depolama %33,8 yükseldi ve bölümün faaliyet marjı iki katına çıkarak %18,4 oldu. Satın alınan Juniper işini de içeren Ağ bölümü %12,3 büyüyerek %22,1 marjla 3,1 milyar dolara ulaştı. Serbest nakit akışı 1,9 milyar dolar oldu ve 979 milyon dolar hissedarlara dağıtıldı."
+   ],
+   "mgmt": [
+    "CEO Antonio Neri 2026 mali yılını, HPE’nin yeni bir ağ lideri inşa ettiği ve yapay zekâ altyapısındaki rolünü genişlettiği belirleyici bir yıl olarak tanımladı ve şirketin artık daha yüksek bir kâr kapasitesine sahip olduğunu söyledi. Finans direktörü Marie Myers, HPE’nin 2027 gelir, faaliyet kârı ve serbest nakit akışı beklentilerini yükselttiğini ve yıllık serbest nakit akışının 2025’in üç katından fazla olduğunu belirtti.",
+    "Toplantının ardından çıkan haberlere göre HPE, yapay zekâ sunucu bileşenlerindeki sıkıntının 2028’e kadar uzayabileceği uyarısında bulundu; bu da hem HPE hissesine hem de Dell gibi rakiplere baskı yaptı."
+   ],
+   "view": [
+    "Rakamlara bakıldığında HPE güçlü bir çeyrek ve daha iyi bir görünüm sundu. Piyasa iki şeye tepki verdi: düşük marjlı yapay zekâ sunucularının kârlılığı sulandırdığını düşündüren brüt marjdaki çeyreklik düşüş ve bileşen sıkıntısının sevkiyatları yıllarca sınırlayabileceği uyarısı. 24 Kasım’da yapay zekâ donanımındaki genel satış dalgasıyla birleşince sonuç %16,3’lük bir düşüş oldu.",
+    "40,19 dolardan HPE, geçmiş kârın yaklaşık 13 katından ve ileriye dönük tahminlerin yaklaşık 7 katından işlem görüyor; bu, büyük yapay zekâ altyapı tedarikçileri arasındaki en düşük değerleme. İskontonun bir kısmı düşük büyüme geçmişini ve Juniper için alınan borcu, bir kısmı da yapay zekâ sunucu marjlarının korunabileceğine dair şüpheyi yansıtıyor.",
+    "Satış dalgası aşırı görünüyor. Ağ işi HPE’ye Dell veya Super Micro’ya göre daha yüksek marjlı bir alan sağlıyor ve yükseltilen beklenti talebin güçlü olduğunu gösteriyor. Risk, bileşen sıkıntısı ve fiyat baskısının marjları düşük tutması; ancak beklenen kârın 7 katında bunun büyük kısmı fiyatlanmış durumda."
+   ],
+   "watch": "Gelecek çeyreğin brüt marjı, bileşen sıkıntısının sevkiyatlara etkisi ve ağ işindeki büyüme."
   },
   "DLTR": {
    "d": "2026-11-24",
    "headline": "Dollar Tree yüzde 4,6’lık karşılaştırılabilir satış artışıyla beklentiyi yükseltti, hisse yüzde 11 fırladı",
-   "takeaway": "Müşteri trafiği yüzde 3,8, karşılaştırılabilir satışlar yüzde 4,6 arttı. Yıllık kâr beklentisindeki artışın bir kısmı tekrarlanmayacak gümrük iadelerinden geliyor."
+   "takeaway": "Müşteri trafiği yüzde 3,8, karşılaştırılabilir satışlar yüzde 4,6 arttı. Yıllık kâr beklentisindeki artışın bir kısmı tekrarlanmayacak gümrük iadelerinden geliyor.",
+   "results": [
+    "Toplam gelir %6,9 artışla 5,1 milyar dolara, karşılaştırılabilir mağaza satışları %4,6 yükseldi; müşteri trafiği %3,8, ortalama sepet %0,8 arttı. Seyreltilmiş hisse başı kâr 1,24 dolar, düzeltilmiş hisse başı kâr 1,16 dolar oldu; ikisi de gümrük vergisi iadelerinin yeniden yatırılmasından kaynaklanan 0,42 dolarlık maliyeti içeriyor. Faaliyet marjı 110 baz puan daraldı; bunun 195 puanlık kısmı bu yeniden yatırımdan geldi.",
+    "Dollar Tree 84 mağaza açtı, yaklaşık 800 mağazayı çoklu fiyat formatına dönüştürdü veya bu formatla ekledi (toplam yaklaşık 7.400 mağaza) ve çeyreği 9.511 mağazayla kapattı. Şirket 375 milyon dolar faaliyet nakit akışı ve 122 milyon dolar serbest nakit akışı üretti, 205 milyon dolarlık hisse geri aldı."
+   ],
+   "mgmt": [
+    "CEO Mike Creedon, müşteri trafiğinin %3,8’e hızlandığını ve satışları beklenti aralığının üst sınırının üzerine taşıdığını söyledi; bunu daha geniş ürün yelpazesine, daha iyi mağazalara ve daha güçlü müşteri bağlılığına bağladı. Tatil sezonundaki hedefin Dollar Tree’yi uygun fiyat, kolaylık ve keşif için ilk adres yapmak olduğunu belirtti.",
+    "Şirket 2026 mali yılı düzeltilmiş hisse başı kâr beklentisini, gümrük iadelerinden gelen yaklaşık 0,65 dolarlık katkı dahil 8,05–8,25 dolara yükseltti. Dördüncü çeyrekte karşılaştırılabilir satışlarda %3–4 artış ve bu iadelerin yeniden yatırılmasına bağlı yaklaşık 0,25 dolarlık maliyet dahil 2,46–2,66 dolar düzeltilmiş hisse başı kâr bekliyor."
+   ],
+   "view": [
+    "Önemli rakam trafik: olgun bir zincir için %3,8 daha fazla müşteri güçlü bir sonuç ve 1,25 doların üzerindeki ürünleri satan çoklu fiyat stratejisinin müşterileri uzaklaştırmak yerine çektiğini gösteriyor. Hissenin, çip hisselerinden tüketim ve defansif hisselere rotasyonun yaşandığı bir piyasada %11 sıçramasının nedeni bu.",
+    "Kâr rakamlarını dikkatli okumak gerekiyor. Yıllık beklenti, tekrarlanmayacak yaklaşık 0,65 dolarlık gümrük iadesi içerirken çeyreğin marjları bu iadelerin yeniden yatırılmasıyla aşağı çekildi. Her iki etki çıkarıldığında, ücret ve navlun maliyetlerinin frenlediği temel kâr büyümesi mütevazı kalıyor.",
+    "Kârın yaklaşık 18–19 katıyla Dollar Tree, yıllarca süren sorunların ardından nihayet müşteri trafiğini artıran bir şirket için makul bir fiyattan işlem görüyor; Family Dollar’ın satışı da şirketi sadeleştirdi. Dönüşüm gerçek görünüyor, ancak değerleme bunu zaten yansıtıyor; hisseye ucuz demek için marjların gümrük iadelerinin yardımı olmadan genişlediğini görmek gerekir."
+   ],
+   "watch": "Tatil çeyreğindeki müşteri trafiği, gümrük etkileri hariç faaliyet marjı ve çoklu fiyat formatına dönüşümlerin hızı."
   },
   "MDT": {
    "d": "2026-11-24",
    "headline": "Medtronic yüzde 6,5 organik büyüdü, kardiyak ablasyon yüzde 58 arttı ama yıllık beklentisini sadece teyit etti",
-   "takeaway": "Gelir 9,36 milyar dolar oldu, ancak yüzde 7,25–7,75 büyüme ve 5,94–6,00 dolar hisse başı kâr beklentisi yükseltilmedi; hisse yüzde 4,6 düştü."
+   "takeaway": "Gelir 9,36 milyar dolar oldu, ancak yüzde 7,25–7,75 büyüme ve 5,94–6,00 dolar hisse başı kâr beklentisi yükseltilmedi; hisse yüzde 4,6 düştü.",
+   "results": [
+    "Gelir raporlanan bazda %4,5, organik bazda %6,5 artışla 9,364 milyar dolar oldu. Bu, MiniMed diyabet işinin 15 Ekim’de ayrılmasından sonraki ilk çeyrek; bu nedenle raporlanan rakam bir yıl öncesine göre daha az diyabet geliri içeriyor. GAAP hisse başı kâr ayrılmayla ilgili kalemlerin etkisiyle 2,20 dolar, düzeltilmiş hisse başı kâr 1,34 dolar oldu.",
+    "Büyümenin motoru kardiyovasküler bölümdü: 3,785 milyar dolarlık gelir organik bazda %10,4 arttı, Kardiyak Ablasyon Çözümleri %58 büyüdü ve ABD’de büyüme yaklaşık %80 oldu. Nörobilim organik bazda %3,2 artışla 2,705 milyar dolara, Tıbbi Cerrahi %4,4 artışla 2,245 milyar dolara ulaştı. Medtronic ayrıca karotis ve periferik damar cihazları üreten Contego Medical’ı satın alma niyetini açıkladı."
+   ],
+   "mgmt": [
+    "Yönetim kurulu başkanı ve CEO Geoff Martha, çeyreği tüm gruba yayılan performansla güçlü bir çeyrek olarak nitelendirdi ve uygulamadaki başarının ivmeyi sürdürme konusunda kendisine güven verdiğini söyledi. Finans direktörü Thierry Piéton, şirketin maliyetlerde disiplini korurken en öncelikli büyüme fırsatlarına yatırım yaptığını belirtti.",
+    "Yönetim 2027 mali yılı beklentisini yineledi: %7,25 ile %7,75 arasında organik gelir büyümesi ve 5,94 ile 6,00 dolar arasında düzeltilmiş hisse başı kâr. Bu aralıkları diyabet ayrılmasının etkisini üstlenerek koruduğunu söyledi; kardiyovasküler bölümdeki güce rağmen iki rakamı da yükseltmedi. Çeyrekte ayrıca Symplicity Spyral böbrek denervasyon sistemi için Ocak 2028’den itibaren geçerli geri ödeme kodları ve Hugo cerrahi robotu için yeni FDA onayları geldi."
+   ],
+   "view": [
+    "Medtronic’te büyüme hikâyesi tek bir ürün grubuna daraldı. Yaklaşık %60 büyüyen kardiyak ablasyon olağanüstü, ancak birlikte kardiyovaskülerden daha büyük olan nörobilim ve cerrahi %3–4 büyüyor. Grubun organik büyüme hızı bu büyüklükte bir şirket için saygın, ama Boston Scientific ve Johnson & Johnson karşısında hızını koruması gereken tek bir franchise’a fazlasıyla bağlı.",
+    "Hissenin gün içinde %4,6 düşüşle 96,13 dolara gerilemesi, yatırımcıların ablasyondaki sıçramanın daha yüksek bir yıllık beklentiye dönüşmesini umduğunu gösteriyor. Güçlü bir çeyreğin ardından beklentinin değiştirilmemesi ya daha zayıf bir ikinci yarıya ya da yönetimin diyabet ayrılmasının sulandırma etkisi ve yeni ürün lansmanlarının maliyeti için pay bıraktığına işaret ediyor.",
+    "Bu yılki hisse başı kâr beklentisinin orta noktasının yaklaşık 16 katıyla Medtronic, güvenilir temettüsü olan yavaş büyüyen bir şirket olarak fiyatlanıyor. Portföyün geri kalanı düşük tek hanelerde büyümeye devam ederse bu adil. Yukarı yönlü senaryo için ablasyonun büyümeyi sürdürmesi ve böbrek denervasyonu ile robotik cerrahi lansmanlarının ikinci bir ayak oluşturması gerekiyor; bunlardan biri rakamlara yansıyana kadar değerlemenin belirgin biçimde yükselmesi zor."
+   ],
+   "watch": "Rakipler yeni kateterler piyasaya sürerken kardiyak ablasyonun %40’ın üzerinde büyümeye devam edip etmediği, böbrek denervasyonu ve Hugo cerrahi robotundan ilk gelirler ve yıllık beklentinin şubatta yükseltilip yükseltilmeyeceği."
   },
   "ADSK": {
    "d": "2026-11-24",
    "headline": "Autodesk yüzde 17 gelir büyümesi ve yüzde 39 faaliyet marjıyla hedeflerini yükseltti, faturalama yüzde 12’de kaldı",
-   "takeaway": "Gelir 2,16 milyar dolar, düzeltilmiş hisse başı kâr 3,20 dolar oldu. Yavaşlayan faturalama endişe yarattı ve hisse ertesi gün yüzde 3,5 geriledi."
+   "takeaway": "Gelir 2,16 milyar dolar, düzeltilmiş hisse başı kâr 3,20 dolar oldu. Yavaşlayan faturalama endişe yarattı ve hisse ertesi gün yüzde 3,5 geriledi.",
+   "results": [
+    "Gelir raporlanan bazda %17, sabit kurla %14 artışla 2,16 milyar dolar oldu. En büyük ürün ailesi olan mimarlık, mühendislik ve inşaat %19 büyüyerek 1,097 milyar dolara ulaştı; AutoCAD 525 milyon dolar, imalat 403 milyon dolar getirdi. Faturalamalar %12 artışla 2,07 milyar dolara yükseldi.",
+    "Düzeltilmiş faaliyet marjı %39’a ulaştı. GAAP hisse başı kâr, yaklaşık 105 milyon dolarlık vergi avantajı dahil 2,68 dolar, düzeltilmiş hisse başı kâr 3,20 dolar oldu. Çeyreğin serbest nakit akışı 505 milyon dolardı."
+   ],
+   "mgmt": [
+    "CEO Andrew Anagnost, yapay zekâ yaygınlaştıkça avantajın onu güvenilir mühendislik araçları, proje verileri ve sektöre özgü iş akışlarıyla birleştirmekten geleceğini ve Autodesk’in uyguladığı stratejinin tam da bu olduğunu söyledi. Finans direktörü Janesh Moorjani inşaat ve gelişmekte olan pazarlardaki güce ve yüksek yenileme oranlarına dikkat çekti; güçlü dolara rağmen yıllık hedeflerin orta noktalarının yükseltildiğini belirtti.",
+    "Autodesk dördüncü çeyrek için 2,220–2,235 milyar dolar gelir ve 3,21–3,26 dolar düzeltilmiş hisse başı kâr bekliyor. Yılın tamamı için MaintainX satın alımı dahil 8,36–8,375 milyar dolar gelir, 8,60–8,65 milyar dolar faturalama, 12,70–12,76 dolar düzeltilmiş hisse başı kâr ve 2,725–2,75 milyar dolar serbest nakit akışı öngörüyor."
+   ],
+   "view": [
+    "Gelir ve kâr tarafında temiz bir çeyrekti. Bu büyüklükte bir tasarım yazılımı şirketi için sabit kurla %14 büyüme güçlü; %39’luk faaliyet marjı da yeni doğrudan faturalama modelinin, devreye alınırken vaat edilen verimliliği sağladığını gösteriyor.",
+    "Piyasa faturalamalara odaklandı. Gelir %17 artarken faturalamaların %12 artması, muhasebeleştirilenden daha az yeni işin faturalandığı anlamına geliyor; abonelik şirketlerinde faturalamalar gelirin öncü göstergesidir. Farkın bir kısmı işlem modeli değişikliği ve çok yıllı sözleşmelerden kaynaklanan zamanlama etkisi, ancak %15 civarında kalıcı büyümeye para ödeyen yatırımcılar iki çizginin yakınlaştığını görmek istiyor; hissenin %3,5 düşüşle 246,79 dolara inmesinin nedeni bu.",
+    "Bu yılki hisse başı kâr beklentisinin yaklaşık 19 katı ve %5’in üzerindeki serbest nakit akışı getirisiyle Autodesk, benzer marjlara sahip yazılım şirketlerinin çoğunun oldukça altında fiyatlanıyor. İyimser senaryo, inşaat ve imalatın yıllarca dijitalleşmesi ve Autodesk’in pazar payı kazanmaya devam etmesi; kötümser senaryo ise yapay zekâ tasarım araçlarının giriş engellerini düşürmesi ve yavaşlayan faturalamaların bunun ilk işareti olması. Değerleme zaten temkinli tarafa yaslanıyor."
+   ],
+   "watch": "Dördüncü çeyrekte faturalama büyümesinin gelir büyümesine yaklaşıp yaklaşmadığı, MaintainX’in katkısı ve entegrasyonu ve şubat sonunda açıklanacak ilk 2028 mali yılı beklentisi."
   },
   "WDAY": {
    "d": "2026-11-24",
    "headline": "Workday yaklaşık 150 milyon dolarlık yeni yapay zekâ sözleşmesiyle abonelik ve marj beklentisini yükseltti",
-   "takeaway": "Abonelik gelirleri yüzde 12,8 arttı, düzeltilmiş faaliyet marjı yüzde 31,4’e çıktı. Dördüncü çeyrek beklentisi büyümenin yüzde 10’a yavaşlayacağını gösteriyor."
+   "takeaway": "Abonelik gelirleri yüzde 12,8 arttı, düzeltilmiş faaliyet marjı yüzde 31,4’e çıktı. Dördüncü çeyrek beklentisi büyümenin yüzde 10’a yavaşlayacağını gösteriyor.",
+   "results": [
+    "Toplam gelir %11,2 artışla 2,705 milyar dolar, abonelik geliri %12,8 artışla 2,532 milyar dolar oldu. On iki aylık abonelik birikimi %12,3 artışla 9,216 milyar dolara, toplam birikim ise yalnızca %6,1 artışla 27,548 milyar dolara yükseldi.",
+    "GAAP faaliyet kârı, 51 milyon dolarlık yeniden yapılanma maliyetinin ardından %12,1 marjla 329 milyon dolar oldu; düzeltilmiş faaliyet marjı %28,5’ten %31,4’e çıktı. Düzeltilmiş hisse başı kâr bir yıl önceki 2,32 dolara karşılık 2,82 dolar oldu. Serbest nakit akışı 691 milyon dolardı; Workday 750 milyon dolara 3,8 milyon hisse geri aldı ve çeyreği 5,64 milyar dolar nakit ve menkul kıymetle kapattı."
+   ],
+   "mgmt": [
+    "Kurucu ortak ve CEO Aneel Bhusri, yapay zekâ ürünlerinin geçen yılın üç katından fazla, yaklaşık 150 milyon dolarlık yeni yıllık sözleşme değeri yarattığını ve şimdiki önceliğin müşterilerin değeri daha erken görmesi için daha fazla ajanı üretime almak olduğunu söyledi. 2.200’den fazla ana müşteri en az bir yapay zekâ ürünü satın aldı.",
+    "Finans direktörü Zane Rowe yıllık abonelik geliri beklentisini %13 büyümeyle 9,958 milyar dolara, düzeltilmiş faaliyet marjı beklentisini %31,5’e yükseltti. Workday dördüncü çeyrek için %10 artışla 2,600 milyar dolar abonelik geliri ve %31,7 marj öngörüyor."
+   ],
+   "view": [
+    "Çeyrek, Workday’le ilgili başlıca endişelerden birine yanıt veriyor: yapay zekâ ajanlarının insan kaynakları yazılımında ücretli kullanıcı sayısını azaltacağı korkusu. Şimdilik tersi oluyor. Yapay zekâ ürünleri ana paketin üzerine satın alınıyor ve on iki aylık birikimdeki büyüme abonelik büyümesiyle örtüşüyor; bu da mevcut talebin sağlam olduğu anlamına geliyor.",
+    "Zayıf nokta görünüm. Dördüncü çeyrekte %10’luk abonelik büyümesi %12,8’den belirgin bir yavaşlama olur; yalnızca %6 büyüyen toplam birikim de eskisine göre daha az uzun vadeli çok yıllı sözleşme imzalandığını gösteriyor. Workday, kârı maliyet kesintileri ve geri alımlar sayesinde gelirden hızlı artan, %10’un biraz üzerinde istikrarlı büyüyen bir şirkete dönüşüyor. Hisse yalnızca %0,7 yükselerek 180,44 dolara çıktı.",
+    "Beklenen kârın yaklaşık 14–15 katıyla piyasa bu daha yavaş profil için ödeme yapıyor, fazlası için değil. Yapay zekâ sözleşme değeri üçe katlanmaya devam ederse iki yıl içinde anlamlı hâle gelir ve büyüme yeniden hızlanabilir; aksi hâlde hisse, getirisi geri alımların büyüklüğüne bağlı bir marj ve geri alım hikâyesi olarak kalır. Bu fiyattan her iki senaryo da makul fiyatlanmış görünüyor."
+   ],
+   "watch": "Dördüncü çeyrek abonelik büyümesinin %10 civarında ya da üzerinde gerçekleşip gerçekleşmeyeceği, yeni sözleşme değerinde yapay zekâ ürünlerinin payı ve şubat sonunda açıklanacak ilk 2028 mali yılı beklentisi."
   },
   "HPQ": {
    "d": "2026-11-24",
    "headline": "HP, temkinli beklentiye rağmen yüzde 9 gelir artışı ve yapay zekâ PC’lerinin yüzde 60’a yaklaşan payıyla yüzde 11,5 yükseldi",
-   "takeaway": "Bellek maliyetleri çeyreklik düzeltilmiş kârı yüzde 10,8 düşürdü ama beklentiler çok düşüktü. 2027 için 3,15–3,45 dolar hisse başı kâr bekleniyor, temettü artırıldı."
+   "takeaway": "Bellek maliyetleri çeyreklik düzeltilmiş kârı yüzde 10,8 düşürdü ama beklentiler çok düşüktü. 2027 için 3,15–3,45 dolar hisse başı kâr bekleniyor, temettü artırıldı.",
+   "results": [
+    "Dördüncü çeyrek geliri %9,3 artışla 16,0 milyar dolar oldu. Kişisel Sistemler geliri %14 artışla 11,8 milyar dolara yükseldi; ticari bilgisayarlar %23 artarken tüketici bilgisayarları %7 düştü, birim satışlar ise %29 geriledi. Gelir ile birim arasındaki fark, bellek ve depolama maliyetleri müşterilere yansıtıldığı için çok daha yüksek satış fiyatlarından kaynaklanıyor. Kişisel Sistemler faaliyet marjı yalnızca %3,0 oldu. Baskı geliri %1 düşüşle %19,7 marjla 4,3 milyar dolara geriledi.",
+    "GAAP hisse başı kâr 0,84 dolarla yatay kaldı, düzeltilmiş hisse başı kâr %10,8 düşüşle 0,83 dolara indi; ikisi de gümrük iadelerinden gelen katkıyı içeriyor. Mali yılın tamamında gelir %9,5 artışla 60,5 milyar dolara, düzeltilmiş hisse başı kâr %6,7 artışla 3,33 dolara yükseldi; 3,3 milyar dolarlık serbest nakit akışının 2,3 milyar doları hissedarlara dağıtıldı."
+   ],
+   "mgmt": [
+    "Geçici CEO Bruce Broussard, yapay zekâlı bilgisayarların sevkiyatların neredeyse %60’ına ulaştığını ve HP’nin bellek ve depolama maliyet baskılarına karşı adımlar attığını söyledi. Cihaz üzerindeki yeni yapay zekâ özelliklerinin birkaç cihaz yenileme dalgası yaratmasını bekliyor.",
+    "Finans direktörü Karen Parkhill 2027 mali yılı beklentisini, süregelen maliyet ve talep baskılarına dair temkinli bir bakış olarak tanımladı. HP ilk çeyrekte 0,66–0,76 dolar, yılın tamamında 3,15–3,45 dolar düzeltilmiş hisse başı kâr ve 2,9–3,1 milyar dolar serbest nakit akışı bekliyor. Gelecek yıldan itibaren hisse bazlı ödemeler düzeltilmiş rakamların dışında tutulacak; bu da karşılaştırmayı olduğundan iyi gösteriyor."
+   ],
+   "view": [
+    "Rakamların kendisi zayıftı. Neredeyse %30 düşen birim satışlar, bilgisayarda %3 marj ve çeyrekte düşen düzeltilmiş kâr, bellek fiyatlarındaki sıçramanın donanım üreticilerini ne kadar sert vurduğunu gösteriyor. Gelir artışı hacimden değil fiyattan geldi ve hisse bazlı ödemelerin hesaplanmasındaki değişikliğe rağmen yıllık beklentinin orta noktası bu yılla kabaca aynı; yani temel kârın düşmesi bekleniyor.",
+    "Hissenin %11,5 yükselerek 31,15 dolara çıkması, beklentilerin ne kadar düşük olduğunu yansıtıyor. Bilanço öncesinde hisse bu yılın düzeltilmiş kârının yaklaşık 8–9 katından işlem görüyordu ve analistlerin ortalama hedef fiyatı hisse fiyatının altındaydı. Çökmeyen bir beklenti aralığı, artırılan temettü ve beklenen 3 milyar dolarlık serbest nakit akışı, ilgi görmeyen bir hissede rahatlama yükselişini tetiklemeye yetti.",
+    "Gelecek yılın hisse başı kâr orta noktasının yaklaşık 9,5 katı ve %4’e yakın temettü verimiyle HP, döngüsel bir katmanı olan bir nakit dağıtım hikâyesi. Yukarı yönlü senaryo, bellek maliyetleri gevşerken Windows ve yapay zekânın değişen donanım gereksinimleriyle ticari bilgisayarlarda bir yenileme dalgası; aşağı yönlü senaryo ise maliyetler normale dönmeden şirketin fiyatlama gücünün tükenmesi ve temettünün nakit akışının çoğunu yutması. Kalıcı bir CEO da henüz atanmadı."
+   ],
+   "watch": "2027 boyunca bellek ve depolama fiyatları, Kişisel Sistemler marjının %5–7 hedef aralığına dönüşü, kalıcı CEO ataması ve ilk çeyrek hisse başı kârının 0,66–0,76 dolar aralığına göre durumu."
   },
   "A": {
    "d": "2026-11-23",
    "headline": "Agilent yüzde 9,6 büyüme ve yüzde 30 faaliyet marjıyla 2027 hisse başı kârını 6,73–6,86 dolar öngördü",
-   "takeaway": "Üç bölümün hepsi büyüdü, uygulamalı pazarlar yüzde 13 arttı. Yüzde 5–7 büyüme beklentisi temkinli; hisse ertesi gün yüzde 4,2 yükseldi."
+   "takeaway": "Üç bölümün hepsi büyüdü, uygulamalı pazarlar yüzde 13 arttı. Yüzde 5–7 büyüme beklentisi temkinli; hisse ertesi gün yüzde 4,2 yükseldi.",
+   "results": [
+    "Gelir raporlanan bazda %9,6, çekirdek bazda %8,3 artışla 2,04 milyar dolar oldu. Yaşam Bilimleri ve Teşhis %12 artışla (çekirdek bazda %9) %25,9 marjla 843 milyon dolara; hizmet ve sarf malzemesi kolu CrossLab %6 artışla %34,5 marjla 799 milyon dolara; Uygulamalı Pazarlar ise %13 artışla %29,4 marjla 398 milyon dolara ulaştı.",
+    "Düzeltilmiş faaliyet marjı bir yıl öncesine göre 2,8 puan artışla %30,0’a ulaştı; bunun yaklaşık 1,2 puanı gümrük iadelerinden geldi. GAAP hisse başı kâr 1,59 dolar, düzeltilmiş hisse başı kâr %17 artışla 1,86 dolar oldu. Yılın tamamında gelir %8,7 artışla 7,55 milyar dolara, düzeltilmiş hisse başı kâr %13 artışla 6,34 dolara yükseldi."
+   ],
+   "mgmt": [
+    "CEO Padraig McDonnell hem büyümedeki hem marjlardaki iyileşmeyi Agilent’in şirket içi verimlilik programı Ignite’a bağladı ve şirketin 2027’ye güçlü bir konumdan, yapay zekâ ve otonom laboratuvarların sunduğu fırsatlar dahil, pazarlarından hızlı büyüyeceğine dair güvenle girdiğini söyledi.",
+    "Agilent 2027 mali yılı için 8,00–8,15 milyar dolar gelir, %5–7 çekirdek büyüme ve 6,73–6,86 dolar düzeltilmiş hisse başı kâr bekliyor; 2026’daki gümrük iadesi katkısı hariç bu, %8,5–10,5 hisse başı kâr büyümesi demek. İlk çeyrek için 1,96–2,00 milyar dolar gelir ve 1,54–1,57 dolar hisse başı kâr öngörüyor."
+   ],
+   "view": [
+    "Bu çeyrek laboratuvar ekipmanlarındaki toparlanmayı doğruladı. İlaç sektörü ve Çin’den gelen cihaz siparişlerinin iki yıl boyunca zayıf seyretmesinin ardından Agilent tüm bölümlerinde büyüdü; gıda, çevre ve kimyasal test gibi uygulamalı pazarlar çift haneli büyüdü. Kısmen iadeler, ama büyük ölçüde maliyet çalışmaları sayesinde yaklaşık üç puan genişleyen marjlar verimlilik programının gerçek sonuç verdiğini gösteriyor.",
+    "Beklenti bilinçli olarak temkinli. %5–7’lik çekirdek büyüme az önce gerçekleşen %8’in altında ve hisse başı kâr aralığı yeni gümrük iadelerini içermiyor. Bu da cihaz yenilemeleri sürerse yıl içinde beklentilerin yükseltilmesine alan bırakıyor; hissenin %4,2 yükselerek 183,52 dolara çıkması ve ertesi gün kazancın bir kısmını geri vermesi muhtemelen bundan kaynaklanıyor.",
+    "Gelecek yılın kârının yaklaşık 26 katıyla Agilent ucuz değil, ancak Thermo Fisher ve Waters gibi kaliteli rakipleriyle aynı seviyede işlem görüyor. Gelirin çoğu artık yinelenen hizmet ve sarf malzemelerinden geliyor; bu da çarpanı destekliyor. Riskler, ilaç harcamalarında yeniden yavaşlama, ABD’de araştırma fonlarına yönelik politika değişiklikleri ve kütle spektrometresindeki rekabet; karşılığında ise marjları genişleyen, kârını istikrarlı biçimde tek hanenin üst sınırlarında büyüten bir şirket var."
+   ],
+   "watch": "İlaç sektörü ve Çin’de cihaz sipariş eğilimleri, ilk yarıda çekirdek büyümenin %5–7 beklentisinin üzerinde seyredip seyretmeyeceği ve gümrük iadelerinin yardımı olmadan marj gelişimi."
   },
   "DE": {
    "d": "2026-11-25",
    "headline": "Deere 1,05 milyar dolar kâr etti; büyük tarım makineleri satışı yüzde 15 düştü ama şirket döngünün dibi gördüğünü söylüyor",
-   "takeaway": "Net satışlar ve gelirler yüzde 2 düşüşle 12,115 milyar dolara, net kâr yüzde 1 düşüşle 1,051 milyar dolara, yani hisse başına 3,89 dolara geriledi. Deere 2026 mali yılında 47,704 milyar dolar gelirle 4,860 milyar dolar kâr etti ve 2027 mali yılı için tek seferlik emeklilik giderini de içeren 4,5–5,25 milyar dolarlık net kâr öngördü."
+   "takeaway": "Net satışlar ve gelirler yüzde 2 düşüşle 12,115 milyar dolara, net kâr yüzde 1 düşüşle 1,051 milyar dolara, yani hisse başına 3,89 dolara geriledi. Deere 2026 mali yılında 47,704 milyar dolar gelirle 4,860 milyar dolar kâr etti ve 2027 mali yılı için tek seferlik emeklilik giderini de içeren 4,5–5,25 milyar dolarlık net kâr öngördü.",
+   "results": [
+    "Dünya genelindeki net satış ve gelirler, bir yıl önceki 12,394 milyar dolardan %2 düşüşle 12,115 milyar dolara geriledi; ekipman net satışları %1 düşüşle 10,514 milyar dolar oldu. Deere’e ait net kâr 1,065 milyar dolar ve hisse başı 3,93 dolardan 1,051 milyar dolar ve seyreltilmiş hisse başı 3,89 dolara indi. Mali yılın tamamında gelir %4 artışla 47,704 milyar dolara çıktı, net kâr %3 düşüşle 4,860 milyar dolara, hisse başı 17,95 dolara geriledi.",
+    "Bölümler ters yönlerde hareket etti. Büyük traktör ve biçerdöverleri kapsayan Üretim ve Hassas Tarım bölümünde satışlar %15 düşüşle yaklaşık 4,0 milyar dolara geriledi, faaliyet kârı daha az sevkiyat nedeniyle yaklaşık üçte bir azalarak 406 milyon dolara indi. Küçük Tarım ve Çim Bakımı satışları %10 artışla yaklaşık 2,7 milyar dolara çıktı ve faaliyet kârını 25 milyon dolardan 233 milyon dolara taşıdı; İnşaat ve Ormancılık satışları da %12 artışla yaklaşık 3,8 milyar dolara yükseldi. Finansal Hizmetler’in net kârı, daralan finansman marjları ve artan karşılıklar nedeniyle %21 düşüşle 231 milyon dolara geriledi."
+   ],
+   "mgmt": [
+    "Yönetim kurulu başkanı ve CEO John May, çiftçilerin makine parklarının yaşlanması ve bayi stoklarının düşük olması sayesinde büyük tarım ekipmanlarında Kuzey Amerika öncülüğünde ilk iyileşme işaretlerini gördüklerini; Brezilya ve Avrupa’nın ise zayıf kaldığını ve dar tarım marjlarının toparlanmanın hızını sınırladığını söyledi. Deere 2026 mali yılında 383 milyon dolar gümrük vergisi iadesi kaydetti ve bu destek olmadan 2027’de yaklaşık 300 milyon dolar net gümrük maliyeti bekliyor.",
+    "Deere 2027 mali yılı için 4,5 ile 5,25 milyar dolar arasında net kâr öngörüyor; bu rakam 0,25 ile 0,40 milyar dolar arasında tek seferlik bir emeklilik planı tasfiye giderini içeriyor. Büyük tarım ekipmanı satışlarının %5 ile %15 arasında artmasını, küçük tarımın yatay kalmasını ve inşaatın %0 ile %10 arasında büyümesini bekliyor."
+   ],
+   "view": [
+    "Bu bir dip yılı bilançosuydu ve Deere bunu iyi yönetti. Büyük tarım ekipmanı satışlarının düştüğü bir yılda 4,86 milyar dolar kazanmak, kârın çok daha sert düştüğü geçmiş daralma dönemlerine göre çok daha iyi. Çeyreği küçük ekipman ve inşaat taşıdı; Deere’in kârlılığının kalbi olan büyük traktör işi ise küçüldü.",
+    "Asıl haber beklentiler. Bir emeklilik giderini ve gümrük iadelerinin kaybını üstlendikten sonra 2027 için yaklaşık 4,9 milyar dolarlık orta nokta, temel kârda büyüme anlamına geliyor; büyük tarım satışlarında %5–15 artış öngörüsü ise bu bölüm için birkaç yıldır verilen ilk büyüme tahmini. Hisse başı kâr analist beklentilerinin altında kalmasına rağmen hisse gün içinde yaklaşık %4 yükseldi.",
+    "654 dolardan hisse, 2026 mali yılı kârının yaklaşık 36 katından ve gelecek yılın beklenti orta noktasına göre de benzer bir çarpandan işlem görüyor. Bu fiyat toparlanmayı zaten içeriyor: yatırımcılar Deere’in bu yıl değil, normal bir yılda kazanabileceği kârı ödüyor. Risk, Brezilya ve Avrupa’nın zayıf kalması ve çiftçi gelirlerinin baskı altında olmasıyla toparlanmanın daha yavaş gelmesi."
+   ],
+   "watch": "Kuzey Amerika’daki büyük tarım ekipmanı siparişleri ve bayi stokları, iadeler olmadan gümrük faturası ve şubattaki ilk çeyrek sonuçlarıyla 2027 beklentisinin yükseltilip yükseltilmeyeceği."
   },
   "ZM": {
    "d": "2026-11-23",

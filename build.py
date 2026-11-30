@@ -1596,6 +1596,20 @@ def _split_factor(r):
     return None
 
 
+_TF = None
+
+
+def _ttm_fix():
+    """Reviewed per-ticker TTM corrections, applied only while the TTM still ends on the reviewed date."""
+    global _TF
+    if _TF is None:
+        try:
+            _TF = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ttm_fix.json")))
+        except Exception:
+            _TF = {}
+    return _TF
+
+
 def reconcile_per_share(rec, mk, ref):
     """Per-share figures must agree with the market. SEC companyfacts lag stock splits (a 4:1 split after the last
     10-Q leaves share counts 4x too low and EPS 4x too high until the next filing), and quarterly EPS derived from
@@ -1698,6 +1712,12 @@ def reconcile_per_share(rec, mk, ref):
                 # (not after a roll-forward: Yahoo's trailing EPS lags a fresh quarter by days - NVDA 2026-11-18)
             t["eps"] = e2
             t["eps_src"] = "ni/shares"
+    # 30 Nov 2026: reviewed corrections (ttm_fix.json) - trailing EPS where the SEC-filed figure and the independent
+    # trailing EPS agree with each other but not with our quarterly sum (reverse splits, preferred dividends: BrightView)
+    fx_ = _ttm_fix().get(rec.get("ticker"))
+    if fx_ and fx_.get("end") == t.get("end") and isinstance(fx_.get("eps"), (int, float)):
+        t["eps"] = fx_["eps"]
+        t["eps_src"] = "sec-reviewed"
     # dividend per share must be a per-share number (a mis-tagged total shows up as $1,170 "per share")
     for row, key in ((t, "dps"), (last, "div_per_share")):
         v = row.get(key)

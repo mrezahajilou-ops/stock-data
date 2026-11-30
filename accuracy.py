@@ -155,6 +155,12 @@ def check(t, d, facts, yeps=None):
             v = ttm(duration_facts(facts, [tag], unit))
             if v and v[0] is not None:
                 refs.setdefault(k, []).append(v + (tag,))
+    # 30 Nov 2026: banks report no total-revenue line; our revenue is net interest income + non-interest income, so that
+    # sum is an independent reference too (before, only the fee-revenue line was compared: M&T $10.0B vs $1.7B)
+    nii = ttm(duration_facts(facts, ['InterestIncomeExpenseNet', 'InterestIncomeExpenseAfterProvisionForLoanLoss'], 'USD'))
+    non = ttm(duration_facts(facts, ['NoninterestIncome'], 'USD'))
+    if nii and non and nii[0] is not None and non[0] is not None and nii[1] == non[1]:
+        refs.setdefault('revenue', []).append((nii[0] + non[0], nii[1], 'nii+noninterest', 'InterestIncomeExpenseNet+NoninterestIncome'))
     if not refs:
         return 'skip', 'no comparable facts'
     sec_end = max(v[1] for L in refs.values() for v in L)
@@ -174,6 +180,10 @@ def check(t, d, facts, yeps=None):
             if (d.get('split_adj') or d.get('share_factor')) and any(
                     v[0] and x and any(abs((v[0] / x) / F - 1) < 0.06 or abs((x / v[0]) / F - 1) < 0.06 for F in SPLITS) for v in same):
                 continue
+        if k == 'revenue' and all(v[3].startswith('RevenueFromContractWithCustomer') and v[0] and 0 < v[0] < x / 2 for v in same):
+            continue   # only the customer-contract (fee) line is filed: a part of revenue, not the total (banks, REITs)
+        if k == 'net_income' and all(v[3] == 'ProfitLoss' for v in same):
+            continue   # ProfitLoss includes minority owners' share; ours is the part attributable to shareholders (Freeport)
         v = min(same, key=lambda v: abs(v[0] - x))
         bad.append({'k': k, 'ours': x, 'sec': v[0], 'diff': round(abs(x - v[0]) / max(abs(v[0]), abs(x), 1e-9), 4),
                     'how': v[2], 'tag': v[3], 'end': v[1], 'yahoo': yeps if k == 'eps' else None})
@@ -219,9 +229,11 @@ def main():
         if st == 'skip':
             report['skipped'].append([t, payload])
         elif st == 'stale':
+            payload['rank'] = report['checked']
             report['stale'].append(payload)
         elif st == 'bad':
             payload['mcap'] = r[ci['mcap']]
+            payload['rank'] = report['checked']
             report['mismatch'].append(payload)
         else:
             report['ok'] += 1
@@ -252,9 +264,13 @@ def main():
     for m in report['mismatch'][:40]:
         print('mismatch %s: %s' % (m['t'], '; '.join('%s ours %s vs SEC %s (%.1f%%, %s)' % (i['k'], i['ours'], i['sec'], i['diff'] * 100, i['how']) for i in m['items'])))
     fail = []
-    if len(report['mismatch']) / c > 0.03:
-        fail.append('%d TTM mismatches vs SEC among the %d largest companies' % (len(report['mismatch']), report['checked']))
-    if len(report['stale']) > 15:
+    # the alert looks at the 1,000 largest companies; smaller ones are checked and reported (accuracy branch) without
+    # failing the run, so a full sweep of every company does not page the owner over small-cap noise
+    top = min(c, 1000)
+    big = [m for m in report['mismatch'] if (m.get('rank') or 0) <= 1000]
+    if len(big) / top > 0.03:
+        fail.append('%d TTM mismatches vs SEC among the %d largest companies' % (len(big), top))
+    if len([x for x in report['stale'] if (x.get('rank') or 0) <= 1000]) > 15:
         fail.append('%d stocks behind the latest SEC filing' % len(report['stale']))
     for k, f in report['feeds'].items():
         if not f.get('ok'):

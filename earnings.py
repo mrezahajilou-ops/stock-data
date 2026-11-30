@@ -177,6 +177,11 @@ def yahoo_actuals(tickers):
                 and isinstance(Y.raw(h.get('quarter')), (int, float))]
         hist.sort(key=lambda h: Y.raw(h['quarter']))
         chart = (((res.get('earnings') or {}).get('financialsChart') or {}).get('quarterly')) or []
+        # Yahoo's revenue is in the company's reporting currency (TWD for TSMC, CNY for Li Auto, JPY for Sony...);
+        # the pages show revenue in dollars, so a non-dollar figure is not used (30 Nov 2026: TSMC showed $1.49 trillion)
+        cur = (res.get('earnings') or {}).get('financialCurrency')
+        if cur and cur != 'USD':
+            chart = []
         d = {}
         for i, h in enumerate(hist):
             qe = dt.datetime.utcfromtimestamp(Y.raw(h['quarter'])).date()
@@ -472,6 +477,27 @@ def main():
                     x['revno'] = 1
         if time.time() - t0 > 3000:
             break
+    # Yahoo revenue saved before the currency check (30 Nov 2026): a non-dollar figure next to a dollar year-ago figure
+    # gave "revenue $1.49 trillion, up 4,879%" (TSMC) or "+602%" (Li Auto). Such a pair is dropped and looked up again.
+    ncur = 0
+    for t, e in db.items():
+        for x in e['q']:
+            if x.get('src') == 'yahoo' and x.get('rev') and x.get('revly') and not (1 / 3 < x['rev'] / x['revly'] < 3):
+                x.pop('rev', None)
+                x.pop('revly', None)
+                ncur += 1
+        lone = [x for x in e['q'] if x.get('src') == 'yahoo' and x.get('rev') and not x.get('revly')]
+        if lone:
+            try:
+                qs0 = [r[1] for r in (json.load(open(os.path.join(STOCKS, t + '.json'))).get('quarterly') or []) if len(r) > 1 and r[1]]
+            except Exception:
+                qs0 = []
+            if qs0:
+                for x in lone:
+                    if x['rev'] > 5 * max(qs0):     # far above any quarter the filings show: another currency
+                        x.pop('rev', None)
+                        ncur += 1
+    print('yahoo revenue in another currency dropped:', ncur)
     # revenue a year earlier, from the company's own quarterly table, where the quarter's revenue came from Yahoo
     # (so the SEC step above never ran): the earnings tables showed a dash under "revenue growth" for the newest quarter
     MON = {m: i + 1 for i, m in enumerate(['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'])}

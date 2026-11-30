@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "2026-11-30-aaronson-ant-lattice-not-imminent",
+   "t": "2026-11-30T19:30:00Z",
+   "text": "Computer scientist Scott Aaronson on $ANT's expected lattice paper: if correct, RingLWE and ModuleLWE can no longer be treated as quantum-hard, but it is no imminent threat to today's encryption, since it needs a quantum computer and its constants are too large to be practical.",
+   "src": "Shtetl-Optimized",
+   "url": "https://wpnews.pro/news/now-it-can-be-told"
+  },
+  {
    "id": "2026-11-30-ant-crypto-paper-lattice-not-rsa",
    "t": "2026-11-30T18:30:00Z",
    "text": "$ANT's upcoming crypto paper reportedly targets lattice-based post-quantum schemes like ML-KEM, Falcon and ML-DSA, not RSA, per cryptographer Nadim Kobeissi, who says he has a copy. For now the result only matters for future quantum computers.",
@@ -498,5 +505,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-11-30T19:30:58Z"
+ "updated": "2026-11-30T20:01:11Z"
 }

@@ -1603,10 +1603,13 @@ def _ttm_fix():
     """Reviewed per-ticker TTM corrections, applied only while the TTM still ends on the reviewed date."""
     global _TF
     if _TF is None:
-        try:
-            _TF = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ttm_fix.json")))
-        except Exception:
-            _TF = {}
+        _TF = {}
+        for p in ("ttm_fix.json", os.path.join(os.path.dirname(os.path.abspath(__file__)), "ttm_fix.json")):
+            try:
+                _TF = json.load(open(p))   # the workflows copy build.py into scripts/: read from the repo root first
+                break
+            except Exception:
+                pass
     return _TF
 
 

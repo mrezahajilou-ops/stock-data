@@ -19,7 +19,7 @@
 },
 {
 "t": "IBN",
-"mcap": 130636253840,
+"mcap": 130636253839,
 "why": "no companyfacts file",
 "cik": 1103838
 },
@@ -31,7 +31,7 @@
 },
 {
 "t": "HONA",
-"mcap": 50040304994,
+"mcap": 50040304995,
 "why": "no usable annual data",
 "cik": 2089271
 },
@@ -43,7 +43,7 @@
 },
 {
 "t": "OXY.WS",
-"mcap": 32276602369,
+"mcap": 32276602368,
 "why": "not in SEC ticker map",
 "cik": null
 },
@@ -54,6 +54,12 @@
 "cik": 2004711
 },
 {
+"t": "BIP",
+"mcap": 29006057056,
+"why": "no usable annual data",
+"cik": 2155396
+},
+{
 "t": "ARXS",
 "mcap": 21841906687,
 "why": "no usable annual data",
@@ -61,19 +67,13 @@
 },
 {
 "t": "CBRS",
-"mcap": 21792541684,
+"mcap": 21792541683,
 "why": "no usable annual data",
 "cik": 2021728
 },
 {
-"t": "BIP",
-"mcap": 20409489421,
-"why": "no usable annual data",
-"cik": 2155396
-},
-{
 "t": "LEN.B",
-"mcap": 20050232143,
+"mcap": 20050232142,
 "why": "not in SEC ticker map",
 "cik": null
 },
@@ -91,7 +91,7 @@
 },
 {
 "t": "MAIR",
-"mcap": 13854004492,
+"mcap": 13854004491,
 "why": "no usable annual data",
 "cik": 2098430
 },
@@ -121,7 +121,7 @@
 },
 {
 "t": "MOG.B",
-"mcap": 10485042677,
+"mcap": 10485042678,
 "why": "not in SEC ticker map",
 "cik": null
 },
@@ -187,7 +187,7 @@
 },
 {
 "t": "OCTV",
-"mcap": 5911000091,
+"mcap": 5911000092,
 "why": "no usable annual data",
 "cik": 2083632
 },
@@ -229,13 +229,13 @@
 },
 {
 "t": "MDA",
-"mcap": 4771181056,
+"mcap": 4771181057,
 "why": "no usable annual data",
 "cik": 1857047
 },
 {
 "t": "TXR",
-"mcap": 4548171914,
+"mcap": 4548171915,
 "why": "no companyfacts file",
 "cik": 1561540
 },
@@ -259,7 +259,7 @@
 },
 {
 "t": "GEF.B",
-"mcap": 4296940125,
+"mcap": 4296940126,
 "why": "not in SEC ticker map",
 "cik": null
 },
@@ -283,7 +283,7 @@
 },
 {
 "t": "ENO",
-"mcap": 4052094531,
+"mcap": 4052094532,
 "why": "no companyfacts file",
 "cik": 71508
 },
@@ -295,7 +295,7 @@
 },
 {
 "t": "ELC",
-"mcap": 3885188197,
+"mcap": 3885188198,
 "why": "no usable annual data",
 "cik": 1348952
 },
@@ -307,7 +307,7 @@
 },
 {
 "t": "XE",
-"mcap": 3339013863,
+"mcap": 3339013862,
 "why": "no usable annual data",
 "cik": 2088896
 },
@@ -319,7 +319,7 @@
 },
 {
 "t": "CII",
-"mcap": 3280212486,
+"mcap": 3280212485,
 "why": "no usable annual data",
 "cik": 1278895
 },
@@ -343,7 +343,7 @@
 },
 {
 "t": "CLBK",
-"mcap": 2935377306,
+"mcap": 2935377307,
 "why": "no usable annual data",
 "cik": 2115119
 },
@@ -355,7 +355,7 @@
 },
 {
 "t": "CSQ",
-"mcap": 2891754720,
+"mcap": 2891754721,
 "why": "no usable annual data",
 "cik": 1275214
 },

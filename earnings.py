@@ -531,7 +531,27 @@ def main():
     except Exception:
         E = {}
     nfix = 0
+    # 30 Nov 2026: for companies that report in another currency, Yahoo's EPS history is sometimes in that currency
+    # (Li Auto showed "$-0.12", which is RMB per ADS; the dollar figure is -0.02), so those keep Nasdaq's dollar EPS.
+    # Rows already switched to Yahoo's figures are put back from Nasdaq's earnings-surprise table once.
+    fx_t = {t for t, v in E.items() if (v.get('cur') or 'USD') != 'USD'}
+    if not state.get('fx_eps_restored'):
+        nres = 0
+        for t in sorted(fx_t & set(db)):
+            rows_s = {(r.get('fiscalQtrEnd') or '').replace(' ', '/'): r for r in surprise_rows(t)}
+            for x in db[t]['q']:
+                r = rows_s.get(x.get('q'))
+                if x.get('eb') == 'adj' and r and num(r.get('eps')) is not None:
+                    x['act'], x['f'] = num(r.get('eps')), num(r.get('consensusForecast'))
+                    x['sur'] = round((x['act'] - x['f']) / abs(x['f']) * 100, 2) if x['f'] else None
+                    x.pop('eb', None)
+                    nres += 1
+            time.sleep(0.35)
+        state['fx_eps_restored'] = TODAY.isoformat()
+        print('dollar EPS restored from Nasdaq for foreign-currency reporters:', nres)
     for t, e in db.items():
+        if t in fx_t:
+            continue
         eh = (E.get(t) or {}).get('eh') or []
         by = {}
         for qd, a, f in eh:

@@ -42,6 +42,12 @@
 "cik": 2128626
 },
 {
+"t": "BIP",
+"mcap": 36301913923,
+"why": "no usable annual data",
+"cik": 2155396
+},
+{
 "t": "OXY.WS",
 "mcap": 32116619209,
 "why": "not in SEC ticker map",
@@ -54,14 +60,8 @@
 "cik": 2004711
 },
 {
-"t": "BIP",
-"mcap": 29819189402,
-"why": "no usable annual data",
-"cik": 2155396
-},
-{
 "t": "CBRS",
-"mcap": 22900637023,
+"mcap": 22900637024,
 "why": "no usable annual data",
 "cik": 2021728
 },
@@ -115,13 +115,13 @@
 },
 {
 "t": "JAN",
-"mcap": 11652868996,
+"mcap": 11652868997,
 "why": "no usable annual data",
 "cik": 2100805
 },
 {
 "t": "MOG.B",
-"mcap": 10562560274,
+"mcap": 10562560273,
 "why": "not in SEC ticker map",
 "cik": null
 },
@@ -133,7 +133,7 @@
 },
 {
 "t": "UHAL.B",
-"mcap": 9249911847,
+"mcap": 9249911846,
 "why": "not in SEC ticker map",
 "cik": null
 },
@@ -169,7 +169,7 @@
 },
 {
 "t": "EMP",
-"mcap": 8572218551,
+"mcap": 8572218550,
 "why": "no usable annual data",
 "cik": 66901
 },
@@ -181,7 +181,7 @@
 },
 {
 "t": "MBGL",
-"mcap": 6957919433,
+"mcap": 6957919432,
 "why": "no usable annual data",
 "cik": 2090312
 },
@@ -235,7 +235,7 @@
 },
 {
 "t": "TXR",
-"mcap": 4453015760,
+"mcap": 4453015759,
 "why": "no companyfacts file",
 "cik": 1561540
 },
@@ -247,7 +247,7 @@
 },
 {
 "t": "GEF.B",
-"mcap": 4401623004,
+"mcap": 4401623003,
 "why": "not in SEC ticker map",
 "cik": null
 },
@@ -295,7 +295,7 @@
 },
 {
 "t": "ENO",
-"mcap": 3804050751,
+"mcap": 3804050750,
 "why": "no companyfacts file",
 "cik": 71508
 },
@@ -313,7 +313,7 @@
 },
 {
 "t": "XE",
-"mcap": 3375572408,
+"mcap": 3375572409,
 "why": "no usable annual data",
 "cik": 2088896
 },
@@ -343,7 +343,7 @@
 },
 {
 "t": "FRVO",
-"mcap": 3021013514,
+"mcap": 3021013515,
 "why": "no usable annual data",
 "cik": 1853868
 },
@@ -355,7 +355,7 @@
 },
 {
 "t": "CLBK",
-"mcap": 2954245664,
+"mcap": 2954245663,
 "why": "no usable annual data",
 "cik": 2115119
 },
@@ -385,7 +385,7 @@
 },
 {
 "t": "BOBS",
-"mcap": 2765836789,
+"mcap": 2765836788,
 "why": "no usable annual data",
 "cik": 2085187
 },
@@ -397,13 +397,13 @@
 },
 {
 "t": "TOWN",
-"mcap": 2681746840,
+"mcap": 2681746841,
 "why": "not in SEC ticker map",
 "cik": null
 },
 {
 "t": "AERO",
-"mcap": 2620425226,
+"mcap": 2620425225,
 "why": "no usable annual data",
 "cik": 1561861
 },
@@ -457,7 +457,7 @@
 },
 {
 "t": "TRAX",
-"mcap": 2126105791,
+"mcap": 2126105790,
 "why": "no usable annual data",
 "cik": 2091349
 },

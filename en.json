@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "2026-12-01-10y-yield-506-btc",
+   "t": "2026-12-01T18:15:00Z",
+   "text": "10-year Treasury yield up 13 bp to 5.06% as oil jumps; S&P 500 +0.73%, Nasdaq +1.09%, bitcoin +4% to ~$60,500. $SPY $QQQ $TLT",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+  },
+  {
+   "id": "2026-12-01-cbrs-dips-amzn-rival-chip",
+   "t": "2026-12-01T18:10:00Z",
+   "text": "$CBRS pares its Nvidia-deal rally after $AMZN unveils Trainium3SR, an SRAM-based inference chip using the same approach as Cerebras' wafer-scale engine.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/cerebras-shares-dip-after-amazon-unveils-rival-ai-inference-chip-5059348"
+  },
+  {
+   "id": "2026-12-01-amzn-trainium3sr-trainium4",
+   "t": "2026-12-01T17:47:00Z",
+   "text": "$AMZN unveils Trainium3SR AI inference chip at re:Invent and says Trainium4 (H2 2027) shows 10x the compute of Trainium3; its custom silicon business now exceeds $25B in annual revenue.",
+   "src": "About Amazon",
+   "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+  },
+  {
    "id": "2026-12-01-midday-gains-widen",
    "t": "2026-12-01T17:30:00Z",
    "text": "Gains widen midday as the AI trade opens December strong: S&P 500 +0.9%, Nasdaq +1.2%, Dow +206 pts (+0.4%), led by $NVDA's ~3% climb.",
@@ -687,5 +708,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-01T18:31:25Z"
+ "updated": "2026-12-01T19:02:14Z"
 }

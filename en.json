@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "2026-12-01-midday-gains-widen",
+   "t": "2026-12-01T17:30:00Z",
+   "text": "Gains widen midday as the AI trade opens December strong: S&P 500 +0.9%, Nasdaq +1.2%, Dow +206 pts (+0.4%), led by $NVDA's ~3% climb.",
+   "src": "CNBC",
+   "url": "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+  },
+  {
    "id": "2026-12-01-hut-72b-frontier-lease",
    "t": "2026-12-01T15:20:00Z",
    "text": "$HUT up nearly 13% after signing a $7.2B leasing deal with an unnamed developer of frontier AI models.",
@@ -83,6 +90,13 @@
    "text": "$PCVX reports positive topline Phase 2 infant data for VAX-31: its optimized dose showed positive post-dose-3 IgG results, supporting a possible move to Phase 3. The vaccine is designed to cover ~91% of invasive pneumococcal disease in US children, an incremental ~27% coverage vs $PFE's Prevnar 20.",
    "src": "Vaxcyte (GlobeNewswire)",
    "url": "https://stockhouse.com/news/press-releases/2026/12/01/vaxcyte-announces-positive-topline-safety-tolerability-and-post-dose-3-igg"
+  },
+  {
+   "id": "2026-12-01-nvda-nemotron-4",
+   "t": "2026-12-01T12:00:00Z",
+   "text": "$NVDA unveils a set of new open-weight AI models, including Nemotron 4, its latest frontier model for coding and agents.",
+   "src": "CNBC",
+   "url": "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html"
   },
   {
    "id": "2026-12-01-cprt-q1-eps-miss",
@@ -666,5 +680,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-01T17:30:47Z"
+ "updated": "2026-12-01T18:00:27Z"
 }

@@ -328,6 +328,7 @@ def annual_series(facts, tags, kind, meta=None):
                 val = val / rate
                 if meta is not None:
                     meta["currency"] = cur
+                    meta["cur_last"] = max(meta.get("cur_last", ""), end)
                     if not exact:
                         meta["fx_approx"] = True
             h[end].append((fd, val))
@@ -1035,6 +1036,13 @@ def build_company(cik, entry, facts):
     last = rows[-1]
     # last 12 quarters of revenue and net income (charts on the stock page); USD filers only
     qrows, ttm_rec, bs = [], None, None
+    # a company that moved from a foreign home-currency filing (20-F/6-K) to US 10-K reporting in USD (Summit
+    # Therapeutics: UK plc until 2020) keeps its old GBP facts. When the newest foreign-currency year is 2+ years
+    # behind the latest fiscal year, the company is a USD filer today: quarterly, TTM and the foreign flag follow that.
+    if meta.get("currency", "USD") != "USD" and meta.get("cur_last") and days(meta["cur_last"], last["fy_end"]) > 700:
+        meta["currency"] = "USD"
+        meta["forms"] = (meta.get("forms") or set()) - {"20-F", "20-F/A", "40-F", "40-F/A"}
+        meta.pop("fx_approx", None)
     if meta.get("currency", "USD") == "USD":
         # latest balance sheet (most recent 10-Q), used for P/B and enterprise value
         eq, e_eq = latest_inst(facts, CONCEPTS["equity"][1], last["fy_end"])

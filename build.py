@@ -678,6 +678,7 @@ def nice_name(n):
     """SEC titles are shouted ("TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD"); make them readable. Mixed-case names stay."""
     n = re.sub(r"\s*/\s*[A-Z]{2,3}\s*/\s*", " ", str(n or "")).strip()   # "CORP/OH/", "CORP /TX/"
     n = re.sub(r"\s*/\s*[A-Z]{2,4}\s*$", "", n).strip()                  # "ATS Corp /ATS"
+    n = re.sub(r"\s*\\\s*[A-Za-z]{2,3}\s*\\?\s*$", "", n).strip()        # "US BANCORP \DE\", "Inc.\DE", "BanCorp \ CA"
     # Some EDGAR titles shout only the company itself and spell the legal suffix normally
     # ("PROCTER & GAMBLE Co", "ELI LILLY & Co"), so a whole-string test let those through unread.
     # Two or more shouted words is a shouted name; one on its own is a brand that spells itself that

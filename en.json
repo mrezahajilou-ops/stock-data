@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "2026-12-01-openai-20b-round-struggle-ft",
+   "t": "2026-12-01T09:00:00Z",
+   "text": "OpenAI is struggling to close its $20B funding round as investors grow wary of its valuation and ability to raise cash, the FT reports. US futures still edge higher as AI stocks extend their rebound; $NVDA slightly up premarket ahead of Huang's closed-door meeting with lawmakers.",
+   "src": "Reuters",
+   "url": "https://kfgo.com/2026/12/01/wall-st-futures-gain-as-ai-stocks-extend-recovery/"
+  },
+  {
+   "id": "2026-12-01-ant-publishes-lattice-papers",
+   "t": "2026-12-01T01:00:00Z",
+   "text": "$ANT publishes 4 theoretical lattice-crypto papers found by an unreleased internal Claude model. The headline result is a quantum attack on the math behind ML-KEM and ML-DSA, but it only beats known methods at key sizes far larger than those used in practice.",
+   "src": "Cyber Kendra",
+   "url": "https://www.cyberkendra.com/2026/12/anthropic-lattice-papers-quantum-attack-ml-kem.html"
+  },
+  {
    "id": "2026-11-30-be-spacex-texas-datacenter",
    "t": "2026-11-30T21:15:00Z",
    "text": "$BE up more than 6% after hours, on top of an 18% gain in the regular session, after Bloomberg reported that $SPCX will tap the company to power a data center in Texas.",
@@ -540,5 +554,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-11-30T23:30:34Z"
+ "updated": "2026-12-01T11:00:46Z"
 }

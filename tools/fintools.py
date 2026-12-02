@@ -32,6 +32,7 @@ EN = {
  "edu_fin": "Educational only, not financial advice.", "yr": "Yr {0}", "now": "Now", "year_n": "Year {0}", "month_n": "Month {0}",
  "optional": "optional", "fav_add": "Star this tool: it will always show first for you", "fav_rm": "Remove the star",
  "fav_on": "⭐ Starred: this tool now shows first for you", "fav_off": "Star removed", "fav_hint": "Tap ☆ on any tool to keep your favourites first",
+ "back": "← Back",
  "acc_in": "Sign in", "acc_out": "Sign out", "acc_as": "Signed in as {0}", "acc_err": "Sign-in did not finish. Please try again.",
  "acc_nudge": "Sign in to keep your starred tools saved and first on every device.", "acc_google": "Sign in with Google",
  # hub

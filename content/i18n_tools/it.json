@@ -415,5 +415,19 @@
  "inf_p1m": "Ogni paese usa il proprio indice ufficiale dei prezzi al consumo: gli Stati Uniti il CPI-U del Bureau of Labor Statistics, i paesi dell’area euro l’indice armonizzato (IPCA) di Eurostat e gli altri il loro indice nazionale raccolto dall’OCSE, oppure i dati annuali della Banca Mondiale dove manca una serie mensile. Il valore di un importo a un’altra data è importo × indice alla seconda data ÷ indice alla prima, e il tasso medio annuo è il tasso composto tra le due.",
  "mtg_p3": "In modalità locale non si contano l’imposta sulla casa, l’assicurazione dell’abitazione, le spese condominiali (HOA) e l’assicurazione ipotecaria statunitensi, e puoi aggiungere un’assicurazione sul mutuo come percentuale annua del prestito. Il tasso iniziale è la media della Banca centrale europea per i nuovi mutui casa in quel paese, oppure il tasso della banca centrale dove questa media non è pubblicata.",
  "n_mtg_l": "Calcolatore del mutuo",
- "mtg_sub_l": "La rata mensile del tuo mutuo con capitale, interessi e assicurazione sul mutuo, il totale degli interessi e come scende il debito anno dopo anno. Passa al mercato statunitense per aggiungere tassa sulla proprietà, assicurazione della casa e assicurazione ipotecaria."
+ "mtg_sub_l": "La rata mensile del tuo mutuo con capitale, interessi e assicurazione sul mutuo, il totale degli interessi e come scende il debito anno dopo anno. Passa al mercato statunitense per aggiungere tassa sulla proprietà, assicurazione della casa e assicurazione ipotecaria.",
+ "n_cgt_l": "Calcolatore delle tasse sulle plusvalenze",
+ "cgt_sub_l": "Stima le tasse sulla vendita di azioni americane in guadagno nel 2026 secondo le regole italiane, oppure passa alle regole federali degli Stati Uniti.",
+ "cgt_k_l": "Imposta stimata su questa vendita",
+ "cgt_free": "{0} di franchigia esente",
+ "cgt_loss_l": "È una minusvalenza di <b>{0}</b>: nessuna imposta su questa vendita, e la perdita può ridurre le plusvalenze tassabili secondo le regole del tuo paese.",
+ "cgt_loc": {
+  "it": {
+   "h": "Come si calcola l’imposta in Italia (2026)",
+   "p": [
+    "In Italia le plusvalenze dalla vendita di azioni, anche quotate negli Stati Uniti, sono tassate con l’imposta sostitutiva del 26%. Le minusvalenze si possono compensare con plusvalenze dello stesso tipo fino al quarto anno successivo.",
+    "Non inclusi: il regime amministrato o gestito del tuo intermediario (che può già applicare l’imposta), il quadro RW e l’IVAFE dello 0,2% sul valore delle attività estere. I prezzi di acquisto e di vendita si convertono in euro al cambio del giorno di ogni operazione."
+   ]
+  }
+ }
 }

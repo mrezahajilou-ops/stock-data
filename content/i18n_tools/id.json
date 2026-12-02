@@ -415,5 +415,25 @@
  "inf_p1m": "Setiap negara memakai indeks harga konsumen resminya: AS memakai CPI-U dari Biro Statistik Tenaga Kerja, negara kawasan euro memakai indeks harmonisasi (HICP) dari Eurostat, dan negara lain memakai indeks nasionalnya yang dihimpun OECD, atau angka tahunan Bank Dunia jika tidak ada data bulanan. Nilai suatu jumlah pada tanggal lain adalah jumlah × indeks tanggal kedua ÷ indeks tanggal pertama, dan laju tahunan rata-rata adalah laju majemuk di antara keduanya.",
  "mtg_p3": "Dalam mode lokal, pajak properti, asuransi rumah, iuran HOA, dan asuransi KPR khas AS tidak dihitung, dan Anda bisa menambahkan asuransi kredit sebagai persentase tahunan dari pinjaman. Bunga awal adalah rata-rata Bank Sentral Eropa untuk KPR baru di negara itu, atau suku bunga acuan bank sentral jika rata-rata tersebut tidak diterbitkan.",
  "n_mtg_l": "Kalkulator KPR",
- "mtg_sub_l": "Cicilan KPR bulanan Anda dengan pokok, bunga, dan asuransi kredit opsional, total bunga selama pinjaman, serta bagaimana sisa utang turun dari tahun ke tahun. Pindah ke pasar AS untuk menambahkan pajak properti, asuransi rumah, dan asuransi KPR."
+ "mtg_sub_l": "Cicilan KPR bulanan Anda dengan pokok, bunga, dan asuransi kredit opsional, total bunga selama pinjaman, serta bagaimana sisa utang turun dari tahun ke tahun. Pindah ke pasar AS untuk menambahkan pajak properti, asuransi rumah, dan asuransi KPR.",
+ "n_cgt_l": "Kalkulator pajak capital gain",
+ "cgt_sub_l": "Perkirakan pajak saat menjual saham AS dengan untung pada 2026 menurut aturan negara Anda, atau beralih ke aturan federal AS.",
+ "cgt_k_l": "Perkiraan pajak atas penjualan ini",
+ "cgt_free": "{0} pengurang bebas pajak",
+ "cgt_loss_l": "Ini rugi <b>{0}</b>: tidak ada pajak atas penjualan ini, dan kerugian dapat mengurangi keuntungan kena pajak sesuai aturan negara Anda.",
+ "cgt_loc": {
+  "id": {
+   "h": "Cara pajak dihitung di Indonesia (2026)",
+   "f": {
+    "oi": [
+     "Penghasilan kena pajak lain tahun ini (Rp)",
+     "setelah PTKP"
+    ]
+   },
+   "p": [
+    "Bagi wajib pajak orang pribadi dalam negeri, keuntungan menjual saham di bursa luar negeri tidak dikenai PPh final 0,1% seperti di BEI. Keuntungan itu digabung dengan penghasilan lain dan dikenai tarif progresif Pasal 17 UU PPh: 5% sampai Rp60 juta, 15% sampai Rp250 juta, 25% sampai Rp500 juta, 30% sampai Rp5 miliar, dan 35% di atasnya. Harga beli dan harga jual dikonversi ke rupiah dengan kurs pada tanggal transaksi.",
+    "Tidak termasuk: kerugian dari penjualan lain, biaya transaksi (tambahkan ke harga beli), dan kredit pajak luar negeri. Keuntungan dilaporkan di SPT Tahunan 1770."
+   ]
+  }
+ }
 }

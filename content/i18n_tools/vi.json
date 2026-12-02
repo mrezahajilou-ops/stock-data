@@ -415,5 +415,10 @@
  "inf_p1m": "Mỗi nước dùng chỉ số giá tiêu dùng chính thức của mình: Mỹ dùng CPI-U của Cục Thống kê Lao động, các nước khu vực đồng euro dùng chỉ số hài hòa (HICP) của Eurostat, các nước khác dùng chỉ số quốc gia do OECD tổng hợp, hoặc số liệu theo năm của Ngân hàng Thế giới khi không có số liệu theo tháng. Giá trị của một khoản tiền ở mốc khác bằng số tiền × chỉ số ở mốc sau ÷ chỉ số ở mốc đầu, còn mức tăng bình quân năm là tỷ lệ kép giữa hai mốc.",
  "mtg_p3": "Ở chế độ trong nước, thuế nhà đất, bảo hiểm nhà, phí HOA và bảo hiểm thế chấp kiểu Mỹ không được tính, và bạn có thể thêm bảo hiểm khoản vay theo tỷ lệ phần trăm mỗi năm trên số tiền vay. Lãi suất ban đầu là mức trung bình của Ngân hàng Trung ương châu Âu cho khoản vay mua nhà mới tại nước đó, hoặc lãi suất điều hành nếu không có mức trung bình này.",
  "n_mtg_l": "Tính vay mua nhà",
- "mtg_sub_l": "Khoản trả hằng tháng của khoản vay mua nhà gồm gốc, lãi và bảo hiểm khoản vay nếu có, tổng tiền lãi và dư nợ giảm dần qua từng năm. Chuyển sang thị trường Mỹ để tính thêm thuế nhà đất, bảo hiểm nhà và bảo hiểm thế chấp."
+ "mtg_sub_l": "Khoản trả hằng tháng của khoản vay mua nhà gồm gốc, lãi và bảo hiểm khoản vay nếu có, tổng tiền lãi và dư nợ giảm dần qua từng năm. Chuyển sang thị trường Mỹ để tính thêm thuế nhà đất, bảo hiểm nhà và bảo hiểm thế chấp.",
+ "n_cgt_l": "Tính thuế lãi vốn",
+ "cgt_sub_l": "Ước tính thuế khi bán cổ phiếu Mỹ có lãi năm 2026 theo quy định của nước bạn, hoặc chuyển sang quy định liên bang Mỹ.",
+ "cgt_k_l": "Thuế ước tính cho lần bán này",
+ "cgt_free": "{0} được miễn thuế",
+ "cgt_loss_l": "Đây là khoản lỗ <b>{0}</b>: lần bán này không phải nộp thuế, và khoản lỗ có thể giảm phần lãi chịu thuế theo quy định của nước bạn."
 }

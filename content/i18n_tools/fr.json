@@ -415,5 +415,19 @@
  "inf_p1m": "Chaque pays utilise son indice officiel des prix à la consommation : pour les États-Unis le CPI-U du Bureau of Labor Statistics, pour les pays de la zone euro l’indice harmonisé (IPCH) d’Eurostat, et pour les autres pays leur indice national recueilli par l’OCDE, ou les chiffres annuels de la Banque mondiale quand aucune série mensuelle n’existe. La valeur d’un montant à une autre date est montant × indice à la seconde date ÷ indice à la première, et le taux annuel moyen est le taux composé entre les deux.",
  "mtg_p3": "En mode local, la taxe foncière américaine, l’assurance habitation, les charges de copropriété (HOA) et l’assurance hypothécaire américaine ne sont pas comptées ; vous pouvez ajouter une assurance emprunteur en pourcentage annuel du prêt. Le taux de départ est la moyenne de la Banque centrale européenne pour les nouveaux crédits immobiliers dans ce pays, ou le taux directeur quand cette moyenne n’est pas publiée.",
  "n_mtg_l": "Calculateur de prêt immobilier",
- "mtg_sub_l": "Votre mensualité de prêt immobilier avec capital, intérêts et assurance emprunteur, le total des intérêts et la baisse du capital restant dû année après année. Passez au marché américain pour ajouter taxe foncière, assurance habitation et assurance hypothécaire."
+ "mtg_sub_l": "Votre mensualité de prêt immobilier avec capital, intérêts et assurance emprunteur, le total des intérêts et la baisse du capital restant dû année après année. Passez au marché américain pour ajouter taxe foncière, assurance habitation et assurance hypothécaire.",
+ "n_cgt_l": "Calculateur d’impôt sur les plus-values",
+ "cgt_sub_l": "Estimez l’impôt sur la vente d’actions américaines avec plus-value en 2026 selon les règles françaises, ou passez aux règles fédérales américaines.",
+ "cgt_k_l": "Impôt estimé sur cette vente",
+ "cgt_free": "{0} d’abattement exonéré",
+ "cgt_loss_l": "C’est une moins-value de <b>{0}</b> : pas d’impôt sur cette vente, et la perte peut réduire les plus-values imposables selon les règles de votre pays.",
+ "cgt_loc": {
+  "fr": {
+   "h": "Comment l’impôt est calculé en France (2026)",
+   "p": [
+    "Depuis le 1<sup>er</sup> janvier 2026, les plus-values sur actions détenues sur un compte-titres sont soumises au prélèvement forfaitaire unique (PFU) de 31,4 % : 12,8 % d’impôt sur le revenu et 18,6 % de prélèvements sociaux, après la hausse de 1,4 point de la CSG votée dans la loi de financement de la sécurité sociale pour 2026. Les moins-values de l’année s’imputent sur les plus-values, et le solde négatif est reportable pendant 10 ans.",
+    "Non inclus : l’option pour le barème progressif (globale, pour tous les revenus du capital de l’année), la contribution exceptionnelle sur les hauts revenus, le PEA et l’assurance-vie. Les prix d’achat et de vente se convertissent en euros au cours du jour de chaque opération."
+   ]
+  }
+ }
 }

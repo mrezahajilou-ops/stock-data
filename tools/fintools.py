@@ -210,6 +210,10 @@ EN.update({
  "mtg_prate": "Central bank rate ({0}): {1} · {2}. Home-loan rates differ, so type the rate your bank offers.",
  "mtg_norate": "Type the rate your bank offers.",
  "n_mtg_l": "Mortgage calculator",
+ "n_cgt_l": "Capital gains tax calculator",
+ "cgt_sub_l": "Estimate the tax on selling US stocks at a profit in 2026 under your country’s rules, or switch to the US federal rules.",
+ "cgt_k_l": "Estimated tax on this sale", "cgt_free": "{0} tax-free allowance",
+ "cgt_loss_l": "This is a loss of <b>{0}</b>: no tax on this sale, and the loss can reduce taxable gains within your country’s rules.",
  "mtg_sub_l": "Your monthly home-loan payment with principal, interest and optional loan insurance, the total interest over the loan and how the balance falls year by year. Switch to the US market to add property tax, home insurance and mortgage insurance.",
  "inf_p1m": "Each country uses its official consumer price index: the US the CPI-U from the Bureau of Labor Statistics, euro-area countries the harmonised index (HICP) from Eurostat, and other countries their national index as collected by the OECD, or the World Bank’s yearly figures where no monthly series is available. The value of an amount at another date is the amount × index at the second date ÷ index at the first date, and the average yearly rate is the compound rate between the two.",
  "mtg_p3": "In the local mode, US property tax, home insurance, HOA fees and US mortgage insurance are left out, and you can add loan insurance as a yearly percentage of the loan. The starting rate is the European Central Bank’s average for new home loans in that country, or the central bank rate where no such average is published.",
@@ -425,6 +429,26 @@ TAX = {
     "j": {"b": [[24800, .10], [100800, .12], [211400, .22], [403550, .24], [512450, .32], [768700, .35], [1e18, .37]], "lt": [98900, 613700], "sd": 32200, "ni": 250000},
     "h": {"b": [[17700, .10], [67450, .12], [105700, .22], [201750, .24], [256200, .32], [640600, .35], [1e18, .37]], "lt": [66200, 579600], "sd": 24150, "ni": 200000},
 }
+
+# Local capital gains tax on selling (US) shares, 2026, for residents of each site's countries. Amounts in local currency.
+#   flat: rate r on the gain after the allowance al (DE Sparer-Pauschbetrag, KR basic deduction); hy: share of the gain
+#   excluded by holding period (PT, Lei 31/2024); prog: brackets on top of other income (ES savings base, TR and ID income tax);
+#   pp: Turkish cost indexation by the producer price index when the rise is 10% or more.
+CGT_RULES = {
+    "fr": {"t": "flat", "r": 0.314},                    # PFU 12.8% + 18.6% social charges (LFSS 2026)
+    "de": {"t": "flat", "r": 0.26375, "al": 1000},      # Abgeltungsteuer 25% + Soli 5.5%; Sparer-Pauschbetrag
+    "at": {"t": "flat", "r": 0.275},                    # KESt
+    "ch": {"t": "flat", "r": 0},                        # private capital gains are tax-free
+    "it": {"t": "flat", "r": 0.26},                     # imposta sostitutiva
+    "es": {"t": "prog", "oi": 0, "br": [[6000, .19], [50000, .21], [200000, .23], [300000, .27], [1e18, .30]]},
+    "pt": {"t": "flat", "r": 0.28, "hy": [0, .10, .20, .30]},
+    "br": {"t": "flat", "r": 0.15},                     # Lei 14.754/2023
+    "tr": {"t": "prog", "oi": 0, "pp": 1, "br": [[190000, .15], [400000, .20], [1000000, .27], [5300000, .35], [1e18, .40]]},
+    "jp": {"t": "flat", "r": 0.20315},
+    "kr": {"t": "flat", "r": 0.22, "al": 2500000},
+    "id": {"t": "prog", "oi": 60000000, "br": [[60e6, .05], [250e6, .15], [500e6, .25], [5e9, .30], [1e18, .35]]},
+}
+CGT_SITE = {"fr": ["fr"], "de": ["de", "at", "ch"], "it": ["it"], "es": ["es"], "pt": ["br", "pt"], "tr": ["tr"], "ja": ["jp"], "ko": ["kr"], "id": ["id"]}
 
 # ---------------------------------------------------------------------------------------------------------- look
 TOOL_CSS = """
@@ -891,23 +915,57 @@ def p_cgt(L, ctx):
         ("0%", [_f(L, "cgt_upto", m(TAX[s]["lt"][0])) for s in "sjh"]),
         ("15%", [m(TAX[s]["lt"][0] + 1) + " – " + m(TAX[s]["lt"][1]) for s in "sjh"]),
         ("20%", [_f(L, "cgt_over", m(TAX[s]["lt"][1])) for s in "sjh"])))
-    body = (f'<h1>{ICON["cgt"]} {L["n_cgt"]}</h1><p class="sub">{L["cgt_sub"]}</p><div class="card"><div class="inputs">'
-            + fld("rzr-buy", L["cgt_buy"], num_in("rzr-buy", 10000, "100"), L["cgt_buyn"])
-            + fld("rzr-sell", L["cgt_sell"], num_in("rzr-sell", 25000, "100"), L["cgt_selln"])
-            + f'<div class="fld"><label>{L["cgt_hold"]}</label><div class="tgl" id="rzr-hold"><button type="button" data-v="s">{L["cgt_s"]}</button><button type="button" data-v="l" class="on">{L["cgt_l"]}</button></div><div class="nm">&nbsp;</div></div>'
-            + fld("rzr-st", L["cgt_st"], f'<select id="rzr-st"><option value="s">{L["cgt_st_s"]}</option><option value="j">{L["cgt_st_j"]}</option><option value="h">{L["cgt_st_h"]}</option></select>')
-            + fld("rzr-inc", L["cgt_inc"], num_in("rzr-inc", 85000, "1000", mode="numeric"), L["cgt_incn"])
-            + fld("rzr-ded", L["cgt_ded"], '<input id="rzr-ded" type="number" min="0" step="100" inputmode="numeric">', "")
-            + '</div></div>' + hero(L["cgt_k"], "dn")
+    loc = ctx["cgt_loc"]   # [(cc, rules, texts)]
+    lm = ctx["m"]
+    def w(cls, h, span=False):
+        return h.replace('<div class="fld">', f'<div class="fld {cls}"' + (' style="grid-column:span 2"' if span else '') + '>', 1)
+    mk, lf, lx = "", "", ""
+    if loc:
+        mk = (f'<div style="margin-bottom:14px" class="fld"><label>{L["mtg_mk"]}</label><div class="tgl" id="rzr-mk">'
+              + "".join(f'<button type="button" data-v="{c}"' + (' class="on"' if k == 0 else "") + f'>{c.upper()}</button>' for k, (c, _, _) in enumerate(loc))
+              + f'<button type="button" data-v="us">{L["mtg_us"]}</button></div></div>')
+        for c, ru, tx in loc:
+            f = tx.get("f", {})
+            if "al" in ru:
+                lf += w("loc c-" + c, fld("rzr-al-" + c, f["al"][0], num_in("rzr-al-" + c, ru["al"], 100, mode="numeric"), f["al"][1]))
+            if "oi" in ru:
+                lf += w("loc c-" + c, fld("rzr-oi-" + c, f["oi"][0], num_in("rzr-oi-" + c, ru["oi"], 1000, mode="numeric"), f["oi"][1]))
+            if "hy" in ru:
+                lf += w("loc c-" + c, fld("rzr-hy-" + c, f["hy"][0], f'<select id="rzr-hy-{c}">' + "".join(f'<option value="{k}">{o}</option>' for k, o in enumerate(f["hy"][1])) + '</select>'))
+            if "pp" in ru:
+                lf += w("loc c-" + c, fld("rzr-pp-" + c, f["pp"][0], num_in("rzr-pp-" + c, 0, "0.1", "0", "1000"), f["pp"][1]))
+            lx += (f'<div class="card explain loc c-{c}"><h2>{tx["h"]}</h2>' + "".join(f"<p>{x}</p>" for x in tx["p"]) + '</div>')
+    body = (f'<h1>{ICON["cgt"]} {L["n_cgt_l" if loc else "n_cgt"]}</h1><p class="sub">{L["cgt_sub_l" if loc else "cgt_sub"]}</p><div class="card">{mk}<div class="inputs">'
+            + fld("rzr-buy", L["cgt_buy"], num_in("rzr-buy", 10000, 100, m=lm if loc else None), L["cgt_buyn"])
+            + fld("rzr-sell", L["cgt_sell"], num_in("rzr-sell", 25000, 100, m=lm if loc else None), L["cgt_selln"])
+            + lf
+            + f'<div class="fld us"><label>{L["cgt_hold"]}</label><div class="tgl" id="rzr-hold"><button type="button" data-v="s">{L["cgt_s"]}</button><button type="button" data-v="l" class="on">{L["cgt_l"]}</button></div><div class="nm">&nbsp;</div></div>'
+            + w("us", fld("rzr-st", L["cgt_st"], f'<select id="rzr-st"><option value="s">{L["cgt_st_s"]}</option><option value="j">{L["cgt_st_j"]}</option><option value="h">{L["cgt_st_h"]}</option></select>'))
+            + w("us", fld("rzr-inc", L["cgt_inc"], num_in("rzr-inc", 85000, "1000", mode="numeric"), L["cgt_incn"]))
+            + w("us", fld("rzr-ded", L["cgt_ded"], '<input id="rzr-ded" type="number" min="0" step="100" inputmode="numeric">', ""))
+            + '</div></div>' + hero(L["cgt_k_l" if loc else "cgt_k"], "dn")
             + '<div class="card"><div class="grid4" id="rzr-miles"></div><div class="insight" id="rzr-ins"></div></div>'
-            + f'<div class="card explain"><h2>{L["cgt_h2"]}</h2><div class="tw"><table class="yt"><thead><tr><th>{L["cgt_rate"]}</th><th>{L["cgt_st_s"]}</th><th>{L["cgt_st_j"]}</th><th>{L["cgt_st_h"]}</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            + lx + f'<div class="card explain us"><h2>{L["cgt_h2"]}</h2><div class="tw"><table class="yt"><thead><tr><th>{L["cgt_rate"]}</th><th>{L["cgt_st_s"]}</th><th>{L["cgt_st_j"]}</th><th>{L["cgt_st_h"]}</th></tr></thead><tbody>{rows}</tbody></table></div>'
             + f'<p style="margin-top:12px">{L["cgt_p1"]}</p><p>{L["cgt_p2"]}</p></div><p class="note">{L["cgt_note"]}</p>')
     js = r"""
-var TX=__TAX__,HD='l';tgl('rzr-hold',function(v){HD=v;calc()});
+var TX=__TAX__,HD='l',LC=__LOC__,MK=LC.length?LC[0].c:'us';tgl('rzr-hold',function(v){HD=v;calc()});
+function pr(r){var v=Math.round(r*1e5),d=v%10?3:v%100?2:v%1000?1:0;return pct(r,d)}
+function mkt(v){MK=v;var c=LC.filter(function(x){return x.c===v})[0];[].forEach.call(document.querySelectorAll('#rzr .us'),function(e){e.style.display=v==='us'?'':'none'});
+  [].forEach.call(document.querySelectorAll('#rzr .loc'),function(e){e.style.display=e.classList.contains('c-'+v)?'':'none'});setcur(c?c.cur:'USD');calc()}
+if(LC.length){CUR=LC[0].cur;[].forEach.call(document.querySelectorAll('#rzr-mk button'),function(b){if(b.dataset.v!=='us')b.textContent=rname(b.dataset.v)});tgl('rzr-mk',mkt)}
+function local(c,B,S){var R=c.r,G,tax=0,parts=[],k=c.c,pp=$('rzr-pp-'+k);if(pp){var p=num('rzr-pp-'+k,0,1000)/100;if(p>=0.1)B=B*(1+p)}G=S-B;
+  if(G<=0){$('rzr-final').textContent=money(0);$('rzr-sub').innerHTML=G<0?F(L.cgt_loss_l,money(-G)):L.cgt_zero;$('rzr-miles').innerHTML='';$('rzr-ins').style.display='none';return}
+  if(R.t==='flat'){var al=$('rzr-al-'+k)?Math.min(G,num('rzr-al-'+k,0,1e12)):0,ex=R.hy?R.hy[+$('rzr-hy-'+k).value]:0,tb=(G-al)*(1-ex);tax=tb*R.r;
+    if(al>0)parts.push(F(L.cgt_free,money(al)));parts.push(F(L.cgt_at,money(tb),pr(R.r)))}
+  else{var base=$('rzr-oi-'+k)?num('rzr-oi-'+k,0,1e15):0;tax=ordTax(base+G,R.br)-ordTax(base,R.br);var lo=0;
+    R.br.forEach(function(b){var a=Math.max(0,Math.min(base+G,b[0])-Math.max(base,lo));if(a>0)parts.push(F(L.cgt_at,money(a),pr(b[1])));lo=b[0]})}
+  $('rzr-final').textContent=money(tax);$('rzr-sub').innerHTML=F(L.cgt_on,money(G))+(parts.length?' · '+parts.join(' · '):'');
+  $('rzr-miles').innerHTML=miles([[L.cgt_m_g,money(G)],[L.cgt_m_t,money(tax)],[L.cgt_m_r,pct(tax/G,1)],[L.cgt_m_k,money(S-tax)]]);$('rzr-ins').style.display='none'}
 function ordTax(ti,br){var t=0,lo=0;for(var i=0;i<br.length;i++){var hi=br[i][0];if(ti>lo)t+=(Math.min(ti,hi)-lo)*br[i][1];lo=hi}return t}
 function marg(ti,br){for(var i=0;i<br.length;i++)if(ti<=br[i][0])return br[i][1];return br[br.length-1][1]}
 function lt(base,G,T){var a0=Math.max(0,Math.min(base+G,T.lt[0])-base),a15=Math.max(0,Math.min(base+G,T.lt[1])-Math.max(base,T.lt[0]));return [a0,a15,G-a0-a15]}
-function calc(){var T=TX[$('rzr-st').value],B=num('rzr-buy',0,1e12),S=num('rzr-sell',0,1e12),INC=num('rzr-inc',0,1e12),dv=$('rzr-ded').value,D=dv===''?T.sd:num('rzr-ded',0,1e12);
+function calc(){if(MK!=='us'){local(LC.filter(function(x){return x.c===MK})[0],num('rzr-buy',0,1e12),num('rzr-sell',0,1e12));return}
+  var T=TX[$('rzr-st').value],B=num('rzr-buy',0,1e12),S=num('rzr-sell',0,1e12),INC=num('rzr-inc',0,1e12),dv=$('rzr-ded').value,D=dv===''?T.sd:num('rzr-ded',0,1e12);
   $('rzr-ded-n').textContent=F(L.cgt_sd,money(T.sd));var G=S-B,base=Math.max(0,INC-D),tax=0,parts=[];
   if(G<=0){$('rzr-final').textContent=money(0);$('rzr-sub').innerHTML=G<0?F(L.cgt_loss,money(-G)):L.cgt_zero;$('rzr-miles').innerHTML='';$('rzr-ins').style.display='none';return}
   if(HD==='s'){tax=ordTax(base+G,T.b)-ordTax(base,T.b);parts.push(F(L.cgt_ord,pct(marg(base+G,T.b),0)))}
@@ -916,8 +974,9 @@ function calc(){var T=TX[$('rzr-st').value],B=num('rzr-buy',0,1e12),S=num('rzr-s
   $('rzr-final').textContent=money(tax);$('rzr-sub').innerHTML=F(L.cgt_on,money(G))+' · '+parts.join(' · ');
   $('rzr-miles').innerHTML=miles([[L.cgt_m_g,money(G)],[L.cgt_m_t,money(tax)],[L.cgt_m_r,pct(tax/G,1)],[L.cgt_m_k,money(S-tax)]]);
   var ins='';if(HD==='s'){var b=lt(base,G,T),lv=b[1]*.15+b[2]*.2+niit;if(tax-lv>1)ins=F(L.cgt_i,money(lv),money(tax-lv))}$('rzr-ins').textContent=ins;$('rzr-ins').style.display=ins?'':'none'}
-['rzr-buy','rzr-sell','rzr-inc','rzr-ded'].forEach(function(i){$(i).addEventListener('input',calc)});$('rzr-st').onchange=calc;calc();
-""".replace("__TAX__", json.dumps(TAX))
+[].forEach.call(document.querySelectorAll('#rzr input'),function(e){e.addEventListener('input',calc)});[].forEach.call(document.querySelectorAll('#rzr select'),function(e){e.onchange=calc});
+if(LC.length)mkt(MK);else calc();
+""".replace("__TAX__", json.dumps(TAX)).replace("__LOC__", json.dumps([{"c": c, "cur": CUR_OF[c], "r": ru} for c, ru, _ in loc]))
     return body, js
 
 
@@ -1070,7 +1129,8 @@ def build(sd, out, lang, chrome_html, flip, shell, write, site, monthly_url, sto
     c0 = next((c for c in MKT.get(lang, MKT["en"])[0] if c != "us"), None) if lang != "en" else None
     ctx = {"cpi": cp, "mr": mr, "sy": sy_rows(sd), "stock_url": stock_url, "usd": usd, "date": date, "sector_label": sector_label,
            "inf_cc": ccs, "cpi0": cpis[ccs[0]], "curs": curs, "m": (lambda v, k=SC[curs[0]]: nice(v * k)),
-           "mloc": mortgage_local(sd, c0) if c0 else None}
+           "mloc": mortgage_local(sd, c0) if c0 else None,
+           "cgt_loc": [(c, CGT_RULES[c], L["cgt_loc"][c]) for c in CGT_SITE.get(lang, []) if c in L.get("cgt_loc", {})]}
     css = _css(sd, flip)
     jsL = json.dumps({k: v for k, v in L.items() if isinstance(v, str)}, ensure_ascii=False)
     pre = (f"var L={jsL},SEARCH={json.dumps(search)},QUOTES={json.dumps(quotes)},CURS={json.dumps(curs)},"

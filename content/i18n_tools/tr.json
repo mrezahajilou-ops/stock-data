@@ -415,5 +415,29 @@
  "inf_p1m": "Her ülke kendi resmî tüketici fiyat endeksini kullanır: ABD için Çalışma İstatistikleri Bürosu’nun CPI-U endeksi, euro bölgesi ülkeleri için Eurostat’ın uyumlaştırılmış endeksi (HICP), diğer ülkeler için OECD’nin derlediği ulusal endeks; aylık seri yoksa Dünya Bankası’nın yıllık verileri. Bir tutarın başka bir tarihteki değeri tutar × ikinci tarihteki endeks ÷ ilk tarihteki endekstir; ortalama yıllık oran ise ikisi arasındaki bileşik orandır.",
  "mtg_p3": "Yerel modda ABD’ye özgü emlak vergisi, konut sigortası, site aidatı (HOA) ve ABD ipotek sigortası hesaba katılmaz; kredi sigortasını kredi tutarının yıllık yüzdesi olarak ekleyebilirsiniz. Başlangıç faizi, Avrupa Merkez Bankası’nın o ülkedeki yeni konut kredileri için yayımladığı ortalama ya da bu ortalama yoksa merkez bankası politika faizidir.",
  "n_mtg_l": "Konut kredisi hesaplama",
- "mtg_sub_l": "Anapara, faiz ve isteğe bağlı kredi sigortasıyla aylık konut kredisi taksitiniz, toplam faiz ve kalan borcun yıl yıl nasıl azaldığı. Emlak vergisi, konut sigortası ve ipotek sigortasını eklemek için ABD piyasasına geçin."
+ "mtg_sub_l": "Anapara, faiz ve isteğe bağlı kredi sigortasıyla aylık konut kredisi taksitiniz, toplam faiz ve kalan borcun yıl yıl nasıl azaldığı. Emlak vergisi, konut sigortası ve ipotek sigortasını eklemek için ABD piyasasına geçin.",
+ "n_cgt_l": "Sermaye kazancı vergisi hesaplama",
+ "cgt_sub_l": "ABD hisselerini 2026'da kârla satarken ödenecek vergiyi ülkenizin kurallarına göre tahmin edin ya da ABD federal kurallarına geçin.",
+ "cgt_k_l": "Bu satışta tahmini vergi",
+ "cgt_free": "{0} vergiden muaf indirim",
+ "cgt_loss_l": "Bu <b>{0}</b> tutarında bir zarar: bu satışta vergi yok; zarar, ülkenizin kurallarına göre vergilendirilecek kazancı azaltabilir.",
+ "cgt_loc": {
+  "tr": {
+   "h": "Türkiye'de vergi nasıl hesaplanır (2026)",
+   "f": {
+    "oi": [
+     "Beyannameye girecek diğer gelir (₺)",
+     "yoksa 0"
+    ],
+    "pp": [
+     "Alıştan satışa Yİ-ÜFE artışı (%)",
+     "%10'un altındaysa dikkate alınmaz"
+    ]
+   },
+   "p": [
+    "Türkiye'de yerleşik kişilerin yurt dışı hisse satış kazancı değer artışı kazancıdır; yıllık beyannameyle, beyana giren diğer gelirlerle birlikte 2026 gelir vergisi tarifesine göre vergilenir: 190.000 ₺'ye kadar %15, 400.000 ₺'ye kadar %20, 1.000.000 ₺'ye kadar %27, 5.300.000 ₺'ye kadar %35, üzeri %40. Bu kazançta istisna ya da beyan sınırı yoktur. Alış ve satış bedeli işlem günlerindeki kurla TL'ye çevrilir; alış ayından satış ayına kadar Yİ-ÜFE artışı %10 veya üzerindeyse alış bedeli bu oranda artırılır.",
+    "Dahil değil: aynı yıl başka yabancı menkul kıymet satışlarından doğan zararların mahsubu, komisyonlar (alış bedeline ekleyebilirsiniz) ve yurt dışında ödenen verginin mahsubu."
+   ]
+  }
+ }
 }

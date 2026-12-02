@@ -415,5 +415,25 @@
  "inf_p1m": "Cada país usa su índice oficial de precios al consumidor: Estados Unidos el CPI-U de la Oficina de Estadísticas Laborales, los países de la zona euro el índice armonizado (IAPC) de Eurostat y los demás su índice nacional recopilado por la OCDE, o las cifras anuales del Banco Mundial cuando no hay serie mensual. El valor de una cantidad en otra fecha es cantidad × índice de la segunda fecha ÷ índice de la primera, y el ritmo anual medio es la tasa compuesta entre ambas.",
  "mtg_p3": "En el modo local no se incluyen el impuesto sobre la propiedad, el seguro de hogar, las cuotas de comunidad (HOA) ni el seguro hipotecario de EE. UU., y puedes añadir un seguro del préstamo como porcentaje anual del préstamo. El tipo inicial es la media del Banco Central Europeo para las nuevas hipotecas de ese país, o el tipo del banco central cuando no se publica esa media.",
  "n_mtg_l": "Calculadora de hipoteca",
- "mtg_sub_l": "Tu cuota mensual de hipoteca con capital, intereses y seguro del préstamo, el total de intereses y cómo baja la deuda año a año. Cambia al mercado de EE. UU. para añadir impuesto sobre la propiedad, seguro de hogar y seguro hipotecario."
+ "mtg_sub_l": "Tu cuota mensual de hipoteca con capital, intereses y seguro del préstamo, el total de intereses y cómo baja la deuda año a año. Cambia al mercado de EE. UU. para añadir impuesto sobre la propiedad, seguro de hogar y seguro hipotecario.",
+ "n_cgt_l": "Calculadora de impuestos sobre ganancias de capital",
+ "cgt_sub_l": "Calcula el impuesto por vender acciones de EE. UU. con ganancia en 2026 según las reglas de tu país, o cambia a las reglas federales de EE. UU.",
+ "cgt_k_l": "Impuesto estimado por esta venta",
+ "cgt_free": "{0} de mínimo exento",
+ "cgt_loss_l": "Es una pérdida de <b>{0}</b>: esta venta no paga impuesto, y la pérdida puede reducir las ganancias que tributan según las reglas de tu país.",
+ "cgt_loc": {
+  "es": {
+   "h": "Cómo se calcula el impuesto en España (2026)",
+   "f": {
+    "oi": [
+     "Otras rentas del ahorro este año (€)",
+     "intereses, dividendos, otras ganancias"
+    ]
+   },
+   "p": [
+    "En España la ganancia por vender acciones se integra en la base del ahorro, que en 2026 tributa por tramos: 19 % hasta 6.000 €, 21 % hasta 50.000 €, 23 % hasta 200.000 €, 27 % hasta 300.000 € y 30 % por encima. La ganancia se suma a tus otras rentas del ahorro del año (intereses, dividendos y otras ganancias), por eso puedes indicarlas.",
+    "No incluido: las escalas forales del País Vasco y Navarra, la compensación de pérdidas de años anteriores (hasta cuatro años) y la deducción por doble imposición internacional. Las compras y ventas se convierten a euros al tipo de cambio de cada fecha."
+   ]
+  }
+ }
 }

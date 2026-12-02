@@ -415,5 +415,37 @@
  "inf_p1m": "Cada país usa seu índice oficial de preços ao consumidor: os EUA o CPI-U do Departamento de Estatísticas do Trabalho, os países da zona do euro o índice harmonizado (IHPC) do Eurostat e os demais o índice nacional reunido pela OCDE, ou os números anuais do Banco Mundial quando não há série mensal. O valor de uma quantia em outra data é valor × índice da segunda data ÷ índice da primeira, e a taxa anual média é a taxa composta entre as duas.",
  "mtg_p3": "No modo local ficam de fora o imposto predial, o seguro residencial, a taxa de condomínio (HOA) e o seguro hipotecário dos EUA, e você pode incluir o seguro do financiamento como porcentagem anual do valor financiado. A taxa inicial é a média do Banco Central Europeu para novos financiamentos imobiliários no país ou, quando essa média não é publicada, a taxa básica de juros.",
  "n_mtg_l": "Calculadora de financiamento imobiliário",
- "mtg_sub_l": "A parcela mensal do seu financiamento imobiliário com amortização, juros e seguro, o total de juros e como o saldo devedor cai ano a ano. Mude para o mercado dos EUA para incluir imposto predial, seguro residencial e seguro hipotecário."
+ "mtg_sub_l": "A parcela mensal do seu financiamento imobiliário com amortização, juros e seguro, o total de juros e como o saldo devedor cai ano a ano. Mude para o mercado dos EUA para incluir imposto predial, seguro residencial e seguro hipotecário.",
+ "n_cgt_l": "Calculadora de imposto sobre ganho de capital",
+ "cgt_sub_l": "Estime o imposto ao vender ações americanas com lucro em 2026 pelas regras do seu país, ou mude para as regras federais dos EUA.",
+ "cgt_k_l": "Imposto estimado nesta venda",
+ "cgt_free": "{0} de faixa isenta",
+ "cgt_loss_l": "Isto é um prejuízo de <b>{0}</b>: não há imposto nesta venda, e a perda pode reduzir ganhos tributáveis conforme as regras do seu país.",
+ "cgt_loc": {
+  "br": {
+   "h": "Como o imposto é calculado no Brasil (2026)",
+   "p": [
+    "No Brasil, desde 2024 (Lei 14.754/2023), os ganhos com ações no exterior entram na declaração anual e pagam 15% sobre o resultado líquido do ano, sem a antiga isenção de R$ 35 mil por mês. O ganho é apurado em reais: os valores de compra e de venda são convertidos pelo câmbio de cada data.",
+    "Não incluído: perdas de outras operações e de anos anteriores, dividendos (também tributados a 15%) e o crédito do imposto pago no exterior, que pode ser abatido até o limite de 15%."
+   ]
+  },
+  "pt": {
+   "h": "Como o imposto é calculado em Portugal (2026)",
+   "f": {
+    "hy": [
+     "Tempo de detenção",
+     [
+      "menos de 2 anos",
+      "de 2 a 5 anos",
+      "de 5 a 8 anos",
+      "8 anos ou mais"
+     ]
+    ]
+   },
+   "p": [
+    "Em Portugal, o saldo anual entre mais-valias e menos-valias com ações é tributado à taxa autónoma de 28%. Pela Lei n.º 31/2024, nos valores admitidos à negociação em mercado regulamentado exclui-se 10% do ganho com mais de 2 anos de detenção, 20% a partir de 5 anos e 30% a partir de 8 anos, ou seja, taxas efetivas de 25,2%, 22,4% e 19,6%.",
+    "Não incluído: o englobamento opcional, o englobamento obrigatório para ativos detidos menos de 365 dias quando o rendimento coletável chega ao último escalão (86.634 € em 2026), a taxa adicional de solidariedade e o crédito por imposto pago no estrangeiro."
+   ]
+  }
+ }
 }

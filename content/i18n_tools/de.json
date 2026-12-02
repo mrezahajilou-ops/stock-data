@@ -415,5 +415,39 @@
  "inf_p1m": "Jedes Land nutzt seinen amtlichen Verbraucherpreisindex: die USA den CPI-U des Bureau of Labor Statistics, Länder der Eurozone den harmonisierten Index (HVPI) von Eurostat und die übrigen Länder ihren nationalen Index, wie ihn die OECD sammelt, oder die Jahreswerte der Weltbank, wenn es keine Monatsreihe gibt. Der Wert eines Betrags zu einem anderen Datum ist Betrag × Index am zweiten Datum ÷ Index am ersten, und die durchschnittliche Jahresrate ist die Zinseszinsrate dazwischen.",
  "mtg_p3": "Im lokalen Modus entfallen die US-Grundsteuer, die Gebäudeversicherung, HOA-Gebühren und die US-Hypothekenversicherung; eine Restschuldversicherung können Sie als Jahresprozentsatz des Kredits ergänzen. Der Startzins ist der Durchschnittszins der Europäischen Zentralbank für neue Wohnungsbaukredite in diesem Land oder, wo es diesen Wert nicht gibt, der Leitzins.",
  "n_mtg_l": "Baufinanzierungsrechner",
- "mtg_sub_l": "Ihre monatliche Rate für einen Baukredit mit Tilgung, Zinsen und optionaler Restschuldversicherung, die Gesamtzinsen und wie die Restschuld Jahr für Jahr sinkt. Wechseln Sie zum US-Markt, um Grundsteuer, Gebäudeversicherung und Kreditversicherung einzubeziehen."
+ "mtg_sub_l": "Ihre monatliche Rate für einen Baukredit mit Tilgung, Zinsen und optionaler Restschuldversicherung, die Gesamtzinsen und wie die Restschuld Jahr für Jahr sinkt. Wechseln Sie zum US-Markt, um Grundsteuer, Gebäudeversicherung und Kreditversicherung einzubeziehen.",
+ "n_cgt_l": "Kapitalertragsteuer-Rechner",
+ "cgt_sub_l": "Schätzen Sie die Steuer auf Gewinne aus dem Verkauf von US-Aktien 2026 nach den Regeln Ihres Landes oder wechseln Sie zu den US-Bundesregeln.",
+ "cgt_k_l": "Geschätzte Steuer auf diesen Verkauf",
+ "cgt_free": "{0} steuerfreier Freibetrag",
+ "cgt_loss_l": "Das ist ein Verlust von <b>{0}</b>: keine Steuer auf diesen Verkauf, und der Verlust kann nach den Regeln Ihres Landes steuerpflichtige Gewinne mindern.",
+ "cgt_loc": {
+  "de": {
+   "h": "So wird die Steuer in Deutschland berechnet (2026)",
+   "f": {
+    "al": [
+     "Noch freier Sparer-Pauschbetrag (€)",
+     "2.000 € bei Zusammenveranlagung"
+    ]
+   },
+   "p": [
+    "Kursgewinne aus Aktien unterliegen der Abgeltungsteuer von 25 % zuzüglich 5,5 % Solidaritätszuschlag, zusammen 26,375 %. Der Sparer-Pauschbetrag von 1.000 € (2.000 € bei Zusammenveranlagung) bleibt steuerfrei; tragen Sie ein, wie viel davon in diesem Jahr noch frei ist. Verluste aus Aktienverkäufen lassen sich nur mit Gewinnen aus Aktienverkäufen verrechnen.",
+    "Nicht enthalten: Kirchensteuer (8 % oder 9 % der Abgeltungsteuer; der Gesamtsatz steigt dann auf rund 27,8 % bzw. 28,0 %), die Günstigerprüfung und ausländische Quellensteuer. Kauf- und Verkaufspreis werden zum Kurs am jeweiligen Tag in Euro umgerechnet."
+   ]
+  },
+  "at": {
+   "h": "So wird die Steuer in Österreich berechnet (2026)",
+   "p": [
+    "In Österreich unterliegen Kursgewinne aus Aktien der Kapitalertragsteuer (KESt) von 27,5 %. Einen Freibetrag gibt es nicht. Verluste können im selben Jahr mit Gewinnen aus Kapitalvermögen ausgeglichen werden.",
+    "Nicht enthalten: die Regelbesteuerungsoption und ausländische Quellensteuer. Bei einem ausländischen Broker ohne Steuerabzug sind die Gewinne in der Einkommensteuererklärung anzugeben."
+   ]
+  },
+  "ch": {
+   "h": "So wird die Steuer in der Schweiz berechnet (2026)",
+   "p": [
+    "In der Schweiz sind Kapitalgewinne aus dem privaten Vermögen bei der Einkommenssteuer steuerfrei. Das gilt nicht, wenn die Steuerverwaltung Sie als gewerbsmässigen Wertschriftenhändler einstuft, etwa bei sehr häufigem Handel, kurzer Haltedauer oder Handel auf Kredit; dann gilt der Gewinn als Einkommen.",
+    "Dividenden bleiben einkommenssteuerpflichtig, und das Wertschriftenvermögen unterliegt der kantonalen Vermögenssteuer. Beides ist hier nicht enthalten."
+   ]
+  }
+ }
 }

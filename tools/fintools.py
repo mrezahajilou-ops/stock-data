@@ -145,14 +145,14 @@ EN = {
  "mtg_t_b": "Balance", "mtg_t_i": "Interest paid", "mtg_t_p": "Principal paid", "mtg_share_t": "Mortgage calculator",
 
  # ---- retirement
- "fire_sub": "How much money do you need to stop working, and at what age will your savings get there? Based on the 4% rule from the Trinity study, in today’s dollars.",
+ "fire_sub": "How much money do you need to stop working, and at what age will your savings get there? Based on the 4% rule from the Trinity study, in today’s money.",
  "fire_age": "Your age", "fire_sv": "Savings and investments now ($)", "fire_mo": "Invested every month ($)", "fire_sp": "Yearly spending in retirement ($)",
  "fire_spn": "in today’s money", "fire_ret": "Investment return (% a year)", "fire_retn": "before inflation", "fire_inf": "Inflation (% a year)",
  "fire_wr": "Withdrawal rate (%)", "fire_wrn": "4% = the classic rule", "fire_ss": "Other income in retirement ($ a year)", "fire_ssn": "e.g. Social Security, pension",
- "fire_aria": "Savings compared with the amount needed", "fire_l_v": "Your savings (today’s dollars)", "fire_l_n": "Amount needed",
+ "fire_aria": "Savings compared with the amount needed", "fire_l_v": "Your savings (in today’s money)", "fire_l_n": "Amount needed",
  "fire_h2": "How the retirement number is found",
  "fire_p1": "The amount you need is your yearly spending (minus any other retirement income) divided by the withdrawal rate: at 4%, that is 25 times what you spend. The 4% figure comes from the 1998 Trinity study of US stocks and bonds, which found that withdrawing 4% of a portfolio in the first year and raising it with inflation lasted 30 years in most historical periods. For retirements longer than 30 years many planners use 3.5% or less.",
- "fire_p2": "Everything is shown in today’s dollars: savings grow by the return minus inflation. Taxes, fees and changes in your spending are not included.",
+ "fire_p2": "Everything is shown in today’s money: savings grow by the return minus inflation. Taxes, fees and changes in your spending are not included.",
  "fire_k": "You need about", "fire_have": "You already have enough to cover this spending", "fire_hit": "Your savings reach it at age <b>{0}</b>, in {1} years",
  "fire_never": "At these numbers your savings do not reach it by age 90", "fire_at": "Savings at {0}", "fire_inc": "Yearly income at age {0}",
  "fire_i": "To get there by age {0} instead, you would need to invest about {1} a month.",
@@ -199,7 +199,45 @@ EN = {
  "goal_i": "Of the {0} at the end, {1} is money you put in and {2} is interest.", "goal_t_v": "Saved", "goal_t_in": "Put in", "goal_share_t": "Savings goal calculator",
 }
 
+EN.update({
+ "cur": "Currency", "inf_cc": "Country",
+ "inf_sub2": "What is money from an earlier month or year worth today? Pick a country, enter an amount and two dates, and see how much prices rose according to that country’s official consumer price index.",
+ "inf_src": "Source: {0}.", "inf_yr": "Only yearly figures are published for this country, so the dates are years.",
+ "src_bls": "US Bureau of Labor Statistics (CPI-U)", "src_oecd": "OECD, national consumer price index", "src_eu": "Eurostat, harmonised consumer price index (HICP)",
+ "src_oecd_eu": "Eurostat (HICP) from 1996, national consumer price index (OECD) before that", "src_wb": "World Bank, consumer price index (yearly)",
+ "mtg_mk": "Market", "mtg_us": "United States", "mtg_lins": "Loan insurance (% a year)", "mtg_linsn": "of the loan amount; 0 if none",
+ "mtg_s_lins": "loan insurance {0}", "mtg_lrate": "Average rate on new home loans ({0}): {1} · {2}, ECB",
+ "mtg_prate": "Central bank rate ({0}): {1} · {2}. Home-loan rates differ, so type the rate your bank offers.",
+ "mtg_norate": "Type the rate your bank offers.",
+ "n_mtg_l": "Mortgage calculator",
+ "mtg_sub_l": "Your monthly home-loan payment with principal, interest and optional loan insurance, the total interest over the loan and how the balance falls year by year. Switch to the US market to add property tax, home insurance and mortgage insurance.",
+ "inf_p1m": "Each country uses its official consumer price index: the US the CPI-U from the Bureau of Labor Statistics, euro-area countries the harmonised index (HICP) from Eurostat, and other countries their national index as collected by the OECD, or the World Bank’s yearly figures where no monthly series is available. The value of an amount at another date is the amount × index at the second date ÷ index at the first date, and the average yearly rate is the compound rate between the two.",
+ "mtg_p3": "In the local mode, US property tax, home insurance, HOA fees and US mortgage insurance are left out, and you can add loan insurance as a yearly percentage of the loan. The starting rate is the European Central Bank’s average for new home loans in that country, or the central bank rate where no such average is published.",
+})
+
 LIST_KEYS = {"sy_th", "mtg_th", "avg_th"}
+
+# Local markets per site language: the countries of the inflation calculator (and the local mortgage mode, first
+# non-US country) and the currencies of the money tools. Stock tools always stay in US dollars.
+MKT = {"en": (["us", "gb", "ca"], ["USD", "EUR", "GBP"]), "fr": (["fr"], ["EUR", "USD"]),
+       "es": (["es", "mx", "co", "cl"], ["EUR", "MXN", "USD"]), "pt": (["br", "pt"], ["BRL", "EUR", "USD"]),
+       "de": (["de", "at", "ch"], ["EUR", "CHF", "USD"]), "it": (["it"], ["EUR", "USD"]), "tr": (["tr"], ["TRY", "USD", "EUR"]),
+       "ja": (["jp"], ["JPY", "USD"]), "ko": (["kr"], ["KRW", "USD"]), "id": (["id"], ["IDR", "USD"]), "vi": (["vn"], ["VND", "USD"]),
+       "ar": (["sa", "ae", "eg"], ["SAR", "AED", "EGP", "USD"]), "fa": (["us"], ["USD", "EUR"])}
+CUR_OF = {"us": "USD", "gb": "GBP", "ca": "CAD", "au": "AUD", "fr": "EUR", "de": "EUR", "at": "EUR", "it": "EUR", "es": "EUR", "pt": "EUR",
+          "ie": "EUR", "ch": "CHF", "br": "BRL", "mx": "MXN", "co": "COP", "cl": "CLP", "ar": "ARS", "tr": "TRY", "jp": "JPY", "kr": "KRW",
+          "id": "IDR", "vn": "VND", "sa": "SAR", "ae": "AED", "eg": "EGP"}
+# rough size of one US dollar in each currency, only to scale the example amounts and input limits (never to convert results)
+SC = {"USD": 1, "EUR": 1, "GBP": 1, "CHF": 1, "CAD": 1.4, "AUD": 1.5, "BRL": 5, "MXN": 20, "COP": 4000, "CLP": 900, "ARS": 1000, "TRY": 40,
+      "JPY": 150, "KRW": 1400, "IDR": 16000, "VND": 25000, "SAR": 4, "AED": 4, "EGP": 50}
+
+
+def nice(v):
+    """Example amounts in another currency: two significant figures (10,000 dollars -> 160,000,000 rupiah)."""
+    if v <= 0:
+        return 0
+    p = 10 ** (len(str(int(v))) - 2)
+    return int(round(v / p) * p) if p >= 1 else round(v, 2)
 
 
 def strings(sd, lang):
@@ -324,6 +362,43 @@ def cpi(sd):
             {"r30": f["MORTGAGE30US"][-1][1], "r15": f["MORTGAGE15US"][-1][1], "d": f["MORTGAGE30US"][-1][0]})
 
 
+def _housing(sd, name):
+    r = subprocess.run(["git", "-C", sd, "show", "origin/housing:" + name], capture_output=True)
+    try:
+        return json.loads(r.stdout) if r.returncode == 0 else None
+    except ValueError:
+        return None
+
+
+SRC_CODE = {"OECD": "oecd", "Eurostat (HICP)": "eu", "OECD + Eurostat (HICP)": "oecd_eu", "World Bank": "wb"}
+
+
+def cpi_local(sd, ccs, us):
+    """{cc: {"f": "M"|"Y", "s": [[ym, index]], "src": code}} for the site's countries; the US uses the BLS series (CPI-U)."""
+    d = (_housing(sd, "housing_cpi.json") or {}).get("c", {})
+    out = {}
+    for c in ccs:
+        if c == "us":
+            out[c] = {"f": "M", "s": us, "src": "bls"}
+        elif c in d and len(d[c]["s"]) >= 10:
+            v = d[c]
+            out[c] = {"f": v["f"], "s": [[k, _sig(x)] for k, x in v["s"]], "src": SRC_CODE.get(v["src"], "oecd")}
+    if not out:
+        out["us"] = {"f": "M", "s": us, "src": "bls"}
+    return out
+
+
+def mortgage_local(sd, cc):
+    """The local mortgage mode: the euro-area average rate on new home loans (ECB), else the central bank rate, else none."""
+    h = _housing(sd, "housing_%s.json" % cc) or {}
+    rt = h.get("rates") or {}
+    for key, k in (("New mortgage lending rate", "ecb"), ("Central bank policy rate", "cb")):
+        v = [x for x in (rt.get(key) or []) if isinstance(x, list) and len(x) == 2 and x[1] is not None]
+        if v:
+            return {"cc": cc, "cur": CUR_OF[cc], "rate": v[-1][1], "d": v[-1][0], "k": k}
+    return {"cc": cc, "cur": CUR_OF[cc], "rate": None, "d": "", "k": ""}
+
+
 def sy_rows(sd, n=500):
     rows = []
     for t, d in _stocks(sd):
@@ -366,6 +441,7 @@ TOOL_CSS = """
 #rzr .fld input,#rzr .fld select{width:100%;box-sizing:border-box;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px;font-weight:700;color:var(--ink);outline:none}
 #rzr .fld input:focus,#rzr .fld select:focus{border-color:var(--gold)}
 #rzr .fld .nm{font-size:12.5px;color:var(--mut);margin-top:4px;min-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rzr .inputs>*{min-width:0}#rzr .fld .nm.wrap{white-space:normal;line-height:1.4}
 #rzr .chips{margin-top:12px}#rzr .chip{cursor:pointer}#rzr .chip.on{border-color:var(--gold);color:var(--gold)}
 #rzr .hero{text-align:center;padding:22px 14px}
 #rzr .hero .k{color:var(--mut);font-size:15px}
@@ -422,11 +498,22 @@ LIB = r"""
 var $=function(i){return document.getElementById(i)},LOC=L._loc;
 function F(s){var a=arguments;return String(s).replace(/\{(\d)\}/g,function(m,i){return a[+i+1]})}
 function fmt(n,d){return Number(n).toLocaleString(LOC,{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
-function money(v,d){d=d||0;return new Intl.NumberFormat(LOC,{style:'currency',currency:'USD',currencyDisplay:'narrowSymbol',minimumFractionDigits:d,maximumFractionDigits:d}).format(d?v:Math.round(v))}
-function short(v){if(Math.abs(v)<1000)return money(v);return new Intl.NumberFormat(LOC,{style:'currency',currency:'USD',currencyDisplay:'narrowSymbol',notation:'compact',maximumFractionDigits:Math.abs(v)>=1e4&&String(Math.round(v)).length%3!==1?0:1}).format(v)}
+var CUR='USD';function cdig(){try{return new Intl.NumberFormat('en',{style:'currency',currency:CUR}).resolvedOptions().maximumFractionDigits}catch(e){return 2}}
+function money(v,d){d=Math.min(d||0,cdig());return new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,currencyDisplay:'narrowSymbol',minimumFractionDigits:d,maximumFractionDigits:d}).format(d?v:Math.round(v))}
+function short(v){if(Math.abs(v)<1000)return money(v);return new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,currencyDisplay:'narrowSymbol',notation:'compact',maximumFractionDigits:Math.abs(v)>=1e4&&String(Math.round(v)).length%3!==1?0:1}).format(v)}
 function pct(v,d,sign){return new Intl.NumberFormat(LOC,{style:'percent',minimumFractionDigits:d==null?1:d,maximumFractionDigits:d==null?1:d,signDisplay:sign?'exceptZero':'auto'}).format(v)}
 function mlabel(y,m){return new Date(Date.UTC(y,m,15)).toLocaleDateString(LOC,{month:'short',year:'numeric',timeZone:'UTC'})}
-function num(id,lo,hi){var v=parseFloat($(id).value);if(isNaN(v))v=0;return Math.max(lo,Math.min(hi,v))}
+function num(id,lo,hi){var e=$(id),v=parseFloat(e.value);if(isNaN(v))v=0;if(e.dataset.m)hi*=SC[CUR]||1;return Math.max(lo,Math.min(hi,v))}
+function csym(c){try{var p=new Intl.NumberFormat(LOC,{style:'currency',currency:c,currencyDisplay:'narrowSymbol'}).formatToParts(0).filter(function(x){return x.type==='currency'})[0];return p?p.value:c}catch(e){return c}}
+function cname(c){try{return new Intl.DisplayNames([LOC],{type:'currency'}).of(c)}catch(e){return c}}
+function rname(c){try{return new Intl.DisplayNames([LOC],{type:'region'}).of(c.toUpperCase())}catch(e){return c}}
+function nice(v){if(v<=0)return 0;var p=Math.pow(10,String(Math.round(v)).length-2);return p>=1?Math.round(v/p)*p:Math.round(v*100)/100}
+function relabel(){[].forEach.call(document.querySelectorAll('#rzr .fld label'),function(l){if(l.dataset.t==null)l.dataset.t=l.textContent;if(l.dataset.t.indexOf('$')>-1)l.textContent=l.dataset.t.split('$').join(csym(CUR))})}
+function setcur(c,cb){var k=(SC[c]||1)/(SC[CUR]||1);if(c!==CUR)[].forEach.call(document.querySelectorAll('#rzr input[data-m]'),function(e){e.value=nice(parseFloat(e.value||0)*k)});CUR=c;relabel();
+  [].forEach.call(document.querySelectorAll('#rzr-cur button'),function(b){b.classList.toggle('on',b.dataset.v===c)});if(cb)cb()}
+function curbar(cb){CUR=CURS[0];var w=$('rzr-cur');if(w&&CURS.length>1){w.innerHTML=CURS.map(function(c){return '<button type="button" data-v="'+c+'">'+csym(c)+' '+cname(c)+'</button>'}).join('');
+  tgl('rzr-cur',function(v){setcur(v,cb);try{localStorage.setItem('rz_cur',v)}catch(e){}})}
+  var sv=null;try{sv=localStorage.getItem('rz_cur')}catch(e){}setcur(CURS[0]);if(sv&&sv!==CURS[0]&&CURS.indexOf(sv)>-1)setcur(sv)}
 function miles(a){return a.map(function(x){return '<div class="mile"><div class="y">'+x[0]+'</div><div class="v">'+x[1]+'</div></div>'}).join('')}
 function tgl(id,cb){[].forEach.call(document.querySelectorAll('#'+id+' button'),function(b){b.onclick=function(){[].forEach.call(document.querySelectorAll('#'+id+' button'),function(x){x.classList.toggle('on',x===b)});cb(b.dataset.v)}})}
 function chart(svg,tip,pts,ser,xl,tipf,bars){
@@ -469,8 +556,16 @@ def fld(id_, label, inp, note="&nbsp;"):
     return f'<div class="fld"><label for="{id_}">{label}</label>{inp}<div class="nm" id="{id_}-n">{note}</div></div>'
 
 
-def num_in(id_, val, step="1", lo="0", hi=None, mode="decimal"):
-    return (f'<input id="{id_}" type="number" min="{lo}"' + (f' max="{hi}"' if hi else "") + f' step="{step}" value="{val}" inputmode="{mode}">')
+def num_in(id_, val, step="1", lo="0", hi=None, mode="decimal", m=None):
+    """m: the page's money scaler (ctx["m"]); the amount is then an example in the site's first currency and rescales with the currency."""
+    if m:
+        val, step = m(val), m(step)
+    return (f'<input id="{id_}" type="number" min="{lo}"' + (f' max="{hi}"' if hi else "") + f' step="{step}" value="{val}" inputmode="{mode}"'
+            + (' data-m="1"' if m else "") + '>')
+
+
+def curfld(L, ctx):
+    return f'<div class="fld"><label>{L["cur"]}</label><div class="tgl" id="rzr-cur"></div><div class="nm">&nbsp;</div></div>' if len(ctx["curs"]) > 1 else ""
 
 
 def legend(items):
@@ -573,9 +668,9 @@ $('rzr-t').addEventListener('change',pick);$('rzr-t').addEventListener('keydown'
 
 
 def p_ci(L, ctx):
-    body = (f'<h1>{ICON["ci"]} {L["n_ci"]}</h1><p class="sub">{L["ci_sub"]}</p><div class="card"><div class="inputs">'
-            + fld("rzr-p", L["ci_p"], num_in("rzr-p", 10000, "100", mode="numeric"))
-            + fld("rzr-c", L["ci_c"], num_in("rzr-c", 300, "50", mode="numeric"))
+    body = (f'<h1>{ICON["ci"]} {L["n_ci"]}</h1><p class="sub">{L["ci_sub"]}</p><div class="card"><div class="inputs">' + curfld(L, ctx)
+            + fld("rzr-p", L["ci_p"], num_in("rzr-p", 10000, 100, mode="numeric", m=ctx["m"]))
+            + fld("rzr-c", L["ci_c"], num_in("rzr-c", 300, 50, mode="numeric", m=ctx["m"]))
             + fld("rzr-r", L["ci_r"], num_in("rzr-r", 7, "0.1", "0", "50"))
             + fld("rzr-n", L["ci_n"], num_in("rzr-n", 25, "1", "1", "60", "numeric"), L["ci_nn"])
             + f'</div><div style="margin-top:14px" class="fld"><label>{L["ci_f"]}</label><div class="tgl" id="rzr-f">'
@@ -594,37 +689,51 @@ function calc(){var P=num('rzr-p',0,1e10),C=num('rzr-c',0,1e8),R=num('rzr-r',0,5
   var ins=R>0&&E.v>0?F(L.ci_i,pct(E.ti/E.v,0),pct(R,1),fmt(Math.log(2)/Math.log(1+eff),1)):'';$('rzr-ins').textContent=ins;$('rzr-ins').style.display=ins?'':'none';
   $('rzr-tb').innerHTML=pts.slice(1).map(function(x){return '<tr><td>'+x.y+'</td><td>'+money(x.inv)+'</td><td>'+money(x.i)+'</td><td>'+money(x.ti)+'</td><td><b>'+money(x.v)+'</b></td></tr>'}).join('');
   chart($('rzr-svg'),$('rzr-tip'),pts,[{k:'v',c:'#4FA37A',w:3},{k:'inv',c:'#8A8F99',d:1}],function(k){return k?F(L.yr,k):L.now},function(k){var x=pts[k];return '<b>'+F(L.year_n,x.y)+'</b><br>'+L.ci_t_v+': <b>'+money(x.v)+'</b><br>'+L.ci_t_in+': '+money(x.inv)+'<br>'+L.ci_t_i+': '+money(x.ti)})}
-['rzr-p','rzr-c','rzr-r','rzr-n'].forEach(function(i){$(i).addEventListener('input',calc)});share('rzr-share',L.ci_share_t);calc();onResize(calc);
+['rzr-p','rzr-c','rzr-r','rzr-n'].forEach(function(i){$(i).addEventListener('input',calc)});share('rzr-share',L.ci_share_t);curbar(calc);calc();onResize(calc);
 """
     return body, js
 
 
 def p_inf(L, ctx):
-    body = (f'<h1>{ICON["inf"]} {L["n_inf"]}</h1><p class="sub">{L["inf_sub"]}</p><div class="card"><div class="inputs">'
+    ccs = ctx["inf_cc"]
+    sel = ""
+    if len(ccs) > 1:
+        sel = (f'<div class="fld"><label for="rzr-cc">{L["inf_cc"]}</label><select id="rzr-cc">'
+               + "".join(f'<option value="{c}" data-cur="{CUR_OF[c]}">{c.upper()}</option>' for c in ccs) + '</select><div class="nm" id="rzr-cc-n">&nbsp;</div></div>')
+    body = (f'<h1>{ICON["inf"]} {L["n_inf"]}</h1><p class="sub">{L["inf_sub" if ccs == ["us"] else "inf_sub2"]}</p><div class="card"><div class="inputs">' + sel
             + fld("rzr-a", L["inf_a"], num_in("rzr-a", 100, "1"))
             + fld("rzr-fy", L["inf_from"], '<select id="rzr-fy"></select>')
             + fld("rzr-ty", L["inf_to"], '<select id="rzr-ty"></select>', "")
             + f'<div class="fld"><label>&nbsp;</label><button class="btn ghost" id="rzr-sw" type="button" style="width:100%">{L["inf_sw"]}</button><div class="nm">&nbsp;</div></div>'
             + '</div></div>' + hero() + '<div class="card">' + CHART.format(L["inf_aria"]) + legend([("#C9A961", L["inf_leg"])])
-            + '<div class="grid4" id="rzr-miles"></div></div>' + SHARE.format(L["share"]) + explain(L, "inf"))
+            + '<div class="grid4" id="rzr-miles"></div><p class="note" id="rzr-src"></p></div>' + SHARE.format(L["share"])
+            + (explain(L, "inf") if ccs == ["us"] else f'<div class="card explain"><h2>{L["inf_h2"]}</h2><p>{L["inf_p1m"]}</p><p>{L["inf_p2"]}</p></div>'))
     js = r"""
-var C=__CPI__;function lb(i){var s=C[i][0];return mlabel(+s.slice(0,4),+s.slice(5,7)-1)}
-var o='';for(var i=C.length-1;i>=0;i--)o+='<option value="'+i+'">'+lb(i)+'</option>';$('rzr-fy').innerHTML=o;$('rzr-ty').innerHTML=o;
-var last=C.length-1;$('rzr-ty').value=last;$('rzr-fy').value=Math.max(0,last-12*20);$('rzr-ty-n').textContent=F(L.inf_latest,lb(last));
-var h=location.hash.slice(1).split('~');if(h.length>=3){var f0=C.findIndex(function(x){return x[0]===h[1]}),t0=C.findIndex(function(x){return x[0]===h[2]});if(+h[0]>=0)$('rzr-a').value=+h[0];if(f0>=0)$('rzr-fy').value=f0;if(t0>=0)$('rzr-ty').value=t0}
-function calc(){var A=num('rzr-a',0,1e12),f=+$('rzr-fy').value,t=+$('rzr-ty').value,r=C[t][1]/C[f][1],yrs=Math.abs(t-f)/12,v=A*r;
+var D={},CC=__CC0__,S,C,Y,last;D[CC]=__CPI0__;
+var SRC={bls:L.src_bls,oecd:L.src_oecd,eu:L.src_eu,oecd_eu:L.src_oecd_eu,wb:L.src_wb};
+function lb(i){var s=C[i][0];return Y?new Date(Date.UTC(+s.slice(0,4),6,1)).toLocaleDateString(LOC,{year:'numeric',timeZone:'UTC'}):mlabel(+s.slice(0,4),+s.slice(5,7)-1)}
+function load(cc){S=D[cc];C=S.s;Y=S.f==='Y';last=C.length-1;var c0=CUR;CUR=$('rzr-cc')?$('rzr-cc').selectedOptions[0].dataset.cur:CURS[0];relabel();
+  if(c0!==CUR)$('rzr-a').value=nice(parseFloat($('rzr-a').value||0)*(SC[CUR]||1)/(SC[c0]||1));var o='';for(var i=last;i>=0;i--)o+='<option value="'+i+'">'+lb(i)+'</option>';$('rzr-fy').innerHTML=o;$('rzr-ty').innerHTML=o;
+  $('rzr-ty').value=last;$('rzr-fy').value=Math.max(0,last-(Y?20:240));$('rzr-ty-n').textContent=F(L.inf_latest,lb(last));
+  $('rzr-src').textContent=F(L.inf_src,SRC[S.src]||S.src)+(Y?' '+L.inf_yr:'')}
+function pick(cc,cb){if(D[cc]){load(cc);cb&&cb();return}fetch('/assets/cpi/'+cc+'.json').then(function(r){return r.json()}).then(function(d){D[cc]=d;load(cc);cb&&cb()}).catch(function(){})}
+if($('rzr-cc')){[].forEach.call($('rzr-cc').options,function(o){o.textContent=rname(o.value)});$('rzr-cc').onchange=function(){pick(this.value,calc)}}
+load(CC);
+var h=location.hash.slice(1).split('~');function hash(){if(h.length>=3){var f0=C.findIndex(function(x){return x[0]===h[1]}),t0=C.findIndex(function(x){return x[0]===h[2]});if(+h[0]>=0)$('rzr-a').value=+h[0];if(f0>=0)$('rzr-fy').value=f0;if(t0>=0)$('rzr-ty').value=t0}}
+function calc(){var A=num('rzr-a',0,1e15),f=+$('rzr-fy').value,t=+$('rzr-ty').value,r=C[t][1]/C[f][1],yrs=Math.abs(t-f)/(Y?1:12),v=A*r;
   $('rzr-k').innerHTML=F(L.inf_k,money(A,A%1?2:0),lb(f));$('rzr-final').textContent=F(L.inf_v,money(v,v<1000?2:0),lb(t));
   var up=Math.max(C[t][1],C[f][1])/Math.min(C[t][1],C[f][1])-1,later=t>=f?C[t][1]>=C[f][1]:C[f][1]>=C[t][1],avg=yrs>0?Math.pow(1+up,1/yrs)-1:0;
   $('rzr-sub').innerHTML=F(later?L.inf_rose:L.inf_fell,pct(up,1))+(yrs>=1?F(L.inf_avg,pct(avg,2),fmt(yrs,yrs%1?1:0)):'');
   var a=Math.min(f,t),b=Math.max(f,t),pts=[];for(var i=a;i<=b;i++)pts.push({i:i,v:A*C[i][1]/C[f][1]});
   var step=Math.max(1,Math.round(pts.length/240)),P=pts.filter(function(x,k){return k%step===0||k===pts.length-1});
   chart($('rzr-svg'),$('rzr-tip'),P,[{k:'v',c:'#C9A961',w:3}],function(k){return C[P[k].i][0].slice(0,4)},function(k){return '<b>'+lb(P[k].i)+'</b><br>'+money(P[k].v,2)});
-  var dec=[];for(var y=+C[0][0].slice(0,4);y<=+C[last][0].slice(0,4);y+=10){var j=C.findIndex(function(x){return x[0]===y+'-01'});if(j>=0)dec.push(j)}
-  $('rzr-miles').innerHTML=dec.slice(-4).map(function(j){return '<div class="mile"><div class="y">'+F(L.inf_m,money(100),lb(j))+'</div><div class="v">'+money(100*C[last][1]/C[j][1])+'</div><div class="y">'+L.inf_today+'</div></div>'}).join('');
-  try{history.replaceState(null,'','#'+A+'~'+C[f][0]+'~'+C[t][0])}catch(e){}}
+  var dec=[];for(var y=+C[0][0].slice(0,4);y<=+C[last][0].slice(0,4);y+=10){var j=C.findIndex(function(x){return x[0]===y+(Y?'-12':'-01')});if(j>=0)dec.push(j)}
+  var u=nice(100*(SC[CUR]||1));$('rzr-miles').innerHTML=dec.slice(-4).map(function(j){return '<div class="mile"><div class="y">'+F(L.inf_m,money(u),lb(j))+'</div><div class="v">'+money(u*C[last][1]/C[j][1])+'</div><div class="y">'+L.inf_today+'</div></div>'}).join('');
+  try{history.replaceState(null,'','#'+A+'~'+C[f][0]+'~'+C[t][0]+(CC!==(($('rzr-cc')||{}).value||CC)?'~'+$('rzr-cc').value:''))}catch(e){}}
 $('rzr-a').addEventListener('input',calc);$('rzr-fy').onchange=calc;$('rzr-ty').onchange=calc;
-$('rzr-sw').onclick=function(){var x=$('rzr-fy').value;$('rzr-fy').value=$('rzr-ty').value;$('rzr-ty').value=x;calc()};share('rzr-share',L.inf_share_t);calc();onResize(calc);
-""".replace("__CPI__", json.dumps(ctx["cpi"], separators=(",", ":")))
+$('rzr-sw').onclick=function(){var x=$('rzr-fy').value;$('rzr-fy').value=$('rzr-ty').value;$('rzr-ty').value=x;calc()};share('rzr-share',L.inf_share_t);
+if(h[3]&&$('rzr-cc')&&D[h[3]]===undefined&&[].some.call($('rzr-cc').options,function(o){return o.value===h[3]})){$('rzr-cc').value=h[3];pick(h[3],function(){hash();calc()})}else{hash();calc()}onResize(calc);
+""".replace("__CPI0__", json.dumps(ctx["cpi0"], separators=(",", ":"))).replace("__CC0__", json.dumps(ccs[0]))
     return body, js
 
 
@@ -661,53 +770,68 @@ H.forEach(function(th,i){th.onclick=function(){sort(i)}});$('rzr-sec').onchange=
 
 
 def p_mtg(L, ctx):
-    mr = ctx["mr"]
-    body = (f'<h1>{ICON["mtg"]} {L["n_mtg"]}</h1><p class="sub">{L["mtg_sub"]}</p><div class="card"><div class="inputs">'
-            + fld("rzr-hp", L["mtg_hp"], num_in("rzr-hp", 420000, "5000", mode="numeric"))
+    mr, ml, m = ctx["mr"], ctx["mloc"], ctx["m"]
+    def w(cls, h):   # US-only / local-only fields
+        return h.replace('<div class="fld">', f'<div class="fld {cls}">', 1)
+    mk = ""
+    if ml:
+        mk = (f'<div style="margin-bottom:14px" class="fld"><label>{L["mtg_mk"]}</label><div class="tgl" id="rzr-mk"><button type="button" data-v="l" class="on">{ml["cc"].upper()}</button>'
+              f'<button type="button" data-v="us">{L["mtg_us"]}</button></div></div>')
+    r0 = (ml["rate"] if ml["rate"] is not None else "") if ml else mr["r30"]
+    body = (f'<h1>{ICON["mtg"]} {L["n_mtg_l" if ml else "n_mtg"]}</h1><p class="sub">{L["mtg_sub_l" if ml else "mtg_sub"]}</p><div class="card">{mk}<div class="inputs">'
+            + fld("rzr-hp", L["mtg_hp"], num_in("rzr-hp", 420000, 5000, mode="numeric", m=m))
             + fld("rzr-dp", L["mtg_dp"], num_in("rzr-dp", 20, "1", "0", "100"), "")
-            + fld("rzr-r", L["mtg_r"], num_in("rzr-r", mr["r30"], "0.01", "0", "25"), "")
-            + f'<div class="fld"><label>{L["mtg_tm"]}</label><div class="tgl" id="rzr-tm">'
-            + "".join(f'<button type="button" data-v="{v}"' + (' class="on"' if v == 30 else "") + f'>{_f(L, "mtg_yr", v)}</button>' for v in (15, 20, 30))
+            + (fld("rzr-r", L["mtg_r"], num_in("rzr-r", r0, "0.01", "0", "60"), "").replace('<div class="fld">', '<div class="fld" style="grid-column:span 2">', 1).replace('class="nm"', 'class="nm wrap"') if ml
+               else fld("rzr-r", L["mtg_r"], num_in("rzr-r", r0, "0.01", "0", "60"), ""))
+            + f'<div class="fld"{' style="grid-column:span 2"' if ml else ''}><label>{L["mtg_tm"]}</label><div class="tgl" id="rzr-tm">'
+            + "".join(f'<button type="button" data-v="{v}"' + (' class="on"' if v == (25 if ml else 30) else "") + f'>{_f(L, "mtg_yr", v)}</button>' for v in ((15, 20, 25, 30) if ml else (15, 20, 30)))
             + '</div><div class="nm">&nbsp;</div></div>'
-            + fld("rzr-tx", L["mtg_tx"], num_in("rzr-tx", 1.1, "0.05", "0", "5"), L["mtg_txn"])
-            + fld("rzr-ins", L["mtg_ins"], num_in("rzr-ins", 1800, "100", mode="numeric"))
-            + fld("rzr-hoa", L["mtg_hoa"], num_in("rzr-hoa", 0, "10", mode="numeric"))
-            + fld("rzr-pmi", L["mtg_pmi"], num_in("rzr-pmi", 0.5, "0.05", "0", "3"), L["mtg_pmin"])
+            + w("us", fld("rzr-tx", L["mtg_tx"], num_in("rzr-tx", 1.1, "0.05", "0", "5"), L["mtg_txn"]))
+            + w("us", fld("rzr-ins", L["mtg_ins"], num_in("rzr-ins", 1800, 100, mode="numeric", m=m)))
+            + w("us", fld("rzr-hoa", L["mtg_hoa"], num_in("rzr-hoa", 0, 10, mode="numeric", m=m)))
+            + w("us", fld("rzr-pmi", L["mtg_pmi"], num_in("rzr-pmi", 0.5, "0.05", "0", "3"), L["mtg_pmin"]))
+            + (w("loc", fld("rzr-li", L["mtg_lins"], num_in("rzr-li", 0, "0.05", "0", "3"), L["mtg_linsn"])) if ml else "")
             + '</div></div>' + hero(L["mtg_k"])
             + '<div class="card">' + CHART.format(L["mtg_aria"]) + legend([("#C9A961", L["mtg_l_b"]), ("#E06B66", L["mtg_l_i"]), ("#4FA37A", L["mtg_l_p"])])
             + '<div class="grid4" id="rzr-miles"></div><div class="insight" id="rzr-ins2"></div></div>'
             + '<div class="card"><div class="tw"><table class="yt"><thead><tr>' + "".join(f"<th>{h}</th>" for h in L["mtg_th"]) + '</tr></thead><tbody id="rzr-tb"></tbody></table></div></div>'
             + SHARE.format(L["share"])
-            + f'<div class="card explain"><h2>{L["mtg_h2"]}</h2><p>{L["mtg_p1"]}</p><p>{_f(L, "mtg_p2", ctx["date"](mr["d"]))}</p></div>' + f'<p class="note">{L["edu_fin"]}</p>')
+            + f'<div class="card explain"><h2>{L["mtg_h2"]}</h2><p>{L["mtg_p1"]}</p><p>{_f(L, "mtg_p2", ctx["date"](mr["d"]))}</p>' + (f'<p>{L["mtg_p3"]}</p>' if ml else "") + '</div>' + f'<p class="note">{L["edu_fin"]}</p>')
     js = (r"""
-var R={r15:__R15__,r30:__R30__},TM=30,pts=[],rT=false;
-function avgn(){var a=R['r'+TM];$('rzr-r-n').textContent=a?F(L.mtg_avg,TM,pct(a/100,2)):''}avgn();
-tgl('rzr-tm',function(v){TM=+v;var a=R['r'+TM];if(a&&!rT)$('rzr-r').value=a;avgn();calc()});$('rzr-r').addEventListener('input',function(){rT=true});
-function calc(){var HP=num('rzr-hp',0,1e9),DP=num('rzr-dp',0,100)/100,rate=num('rzr-r',0,25)/100,TX=num('rzr-tx',0,5)/100,INS=num('rzr-ins',0,1e6),HOA=num('rzr-hoa',0,1e5),PMI=num('rzr-pmi',0,3)/100;
+var R={r15:__R15__,r30:__R30__},ML=__ML__,MD=ML?'l':'us',TM=ML?25:30,pts=[],rT=false;
+function mode(v){MD=v;[].forEach.call(document.querySelectorAll('#rzr .fld.us'),function(e){e.style.display=MD==='us'?'':'none'});
+  [].forEach.call(document.querySelectorAll('#rzr .fld.loc'),function(e){e.style.display=MD==='l'?'':'none'});
+  setcur(MD==='l'?ML.cur:'USD');if(!rT){var a=MD==='l'?ML.rate:us();if(a!=null)$('rzr-r').value=a}avgn()}
+function us(){return TM<=15?R.r15:R.r30}
+function avgn(){var t='';if(MD==='l'){t=ML.rate==null?L.mtg_norate:F(ML.k==='ecb'?L.mtg_lrate:L.mtg_prate,rname(ML.cc),pct(ML.r/100,2),mlabel(+ML.d.slice(0,4),+ML.d.slice(5,7)-1))}else{t=F(L.mtg_avg,TM<=15?15:30,pct(us()/100,2))}$('rzr-r-n').textContent=t}
+if(ML){CUR=ML.cur;$('rzr-mk').querySelector('button').textContent=rname(ML.cc);tgl('rzr-mk',function(v){mode(v);calc()});mode('l')}else avgn();
+tgl('rzr-tm',function(v){TM=+v;var a=MD==='us'?us():null;if(a&&!rT)$('rzr-r').value=a;avgn();calc()});$('rzr-r').addEventListener('input',function(){rT=true});
+function calc(){if($('rzr-r').value===''){$('rzr-final').textContent='—';$('rzr-sub').textContent=L.mtg_norate;return}var US=MD==='us',HP=num('rzr-hp',0,1e9),DP=num('rzr-dp',0,100)/100,rate=num('rzr-r',0,60)/100,TX=US?num('rzr-tx',0,5)/100:0,INS=US?num('rzr-ins',0,1e6):0,HOA=US?num('rzr-hoa',0,1e5):0,PMI=US?num('rzr-pmi',0,3)/100:0,LI=!US&&$('rzr-li')?num('rzr-li',0,3)/100:0;
   var Ln=HP*(1-DP),n=TM*12,r=rate/12,pi=Ln<=0?0:r>0?Ln*r/(1-Math.pow(1+r,-n)):Ln/n;$('rzr-dp-n').textContent=F(L.mtg_dpv,money(HP*DP),money(Ln));
   var bal=Ln,ti=0,tp=0,tpmi=0,pm=0,fp=0,rows='';pts=[{y:0,b:Ln,i:0,p:0}];
   for(var y=1;y<=TM;y++){var yi=0,yp=0;for(var m=0;m<12;m++){var it=bal*r,pr=Math.min(bal,pi-it);if(bal>HP*0.8&&PMI>0){var c=Ln*PMI/12;tpmi+=c;pm++;if(!fp)fp=c}bal-=pr;yi+=it;yp+=pr}
     ti+=yi;tp+=yp;pts.push({y:y,b:Math.max(0,bal),i:ti,p:tp});rows+='<tr><td>'+y+'</td><td>'+money(yp)+'</td><td>'+money(yi)+'</td><td>'+money(Math.max(0,bal))+'</td></tr>'}
-  var tax=HP*TX/12,ins=INS/12;$('rzr-final').textContent=money(pi+tax+ins+HOA+fp);
-  $('rzr-sub').innerHTML=[F(L.mtg_s_pi,money(pi)),F(L.mtg_s_tax,money(tax)),F(L.mtg_s_ins,money(ins))].concat(HOA?[F(L.mtg_s_hoa,money(HOA))]:[]).concat(fp?[F(L.mtg_s_pmi,money(fp),fmt(pm/12,1))]:[]).join(' · ');
-  $('rzr-miles').innerHTML=miles([[L.mtg_m_loan,money(Ln)],[L.mtg_m_int,money(ti)],[L.mtg_m_all,money(pi*n+(tax+ins+HOA)*n+tpmi)],[L.mtg_m_off,String(new Date().getFullYear()+TM)]]);
+  var tax=HP*TX/12,ins=INS/12,li=Ln*LI/12;$('rzr-final').textContent=money(pi+tax+ins+HOA+fp+li);
+  $('rzr-sub').innerHTML=(US?[F(L.mtg_s_pi,money(pi)),F(L.mtg_s_tax,money(tax)),F(L.mtg_s_ins,money(ins))].concat(HOA?[F(L.mtg_s_hoa,money(HOA))]:[]).concat(fp?[F(L.mtg_s_pmi,money(fp),fmt(pm/12,1))]:[])
+    :[F(L.mtg_s_pi,money(pi))].concat(li?[F(L.mtg_s_lins,money(li))]:[])).join(' · ');
+  $('rzr-miles').innerHTML=miles([[L.mtg_m_loan,money(Ln)],[L.mtg_m_int,money(ti)],[L.mtg_m_all,money(pi*n+(tax+ins+HOA+li)*n+tpmi)],[L.mtg_m_off,String(new Date().getFullYear()+TM)]]);
   var half=pts.findIndex(function(x){return x.p>=Ln/2});$('rzr-ins2').textContent=Ln>0?F(L.mtg_i,TM,money(ti),pct(ti/Ln,0),half):'';$('rzr-tb').innerHTML=rows;
   chart($('rzr-svg'),$('rzr-tip'),pts,[{k:'b',c:'#C9A961',w:3},{k:'i',c:'#E06B66'},{k:'p',c:'#4FA37A'}],function(k){return k?F(L.yr,k):L.now},function(k){var x=pts[k];return '<b>'+F(L.year_n,x.y)+'</b><br>'+L.mtg_t_b+': <b>'+money(x.b)+'</b><br>'+L.mtg_t_i+': '+money(x.i)+'<br>'+L.mtg_t_p+': '+money(x.p)})}
-['rzr-hp','rzr-dp','rzr-r','rzr-tx','rzr-ins','rzr-hoa','rzr-pmi'].forEach(function(i){$(i).addEventListener('input',calc)});share('rzr-share',L.mtg_share_t);calc();onResize(calc);
-""").replace("__R30__", str(mr["r30"])).replace("__R15__", str(mr["r15"]))
+['rzr-hp','rzr-dp','rzr-r','rzr-tx','rzr-ins','rzr-hoa','rzr-pmi','rzr-li'].forEach(function(i){if($(i))$(i).addEventListener('input',calc)});share('rzr-share',L.mtg_share_t);calc();onResize(calc);
+""").replace("__R30__", str(mr["r30"])).replace("__R15__", str(mr["r15"])).replace("__ML__", json.dumps(ml and {"cc": ml["cc"], "cur": ml["cur"], "rate": ml["rate"], "r": ml["rate"], "d": ml["d"], "k": ml["k"]}))
     return body, js
 
 
 def p_fire(L, ctx):
-    body = (f'<h1>{ICON["fire"]} {L["n_fire"]}</h1><p class="sub">{L["fire_sub"]}</p><div class="card"><div class="inputs">'
+    body = (f'<h1>{ICON["fire"]} {L["n_fire"]}</h1><p class="sub">{L["fire_sub"]}</p><div class="card"><div class="inputs">' + curfld(L, ctx)
             + fld("rzr-age", L["fire_age"], num_in("rzr-age", 30, "1", "16", "80", "numeric"))
-            + fld("rzr-sv", L["fire_sv"], num_in("rzr-sv", 40000, "1000", mode="numeric"))
-            + fld("rzr-mo", L["fire_mo"], num_in("rzr-mo", 1500, "100", mode="numeric"))
-            + fld("rzr-sp", L["fire_sp"], num_in("rzr-sp", 50000, "1000", mode="numeric"), L["fire_spn"])
+            + fld("rzr-sv", L["fire_sv"], num_in("rzr-sv", 40000, 1000, mode="numeric", m=ctx["m"]))
+            + fld("rzr-mo", L["fire_mo"], num_in("rzr-mo", 1500, 100, mode="numeric", m=ctx["m"]))
+            + fld("rzr-sp", L["fire_sp"], num_in("rzr-sp", 50000, 1000, mode="numeric", m=ctx["m"]), L["fire_spn"])
             + fld("rzr-ret", L["fire_ret"], num_in("rzr-ret", 7, "0.5", "0", "20"), L["fire_retn"])
             + fld("rzr-inf", L["fire_inf"], num_in("rzr-inf", 3, "0.1", "0", "15"))
             + fld("rzr-wr", L["fire_wr"], num_in("rzr-wr", 4, "0.1", "2", "8"), L["fire_wrn"])
-            + fld("rzr-ss", L["fire_ss"], num_in("rzr-ss", 0, "1000", mode="numeric"), L["fire_ssn"])
+            + fld("rzr-ss", L["fire_ss"], num_in("rzr-ss", 0, 1000, mode="numeric", m=ctx["m"]), L["fire_ssn"])
             + '</div></div>' + hero(L["fire_k"])
             + '<div class="card">' + CHART.format(L["fire_aria"]) + legend([("#4FA37A", L["fire_l_v"]), ("#C9A961", L["fire_l_n"])])
             + '<div class="grid4" id="rzr-miles"></div><div class="insight" id="rzr-ins"></div></div>' + SHARE.format(L["share"]) + explain(L, "fire") + f'<p class="note">{L["edu_fin"]}</p>')
@@ -723,7 +847,7 @@ function calc(){var age=Math.round(num('rzr-age',16,80)),S=num('rzr-sv',0,1e10),
   var ins='';if(hit==null||hit-age>5){var tgt=hit==null?age+25:hit-5,yrs=tgt-age,g=Math.pow(1+rm,yrs*12),n2=yrs>0?(need-S*g)/(rm?(g-1)/rm:yrs*12):0;if(yrs>0&&n2>M)ins=F(L.fire_i,tgt,money(n2))}
   $('rzr-ins').textContent=ins;$('rzr-ins').style.display=ins?'':'none';
   chart($('rzr-svg'),$('rzr-tip'),pts,[{k:'v',c:'#4FA37A',w:3},{k:'n',c:'#C9A961',d:1}],function(k){return F(L.fire_t_age,pts[k].a)},function(k){var x=pts[k];return '<b>'+F(L.fire_t_age,x.a)+'</b><br>'+L.fire_t_v+': <b>'+money(x.v)+'</b><br>'+L.fire_t_n+': '+money(x.n)})}
-['rzr-age','rzr-sv','rzr-mo','rzr-sp','rzr-ret','rzr-inf','rzr-wr','rzr-ss'].forEach(function(i){$(i).addEventListener('input',calc)});share('rzr-share',L.fire_share_t);calc();onResize(calc);
+['rzr-age','rzr-sv','rzr-mo','rzr-sp','rzr-ret','rzr-inf','rzr-wr','rzr-ss'].forEach(function(i){$(i).addEventListener('input',calc)});share('rzr-share',L.fire_share_t);curbar(calc);calc();onResize(calc);
 """
     return body, js
 
@@ -799,11 +923,11 @@ function calc(){var T=TX[$('rzr-st').value],B=num('rzr-buy',0,1e12),S=num('rzr-s
 
 def p_goal(L, ctx):
     body = (f'<h1>{ICON["goal"]} {L["n_goal"]}</h1><p class="sub">{L["goal_sub"]}</p><div class="card">'
-            f'<div style="margin-bottom:14px" class="fld"><div class="tgl" id="rzr-md"><button type="button" data-v="m" class="on">{L["goal_mm"]}</button><button type="button" data-v="t">{L["goal_mt"]}</button></div></div><div class="inputs">'
-            + fld("rzr-g", L["goal_g"], num_in("rzr-g", 60000, "500", mode="numeric"))
-            + fld("rzr-h", L["goal_h"], num_in("rzr-h", 5000, "500", mode="numeric"))
+            f'<div style="margin-bottom:14px" class="fld"><div class="tgl" id="rzr-md"><button type="button" data-v="m" class="on">{L["goal_mm"]}</button><button type="button" data-v="t">{L["goal_mt"]}</button></div></div><div class="inputs">' + curfld(L, ctx)
+            + fld("rzr-g", L["goal_g"], num_in("rzr-g", 60000, 500, mode="numeric", m=ctx["m"]))
+            + fld("rzr-h", L["goal_h"], num_in("rzr-h", 5000, 500, mode="numeric", m=ctx["m"]))
             + fld("rzr-y", L["goal_y"], num_in("rzr-y", 5, "0.5", "0.5", "50")).replace('<div class="fld">', '<div class="fld" id="rzr-fy">', 1)
-            + fld("rzr-m", L["goal_m"], num_in("rzr-m", 800, "50", mode="numeric")).replace('<div class="fld">', '<div class="fld" id="rzr-fm" style="display:none">', 1)
+            + fld("rzr-m", L["goal_m"], num_in("rzr-m", 800, 50, mode="numeric", m=ctx["m"])).replace('<div class="fld">', '<div class="fld" id="rzr-fm" style="display:none">', 1)
             + fld("rzr-r", L["goal_r"], num_in("rzr-r", 4, "0.1", "0", "20"), L["goal_rn"])
             + '</div></div>' + hero()
             + '<div class="card">' + CHART.format(L["goal_aria"]) + legend([("#4FA37A", L["goal_l_v"]), ("#8A8F99", L["goal_l_in"]), ("#C9A961", L["goal_l_g"])])
@@ -819,7 +943,7 @@ function calc(){var G=num('rzr-g',0,1e12),H=num('rzr-h',0,1e12),r=num('rzr-r',0,
     var d=new Date();if(n!=null)d.setMonth(d.getMonth()+n);$('rzr-sub').innerHTML=n==null?L.goal_more:F(L.goal_around,d.toLocaleDateString(LOC,{month:'long',year:'numeric'}))}
   var E=pts[pts.length-1],earned=E.v-E.i;$('rzr-ins').textContent=earned>1?F(L.goal_i,money(E.v),money(E.i),money(earned)):'';$('rzr-ins').style.display=earned>1?'':'none';
   chart($('rzr-svg'),$('rzr-tip'),pts,[{k:'v',c:'#4FA37A',w:3},{k:'i',c:'#8A8F99',d:1},{k:'g',c:'#C9A961',d:1}],function(k){var m=pts[k].k;return m%12===0?(m?F(L.yr,m/12):L.now):null},function(k){var x=pts[k];return '<b>'+F(L.month_n,x.k)+'</b><br>'+L.goal_t_v+': <b>'+money(x.v)+'</b><br>'+L.goal_t_in+': '+money(x.i)})}
-['rzr-g','rzr-h','rzr-y','rzr-m','rzr-r'].forEach(function(i){$(i).addEventListener('input',calc)});share('rzr-share',L.goal_share_t);calc();onResize(calc);
+['rzr-g','rzr-h','rzr-y','rzr-m','rzr-r'].forEach(function(i){$(i).addEventListener('input',calc)});share('rzr-share',L.goal_share_t);curbar(calc);calc();onResize(calc);
 """
     return body, js
 
@@ -937,10 +1061,20 @@ def build(sd, out, lang, chrome_html, flip, shell, write, site, monthly_url, sto
         y, m, dd = map(int, d.split("-"))
         return f"{y}-{m:02d}-{dd:02d}"
 
-    ctx = {"cpi": cp, "mr": mr, "sy": sy_rows(sd), "stock_url": stock_url, "usd": usd, "date": date, "sector_label": sector_label}
+    ccs, curs = MKT.get(lang, MKT["en"])
+    cpis = cpi_local(sd, ccs, cp)
+    ccs = [c for c in ccs if c in cpis]
+    d = os.path.join(out, "assets", "cpi"); os.makedirs(d, exist_ok=True)
+    for c in ccs:
+        json.dump(cpis[c], open(os.path.join(d, c + ".json"), "w"), separators=(",", ":"))
+    c0 = next((c for c in MKT.get(lang, MKT["en"])[0] if c != "us"), None) if lang != "en" else None
+    ctx = {"cpi": cp, "mr": mr, "sy": sy_rows(sd), "stock_url": stock_url, "usd": usd, "date": date, "sector_label": sector_label,
+           "inf_cc": ccs, "cpi0": cpis[ccs[0]], "curs": curs, "m": (lambda v, k=SC[curs[0]]: nice(v * k)),
+           "mloc": mortgage_local(sd, c0) if c0 else None}
     css = _css(sd, flip)
     jsL = json.dumps({k: v for k, v in L.items() if isinstance(v, str)}, ensure_ascii=False)
-    pre = f"var L={jsL},SEARCH={json.dumps(search)},QUOTES={json.dumps(quotes)};" + LIB
+    pre = (f"var L={jsL},SEARCH={json.dumps(search)},QUOTES={json.dumps(quotes)},CURS={json.dumps(curs)},"
+           f"SC={json.dumps({c: SC[c] for c in set(curs) | {CUR_OF[x] for x in ccs} | ({ctx['mloc']['cur']} if ctx['mloc'] else set()) | {'USD'}})};" + LIB)
     dr = L["_dir"]
     bodies, smap = {}, []
     suffix = (" | " + brand) if brand else ""

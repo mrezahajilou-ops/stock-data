@@ -1487,8 +1487,12 @@ def _yrow(ts, prefix, idx, fx):
 
 def _prev_yahoo_shares(t, fy_end):
     """Diluted share count the previous build wrote for this ticker's Yahoo-filled fiscal year ending fy_end, or None."""
+    # read the committed file through git: the workflows run a copy of this script from scripts/, and a full build
+    # empties data/stocks before writing, so the file on disk is not a reliable "previous build"
+    import subprocess
     try:
-        prev = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "stocks", "%s.json" % t)))
+        prev = json.loads(subprocess.run(["git", "show", "HEAD:data/stocks/%s.json" % t], capture_output=True,
+                                         timeout=30, check=True).stdout)
     except Exception:
         return None
     for a in prev.get("annual") or []:

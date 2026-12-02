@@ -117,6 +117,10 @@ COUNTRY_OVERRIDE = {"NU": "Brazil", "MELI": "Brazil", "XP": "Brazil", "STNE": "B
                     "ARCO": "Brazil", "CIB": "Colombia", "BAP": "Peru", "FMX": "Mexico", "AMX": "Mexico"}
 
 EARN_RE = ("bank", "savings", "insur", "finance compan", "blank check", "diversified financial", "trusts")
+# prepaid-card / payment-program processors: the balance sheet and operating cash flow carry customers' card funds
+# (Paysign: $236M "cash" at 2026-09-30, of which $202M is restricted customer money; "FCF" $130M on $110M revenue).
+# Valued on earnings only, with no net-cash add-back, like banks and brokers.
+CLIENT_MONEY = {"PAYS"}
 
 
 def _ts_last(ts, key, fx):
@@ -369,6 +373,8 @@ def block(rec, mk, est, fx, peer=None, today=None):
     if reit:
         mode = "cash"
     elif any(k in ind for k in EARN_RE):
+        mode = "earn"
+    elif rec.get("ticker") in CLIENT_MONEY:
         mode = "earn"
     elif sector == "Finance":
         f5, p5 = H["fm"][2], H["pm"][2]

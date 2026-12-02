@@ -1065,6 +1065,11 @@ def build_company(cik, entry, facts):
                               ((dt_ or 0) if near(e_dt) else 0)) if (near(e_dl) or near(e_dt)) else None}
             if not near(e_c):
                 bs["cash"] = None
+            if entry.get("ticker") in dcf_model.CLIENT_MONEY:
+                # the company's own cash only: the combined cash tag includes restricted customer funds
+                oc, e_oc = latest_inst(facts, ["us-gaap:Cash", "us-gaap:CashAndCashEquivalentsAtCarryingValue"], last["fy_end"])
+                if near(e_oc) and oc:
+                    bs["cash"] = oc
             for bk in ("assets", "liabilities", "goodwill", "intangibles", "current_assets", "current_liabilities", "shares_out", "ppe"):
                 bv, e_bv = latest_inst(facts, CONCEPTS[bk][1], last["fy_end"])
                 bs[bk] = bv if near(e_bv) else None
@@ -1407,7 +1412,7 @@ def forward(rec, mk):
         # (latest 12 months, else last fiscal year)
         t, last = rec.get("ttm") or {}, rec["annual"][-1]
         fm = (t["fcf"] / t["revenue"]) if (t.get("fcf") is not None and t.get("revenue")) else last.get("fcf_margin")
-        if fm and fm > 0:
+        if fm and fm > 0 and rec.get("ticker") not in dcf_model.CLIENT_MONEY:
             out["fwd_pfcf"] = mcap / (revn / fx * fm)
     if e.get("tgt"):
         rec["analyst"] = {k: e.get(k) for k in ("tgt", "tlo", "thi", "nt", "rec", "rm", "n", "fy0", "fy1", "e0", "e1", "r0", "r1", "cur",
@@ -2037,6 +2042,9 @@ def score(rec, mk, sector_pe):
         pfcf = None  # balance-sheet businesses (banks, insurers, Wise): operating cash flow swings with customer money
     if pfcf and pfcf < 2 and ni and ni > 0 and fcf > 5 * ni:
         pfcf = None  # land/loan sales booked as operating cash (Millrose: P/FCF 1.0 on $4.6bn "FCF" vs $0.5bn profit)
+    client_money = rec.get("ticker") in dcf_model.CLIENT_MONEY
+    if client_money:
+        pfcf = None  # operating cash flow moves with customers' card funds (Paysign), not with the business
     ps = mcap / rev if (mcap and rev and rev > 0) else None
     if ps and ps > 1000:
         ps = None  # revenue near zero after a business sale/wind-down (GPGI: P/S 186,383) — shown as a dash
@@ -2051,7 +2059,7 @@ def score(rec, mk, sector_pe):
     cash = (b["cash"] if b.get("cash") is not None else last.get("cash")) or 0
     ev = (mcap + debt - cash) if mcap else None
     ev_ebitda = ev / ebitda if (ev and ebitda and ebitda > 0) else None
-    fcf_yield = fcf / mcap if (mcap and fcf is not None) else None
+    fcf_yield = fcf / mcap if (mcap and fcf is not None and not client_money) else None
     earn_yield = ni / mcap if (mcap and ni is not None) else None
 
     v_checks = [pe is not None and pe < 25,

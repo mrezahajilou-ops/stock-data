@@ -1,11 +1,25 @@
 {
  "items": [
   {
+   "id": "2026-12-02-amgn-record-dow-leader",
+   "t": "2026-12-02T17:00:00Z",
+   "text": "Midday: Dow +371 points (+0.7%) to 51,306 as investors rotate into health care; $AMGN leads the Dow, +3.9% to a record after a Wells Fargo upgrade.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/63803392/stock-market-today-nvidia-subpoenas-health-care-rally-amgen"
+  },
+  {
    "id": "2026-12-02-midday-dow-415-nvda",
    "t": "2026-12-02T16:30:00Z",
    "text": "Midday: Dow +415 points (+0.8%), S&P 500 flat, Nasdaq -0.8% as $NVDA falls 3.4%, on track to snap a three-day win streak. $DIA $SPY $QQQ",
    "src": "AP",
    "url": "https://wtop.com/world/2026/12/asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street"
+  },
+  {
+   "id": "2026-12-02-huang-surprise-gtc",
+   "t": "2026-12-02T16:27:00Z",
+   "text": "$NVDA CEO Huang makes a surprise appearance at GTC in Washington while general counsel Teter is questioned on the Hill: 'I was gone for a couple weeks. Sorry about that.'",
+   "src": "CNN",
+   "url": "https://keyt.com/news/money-and-business/cnn-business-consumer/2026/12/02/jensen-huang-makes-surprise-appearance-at-nvidias-biggest-conference/"
   },
   {
    "id": "2026-12-02-argx-empassion-ph3",
@@ -139,6 +153,13 @@
    "text": "US futures lower led by tech: Nasdaq 100 -0.76%, S&P 500 -0.28%, Russell 2000 -0.11% ahead of November ADP payrolls. $QQQ $SPY $IWM",
    "src": "Benzinga",
    "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63779227/stock-market-will-sp-500-open-up-or-down-today-86"
+  },
+  {
+   "id": "2026-12-02-nvda-doj-subpoenas-witness",
+   "t": "2026-12-02T10:30:00Z",
+   "text": "$NVDA has been served with Justice Department subpoenas in a probe into suspected smuggling of AI chips to China; it is not the subject and was subpoenaed as a witness.",
+   "src": "ABC News",
+   "url": "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407"
   },
   {
    "id": "2026-12-02-ooma-box-premarket-beats",
@@ -967,5 +988,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-02T18:01:19Z"
+ "updated": "2026-12-02T18:31:17Z"
 }

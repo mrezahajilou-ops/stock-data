@@ -59,6 +59,10 @@ export default {
       try { return await authRoute(req, env, url); }
       catch (e) { return json({ error: 'server', detail: String(e && e.message || e).slice(0, 200) }, 500, authCors(req)); }
     }
+    if (url.pathname.startsWith('/pw/')) {   // paywall for the stock sites (events/paywall.js)
+      try { return await pwRoute(req, env, url, ctx); }
+      catch (e) { return json({ error: 'server', detail: String(e && e.message || e).slice(0, 200) }, 500, pwCors(req)); }
+    }
     const h = cors(req, env);
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: h });
     if (req.method === 'GET' && url.pathname === '/c/insider.json') {
@@ -106,6 +110,7 @@ export default {
       if (env.SEC_UA) { try { await insiderRefresh(env, 20); } catch (e) { /* next run */ } }   // insider trading feed (events/insider.js)
       return;
     }
+    try { await pwCron(env); } catch (e) { /* next night */ }
     const cut = Math.floor(Date.now() / 1000) - RETAIN_DAYS * 86400;
     await env.DB.prepare('DELETE FROM events WHERE ts < ?1').bind(cut).run();
   },

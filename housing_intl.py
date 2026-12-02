@@ -920,7 +920,7 @@ def us():
 # consumer price indexes for the inflation calculators of the language sites (fintools.py, Dec 2026):
 # monthly CPI from the OECD prices database (OECD members and partners), yearly World Bank CPI where OECD has none
 CPI_AREAS = {'us': 'USA', 'fr': 'FRA', 'de': 'DEU', 'it': 'ITA', 'es': 'ESP', 'pt': 'PRT', 'br': 'BRA', 'tr': 'TUR', 'jp': 'JPN',
-             'kr': 'KOR', 'id': 'IDN', 'sa': 'SAU', 'mx': 'MEX', 'gb': 'GBR', 'ca': 'CAN', 'au': 'AUS', 'ar': 'ARG', 'co': 'COL', 'cl': 'CHL'}
+             'kr': 'KOR', 'id': 'IDN', 'sa': 'SAU', 'mx': 'MEX', 'gb': 'GBR', 'ca': 'CAN', 'au': 'AUS', 'ar': 'ARG', 'co': 'COL', 'cl': 'CHL', 'ch': 'CHE', 'at': 'AUT'}
 CPI_WB = {'vn': 'VNM', 'ae': 'ARE', 'eg': 'EGY'}
 
 
@@ -954,20 +954,22 @@ def cpi_all():
         except Exception as e:
             say('cpi oecd failed', key[:30], str(e)[:160])
     # Eurostat HICP is monthly and current for the euro area countries and Turkey (the OECD copy can lag a year)
-    for cc, geo in (('fr', 'FR'), ('de', 'DE'), ('it', 'IT'), ('es', 'ES'), ('pt', 'PT'), ('tr', 'TR')):
-        for unit in ('I25', 'I15'):   # HICP was rebased to 2025 = 100 in 2026
+    for cc, geo in (('fr', 'FR'), ('de', 'DE'), ('it', 'IT'), ('es', 'ES'), ('pt', 'PT'), ('at', 'AT'), ('tr', 'TR')):
+        best = None
+        for ds, unit, cp in (('prc_hicp_minr', 'I25', 'TOTAL'), ('prc_hicp_minr', 'I25', 'CP00'), ('prc_hicp_midx', 'I25', 'TOTAL'),
+                             ('prc_hicp_midx', 'I25', 'CP00'), ('prc_hicp_midx', 'I15', 'CP00')):   # HICP moved to 2025 = 100 and COICOP 2018 in 2026
             try:
-                j = json.loads(get('https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx?geo=%s&unit=%s&coicop=CP00' % (geo, unit)))
+                j = json.loads(get('https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/%s?geo=%s&unit=%s&coicop=%s' % (ds, geo, unit, cp), tries=1))
                 rev = {v: k for k, v in j['dimension']['time']['category']['index'].items()}
                 ser = {rev[int(i)].replace('M', '-')[:7]: v for i, v in j['value'].items()}
                 ser = {k: v for k, v in ser.items() if re.match(r'^\d{4}-\d{2}$', k)}
-                say('cpi eurostat', cc, unit, len(ser), max(ser) if ser else None)
-                if ser and (cc not in out or max(ser) > out[cc]['s'][-1][0]):
-                    out[cc] = {'f': 'M', 's': srt(ser), 'src': 'Eurostat (HICP)'}
-                if ser:
-                    break
+                say('cpi eurostat', cc, ds, unit, cp, len(ser), max(ser) if ser else None)
+                if ser and (best is None or max(ser) > max(best)):
+                    best = ser
             except Exception as e:
-                say('cpi eurostat failed', cc, unit, str(e)[:160])
+                say('cpi eurostat failed', cc, ds, unit, cp, str(e)[:120])
+        if best and (cc not in out or max(best) > out[cc]['s'][-1][0]):
+            out[cc] = {'f': 'M', 's': srt(best), 'src': 'Eurostat (HICP)'}
     # an OECD series that stopped more than 18 months ago is replaced by the World Bank's yearly index
     cut = (dt.date.today() - dt.timedelta(days=548)).strftime('%Y-%m')
     for cc, v in list(out.items()):

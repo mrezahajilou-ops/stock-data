@@ -1445,14 +1445,27 @@ def _yv(ts, key, fx):
 def _yrow(ts, prefix, idx, fx):
     """One period (annual index idx, or the trailing item) of the Yahoo series as a {field: usd} dict."""
     out, end = {}, None
+    # Yahoo's series do not all have the same length (one item may miss a year), so pick each item's point by the
+    # date of the revenue point, never by list position: a position match took the wrong year or none at all, and
+    # the hourly builds flipped between the two (Toyota's diluted shares and EPS came and went every hour).
+    try:
+        target = ((ts or {}).get(prefix + "TotalRevenue") or [])[idx][0]
+    except IndexError:
+        target = None
     for f, k in Y_FLOW.items():
         pts = (ts or {}).get(prefix + k) or []
         if not pts:
             continue
-        try:
-            d, v, cur = pts[idx]
-        except IndexError:
-            continue
+        if target:
+            hit = [p for p in pts if p and p[0] and abs(days(p[0], target)) <= 20]
+            if not hit:
+                continue
+            d, v, cur = hit[-1]
+        else:
+            try:
+                d, v, cur = pts[idx]
+            except IndexError:
+                continue
         if v is None:
             continue
         rate = 1.0 if (cur or "USD") == "USD" else fx.get((cur or "").upper())
@@ -1470,6 +1483,18 @@ def _yrow(ts, prefix, idx, fx):
     if out.get("net_income") is not None and out.get("shares_diluted"):
         out["eps_diluted"] = out["net_income"] / out["shares_diluted"]
     return end, out
+
+
+def _prev_yahoo_shares(t, fy_end):
+    """Diluted share count the previous build wrote for this ticker's Yahoo-filled fiscal year ending fy_end, or None."""
+    try:
+        prev = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "stocks", "%s.json" % t)))
+    except Exception:
+        return None
+    for a in prev.get("annual") or []:
+        if a.get("fy_end") == fy_end and a.get("src") == "yahoo" and a.get("shares_diluted"):
+            return a["shares_diluted"]
+    return None
 
 
 def fill_from_yahoo(rec, e):
@@ -1496,6 +1521,14 @@ def fill_from_yahoo(rec, e):
         for k in ("assets", "liabilities", "equity", "cash", "debt", "net_debt", "goodwill", "intangibles", "current_assets", "current_liabilities"):
             new[k] = last.get(k)   # balance sheet carried forward; the latest one is in rec["bs"]
         new.update(row)
+        if not new.get("shares_diluted"):
+            # Yahoo's share-count series comes and goes between fetches; keep the count the last build had for this
+            # same fiscal year instead of blanking EPS and per-share values every other hour.
+            sh0 = _prev_yahoo_shares(rec.get("ticker"), d)
+            if sh0:
+                new["shares_diluted"] = sh0
+                if new.get("net_income") is not None:
+                    new["eps_diluted"] = new["net_income"] / sh0
         r = new["revenue"]
         new["net_margin"] = safe_div(new.get("net_income"), r)
         new["fcf_margin"] = safe_div(new.get("fcf"), r)

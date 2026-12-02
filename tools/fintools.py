@@ -1103,6 +1103,7 @@ function menu(){var old=document.querySelector('.rzacc-menu');if(old){old.remove
   m.querySelector('button').onclick=function(){setMe(null);m.remove();paint()};document.body.appendChild(m);
   setTimeout(function(){document.addEventListener('click',function c(e){if(!m.contains(e.target)&&e.target!==btn){m.remove();document.removeEventListener('click',c)}})},0)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){paint();if(me())sync()});else{paint();if(me())sync()}
+(function(){var n=0,t=setInterval(function(){var a=document.querySelector('.acctbar');if(a&&bar!==a){if(btn)btn.remove();btn=null;bar=a;paint()}if(++n>40)clearInterval(t)},500)})();
 })();"""
     return "<style>" + css + "</style><script>" + js.replace("__T__", t).replace("__AUTH__", AUTH).replace("__HL__", hl) + "</script>"
 

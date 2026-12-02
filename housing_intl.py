@@ -938,13 +938,17 @@ def cpi_all():
                 if (r.get('ADJUSTMENT') or 'N') != 'N' or (r.get('METHODOLOGY') or 'N') not in ('N', ''):
                     continue
                 v = num(r.get('OBS_VALUE'))
-                if v:
-                    acc.setdefault(r['REF_AREA'], {})[r['TIME_PERIOD'][:7]] = v
+                if v:   # one series per full key (methodology, base year...): several can exist for one country
+                    sk = tuple((k, r[k]) for k in sorted(r) if k.isupper() and k not in ('TIME_PERIOD', 'OBS_VALUE', 'OBS_STATUS', 'UNIT_MULT', 'DECIMALS'))
+                    acc.setdefault(r['REF_AREA'], {}).setdefault(sk, {})[r['TIME_PERIOD'][:7]] = v
             if acc:
                 inv = {v: k for k, v in CPI_AREAS.items()}
-                for a3, ser in acc.items():
-                    if a3 in inv:
+                for a3, group in acc.items():
+                    if a3 in inv:   # the series that reaches the latest month, then the longest
+                        ser = max(group.values(), key=lambda x: (max(x), len(x)))
                         out[inv[a3]] = {'f': 'M', 's': srt(ser), 'src': 'OECD'}
+                        if len(group) > 1:
+                            say('cpi', a3, 'series', [(max(x), len(x)) for x in group.values()])
                 say('cpi oecd', {k: v['s'][-1][0] for k, v in out.items()})
                 break
         except Exception as e:

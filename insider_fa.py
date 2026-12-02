@@ -19,7 +19,10 @@ S = dict(
     who_h='%s: معاملات ثبت‌شده', who_at='در', who_note='معاملات ۱۲ ماه گذشته‌ی این فرد در این شرکت، به‌علاوه‌ی معاملاتی که در گزارش‌های زنده آمده.',
     held='سهام بعد از معامله', of_hold='سهم او %s',
     roles=dict(ceo='مدیرعامل', cfo='مدیر مالی', coo='مدیر عملیات', pres='رئیس شرکت', chair='رئیس هیئت‌مدیره', dir='عضو هیئت‌مدیره', own='سهامدار عمده (۱۰٪)',
-               vp='معاون', law='مشاور حقوقی ارشد', off='مدیر ارشد', oth='سایر'))
+               vp='معاون', law='مشاور حقوقی ارشد', off='مدیر ارشد', oth='سایر'),
+    # search box: one stock's 12-month history on the same page (#stock=AAPL), same as the other sites
+    q_ph='جستجوی سهم: نماد یا اسم شرکت', q_back='همه‌ی معاملات مدیران', q_clear='پاک کردن جستجو', q_hot='پرمعامله‌ترین سهم‌های این هفته',
+    q_nores='سهمی با «%s» پیدا نشد', q_date='تاریخ', q_net='خالص', q_ppl='تعداد مدیران', q_all='همه', q_wk='%d معامله این هفته')
 
 TITLE = '🕵️ معاملات مدیران: خرید و فروش مدیران شرکت‌های آمریکایی به‌صورت زنده'
 SUB = ('وقتی مدیرعامل، عضو هیئت‌مدیره یا سهامدار عمده‌ی یک شرکت سهام همان شرکت را می‌خرد یا می‌فروشد، باید ظرف دو روز کاری به کمیسیون بورس آمریکا گزارش بدهد. '
@@ -53,12 +56,13 @@ def _tickers():
 
 def body():
     esc = lambda s: str(s).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
-    cfg = dict(feed=FEED, raw=RAW, su='/pages/stock#%s', lc=False, loc='fa-IR-u-ca-gregory-nu-latn', rtl=True, tk=','.join(_tickers()), S=S, keep=False, noco=False)
+    cfg = dict(feed=FEED, raw=RAW, su='/pages/stock#%s', lc=False, loc='fa-IR-u-ca-gregory-nu-latn', rtl=True, tk=','.join(_tickers()), S=S, keep=False, noco=False,
+               sx=RAW + '/main/data/index.json')   # stock list for the search box (ticker + name)
     tabs = ''.join('<button role="tab" data-k="%d"%s>%s</button>' % (i, ' aria-selected="true" class="on"' if i == 0 else '', esc(t)) for i, t in enumerate(S['tabs']))
     faq = ''.join('<details><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a)) for q, a in FAQ)
     css = open(os.path.join(ROOT, 'web_src', 'insider.css'), encoding='utf-8').read()
     return ('<style>%s\n#rzin .ins{--ib:#4FA37A}#rzin .ins-t th,#rzin .ins-t td{text-align:right}#rzin .ins-t .n{text-align:left}#rzin details{margin:6px 0}#rzin summary{cursor:pointer;font-weight:800}</style>'
-            '<article class="ins ins-rtl"><p class="meta"><span class="ins-dot"></span><span id="ins-upd">%s</span></p><div class="ins-sum" id="ins-sum"></div>'
+            '<article class="ins ins-rtl"><p class="meta"><span class="ins-dot"></span><span id="ins-upd">%s</span></p><div class="ins-q" id="ins-q"></div><div class="ins-sv" id="ins-sv" hidden></div><div class="ins-sum" id="ins-sum"></div>'
             '<div class="ins-tabs" role="tablist">%s</div><div class="ins-wrap"><table class="ins-t" id="ins-t"><thead><tr>%s</tr></thead><tbody><tr><td colspan="8" class="none">%s</td></tr></tbody></table></div>'
             '<p class="ins-more"><button id="ins-more" hidden>%s</button></p><h2>پرسش‌های رایج</h2>%s<p class="note">%s</p>'
             '<script>window.INS_CFG=%s;</script></article>'

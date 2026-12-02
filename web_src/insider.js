@@ -80,7 +80,7 @@
     fetch(C.feed + '?t=' + Math.floor(Date.now() / 30000)).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
       if (!j || !j.rows) return;
       rows = j.rows.slice().sort(function (a, b) { return (b.f || '') < (a.f || '') ? -1 : (b.f || '') > (a.f || '') ? 1 : 0; });
-      asof = j.as_of || j.checked; summary(j.wk); render(); upd();
+      asof = j.as_of || j.checked; summary(j.wk); render(); upd(); if (typeof cur !== 'undefined' && cur) drawStock();
     }).catch(function () {});
   }
 
@@ -100,8 +100,8 @@
     var cut = new Date(Date.now() - 372 * 864e5).toISOString().slice(0, 10);
     return out.filter(function (o) { return o.d >= cut; }).sort(function (a, b) { return a.d < b.d ? 1 : -1; });
   }
-  function chart(w, H) {
-    var W = 720, Ht = 240, pl = 8, pr = 52, pt = 12, pb = 24;
+  function chart(w, H, W0) {
+    var W = W0 || 720, Ht = 240, pl = 8, pr = 52, pt = 12, pb = 24;
     var cut = new Date(Date.now() - 372 * 864e5).toISOString().slice(0, 10);
     w = (w || []).filter(function (p) { return p[0] >= cut && p[1] > 0; });
     if (w.length < 4) return '';
@@ -119,11 +119,11 @@
         esc(o.d + ' · ' + o.n + ' · ' + (b ? S.buy : S.sell) + ' ' + nf(o.q) + ' @ $' + nf(o.p || 0, 2) + ' = ' + money(o.v)) + '</title></polygon>';
     }).join('');
     var ticks = [lo, (lo + hi) / 2, hi].map(function (v) { return '<text x="' + (W - pr + 6) + '" y="' + (Y(v) + 4).toFixed(1) + '">$' + nf(v, v < 10 ? 2 : 0) + '</text>'; }).join('');
-    var months = '', seenM = {};
-    w.forEach(function (p) { var m = p[0].slice(0, 7); if (seenM[m] || p[0].slice(8) > '07') return; seenM[m] = 1;
+    var months = '', seenM = {}, nM = 0;
+    w.forEach(function (p) { var m = p[0].slice(0, 7); if (seenM[m] || p[0].slice(8) > '07') return; seenM[m] = 1; if (W < 600 && nM++ % 2) return;   // narrow chart: every other month
       try { months += '<text x="' + X(p[0]).toFixed(1) + '" y="' + (Ht - 6) + '" class="m">' + esc(new Date(p[0] + 'T12:00:00Z').toLocaleString(C.loc, { month: 'short' })) + '</text>'; } catch (e) {} });
     return '<svg class="ins-ch" viewBox="0 0 ' + W + ' ' + Ht + '" role="img" dir="ltr"><path class="pl" d="' + path + '"/>' + mk + ticks + months + '</svg>' +
-      '<p class="leg"><i class="lp"></i>' + esc(S.p_leg[0]) + '<i class="lb"></i>' + esc(S.p_leg[1]) + '<i class="ls"></i>' + esc(S.p_leg[2]) + '</p>';
+      '<p class="leg"><span><i class="lp"></i>' + esc(S.p_leg[0]) + '</span><span><i class="lb"></i>' + esc(S.p_leg[1]) + '</span><span><i class="ls"></i>' + esc(S.p_leg[2]) + '</span></p>';
   }
   function list(H, withStock) {
     return '<table class="ins-h"><tbody>' + H.slice(0, 25).map(function (o) {
@@ -168,5 +168,125 @@
     };
   });
   $('ins-more').onclick = function () { shown += 30; render(); };
+  /* ---- search: one stock's 12-month insider history in place of the live list (#stock=AAPL, no new pages) ---- */
+  var art = $('ins-t').closest('.ins') || document.body, qBox = $('ins-q'), sv = $('ins-sv'), cur = null, svK = 0, svN = 25, idx = null, pushed = false;
+  if (!qBox) { qBox = document.createElement('div'); qBox.className = 'ins-q'; qBox.id = 'ins-q'; var s0 = $('ins-sum'); s0.parentNode.insertBefore(qBox, s0); }
+  if (!sv) { sv = document.createElement('div'); sv.className = 'ins-sv'; sv.id = 'ins-sv'; sv.hidden = true; qBox.parentNode.insertBefore(sv, qBox.nextSibling); }
+  var Q = function (k) { return S[k] || ''; };
+  var nb = function (n) { return C.rtl && /[A-Za-z]/.test(n) ? '<bdi dir="ltr">' + esc(n) + '</bdi>' : esc(n); };   // a Latin name inside right-to-left text
+  var nm = function (n) { n = String(n || ''); if (!C.noco) return n; n = n.split(' — ')[0]; return /[A-Za-z]/.test(n) ? '' : n; };   // Arabic: the local name only, never Latin
+  qBox.innerHTML = '<div class="qf" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>' +
+    '<input id="ins-qi" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="' + esc(Q('q_ph')) + '" aria-label="' + esc(Q('q_ph')) + '" role="combobox" aria-expanded="false" aria-controls="ins-ql">' +
+    '<button type="button" class="qx" hidden aria-label="' + esc(Q('q_clear')) + '" title="' + esc(Q('q_clear')) + '">×</button></div><ul class="ql" id="ins-ql" role="listbox" hidden></ul>';
+  var qi = $('ins-qi'), ql = $('ins-ql'), qx = qBox.querySelector('.qx'), hits = [], hi = -1;
+  function loadIdx() {
+    if (!idx) idx = fetch(C.sx || '/assets/search.json').then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (a) {
+      return (a || []).filter(function (o) { return o && o.t && !o.u; }).map(function (o, i) { return { t: String(o.t).toUpperCase(), n: o.n || '', l: String(o.n || '').toLowerCase(), i: i }; });
+    });
+    return idx;
+  }
+  function wkCount() { var wk = Date.now() - 7 * 864e5, m = {}; rows.forEach(function (r) { if (Date.parse(r.f) >= wk) m[r.t] = (m[r.t] || 0) + 1; }); return m; }
+  function coName(t, A) { for (var j = 0; A && j < A.length; j++) if (A[j].t === t && nm(A[j].n)) return A[j].n; for (var i = 0; i < rows.length; i++) if (rows[i].t === t && rows[i].co) return title(rows[i].co); return ''; }
+  function suggest() {
+    var v = qi.value.trim(), u = v.toUpperCase(), l = v.toLowerCase(), W = wkCount();
+    qx.hidden = !v && !cur;
+    loadIdx().then(function (A) {
+      if (qi.value.trim() !== v) return;
+      if (!v) {   // empty box: the stocks with the most insider filings in the last 7 days
+        hits = Object.keys(W).sort(function (a, b) { return W[b] - W[a]; }).slice(0, 8).map(function (t) { return { t: t, n: coName(t, A) }; });
+        draw(hits, Q('q_hot'), W); return;
+      }
+      var sc = [];
+      A.forEach(function (o) {
+        var s = o.t === u ? 0 : o.t.indexOf(u) === 0 ? 1 : (' ' + o.l).indexOf(' ' + l) >= 0 ? 2 : l.length > 2 && o.l.indexOf(l) >= 0 ? 3 : -1;
+        if (s >= 0) sc.push([s - (W[o.t] ? 0.5 : 0), o.i, o]);
+      });
+      hits = sc.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).slice(0, 8).map(function (x) { return x[2]; });
+      if (!hits.length && !A.length && /^[A-Z][A-Z.\-]{0,6}$/.test(u)) hits = [{ t: u, n: coName(u) }];   // a ticker this site has no page for: still try its filings
+      draw(hits, '', W, v);
+    });
+  }
+  function draw(H, head, W, v) {
+    hi = -1;
+    if (!H.length && !v) { ql.hidden = true; qi.setAttribute('aria-expanded', 'false'); return; }
+    ql.innerHTML = (head ? '<li class="qh">' + esc(head) + '</li>' : '') + (H.length ? H.map(function (o, i) {
+      return '<li role="option" data-i="' + i + '"><b>' + esc(o.t) + '</b><span>' + nb(nm(o.n)) + '</span>' +
+        (W[o.t] ? '<em>' + esc(Q('q_wk')).replace('%d', bdi(nf(W[o.t]))) + '</em>' : '') + '</li>';
+    }).join('') : '<li class="qn">' + esc(Q('q_nores')).replace('%s', bdi(esc(v))) + '</li>');
+    ql.hidden = false; qi.setAttribute('aria-expanded', 'true');
+  }
+  function mark(i) { var L = ql.querySelectorAll('li[role=option]'); if (!L.length) return; hi = (i + L.length) % L.length; [].forEach.call(L, function (x, k) { x.classList.toggle('on', k === hi); }); }
+  function pick(o) { if (!o) return; ql.hidden = true; qi.setAttribute('aria-expanded', 'false'); qi.blur(); go(o.t, true); }
+  qi.addEventListener('input', suggest);
+  qi.addEventListener('focus', suggest);
+  qi.addEventListener('keydown', function (ev) {
+    if (ev.key === 'ArrowDown') { ev.preventDefault(); if (ql.hidden) suggest(); else mark(hi + 1); }
+    else if (ev.key === 'ArrowUp') { ev.preventDefault(); mark(hi - 1); }
+    else if (ev.key === 'Enter') { ev.preventDefault(); var v = qi.value.trim().toUpperCase(); loadIdx().then(function (A) { pick(hits[hi >= 0 ? hi : 0] || (v && !(A && A.length) ? { t: v } : null)); }); }
+    else if (ev.key === 'Escape') { if (!ql.hidden) { ql.hidden = true; } else if (cur) back(); }
+  });
+  ql.addEventListener('mousedown', function (ev) { var li = ev.target.closest('li[role=option]'); if (!li) return; ev.preventDefault(); pick(hits[+li.getAttribute('data-i')]); });
+  document.addEventListener('click', function (ev) { if (!qBox.contains(ev.target)) { ql.hidden = true; qi.setAttribute('aria-expanded', 'false'); } });
+  qx.onclick = function () { qi.value = ''; if (cur) back(); else { suggest(); } qi.focus(); };
+
+  function go(t, push) {
+    t = String(t || '').toUpperCase().replace(/[^A-Z0-9.\-]/g, ''); if (!t) return;
+    if (push && location.hash !== '#stock=' + t) { try { history.pushState({ insq: t }, '', '#stock=' + t); pushed = true; } catch (e) { location.hash = 'stock=' + t; } }
+    cur = t; svK = 0; svN = 25; qi.value = t; qx.hidden = false; ql.hidden = true; qi.setAttribute('aria-expanded', 'false');
+    art.classList.add('q-on'); sv.hidden = false;
+    sv.innerHTML = '<p class="sb"><button type="button" class="bk">' + esc(Q('q_back')) + '</button></p><div class="b">' + esc(S.loading) + '</div>';
+    drawStock(true);
+    var top = qBox.getBoundingClientRect().top; if (top < 0 || top > innerHeight * 0.5) qBox.scrollIntoView({ block: 'start' });
+  }
+  function back() {
+    if (pushed && history.state && history.state.insq) { history.back(); return; }   // undo our own step: the browser's Back button lands on the same view
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    closeSv();
+  }
+  function closeSv() { cur = null; pushed = false; qi.value = ''; qx.hidden = true; sv.hidden = true; sv.innerHTML = ''; art.classList.remove('q-on'); }
+  function fromHash() { var m = /^#stock=([A-Za-z0-9.\-]{1,10})$/.exec(location.hash); if (m) go(m[1], false); else if (cur) closeSv(); }
+  window.addEventListener('popstate', fromHash);
+  window.addEventListener('hashchange', fromHash);
+
+  function drawStock(firstTime) {
+    var t = cur; if (!t) return;
+    Promise.all([getJ('/insider/' + encodeURIComponent(t) + '.json'), getJ('/prices/' + encodeURIComponent(t) + '.json'), loadIdx()]).then(function (z) {
+      if (cur !== t) return;
+      var H = hist(t, z[0]), A = z[2], name = coName(t, A);
+      name = nm(name);
+      var b = H.filter(function (o) { return o.c === 'P'; }), s = H.filter(function (o) { return o.c === 'S'; });
+      var sum = function (X) { return X.reduce(function (a, o) { return a + (o.v || 0); }, 0); }, bv = sum(b), svv = sum(s), net = bv - svv;
+      var ppl = {}; H.forEach(function (o) { ppl[norm(o.n)] = 1; });
+      var L = svK === 1 ? b : svK === 2 ? s : H;
+      var row = function (o) {
+        return '<tr class="' + (o.c === 'P' ? 'b' : 's') + '"><td class="f">' + bdi(esc(o.d)) + '</td><td>' + bdi(esc(o.n)) + '</td><td class="ro">' + (o.r ? role(o.r) : '') + '</td><td>' + label(o) +
+          '</td><td class="n">' + bdi(nf(o.q)) + '</td><td class="n">' + bdi(o.p ? '$' + nf(o.p, 2) : '—') + '</td><td class="n v">' + bdi(money(o.v)) + '</td></tr>';
+      };
+      var th = [Q('q_date'), S.th[2], S.th[3], S.th[4], S.th[5], S.th[6], S.th[7]];
+      var h = '<p class="sb"><button type="button" class="bk">' + esc(Q('q_back')) + '</button></p>' +
+        '<div class="sh"><div><b class="st">' + esc(t) + '</b>' + (name ? '<span>' + nb(name) + '</span>' : '') + '</div>' +
+        (TK[t] ? '<a class="go" href="' + sl(t) + '">' + esc(S.open.replace('%s', t)) + '</a>' : '') + '</div>' +
+        '<h2>' + esc(S.p_h.replace('%s', t)) + '</h2>' +
+        '<div class="ins-sum sv-sum"><div class="k b"><b>' + bdi(nf(b.length)) + '</b> ' + esc(S.nb) + '<em>' + bdi(money(bv)) + '</em></div>' +
+        '<div class="k s"><b>' + bdi(nf(s.length)) + '</b> ' + esc(S.ns) + '<em>' + bdi(money(svv)) + '</em></div>' +
+        '<div class="k ' + (net >= 0 ? 'b' : 's') + '"><span>' + esc(Q('q_net')) + '</span><b>' + bdi((net < 0 ? '−' : net > 0 ? '+' : '') + money(net)) + '</b></div>' +
+        '<div class="k"><span>' + esc(Q('q_ppl')) + '</span><b>' + bdi(nf(Object.keys(ppl).length)) + '</b></div></div>' +
+        chart(z[1] && z[1].w, H, (sv.clientWidth || 720) < 600 ? 400 : 720);
+      if (!H.length) h += '<p class="none">' + esc(S.p_none) + '</p>';
+      else {
+        h += '<div class="ins-tabs sv-tabs">' + [Q('q_all'), S.tabs[1], S.tabs[2]].map(function (x, i) {
+          return '<button type="button" data-k="' + i + '"' + (i === svK ? ' class="on" aria-selected="true"' : '') + '>' + esc(x) + ' <small>' + bdi(nf([H, b, s][i].length)) + '</small></button>';
+        }).join('') + '</div>' +
+          '<div class="ins-wrap"><table class="ins-t sv-t"><thead><tr>' + th.map(function (x) { return '<th>' + esc(x) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+          (L.slice(0, svN).map(row).join('') || '<tr><td colspan="7" class="none">' + esc(S.none) + '</td></tr>') + '</tbody></table></div>' +
+          (L.length > svN ? '<p class="ins-more"><button type="button" class="mo">' + esc(S.more) + '</button></p>' : '');
+      }
+      sv.innerHTML = h;
+      [].forEach.call(sv.querySelectorAll('.sv-tabs button'), function (x) { x.onclick = function () { svK = +x.getAttribute('data-k'); svN = 25; drawStock(); }; });
+      var mo = sv.querySelector('.mo'); if (mo) mo.onclick = function () { svN += 30; drawStock(); };
+    });
+  }
+  sv.addEventListener('click', function (ev) { if (ev.target.closest('.bk')) back(); });
+  fromHash();
   load(); setInterval(load, 30000); setInterval(upd, 20000);
 })();

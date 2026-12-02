@@ -1,0 +1,48 @@
+{
+ "t": "OBDC",
+ "what": "Blue Owl Capital Corporation is a business development company that lends to mid-sized private American companies, mostly through senior loans secured by the borrower’s assets, and pays out most of its income to shareholders as dividends.",
+ "customers": "Private, often private-equity-owned companies that need loans of tens to hundreds of millions of dollars; its own investors are mainly income-seeking individuals.",
+ "money": [
+  [
+   "Interest on loans",
+   "main source",
+   "Mostly floating-rate first-lien loans, so income moves with short-term interest rates"
+  ],
+  [
+   "Fees and dividends",
+   "smaller",
+   "Origination, amendment and prepayment fees plus dividends on equity stakes"
+  ],
+  [
+   "Distributions",
+   "to shareholders",
+   "As a business development company it pays out most of its taxable income; dividends paid totalled about $720 million over the last twelve months"
+  ]
+ ],
+ "moat": "Scale and access to deals through the Blue Owl platform, one of the largest private-credit managers, which lets it lead large loans to sponsor-backed companies.",
+ "rivals": [
+  "Ares Capital|ARCC",
+  "Blackstone Secured Lending|BXSL",
+  "FS KKR Capital|FSK"
+ ],
+ "risks": [
+  "Lower short-term rates reduce interest income on its floating-rate loans and put pressure on the dividend",
+  "Credit losses tend to rise late in an economic cycle, and private loans are valued by models rather than market prices",
+  "Debt of about $8.1 billion against equity of about $7.0 billion means losses on loans hit net asset value quickly",
+  "Its reported revenue line has changed scope with mergers and accounting, so year-to-year revenue comparisons are not meaningful"
+ ],
+ "opportunities": [
+  "The shares trade at about $11, well below net asset value of roughly $14 per share, so the market already prices in a lot of credit risk",
+  "The dividend yield is about 12% at the current price",
+  "Thirteen analysts cover it with an average target of about $13"
+ ],
+ "watch": "Net investment income per share against the dividend, non-accrual loans and the discount to net asset value.",
+ "updated": "2026-11",
+ "view": [
+  "Blue Owl Capital Corporation is a lending business, and it should be judged like one: by the quality of its loans, its cost of borrowing and whether net investment income covers the dividend. Most of its book is senior secured, floating-rate loans to private companies, a part of the credit market that grew quickly after banks pulled back.",
+  "The share count jumped from about 390 million to about 506 million in 2025 after it merged with a sister fund, so per-share figures matter more than totals. Equity stands near $7.0 billion against about $8.1 billion of debt, normal leverage for a business development company, and dividends of about $720 million were paid over the last twelve months.",
+  "At about $11 the stock trades at a discount of roughly a fifth to net asset value and yields about 12%. That discount is the market’s way of saying it does not fully trust private-loan marks or the dividend if short-term rates keep falling. History supports some caution: in past downturns lenders like this lost real value, but the better-run ones also bought back shares cheaply."
+ ],
+ "bull": "Credit quality holds, net investment income keeps covering the dividend and the discount to net asset value narrows toward book value.",
+ "bear": "Falling rates squeeze income, non-accrual loans rise and the dividend is cut, as several business development companies did in earlier credit cycles."
+}

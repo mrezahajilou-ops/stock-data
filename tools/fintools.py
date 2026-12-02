@@ -592,7 +592,8 @@ def num_in(id_, val, step="1", lo="0", hi=None, mode="decimal", m=None):
 
 
 def curfld(L, ctx):
-    return f'<div class="fld"><label>{L["cur"]}</label><div class="tgl" id="rzr-cur"></div><div class="nm">&nbsp;</div></div>' if len(ctx["curs"]) > 1 else ""
+    return (f'<div class="fld" style="grid-column:1/-1"><label>{L["cur"]}</label><div class="tgl" id="rzr-cur" style="border-radius:14px"></div></div>'
+            if len(ctx["curs"]) > 1 else "")
 
 
 def legend(items):

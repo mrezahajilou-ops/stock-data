@@ -31,7 +31,7 @@ jobs:
             web_src/theme.css
           sparse-checkout-cone-mode: false
       - name: Price and housing data
-        run: git fetch -q --depth 1 origin prices:refs/remotes/origin/prices housing:refs/remotes/origin/housing
+        run: git fetch -q --depth 1 --filter=blob:limit=1g origin prices:refs/remotes/origin/prices housing:refs/remotes/origin/housing   # full blobs: the checkout is a partial clone
       - name: Build
         run: python3 tools/fintools_fa.py . out
       - name: Publish to branch "fatools"

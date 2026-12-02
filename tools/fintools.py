@@ -531,6 +531,9 @@ function short(v){if(Math.abs(v)<1000)return money(v);return new Intl.NumberForm
 function pct(v,d,sign){return new Intl.NumberFormat(LOC,{style:'percent',minimumFractionDigits:d==null?1:d,maximumFractionDigits:d==null?1:d,signDisplay:sign?'exceptZero':'auto'}).format(v)}
 function mlabel(y,m){return new Date(Date.UTC(y,m,15)).toLocaleDateString(LOC,{month:'short',year:'numeric',timeZone:'UTC'})}
 function num(id,lo,hi){var e=$(id),v=parseFloat(e.value);if(isNaN(v))v=0;if(e.dataset.m)hi*=SC[CUR]||1;return Math.max(lo,Math.min(hi,v))}
+if(/^fa/.test(LOC))(function(){var R=document.getElementById('rzr'),D='۰۱۲۳۴۵۶۷۸۹';if(!R||!window.MutationObserver)return;
+  function fix(n){if(n.nodeType===3){if(/[0-9]/.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(/[0-9]/g,function(d){return D[d]})}else if(n.nodeType===1&&!/^(SCRIPT|STYLE|INPUT|TEXTAREA)$/.test(n.tagName))for(var c=n.firstChild;c;c=c.nextSibling)fix(c)}
+  new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='characterData')fix(m.target);else[].forEach.call(m.addedNodes,fix)})}).observe(R,{subtree:true,childList:true,characterData:true});fix(R)})();
 function csym(c){try{var p=new Intl.NumberFormat(LOC,{style:'currency',currency:c,currencyDisplay:'narrowSymbol'}).formatToParts(0).filter(function(x){return x.type==='currency'})[0];return CSO[c]||(p?p.value:c)}catch(e){return c}}
 function cname(c){try{return new Intl.DisplayNames([LOC],{type:'currency'}).of(c)}catch(e){return c}}
 function rname(c){try{return new Intl.DisplayNames([LOC],{type:'region'}).of(c.toUpperCase())}catch(e){return c}}

@@ -968,7 +968,14 @@ def cpi_all():
             except Exception as e:
                 say('cpi eurostat failed', cc, ds, unit, cp, str(e)[:120])
         if best and (cc not in out or max(best) > out[cc]['s'][-1][0]):
-            out[cc] = {'f': 'M', 's': srt(best), 'src': 'Eurostat (HICP)'}
+            src = 'Eurostat (HICP)'
+            old = dict(out[cc]['s']) if cc in out and out[cc]['f'] == 'M' else {}
+            k0 = min(best)
+            if old.get(k0) and min(old) < k0:   # HICP starts in 1996: the older months come from the national CPI, linked at the first HICP month
+                f = best[k0] / old[k0]
+                best.update({k: round(v * f, 4) for k, v in old.items() if k < k0})
+                src = 'OECD + Eurostat (HICP)'
+            out[cc] = {'f': 'M', 's': srt(best), 'src': src}
     # an OECD series that stopped more than 18 months ago is replaced by the World Bank's yearly index
     cut = (dt.date.today() - dt.timedelta(days=548)).strftime('%Y-%m')
     for cc, v in list(out.items()):

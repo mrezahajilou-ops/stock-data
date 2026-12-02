@@ -14,7 +14,10 @@
  *   GET  /u/me            (X-RZ-User)               {email, name, pic, favs}
  *   POST /u/favs          (X-RZ-User) {favs:[..]}   starred tools, in order
  *
- * Secrets (Cloudflare dashboard, worker rz-events): GOOGLE_CLIENT_SECRET, AUTH_SECRET. Variable: GOOGLE_CLIENT_ID.
+ * No client secret is needed: Google posts a signed ID token (response_type=id_token, response_mode=form_post) and the
+ * worker checks its RS256 signature against Google's published keys, the audience, issuer, expiry and nonce. The key
+ * that signs this worker's own session tokens is made by the worker on first use and kept in D1 (table auth_kv).
+ * Variable: GOOGLE_CLIENT_ID (wrangler.toml).
  * ------------------------------------------------------------------------------------------------------------------ */
 const AUTH_SITES = ['https://stockanaliz.com', 'https://saqrmarkets.com', 'https://sahamanaliz.com', 'https://www.sahamanaliz.com',
   'https://bolsacondor.com', 'https://bolsagaviao.com', 'https://aktienadler.com', 'https://kabutakajp.com', 'https://jusikmae.com',
@@ -30,10 +33,22 @@ async function hmac(secret, msg) {
   const k = await crypto.subtle.importKey('raw', _enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
   return b64u(await crypto.subtle.sign('HMAC', k, _enc.encode(msg)));
 }
-async function signed(env, obj) { const p = b64uStr(JSON.stringify(obj)); return p + '.' + await hmac(env.AUTH_SECRET, p); }
+let _authKey = null;
+async function authKey(env) {
+  if (_authKey) return _authKey;
+  await env.DB.prepare('CREATE TABLE IF NOT EXISTS auth_kv (k TEXT PRIMARY KEY, v TEXT)').run();
+  let r = await env.DB.prepare("SELECT v FROM auth_kv WHERE k='key'").first();
+  if (!r) {
+    const v = b64u(crypto.getRandomValues(new Uint8Array(48)));
+    await env.DB.prepare("INSERT OR IGNORE INTO auth_kv (k, v) VALUES ('key', ?1)").bind(v).run();
+    r = await env.DB.prepare("SELECT v FROM auth_kv WHERE k='key'").first();
+  }
+  return (_authKey = r.v);
+}
+async function signed(env, obj) { const p = b64uStr(JSON.stringify(obj)); return p + '.' + await hmac(await authKey(env), p); }
 async function unsign(env, tok) {
   const [p, s] = String(tok || '').split('.');
-  if (!p || !s || s !== await hmac(env.AUTH_SECRET, p)) return null;
+  if (!p || !s || s !== await hmac(await authKey(env), p)) return null;
   try { const o = JSON.parse(unb64u(p)); return o.exp && o.exp > Date.now() / 1000 ? o : null; } catch (e) { return null; }
 }
 
@@ -54,30 +69,28 @@ function authCors(req) {
 async function authRoute(req, env, url) {
   const h = authCors(req);
   if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: h });
-  if (!env.AUTH_SECRET || !env.GOOGLE_CLIENT_SECRET || !env.GOOGLE_CLIENT_ID) return json({ error: 'sign-in not configured' }, 503, h);
+  if (!env.GOOGLE_CLIENT_ID) return json({ error: 'sign-in not configured' }, 503, h);
 
   if (url.pathname === '/auth/start') {
     const o = url.searchParams.get('o') || '';
     if (!AUTH_SITES.includes(o)) return new Response('Unknown site', { status: 400 });
-    const state = await signed(env, { o, n: crypto.randomUUID(), exp: Math.floor(Date.now() / 1000) + 900, p: url.searchParams.get('p') === '1' ? 1 : 0 });
+    const n = crypto.randomUUID();
+    const state = await signed(env, { o, n, exp: Math.floor(Date.now() / 1000) + 900 });
     const g = new URL('https://accounts.google.com/o/oauth2/v2/auth');
-    g.search = new URLSearchParams({ client_id: env.GOOGLE_CLIENT_ID, redirect_uri: AUTH_REDIRECT, response_type: 'code',
-      scope: 'openid email profile', state, prompt: 'select_account', hl: url.searchParams.get('hl') || '' }).toString();
+    const q = { client_id: env.GOOGLE_CLIENT_ID, redirect_uri: AUTH_REDIRECT, response_type: 'id_token', response_mode: 'form_post',
+      scope: 'openid email profile', state, nonce: n, prompt: 'select_account' };
+    const hl = (url.searchParams.get('hl') || '').replace(/[^a-zA-Z\-]/g, '');
+    if (hl) q.hl = hl;
+    g.search = new URLSearchParams(q).toString();
     return Response.redirect(g.toString(), 302);
   }
 
   if (url.pathname === '/auth/cb') {
-    const st = await unsign(env, url.searchParams.get('state'));
+    const f = req.method === 'POST' ? await req.formData() : url.searchParams;
+    const st = await unsign(env, f.get('state'));
     if (!st || !AUTH_SITES.includes(st.o)) return new Response('Sign-in expired, please try again.', { status: 400 });
-    const code = url.searchParams.get('code');
-    if (!code) return back(st, null);          // the visitor cancelled
-    const r = await fetch('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams({ code, client_id: env.GOOGLE_CLIENT_ID, client_secret: env.GOOGLE_CLIENT_SECRET, redirect_uri: AUTH_REDIRECT, grant_type: 'authorization_code' }) });
-    const t = await r.json().catch(() => ({}));
-    if (!t.id_token) return back(st, null);
-    // the id_token comes straight from Google's token endpoint over TLS, so its claims can be read without a signature check
-    let c; try { c = JSON.parse(unb64u(t.id_token.split('.')[1])); } catch (e) { return back(st, null); }
-    if (c.aud !== env.GOOGLE_CLIENT_ID || !c.email || c.email_verified === false) return back(st, null);
+    const c = await verifyGoogle(env, f.get('id_token'), st.n);
+    if (!c) return back(st, null);             // cancelled or not valid
     await usersTable(env);
     const now = Math.floor(Date.now() / 1000), site = new URL(st.o).hostname;
     await env.DB.prepare(`INSERT INTO users (sub, email, name, pic, first_site, last_site, created, last_seen, logins) VALUES (?1,?2,?3,?4,?5,?5,?6,?6,1)
@@ -113,4 +126,24 @@ function back(st, data) {
 try{if(window.opener&&!window.opener.closed){window.opener.postMessage(d,o);window.close()}}catch(e){}
 setTimeout(function(){location.replace(o+'/#rzauth='+encodeURIComponent(d.ok?JSON.stringify({t:d.t,e:d.e,n:d.n,p:d.p}):'0'))},400);</script>`;
   return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer' } });
+}
+
+let _jwks = null, _jwksAt = 0;
+async function verifyGoogle(env, tok, nonce) {
+  try {
+    const [hb, pb, sb] = String(tok || '').split('.');
+    if (!sb) return null;
+    const hd = JSON.parse(unb64u(hb)), c = JSON.parse(unb64u(pb));
+    if (hd.alg !== 'RS256') return null;
+    if (!_jwks || Date.now() - _jwksAt > 3600e3) { _jwks = (await (await fetch('https://www.googleapis.com/oauth2/v3/certs')).json()).keys; _jwksAt = Date.now(); }
+    const jwk = _jwks.find(k => k.kid === hd.kid);
+    if (!jwk) return null;
+    const key = await crypto.subtle.importKey('jwk', jwk, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
+    const sig = Uint8Array.from(atob(sb.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((sb.length + 3) % 4)), x => x.charCodeAt(0));
+    if (!await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, sig, _enc.encode(hb + '.' + pb))) return null;
+    const now = Date.now() / 1000;
+    if (c.aud !== env.GOOGLE_CLIENT_ID || !['accounts.google.com', 'https://accounts.google.com'].includes(c.iss) || !(c.exp > now) || c.nonce !== nonce) return null;
+    if (!c.email || c.email_verified === false) return null;
+    return c;
+  } catch (e) { return null; }
 }

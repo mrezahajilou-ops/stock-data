@@ -860,7 +860,7 @@ paint()})();"""
     return "<style>" + css + "</style><script>" + js.replace("__T__", t).replace("__SEL__", sel) + "</script>"
 
 
-AUTH = "https://rz-events.mreza-hajilou.workers.dev"
+AUTH = "https://auth.stockanaliz.com"
 
 
 def acct_snippet(L):

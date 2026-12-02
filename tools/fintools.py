@@ -446,9 +446,11 @@ CGT_RULES = {
     "tr": {"t": "prog", "oi": 0, "pp": 1, "br": [[190000, .15], [400000, .20], [1000000, .27], [5300000, .35], [1e18, .40]]},
     "jp": {"t": "flat", "r": 0.20315},
     "kr": {"t": "flat", "r": 0.22, "al": 2500000},
+    "sa": {"t": "flat", "r": 0},                        # no personal income tax on private share gains
+    "ae": {"t": "flat", "r": 0},
     "id": {"t": "prog", "oi": 60000000, "br": [[60e6, .05], [250e6, .15], [500e6, .25], [5e9, .30], [1e18, .35]]},
 }
-CGT_SITE = {"fr": ["fr"], "de": ["de", "at", "ch"], "it": ["it"], "es": ["es"], "pt": ["br", "pt"], "tr": ["tr"], "ja": ["jp"], "ko": ["kr"], "id": ["id"]}
+CGT_SITE = {"fr": ["fr"], "de": ["de", "at", "ch"], "it": ["it"], "es": ["es"], "pt": ["br", "pt"], "tr": ["tr"], "ja": ["jp"], "ko": ["kr"], "id": ["id"], "ar": ["sa", "ae"]}
 
 # ---------------------------------------------------------------------------------------------------------- look
 TOOL_CSS = """
@@ -520,15 +522,16 @@ def _css(sd, flip):
 # Browser helpers: locale formats, one chart (lines or bars) with a hover tip, sharing.
 LIB = r"""
 var $=function(i){return document.getElementById(i)},LOC=L._loc;
-function F(s){var a=arguments;return String(s).replace(/\{(\d)\}/g,function(m,i){return a[+i+1]})}
+function F(s){var a=arguments,r=String(s).replace(/\{(\d)\}/g,function(m,i){return a[+i+1]});
+  if(L._dir==='rtl')r=r.replace(/(^|[^\d.,])(10|[3-9])(<\/b>)? (سنة|شهر)(?![\u0600-\u06FF])/g,function(m,p,n,b,w){return p+n+(b||'')+' '+(w==='سنة'?'سنوات':'أشهر')});return r}
 function fmt(n,d){return Number(n).toLocaleString(LOC,{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
-var CUR='USD';function cdig(){try{return new Intl.NumberFormat('en',{style:'currency',currency:CUR}).resolvedOptions().maximumFractionDigits}catch(e){return 2}}
-function money(v,d){d=Math.min(d||0,cdig());return new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,currencyDisplay:'narrowSymbol',minimumFractionDigits:d,maximumFractionDigits:d}).format(d?v:Math.round(v))}
-function short(v){if(Math.abs(v)<1000)return money(v);return new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,currencyDisplay:'narrowSymbol',notation:'compact',maximumFractionDigits:Math.abs(v)>=1e4&&String(Math.round(v)).length%3!==1?0:1}).format(v)}
+var CUR='USD';function cfix(parts){return parts.map(function(x){return x.type==='currency'&&CSO[CUR]?CSO[CUR]:x.value}).join('')}function cdig(){try{return new Intl.NumberFormat('en',{style:'currency',currency:CUR}).resolvedOptions().maximumFractionDigits}catch(e){return 2}}
+function money(v,d){d=Math.min(d||0,cdig());return cfix(new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,currencyDisplay:'narrowSymbol',minimumFractionDigits:d,maximumFractionDigits:d}).formatToParts(d?v:Math.round(v)))}
+function short(v){if(Math.abs(v)<1000)return money(v);return new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,currencyDisplay:'narrowSymbol',notation:'compact',maximumFractionDigits:Math.abs(v)>=1e4&&String(Math.round(v)).length%3!==1?0:1}).formatToParts(v).map(function(x){return x.type==='currency'&&CSO[CUR]?CSO[CUR]:x.value}).join('')}
 function pct(v,d,sign){return new Intl.NumberFormat(LOC,{style:'percent',minimumFractionDigits:d==null?1:d,maximumFractionDigits:d==null?1:d,signDisplay:sign?'exceptZero':'auto'}).format(v)}
 function mlabel(y,m){return new Date(Date.UTC(y,m,15)).toLocaleDateString(LOC,{month:'short',year:'numeric',timeZone:'UTC'})}
 function num(id,lo,hi){var e=$(id),v=parseFloat(e.value);if(isNaN(v))v=0;if(e.dataset.m)hi*=SC[CUR]||1;return Math.max(lo,Math.min(hi,v))}
-function csym(c){try{var p=new Intl.NumberFormat(LOC,{style:'currency',currency:c,currencyDisplay:'narrowSymbol'}).formatToParts(0).filter(function(x){return x.type==='currency'})[0];return p?p.value:c}catch(e){return c}}
+function csym(c){try{var p=new Intl.NumberFormat(LOC,{style:'currency',currency:c,currencyDisplay:'narrowSymbol'}).formatToParts(0).filter(function(x){return x.type==='currency'})[0];return CSO[c]||(p?p.value:c)}catch(e){return c}}
 function cname(c){try{return new Intl.DisplayNames([LOC],{type:'currency'}).of(c)}catch(e){return c}}
 function rname(c){try{return new Intl.DisplayNames([LOC],{type:'region'}).of(c.toUpperCase())}catch(e){return c}}
 function nice(v){if(v<=0)return 0;var p=Math.pow(10,String(Math.round(v)).length-2);return p>=1?Math.round(v/p)*p:Math.round(v*100)/100}
@@ -1134,7 +1137,7 @@ def build(sd, out, lang, chrome_html, flip, shell, write, site, monthly_url, sto
     css = _css(sd, flip)
     jsL = json.dumps({k: v for k, v in L.items() if isinstance(v, str)}, ensure_ascii=False)
     pre = (f"var L={jsL},SEARCH={json.dumps(search)},QUOTES={json.dumps(quotes)},CURS={json.dumps(curs)},"
-           f"SC={json.dumps({c: SC[c] for c in set(curs) | {CUR_OF[x] for x in ccs} | ({ctx['mloc']['cur']} if ctx['mloc'] else set()) | {'USD'}})};" + LIB)
+           f"CSO={json.dumps(L.get('_csym', {}), ensure_ascii=False)},SC={json.dumps({c: SC[c] for c in set(curs) | {CUR_OF[x] for x in ccs} | ({ctx['mloc']['cur']} if ctx['mloc'] else set()) | {'USD'}})};" + LIB)
     dr = L["_dir"]
     bodies, smap = {}, []
     suffix = (" | " + brand) if brand else ""

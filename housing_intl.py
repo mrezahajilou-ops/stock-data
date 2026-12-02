@@ -953,11 +953,27 @@ def cpi_all():
                 break
         except Exception as e:
             say('cpi oecd failed', key[:30], str(e)[:160])
+    # Eurostat HICP is monthly and current for the euro area countries and Turkey (the OECD copy can lag a year)
+    for cc, geo in (('fr', 'FR'), ('de', 'DE'), ('it', 'IT'), ('es', 'ES'), ('pt', 'PT'), ('tr', 'TR')):
+        try:
+            j = json.loads(get('https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx?geo=%s&unit=I15&coicop=CP00' % geo))
+            rev = {v: k for k, v in j['dimension']['time']['category']['index'].items()}
+            ser = {rev[int(i)].replace('M', '-'): v for i, v in j['value'].items()}
+            ser = {k[:7]: v for k, v in ser.items() if re.match(r'^\d{4}-\d{2}$', k[:7])}
+            if ser and (cc not in out or max(ser) > out[cc]['s'][-1][0]):
+                out[cc] = {'f': 'M', 's': srt(ser), 'src': 'Eurostat (HICP)'}
+        except Exception as e:
+            say('cpi eurostat failed', cc, str(e)[:160])
+    # an OECD series that stopped more than 18 months ago is replaced by the World Bank's yearly index
+    cut = (dt.date.today() - dt.timedelta(days=548)).strftime('%Y-%m')
+    for cc, v in list(out.items()):
+        if v['s'] and v['s'][-1][0] < cut:
+            CPI_WB.setdefault(cc, CPI_AREAS.get(cc))
     for cc, a3 in CPI_WB.items():
         try:
             j = json.loads(get('https://api.worldbank.org/v2/country/%s/indicator/FP.CPI.TOTL?format=json&per_page=100' % a3))
             ser = {'%s-12' % r['date']: r['value'] for r in (j[1] or []) if r.get('value')}
-            if ser:
+            if ser and (cc not in out or max(ser) > out[cc]['s'][-1][0]):
                 out[cc] = {'f': 'Y', 's': srt(ser), 'src': 'World Bank'}
         except Exception as e:
             say('cpi wb failed', cc, str(e)[:160])

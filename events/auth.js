@@ -22,7 +22,7 @@
 const AUTH_SITES = ['https://stockanaliz.com', 'https://saqrmarkets.com', 'https://sahamanaliz.com', 'https://www.sahamanaliz.com',
   'https://bolsacondor.com', 'https://bolsagaviao.com', 'https://aktienadler.com', 'https://kabutakajp.com', 'https://jusikmae.com',
   'https://borsakartal.com', 'https://boursefaucon.com', 'https://borsafalco.com', 'https://sahamelang.com', 'https://cophieudaibang.com'];
-const AUTH_REDIRECT = 'https://rz-events.mreza-hajilou.workers.dev/auth/cb';
+const AUTH_REDIRECT = 'https://auth.stockanaliz.com/auth/cb';
 const SESSION_DAYS = 365;
 
 const _enc = new TextEncoder();

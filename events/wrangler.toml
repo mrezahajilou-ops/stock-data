@@ -1,6 +1,9 @@
 name = "rz-events"
 main = "worker.js"
 compatibility_date = "2026-01-01"
+workers_dev = true
+# sign-in pages on the site's own domain (Reza, 2 Dec 2026), so Google shows "stockanaliz.com", not the worker address
+routes = [{ pattern = "auth.stockanaliz.com", custom_domain = true }]
 
 [vars]
 GOOGLE_CLIENT_ID = "312366852738-vnsqkl51u7hrravmkqeldvu39f62r2lu.apps.googleusercontent.com"

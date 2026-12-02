@@ -55,6 +55,10 @@ const json = (obj, status = 200, extra = {}) =>
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
+    if (url.pathname.startsWith('/auth/') || url.pathname.startsWith('/u/')) {   // Sign in with Google (events/auth.js)
+      try { return await authRoute(req, env, url); }
+      catch (e) { return json({ error: 'server', detail: String(e && e.message || e).slice(0, 200) }, 500, authCors(req)); }
+    }
     const h = cors(req, env);
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: h });
     if (req.method === 'GET' && url.pathname === '/c/insider.json') {

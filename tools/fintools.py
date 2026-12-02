@@ -227,7 +227,7 @@ MKT = {"en": (["us", "gb", "ca"], ["USD", "EUR", "GBP"]), "fr": (["fr"], ["EUR",
        "es": (["es", "mx", "co", "cl"], ["EUR", "MXN", "USD"]), "pt": (["br", "pt"], ["BRL", "EUR", "USD"]),
        "de": (["de", "at", "ch"], ["EUR", "CHF", "USD"]), "it": (["it"], ["EUR", "USD"]), "tr": (["tr"], ["TRY", "USD", "EUR"]),
        "ja": (["jp"], ["JPY", "USD"]), "ko": (["kr"], ["KRW", "USD"]), "id": (["id"], ["IDR", "USD"]), "vi": (["vn"], ["VND", "USD"]),
-       "ar": (["sa", "ae", "eg"], ["SAR", "AED", "EGP", "USD"]), "fa": (["us"], ["USD", "EUR"])}
+       "ar": (["sa", "ae", "eg"], ["SAR", "AED", "EGP", "USD"]), "fa": (["us", "de", "ca"], ["USD", "EUR", "CAD"])}
 CUR_OF = {"us": "USD", "gb": "GBP", "ca": "CAD", "au": "AUD", "fr": "EUR", "de": "EUR", "at": "EUR", "it": "EUR", "es": "EUR", "pt": "EUR",
           "ie": "EUR", "ch": "CHF", "br": "BRL", "mx": "MXN", "co": "COP", "cl": "CLP", "ar": "ARS", "tr": "TRY", "jp": "JPY", "kr": "KRW",
           "id": "IDR", "vn": "VND", "sa": "SAR", "ae": "AED", "eg": "EGP"}
@@ -450,7 +450,7 @@ CGT_RULES = {
     "ae": {"t": "flat", "r": 0},
     "id": {"t": "prog", "oi": 60000000, "br": [[60e6, .05], [250e6, .15], [500e6, .25], [5e9, .30], [1e18, .35]]},
 }
-CGT_SITE = {"fr": ["fr"], "de": ["de", "at", "ch"], "it": ["it"], "es": ["es"], "pt": ["br", "pt"], "tr": ["tr"], "ja": ["jp"], "ko": ["kr"], "id": ["id"], "ar": ["sa", "ae"]}
+CGT_SITE = {"fr": ["fr"], "de": ["de", "at", "ch"], "it": ["it"], "es": ["es"], "pt": ["br", "pt"], "tr": ["tr"], "ja": ["jp"], "ko": ["kr"], "id": ["id"], "ar": ["sa", "ae"], "fa": ["de"]}
 
 # ---------------------------------------------------------------------------------------------------------- look
 TOOL_CSS = """
@@ -522,7 +522,7 @@ def _css(sd, flip):
 # Browser helpers: locale formats, one chart (lines or bars) with a hover tip, sharing.
 LIB = r"""
 var $=function(i){return document.getElementById(i)},LOC=L._loc;
-function F(s){var a=arguments,r=String(s).replace(/\{(\d)\}/g,function(m,i){return a[+i+1]});
+function F(s){var a=arguments,r=String(s).replace(/\{(\d)\}/g,function(m,i){var x=a[+i+1];return /^fa/.test(LOC)&&/^[\d.]+$/.test(String(x))?Number(x).toLocaleString(LOC,{useGrouping:false,maximumFractionDigits:2}):x});
   if(L._dir==='rtl')r=r.replace(/(^|[^\d.,])(10|[3-9])(<\/b>)? (سنة|شهر)(?![\u0600-\u06FF])/g,function(m,p,n,b,w){return p+n+(b||'')+' '+(w==='سنة'?'سنوات':'أشهر')});return r}
 function fmt(n,d){return Number(n).toLocaleString(LOC,{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
 var CUR='USD';function cfix(parts){return parts.map(function(x){return x.type==='currency'&&CSO[CUR]?CSO[CUR]:x.value}).join('')}function cdig(){try{return new Intl.NumberFormat('en',{style:'currency',currency:CUR}).resolvedOptions().maximumFractionDigits}catch(e){return 2}}
@@ -538,7 +538,7 @@ function nice(v){if(v<=0)return 0;var p=Math.pow(10,String(Math.round(v)).length
 function relabel(){[].forEach.call(document.querySelectorAll('#rzr .fld label'),function(l){if(l.dataset.t==null)l.dataset.t=l.textContent;if(l.dataset.t.indexOf('$')>-1)l.textContent=l.dataset.t.split('$').join(csym(CUR))})}
 function setcur(c,cb){var k=(SC[c]||1)/(SC[CUR]||1);if(c!==CUR)[].forEach.call(document.querySelectorAll('#rzr input[data-m]'),function(e){e.value=nice(parseFloat(e.value||0)*k)});CUR=c;relabel();
   [].forEach.call(document.querySelectorAll('#rzr-cur button'),function(b){b.classList.toggle('on',b.dataset.v===c)});if(cb)cb()}
-function curbar(cb){CUR=CURS[0];var w=$('rzr-cur');if(w&&CURS.length>1){w.innerHTML=CURS.map(function(c){return '<button type="button" data-v="'+c+'">'+csym(c)+' '+cname(c)+'</button>'}).join('');
+function curbar(cb){CUR=CURS[0];var w=$('rzr-cur');if(w&&CURS.length>1){w.innerHTML=CURS.map(function(c){return '<button type="button" data-v="'+c+'">'+(csym(c)===cname(c)?'':csym(c)+' ')+cname(c)+'</button>'}).join('');
   tgl('rzr-cur',function(v){setcur(v,cb);try{localStorage.setItem('rz_cur',v)}catch(e){}})}
   var sv=null;try{sv=localStorage.getItem('rz_cur')}catch(e){}setcur(CURS[0]);if(sv&&sv!==CURS[0]&&CURS.indexOf(sv)>-1)setcur(sv)}
 function miles(a){return a.map(function(x){return '<div class="mile"><div class="y">'+x[0]+'</div><div class="v">'+x[1]+'</div></div>'}).join('')}
@@ -572,10 +572,19 @@ function tickers(dl){fetch(SEARCH).then(function(r){return r.json()}).then(funct
 CHART = '<div class="chartwrap"><svg id="rzr-svg" viewBox="0 0 800 330" role="img" aria-label="{0}"></svg><div class="tip" id="rzr-tip"></div></div>'
 
 
+def _pc(L, n):
+    """A whole percentage in the site's digits (Persian digits on the Farsi site)."""
+    return (str(n).translate(str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")) + "٪") if L.get("_loc", "").startswith("fa") else ("%d%%" % n)
+
+
 def _f(L, k, *a):
     s = L[k]
+    fa = L.get("_loc", "").startswith("fa")
     for i, v in enumerate(a):
-        s = s.replace("{%d}" % i, str(v))
+        v = str(v)
+        if fa and re.fullmatch(r"[\d.-]+", v):   # Persian digits on the Farsi site
+            v = v.translate(str.maketrans("0123456789.", "۰۱۲۳۴۵۶۷۸۹٫"))
+        s = s.replace("{%d}" % i, v)
     return s
 
 
@@ -628,7 +637,7 @@ function ym(s,i){var y=+s.slice(0,4),m=+s.slice(5,7)-1+i;return {y:y+Math.floor(
 function lbl(s,i){var o=ym(s,i);return mlabel(o.y,o.m)}
 ['AAPL','NVDA','MSFT','AMZN','KO','TSLA','JPM','O'].forEach(function(t){var c=document.createElement('span');c.className='chip';c.textContent=t;c.dataset.t=t;c.onclick=function(){tI.value=t;load()};$('rzr-chips').appendChild(c)});
 tickers('rzr-tl');
-function shard(t){var k=/^[A-Z]/.test(t)?t[0]:'0';if(!cache[k])cache[k]=fetch('/assets/sret/'+k+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){delete cache[k];return {}});return cache[k]}
+function shard(t){var k=/^[A-Z]/.test(t)?t[0]:'0';if(!cache[k])cache[k]=fetch(AB+'/assets/sret/'+k+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){delete cache[k];return {}});return cache[k]}
 function load(keep){if(typeof keep!=='string')keep=null;var t=(tI.value||'').trim().toUpperCase().replace(/\./g,'-');if(!t)return;
   shard(t).then(function(d){[].forEach.call(document.querySelectorAll('#rzr-chips .chip'),function(c){c.classList.toggle('on',c.dataset.t===t)});
     if(!d[t]){S=null;T='';$('rzr-t-n').textContent='';$('rzr-final').textContent='—';$('rzr-sub').innerHTML='<span class="err">'+F(L.sret_none,t.replace(/[^A-Z0-9-]/g,''))+'</span>';$('rzr-svg').innerHTML='';$('rzr-miles').innerHTML='';$('rzr-ins').style.display='none';return}
@@ -677,7 +686,7 @@ def p_div(L, ctx):
     js = r"""
 var D={},ri=1,pts=[];
 ['KO','O','JNJ','PEP','PG','VZ','ABBV','MSFT'].forEach(function(t){var c=document.createElement('span');c.className='chip';c.textContent=t;c.dataset.t=t;c.onclick=function(){$('rzr-t').value=t;pick()};$('rzr-chips').appendChild(c)});
-fetch('/assets/sret/divs.json').then(function(r){return r.json()}).then(function(d){D=d;var o='';for(var t in d)o+='<option value="'+t+'">'+d[t][2].replace(/</g,'')+'</option>';$('rzr-tl').innerHTML=o;if($('rzr-t').value)pick()}).catch(function(){});
+fetch(AB+'/assets/sret/divs.json').then(function(r){return r.json()}).then(function(d){D=d;var o='';for(var t in d)o+='<option value="'+t+'">'+d[t][2].replace(/</g,'')+'</option>';$('rzr-tl').innerHTML=o;if($('rzr-t').value)pick()}).catch(function(){});
 function pick(){var t=($('rzr-t').value||'').trim().toUpperCase(),x=D[t];[].forEach.call(document.querySelectorAll('#rzr-chips .chip'),function(c){c.classList.toggle('on',c.dataset.t===t)});
   if(!x){$('rzr-t-n').textContent=t?F(L.div_nodata,t.replace(/[^A-Z0-9.-]/g,'')):'';calc();return}
   $('rzr-t-n').textContent=F(L.div_info,x[2],pct(x[0]/100,2))+(x[1]!=null?F(L.div_info_g,pct(x[1]/100,1)):'');$('rzr-y').value=x[0];if(x[1]!=null)$('rzr-g').value=x[1];calc()}
@@ -727,7 +736,7 @@ def p_inf(L, ctx):
     sel = ""
     if len(ccs) > 1:
         sel = (f'<div class="fld"><label for="rzr-cc">{L["inf_cc"]}</label><select id="rzr-cc">'
-               + "".join(f'<option value="{c}" data-cur="{CUR_OF[c]}">{c.upper()}</option>' for c in ccs) + '</select><div class="nm" id="rzr-cc-n">&nbsp;</div></div>')
+               + "".join(f'<option value="{c}" data-cur="{CUR_OF[c]}">{"" if L["_dir"] == "rtl" else c.upper()}</option>' for c in ccs) + '</select><div class="nm" id="rzr-cc-n">&nbsp;</div></div>')
     body = (f'<h1>{ICON["inf"]} {L["n_inf"]}</h1><p class="sub">{L["inf_sub" if ccs == ["us"] else "inf_sub2"]}</p><div class="card"><div class="inputs">' + sel
             + fld("rzr-a", L["inf_a"], num_in("rzr-a", 100, "1"))
             + fld("rzr-fy", L["inf_from"], '<select id="rzr-fy"></select>')
@@ -744,7 +753,7 @@ function load(cc){S=D[cc];C=S.s;Y=S.f==='Y';last=C.length-1;var c0=CUR;CUR=$('rz
   if(c0!==CUR)$('rzr-a').value=nice(parseFloat($('rzr-a').value||0)*(SC[CUR]||1)/(SC[c0]||1));var o='';for(var i=last;i>=0;i--)o+='<option value="'+i+'">'+lb(i)+'</option>';$('rzr-fy').innerHTML=o;$('rzr-ty').innerHTML=o;
   $('rzr-ty').value=last;$('rzr-fy').value=Math.max(0,last-(Y?20:240));$('rzr-ty-n').textContent=F(L.inf_latest,lb(last));
   $('rzr-src').textContent=F(L.inf_src,SRC[S.src]||S.src)+(Y?' '+L.inf_yr:'')}
-function pick(cc,cb){if(D[cc]){load(cc);cb&&cb();return}fetch('/assets/cpi/'+cc+'.json').then(function(r){return r.json()}).then(function(d){D[cc]=d;load(cc);cb&&cb()}).catch(function(){})}
+function pick(cc,cb){if(D[cc]){load(cc);cb&&cb();return}fetch(AB+'/assets/cpi/'+cc+'.json').then(function(r){return r.json()}).then(function(d){D[cc]=d;load(cc);cb&&cb()}).catch(function(){})}
 if($('rzr-cc')){[].forEach.call($('rzr-cc').options,function(o){o.textContent=rname(o.value)});$('rzr-cc').onchange=function(){pick(this.value,calc)}}
 load(CC);
 var h=location.hash.slice(1).split('~');function hash(){if(h.length>=3){var f0=C.findIndex(function(x){return x[0]===h[1]}),t0=C.findIndex(function(x){return x[0]===h[2]});if(+h[0]>=0)$('rzr-a').value=+h[0];if(f0>=0)$('rzr-fy').value=f0;if(t0>=0)$('rzr-ty').value=t0}}
@@ -803,7 +812,7 @@ def p_mtg(L, ctx):
         return h.replace('<div class="fld">', f'<div class="fld {cls}">', 1)
     mk = ""
     if ml:
-        mk = (f'<div style="margin-bottom:14px" class="fld"><label>{L["mtg_mk"]}</label><div class="tgl" id="rzr-mk"><button type="button" data-v="l" class="on">{ml["cc"].upper()}</button>'
+        mk = (f'<div style="margin-bottom:14px" class="fld"><label>{L["mtg_mk"]}</label><div class="tgl" id="rzr-mk"><button type="button" data-v="l" class="on">{"" if L["_dir"] == "rtl" else ml["cc"].upper()}</button>'
               f'<button type="button" data-v="us">{L["mtg_us"]}</button></div></div>')
     r0 = (ml["rate"] if ml["rate"] is not None else "") if ml else mr["r30"]
     body = (f'<h1>{ICON["mtg"]} {L["n_mtg_l" if ml else "n_mtg"]}</h1><p class="sub">{L["mtg_sub_l" if ml else "mtg_sub"]}</p><div class="card">{mk}<div class="inputs">'
@@ -916,9 +925,9 @@ function calc(){var sh=0,cost=0,i=0;[].forEach.call(tb.rows,function(tr){i++;var
 def p_cgt(L, ctx):
     m = ctx["usd"]
     rows = "".join(f"<tr><td>{r}</td>" + "".join(f"<td>{c}</td>" for c in cs) + "</tr>" for r, cs in (
-        ("0%", [_f(L, "cgt_upto", m(TAX[s]["lt"][0])) for s in "sjh"]),
-        ("15%", [m(TAX[s]["lt"][0] + 1) + " – " + m(TAX[s]["lt"][1]) for s in "sjh"]),
-        ("20%", [_f(L, "cgt_over", m(TAX[s]["lt"][1])) for s in "sjh"])))
+        (_pc(L, 0), [_f(L, "cgt_upto", m(TAX[s]["lt"][0])) for s in "sjh"]),
+        (_pc(L, 15), [m(TAX[s]["lt"][0] + 1) + " – " + m(TAX[s]["lt"][1]) for s in "sjh"]),
+        (_pc(L, 20), [_f(L, "cgt_over", m(TAX[s]["lt"][1])) for s in "sjh"])))
     loc = ctx["cgt_loc"]   # [(cc, rules, texts)]
     lm = ctx["m"]
     def w(cls, h, span=False):
@@ -926,7 +935,7 @@ def p_cgt(L, ctx):
     mk, lf, lx = "", "", ""
     if loc:
         mk = (f'<div style="margin-bottom:14px" class="fld"><label>{L["mtg_mk"]}</label><div class="tgl" id="rzr-mk">'
-              + "".join(f'<button type="button" data-v="{c}"' + (' class="on"' if k == 0 else "") + f'>{c.upper()}</button>' for k, (c, _, _) in enumerate(loc))
+              + "".join(f'<button type="button" data-v="{c}"' + (' class="on"' if k == 0 else "") + f'>{"" if L["_dir"] == "rtl" else c.upper()}</button>' for k, (c, _, _) in enumerate(loc))
               + f'<button type="button" data-v="us">{L["mtg_us"]}</button></div></div>')
         for c, ru, tx in loc:
             f = tx.get("f", {})
@@ -1104,7 +1113,7 @@ def home_card(L):
 
 # ---------------------------------------------------------------------------------------------------------- build
 def build(sd, out, lang, chrome_html, flip, shell, write, site, monthly_url, stock_url, brand="",
-          search="/assets/search.json", quotes="https://rz-events.mreza-hajilou.workers.dev/c/quotes.json", sector_label=None, feature="returns", extra_head=None):
+          search="/assets/search.json", quotes="https://rz-events.mreza-hajilou.workers.dev/c/quotes.json", sector_label=None, feature="returns", extra_head=None, assets_base=""):
     """Writes the hub and the tool pages. Returns {"bodies": {url: body}, "sitemap": [urls], "L": strings}."""
     L = strings(sd, lang)
     n_sret, n_div = write_data(sd, out)
@@ -1117,6 +1126,8 @@ def build(sd, out, lang, chrome_html, flip, shell, write, site, monthly_url, sto
             s = s.replace(",", ".")
         elif loc.startswith("fr"):
             s = s.replace(",", " ")
+        if loc.startswith("fa"):
+            return "$" + s.translate(str.maketrans("0123456789,", "۰۱۲۳۴۵۶۷۸۹٬"))
         return ("$" + s) if loc.split("-")[0] in ("en", "ja", "ko", "pt", "es", "tr", "id") else (s + " $")
 
     def date(d):
@@ -1138,7 +1149,7 @@ def build(sd, out, lang, chrome_html, flip, shell, write, site, monthly_url, sto
     css = _css(sd, flip)
     jsL = json.dumps({k: v for k, v in L.items() if isinstance(v, str)}, ensure_ascii=False)
     pre = (f"var L={jsL},SEARCH={json.dumps(search)},QUOTES={json.dumps(quotes)},CURS={json.dumps(curs)},"
-           f"CSO={json.dumps(L.get('_csym', {}), ensure_ascii=False)},SC={json.dumps({c: SC[c] for c in set(curs) | {CUR_OF[x] for x in ccs} | ({ctx['mloc']['cur']} if ctx['mloc'] else set()) | {'USD'}})};" + LIB)
+           f"AB={json.dumps(assets_base)},CSO={json.dumps(L.get('_csym', {}), ensure_ascii=False)},SC={json.dumps({c: SC[c] for c in set(curs) | {CUR_OF[x] for x in ccs} | ({ctx['mloc']['cur']} if ctx['mloc'] else set()) | {'USD'}})};" + LIB)
     dr = L["_dir"]
     bodies, smap = {}, []
     suffix = (" | " + brand) if brand else ""

@@ -32,6 +32,8 @@ EN = {
  "edu_fin": "Educational only, not financial advice.", "yr": "Yr {0}", "now": "Now", "year_n": "Year {0}", "month_n": "Month {0}",
  "optional": "optional", "fav_add": "Star this tool: it will always show first for you", "fav_rm": "Remove the star",
  "fav_on": "⭐ Starred: this tool now shows first for you", "fav_off": "Star removed", "fav_hint": "Tap ☆ on any tool to keep your favourites first",
+ "acc_in": "Sign in", "acc_out": "Sign out", "acc_as": "Signed in as {0}", "acc_err": "Sign-in did not finish. Please try again.",
+ "acc_nudge": "Sign in to keep your starred tools saved and first on every device.", "acc_google": "Sign in with Google",
  # hub
  "hub_title": "Free Financial Calculators for Investors", "hub_desc": "Free calculators for investors: stock return, dividend income, mortgage, retirement, capital gains tax, compound interest, inflation and more. No sign-up needed.",
  "hub_h1": "🧰 More financial tools", "hub_sub": "Free calculators for investors: what a stock really returned, what monthly investing grows to, mortgage payments, retirement, taxes on gains, dividend income and inflation. No sign-up needed.",
@@ -845,10 +847,67 @@ function toast(m){var d=document.querySelector('.rzfav-toast');if(!d){d=document
 function paint(){var f=get(),on=orig.filter(function(a){return f.indexOf(key(a))>-1}).sort(function(a,b){return f.indexOf(key(a))-f.indexOf(key(b))}),off=orig.filter(function(a){return f.indexOf(key(a))<0});
   on.concat(off).forEach(function(a){g.appendChild(a);var s=a.querySelector('.fav'),o=f.indexOf(key(a))>-1;a.classList.toggle('faved',o);s.classList.toggle('on',o);s.textContent=o?'★':'☆';s.title=o?T.rm:T.add;s.setAttribute('aria-label',s.title);s.setAttribute('aria-pressed',o)})}
 orig.forEach(function(a){var s=document.createElement('button');s.type='button';s.className='fav';
-  s.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var f=get(),k=key(a),i=f.indexOf(k);if(i>-1){f.splice(i,1);toast(T.off)}else{f.push(k);toast(T.on)}put(f);paint();try{window.rzE&&window.rzE('fav',k,i>-1?'off':'on')}catch(x){}});a.appendChild(s)});
-if(!get().length){var h=document.createElement('p');h.className='favhint';h.textContent=T.hint;g.parentNode.insertBefore(h,g)}
+  s.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var f=get(),k=key(a),i=f.indexOf(k);if(i>-1){f.splice(i,1);toast(T.off)}else{f.push(k);toast(T.on);nudge()}put(f);paint();
+    try{window.rzAcc&&window.rzAcc.push()}catch(x){}try{window.rzE&&window.rzE('fav',k,i>-1?'off':'on')}catch(x){}});a.appendChild(s)});
+var h=document.createElement('p');h.className='favhint';g.parentNode.insertBefore(h,g);
+function nudge(){var A=window.rzAcc;if(!A||A.me()){h.style.display=get().length?'none':'';h.textContent=T.hint;return}
+  h.style.display='';h.innerHTML='';var b=document.createElement('a');b.href='#';b.textContent=A.T.acc_in;b.style.cssText='font-weight:700;color:var(--gold)';b.onclick=function(e){e.preventDefault();A.login()};
+  h.appendChild(document.createTextNode(A.T.acc_nudge+' '));h.appendChild(b)}
+h.textContent=T.hint;if(get().length)nudge();
+window.addEventListener('rzfav',function(){paint();nudge()});
 paint()})();"""
     return "<style>" + css + "</style><script>" + js.replace("__T__", t).replace("__SEL__", sel) + "</script>"
+
+
+AUTH = "https://rz-events.mreza-hajilou.workers.dev"
+
+
+def acct_snippet(L):
+    """Sign-in button in the page's shortcut bar (.acctbar or .sa-qk) on every page: signed out shows "Sign in",
+    signed in shows the person's picture or initial with a check mark. Sign-in is Google, through the rz-events worker
+    (popup, or a full-page redirect when popups are blocked). Starred tools are synced to the account."""
+    t = json.dumps({k: L[k] for k in ("acc_in", "acc_out", "acc_as", "acc_err", "acc_nudge", "acc_google")}, ensure_ascii=False)
+    hl = L["_loc"].split("-")[0]
+    css = (".rzacc{display:inline-flex;align-items:center;gap:6px;cursor:pointer}"
+           ".rzacc img{width:20px;height:20px;border-radius:50%;object-fit:cover}"
+           ".rzacc .ini{width:20px;height:20px;border-radius:50%;background:#C9A961;color:#15120A;font-weight:800;font-size:11px;display:inline-flex;align-items:center;justify-content:center}"
+           ".rzacc .ok{color:#4FA37A;font-weight:800}.rzacc.out{border-color:rgba(79,163,122,.55)!important}"
+           ".rzacc-menu{position:absolute;z-index:9999;background:#0C0E12;border:1px solid #262B36;border-radius:12px;padding:10px 12px;font:14px system-ui,sans-serif;color:#E8E4DA;box-shadow:0 8px 30px rgba(0,0,0,.5)}"
+           ".rzacc-menu button{margin-top:8px;background:transparent;border:1px solid #262B36;color:#E8E4DA;border-radius:999px;padding:5px 12px;cursor:pointer}")
+    js = r"""(function(){var T=__T__,A='__AUTH__',HL='__HL__',UK='rz_user',FK='rz_fav_tools';
+function me(){try{return JSON.parse(localStorage.getItem(UK)||'null')}catch(e){return null}}
+function setMe(u){try{u?localStorage.setItem(UK,JSON.stringify(u)):localStorage.removeItem(UK)}catch(e){}}
+function favs(){try{return JSON.parse(localStorage.getItem(FK)||'[]')}catch(e){return []}}
+function setFavs(a){try{localStorage.setItem(FK,JSON.stringify(a))}catch(e){}try{window.dispatchEvent(new Event('rzfav'))}catch(e){}}
+function api(p,body){var u=me();if(!u)return Promise.reject(0);return fetch(A+p,{method:body?'POST':'GET',headers:Object.assign({'X-RZ-User':u.t},body?{'Content-Type':'application/json'}:{}),body:body?JSON.stringify(body):undefined}).then(function(r){if(r.status===401){setMe(null);paint();throw 0}return r.json()})}
+function sync(){return api('/u/me').then(function(d){var l=favs(),m=l.slice();(d.favs||[]).forEach(function(k){if(m.indexOf(k)<0)m.push(k)});
+  if(JSON.stringify(m)!==JSON.stringify(l))setFavs(m);if(JSON.stringify(m)!==JSON.stringify(d.favs||[]))api('/u/favs',{favs:m}).catch(function(){})}).catch(function(){})}
+window.rzAcc={me:me,push:function(){if(me())api('/u/favs',{favs:favs()}).catch(function(){})},login:login,T:T};
+function login(){var u=A+'/auth/start?o='+encodeURIComponent(location.origin)+'&hl='+HL,w=null;
+  try{w=window.open(u,'rzauth','width=480,height=640')}catch(e){}if(!w){try{sessionStorage.setItem('rz_back',location.pathname+location.search)}catch(e){}location.href=u}}
+function got(d){if(d&&d.ok!==false&&d.t){setMe({t:d.t,e:d.e,n:d.n,p:d.p});paint();sync()}else if(d){alert(T.acc_err)}}
+window.addEventListener('message',function(ev){if(ev.origin===A&&ev.data&&ev.data.type==='rz-auth')got(ev.data)});
+var hm=location.hash.match(/^#rzauth=(.*)$/);if(hm){var raw=decodeURIComponent(hm[1]);try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
+  var bk=null;try{bk=sessionStorage.getItem('rz_back');sessionStorage.removeItem('rz_back')}catch(e){}
+  if(raw!=='0'){try{got(JSON.parse(raw))}catch(e){}}if(bk&&bk!==location.pathname+location.search)location.replace(bk)}
+var bar=null,btn=null;
+function paint(){bar=bar||document.querySelector('.acctbar')||document.querySelector('.sa-qk');if(!bar)return;
+  if(!btn){btn=document.createElement(bar.classList.contains('sa-qk')?'button':'a');btn.className=(bar.classList.contains('sa-qk')?'sa-back':'qk')+' rzacc';if(btn.tagName==='A')btn.href='#';
+    var home=bar.querySelector('.qhome')||bar.querySelector('a[href="/"]');
+    if(home&&home.nextSibling)bar.insertBefore(btn,home.nextSibling);else bar.appendChild(btn);
+    btn.addEventListener('click',function(e){e.preventDefault();var u=me();if(!u){login();return}menu()})}
+  var u=me();btn.classList.toggle('out',!u);
+  if(u){var nm=(u.n||u.e||'?').trim(),ini=nm.charAt(0).toUpperCase();btn.title=T.acc_as.replace('{0}',u.e||nm);btn.setAttribute('aria-label',btn.title);
+    btn.innerHTML=(u.p?'<img src="'+String(u.p).replace(/"/g,'')+'" alt="" referrerpolicy="no-referrer">':'<span class="ini">'+ini.replace(/</g,'')+'</span>')+'<span class="ok">✓</span>'}
+  else{btn.title=T.acc_google;btn.setAttribute('aria-label',T.acc_google);btn.innerHTML='👤 '+T.acc_in}}
+function menu(){var old=document.querySelector('.rzacc-menu');if(old){old.remove();return}var u=me(),r=btn.getBoundingClientRect(),m=document.createElement('div');m.className='rzacc-menu';
+  m.style.top=(r.bottom+window.scrollY+6)+'px';m.style.left=Math.max(8,Math.min(window.innerWidth-260,r.left+window.scrollX))+'px';
+  m.innerHTML='<div>'+T.acc_as.replace('{0}','<b>'+String(u.e||'').replace(/</g,'')+'</b>')+'</div><button type="button">'+T.acc_out+'</button>';
+  m.querySelector('button').onclick=function(){setMe(null);m.remove();paint()};document.body.appendChild(m);
+  setTimeout(function(){document.addEventListener('click',function c(e){if(!m.contains(e.target)&&e.target!==btn){m.remove();document.removeEventListener('click',c)}})},0)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){paint();if(me())sync()});else{paint();if(me())sync()}
+})();"""
+    return "<style>" + css + "</style><script>" + js.replace("__T__", t).replace("__AUTH__", AUTH).replace("__HL__", hl) + "</script>"
 
 
 def home_card(L):

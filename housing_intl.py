@@ -917,12 +917,78 @@ def us():
     return out
 
 
+# consumer price indexes for the inflation calculators of the language sites (fintools.py, Dec 2026):
+# monthly CPI from the OECD prices database (OECD members and partners), yearly World Bank CPI where OECD has none
+CPI_AREAS = {'us': 'USA', 'fr': 'FRA', 'de': 'DEU', 'it': 'ITA', 'es': 'ESP', 'pt': 'PRT', 'br': 'BRA', 'tr': 'TUR', 'jp': 'JPN',
+             'kr': 'KOR', 'id': 'IDN', 'sa': 'SAU', 'mx': 'MEX', 'gb': 'GBR', 'ca': 'CAN', 'au': 'AUS', 'ar': 'ARG', 'co': 'COL', 'cl': 'CHL'}
+CPI_WB = {'vn': 'VNM', 'ae': 'ARE', 'eg': 'EGY'}
+
+
+def cpi_all():
+    out = {}
+    areas = '+'.join(CPI_AREAS.values())
+    for key in ('%s.M.N.CPI.IX._T.N._Z' % areas, '%s.M..CPI.IX._T.N.' % areas):
+        try:
+            rd = csv.DictReader(io.StringIO(get('https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_PRICES@DF_PRICES_ALL,1.0/%s'
+                                                '?startPeriod=1970-01&format=csvfilewithlabels' % key, timeout=180)))
+            acc = {}
+            for r in rd:
+                if (r.get('FREQ') or '') != 'M' or (r.get('EXPENDITURE') or '_T') != '_T' or (r.get('UNIT_MEASURE') or 'IX') != 'IX':
+                    continue
+                if (r.get('ADJUSTMENT') or 'N') != 'N' or (r.get('METHODOLOGY') or 'N') not in ('N', ''):
+                    continue
+                v = num(r.get('OBS_VALUE'))
+                if v:
+                    acc.setdefault(r['REF_AREA'], {})[r['TIME_PERIOD'][:7]] = v
+            if acc:
+                inv = {v: k for k, v in CPI_AREAS.items()}
+                for a3, ser in acc.items():
+                    if a3 in inv:
+                        out[inv[a3]] = {'f': 'M', 's': srt(ser), 'src': 'OECD'}
+                say('cpi oecd', {k: v['s'][-1][0] for k, v in out.items()})
+                break
+        except Exception as e:
+            say('cpi oecd failed', key[:30], str(e)[:160])
+    for cc, a3 in CPI_WB.items():
+        try:
+            j = json.loads(get('https://api.worldbank.org/v2/country/%s/indicator/FP.CPI.TOTL?format=json&per_page=100' % a3))
+            ser = {'%s-12' % r['date']: r['value'] for r in (j[1] or []) if r.get('value')}
+            if ser:
+                out[cc] = {'f': 'Y', 's': srt(ser), 'src': 'World Bank'}
+        except Exception as e:
+            say('cpi wb failed', cc, str(e)[:160])
+    return out
+
+
+def cpi_write():
+    try:
+        new = cpi_all()
+    except Exception as e:
+        say('CPI FAILED', e)
+        new = {}
+    try:
+        prev = json.loads(get('https://raw.githubusercontent.com/mrezahajilou-ops/stock-data/housing/housing_cpi.json', tries=2))
+    except Exception:
+        prev = {}
+    for k, v in prev.get('c', {}).items():     # a source that failed this run keeps its previous series
+        if k not in new:
+            new[k] = v
+    if new:
+        last = '|'.join('%s=%s' % (k, v['s'][-1][0]) for k, v in sorted(new.items()) if v.get('s'))
+        json.dump({'c': new, 'as_of': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'), 'stamp': last},
+                  open(os.path.join(OUTDIR, 'housing_cpi.json'), 'w'), separators=(',', ':'))
+        say('cpi ok', last)
+
+
 COUNTRIES = {'us': us, 'gb': gb, 'ca': ca, 'ie': ie, 'au': au}
 COUNTRIES.update({c: (lambda c=c: generic(c)) for c in GEN})
 
 
 def main():
     only = sys.argv[1:] or list(COUNTRIES)
+    if not sys.argv[1:] or 'cpi' in sys.argv[1:]:
+        cpi_write()
+        only = [c for c in only if c != 'cpi']
     try:
         oecd = oecd_all()
     except Exception as e:

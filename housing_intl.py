@@ -954,12 +954,11 @@ def cpi_all():
         except Exception as e:
             say('cpi oecd failed', key[:30], str(e)[:160])
     # Eurostat HICP is monthly and current for the euro area countries and Turkey (the OECD copy can lag a year)
-    for cc, geo in (('fr', 'FR'), ('de', 'DE'), ('it', 'IT'), ('es', 'ES'), ('pt', 'PT'), ('at', 'AT'), ('tr', 'TR')):
+    for cc, geo in (('fr', 'FR'), ('de', 'DE'), ('it', 'IT'), ('es', 'ES'), ('pt', 'PT'), ('at', 'AT'), ('ch', 'CH'), ('tr', 'TR')):
         best = None
-        for ds, unit, cp in (('prc_hicp_minr', 'I25', 'TOTAL'), ('prc_hicp_minr', 'I25', 'CP00'), ('prc_hicp_midx', 'I25', 'TOTAL'),
-                             ('prc_hicp_midx', 'I25', 'CP00'), ('prc_hicp_midx', 'I15', 'CP00')):   # HICP moved to 2025 = 100 and COICOP 2018 in 2026
+        for ds, unit, cp in (('prc_hicp_minr', 'I25', 'coicop18=TOTAL'), ('prc_hicp_midx', 'I15', 'coicop=CP00')):   # prc_hicp_midx stopped at 2025-12; prc_hicp_minr (2025 = 100, COICOP 2018) replaced it
             try:
-                j = json.loads(get('https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/%s?geo=%s&unit=%s&coicop=%s' % (ds, geo, unit, cp), tries=1))
+                j = json.loads(get('https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/%s?geo=%s&unit=%s&%s' % (ds, geo, unit, cp), tries=1))
                 rev = {v: k for k, v in j['dimension']['time']['category']['index'].items()}
                 ser = {rev[int(i)].replace('M', '-')[:7]: v for i, v in j['value'].items()}
                 ser = {k: v for k, v in ser.items() if re.match(r'^\d{4}-\d{2}$', k)}

@@ -301,6 +301,14 @@
 "revenue"
 ]
 },
+"AGXI": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
 "AHII": {
 "candidates": {},
 "fy": 2013,
@@ -5744,13 +5752,6 @@
 "revenue"
 ]
 },
-"NFTM": {
-"candidates": {},
-"fy": 2012,
-"missing": [
-"revenue"
-]
-},
 "NGEN": {
 "candidates": {},
 "fy": 2025,
@@ -6982,13 +6983,6 @@
 ]
 },
 "RAPP": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"RBOT": {
 "candidates": {},
 "fy": 2025,
 "missing": [
@@ -8818,13 +8812,6 @@
 "fy": 2025,
 "missing": [
 "eps_diluted"
-]
-},
-"WBSR": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue"
 ]
 },
 "WCHD": {

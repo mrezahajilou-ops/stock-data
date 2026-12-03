@@ -192,9 +192,9 @@ def check(t, d, facts, yeps=None):
     return 'ok', None
 
 def last_trading_day(now):
-    d = now.date()
-    if now.hour < 21:          # before ~4pm New York the official close is yesterday's
-        d -= datetime.timedelta(days=1)
+    # the official closes for day D are published by prices.yml a few hours after the close (the last nightly pass
+    # finishes ~05:30 UTC), so day D's closes are only due from 06:00 UTC on D+1 - checking earlier raised false alarms
+    d = (now - datetime.timedelta(hours=30)).date()
     while d.weekday() >= 5:
         d -= datetime.timedelta(days=1)
     return d.isoformat()

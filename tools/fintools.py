@@ -523,7 +523,7 @@ def _css(sd, flip):
 LIB = r"""
 var $=function(i){return document.getElementById(i)},LOC=L._loc;
 function F(s){var a=arguments,r=String(s).replace(/\{(\d)\}/g,function(m,i){var x=a[+i+1];return /^fa/.test(LOC)&&/^[\d.]+$/.test(String(x))?Number(x).toLocaleString(LOC,{useGrouping:false,maximumFractionDigits:2}):x});
-  if(L._dir==='rtl')r=r.replace(/(^|[^\d.,])(10|[3-9])(<\/b>)? (سنة|شهر)(?![\u0600-\u06FF])/g,function(m,p,n,b,w){return p+n+(b||'')+' '+(w==='سنة'?'سنوات':'أشهر')});return r}
+  if(L._dir==='rtl')r=r.replace(/(^|[^\d.,])(10|[3-9])(<\/b>)? (\u0633\u0646\u0629|\u0634\u0647\u0631)(?![\u0600-\u06FF])/g,function(m,p,n,b,w){return p+n+(b||'')+' '+(w==='\u0633\u0646\u0629'?'\u0633\u0646\u0648\u0627\u062A':'\u0623\u0634\u0647\u0631')});return r}
 function fmt(n,d){return Number(n).toLocaleString(LOC,{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
 var CUR='USD';function cfix(parts){return parts.map(function(x){return x.type==='currency'&&CSO[CUR]?CSO[CUR]:x.value}).join('')}function cdig(){try{return new Intl.NumberFormat('en',{style:'currency',currency:CUR}).resolvedOptions().maximumFractionDigits}catch(e){return 2}}
 function money(v,d){d=Math.min(d||0,cdig());return cfix(new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,currencyDisplay:'narrowSymbol',minimumFractionDigits:d,maximumFractionDigits:d}).formatToParts(d?v:Math.round(v)))}
@@ -531,7 +531,7 @@ function short(v){if(Math.abs(v)<1000)return money(v);return new Intl.NumberForm
 function pct(v,d,sign){return new Intl.NumberFormat(LOC,{style:'percent',minimumFractionDigits:d==null?1:d,maximumFractionDigits:d==null?1:d,signDisplay:sign?'exceptZero':'auto'}).format(v)}
 function mlabel(y,m){return new Date(Date.UTC(y,m,15)).toLocaleDateString(LOC,{month:'short',year:'numeric',timeZone:'UTC'})}
 function num(id,lo,hi){var e=$(id),v=parseFloat(e.value);if(isNaN(v))v=0;if(e.dataset.m)hi*=SC[CUR]||1;return Math.max(lo,Math.min(hi,v))}
-if(/^fa/.test(LOC))(function(){var R=document.getElementById('rzr'),D='۰۱۲۳۴۵۶۷۸۹';if(!R||!window.MutationObserver)return;
+if(/^fa/.test(LOC))(function(){var R=document.getElementById('rzr'),D='\u06F0\u06F1\u06F2\u06F3\u06F4\u06F5\u06F6\u06F7\u06F8\u06F9';if(!R||!window.MutationObserver)return;
   function fix(n){if(n.nodeType===3){if(/[0-9]/.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(/[0-9]/g,function(d){return D[d]})}else if(n.nodeType===1&&!/^(SCRIPT|STYLE|INPUT|TEXTAREA)$/.test(n.tagName))for(var c=n.firstChild;c;c=c.nextSibling)fix(c)}
   new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='characterData')fix(m.target);else[].forEach.call(m.addedNodes,fix)})}).observe(R,{subtree:true,childList:true,characterData:true});fix(R)})();
 function csym(c){try{var p=new Intl.NumberFormat(LOC,{style:'currency',currency:c,currencyDisplay:'narrowSymbol'}).formatToParts(0).filter(function(x){return x.type==='currency'})[0];return CSO[c]||(p?p.value:c)}catch(e){return c}}

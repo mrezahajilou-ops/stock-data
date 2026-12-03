@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "id": "oil-1203",
+   "t": "2026-12-03T19:15:00Z",
+   "text": "Oil slides: Brent -2.2% to $93.19, WTI -2.5% to $84.86 as US crude stocks grow.",
+   "src": "Quartz",
+   "url": "https://qz.com/oil-slides-us-crude-buildup-hormuz-shipping-fears-120326"
+  },
+  {
+   "id": "crypto-intraday-1203",
+   "t": "2026-12-03T19:10:00Z",
+   "text": "Crypto stocks slide on security fears: $COIN -15%, $MSTR nearly -18%, $HOOD nearly -11%.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+  },
+  {
+   "id": "crm-intraday-1203",
+   "t": "2026-12-03T19:05:00Z",
+   "text": "$CRM falls 9% after weaker-than-expected fiscal Q4 earnings and revenue guidance.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+  },
+  {
+   "id": "cyber-intraday-1203",
+   "t": "2026-12-03T19:00:00Z",
+   "text": "Cybersecurity rally widens: $NET and $PANW jump 15%, $CRWD +13%, lifting the Nasdaq.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+  },
+  {
    "id": "warren-not-truth",
    "t": "2026-12-03T18:15:00Z",
    "text": "$NVDA Warren tells reporters after the hearing she thinks Huang is not telling the truth; Huang leaves without answering questions on a pardon.",
@@ -1352,5 +1380,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-03T18:31:02Z"
+ "updated": "2026-12-03T19:30:55Z"
 }

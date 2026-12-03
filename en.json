@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "scott-preserve-records",
+   "t": "2026-12-03T16:40:00Z",
+   "text": "$NVDA Senate Banking chair Tim Scott's office tells Nvidia to preserve records tied to the chip-diversion probe.",
+   "src": "The Next Web",
+   "url": "https://thenextweb.com/news/jensen-huang-senate-testimony-nvidia-chip-smuggling"
+  },
+  {
    "id": "nasdaq-turns-up-1203",
    "t": "2026-12-03T16:10:00Z",
    "text": "Nasdaq reverses to a 0.5% gain during Huang's testimony; Dow pares loss to 0.3%.",
@@ -17,9 +24,9 @@
   {
    "id": "huang-smuggled-admit",
    "t": "2026-12-03T16:00:00Z",
-   "text": "$NVDA Huang admits at Senate hearing that Nvidia chips were smuggled into China.",
-   "src": "CBC News",
-   "url": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733"
+   "text": "$NVDA Huang to Senate chair Tim Scott: \"Regretfully, I do believe that computers are being smuggled, with our chips in it.\"",
+   "src": "The Next Web",
+   "url": "https://thenextweb.com/news/jensen-huang-senate-testimony-nvidia-chip-smuggling"
   },
   {
    "id": "warren-lied-1203",
@@ -1282,5 +1289,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-03T16:31:29Z"
+ "updated": "2026-12-03T17:01:04Z"
 }

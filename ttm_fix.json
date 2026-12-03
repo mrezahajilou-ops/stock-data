@@ -58,5 +58,10 @@
   "end": "2026-09-30",
   "eps": -1.3499999999999999,
   "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -1.35"
+ },
+ "HIG": {
+  "end": "2026-09-30",
+  "eps": 16.5,
+  "src": "SEC EarningsPerShareDiluted (fy 13.32 - 9M 2025 9.34 + 9M 2026 12.52); Yahoo trailing 14.94 lagged (3 Dec 2026)"
  }
 }

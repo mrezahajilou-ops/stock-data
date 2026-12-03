@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "five-1203",
+   "t": "2026-12-03T14:05:00Z",
+   "text": "$FIVE rises after guiding FY revenue to $5.76B–$5.80B vs $5.73B consensus; sees comps +12.6% to +13.3%.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+  },
+  {
+   "id": "snow-1203",
+   "t": "2026-12-03T14:00:00Z",
+   "text": "$SNOW +6% after raising its outlook; sees FY product revenue of $6.232B, up 39% y/y.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+  },
+  {
    "id": "quantum-1203",
    "t": "2026-12-03T13:45:00Z",
    "text": "Quantum stocks jump on the encryption warning: $QBTS +10%, $RGTI and $IONQ both ~+9%.",
@@ -20,6 +34,13 @@
    "text": "Dow futures down 500 points ahead of the open; weekly jobless claims due at 8:30 a.m. ET (est. ~193K).",
    "src": "Finwire",
    "url": "https://finwire.io/news/stock-markets-news/dow-futures-down-500-pts-five-things-to-know-before-wall-street-opens"
+  },
+  {
+   "id": "nvda-pre-1203",
+   "t": "2026-12-03T13:00:00Z",
+   "text": "$NVDA falls more than 4% premarket ahead of Huang's Senate testimony; shares down 27% over the past month.",
+   "src": "AP",
+   "url": "https://www.local10.com/business/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/"
   },
   {
    "id": "crypto-stocks-1203",
@@ -1198,5 +1219,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-03T14:01:49Z"
+ "updated": "2026-12-03T14:30:52Z"
 }

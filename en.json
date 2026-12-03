@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "crypto-stocks-1203",
+   "t": "2026-12-03T12:22:00Z",
+   "text": "Crypto stocks slide premarket: $MSTR -16%, $COIN -13%; Bitcoin at $52,101, down 13.17%.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-as-quantum-and-cybersecurity-shares-rally-on-encryption-fears-93CH-5064163"
+  },
+  {
    "id": "quantum-smallcaps-1203",
    "t": "2026-12-03T12:15:00Z",
    "text": "Small-cap quantum/security names surge premarket: $LAES +35.5%, $ARQQ +29.6%.",
@@ -34,6 +41,13 @@
    "text": "$RY Royal Bank of Canada Q4 net income C$5.79B (+6% y/y), adjusted EPS C$4.13 (+7%); quarterly dividend raised 7% to C$1.89.",
    "src": "RBC / SEC filing",
    "url": "https://www.sec.gov/Archives/edgar/data/0001000275/000119312526485872/d103278dex991.htm"
+  },
+  {
+   "id": "cm-q4-2026",
+   "t": "2026-12-03T11:00:00Z",
+   "text": "$CM CIBC Q4 adjusted EPS C$2.58 (+17% y/y); quarterly dividend raised C$0.20 to C$1.27.",
+   "src": "Grafa",
+   "url": "https://grafa.com/en/news/united-states/cibc-q4-2026-earnings-dividend-increase-127"
   },
   {
    "id": "2026-12-03-futures-lower-crm-weighs",
@@ -1163,5 +1177,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-03T12:30:47Z"
+ "updated": "2026-12-03T13:01:10Z"
 }

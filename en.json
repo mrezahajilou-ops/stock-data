@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "quantum-1203",
+   "t": "2026-12-03T13:45:00Z",
+   "text": "Quantum stocks jump on the encryption warning: $QBTS +10%, $RGTI and $IONQ both ~+9%.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+  },
+  {
+   "id": "claims-1203",
+   "t": "2026-12-03T13:30:00Z",
+   "text": "US jobless claims fall 10,000 to 181,000 in the week ended Nov. 28, the lowest since the 1960s.",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week"
+  },
+  {
    "id": "dow-fut-500-1203",
    "t": "2026-12-03T13:15:00Z",
    "text": "Dow futures down 500 points ahead of the open; weekly jobless claims due at 8:30 a.m. ET (est. ~193K).",
@@ -1184,5 +1198,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-03T13:30:36Z"
+ "updated": "2026-12-03T14:01:49Z"
 }

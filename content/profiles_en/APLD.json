@@ -1,0 +1,49 @@
+{
+ "t": "APLD",
+ "what": "Applied Digital designs, builds and operates large data centers in North Dakota for high-performance computing and AI, leasing capacity to cloud and AI customers, and also hosts cryptocurrency-mining equipment.",
+ "customers": "AI cloud providers and hyperscale tenants that sign long leases for power and space, plus bitcoin miners that pay for hosting.",
+ "money": [
+  [
+   "HPC and AI data centers",
+   "growth engine",
+   "Purpose-built campuses leased under long-term contracts; most of the planned capacity is still being built"
+  ],
+  [
+   "Data-center hosting",
+   "legacy business",
+   "Power and space for cryptocurrency-mining machines at its existing sites"
+  ],
+  [
+   "Revenue",
+   "$872 million",
+   "Trailing twelve months to August 2026, up from $611 million in the fiscal year to May 2026"
+  ]
+ ],
+ "moat": "Access to large blocks of cheap power in a cold climate, plus experience building high-density campuses quickly at a time when power, not chips, limits AI capacity.",
+ "rivals": [
+  "CoreWeave|CRWV",
+  "IREN|IREN",
+  "Cipher Mining|CIFR",
+  "Digital Realty|DLR"
+ ],
+ "risks": [
+  "Free cash flow was about negative $4.5 billion over the last twelve months because of construction spending, so the company depends on capital markets",
+  "Debt of about $6.4 billion against equity of about $1.6 billion leaves little room for delays or a tenant that fails to pay",
+  "Customer concentration: a few AI tenants account for most contracted revenue",
+  "Shares outstanding have risen from about 57 million in fiscal 2022 to about 275 million, and more dilution is possible"
+ ],
+ "opportunities": [
+  "Revenue rose from $611 million in fiscal 2026 to $872 million over the last twelve months as new halls came online",
+  "Demand for powered AI capacity still exceeds supply in the US",
+  "Cash of about $2.9 billion at the end of August funds part of the build-out"
+ ],
+ "watch": "Delivery of contracted buildings on schedule, lease revenue against construction spending, and how new financing is raised.",
+ "updated": "2026-11",
+ "view": [
+  "Applied Digital started as a hosting company for bitcoin miners and has turned itself into a developer of AI data centers. That makes it a real-estate-and-power business: it borrows heavily to build halls, then earns rent under long leases once tenants move in. The economics only work if buildings arrive on time and tenants pay for many years.",
+  "The numbers show a company in the expensive middle of that shift. Revenue reached about $872 million over the twelve months to August 2026, but the net loss was about $469 million and free cash flow was roughly negative $4.5 billion as construction absorbed cash. Debt of about $6.4 billion now dwarfs equity of about $1.6 billion, and the share count has quintupled since fiscal 2022.",
+  "At about $15.6 the market value is near $4.7 billion and enterprise value about $8.2 billion. Investors are effectively valuing a pipeline of buildings that are not finished yet. Data-center developers have done well when financing was available and badly when it was not; for Applied Digital, the funding market matters as much as AI demand."
+ ],
+ "bull": "Campuses are delivered on time, tenants stay, and rent turns operating cash flow positive so that debt can be refinanced on better terms.",
+ "bear": "Construction delays, a tenant problem or tighter credit markets force expensive financing or heavy share issuance at low prices."
+}

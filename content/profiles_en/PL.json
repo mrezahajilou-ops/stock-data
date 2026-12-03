@@ -1,0 +1,47 @@
+{
+ "t": "PL",
+ "what": "Planet Labs operates the largest fleet of Earth-imaging satellites and sells daily satellite imagery and analytics to governments, defense agencies and businesses.",
+ "customers": "Defense and intelligence agencies, civil governments, agriculture, forestry and insurance companies that need frequent pictures of the Earth.",
+ "money": [
+  [
+   "Defense and intelligence",
+   "largest",
+   "Imagery and analytics for national security customers in the US and allied countries"
+  ],
+  [
+   "Civil government",
+   "second",
+   "Data for environment, mapping and disaster response"
+  ],
+  [
+   "Commercial",
+   "smaller",
+   "Agriculture, forestry, energy and insurance analytics"
+  ]
+ ],
+ "moat": "Daily coverage of nearly the whole land surface from hundreds of satellites and a long historical archive that competitors cannot easily rebuild.",
+ "rivals": [
+  "BlackSky Technology|BKSY",
+  "Satellogic|SATL"
+ ],
+ "risks": [
+  "Net loss of about $360 million over the last twelve months, much larger than the operating loss of about $103 million because of non-operating items",
+  "Government budgets drive a large share of demand, so contract timing can make results lumpy",
+  "Debt of about $448 million against equity of about $564 million",
+  "Satellite replacement and new constellations require steady capital spending"
+ ],
+ "opportunities": [
+  "Revenue grew from $244 million in fiscal 2025 to about $378 million over the last twelve months",
+  "Free cash flow turned slightly positive, about $25 million over the last twelve months",
+  "Defense demand for space-based monitoring has risen sharply"
+ ],
+ "watch": "Revenue growth from large government contracts, operating loss narrowing, and the path to steady positive free cash flow.",
+ "updated": "2026-11",
+ "view": [
+  "Planet Labs spent years proving that a large fleet of small satellites could photograph the whole Earth every day. The commercial side grew slowly, but defense and government demand has accelerated, and revenue has climbed from about $131 million in fiscal 2022 to roughly $378 million over the last twelve months.",
+  "Operating losses have narrowed: the operating loss was about $103 million over the last twelve months, and free cash flow was slightly positive. The reported net loss of about $360 million is larger because of non-operating charges, so it overstates how much the business itself lost. Cash of about $865 million against debt of about $448 million gives room to keep building.",
+  "At about $12 the market value is about $4.4 billion, around 11.6 times trailing revenue, a price that assumes growth stays high and margins keep improving. Satellite-data companies have often struggled to turn impressive technology into profits; Planet’s move to positive cash flow is the first sign it may break that pattern."
+ ],
+ "bull": "Government contracts keep revenue growing above 20% a year and operating losses turn into profits, making the cash flow durable.",
+ "bear": "Contract delays or budget cuts slow growth while capital spending stays high, pushing the company back to burning cash."
+}

@@ -1,0 +1,48 @@
+{
+ "t": "MXL",
+ "what": "MaxLinear designs radio-frequency, analog and mixed-signal chips used in broadband and cable gateways, Wi-Fi, optical data-center links, wireless infrastructure and storage.",
+ "customers": "Makers of broadband equipment, network operators’ suppliers, data-center hardware builders and storage-controller customers, often through contract manufacturers.",
+ "money": [
+  [
+   "Broadband and connectivity",
+   "largest",
+   "Chips for cable and fiber gateways and Wi-Fi equipment"
+  ],
+  [
+   "Infrastructure",
+   "growing",
+   "Optical interconnect chips for data centers and wireless backhaul"
+  ],
+  [
+   "Storage and industrial",
+   "smaller",
+   "Storage-acceleration and industrial chips"
+  ]
+ ],
+ "moat": "Deep mixed-signal design know-how and long design-in cycles: once a chip is chosen for a product generation, it usually stays for years.",
+ "rivals": [
+  "Broadcom|AVGO",
+  "Marvell Technology|MRVL",
+  "Semtech|SMTC"
+ ],
+ "risks": [
+  "Revenue fell from $1.12 billion in 2022 to $361 million in 2024 in a deep broadband downturn; recovery depends on customer inventories",
+  "It is still loss-making: net loss of about $29 million over the last twelve months",
+  "A dispute with Silicon Motion over the merger MaxLinear abandoned in 2023 remains a legal risk",
+  "Cash of about $81 million against debt of about $186 million is a thin cushion"
+ ],
+ "opportunities": [
+  "Revenue recovered to about $661 million over the last twelve months from $468 million in 2025",
+  "Operating loss has narrowed to near breakeven",
+  "Data-center optical chips give it exposure to AI networking spending"
+ ],
+ "watch": "Revenue growth in infrastructure chips, return to operating profit, and any update on the Silicon Motion dispute.",
+ "updated": "2026-11",
+ "view": [
+  "MaxLinear is a cyclical chip company that went through a brutal down-cycle. Revenue fell by about two-thirds between 2022 and 2024 as broadband customers worked off inventory, and the company swung from a $125 million profit to a $245 million loss.",
+  "The recovery is now visible in the numbers: trailing revenue of about $661 million is well above the 2025 level of $468 million, and the operating loss has shrunk to about $6 million. Gross margin has stayed in the mid-50s percent throughout, which shows pricing held up even when volumes collapsed.",
+  "At about $48.5 the market value is near $4.4 billion, about 6.7 times trailing sales, so the market is already pricing a strong rebound and a bigger role in data-center connectivity. The balance sheet is the weak spot: cash is low relative to debt, and the unresolved Silicon Motion claim is a risk that does not show up in the income statement."
+ ],
+ "bull": "Broadband demand normalises, infrastructure chips keep growing and margins return toward the 2022 level, when it earned more than $100 million.",
+ "bear": "The upturn stalls, losses continue, and legal or funding needs force dilution at a weak moment."
+}

@@ -1,11 +1,32 @@
 {
  "items": [
   {
+   "id": "quantum-smallcaps-1203",
+   "t": "2026-12-03T12:15:00Z",
+   "text": "Small-cap quantum/security names surge premarket: $LAES +35.5%, $ARQQ +29.6%.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63823144/12-information-technology-stocks-moving-thursday-s-pre-market-session"
+  },
+  {
+   "id": "btc-plunge-1203",
+   "t": "2026-12-03T11:45:00Z",
+   "text": "Bitcoin plunges more than 10% to its lowest level in over two years as tech giants and NSA issue encryption warnings.",
+   "src": "Forbes",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/12/03/bitcoin-plummets-more-than-10-as-tech-giants-and-nsa-issue-encryption-warnings/"
+  },
+  {
    "id": "td-q4-2026",
    "t": "2026-12-03T11:30:00Z",
    "text": "$TD Toronto-Dominion Q4 adjusted EPS C$2.44 vs C$2.49 consensus; revenue C$16.74B. Sees FY27 share buybacks of C$10B+.",
    "src": "The Fly / TipRanks",
    "url": "https://www.tipranks.com/news/the-fly/td-bank-reports-q4-adjusted-eps-c2-44-consensus-c2-49-thefly-news"
+  },
+  {
+   "id": "cyber-premarket-1203",
+   "t": "2026-12-03T11:30:00Z",
+   "text": "Cybersecurity stocks jump premarket after NSA encryption warning: $NET +10%, $PANW +8%, $CRWD +7%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html"
   },
   {
    "id": "ry-q4-2026",
@@ -27,6 +48,13 @@
    "text": "Premarket: $NTSK +18.3% to $33.50; $CRM -10.7% to $171.77 on weak current-quarter guidance; $AI -17.4% to $9.05; $AEO -10.3% to $18.85.",
    "src": "Benzinga",
    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63820400/why-netskope-shares-are-trading-higher-by-over-18-here-are-20-stocks-moving-premarket"
+  },
+  {
+   "id": "nsa-pqc-joint",
+   "t": "2026-12-03T10:30:00Z",
+   "text": "$AMZN $AAPL $GOOG $MSFT $ORCL $NET, OpenAI and Anthropic back NSA warning, urging a fast move to post-quantum encryption standards.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
   },
   {
    "id": "2026-12-03-huang-statement-never-provided",
@@ -1135,5 +1163,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-03T12:01:07Z"
+ "updated": "2026-12-03T12:30:47Z"
 }

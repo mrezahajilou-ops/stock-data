@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "kress-ontrack-1204",
+   "t": "2026-12-04T16:25:00Z",
+   "text": "$NVDA The reported 10-Q delay comes days after CFO Colette Kress said the quarterly report was nearly complete and on track to be filed.",
+   "src": "Reuters",
+   "url": "https://www.lse.co.uk/news/global-markets-stocks-slip-on-nvidia-filing-delay-7ehoalg7tg8h4s0.html"
+  },
+  {
+   "id": "midday-1204",
+   "t": "2026-12-04T16:20:00Z",
+   "text": "Afternoon: Nasdaq -2.07% to 24,259.67, S&P 500 -0.99% to 7,332.52, Dow +0.07% to 51,194.84 as $NVDA slides 7.7% on its reported filing delay.",
+   "src": "IUX",
+   "url": "https://www.iux24.com/news/nasdaq-falls-as-nvidia-and-openai-spark-fresh-ai-jitters-20261204/"
+  },
+  {
    "id": "nvda-10q-context",
    "t": "2026-12-04T15:40:00Z",
    "text": "$NVDA faces a Dec. 4 deadline for its quarterly 10-Q; Semafor reported the filing is expected to be delayed, reason not known. Nvidia has not commented.",
@@ -1590,5 +1604,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-04T16:00:58Z"
+ "updated": "2026-12-04T16:30:42Z"
 }

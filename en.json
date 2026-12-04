@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "nvda-8pct-1204",
+   "t": "2026-12-04T15:03:00Z",
+   "text": "$NVDA down 8.02% at 10:03 a.m. ET after a Semafor report on its quarterly filing.",
+   "src": "Stock Titan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"
+  },
+  {
+   "id": "umich-dec26",
+   "t": "2026-12-04T15:00:00Z",
+   "text": "UMich consumer sentiment rises to 55.7 in December from 51.5, a 10-month high; one-year inflation expectations fall to 3.5% from 3.7%.",
+   "src": "Bloomberg / UMich",
+   "url": "https://www.sca.isr.umich.edu/"
+  },
+  {
+   "id": "nvda-10q-delay",
+   "t": "2026-12-04T14:50:00Z",
+   "text": "$NVDA slides more than 6% on reports the chipmaker is expected to delay its Form 10-Q filing ahead of today's deadline.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html"
+  },
+  {
    "id": "us-open-1204",
    "t": "2026-12-04T14:30:00Z",
    "text": "US stocks open mixed after OpenAI report and jobs miss: Nasdaq -1%, S&P 500 -0.77%, Dow +149 points.",
@@ -1562,5 +1583,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-04T15:00:58Z"
+ "updated": "2026-12-04T15:30:37Z"
 }

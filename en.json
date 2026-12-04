@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "us-open-1204",
+   "t": "2026-12-04T14:30:00Z",
+   "text": "US stocks open mixed after OpenAI report and jobs miss: Nasdaq -1%, S&P 500 -0.77%, Dow +149 points.",
+   "src": "Finwire",
+   "url": "https://finwire.io/news/stock-markets-news/nasdaq-falls-1-as-openai-revenue-concerns-hit-ai-stocks"
+  },
+  {
    "id": "fedwatch-post-nfp-1204",
    "t": "2026-12-04T14:00:00Z",
    "text": "After the jobs miss, CME FedWatch prices a 91.5% chance of a quarter-point Fed hike on Dec. 9 and 8.5% for a half-point hike.",
@@ -1555,5 +1562,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-04T14:30:31Z"
+ "updated": "2026-12-04T15:00:58Z"
 }

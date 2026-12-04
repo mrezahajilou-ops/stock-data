@@ -1,11 +1,25 @@
 {
  "items": [
   {
+   "id": "neocloud-pre-1204",
+   "t": "2026-12-04T11:00:00Z",
+   "text": "Neoclouds slide premarket after WSJ OpenAI report: $CRWV and $NBIS both -6.7%, $IREN -5.3%; SoftBank plunges 7% in Tokyo.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+  },
+  {
    "id": "futures-1204",
    "t": "2026-12-04T10:00:00Z",
    "text": "US futures slide after OpenAI revenue report: Nasdaq-100 -2.3%, S&P 500 -1%, Dow -0.3%; November jobs report due 8:30 a.m. ET.",
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+  },
+  {
+   "id": "orcl-pre-1204",
+   "t": "2026-12-04T09:52:00Z",
+   "text": "$ORCL falls 5.2% premarket after the WSJ report on OpenAI's revenue shortfall.",
+   "src": "Business Upturn",
+   "url": "https://businessupturn.com/usa/money/us-markets/oracle-shares-plunge-5-2-premarket-after-report-says-openai-misses-internal-q4-revenue-target/"
   },
   {
    "id": "openai-q4-wsj",
@@ -1478,5 +1492,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-04T11:00:57Z"
+ "updated": "2026-12-04T11:30:44Z"
 }

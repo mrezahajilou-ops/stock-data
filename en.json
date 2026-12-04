@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "nvda-taiwan-review",
+   "t": "2026-12-04T22:05:00Z",
+   "text": "$NVDA tells the SEC it is re-checking some Taiwan shipments for US export compliance.",
+   "src": "Finimize",
+   "url": "https://finimize.com/content/nvidia-missed-its-10-q-deadline-and-flagged-control-weaknesses"
+  },
+  {
+   "id": "nvda-pwc-reliance",
+   "t": "2026-12-04T22:00:00Z",
+   "text": "$NVDA says PwC's audit opinion on internal controls in its last annual report should no longer be relied upon; weaknesses \"did not result in a misstatement\" of past financial statements.",
+   "src": "FourWeekMBA / Dealroom (SEC filing)",
+   "url": "https://fourweekmba.com/ai-nvidia-delays-10-q-discloses-material-weaknesses-in-controls/"
+  },
+  {
    "id": "nvda-ah-1204",
    "t": "2026-12-04T21:40:00Z",
    "text": "$NVDA falls about 2% after hours, adding to a 7.81% drop in the regular session.",
@@ -1702,5 +1716,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-04T22:30:40Z"
+ "updated": "2026-12-04T23:30:42Z"
 }

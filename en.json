@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "futures-1204",
+   "t": "2026-12-04T10:00:00Z",
+   "text": "US futures slide after OpenAI revenue report: Nasdaq-100 -2.3%, S&P 500 -1%, Dow -0.3%; November jobs report due 8:30 a.m. ET.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+  },
+  {
+   "id": "openai-q4-wsj",
+   "t": "2026-12-04T02:40:00Z",
+   "text": "OpenAI ended November at about $50B annualized revenue, nearly 20% below its internal Q4 target, WSJ reports.",
+   "src": "CNBC / WSJ",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+  },
+  {
    "id": "tsla-agm-1203",
    "t": "2026-12-03T21:50:00Z",
    "text": "$TSLA shareholders re-elect Musk, Denholm and Straubel to the board for three-year terms, per preliminary results; Musk's 2025 pay backed in non-binding vote.",
@@ -1464,5 +1478,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-04T00:30:37Z"
+ "updated": "2026-12-04T11:00:57Z"
 }

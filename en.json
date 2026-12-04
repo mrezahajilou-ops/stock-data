@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "nvda-ah-1204",
+   "t": "2026-12-04T21:40:00Z",
+   "text": "$NVDA falls about 2% after hours, adding to a 7.81% drop in the regular session.",
+   "src": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/nvidia-delays-quarterly-filing-amid-huang-probe-and-control-failures-4996759"
+  },
+  {
+   "id": "nvda-material-weakness",
+   "t": "2026-12-04T21:35:00Z",
+   "text": "$NVDA discloses material weaknesses in internal controls; says senior management failed to set an appropriate tone and did not disclose relationships as required by company policy.",
+   "src": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/nvidia-delays-quarterly-filing-amid-huang-probe-and-control-failures-4996759"
+  },
+  {
+   "id": "nvda-nt10q-1204",
+   "t": "2026-12-04T21:30:00Z",
+   "text": "$NVDA files NT 10-Q: unable to file its quarterly report for the period ended Oct. 25 on time; intends to file within the extension period.",
+   "src": "TipRanks / SEC filing",
+   "url": "https://www.tipranks.com/news/company-announcements/nvidia-reports-delay-in-quarterly-filing-amid-reviews"
+  },
+  {
    "id": "us-close-1204",
    "t": "2026-12-04T21:00:00Z",
    "text": "US close: S&P 500 -108.91 (-1.5%) to 7,297.07, Dow -396.08 (-0.8%) to 50,760.79, Nasdaq -586.24 (-2.4%) to 24,186.78 as AI stocks wipe out the week's gains.",
@@ -1681,5 +1702,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-04T21:30:43Z"
+ "updated": "2026-12-04T22:30:40Z"
 }

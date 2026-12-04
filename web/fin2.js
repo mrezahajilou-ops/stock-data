@@ -320,10 +320,21 @@
     var qstar = false;
     function lqy(j, prof) {
       var L = q[q.length - 1], Y = null;
-      if (!L || !Tt.end || Math.abs(days(dd(Tt.end), dd(L[0]))) > 20) return D;
+      if (!L || !Tt.end || Math.abs(days(dd(Tt.end), dd(L[0]))) > 20) return kqy(j === 1 ? 'TotalRevenue' : 'NetIncome', prof);
       for (var i = q.length - 2; i >= 0; i--) { var dy = days(dd(L[0]), dd(q[i][0])); if (dy > 340 && dy < 390) { Y = q[i]; break; } }
-      if (!Y) return D;
+      if (!Y) return kqy(j === 1 ? 'TotalRevenue' : 'NetIncome', prof);
       var r = prof ? gpv(L[j], Y[j]) : ((Y[j] > 0 && !nn(L[j])) ? sp(L[j] / Y[j] - 1) : D);
+      if (r === D) return D;
+      qstar = true; return r + '*';
+    }
+    // no SEC quarters (foreign filers): the second source's latest quarter against the same quarter a year earlier
+    function kqy(key, prof) {
+      var L = KQ[KQ.length - 1], Y = null;
+      if (prof) return D;   // a single quarter's profit can disagree in sign with the TTM figure next to it; revenue only
+      if (!L || !Tt.end || Math.abs(days(dd(Tt.end), dd(L.end))) > 20) return D;
+      for (var i = KQ.length - 2; i >= 0; i--) { var dy = days(dd(L.end), dd(KQ[i].end)); if (dy > 340 && dy < 390) { Y = KQ[i]; break; } }
+      if (!Y) return D;
+      var r = prof ? gpv(L[key], Y[key]) : ((Y[key] > 0 && !nn(L[key])) ? sp(L[key] / Y[key] - 1) : D);
       if (r === D) return D;
       qstar = true; return r + '*';
     }

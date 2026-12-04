@@ -71,6 +71,12 @@ jobs:
           path: new
           pattern: ks-*
           merge-multiple: true
+      - uses: actions/checkout@v4
+        with:
+          path: src
+          sparse-checkout: tools/ks_merge.py
+      - name: Keep statement fields the new fetch dropped (same period end only)
+        run: python3 src/tools/ks_merge.py ks new
       - name: Publish to branch "keystats" (new files over the old ones; one commit, no history)
         run: |
           cp -f new/*.json ks/ 2>/dev/null || true

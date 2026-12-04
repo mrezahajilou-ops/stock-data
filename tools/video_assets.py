@@ -11,7 +11,16 @@ async def tts(script, out):
     dur = {}
     for key, text in d["scenes"]:
         fn = os.path.join(out, "vo_%s.mp3" % key)
-        await edge_tts.Communicate(text, d["voice"], rate=d.get("rate", "+0%")).save(fn)
+        for attempt in range(8):
+            try:
+                await edge_tts.Communicate(text, d["voice"], rate=d.get("rate", "+0%")).save(fn)
+                break
+            except Exception as e:
+                print("retry", key, attempt, str(e)[:80])
+                await asyncio.sleep(5 + attempt * 5)
+        else:
+            raise SystemExit("tts failed: " + key)
+        await asyncio.sleep(1.5)
         r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", fn], capture_output=True, text=True)
         dur[key] = float(r.stdout.strip() or 0)
         print(key, dur[key])

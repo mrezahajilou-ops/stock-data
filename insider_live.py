@@ -123,7 +123,16 @@ def corrected(rows):
             a, b = max(r.get('v') or 0, 1), max(last.get('v') or 0, 1)
             if a / b >= 10 or b / a >= 10:
                 drop.add((r.get('a'), r.get('c')))
-    return [r for r in rows if (r.get('a'), r.get('c')) not in drop]
+    out, same = [], set()
+    for r in rows:   # one trade reported by each joint filer (two brothers, a fund and its manager): count it once
+        if (r.get('a'), r.get('c')) in drop:
+            continue
+        k = (r.get('t'), r.get('d'), r.get('c'), r.get('q'), r.get('p'))
+        if k in same:
+            continue
+        same.add(k)
+        out.append(r)
+    return out
 
 
 def backfill_todo(days, seen):

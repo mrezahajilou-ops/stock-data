@@ -63,5 +63,15 @@
   "end": "2026-09-30",
   "eps": 16.5,
   "src": "SEC EarningsPerShareDiluted (fy 13.32 - 9M 2025 9.34 + 9M 2026 12.52); Yahoo trailing 14.94 lagged (3 Dec 2026)"
+ },
+ "IFF": {
+  "end": "2026-09-30",
+  "eps": 0.71,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior): FY2025 -1.41 + 9M2026 0.64 - 9M2025 -1.48; NI/diluted shares 0.73; reviewed 5 Dec 2026 (was consensus 0.35)"
+ },
+ "CCI": {
+  "end": "2026-09-30",
+  "eps": 1.89,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior): FY2025 1.01 + 9M2026 1.22 - 9M2025 0.34; NI/diluted shares 1.93; reviewed 5 Dec 2026 (was consensus 2.46)"
  }
 }

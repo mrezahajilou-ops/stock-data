@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "openai-denies-pbqp-rumor-dec4",
+   "t": "2026-12-05T02:13:00Z",
+   "text": "OpenAI scientist Dan Roberts denies an unproven X claim that OpenAI briefed US intelligence on a crypto-breaking math result: \"we do not have this result.\"",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+  },
+  {
+   "id": "metaplanet-djt-btc-dec4",
+   "t": "2026-12-05T02:12:00Z",
+   "text": "Metaplanet says it may sell about 15% of its bitcoin (~6,600 BTC) and drops its 100,000 BTC target; $DJT reportedly faced a margin call on its $200M bitcoin-backed loan.",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+  },
+  {
+   "id": "btc-below-42k-dec4",
+   "t": "2026-12-05T02:11:00Z",
+   "text": "Bitcoin plunges from near $47,500 to below $42,000 in about half an hour late Friday, low near $41,700, then steadies near $44,600 (-16.5% in 24h); mostly futures selling.",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+  },
+  {
    "id": "nvda-first-late-2006",
    "t": "2026-12-04T22:30:00Z",
    "text": "$NVDA late 10-Q is its first missed quarterly deadline since September 2006; the 12b-25 notice was signed by CFO Colette Kress.",
@@ -244,6 +265,13 @@
    "text": "$ORCL falls 5.2% premarket after the WSJ report on OpenAI's revenue shortfall.",
    "src": "Business Upturn",
    "url": "https://businessupturn.com/usa/money/us-markets/oracle-shares-plunge-5-2-premarket-after-report-says-openai-misses-internal-q4-revenue-target/"
+  },
+  {
+   "id": "iran-hormuz-3-tankers-mines-dec4",
+   "t": "2026-12-04T09:40:00Z",
+   "text": "Iran's Revolutionary Guards say three oil tankers hit naval mines in the Strait of Hormuz since Thursday night; no vessels named, Reuters could not verify.",
+   "src": "Reuters via gCaptain",
+   "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
   },
   {
    "id": "kospi-1204",
@@ -1723,5 +1751,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-05T00:30:43Z"
+ "updated": "2026-12-05T09:01:42Z"
 }

@@ -36,8 +36,10 @@ async def shots(urls, out):
                                       record_video_dir=os.path.join(out, "rec%02d" % i), record_video_size={"width": 1920, "height": 1080})
             pg = await ctx.new_page()
             click = None
-            if '||' in u:   # "url||Tab text": click that tab or button before filming
-                u, click = u.split('||', 1)
+            if '~click=' in u:   # "url~click=Tab%20text" (URL-encoded, shell-safe): click that tab or button before filming
+                from urllib.parse import unquote
+                u, click = u.split('~click=', 1)
+                click = unquote(click)
             try:
                 await pg.goto(u, wait_until="networkidle", timeout=60000)
             except Exception as e:

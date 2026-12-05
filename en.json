@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "crypto-mcap-1718t-dec5",
+   "t": "2026-12-05T12:00:00Z",
+   "text": "Crypto collapse wipes out $200B in a day: global crypto market cap at $1.718T as of 7 a.m. ET Saturday; more than 500,000 traders liquidated in the sell-off, per CoinGecko.",
+   "src": "Axios",
+   "url": "https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security"
+  },
+  {
    "id": "openai-denies-pbqp-rumor-dec4",
    "t": "2026-12-05T02:13:00Z",
    "text": "OpenAI scientist Dan Roberts denies an unproven X claim that OpenAI briefed US intelligence on a crypto-breaking math result: \"we do not have this result.\"",
@@ -48,6 +55,13 @@
    "text": "$NVDA says PwC's audit opinion on internal controls in its last annual report should no longer be relied upon; weaknesses \"did not result in a misstatement\" of past financial statements.",
    "src": "FourWeekMBA / Dealroom (SEC filing)",
    "url": "https://fourweekmba.com/ai-nvidia-delays-10-q-discloses-material-weaknesses-in-controls/"
+  },
+  {
+   "id": "nvda-probe-huang-puri-dec4",
+   "t": "2026-12-04T21:50:00Z",
+   "text": "$NVDA filing reveals CEO Jensen Huang and former sales chief Jay Puri are both subjects of the board's independent investigation.",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations"
   },
   {
    "id": "nvda-ah-1204",
@@ -1758,5 +1772,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-05T12:01:01Z"
+ "updated": "2026-12-05T15:00:52Z"
 }

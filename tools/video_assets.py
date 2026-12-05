@@ -35,11 +35,20 @@ async def shots(urls, out):
             ctx = await b.new_context(viewport={"width": 1920, "height": 1080}, device_scale_factor=1,
                                       record_video_dir=os.path.join(out, "rec%02d" % i), record_video_size={"width": 1920, "height": 1080})
             pg = await ctx.new_page()
+            click = None
+            if '||' in u:   # "url||Tab text": click that tab or button before filming
+                u, click = u.split('||', 1)
             try:
                 await pg.goto(u, wait_until="networkidle", timeout=60000)
             except Exception as e:
                 print("goto", u, e)
             await pg.wait_for_timeout(3500)
+            if click:
+                try:
+                    await pg.get_by_text(click, exact=True).first.click(timeout=8000)
+                    await pg.wait_for_timeout(2500)
+                except Exception as e:
+                    print("click", click, e)
             # close cookie/pw banners if any
             await pg.evaluate("document.querySelectorAll('.rzpw-rem,.rzpw-bar').forEach(e=>e.remove())")
             h = await pg.evaluate("document.documentElement.scrollHeight")

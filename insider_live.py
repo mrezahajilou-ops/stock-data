@@ -41,7 +41,10 @@ def parse(xml, acc, filed):
         root = ET.fromstring(xml)
     except Exception:
         return []
-    t = re.split(r'[,;/\s]+', x(root, 'issuer/issuerTradingSymbol').upper().strip())[0]   # "CRDA, CRDB" -> CRDA
+    sym = x(root, 'issuer/issuerTradingSymbol').upper().strip()
+    if re.match(r'^(N/?A|NONE|N\.A\.)\b', sym):   # "N/A": no traded stock (private funds, trusts) -> never "N"
+        return []
+    t = re.split(r'[,;/\s]+', sym)[0]   # "CRDA, CRDB" -> CRDA
     t = re.sub(r'[^A-Z0-9.\-]', '', t).replace('.', '-')
     if not t or t in ('NONE', 'NA', 'N-A') or len(t) > 8:
         return []
@@ -81,10 +84,46 @@ def parse(xml, acc, filed):
     for o in by.values():
         o['p'] = round(o['v'] / o['q'], 2) if o['q'] else 0
         o['q'], o['v'], o['h'] = round(o['q']), round(o['v']), round(o['h'])
-        if o['v'] > 1e10 or o['p'] > 1e6:   # a typo in the filing (price in cents, shares in the price box): never shown
+        if not ok(o):
             continue
         out.append(o)
     return out
+
+
+def ok(r):
+    """Rows that are never shown: filing typos, prices in a foreign currency, old trades reported late, untraded funds."""
+    v, p = r.get('v') or 0, r.get('p') or 0
+    if v > 1e10 or p > 1e6:   # price in cents, shares in the price box
+        return False
+    if p > 20000 and not str(r.get('t', '')).startswith('BRK'):   # local-currency price of a foreign issuer (e.g. pesos per share)
+        return False
+    if r.get('t') in ('N', 'NA', 'NONE'):
+        return False
+    try:   # a trade more than 60 days before its filing date is a late catch-up report, not news
+        if (dt.date.fromisoformat(r['f'][:10]) - dt.date.fromisoformat(r['d'][:10])).days > 60:
+            return False
+    except Exception:
+        pass
+    return True
+
+
+def corrected(rows):
+    """A filing fixed by a later one (same stock, insider, trade date and side, value off by 10x or more): keep the later."""
+    best = {}
+    for r in rows:
+        k = (r.get('t'), r.get('n'), r.get('d'), r.get('c'))
+        best.setdefault(k, []).append(r)
+    drop = set()
+    for g in best.values():
+        if len(g) < 2:
+            continue
+        g = sorted(g, key=lambda r: r.get('f') or '')
+        last = g[-1]
+        for r in g[:-1]:
+            a, b = max(r.get('v') or 0, 1), max(last.get('v') or 0, 1)
+            if a / b >= 10 or b / a >= 10:
+                drop.add((r.get('a'), r.get('c')))
+    return [r for r in rows if (r.get('a'), r.get('c')) not in drop]
 
 
 def backfill_todo(days, seen):
@@ -173,11 +212,12 @@ def main():
     rows, have = [], set()
     for r in add + (st.get('rows') or []):
         k = (r.get('a'), r.get('c'))
-        if (r.get('v') or 0) > 1e10 or (r.get('p') or 0) > 1e6:
+        if not ok(r):
             continue
         if k not in have:
             have.add(k)
             rows.append(r)
+    rows = corrected(rows)
     rows.sort(key=lambda r: r.get('f') or '', reverse=True)
     now = dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     old = list(st.get('seen') or [])

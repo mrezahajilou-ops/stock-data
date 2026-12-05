@@ -68,6 +68,7 @@ CSS = r"""
 #ID th{color:var(--mut);font-size:12.5px;font-weight:800;padding:8px;border-bottom:1px solid var(--line);white-space:nowrap}
 #ID td{padding:8px;border-bottom:1px solid #1c3150;white-space:nowrap}
 #ID .sc{display:inline-block;min-width:34px;text-align:center;border-radius:8px;padding:1px 6px;color:#0b1726;font-weight:900;direction:ltr}
+#ID table th.c,#ID table td.c{text-align:center!important}#ID th.c::first-letter{text-transform:uppercase}
 #ID .empty{color:var(--mut);text-align:center;padding:22px}
 #ID .note{color:var(--mut);font-size:12px;margin-top:10px}
 #ID .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
@@ -269,16 +270,16 @@ function hits(){var A=alGet(),out=[];Object.keys(A).forEach(function(t){var a=A[
 function draw(){var W=wlGet(),m=$('rzw-main');
   if(!W.length){m.innerHTML='<div class="card empty">واچ‌لیستت خالیه. از جستجوی بالا یا دکمه‌ی ☆ در صفحه‌ی تحلیل هر سهم، سهم اضافه کن.<div class="chips" style="justify-content:center">'+['AAPL','MSFT','NVDA','GOOGL','AMZN','META'].map(function(t){return '<span class="chip" data-add="'+t+'">+ '+t+'</span>'}).join('')+'</div></div>';return}
   var A=alGet();
-  var h='<div class="card"><div class="tw"><table><thead><tr><th style="text-align:right">سهم</th><th>قیمت</th><th>تغییر روز</th><th>امتیاز</th><th>ارزش</th><th>تا ارزش ذاتی</th><th>P/E</th><th>گزارش بعدی</th><th>هشدار</th><th></th></tr></thead><tbody>';
+  var h='<div class="card"><div class="tw"><table><thead><tr><th style="text-align:right">سهم</th><th class="c">قیمت</th><th class="c">تغییر روز</th><th class="c">امتیاز</th><th class="c">ارزش</th><th class="c">تا ارزش ذاتی</th><th class="c">P/E</th><th class="c">گزارش بعدی</th><th class="c">هشدار</th><th class="c"></th></tr></thead><tbody>';
   W.forEach(function(t){var r=BY[t];if(!r){h+='<tr><td class="tk">'+esc(t)+'</td><td colspan="9" class="mut">داده‌ای نیست</td></tr>';return}
     var ch=r.chg,n=nextEarn(t),a=A[t]||{},on=a.above||a.below||a.fair||a.earn;
     h+='<tr><td><a class="tk" href="/pages/stock#'+esc(t)+'">'+esc(t)+'</a><div class="mut" style="font-size:12px;max-width:170px;overflow:hidden;text-overflow:ellipsis">'+esc(g(r,'n'))+'</div></td>'+
-      '<td class="num">$'+(g(r,'price')||0).toFixed(2)+'</td><td class="num '+(ch>=0?'up':'dn')+'">'+(ch==null?'—':(ch>=0?'+':'')+ch.toFixed(2)+'%')+'</td>'+
-      '<td style="text-align:center">'+sc(g(r,'s_total'))+'</td><td style="text-align:center">'+sc(g(r,'s_value'))+'</td>'+
-      '<td class="num '+((g(r,'fair_up')||0)>=0?'up':'dn')+'">'+(g(r,'fair_up')==null?'—':pct(g(r,'fair_up'),0))+'</td><td class="num">'+x1(g(r,'pe'))+'</td>'+
-      '<td class="num">'+(n?n.d.slice(5).replace('-','/'):'—')+'</td>'+
-      '<td><button class="btn '+(on?'':'ghost ')+'sm" data-al="'+esc(t)+'">'+(on?'فعال':'تنظیم')+'</button></td><td><button class="btn ghost sm" data-rm="'+esc(t)+'">✕</button></td></tr>'});
-  m.innerHTML=h+'</tbody></table></div><div class="chips"><a class="btn ghost sm" href="/pages/compare#'+W.slice(0,4).join(',')+'">مقایسه‌ی '+Math.min(4,W.length)+' سهم اول</a></div></div>';
+      '<td class="num c">$'+(g(r,'price')||0).toFixed(2)+'</td><td class="num c '+(ch>=0?'up':'dn')+'">'+(ch==null?'—':(ch>=0?'+':'')+ch.toFixed(2)+'%')+'</td>'+
+      '<td class="c">'+sc(g(r,'s_total'))+'</td><td class="c">'+sc(g(r,'s_value'))+'</td>'+
+      '<td class="num c '+((g(r,'fair_up')||0)>=0?'up':'dn')+'">'+(g(r,'fair_up')==null?'—':pct(g(r,'fair_up'),0))+'</td><td class="num c">'+x1(g(r,'pe'))+'</td>'+
+      '<td class="num c">'+(n?n.d.slice(5).replace('-','/'):'—')+'</td>'+
+      '<td class="c"><button class="btn '+(on?'':'ghost ')+'sm" data-al="'+esc(t)+'">'+(on?'فعال':'تنظیم')+'</button></td><td class="c"><button class="btn ghost sm" data-rm="'+esc(t)+'">✕</button></td></tr>'});
+  m.innerHTML=h+'</tbody></table></div>'+(W.length>1?'<div class="chips"><a class="btn ghost sm" href="/pages/compare#'+W.slice(0,4).join(',')+'">مقایسه‌ی '+Math.min(4,W.length)+' سهم اول</a></div>':'')+'</div>';
   var H=hits();$('rzw-hit').innerHTML=H.length?'<div class="card" style="border-color:var(--gold)"><h3>🔔 هشدارهای فعال‌شده</h3>'+H.map(function(x){return '<div style="padding:4px 0"><b class="tk">'+x[0]+'</b> · '+esc(x[1])+'</div>'}).join('')+'</div>':''}
 function dlg(t){var A=alGet(),a=A[t]||{},r=BY[t],p=r?g(r,'price'):0,d=$('rzw-dlg');d.style.display='block';
   d.innerHTML='<h3>هشدار برای <span class="tk">'+esc(t)+'</span> <span class="mut num" style="font-size:14px">(الان $'+(p||0).toFixed(2)+')</span></h3>'+

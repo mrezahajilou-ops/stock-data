@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "btc-below-41k-sat-dec5",
+   "t": "2026-12-05T13:45:00Z",
+   "text": "Bitcoin falls below $41,000 early Saturday, its lowest since January 2024; from this week's high to low, bitcoin -32%, ether -24%, Solana -30%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html"
+  },
+  {
    "id": "india-tanker-desh-viraat-dec5",
    "t": "2026-12-05T12:30:00Z",
    "text": "Indian-flagged crude tanker MT Desh Viraat hit by an unknown projectile near the Strait of Hormuz; India says all 33 crew are safe.",
@@ -34,6 +41,20 @@
    "text": "Bitcoin plunges from near $47,500 to below $42,000 in about half an hour late Friday, low near $41,700, then steadies near $44,600 (-16.5% in 24h); mostly futures selling.",
    "src": "CoinDesk",
    "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+  },
+  {
+   "id": "nvda-huang-clearance-dec5",
+   "t": "2026-12-05T01:00:00Z",
+   "text": "$NVDA Huang acknowledged in closed-door testimony he held an active security clearance during his affair with a woman suspected of links to Chinese intelligence, but never reported it.",
+   "src": "NYT via Japan Times",
+   "url": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-chief-affair-closed-hearing/"
+  },
+  {
+   "id": "nvda-huang-recall-138-dec5",
+   "t": "2026-12-05T00:18:00Z",
+   "text": "$NVDA Transcript of Huang's closed-door House testimony released: he said \"I do not recall\" 138 times and \"I don't know\" 122 times in nearly 12 hours of questioning.",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-huang-asserted-lack-of-knowledge-about-megaspeed-chips"
   },
   {
    "id": "nvda-semafor-delay-reasons-dec4",
@@ -1779,5 +1800,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-05T18:00:51Z"
+ "updated": "2026-12-05T21:00:45Z"
 }

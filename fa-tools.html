@@ -1,0 +1,253 @@
+<div id="rzr" dir="rtl"><style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800;900&display=swap');
+#rzr{--bg:#0b1726;--card:#13233a;--card2:#182c47;--line:#25405f;--ink:#eef3f9;--mut:#93a7bf;--ac:#4FA37A;--lime:#8FB07A;--red:#C8534F;--gold:#C9A961;
+  font-family:'Vazirmatn',Tahoma,sans-serif;color:var(--ink);background:var(--bg);max-width:1500px;margin:0 auto;padding:16px 18px 36px;border-radius:22px;line-height:1.7;box-sizing:border-box}
+#rzr *{box-sizing:border-box;font-family:inherit}
+#rzr a{color:var(--ac)}
+#rzr .nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+#rzr .nav a{padding:6px 14px;border-radius:999px;border:1px solid var(--line);color:var(--mut)!important;text-decoration:none!important;font-weight:800;font-size:14px}
+#rzr .nav a.on{background:var(--lime);color:#0b1726!important;border-color:var(--lime)}
+#rzr h1{font-size:26px;font-weight:900;margin:0 0 2px;color:#fff}
+#rzr h3{font-size:17px;font-weight:900;margin:0 0 10px;color:#fff}
+#rzr .sub{color:var(--mut);margin:0 0 14px;font-size:14.5px}
+#rzr .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+#rzr .mut{color:var(--mut)}
+#rzr .up{color:var(--ac)}#rzr .dn{color:var(--red)}
+#rzr .tk{direction:ltr;unicode-bidi:isolate;font-weight:900;color:var(--ac)}
+#rzr .num{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+#rzr .btn{display:inline-block;background:var(--lime);color:#0b1726!important;font-weight:900;padding:9px 16px;border-radius:12px;text-decoration:none!important;border:0;cursor:pointer;font-size:14px}
+#rzr .btn.ghost{background:transparent;color:#fff!important;border:1.5px solid var(--line)}
+#rzr .btn.sm{padding:5px 10px;font-size:12.5px;border-radius:9px}
+#rzr input,#rzr select{background:var(--bg);border:1.5px solid var(--line);border-radius:10px;color:#fff;font-size:15px;padding:8px 10px;outline:none}
+#rzr input:focus{border-color:var(--ac)}
+#rzr .search{position:relative}
+#rzr .sugg{position:absolute;top:100%;right:0;left:0;background:var(--card2);border:1px solid var(--line);border-radius:12px;margin-top:6px;z-index:20;max-height:280px;overflow:auto;display:none}
+#rzr .sugg div{padding:8px 12px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line)}
+#rzr .sugg div:hover{background:#21395a}
+#rzr .sugg b{direction:ltr;color:var(--ac)}
+#rzr .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#rzr table{border-collapse:collapse;width:100%;font-size:14px}
+#rzq .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}#rzq .pl{margin:0;padding:0 18px 0 0}#rzq .pl li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid #1A1E26}
+#rzq .vb{display:inline-block;width:70px;height:6px;border-radius:99px;background:rgba(200,83,79,.35);overflow:hidden;vertical-align:middle}#rzq .vb b{display:block;height:100%;background:#4FA37A}#rzq .ctm{font-size:11.5px;color:var(--ac);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:0 6px;margin-right:4px;white-space:nowrap}#rzq-contest .bw{width:34%}#rzq .cb{display:block;width:100%;min-width:90px;height:8px;border-radius:99px;background:var(--line);overflow:hidden}#rzq .cb b{display:block;height:100%;background:var(--ac);border-radius:99px}@media(max-width:640px){#rzq .hm{display:none}#rzq .tw td,#rzq .tw th{padding-left:5px;padding-right:5px}#rzq .vb{width:44px}#rzq .cb{min-width:40px;width:40px}#rzq-contest .bw{width:auto}#rzq-contest .tw table{width:100%}#rzq-contest td,#rzq-contest th{padding-left:5px;padding-right:5px;font-size:13.5px}}#rzq .chips{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#rzk table{table-layout:fixed}#rzk th:first-child,#rzk td:first-child{width:200px}
+@media (max-width:760px){#rzk th:first-child,#rzk td:first-child{width:120px;white-space:normal}}
+#rzr th{color:var(--mut);font-size:12.5px;font-weight:800;padding:8px;border-bottom:1px solid var(--line);white-space:nowrap}
+#rzr td{padding:8px;border-bottom:1px solid #1c3150;white-space:nowrap}
+#rzr .sc{display:inline-block;min-width:34px;text-align:center;border-radius:8px;padding:1px 6px;color:#0b1726;font-weight:900;direction:ltr}
+#rzr table th.c,#rzr table td.c{text-align:center!important}#rzr th.c::first-letter{text-transform:uppercase}
+#rzr .empty{color:var(--mut);text-align:center;padding:22px}
+#rzr .note{color:var(--mut);font-size:12px;margin-top:10px}
+#rzr .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+#rzr .chip{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;cursor:pointer;direction:ltr;color:var(--mut)}
+#rzr .chip:hover{color:#fff;border-color:var(--ac)}
+
+/* ============================================================================
+   rezahajiloubooks.com — shared visual identity for every tool page.
+   Appended after each page's own CSS (gen_web.py), so it only needs to (1) redefine the colour tokens the
+   pages already use, (2) restyle the few structural pieces that carried the old look: nav pills, filled
+   header bands, bordered cards, 900-weight headings, lime buttons.  #rzr is replaced per page.
+   Direction: a private study — near-black warm ground, antique-gold accent used sparingly, serif numerals.
+   ============================================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap');
+
+#rzr{
+  --bg:#0C0E12;        /* page ground */
+  --card:#15181F;      /* raised surface */
+  --card2:#1C2029;     /* second level (tiles inside cards) */
+  --line:#262B36;      /* hairlines; used far less than before */
+  --ink:#E8E4DA;       /* primary text: warm paper */
+  --mut:#8A8F99;       /* secondary text */
+  --ac:#C9A961;        /* the one accent: antique gold */
+  --lime:#C9A961;      /* legacy token name -> gold, so old "active" states pick up the accent */
+  --gold:#C9A961;
+  --red:#C8534F;       /* loss */
+  --up:#4FA37A;        /* gain */
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  background:var(--bg);color:var(--ink);border-radius:0;padding:18px 22px 48px;line-height:1.75;
+  font-feature-settings:'tnum' 1,'lnum' 1;
+}
+#rzr *{font-family:inherit}
+#rzr a{color:var(--ac);text-decoration-color:rgba(201,169,97,.5)}
+#rzr a:hover{color:var(--ink)}
+
+/* ---------- navigation: a quiet text row, gold underline on the current page ---------- */
+#rzr .nav{gap:2px 22px;border-bottom:1px solid var(--line);margin-bottom:22px;padding-bottom:0}
+#rzr .nav a{padding:10px 2px 12px;border:0;border-radius:0;background:none;color:var(--mut)!important;font-weight:500;font-size:14px;border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .15s}
+#rzr .nav a:hover{color:var(--ink)!important}
+#rzr .nav a.on{background:none;color:var(--ink)!important;border-bottom-color:var(--ac)}
+
+/* ---------- type ---------- */
+#rzr h1{font-family:var(--serif);font-weight:500;font-size:30px;letter-spacing:-.01em;color:var(--ink);margin:0 0 4px;font-variation-settings:'opsz' 72}
+#rzr .sub{font-size:14px;color:var(--mut);max-width:72ch;margin-bottom:18px}
+#rzr h3{font-weight:600;font-size:15.5px;color:var(--ink);letter-spacing:0}
+#rzr b,#rzr strong{font-weight:600}
+#rzr .co,#rzr .rzd .co{font-family:var(--serif);font-weight:500;font-size:26px;letter-spacing:-.01em}
+#rzr .co small{color:var(--ac);font-family:'Vazirmatn',sans-serif;font-weight:500}
+#rzr .px .p,#rzr .sc .v,#rzr .vbig b,#rzr .rev .bx .big,#rzr .snap b,#rzr .stats b,#rzr .st .v{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;font-variation-settings:'opsz' 36}
+#rzr .px .p{font-size:30px}
+#rzr .st .v{font-size:19px}
+
+/* ---------- surfaces: tone instead of borders ---------- */
+#rzr .card{background:var(--card);border:0;border-radius:14px;padding:16px 18px;margin-bottom:12px}
+#rzr .card .card{background:var(--card2)}
+#rzr .st,#rzr .snap div,#rzr .vbig div,#rzr .ist4 div,#rzr .ab-grid>div,#rzr .vcol,#rzr .sc,#rzr .rev .bx,#rzr .perf div,#rzr .relc,#rzr .stats div{background:var(--card2);border:0}
+#rzr .relc:hover{border:0;box-shadow:inset 0 0 0 1px var(--ac);transform:none}
+#rzr .wide2 .card,#rzr .charts .card,#rzr .two .card{background:var(--card)}
+#rzr .tblwrap,#rzr .tw{border:0;border-radius:10px}
+#rzr .charts .card{cursor:zoom-in}
+
+/* ---------- table heads: hairline, no filled band ---------- */
+#rzr .tbl th,#rzr th,#rzr .proj th,#rzr .sens th,#rzr .antbl th,#rzr table.itb th{background:transparent;color:var(--mut);font-weight:500;font-size:12.5px;border-bottom:1px solid var(--ac);padding:8px 8px}
+#rzr .tbl th.grp{border-bottom:0;color:var(--mut)}
+#rzr td{border-bottom:1px solid #1A1E26}
+#rzr .tbl td.sep{border-left-color:var(--line)}
+#rzr tr.sec td,#rzr .sec td{color:var(--ac);font-weight:600;background:transparent}
+#rzr th.ttm,#rzr td.ttm{background:rgba(201,169,97,.07);color:var(--ink)}
+#rzr th.ttm{color:var(--ac)}
+
+/* ---------- buttons, chips, inputs ---------- */
+#rzr .btn{background:var(--ac);color:#15120A!important;font-weight:600;border-radius:10px;padding:9px 18px}
+#rzr .btn.ghost{background:transparent;color:var(--ink)!important;border:1px solid var(--line)}
+#rzr .btn.ghost:hover{border-color:var(--ac)}
+#rzr .lnk{color:var(--ac)}
+#rzr .chip,#rzr .rng button,#rzr .tabs button{background:transparent;border:1px solid var(--line);color:var(--mut);font-weight:500;border-radius:999px}
+#rzr .chip:hover,#rzr .rng button:hover{border-color:var(--ac);color:var(--ink)}
+#rzr .rng button.on,#rzr .tabs button.on,#rzr .chip.on{background:transparent;border-color:var(--ac);color:var(--ac);font-weight:600}
+#rzr input,#rzr select,#rzr .pin,#rzr .tbl input{background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:10px;font-weight:500}
+#rzr input:focus,#rzr select:focus,#rzr .tbl input:focus{border-color:var(--ac);box-shadow:0 0 0 3px rgba(201,169,97,.15)}
+#rzr .search input{font-size:17px;padding:12px 16px}
+#rzr .sugg{background:var(--card2);border:1px solid var(--line)}
+#rzr .card:has(.sugg){overflow:visible}  /* the shop theme clips .card (overflow:hidden); search suggestions must hang out of the card */
+#rzr .sugg{max-height:min(430px,62vh)!important}
+#rzr .sugg div:hover{background:#242934}
+#rzr .badge{background:rgba(201,169,97,.12);color:var(--ac)}
+#rzr .vtag{font-weight:600;border-radius:8px}
+
+/* ---------- semantic colours: muted gain / loss; gold is never "good", it is "important" ---------- */
+#rzr .up{color:var(--up)}#rzr .dn{color:var(--red)}
+#rzr .vrow.ok b{background:var(--up)}#rzr .vrow.no b{background:var(--red)}
+#rzr .vrow.ok em{color:var(--up)}#rzr .vrow.no em{color:var(--red)}
+#rzr .good{background:rgba(79,163,122,.16);color:var(--up)}
+#rzr .bad{background:rgba(200,83,79,.16);color:#E2807C}
+#rzr .mid{background:rgba(201,169,97,.14);color:var(--ac)}
+#rzr .vsum .up{color:var(--up)}
+
+/* ---------- quieter secondary text, no 900 weights left ---------- */
+#rzr .meta,#rzr .xnote,#rzr .note,#rzr .mut2,#rzr .st .k,#rzr .st .s{color:var(--mut);font-weight:400}
+#rzr .stats small,#rzr .snap small,#rzr .vbig small{font-weight:500}
+#rzr .quota{color:var(--mut)}
+#rzr .tk{color:var(--ac);font-weight:600}
+#rzr .sc{color:#15120A;font-weight:600}
+
+/* ---------- the one motion: hero fades in on first paint ---------- */
+@media (prefers-reduced-motion:no-preference){
+  #rzr .card:first-of-type .head{animation:rz-in .45s ease-out both}
+  @keyframes rz-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+}
+#rzr :focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+
+/* ---------- phones: nav becomes one scrollable row; smaller display sizes ---------- */
+@media (max-width:760px){
+  #rzr{padding:12px 14px 40px}
+  #rzr .nav{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:0 18px;scrollbar-width:none;margin-bottom:14px;padding-bottom:0}
+  #rzr .nav::-webkit-scrollbar{display:none}
+  #rzr .nav{-webkit-mask-image:linear-gradient(to left,#000 88%,transparent);mask-image:linear-gradient(to left,#000 88%,transparent)}  /* hint: the row scrolls */
+  #rzr .nav a{white-space:nowrap;font-size:13.5px;padding:8px 2px 10px;flex:none}
+  #rzr h1{font-size:23px}
+  #rzr .sub{font-size:13.5px;margin-bottom:12px}
+  #rzr .co{font-size:21px}
+  #rzr .px .p{font-size:26px}
+  #rzr .card{padding:14px;border-radius:12px}
+  #rzr .search input{font-size:16px;padding:11px 14px}
+}
+
+/* subscriber login / account button (the theme header is off, so this is the only way in) */
+#rzr .acctbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 8px}
+#rzr .acctbar .qk{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;color:var(--ink)!important;border:1px solid var(--line);border-radius:999px;padding:5px 12px;text-decoration:none!important;white-space:nowrap}
+#rzr .acctbar .qk:hover{border-color:var(--gold);color:var(--gold)!important}
+#rzr .acctbar .qcont{border-color:rgba(201,169,97,.6);color:var(--gold)!important}
+#rzr .acctbar .acct{margin-inline-start:auto}
+@media(max-width:420px){#rzr .acctbar{gap:5px}#rzr .acctbar .qk,#rzr .acctbar .acct{font-size:12px;padding:4px 9px}}
+@media(max-width:360px){#rzr .acctbar{gap:4px}#rzr .acctbar .qk,#rzr .acctbar .acct{font-size:11px;padding:3px 7px}}
+#rzr .acct{display:inline-flex;align-items:center;gap:4px;font-size:13.5px;font-weight:700;color:#15120a!important;background:var(--gold);border-radius:999px;padding:5px 14px;text-decoration:none!important}
+#rzr .acct.in{background:transparent;color:var(--gold)!important;border:1px solid var(--gold)}
+
+/* mobile-ux-2026-11: touch targets of at least ~40px, readable minimum text, no iOS zoom on input focus */
+@media (max-width:640px){
+html body .acctbar a{min-height:38px;display:inline-flex;align-items:center}
+html body .hero .pop a,html body .chips a{min-height:38px;display:inline-flex;align-items:center}
+html body .hero .pop a{padding:6px 14px}
+html body a.more{min-height:40px;display:flex;align-items:center}
+html body details>summary{padding:10px 0;min-height:44px;box-sizing:border-box}
+html body .copyright__content a{display:inline-block;padding:8px 2px}
+html body span.tk,html body small.tk{font-size:max(12px,.82em)!important}
+html body input:not([type=hidden]):not([type=checkbox]):not([type=radio]),html body select,html body textarea{font-size:max(16px,1em)!important}
+}
+
+#rzr .tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin:14px 0}
+#rzr .tool{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;text-decoration:none!important;color:var(--ink)!important}
+#rzr a.tool:hover{border-color:var(--gold)}
+#rzr .tool .i{font-size:22px;line-height:1.2}
+#rzr .tool b{display:block;font-size:15.5px;font-weight:700}
+#rzr .tool small{display:block;color:var(--mut);font-size:13px;line-height:1.6;margin-top:2px}
+#rzr .pill{display:inline-block;font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-inline-start:6px;color:var(--mut);vertical-align:middle}
+#rzr .pill.new{border-color:rgba(79,163,122,.6);color:var(--up,#4FA37A)}
+#rzr .inputs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:end}
+#rzr .fld label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+#rzr .fld input,#rzr .fld select{width:100%;box-sizing:border-box;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px;font-weight:700;color:var(--ink);outline:none}
+#rzr .fld input:focus,#rzr .fld select:focus{border-color:var(--gold)}
+#rzr .fld .nm{font-size:12.5px;color:var(--mut);margin-top:4px;min-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rzr .inputs>*{min-width:0}#rzr .fld .nm.wrap{white-space:normal;line-height:1.4}
+#rzr .chips{margin-top:12px}#rzr .chip{cursor:pointer}#rzr .chip.on{border-color:var(--gold);color:var(--gold)}
+#rzr .hero{text-align:center;padding:22px 14px}
+#rzr .hero .k{color:var(--mut);font-size:15px}
+#rzr .hero .big{font-family:var(--serif,'Fraunces',Georgia,serif);font-size:44px;font-weight:500;line-height:1.3}
+#rzr .up{color:var(--up,#4FA37A)}#rzr .dn{color:var(--red,#E06B66)}
+#rzr .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+#rzr .mile{background:var(--card2,#1C2029);border-radius:14px;padding:12px 10px;text-align:center}
+#rzr .mile .y{font-size:12.5px;color:var(--mut);font-weight:700}
+#rzr .mile .v{font-family:var(--serif,'Fraunces',Georgia,serif);font-size:21px;margin-top:2px}
+#rzr .chartwrap{position:relative}
+#rzr svg{width:100%;height:auto;display:block;overflow:visible}
+#rzr .tip{position:absolute;pointer-events:none;background:#000;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:7px 11px;font-size:13px;line-height:1.7;white-space:nowrap;opacity:0;transition:opacity .12s;transform:translate(-50%,-110%)}
+#rzr .legend{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;font-size:13.5px;margin-top:6px;color:var(--mut)}
+#rzr .dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:5px;vertical-align:middle}
+#rzr .insight{font-size:15.5px;margin:14px 2px 0;padding:12px 14px;background:rgba(79,163,122,.08);border-inline-start:3px solid var(--up,#4FA37A);border-radius:10px}
+#rzr .err{color:var(--red,#E06B66);font-weight:700}
+#rzr .share{text-align:center;margin:18px 0 6px}
+#rzr .tgl{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex-wrap:wrap}
+#rzr .tgl button{border:0;background:transparent;padding:8px 14px;font-weight:700;cursor:pointer;color:var(--mut);font-size:14px}
+#rzr .tgl button.on{background:var(--gold);color:#15120A}
+#rzr table.yt{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+#rzr table.yt th,#rzr table.yt td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:end;white-space:nowrap}
+#rzr table.yt th:first-child,#rzr table.yt td:first-child{text-align:start}
+#rzr table.yt th{color:var(--mut);font-size:12.5px;cursor:pointer;user-select:none}
+#rzr table.yt th.on{color:var(--gold)}
+#rzr table.yt input{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;color:var(--ink);font-size:15px;font-weight:700;text-align:end;width:120px}
+#rzr .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#rzr .yt a{color:var(--ink)!important;font-weight:700;text-decoration:none!important}
+#rzr .yt a:hover{color:var(--gold)!important}
+#rzr .yt small{display:block;color:var(--mut);font-size:12px;font-weight:400;max-width:320px;overflow:hidden;text-overflow:ellipsis}
+#rzr .fbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+#rzr .fbar select,#rzr .fbar input{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;color:var(--ink);font-size:14px}
+#rzr .explain h2{font-size:20px;margin:6px 0 8px}#rzr .explain p{color:var(--mut);margin:0 0 10px}
+@media (max-width:760px){#rzr .inputs{grid-template-columns:1fr 1fr}#rzr .grid4{grid-template-columns:repeat(2,1fr)}#rzr .hero .big{font-size:32px}
+ #rzr .tools{grid-template-columns:1fr 1fr;gap:8px}#rzr .tool{flex-direction:column;gap:4px;padding:11px 10px}#rzr .tool small{display:none}#rzr .tool b{font-size:14px}}
+</style><h1>🧰 ابزارهای مالی بیشتر</h1><p class="sub">ماشین‌حساب‌های رایگان برای سرمایه‌گذارها: یک سهم واقعاً چقدر بازده داده، سرمایه‌گذاری ماهانه به کجا می‌رسه، قسط وام مسکن، بازنشستگی، مالیات سود، درآمد سود نقدی و تورم. بدون ثبت‌نام.</p><div class="tools"><a class="tool" href="/pages/stock-return-calculator"><span class="i">📈</span><span><b>ماشین‌حساب بازده سهام<span class="pill new">جدید</span></b><small>اگه تا ۱۰ سال پیش توی یک سهم سرمایه‌گذاری کرده بودی، امروز چقدر می‌ارزید؛ با سود نقدی و بدون آن.</small></span></a><a class="tool" href="/pages/dividend-income-calculator"><span class="i">💵</span><span><b>ماشین‌حساب درآمد سود نقدی<span class="pill new">جدید</span></b><small>یک پورتفوی سود نقدی سالانه و ماهانه چقدر درآمد می‌ده و این درآمد چطور بزرگ می‌شه.</small></span></a><a class="tool" href="/pages/compound-interest-calculator"><span class="i">🔁</span><span><b>ماشین‌حساب بهره‌ی مرکب<span class="pill new">جدید</span></b><small>ببین پس‌اندازت با بهره‌ی مرکب، واریز منظم و گذر زمان چطور رشد می‌کنه.</small></span></a><a class="tool" href="/pages/inflation-calculator"><span class="i">🛒</span><span><b>ماشین‌حساب تورم<span class="pill new">جدید</span></b><small>پول یک سال قبل به ارزش امروز چقدر می‌شه.</small></span></a><a class="tool" href="/pages/shareholder-yield"><span class="i">🏦</span><span><b>سود نقدی و بازخرید سهام<span class="pill new">جدید</span></b><small>۵۰۰ شرکت بزرگ آمریکا چقدر پول نقد به سهامدارهاشون برمی‌گردونن.</small></span></a><a class="tool" href="/pages/mortgage-calculator"><span class="i">🏠</span><span><b>ماشین‌حساب وام مسکن<span class="pill new">جدید</span></b><small>قسط ماهانه با مالیات و بیمه، کل بهره و جدول بازپرداخت، با میانگین نرخ امروز.</small></span></a><a class="tool" href="/pages/retirement-calculator"><span class="i">🏖️</span><span><b>ماشین‌حساب بازنشستگی و استقلال مالی<span class="pill new">جدید</span></b><small>برای بازنشستگی چقدر لازم داری و پس‌اندازت در چه سنی به اون می‌رسه.</small></span></a><a class="tool" href="/pages/average-cost-calculator"><span class="i">⚖️</span><span><b>ماشین‌حساب میانگین قیمت خرید<span class="pill new">جدید</span></b><small>میانگین قیمت تو در چند خرید، سود یا زیان، و اینکه خرید بعدی چه اثری روی میانگین داره.</small></span></a><a class="tool" href="/pages/capital-gains-tax-calculator"><span class="i">🧾</span><span><b>ماشین‌حساب مالیات سود سرمایه<span class="pill new">جدید</span></b><small>مالیات فروش سهام آمریکایی در ۲۰۲۶، با قوانین آمریکا و آلمان.</small></span></a><a class="tool" href="/pages/savings-goal-calculator"><span class="i">🎯</span><span><b>ماشین‌حساب هدف پس‌انداز<span class="pill new">جدید</span></b><small>هر ماه چقدر کنار بذاری تا به هدفت برسی، یا رسیدن به اون چقدر طول می‌کشه.</small></span></a><a class="tool" href="/pages/return-calculator"><span class="i">🗓️</span><span><b>ماشین‌حساب سرمایه‌گذاری ماهانه</b><small>یک مبلغ ثابت که هر ماه سرمایه‌گذاری بشه، در ۱۰، ۲۰، ۳۰ و ۵۰ سال به کجا می‌رسه.</small></span></a></div><p class="note">این ابزارها آموزشی‌اند و توصیه‌ی سرمایه‌گذاری نیستند.</p><style>#rzr .tools>a.tool{position:relative}#rzr .tools .fav{position:absolute;top:6px;inset-inline-end:6px;width:30px;height:30px;display:flex;align-items:center;justify-content:center;border:0;background:transparent;font-size:18px;line-height:1;cursor:pointer;color:var(--mut);border-radius:50%;padding:0;z-index:2}#rzr .tools .fav:hover{background:rgba(201,169,97,.12);color:var(--gold)}#rzr .tools .fav.on{color:var(--gold)}#rzr .tools>a.tool.faved{border-color:rgba(201,169,97,.55)}#rzr .tools>a.tool>span:not(.i){padding-inline-end:24px}#rzr .favhint{font-size:12.5px;color:var(--mut);margin:-4px 0 8px}.rzfav-toast{position:fixed;left:0;right:0;margin:0 auto;width:fit-content;bottom:86px;background:#000;color:#E8E4DA;border:1px solid #C9A961;border-radius:12px;padding:9px 16px;font:600 14px system-ui,sans-serif;z-index:9999;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw;text-align:center}</style><script>(function(){var T={"add": "به این ابزار ستاره بده تا همیشه اول برات نشون داده بشه", "rm": "برداشتن ستاره", "on": "⭐ ستاره خورد: این ابزار از این به بعد اول نشون داده می‌شه", "off": "ستاره برداشته شد", "hint": "روی ☆ هر ابزار بزن تا ابزارهای محبوبت همیشه اول باشن"},K='rz_fav_tools',g=document.querySelector('#rzr .tools');if(!g)return;
+function get(){try{return JSON.parse(localStorage.getItem(K)||'[]')}catch(e){return []}}
+function put(a){try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}}
+var orig=[].slice.call(g.querySelectorAll(':scope>a.tool'));
+function key(a){return (a.getAttribute('href')||'').replace(/[?#].*$/,'')}
+function toast(m){var d=document.querySelector('.rzfav-toast');if(!d){d=document.createElement('div');d.className='rzfav-toast';document.body.appendChild(d)}d.textContent=m;d.style.opacity=1;clearTimeout(d._t);d._t=setTimeout(function(){d.style.opacity=0},2200)}
+function paint(){var f=get(),on=orig.filter(function(a){return f.indexOf(key(a))>-1}).sort(function(a,b){return f.indexOf(key(a))-f.indexOf(key(b))}),off=orig.filter(function(a){return f.indexOf(key(a))<0});
+  on.concat(off).forEach(function(a){g.appendChild(a);var s=a.querySelector('.fav'),o=f.indexOf(key(a))>-1;a.classList.toggle('faved',o);s.classList.toggle('on',o);s.textContent=o?'★':'☆';s.title=o?T.rm:T.add;s.setAttribute('aria-label',s.title);s.setAttribute('aria-pressed',o)})}
+orig.forEach(function(a){var s=document.createElement('button');s.type='button';s.className='fav';
+  s.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var f=get(),k=key(a),i=f.indexOf(k);if(i>-1){f.splice(i,1);toast(T.off)}else{f.push(k);toast(T.on)}put(f);paint();nudge();
+    try{window.rzAcc&&window.rzAcc.push()}catch(x){}try{window.rzE&&window.rzE('fav',k,i>-1?'off':'on')}catch(x){}});a.appendChild(s)});
+var h=document.createElement('p');h.className='favhint';g.parentNode.insertBefore(h,g);
+function nudge(){var A=window.rzAcc;if(!A||A.me()){h.style.display=get().length?'none':'';h.textContent=T.hint;return}
+  h.style.display='';h.innerHTML='';var b=document.createElement('a');b.href='#';b.textContent=A.T.acc_in;b.style.cssText='font-weight:700;color:var(--gold)';b.onclick=function(e){e.preventDefault();A.login()};
+  h.appendChild(document.createTextNode(A.T.acc_nudge+' '));h.appendChild(b)}
+h.textContent=T.hint;if(get().length)nudge();
+window.addEventListener('rzfav',function(){paint();nudge()});
+paint()})();</script></div>

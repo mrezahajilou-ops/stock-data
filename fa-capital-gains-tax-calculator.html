@@ -1,0 +1,315 @@
+<div id="rzr" dir="rtl"><style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800;900&display=swap');
+#rzr{--bg:#0b1726;--card:#13233a;--card2:#182c47;--line:#25405f;--ink:#eef3f9;--mut:#93a7bf;--ac:#4FA37A;--lime:#8FB07A;--red:#C8534F;--gold:#C9A961;
+  font-family:'Vazirmatn',Tahoma,sans-serif;color:var(--ink);background:var(--bg);max-width:1500px;margin:0 auto;padding:16px 18px 36px;border-radius:22px;line-height:1.7;box-sizing:border-box}
+#rzr *{box-sizing:border-box;font-family:inherit}
+#rzr a{color:var(--ac)}
+#rzr .nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+#rzr .nav a{padding:6px 14px;border-radius:999px;border:1px solid var(--line);color:var(--mut)!important;text-decoration:none!important;font-weight:800;font-size:14px}
+#rzr .nav a.on{background:var(--lime);color:#0b1726!important;border-color:var(--lime)}
+#rzr h1{font-size:26px;font-weight:900;margin:0 0 2px;color:#fff}
+#rzr h3{font-size:17px;font-weight:900;margin:0 0 10px;color:#fff}
+#rzr .sub{color:var(--mut);margin:0 0 14px;font-size:14.5px}
+#rzr .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+#rzr .mut{color:var(--mut)}
+#rzr .up{color:var(--ac)}#rzr .dn{color:var(--red)}
+#rzr .tk{direction:ltr;unicode-bidi:isolate;font-weight:900;color:var(--ac)}
+#rzr .num{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+#rzr .btn{display:inline-block;background:var(--lime);color:#0b1726!important;font-weight:900;padding:9px 16px;border-radius:12px;text-decoration:none!important;border:0;cursor:pointer;font-size:14px}
+#rzr .btn.ghost{background:transparent;color:#fff!important;border:1.5px solid var(--line)}
+#rzr .btn.sm{padding:5px 10px;font-size:12.5px;border-radius:9px}
+#rzr input,#rzr select{background:var(--bg);border:1.5px solid var(--line);border-radius:10px;color:#fff;font-size:15px;padding:8px 10px;outline:none}
+#rzr input:focus{border-color:var(--ac)}
+#rzr .search{position:relative}
+#rzr .sugg{position:absolute;top:100%;right:0;left:0;background:var(--card2);border:1px solid var(--line);border-radius:12px;margin-top:6px;z-index:20;max-height:280px;overflow:auto;display:none}
+#rzr .sugg div{padding:8px 12px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line)}
+#rzr .sugg div:hover{background:#21395a}
+#rzr .sugg b{direction:ltr;color:var(--ac)}
+#rzr .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#rzr table{border-collapse:collapse;width:100%;font-size:14px}
+#rzq .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}#rzq .pl{margin:0;padding:0 18px 0 0}#rzq .pl li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid #1A1E26}
+#rzq .vb{display:inline-block;width:70px;height:6px;border-radius:99px;background:rgba(200,83,79,.35);overflow:hidden;vertical-align:middle}#rzq .vb b{display:block;height:100%;background:#4FA37A}#rzq .ctm{font-size:11.5px;color:var(--ac);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:0 6px;margin-right:4px;white-space:nowrap}#rzq-contest .bw{width:34%}#rzq .cb{display:block;width:100%;min-width:90px;height:8px;border-radius:99px;background:var(--line);overflow:hidden}#rzq .cb b{display:block;height:100%;background:var(--ac);border-radius:99px}@media(max-width:640px){#rzq .hm{display:none}#rzq .tw td,#rzq .tw th{padding-left:5px;padding-right:5px}#rzq .vb{width:44px}#rzq .cb{min-width:40px;width:40px}#rzq-contest .bw{width:auto}#rzq-contest .tw table{width:100%}#rzq-contest td,#rzq-contest th{padding-left:5px;padding-right:5px;font-size:13.5px}}#rzq .chips{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#rzk table{table-layout:fixed}#rzk th:first-child,#rzk td:first-child{width:200px}
+@media (max-width:760px){#rzk th:first-child,#rzk td:first-child{width:120px;white-space:normal}}
+#rzr th{color:var(--mut);font-size:12.5px;font-weight:800;padding:8px;border-bottom:1px solid var(--line);white-space:nowrap}
+#rzr td{padding:8px;border-bottom:1px solid #1c3150;white-space:nowrap}
+#rzr .sc{display:inline-block;min-width:34px;text-align:center;border-radius:8px;padding:1px 6px;color:#0b1726;font-weight:900;direction:ltr}
+#rzr table th.c,#rzr table td.c{text-align:center!important}#rzr th.c::first-letter{text-transform:uppercase}
+#rzr .empty{color:var(--mut);text-align:center;padding:22px}
+#rzr .note{color:var(--mut);font-size:12px;margin-top:10px}
+#rzr .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+#rzr .chip{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;cursor:pointer;direction:ltr;color:var(--mut)}
+#rzr .chip:hover{color:#fff;border-color:var(--ac)}
+
+/* ============================================================================
+   rezahajiloubooks.com — shared visual identity for every tool page.
+   Appended after each page's own CSS (gen_web.py), so it only needs to (1) redefine the colour tokens the
+   pages already use, (2) restyle the few structural pieces that carried the old look: nav pills, filled
+   header bands, bordered cards, 900-weight headings, lime buttons.  #rzr is replaced per page.
+   Direction: a private study — near-black warm ground, antique-gold accent used sparingly, serif numerals.
+   ============================================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap');
+
+#rzr{
+  --bg:#0C0E12;        /* page ground */
+  --card:#15181F;      /* raised surface */
+  --card2:#1C2029;     /* second level (tiles inside cards) */
+  --line:#262B36;      /* hairlines; used far less than before */
+  --ink:#E8E4DA;       /* primary text: warm paper */
+  --mut:#8A8F99;       /* secondary text */
+  --ac:#C9A961;        /* the one accent: antique gold */
+  --lime:#C9A961;      /* legacy token name -> gold, so old "active" states pick up the accent */
+  --gold:#C9A961;
+  --red:#C8534F;       /* loss */
+  --up:#4FA37A;        /* gain */
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  background:var(--bg);color:var(--ink);border-radius:0;padding:18px 22px 48px;line-height:1.75;
+  font-feature-settings:'tnum' 1,'lnum' 1;
+}
+#rzr *{font-family:inherit}
+#rzr a{color:var(--ac);text-decoration-color:rgba(201,169,97,.5)}
+#rzr a:hover{color:var(--ink)}
+
+/* ---------- navigation: a quiet text row, gold underline on the current page ---------- */
+#rzr .nav{gap:2px 22px;border-bottom:1px solid var(--line);margin-bottom:22px;padding-bottom:0}
+#rzr .nav a{padding:10px 2px 12px;border:0;border-radius:0;background:none;color:var(--mut)!important;font-weight:500;font-size:14px;border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .15s}
+#rzr .nav a:hover{color:var(--ink)!important}
+#rzr .nav a.on{background:none;color:var(--ink)!important;border-bottom-color:var(--ac)}
+
+/* ---------- type ---------- */
+#rzr h1{font-family:var(--serif);font-weight:500;font-size:30px;letter-spacing:-.01em;color:var(--ink);margin:0 0 4px;font-variation-settings:'opsz' 72}
+#rzr .sub{font-size:14px;color:var(--mut);max-width:72ch;margin-bottom:18px}
+#rzr h3{font-weight:600;font-size:15.5px;color:var(--ink);letter-spacing:0}
+#rzr b,#rzr strong{font-weight:600}
+#rzr .co,#rzr .rzd .co{font-family:var(--serif);font-weight:500;font-size:26px;letter-spacing:-.01em}
+#rzr .co small{color:var(--ac);font-family:'Vazirmatn',sans-serif;font-weight:500}
+#rzr .px .p,#rzr .sc .v,#rzr .vbig b,#rzr .rev .bx .big,#rzr .snap b,#rzr .stats b,#rzr .st .v{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;font-variation-settings:'opsz' 36}
+#rzr .px .p{font-size:30px}
+#rzr .st .v{font-size:19px}
+
+/* ---------- surfaces: tone instead of borders ---------- */
+#rzr .card{background:var(--card);border:0;border-radius:14px;padding:16px 18px;margin-bottom:12px}
+#rzr .card .card{background:var(--card2)}
+#rzr .st,#rzr .snap div,#rzr .vbig div,#rzr .ist4 div,#rzr .ab-grid>div,#rzr .vcol,#rzr .sc,#rzr .rev .bx,#rzr .perf div,#rzr .relc,#rzr .stats div{background:var(--card2);border:0}
+#rzr .relc:hover{border:0;box-shadow:inset 0 0 0 1px var(--ac);transform:none}
+#rzr .wide2 .card,#rzr .charts .card,#rzr .two .card{background:var(--card)}
+#rzr .tblwrap,#rzr .tw{border:0;border-radius:10px}
+#rzr .charts .card{cursor:zoom-in}
+
+/* ---------- table heads: hairline, no filled band ---------- */
+#rzr .tbl th,#rzr th,#rzr .proj th,#rzr .sens th,#rzr .antbl th,#rzr table.itb th{background:transparent;color:var(--mut);font-weight:500;font-size:12.5px;border-bottom:1px solid var(--ac);padding:8px 8px}
+#rzr .tbl th.grp{border-bottom:0;color:var(--mut)}
+#rzr td{border-bottom:1px solid #1A1E26}
+#rzr .tbl td.sep{border-left-color:var(--line)}
+#rzr tr.sec td,#rzr .sec td{color:var(--ac);font-weight:600;background:transparent}
+#rzr th.ttm,#rzr td.ttm{background:rgba(201,169,97,.07);color:var(--ink)}
+#rzr th.ttm{color:var(--ac)}
+
+/* ---------- buttons, chips, inputs ---------- */
+#rzr .btn{background:var(--ac);color:#15120A!important;font-weight:600;border-radius:10px;padding:9px 18px}
+#rzr .btn.ghost{background:transparent;color:var(--ink)!important;border:1px solid var(--line)}
+#rzr .btn.ghost:hover{border-color:var(--ac)}
+#rzr .lnk{color:var(--ac)}
+#rzr .chip,#rzr .rng button,#rzr .tabs button{background:transparent;border:1px solid var(--line);color:var(--mut);font-weight:500;border-radius:999px}
+#rzr .chip:hover,#rzr .rng button:hover{border-color:var(--ac);color:var(--ink)}
+#rzr .rng button.on,#rzr .tabs button.on,#rzr .chip.on{background:transparent;border-color:var(--ac);color:var(--ac);font-weight:600}
+#rzr input,#rzr select,#rzr .pin,#rzr .tbl input{background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:10px;font-weight:500}
+#rzr input:focus,#rzr select:focus,#rzr .tbl input:focus{border-color:var(--ac);box-shadow:0 0 0 3px rgba(201,169,97,.15)}
+#rzr .search input{font-size:17px;padding:12px 16px}
+#rzr .sugg{background:var(--card2);border:1px solid var(--line)}
+#rzr .card:has(.sugg){overflow:visible}  /* the shop theme clips .card (overflow:hidden); search suggestions must hang out of the card */
+#rzr .sugg{max-height:min(430px,62vh)!important}
+#rzr .sugg div:hover{background:#242934}
+#rzr .badge{background:rgba(201,169,97,.12);color:var(--ac)}
+#rzr .vtag{font-weight:600;border-radius:8px}
+
+/* ---------- semantic colours: muted gain / loss; gold is never "good", it is "important" ---------- */
+#rzr .up{color:var(--up)}#rzr .dn{color:var(--red)}
+#rzr .vrow.ok b{background:var(--up)}#rzr .vrow.no b{background:var(--red)}
+#rzr .vrow.ok em{color:var(--up)}#rzr .vrow.no em{color:var(--red)}
+#rzr .good{background:rgba(79,163,122,.16);color:var(--up)}
+#rzr .bad{background:rgba(200,83,79,.16);color:#E2807C}
+#rzr .mid{background:rgba(201,169,97,.14);color:var(--ac)}
+#rzr .vsum .up{color:var(--up)}
+
+/* ---------- quieter secondary text, no 900 weights left ---------- */
+#rzr .meta,#rzr .xnote,#rzr .note,#rzr .mut2,#rzr .st .k,#rzr .st .s{color:var(--mut);font-weight:400}
+#rzr .stats small,#rzr .snap small,#rzr .vbig small{font-weight:500}
+#rzr .quota{color:var(--mut)}
+#rzr .tk{color:var(--ac);font-weight:600}
+#rzr .sc{color:#15120A;font-weight:600}
+
+/* ---------- the one motion: hero fades in on first paint ---------- */
+@media (prefers-reduced-motion:no-preference){
+  #rzr .card:first-of-type .head{animation:rz-in .45s ease-out both}
+  @keyframes rz-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+}
+#rzr :focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+
+/* ---------- phones: nav becomes one scrollable row; smaller display sizes ---------- */
+@media (max-width:760px){
+  #rzr{padding:12px 14px 40px}
+  #rzr .nav{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:0 18px;scrollbar-width:none;margin-bottom:14px;padding-bottom:0}
+  #rzr .nav::-webkit-scrollbar{display:none}
+  #rzr .nav{-webkit-mask-image:linear-gradient(to left,#000 88%,transparent);mask-image:linear-gradient(to left,#000 88%,transparent)}  /* hint: the row scrolls */
+  #rzr .nav a{white-space:nowrap;font-size:13.5px;padding:8px 2px 10px;flex:none}
+  #rzr h1{font-size:23px}
+  #rzr .sub{font-size:13.5px;margin-bottom:12px}
+  #rzr .co{font-size:21px}
+  #rzr .px .p{font-size:26px}
+  #rzr .card{padding:14px;border-radius:12px}
+  #rzr .search input{font-size:16px;padding:11px 14px}
+}
+
+/* subscriber login / account button (the theme header is off, so this is the only way in) */
+#rzr .acctbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 8px}
+#rzr .acctbar .qk{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;color:var(--ink)!important;border:1px solid var(--line);border-radius:999px;padding:5px 12px;text-decoration:none!important;white-space:nowrap}
+#rzr .acctbar .qk:hover{border-color:var(--gold);color:var(--gold)!important}
+#rzr .acctbar .qcont{border-color:rgba(201,169,97,.6);color:var(--gold)!important}
+#rzr .acctbar .acct{margin-inline-start:auto}
+@media(max-width:420px){#rzr .acctbar{gap:5px}#rzr .acctbar .qk,#rzr .acctbar .acct{font-size:12px;padding:4px 9px}}
+@media(max-width:360px){#rzr .acctbar{gap:4px}#rzr .acctbar .qk,#rzr .acctbar .acct{font-size:11px;padding:3px 7px}}
+#rzr .acct{display:inline-flex;align-items:center;gap:4px;font-size:13.5px;font-weight:700;color:#15120a!important;background:var(--gold);border-radius:999px;padding:5px 14px;text-decoration:none!important}
+#rzr .acct.in{background:transparent;color:var(--gold)!important;border:1px solid var(--gold)}
+
+/* mobile-ux-2026-11: touch targets of at least ~40px, readable minimum text, no iOS zoom on input focus */
+@media (max-width:640px){
+html body .acctbar a{min-height:38px;display:inline-flex;align-items:center}
+html body .hero .pop a,html body .chips a{min-height:38px;display:inline-flex;align-items:center}
+html body .hero .pop a{padding:6px 14px}
+html body a.more{min-height:40px;display:flex;align-items:center}
+html body details>summary{padding:10px 0;min-height:44px;box-sizing:border-box}
+html body .copyright__content a{display:inline-block;padding:8px 2px}
+html body span.tk,html body small.tk{font-size:max(12px,.82em)!important}
+html body input:not([type=hidden]):not([type=checkbox]):not([type=radio]),html body select,html body textarea{font-size:max(16px,1em)!important}
+}
+
+#rzr .tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin:14px 0}
+#rzr .tool{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;text-decoration:none!important;color:var(--ink)!important}
+#rzr a.tool:hover{border-color:var(--gold)}
+#rzr .tool .i{font-size:22px;line-height:1.2}
+#rzr .tool b{display:block;font-size:15.5px;font-weight:700}
+#rzr .tool small{display:block;color:var(--mut);font-size:13px;line-height:1.6;margin-top:2px}
+#rzr .pill{display:inline-block;font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-inline-start:6px;color:var(--mut);vertical-align:middle}
+#rzr .pill.new{border-color:rgba(79,163,122,.6);color:var(--up,#4FA37A)}
+#rzr .inputs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:end}
+#rzr .fld label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+#rzr .fld input,#rzr .fld select{width:100%;box-sizing:border-box;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px;font-weight:700;color:var(--ink);outline:none}
+#rzr .fld input:focus,#rzr .fld select:focus{border-color:var(--gold)}
+#rzr .fld .nm{font-size:12.5px;color:var(--mut);margin-top:4px;min-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rzr .inputs>*{min-width:0}#rzr .fld .nm.wrap{white-space:normal;line-height:1.4}
+#rzr .chips{margin-top:12px}#rzr .chip{cursor:pointer}#rzr .chip.on{border-color:var(--gold);color:var(--gold)}
+#rzr .hero{text-align:center;padding:22px 14px}
+#rzr .hero .k{color:var(--mut);font-size:15px}
+#rzr .hero .big{font-family:var(--serif,'Fraunces',Georgia,serif);font-size:44px;font-weight:500;line-height:1.3}
+#rzr .up{color:var(--up,#4FA37A)}#rzr .dn{color:var(--red,#E06B66)}
+#rzr .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+#rzr .mile{background:var(--card2,#1C2029);border-radius:14px;padding:12px 10px;text-align:center}
+#rzr .mile .y{font-size:12.5px;color:var(--mut);font-weight:700}
+#rzr .mile .v{font-family:var(--serif,'Fraunces',Georgia,serif);font-size:21px;margin-top:2px}
+#rzr .chartwrap{position:relative}
+#rzr svg{width:100%;height:auto;display:block;overflow:visible}
+#rzr .tip{position:absolute;pointer-events:none;background:#000;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:7px 11px;font-size:13px;line-height:1.7;white-space:nowrap;opacity:0;transition:opacity .12s;transform:translate(-50%,-110%)}
+#rzr .legend{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;font-size:13.5px;margin-top:6px;color:var(--mut)}
+#rzr .dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:5px;vertical-align:middle}
+#rzr .insight{font-size:15.5px;margin:14px 2px 0;padding:12px 14px;background:rgba(79,163,122,.08);border-inline-start:3px solid var(--up,#4FA37A);border-radius:10px}
+#rzr .err{color:var(--red,#E06B66);font-weight:700}
+#rzr .share{text-align:center;margin:18px 0 6px}
+#rzr .tgl{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex-wrap:wrap}
+#rzr .tgl button{border:0;background:transparent;padding:8px 14px;font-weight:700;cursor:pointer;color:var(--mut);font-size:14px}
+#rzr .tgl button.on{background:var(--gold);color:#15120A}
+#rzr table.yt{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+#rzr table.yt th,#rzr table.yt td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:end;white-space:nowrap}
+#rzr table.yt th:first-child,#rzr table.yt td:first-child{text-align:start}
+#rzr table.yt th{color:var(--mut);font-size:12.5px;cursor:pointer;user-select:none}
+#rzr table.yt th.on{color:var(--gold)}
+#rzr table.yt input{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;color:var(--ink);font-size:15px;font-weight:700;text-align:end;width:120px}
+#rzr .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#rzr .yt a{color:var(--ink)!important;font-weight:700;text-decoration:none!important}
+#rzr .yt a:hover{color:var(--gold)!important}
+#rzr .yt small{display:block;color:var(--mut);font-size:12px;font-weight:400;max-width:320px;overflow:hidden;text-overflow:ellipsis}
+#rzr .fbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+#rzr .fbar select,#rzr .fbar input{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;color:var(--ink);font-size:14px}
+#rzr .explain h2{font-size:20px;margin:6px 0 8px}#rzr .explain p{color:var(--mut);margin:0 0 10px}
+@media (max-width:760px){#rzr .inputs{grid-template-columns:1fr 1fr}#rzr .grid4{grid-template-columns:repeat(2,1fr)}#rzr .hero .big{font-size:32px}
+ #rzr .tools{grid-template-columns:1fr 1fr;gap:8px}#rzr .tool{flex-direction:column;gap:4px;padding:11px 10px}#rzr .tool small{display:none}#rzr .tool b{font-size:14px}}
+</style><h1>🧾 ماشین‌حساب مالیات سود سرمایه</h1><p class="sub">مالیات فروش سهام آمریکایی با سود در ۲۰۲۶ رو با قوانین آلمان تخمین بزن، یا به قوانین فدرال آمریکا برو.</p><div class="card"><div style="margin-bottom:14px" class="fld"><label>بازار</label><div class="tgl" id="rzr-mk"><button type="button" data-v="de" class="on"></button><button type="button" data-v="us">آمریکا</button></div></div><div class="inputs"><div class="fld"><label for="rzr-buy">قیمت خرید ($)</label><input id="rzr-buy" type="number" min="0" step="100" value="10000" inputmode="decimal" data-m="1"><div class="nm" id="rzr-buy-n">کل هزینه با کارمزد</div></div><div class="fld"><label for="rzr-sell">قیمت فروش ($)</label><input id="rzr-sell" type="number" min="0" step="100" value="25000" inputmode="decimal" data-m="1"><div class="nm" id="rzr-sell-n">کل مبلغ دریافتی</div></div><div class="fld loc c-de"><label for="rzr-al-de">سقف معافیت باقی‌مانده‌ی امسال (€)</label><input id="rzr-al-de" type="number" min="0" step="100" value="1000" inputmode="numeric"><div class="nm" id="rzr-al-de-n">۲٬۰۰۰ یورو برای زوج‌ها</div></div><div class="fld us"><label>مدت نگه‌داری</label><div class="tgl" id="rzr-hold"><button type="button" data-v="s">یک سال یا کمتر</button><button type="button" data-v="l" class="on">بیش از یک سال</button></div><div class="nm">&nbsp;</div></div><div class="fld us"><label for="rzr-st">وضعیت اظهارنامه</label><select id="rzr-st"><option value="s">مجرد</option><option value="j">متأهل، اظهارنامه‌ی مشترک</option><option value="h">سرپرست خانوار</option></select><div class="nm" id="rzr-st-n">&nbsp;</div></div><div class="fld us"><label for="rzr-inc">درآمد دیگر امسال ($)</label><input id="rzr-inc" type="number" min="0" step="1000" value="85000" inputmode="numeric"><div class="nm" id="rzr-inc-n">حقوق و مانند آن، پیش از کسورات</div></div><div class="fld us"><label for="rzr-ded">کسورات ($)</label><input id="rzr-ded" type="number" min="0" step="100" inputmode="numeric"><div class="nm" id="rzr-ded-n"></div></div></div></div><div class="card hero"><div class="k" id="rzr-k">مالیات تخمینی این فروش</div><div class="big dn" id="rzr-final">—</div><div class="k" id="rzr-sub"></div></div><div class="card"><div class="grid4" id="rzr-miles"></div><div class="insight" id="rzr-ins"></div></div><div class="card explain loc c-de"><h2>مالیات در آلمان چطور حساب می‌شه (۲۰۲۶)</h2><p>سود فروش سهام در آلمان مشمول مالیات ثابت بر درآمد سرمایه است: ۲۵ درصد به‌اضافه‌ی ۵٫۵ درصد عوارض همبستگی روی خود مالیات، یعنی در مجموع ۲۶٫۳۷۵ درصد. سالی ۱٬۰۰۰ یورو (۲٬۰۰۰ یورو برای زوج‌هایی که اظهارنامه‌ی مشترک می‌دن) از درآمد سرمایه معاف است؛ بنویس چقدر از این سقف امسال برات مونده. زیان فروش سهام فقط با سود فروش سهام جبران می‌شه.</p><p>حساب نشده: مالیات کلیسا (۸ یا ۹ درصدِ همین مالیات که نرخ کل رو به حدود ۲۷٫۸ یا ۲۸ درصد می‌رسونه)، بررسی نرخ کمتر شخصی و مالیات خارجی کسرشده. قیمت خرید و فروش با نرخ ارز روز هر معامله به یورو تبدیل می‌شه.</p></div><div class="card explain us"><h2>نرخ‌های مالیات سود بلندمدت در آمریکا، ۲۰۲۶</h2><div class="tw"><table class="yt"><thead><tr><th>نرخ</th><th>مجرد</th><th>متأهل، اظهارنامه‌ی مشترک</th><th>سرپرست خانوار</th></tr></thead><tbody><tr><td>۰٪</td><td>تا $۴۹٬۴۵۰</td><td>تا $۹۸٬۹۰۰</td><td>تا $۶۶٬۲۰۰</td></tr><tr><td>۱۵٪</td><td>$۴۹٬۴۵۱ – $۵۴۵٬۵۰۰</td><td>$۹۸٬۹۰۱ – $۶۱۳٬۷۰۰</td><td>$۶۶٬۲۰۱ – $۵۷۹٬۶۰۰</td></tr><tr><td>۲۰٪</td><td>بیش از $۵۴۵٬۵۰۰</td><td>بیش از $۶۱۳٬۷۰۰</td><td>بیش از $۵۷۹٬۶۰۰</td></tr></tbody></table></div><p style="margin-top:12px">آستانه‌ها برای درآمد مشمول مالیات (بعد از کسورات) هستن و از دستورالعمل ۲۰۲۵-۳۲ اداره‌ی مالیات آمریکا آمده‌اند. سود روی بقیه‌ی درآمدت قرار می‌گیره، پس بخشی از اون ممکنه در یک نرخ و بقیه در نرخ بعدی بیفته. مالیات ۳٫۸ درصدی درآمد خالص سرمایه‌گذاری روی بخشی از درآمد سرمایه‌گذاری که درآمد ناخالص تعدیل‌شده رو از ۲۰۰٬۰۰۰ دلار (۲۵۰٬۰۰۰ دلار برای اظهارنامه‌ی مشترک) بالاتر می‌بره گرفته می‌شه. سود کوتاه‌مدت با پله‌های معمول ۲۰۲۶ از ۱۰ تا ۳۷ درصد حساب می‌شه.</p><p>حساب نشده: مالیات ایالتی، زیان‌های منتقل‌شده از سال‌های قبل، حداقل مالیات جایگزین و نرخ ۲۸ درصدی کلکسیون‌ها. زیان می‌تونه سود رو و تا ۳٬۰۰۰ دلار از درآمد دیگه در سال رو جبران کنه.</p></div><p class="note">یک تخمین آموزشی است، نه مشاوره‌ی مالیاتی. پیش از اظهارنامه با یک مشاور مالیاتی چک کن.</p><script>(function(){var L={"_loc": "fa-u-ca-gregory", "_dir": "rtl", "url_hub": "/pages/tools", "url_sret": "/pages/stock-return-calculator", "url_div": "/pages/dividend-income-calculator", "url_ci": "/pages/compound-interest-calculator", "url_inf": "/pages/inflation-calculator", "url_sy": "/pages/shareholder-yield", "url_mtg": "/pages/mortgage-calculator", "url_fire": "/pages/retirement-calculator", "url_avg": "/pages/average-cost-calculator", "url_cgt": "/pages/capital-gains-tax-calculator", "url_goal": "/pages/savings-goal-calculator", "tab": "ابزارهای بیشتر", "new": "جدید", "share": "🔗 کپی لینک همین نتیجه", "copied": "✅ لینک کپی شد", "edu": "فقط برای آموزش است و توصیه‌ی سرمایه‌گذاری نیست.", "edu_fin": "فقط برای آموزش است و توصیه‌ی مالی نیست.", "yr": "سال {0}", "now": "الان", "year_n": "سال {0}", "month_n": "ماه {0}", "optional": "اختیاری", "fav_add": "به این ابزار ستاره بده تا همیشه اول برات نشون داده بشه", "fav_rm": "برداشتن ستاره", "fav_on": "⭐ ستاره خورد: این ابزار از این به بعد اول نشون داده می‌شه", "fav_off": "ستاره برداشته شد", "fav_hint": "روی ☆ هر ابزار بزن تا ابزارهای محبوبت همیشه اول باشن", "back": "→ برگشت", "acc_in": "ورود با گوگل", "acc_out": "خروج", "acc_as": "واردشده با {0}", "acc_err": "ورود کامل نشد. دوباره امتحان کن.", "acc_nudge": "وارد شو تا ابزارهای ستاره‌دارت ذخیره بمونن و روی همه‌ی دستگاه‌هات اول باشن.", "acc_google": "ورود با حساب گوگل", "hub_title": "ماشین‌حساب‌های مالی رایگان برای سرمایه‌گذارها", "hub_desc": "ماشین‌حساب‌های رایگان: بازده سهام، درآمد سود نقدی، وام مسکن، بازنشستگی، مالیات سود سرمایه، بهره‌ی مرکب، تورم و بیشتر. بدون ثبت‌نام.", "hub_h1": "🧰 ابزارهای مالی بیشتر", "hub_sub": "ماشین‌حساب‌های رایگان برای سرمایه‌گذارها: یک سهم واقعاً چقدر بازده داده، سرمایه‌گذاری ماهانه به کجا می‌رسه، قسط وام مسکن، بازنشستگی، مالیات سود، درآمد سود نقدی و تورم. بدون ثبت‌نام.", "hub_note": "این ابزارها آموزشی‌اند و توصیه‌ی سرمایه‌گذاری نیستند.", "home_card": "ابزارهای مالی بیشتر", "home_card_d": "ماشین‌حساب بازده سهام، سود نقدی، وام مسکن، بازنشستگی، تورم و بیشتر.", "monthly_name": "ماشین‌حساب سرمایه‌گذاری ماهانه", "monthly_d": "یک مبلغ ثابت که هر ماه سرمایه‌گذاری بشه، در ۱۰، ۲۰، ۳۰ و ۵۰ سال به کجا می‌رسه.", "n_sret": "ماشین‌حساب بازده سهام", "d_sret": "اگه تا ۱۰ سال پیش توی یک سهم سرمایه‌گذاری کرده بودی، امروز چقدر می‌ارزید؛ با سود نقدی و بدون آن.", "n_div": "ماشین‌حساب درآمد سود نقدی", "d_div": "یک پورتفوی سود نقدی سالانه و ماهانه چقدر درآمد می‌ده و این درآمد چطور بزرگ می‌شه.", "n_ci": "ماشین‌حساب بهره‌ی مرکب", "d_ci": "ببین پس‌اندازت با بهره‌ی مرکب، واریز منظم و گذر زمان چطور رشد می‌کنه.", "n_inf": "ماشین‌حساب تورم", "d_inf": "پول یک سال قبل به ارزش امروز چقدر می‌شه.", "n_sy": "سود نقدی و بازخرید سهام", "d_sy": "۵۰۰ شرکت بزرگ آمریکا چقدر پول نقد به سهامدارهاشون برمی‌گردونن.", "n_mtg": "ماشین‌حساب وام مسکن", "d_mtg": "قسط ماهانه با مالیات و بیمه، کل بهره و جدول بازپرداخت، با میانگین نرخ امروز.", "n_fire": "ماشین‌حساب بازنشستگی و استقلال مالی", "d_fire": "برای بازنشستگی چقدر لازم داری و پس‌اندازت در چه سنی به اون می‌رسه.", "n_avg": "ماشین‌حساب میانگین قیمت خرید", "d_avg": "میانگین قیمت تو در چند خرید، سود یا زیان، و اینکه خرید بعدی چه اثری روی میانگین داره.", "n_cgt": "ماشین‌حساب مالیات سود سرمایه", "d_cgt": "مالیات فروش سهام آمریکایی در ۲۰۲۶، با قوانین آمریکا و آلمان.", "n_goal": "ماشین‌حساب هدف پس‌انداز", "d_goal": "هر ماه چقدر کنار بذاری تا به هدفت برسی، یا رسیدن به اون چقدر طول می‌کشه.", "t_sret": "ماشین‌حساب بازده سهام آمریکا با سود نقدی", "m_sret": "اگه تا ۱۰ سال پیش توی هر سهم آمریکایی سرمایه‌گذاری کرده بودی، امروز چقدر می‌ارزید؟ بازده کل با سرمایه‌گذاری دوباره‌ی سود نقدی، بازده سالانه و بدترین افت.", "t_div": "ماشین‌حساب درآمد سود نقدی: درآمد ماهانه از سهام", "m_div": "پورتفوی تو هر ماه و هر سال چقدر سود نقدی می‌ده؟ با بازده و رشد واقعی سود نقدی یک سهم، سرمایه‌گذاری دوباره و واریز ماهانه.", "t_ci": "ماشین‌حساب بهره‌ی مرکب با واریز ماهانه", "m_ci": "ماشین‌حساب رایگان بهره‌ی مرکب: مبلغ اول، واریز ماهانه، نرخ و تعداد سال، با محاسبه‌ی سالانه، ماهانه یا روزانه و جدول سال‌به‌سال.", "t_inf": "ماشین‌حساب تورم: ارزش پول در طول زمان", "m_inf": "پول یک ماه یا سال قبل امروز چقدر می‌ارزه؟ ماشین‌حساب تورم با شاخص رسمی قیمت مصرف‌کننده‌ی آمریکا، آلمان و کانادا.", "t_sy": "بازده سهامدار: سود نقدی و بازخرید ۵۰۰ شرکت بزرگ آمریکا", "m_sy": "۵۰۰ شرکت بزرگ آمریکا در آخرین سال مالی چقدر پول نقد با سود نقدی و بازخرید سهام به سهامدارها برگردوندن؛ با بازده سود نقدی، بازخرید و بازده کل سهامدار.", "t_mtg": "ماشین‌حساب وام مسکن: قسط ماهانه و کل بهره", "m_mtg": "قسط ماهانه‌ی وام مسکن، کل بهره و جدول بازپرداخت سال‌به‌سال؛ برای آلمان با نرخ بانک مرکزی اروپا و برای آمریکا با مالیات و بیمه.", "t_fire": "ماشین‌حساب بازنشستگی: برای بازنشستگی چقدر پول لازم دارم؟", "m_fire": "با قانون ۴ درصد ببین برای بازنشستگی چقدر پول لازم داری و پس‌اندازت در چه سنی به اون می‌رسه؛ به ارزش پول امروز.", "t_avg": "ماشین‌حساب میانگین قیمت خرید سهام", "m_avg": "میانگین قیمت هر سهم در چند خرید، سود یا زیان با قیمت امروز، و چند سهم دیگه لازمه تا میانگین به هدفت برسه.", "t_cgt": "ماشین‌حساب مالیات سود سرمایه‌ی سهام آمریکا ۲۰۲۶", "m_cgt": "مالیات فروش سهام آمریکایی با سود در ۲۰۲۶: قوانین آلمان و نرخ‌های فدرال آمریکا برای کوتاه‌مدت و بلندمدت.", "t_goal": "ماشین‌حساب هدف پس‌انداز: هر ماه چقدر کنار بذارم؟", "m_goal": "هر ماه چقدر پس‌انداز کنی تا تا یک تاریخ به هدفت برسی، یا با مبلغی که می‌تونی کنار بذاری چقدر طول می‌کشه؛ با سود.", "sret_sub": "اگه تا ۱۰ سال پیش توی یک سهم سرمایه‌گذاری کرده بودی، امروز چقدر می‌ارزید؟ نتیجه رو با سرمایه‌گذاری دوباره‌ی سود نقدی و فقط با قیمت ببین، همراه با بازده سالانه و بدترین افت در این مسیر.", "sret_ticker": "نماد سهم", "sret_amt": "مبلغ سرمایه‌گذاری ($)", "sret_once": "یک‌جا", "sret_add": "افزودن هر ماه ($)", "sret_from": "تاریخ سرمایه‌گذاری", "sret_close": "با قیمت پایانی همان ماه", "sret_today": "ارزش سرمایه‌گذاری تو امروز", "sret_l_div": "با سرمایه‌گذاری دوباره‌ی سود نقدی", "sret_l_px": "فقط قیمت", "sret_l_in": "پول واریزشده", "sret_aria": "ارزش سرمایه‌گذاری در طول زمان", "sret_how": "روش محاسبه: قیمت‌ها قیمت پایانی ماهانه‌اند و برای تقسیم سهام تعدیل شده‌اند. سود نقدی از سود نقدی هر سهم در هر سال مالی تخمین زده می‌شه (در چهار قسط فصلی برابر) و با قیمت پایانی همان ماه دوباره سرمایه‌گذاری می‌شه. مالیات، کارمزد معامله و تورم حساب نشده، پس حساب واقعی کمی فرق می‌کنه. بازده گذشته آینده رو پیش‌بینی نمی‌کنه. این ابزار آموزشی است و توصیه‌ی سرمایه‌گذاری نیست.", "sret_none": "برای {0} سابقه‌ی قیمت پیدا نشد. نماد یک سهم آمریکایی دیگه رو امتحان کن.", "sret_head": "{0} در <b>{1}</b> از {2} امروز می‌ارزه", "sret_head_m": "{0} در <b>{1}</b> از {2} به‌اضافه‌ی ماهی {3} امروز می‌ارزه", "sret_tot": "بازده کل <b class=\"{1}\">{0}</b>", "sret_cagr": "سالانه <b>{0}</b>", "sret_asof": "ارزش در {0}", "sret_m_div": "با سرمایه‌گذاری دوباره‌ی سود نقدی", "sret_m_px": "فقط قیمت", "sret_m_got": "سود نقدی دریافتی", "sret_m_dd": "بدترین افت در مسیر", "sret_m_none": "نداشت", "sret_i_div": "سرمایه‌گذاری دوباره‌ی سود نقدی {0} به نتیجه اضافه کرد: {1} سود نقدی سهم‌های بیشتری خرید که با قیمت بالا رفتن و خودشون هم سود نقدی دادن. ", "sret_i_nodiv": "{0} در این دوره سود نقدی نداد، پس کل نتیجه از قیمت سهم است. ", "sret_i_dd": "در این مسیر سرمایه‌گذاری {0} از اوجش پایین اومد (پایین‌ترین نقطه {1})؛ نگه‌داشتن سهم در همین افت بخشی از رسیدن به این بازده بود.", "sret_t_div": "با سود نقدی", "sret_t_px": "فقط قیمت", "sret_t_in": "واریزی", "sret_share_t": "ماشین‌حساب بازده سهام", "div_sub": "پولت امسال و ۱۰، ۲۰ یا ۳۰ سال دیگه چقدر سود نقدی می‌ده؟ یک سهم انتخاب کن تا بازده و رشد واقعی سود نقدی‌اش پر بشه، یا عددهای خودت رو بنویس.", "div_stock": "سهم (اختیاری)", "div_ph": "KO · O · JNJ", "div_amt": "مبلغ سرمایه‌گذاری ($)", "div_start": "پورتفوی اول کار", "div_add": "افزودن هر ماه ($)", "div_addn": "پول تازه‌ی هر ماه", "div_yrs": "تعداد سال", "div_yrsn": "۱ تا ۵۰", "div_y": "بازده سود نقدی (٪)", "div_yn": "سود نقدی سالانه ÷ قیمت", "div_g": "رشد سود نقدی (٪ در سال)", "div_gn": "سرعت بالا رفتن پرداخت", "div_pg": "رشد قیمت سهم (٪ در سال)", "div_pgn": "بدون سود نقدی", "div_d": "سود نقدی", "div_ri": "سرمایه‌گذاری دوباره", "div_cash": "برداشت نقدی", "div_aria": "درآمد سود نقدی در هر سال", "div_leg": "درآمد سود نقدی در سال", "div_h2": "درآمد سود نقدی چطور حساب می‌شه", "div_p1": "پورتفوی هر ماه یک‌دوازدهم سود نقدی سالانه‌اش رو می‌گیره: بازده سود نقدی‌ای که وارد کردی، روی مبلغی که برای سهم‌ها پرداختی، و سود نقدی هر سهم هر سال به اندازه‌ی نرخ رشد سود نقدی بالا می‌ره. سود نقدی‌ای که دوباره سرمایه‌گذاری بشه با قیمت روز سهم بیشتری می‌خره؛ سود نقدی‌ای که نقد برداشته بشه پورتفوی رو بزرگ نمی‌کنه.", "div_p2": "بازده و رشد یک سهم از گزارش‌هاش میاد: سود نقدی هر سهم در ۱۲ ماه اخیر تقسیم بر قیمت امروز، و میانگین تغییر سالانه‌ی سود نقدی هر سهم در پنج سال مالی اخیر. مالیات سود نقدی حساب نشده. شرکت‌ها ممکنه سود نقدی رو کم یا قطع کنن، پس نتیجه یک تصویر است، نه پیش‌بینی.", "div_nodata": "داده‌ی سود نقدی برای {0} نیست", "div_info": "{0} · بازده {1}", "div_info_g": " · رشد ۵ ساله {0}", "div_k": "درآمد سالانه‌ی سود نقدی در سال <b>{0}</b>", "div_sub2": "حدود ماهی <b>{0}</b> · سال اول: {1} (ماهی {2})", "div_m_val": "ارزش پورتفوی", "div_m_in": "پولی که گذاشتی", "div_m_ri": "سود نقدی سرمایه‌گذاری‌شده", "div_m_cash": "سود نقدی برداشت‌شده", "div_m_yoc": "درآمد ÷ پول واریزی", "div_i": "درآمد سود نقدی تو از سال اول تا سال {1}، {0} برابر می‌شه", "div_i_ri": "، به کمک سود نقدی‌ای که دوباره سرمایه‌گذاری می‌شه و سهم بیشتری می‌خره", "div_i_m": " و به کمک {0} که هر ماه اضافه می‌کنی", "div_t_inc": "درآمد سود نقدی", "div_t_mo": "ماهانه", "div_t_val": "پورتفوی", "div_share_t": "ماشین‌حساب درآمد سود نقدی", "ci_sub": "ببین یک مبلغ اولیه و واریزهای منظم وقتی بهره روی بهره هم حساب می‌شه چطور رشد می‌کنن. هر عددی رو عوض کنی، نمودار و جدول سال‌به‌سال به‌روز می‌شن.", "ci_p": "مبلغ اولیه ($)", "ci_c": "واریز ماهانه ($)", "ci_r": "نرخ بهره (٪ در سال)", "ci_n": "تعداد سال", "ci_nn": "۱ تا ۶۰", "ci_f": "اضافه شدن بهره", "ci_f1": "سالانه", "ci_f4": "فصلی", "ci_f12": "ماهانه", "ci_f365": "روزانه", "ci_aria": "رشد پس‌انداز با بهره‌ی مرکب", "ci_l_v": "ارزش کل", "ci_l_in": "پول واریزی", "ci_th_y": "سال", "ci_th_in": "واریزی", "ci_th_i": "بهره‌ی همان سال", "ci_th_ti": "کل بهره", "ci_th_v": "ارزش", "ci_h2": "بهره‌ی مرکب چطور کار می‌کنه", "ci_p1": "در بهره‌ی مرکب، بهره‌ای که می‌گیری به موجودی اضافه می‌شه و خودش هم بهره می‌گیره. ارزش نهایی یک مبلغ = مبلغ اولیه × (۱ + نرخ سالانه ÷ دفعات اضافه شدن بهره در سال) به توان (دفعات اضافه شدن × تعداد سال). واریزهای ماهانه آخر هر ماه اضافه می‌شن.", "ci_p2": "قانون ۷۲ یک تخمین سریع می‌ده: ۷۲ رو بر نرخ سالانه تقسیم کن تا بفهمی پول تقریباً در چند سال دو برابر می‌شه. با ۷ درصد حدود ۱۰ سال. مالیات و تورم حساب نشده.", "ci_k": "پول تو بعد از <b>{0}</b> سال", "ci_sub2": "واریز کردی <b>{0}</b> · بهره‌ی گرفته‌شده <b class=\"up\">{1}</b> · نرخ مؤثر سالانه {2}", "ci_i": "{0} از موجودی نهایی بهره است. با {1} در سال، پول حدود {2} سال بعد دو برابر می‌شه.", "ci_t_v": "ارزش", "ci_t_in": "واریزی", "ci_t_i": "بهره", "ci_share_t": "ماشین‌حساب بهره‌ی مرکب", "inf_sub": "پول یک ماه قبل امروز چقدر می‌ارزه؟ یک مبلغ و دو تاریخ وارد کن تا با شاخص رسمی قیمت مصرف‌کننده‌ی آمریکا ببینی قیمت‌ها چقدر بالا رفتن.", "inf_a": "مبلغ ($)", "inf_from": "از", "inf_to": "تا", "inf_sw": "⇄ جابه‌جایی تاریخ‌ها", "inf_latest": "آخرین عدد شاخص: {0}", "inf_aria": "قدرت خرید این مبلغ در طول زمان", "inf_leg": "مبلغ لازم برای خرید همان چیزها", "inf_h2": "عددها از کجا میان", "inf_p1": "این ماشین‌حساب از شاخص قیمت مصرف‌کننده‌ی همه‌ی شهرنشین‌های آمریکا (بدون تعدیل فصلی) استفاده می‌کنه که اداره‌ی آمار کار آمریکا هر ماه منتشر می‌کنه. ارزش یک مبلغ در ماه دیگه = مبلغ × شاخص ماه دوم ÷ شاخص ماه اول. میانگین نرخ سالانه نرخ مرکبی است که یک عدد شاخص رو در این دوره به دیگری می‌رسونه.", "inf_p2": "این شاخص قیمت یک سبد معمول از کالاها و خدمات خانوارها رو می‌سنجه. تورم شخصی تو بسته به اینکه چی می‌خری، کجا زندگی می‌کنی و چقدر برای اجاره، غذا و سوخت خرج می‌کنی می‌تونه فرق کنه.", "inf_k": "{0} در {1} همان قدرت خریدی رو داره که", "inf_v": "{0} در {1}", "inf_rose": "قیمت‌ها <b>{0}</b> بالا رفتن", "inf_fell": "قیمت‌ها <b>{0}</b> پایین اومدن", "inf_avg": " · به‌طور میانگین سالی <b>{0}</b> در {1} سال", "inf_m": "{0} در {1}", "inf_today": "امروز", "inf_share_t": "ماشین‌حساب تورم", "sy_sub": "{0} شرکت بزرگ آمریکا در آخرین سال مالی‌شون چقدر پول نقد از راه سود نقدی و بازخرید سهام به سهامدارها برگردوندن، و این مبلغ چند درصد ارزش بازار امروزشونه (بازده سهامدار).", "sy_k": "مبلغی که این {0} شرکت در آخرین سال مالی به سهامدارها برگردوندن", "sy_parts": "سود نقدی <b>{0}</b> · بازخرید <b>{1}</b> · <b>{2}</b> از ارزش بازار مجموعشون", "sy_all": "همه‌ی صنعت‌ها", "sy_find": "نماد یا اسم رو پیدا کن", "sy_cnt": "{0} شرکت", "sy_fy": "سال مالی تا {0}", "sy_h2": "این جدول رو چطور بخونیم", "sy_p1": "سود نقدی و بازخرید، پول نقدی است که در آخرین سال مالی کامل شرکت پرداخت شده، از گزارش سالانه‌ای که به کمیسیون بورس آمریکا داده؛ پایان سال مالی زیر اسم هر شرکت نوشته شده. بازخرید کل مبلغی است که برای خرید سهام خرج شده و سهم‌های داده‌شده به کارمندها از اون کم نشده؛ پس شرکتی که بیشتر برای جبران پاداش سهمی بازخرید می‌کنه ممکنه بازده بازخرید بالایی نشون بده در حالی که تعداد سهامش تقریباً کم نمی‌شه. ارزش بازار مال امروزه.", "sy_p2": "بازده سهامدار = (سود نقدی + بازخرید) ÷ ارزش بازار. عدد بالا می‌تونه از افت قیمت یا یک پرداخت یک‌باره باشه؛ پس نشون می‌ده چقدر پول به صاحبان سهم برگشته، نه اینکه سهم ارزونه. برای مرتب کردن روی هر ستون بزن.", "mtg_sub": "قسط ماهانه‌ی وام مسکن در آمریکا با اصل و بهره، مالیات ملک، بیمه‌ی خانه و بیمه‌ی وام، کل بهره در طول وام و اینکه بدهی سال‌به‌سال چطور کم می‌شه.", "mtg_hp": "قیمت خانه ($)", "mtg_dp": "پیش‌پرداخت (٪)", "mtg_r": "نرخ بهره (٪)", "mtg_tm": "مدت وام", "mtg_yr": "{0} ساله", "mtg_tx": "مالیات ملک (٪ در سال)", "mtg_txn": "از قیمت خانه", "mtg_ins": "بیمه‌ی خانه ($ در سال)", "mtg_hoa": "شارژ ساختمان ($ در ماه)", "mtg_pmi": "بیمه‌ی وام (٪ در سال)", "mtg_pmin": "فقط وقتی پیش‌پرداخت کمتر از ۲۰٪ باشه", "mtg_k": "قسط ماهانه", "mtg_aria": "مانده‌ی وام در طول زمان", "mtg_l_b": "مانده‌ی وام", "mtg_l_i": "بهره‌ی پرداخت‌شده تا اینجا", "mtg_l_p": "اصل پرداخت‌شده تا اینجا", "mtg_h2": "قسط چطور حساب می‌شه", "mtg_p1": "اصل و بهره با فرمول معمول وام با نرخ ثابت حساب می‌شه: قسط = مبلغ وام × نرخ ماهانه ÷ (۱ − (۱ + نرخ ماهانه) به توان منفی تعداد قسط‌ها). در حالت آمریکا مالیات ملک، بیمه‌ی خانه، شارژ ساختمان و بیمه‌ی وام هم اضافه می‌شن؛ بیمه‌ی وام تا وقتی وام بیشتر از ۸۰٪ قیمت خانه است گرفته می‌شه، همون‌طور که در وام‌های معمول آنجا رایجه.", "mtg_p2": "نرخ اولیه در حالت آمریکا آخرین میانگین هفتگی فردی مک برای وام ۳۰ ساله و ۱۵ ساله با نرخ ثابت است (هفته‌ی {0}). نرخ خودت به سابقه‌ی اعتباری، پیش‌پرداخت و بانک بستگی داره.", "mtg_avg": "میانگین آمریکا برای {0} سال: {1}", "mtg_dpv": "پیش‌پرداخت {0} · وام {1}", "mtg_s_pi": "اصل و بهره <b>{0}</b>", "mtg_s_tax": "مالیات {0}", "mtg_s_ins": "بیمه {0}", "mtg_s_hoa": "شارژ {0}", "mtg_s_pmi": "بیمه‌ی وام {0} به مدت {1} سال", "mtg_m_loan": "مبلغ وام", "mtg_m_int": "کل بهره", "mtg_m_all": "جمع همه‌ی قسط‌ها", "mtg_m_off": "سال تسویه", "mtg_i": "در {0} سال {1} بهره می‌دی، یعنی {2} از مبلغ وام. قسط‌های اول بیشترش بهره است: نصف وام تازه بعد از سال {3} تسویه می‌شه.", "mtg_t_b": "مانده", "mtg_t_i": "بهره‌ی پرداختی", "mtg_t_p": "اصل پرداختی", "mtg_share_t": "ماشین‌حساب وام مسکن", "fire_sub": "برای اینکه کار رو کنار بذاری چقدر پول لازم داری و پس‌اندازت در چه سنی به اون می‌رسه؟ بر پایه‌ی قانون ۴ درصد از پژوهش ترینیتی، به ارزش پول امروز.", "fire_age": "سن تو", "fire_sv": "پس‌انداز و سرمایه‌گذاری فعلی ($)", "fire_mo": "سرمایه‌گذاری ماهانه ($)", "fire_sp": "خرج سالانه در بازنشستگی ($)", "fire_spn": "به ارزش پول امروز", "fire_ret": "بازده سرمایه‌گذاری (٪ در سال)", "fire_retn": "پیش از تورم", "fire_inf": "تورم (٪ در سال)", "fire_wr": "نرخ برداشت (٪)", "fire_wrn": "۴٪ همان قانون معروف است", "fire_ss": "درآمد دیگر در بازنشستگی ($ در سال)", "fire_ssn": "مثلاً حقوق بازنشستگی", "fire_aria": "پس‌انداز در برابر مبلغ لازم", "fire_l_v": "پس‌انداز تو (به ارزش پول امروز)", "fire_l_n": "مبلغ لازم", "fire_h2": "عدد بازنشستگی چطور به دست میاد", "fire_p1": "مبلغ لازم یعنی خرج سالانه‌ی تو (منهای هر درآمد بازنشستگی دیگه) تقسیم بر نرخ برداشت: با ۴ درصد یعنی ۲۵ برابر خرج سالانه. عدد ۴ درصد از پژوهش ترینیتی در سال ۱۹۹۸ روی سهام و اوراق قرضه‌ی آمریکا میاد که نشون داد برداشت ۴ درصد پورتفوی در سال اول و بالا بردنش هم‌پای تورم، در بیشتر دوره‌های تاریخی ۳۰ سال دوام آورده. برای بازنشستگی طولانی‌تر از ۳۰ سال خیلی از برنامه‌ریزها ۳٫۵ درصد یا کمتر رو در نظر می‌گیرن.", "fire_p2": "همه‌چیز به ارزش پول امروز نشون داده شده: پس‌انداز با بازده منهای تورم رشد می‌کنه. مالیات، کارمزد و تغییر خرج‌های تو حساب نشده.", "fire_k": "حدوداً لازم داری", "fire_have": "همین الان برای این خرج به اندازه‌ی کافی داری", "fire_hit": "پس‌اندازت در سن <b>{0}</b>، یعنی {1} سال دیگه، به اون می‌رسه", "fire_never": "با این عددها پس‌اندازت تا ۹۰ سالگی به اون نمی‌رسه", "fire_at": "پس‌انداز در {0} سالگی", "fire_inc": "درآمد سالانه در {0} سالگی", "fire_i": "برای اینکه به‌جاش در {0} سالگی برسی، باید ماهی حدود {1} سرمایه‌گذاری کنی.", "fire_t_age": "سن {0}", "fire_t_v": "پس‌انداز", "fire_t_n": "لازم", "fire_share_t": "ماشین‌حساب بازنشستگی", "avg_sub": "هر بار که یک سهم خریدی رو وارد کن تا میانگین قیمت هر سهم رو ببینی. قیمت امروز رو اضافه کن تا سود یا زیانت رو ببینی، و اینکه برای پایین آوردن میانگین تا یک هدف چند سهم دیگه لازمه.", "avg_addrow": "＋ افزودن خرید", "avg_rm": "حذف", "avg_stock": "سهم (اختیاری)", "avg_ph": "NVDA", "avg_fill": "قیمت امروز رو پر می‌کنه", "avg_now": "قیمت فعلی ($)", "avg_bp": "قیمت خرید بعدی ($)", "avg_bpn": "قیمت خرید تازه", "avg_tg": "میانگین هدف ($)", "avg_tgn": "میانگینی که می‌خوای", "avg_k": "میانگین قیمت هر سهم", "avg_h2": "میانگین قیمت خرید چطور کار می‌کنه", "avg_p1": "میانگین قیمت هر سهم = کل پول پرداخت‌شده ÷ کل سهم‌های تو. خرید زیر میانگین اون رو پایین میاره و خرید بالای میانگین بالا می‌بره. برای رسیدن به یک میانگین هدف با خرید در یک قیمت مشخص، به (میانگین هدف × سهم‌های فعلی − کل پرداختی) ÷ (قیمت تازه − میانگین هدف) سهم دیگه نیاز داری؛ این فقط وقتی جواب می‌ده که قیمت تازه پایین‌تر از هدف باشه.", "avg_p2": "کارگزارها بهای تمام‌شده رو به همین روش حساب می‌کنن؛ کارمزد رو می‌شه به قیمت هر خرید اضافه کرد. پایین آوردن میانگین چیزی رو در خوب یا بد بودن خود سهم عوض نمی‌کنه.", "avg_latest": "آخرین قیمت {0}", "avg_noprice": "برای {0} قیمتی پیدا نشد", "avg_noq": "قیمت در دسترس نیست، خودت بنویسش", "avg_s": "{0} سهم · کل پرداختی <b>{1}</b>", "avg_m_val": "ارزش فعلی", "avg_m_pl": "سود یا زیان", "avg_m_ret": "بازده", "avg_m_be": "قیمت سر به سر", "avg_i_no": "خرید با {0} نمی‌تونه میانگین رو به {1} برسونه: قیمت تازه باید از هدف پایین‌تر باشه.", "avg_i_ok": "میانگین تو همین الان {0} است؛ برابر یا پایین‌تر از هدف.", "avg_i_n": "برای رسیدن میانگین به {0} باید {1} سهم دیگه با {2} بخری (حدود {3}).", "avg_i_dbl": "خرید {0} سهم دیگه با {1} میانگینت رو به {2} می‌رسونه.", "cgt_sub": "مالیات فدرال آمریکا روی فروش سهام یا صندوق با سود در ۲۰۲۶ برای مقیم‌های آمریکا: سود کوتاه‌مدت مثل حقوق مالیات می‌خوره و سود بلندمدت (نگه‌داری بیش از یک سال) با نرخ ۰، ۱۵ یا ۲۰ درصد، به‌اضافه‌ی مالیات ۳٫۸ درصدی درآمد خالص سرمایه‌گذاری برای درآمدهای بالا.", "cgt_buy": "قیمت خرید ($)", "cgt_buyn": "کل هزینه با کارمزد", "cgt_sell": "قیمت فروش ($)", "cgt_selln": "کل مبلغ دریافتی", "cgt_hold": "مدت نگه‌داری", "cgt_s": "یک سال یا کمتر", "cgt_l": "بیش از یک سال", "cgt_st": "وضعیت اظهارنامه", "cgt_st_s": "مجرد", "cgt_st_j": "متأهل، اظهارنامه‌ی مشترک", "cgt_st_h": "سرپرست خانوار", "cgt_inc": "درآمد دیگر امسال ($)", "cgt_incn": "حقوق و مانند آن، پیش از کسورات", "cgt_ded": "کسورات ($)", "cgt_sd": "کسر استاندارد: {0}", "cgt_k": "مالیات فدرال تخمینی این فروش", "cgt_h2": "نرخ‌های مالیات سود بلندمدت در آمریکا، ۲۰۲۶", "cgt_rate": "نرخ", "cgt_upto": "تا {0}", "cgt_over": "بیش از {0}", "cgt_p1": "آستانه‌ها برای درآمد مشمول مالیات (بعد از کسورات) هستن و از دستورالعمل ۲۰۲۵-۳۲ اداره‌ی مالیات آمریکا آمده‌اند. سود روی بقیه‌ی درآمدت قرار می‌گیره، پس بخشی از اون ممکنه در یک نرخ و بقیه در نرخ بعدی بیفته. مالیات ۳٫۸ درصدی درآمد خالص سرمایه‌گذاری روی بخشی از درآمد سرمایه‌گذاری که درآمد ناخالص تعدیل‌شده رو از ۲۰۰٬۰۰۰ دلار (۲۵۰٬۰۰۰ دلار برای اظهارنامه‌ی مشترک) بالاتر می‌بره گرفته می‌شه. سود کوتاه‌مدت با پله‌های معمول ۲۰۲۶ از ۱۰ تا ۳۷ درصد حساب می‌شه.", "cgt_p2": "حساب نشده: مالیات ایالتی، زیان‌های منتقل‌شده از سال‌های قبل، حداقل مالیات جایگزین و نرخ ۲۸ درصدی کلکسیون‌ها. زیان می‌تونه سود رو و تا ۳٬۰۰۰ دلار از درآمد دیگه در سال رو جبران کنه.", "cgt_note": "یک تخمین آموزشی است، نه مشاوره‌ی مالیاتی. پیش از اظهارنامه با یک مشاور مالیاتی چک کن.", "cgt_loss": "این زیانی به اندازه‌ی <b>{0}</b> است: می‌تونه سودهای دیگه و تا ۳٬۰۰۰ دلار در سال از درآمد دیگه رو جبران کنه.", "cgt_zero": "سودی نیست، پس مالیاتی هم نیست.", "cgt_ord": "مثل درآمد معمول، بالاترین پله {0}", "cgt_at": "{0} با نرخ {1}", "cgt_niit": "{0} مالیات درآمد خالص سرمایه‌گذاری", "cgt_on": "روی سود <b>{0}</b>", "cgt_m_g": "سود", "cgt_m_t": "مالیات", "cgt_m_r": "نرخ روی سود", "cgt_m_k": "می‌مونه بعد از مالیات", "cgt_i": "اگه بیش از یک سال نگه داشته بودی، مالیات همین سود حدود {0} می‌شد؛ یعنی {1} صرفه‌جویی.", "goal_sub": "هر ماه چقدر کنار بذاری تا تا یک تاریخ به هدفت برسی، مثلاً پیش‌پرداخت خانه، ماشین یا پس‌انداز اضطراری؟ یا اگه می‌دونی ماهی چقدر می‌تونی کنار بذاری، چقدر طول می‌کشه؟", "goal_mm": "ماهی چقدر؟", "goal_mt": "چقدر طول می‌کشه؟", "goal_g": "هدف ($)", "goal_h": "پس‌انداز فعلی ($)", "goal_y": "سال‌های تا هدف", "goal_m": "پس‌انداز ماهانه ($)", "goal_r": "سود یا بازده (٪ در سال)", "goal_rn": "حساب پس‌انداز، اوراق یا سهام", "goal_aria": "پیشرفت به سمت هدف", "goal_l_v": "پس‌انداز", "goal_l_in": "پول واریزی", "goal_l_g": "هدف", "goal_h2": "روش محاسبه", "goal_p1": "پس‌انداز هر ماه با یک‌دوازدهم نرخ سالانه رشد می‌کنه (مرکب ماهانه) و مبلغ ماهانه آخر هر ماه اضافه می‌شه. مبلغ ماهانه‌ی لازم = (هدف − پس‌انداز × (۱ + نرخ ماهانه) به توان تعداد ماه) × نرخ ماهانه ÷ ((۱ + نرخ ماهانه) به توان تعداد ماه − ۱).", "goal_p2": "برای پولی که تا چند سال دیگه لازمش داری، حساب پس‌انداز یا اوراق کوتاه‌مدت دولتی انتخاب معمول است، چون سهام ممکنه درست پیش از نیاز تو افت کنه. مالیات سود حساب نشده.", "goal_k_m": "هر ماه کنار بذار", "goal_have": "هدفت رو همین الان داری.", "goal_for": "به مدت {0} سال تا به <b>{1}</b> برسی", "goal_k_t": "زمان رسیدن به {0}", "goal_never": "بیش از ۱۰۰ سال", "goal_ym": "{0} سال و {1} ماه", "goal_y_only": "{0} سال", "goal_mo": "{0} ماه", "goal_around": "حدود <b>{0}</b>", "goal_more": "ماهانه بیشتر کنار بذار یا بازده رو بالا ببر.", "goal_i": "از {0} پایانی، {1} پولی است که گذاشتی و {2} سود.", "goal_t_v": "پس‌انداز", "goal_t_in": "واریزی", "goal_share_t": "ماشین‌حساب هدف پس‌انداز", "cur": "ارز", "inf_cc": "کشور", "inf_sub2": "پول یک ماه یا سال قبل امروز چقدر می‌ارزه؟ کشور رو انتخاب کن، یک مبلغ و دو تاریخ وارد کن و ببین قیمت‌ها طبق شاخص رسمی قیمت مصرف‌کننده‌ی همان کشور چقدر بالا رفتن.", "inf_src": "منبع: {0}.", "inf_yr": "برای این کشور فقط عدد سالانه منتشر می‌شه، پس تاریخ‌ها سال هستن.", "src_bls": "اداره‌ی آمار کار آمریکا (شاخص قیمت مصرف‌کننده‌ی شهرنشین‌ها)", "src_oecd": "سازمان همکاری و توسعه‌ی اقتصادی، شاخص ملی قیمت مصرف‌کننده", "src_eu": "یورواستات، شاخص هماهنگ قیمت مصرف‌کننده", "src_oecd_eu": "یورواستات (شاخص هماهنگ) از ۱۹۹۶ و شاخص ملی (سازمان همکاری و توسعه‌ی اقتصادی) پیش از آن", "src_wb": "بانک جهانی، شاخص قیمت مصرف‌کننده (سالانه)", "mtg_mk": "بازار", "mtg_us": "آمریکا", "mtg_lins": "بیمه‌ی وام (٪ در سال)", "mtg_linsn": "از مبلغ وام؛ اگه نداری ۰", "mtg_s_lins": "بیمه‌ی وام {0}", "mtg_lrate": "میانگین نرخ وام‌های تازه‌ی مسکن ({0}): {1} · {2}، بانک مرکزی اروپا", "mtg_prate": "نرخ بهره‌ی بانک مرکزی ({0}): {1} · {2}. نرخ وام مسکن با این فرق داره، نرخی رو که بانکت پیشنهاد می‌ده بنویس.", "mtg_norate": "نرخی رو که بانکت پیشنهاد می‌ده بنویس.", "inf_p1m": "هر کشور شاخص رسمی قیمت مصرف‌کننده‌ی خودش رو داره: آمریکا شاخص اداره‌ی آمار کار، آلمان شاخص هماهنگ یورواستات، و کانادا شاخص ملی‌اش به گردآوری سازمان همکاری و توسعه‌ی اقتصادی. ارزش یک مبلغ در تاریخ دیگه = مبلغ × شاخص تاریخ دوم ÷ شاخص تاریخ اول، و میانگین نرخ سالانه نرخ مرکب میان این دو است.", "mtg_p3": "در حالت آلمان، مالیات ملک، بیمه‌ی خانه، شارژ ساختمان و بیمه‌ی وام مخصوص آمریکا حساب نمی‌شن و می‌تونی بیمه‌ی وام رو به‌صورت درصد سالانه از مبلغ وام اضافه کنی. نرخ اولیه میانگین بانک مرکزی اروپا برای وام‌های تازه‌ی مسکن در آلمان است.", "n_mtg_l": "ماشین‌حساب وام مسکن", "mtg_sub_l": "قسط ماهانه‌ی وام مسکن با اصل، بهره و بیمه‌ی اختیاری وام، کل بهره و اینکه بدهی سال‌به‌سال چطور کم می‌شه. برای افزودن مالیات ملک، بیمه‌ی خانه و بیمه‌ی وام آمریکا به بازار آمریکا برو.", "n_cgt_l": "ماشین‌حساب مالیات سود سرمایه", "cgt_sub_l": "مالیات فروش سهام آمریکایی با سود در ۲۰۲۶ رو با قوانین آلمان تخمین بزن، یا به قوانین فدرال آمریکا برو.", "cgt_k_l": "مالیات تخمینی این فروش", "cgt_free": "{0} معاف از مالیات", "cgt_loss_l": "این زیانی به اندازه‌ی <b>{0}</b> است: این فروش مالیات نداره و زیان می‌تونه طبق قوانین کشورت سود مشمول مالیات رو کم کنه."},SEARCH="https://raw.githubusercontent.com/mrezahajilou-ops/stock-data/fatools/assets/search.json",QUOTES="https://rz-events.mreza-hajilou.workers.dev/c/quotes.json",CURS=["USD", "EUR", "CAD"],AB="https://raw.githubusercontent.com/mrezahajilou-ops/stock-data/fatools",CSO={"CAD": "دلار کانادا"},SC={"EUR": 1, "CAD": 1.4, "USD": 1};
+var $=function(i){return document.getElementById(i)},LOC=L._loc;
+function F(s){var a=arguments,r=String(s).replace(/\{(\d)\}/g,function(m,i){var x=a[+i+1];return /^fa/.test(LOC)&&/^[\d.]+$/.test(String(x))?Number(x).toLocaleString(LOC,{useGrouping:false,maximumFractionDigits:2}):x});
+  if(L._dir==='rtl')r=r.replace(/(^|[^\d.,])(10|[3-9])(<\/b>)? (\u0633\u0646\u0629|\u0634\u0647\u0631)(?![\u0600-\u06FF])/g,function(m,p,n,b,w){return p+n+(b||'')+' '+(w==='\u0633\u0646\u0629'?'\u0633\u0646\u0648\u0627\u062A':'\u0623\u0634\u0647\u0631')});return r}
+function fmt(n,d){return Number(n).toLocaleString(LOC,{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
+var CUR='USD';function cfix(parts){return parts.map(function(x){return x.type==='currency'&&CSO[CUR]?CSO[CUR]:x.value}).join('')}function cdig(){try{return new Intl.NumberFormat('en',{style:'currency',currency:CUR}).resolvedOptions().maximumFractionDigits}catch(e){return 2}}
+function money(v,d){d=Math.min(d||0,cdig());return cfix(new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,currencyDisplay:'narrowSymbol',minimumFractionDigits:d,maximumFractionDigits:d}).formatToParts(d?v:Math.round(v)))}
+function short(v){if(Math.abs(v)<1000)return money(v);return new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,currencyDisplay:'narrowSymbol',notation:'compact',maximumFractionDigits:Math.abs(v)>=1e4&&String(Math.round(v)).length%3!==1?0:1}).formatToParts(v).map(function(x){return x.type==='currency'&&CSO[CUR]?CSO[CUR]:x.value}).join('')}
+function pct(v,d,sign){return new Intl.NumberFormat(LOC,{style:'percent',minimumFractionDigits:d==null?1:d,maximumFractionDigits:d==null?1:d,signDisplay:sign?'exceptZero':'auto'}).format(v)}
+function mlabel(y,m){return new Date(Date.UTC(y,m,15)).toLocaleDateString(LOC,{month:'short',year:'numeric',timeZone:'UTC'})}
+function num(id,lo,hi){var e=$(id),v=parseFloat(e.value);if(isNaN(v))v=0;if(e.dataset.m)hi*=SC[CUR]||1;return Math.max(lo,Math.min(hi,v))}
+if(/^fa/.test(LOC))(function(){var R=document.getElementById('rzr'),D='\u06F0\u06F1\u06F2\u06F3\u06F4\u06F5\u06F6\u06F7\u06F8\u06F9';if(!R||!window.MutationObserver)return;
+  function fix(n){if(n.nodeType===3){if(/[0-9]/.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(/[0-9]/g,function(d){return D[d]})}else if(n.nodeType===1&&!/^(SCRIPT|STYLE|INPUT|TEXTAREA)$/.test(n.tagName))for(var c=n.firstChild;c;c=c.nextSibling)fix(c)}
+  new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='characterData')fix(m.target);else[].forEach.call(m.addedNodes,fix)})}).observe(R,{subtree:true,childList:true,characterData:true});fix(R)})();
+function csym(c){try{var p=new Intl.NumberFormat(LOC,{style:'currency',currency:c,currencyDisplay:'narrowSymbol'}).formatToParts(0).filter(function(x){return x.type==='currency'})[0];return CSO[c]||(p?p.value:c)}catch(e){return c}}
+function cname(c){try{return new Intl.DisplayNames([LOC],{type:'currency'}).of(c)}catch(e){return c}}
+function rname(c){try{return new Intl.DisplayNames([LOC],{type:'region'}).of(c.toUpperCase())}catch(e){return c}}
+function nice(v){if(v<=0)return 0;var p=Math.pow(10,String(Math.round(v)).length-2);return p>=1?Math.round(v/p)*p:Math.round(v*100)/100}
+function relabel(){[].forEach.call(document.querySelectorAll('#rzr .fld label'),function(l){if(l.dataset.t==null)l.dataset.t=l.textContent;if(l.dataset.t.indexOf('$')>-1)l.textContent=l.dataset.t.split('$').join(csym(CUR))})}
+function setcur(c,cb){var k=(SC[c]||1)/(SC[CUR]||1);if(c!==CUR)[].forEach.call(document.querySelectorAll('#rzr input[data-m]'),function(e){e.value=nice(parseFloat(e.value||0)*k)});CUR=c;relabel();
+  [].forEach.call(document.querySelectorAll('#rzr-cur button'),function(b){b.classList.toggle('on',b.dataset.v===c)});if(cb)cb()}
+function curbar(cb){CUR=CURS[0];var w=$('rzr-cur');if(w&&CURS.length>1){w.innerHTML=CURS.map(function(c){return '<button type="button" data-v="'+c+'">'+(csym(c)===cname(c)?'':csym(c)+' ')+cname(c)+'</button>'}).join('');
+  tgl('rzr-cur',function(v){setcur(v,cb);try{localStorage.setItem('rz_cur',v)}catch(e){}})}
+  var sv=null;try{sv=localStorage.getItem('rz_cur')}catch(e){}setcur(CURS[0]);if(sv&&sv!==CURS[0]&&CURS.indexOf(sv)>-1)setcur(sv)}
+function miles(a){return a.map(function(x){return '<div class="mile"><div class="y">'+x[0]+'</div><div class="v">'+x[1]+'</div></div>'}).join('')}
+function tgl(id,cb){[].forEach.call(document.querySelectorAll('#'+id+' button'),function(b){b.onclick=function(){[].forEach.call(document.querySelectorAll('#'+id+' button'),function(x){x.classList.toggle('on',x===b)});cb(b.dataset.v)}})}
+function chart(svg,tip,pts,ser,xl,tipf,bars){
+  var m=svg.parentNode.clientWidth<600,W=m?420:800,H=m?300:330,PL=m?56:70,PR=14,PT=14,PB=36,rtl=document.documentElement.dir==='rtl'||L._dir==='rtl';svg.setAttribute('viewBox','0 0 '+W+' '+H);
+  var mx=0;pts.forEach(function(x){ser.forEach(function(s){mx=Math.max(mx,x[s.k])})});
+  var p10=Math.pow(10,Math.floor(Math.log10(mx||1))),f=(mx||1)/p10,NS=[[1,5],[1.5,3],[2,4],[2.5,5],[3,3],[4,4],[5,5],[6,3],[8,4],[10,5]],ns=NS.filter(function(x){return x[0]>=f-1e-9})[0],top=ns[0]*p10,tk=ns[1];
+  var n=Math.max(1,pts.length-(bars?0:1)),bw=bars?(W-PL-PR)/pts.length:0,X=function(k){return bars?PL+bw*(k+.5):PL+(W-PL-PR)*k/n},Y=function(v){return PT+(H-PT-PB)*(1-v/top)};
+  var s='';for(var k=0;k<=tk;k++){var v=top*k/tk,y=Y(v);s+='<line x1="'+PL+'" x2="'+(W-PR)+'" y1="'+y+'" y2="'+y+'" stroke="#262B36"/><text x="'+(PL-8)+'" y="'+(y+4)+'" text-anchor="end" font-size="12" fill="#8A8F99" direction="ltr">'+short(v)+'</text>'}
+  var gap=(W-PL-PR)/(m?5:9)*0.95,lx=-1e9;
+  for(var k=0;k<pts.length;k++){var l=xl(k);if(l!=null&&X(k)-lx>=gap){lx=X(k);s+='<text x="'+X(k)+'" y="'+(H-PB+20)+'" text-anchor="middle" font-size="12" fill="#8A8F99">'+l+'</text>'}}
+  if(bars){ser.forEach(function(sr){pts.forEach(function(x,k){var y=Y(x[sr.k]);s+='<rect x="'+(X(k)-bw*.36)+'" y="'+y+'" width="'+(bw*.72)+'" height="'+Math.max(0,Y(0)-y)+'" rx="2" fill="'+sr.c+'"/>'})})}
+  else ser.forEach(function(sr){s+='<path d="'+pts.map(function(x,k){return (k?'L':'M')+X(k).toFixed(1)+','+Y(x[sr.k]).toFixed(1)}).join('')+'" fill="none" stroke="'+sr.c+'" stroke-width="'+(sr.w||2)+'"'+(sr.d?' stroke-dasharray="5 4"':'')+' stroke-linejoin="round"/>'});
+  s+='<line class="hl" x1="0" x2="0" y1="'+PT+'" y2="'+Y(0)+'" stroke="#E8E4DA" opacity="0"/><circle class="hc" r="5" fill="'+ser[0].c+'" stroke="#0C0E12" stroke-width="2" opacity="0"/><rect class="hit" x="'+PL+'" y="'+PT+'" width="'+(W-PL-PR)+'" height="'+(H-PT-PB)+'" fill="transparent"/>';
+  svg.innerHTML=s;var hit=svg.querySelector('.hit'),hl=svg.querySelector('.hl'),hc=svg.querySelector('.hc');
+  function mv(e){var r=svg.getBoundingClientRect(),cx=e.touches?e.touches[0].clientX:e.clientX,sx=(cx-r.left)*W/r.width;
+    var k=bars?Math.floor((sx-PL)/bw):Math.round((sx-PL)/(W-PL-PR)*n);k=Math.max(0,Math.min(pts.length-1,k));
+    hl.setAttribute('x1',X(k));hl.setAttribute('x2',X(k));hl.setAttribute('opacity',.25);if(!bars){hc.setAttribute('cx',X(k));hc.setAttribute('cy',Y(pts[k][ser[0].k]));hc.setAttribute('opacity',1)}
+    tip.innerHTML=tipf(k);tip.style.left=Math.max(90,Math.min(r.width-90,X(k)*r.width/W))+'px';tip.style.top=(Y(pts[k][ser[0].k])*r.height/H)+'px';tip.style.opacity=1}
+  function out(){tip.style.opacity=0;hl.setAttribute('opacity',0);hc.setAttribute('opacity',0)}
+  hit.addEventListener('mousemove',mv);hit.addEventListener('touchstart',mv,{passive:true});hit.addEventListener('touchmove',mv,{passive:true});
+  hit.addEventListener('mouseleave',out);hit.addEventListener('touchend',function(){setTimeout(out,1500)})}
+function share(id,title){var b=$(id);if(!b)return;b.addEventListener('click',function(){var u=location.href;
+  if(navigator.share){navigator.share({title:title,url:u}).catch(function(){})}
+  else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent=L.copied})}})}
+function onResize(f){var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(f,150)})}
+function tickers(dl){fetch(SEARCH).then(function(r){return r.json()}).then(function(A){$(dl).innerHTML=A.filter(function(x){return x.t&&x.n}).slice(0,3000).map(function(x){return '<option value="'+String(x.t).replace(/"/g,'')+'">'+String(x.n).replace(/</g,'')+'</option>'}).join('')}).catch(function(){})}
+
+var TX={"s": {"b": [[12400, 0.1], [50400, 0.12], [105700, 0.22], [201775, 0.24], [256225, 0.32], [640600, 0.35], [1e+18, 0.37]], "lt": [49450, 545500], "sd": 16100, "ni": 200000}, "j": {"b": [[24800, 0.1], [100800, 0.12], [211400, 0.22], [403550, 0.24], [512450, 0.32], [768700, 0.35], [1e+18, 0.37]], "lt": [98900, 613700], "sd": 32200, "ni": 250000}, "h": {"b": [[17700, 0.1], [67450, 0.12], [105700, 0.22], [201750, 0.24], [256200, 0.32], [640600, 0.35], [1e+18, 0.37]], "lt": [66200, 579600], "sd": 24150, "ni": 200000}},HD='l',LC=[{"c": "de", "cur": "EUR", "r": {"t": "flat", "r": 0.26375, "al": 1000}}],MK=LC.length?LC[0].c:'us';tgl('rzr-hold',function(v){HD=v;calc()});
+function pr(r){var v=Math.round(r*1e5),d=v%10?3:v%100?2:v%1000?1:0;return pct(r,d)}
+function mkt(v){MK=v;var c=LC.filter(function(x){return x.c===v})[0];[].forEach.call(document.querySelectorAll('#rzr .us'),function(e){e.style.display=v==='us'?'':'none'});
+  [].forEach.call(document.querySelectorAll('#rzr .loc'),function(e){e.style.display=e.classList.contains('c-'+v)?'':'none'});setcur(c?c.cur:'USD');calc()}
+if(LC.length){CUR=LC[0].cur;[].forEach.call(document.querySelectorAll('#rzr-mk button'),function(b){if(b.dataset.v!=='us')b.textContent=rname(b.dataset.v)});tgl('rzr-mk',mkt)}
+function local(c,B,S){var R=c.r,G,tax=0,parts=[],k=c.c,pp=$('rzr-pp-'+k);if(pp){var p=num('rzr-pp-'+k,0,1000)/100;if(p>=0.1)B=B*(1+p)}G=S-B;
+  if(G<=0){$('rzr-final').textContent=money(0);$('rzr-sub').innerHTML=G<0?F(L.cgt_loss_l,money(-G)):L.cgt_zero;$('rzr-miles').innerHTML='';$('rzr-ins').style.display='none';return}
+  if(R.t==='flat'){var al=$('rzr-al-'+k)?Math.min(G,num('rzr-al-'+k,0,1e12)):0,ex=R.hy?R.hy[+$('rzr-hy-'+k).value]:0,tb=(G-al)*(1-ex);tax=tb*R.r;
+    if(al>0)parts.push(F(L.cgt_free,money(al)));parts.push(F(L.cgt_at,money(tb),pr(R.r)))}
+  else{var base=$('rzr-oi-'+k)?num('rzr-oi-'+k,0,1e15):0;tax=ordTax(base+G,R.br)-ordTax(base,R.br);var lo=0;
+    R.br.forEach(function(b){var a=Math.max(0,Math.min(base+G,b[0])-Math.max(base,lo));if(a>0)parts.push(F(L.cgt_at,money(a),pr(b[1])));lo=b[0]})}
+  $('rzr-final').textContent=money(tax);$('rzr-sub').innerHTML=F(L.cgt_on,money(G))+(parts.length?' · '+parts.join(' · '):'');
+  $('rzr-miles').innerHTML=miles([[L.cgt_m_g,money(G)],[L.cgt_m_t,money(tax)],[L.cgt_m_r,pct(tax/G,1)],[L.cgt_m_k,money(S-tax)]]);$('rzr-ins').style.display='none'}
+function ordTax(ti,br){var t=0,lo=0;for(var i=0;i<br.length;i++){var hi=br[i][0];if(ti>lo)t+=(Math.min(ti,hi)-lo)*br[i][1];lo=hi}return t}
+function marg(ti,br){for(var i=0;i<br.length;i++)if(ti<=br[i][0])return br[i][1];return br[br.length-1][1]}
+function lt(base,G,T){var a0=Math.max(0,Math.min(base+G,T.lt[0])-base),a15=Math.max(0,Math.min(base+G,T.lt[1])-Math.max(base,T.lt[0]));return [a0,a15,G-a0-a15]}
+function calc(){if(MK!=='us'){local(LC.filter(function(x){return x.c===MK})[0],num('rzr-buy',0,1e12),num('rzr-sell',0,1e12));return}
+  var T=TX[$('rzr-st').value],B=num('rzr-buy',0,1e12),S=num('rzr-sell',0,1e12),INC=num('rzr-inc',0,1e12),dv=$('rzr-ded').value,D=dv===''?T.sd:num('rzr-ded',0,1e12);
+  $('rzr-ded-n').textContent=F(L.cgt_sd,money(T.sd));var G=S-B,base=Math.max(0,INC-D),tax=0,parts=[];
+  if(G<=0){$('rzr-final').textContent=money(0);$('rzr-sub').innerHTML=G<0?F(L.cgt_loss,money(-G)):L.cgt_zero;$('rzr-miles').innerHTML='';$('rzr-ins').style.display='none';return}
+  if(HD==='s'){tax=ordTax(base+G,T.b)-ordTax(base,T.b);parts.push(F(L.cgt_ord,pct(marg(base+G,T.b),0)))}
+  else{var a=lt(base,G,T);tax=a[1]*.15+a[2]*.2;[[a[0],0],[a[1],.15],[a[2],.2]].forEach(function(x){if(x[0]>0)parts.push(F(L.cgt_at,money(x[0]),pct(x[1],0)))})}
+  var niit=Math.max(0,Math.min(G,INC+G-T.ni))*.038;tax+=niit;if(niit>0)parts.push(F(L.cgt_niit,money(niit)));
+  $('rzr-final').textContent=money(tax);$('rzr-sub').innerHTML=F(L.cgt_on,money(G))+' · '+parts.join(' · ');
+  $('rzr-miles').innerHTML=miles([[L.cgt_m_g,money(G)],[L.cgt_m_t,money(tax)],[L.cgt_m_r,pct(tax/G,1)],[L.cgt_m_k,money(S-tax)]]);
+  var ins='';if(HD==='s'){var b=lt(base,G,T),lv=b[1]*.15+b[2]*.2+niit;if(tax-lv>1)ins=F(L.cgt_i,money(lv),money(tax-lv))}$('rzr-ins').textContent=ins;$('rzr-ins').style.display=ins?'':'none'}
+[].forEach.call(document.querySelectorAll('#rzr input'),function(e){e.addEventListener('input',calc)});[].forEach.call(document.querySelectorAll('#rzr select'),function(e){e.onchange=calc});
+if(LC.length)mkt(MK);else calc();
+})();</script></div>

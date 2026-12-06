@@ -83,6 +83,15 @@ async function pwMember(env, sub, site) {
   return { paid: live, plan: r.plan, until: r.period_end, cancel: !!r.cancel, status: r.status };
 }
 
+// the site owner (contest.js C_ADMIN) is never walled: on 6 Dec 2026 the owner signed in and still got the paywall
+async function pwIsAdmin(env, user) {
+  if (!user) return false;
+  await usersTable(env);
+  const u = await env.DB.prepare('SELECT email FROM users WHERE sub=?1').bind(user.s).first();
+  return !!(u && C_ADMIN.includes(String(u.email).toLowerCase()));
+}
+const PW_ADMIN = { paid: true, admin: true, plan: 'admin', until: 4102444800, cancel: false, status: 'admin' };
+
 async function stripe(env, method, path, form) {
   const body = form ? new URLSearchParams(form).toString() : undefined;
   const r = await fetch('https://api.stripe.com/v1' + path, { method, body,
@@ -121,6 +130,7 @@ async function pwRoute(req, env, url, ctx) {
     if (!on) return json({ on: false }, 200, h);
     if (PW_BOT.test(req.headers.get('User-Agent') || '')) return json({ on, bot: true, over: false }, 200, h);
     if (user) {
+      if (await pwIsAdmin(env, user)) return json({ on, paid: true, admin: true, over: false }, 200, h);
       const m = await pwMember(env, user.s, site);
       if (m && m.paid) return json({ on, paid: true, over: false }, 200, h);
     }
@@ -143,6 +153,7 @@ async function pwRoute(req, env, url, ctx) {
   const email = u ? u.email : '';
 
   if (url.pathname === '/pw/me') {
+    if (C_ADMIN.includes(String(email).toLowerCase())) return json({ on, email, ...PW_ADMIN }, 200, h);
     const m = await pwMember(env, user.s, site);
     return json({ on, email, ...(m || { paid: false }) }, 200, h);
   }

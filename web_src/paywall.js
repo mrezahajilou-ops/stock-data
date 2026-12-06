@@ -157,7 +157,8 @@
         stBox.querySelector('button').onclick = function () { login().then(function () { load(); }); };
       } else if (m && m.paid) {
         stBox.innerHTML = '<div class="ok">✓ ' + esc(m.cancel ? tr('st_end', { d: date(m.until) }) : tr('st_on', { d: date(m.until) })) + '</div><div style="color:#8F8A7E;font-size:13px">' +
-          esc(tr('as', { e: u.e || m.email || '' })) + '</div><button type="button" class="cx">' + esc(m.cancel ? tr('btn_undo') : tr('btn_cancel')) + '</button>';
+          esc(tr('as', { e: u.e || m.email || '' })) + '</div>' + (m.admin ? '' : '<button type="button" class="cx">' + esc(m.cancel ? tr('btn_undo') : tr('btn_cancel')) + '</button>');
+        if (m.admin) { pick.style.display = 'none'; return; }   // site owner: no Stripe membership to cancel
         stBox.querySelector('.cx').onclick = function () {
           if (!m.cancel && !confirm(tr('ask_cancel'))) return;
           api('/pw/cancel', { undo: !!m.cancel }).then(function (j) { if (j && j.paid !== undefined) show(j); else alert(tr('err')); });

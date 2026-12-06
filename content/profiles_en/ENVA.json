@@ -1,0 +1,48 @@
+{
+ "t": "ENVA",
+ "what": "Enova is an online lender. Through brands such as CashNetUSA and NetCredit it makes installment loans and lines of credit to US consumers with limited credit histories, and through OnDeck and Headway Capital it lends to small businesses, using machine-learning models to approve and price each loan.",
+ "customers": "US consumers who often cannot get credit from traditional banks, and small businesses that need fast working capital.",
+ "money": [
+  [
+   "Small business lending",
+   "large",
+   "Term loans and lines of credit through OnDeck and Headway Capital"
+  ],
+  [
+   "Consumer lending",
+   "large",
+   "Installment loans and lines of credit through CashNetUSA, NetCredit and partner banks"
+  ],
+  [
+   "Revenue",
+   "$3.65 billion",
+   "Last twelve months to September 2026, mostly interest and fees on loans"
+  ]
+ ],
+ "moat": "Twenty years of repayment data feeding its credit models, fully online origination at low cost per loan, and established brands in both consumer and small business lending.",
+ "rivals": [
+  "OppFi|OPFI",
+  "Oportun|OPRT",
+  "LendingClub|LC"
+ ],
+ "risks": [
+  "Debt of about $5.4 billion funds the loan book, so funding costs and access to securitization markets matter directly",
+  "Its borrowers are more sensitive to job losses than prime borrowers, so credit losses can rise quickly in a downturn",
+  "Consumer lending to near-prime and subprime borrowers is closely watched by federal and state regulators",
+  "The Grasshopper Bank deal agreed in December 2025 needs bank-regulator approval and brings bank-style supervision"
+ ],
+ "opportunities": [
+  "Net income rose from about $175 million in 2023 to about $382 million over the last twelve months",
+  "Share count has fallen from about 38 million in 2021 to about 27 million through steady buybacks",
+  "At about 8 times next year’s expected EPS of about $21.40, the shares trade below their trailing multiple of about 11"
+ ],
+ "watch": "Credit losses and charge-off rates, originations growth, funding costs, and the closing and integration of Grasshopper Bank.",
+ "updated": "2026-12",
+ "view": [
+  "Enova has spent two decades building a lending machine that runs almost entirely on data. It approves loans online in minutes, prices them by risk and funds them through securitizations and credit lines, which is why its balance sheet carries more than $5 billion of debt against a much larger loan book. Small business lending through OnDeck, acquired in 2020, has become as important as the consumer brands it started with.",
+  "Revenue has roughly tripled from about $1.2 billion in 2021 to about $3.65 billion over the last twelve months, while net income moved from about $256 million in 2021 down to $175 million in 2023 and back up to about $382 million. That dip shows how this model works: when lending grows fast, loss provisions are booked up front, so profit lags revenue before catching up as loans season.",
+  "In December 2025 Enova agreed to buy Grasshopper Bancorp, a digital bank with about $1.4 billion of assets, for about $369 million; after closing Enova becomes a bank holding company with deposit funding that management expects to be cheaper than its securitizations. At about $166 the shares trade near 11 times trailing EPS of about $14.51 and about 8 times analysts’ next-year estimate. US specialty lenders have usually traded at low multiples because the market prices in the credit cycle before it arrives."
+ ],
+ "bull": "Credit stays steady, originations keep growing and cheaper bank deposits lift margins after the Grasshopper deal.",
+ "bear": "A recession pushes charge-offs up sharply, or regulators tighten rules on high-cost consumer lending."
+}

@@ -1766,6 +1766,14 @@ def reconcile_per_share(rec, mk, ref):
                 # (not after a roll-forward: Yahoo's trailing EPS lags a fresh quarter by days - NVDA 2026-11-18)
             t["eps"] = e2
             t["eps_src"] = "ni/shares"
+    # 7 Dec 2026: a net loss can never give positive EPS. fy + ytd - prior-ytd per-share sums go wrong when the share
+    # count changed hugely inside the window (IPO: Heartflow 0.67 vs NI -79M; reverse splits), and a positive EPS then
+    # printed a P/E for a loss-making company. Use NI / shares when the share count is confirmed, otherwise show none.
+    ni = t.get("net_income")
+    if isinstance(ni, (int, float)) and ni < 0 and isinstance(t.get("eps"), (int, float)) and t["eps"] > 0:
+        sh = t.get("shares_diluted") or sh_now
+        t["eps"] = ni / sh if sh and 0.75 < implied / sh < 1.33 else None
+        t["eps_src"] = "ni/shares" if t["eps"] is not None else "dropped-sign"
     # 30 Nov 2026: reviewed corrections (ttm_fix.json) - trailing EPS where the SEC-filed figure and the independent
     # trailing EPS agree with each other but not with our quarterly sum (reverse splits, preferred dividends: BrightView)
     fx_ = _ttm_fix().get(rec.get("ticker"))

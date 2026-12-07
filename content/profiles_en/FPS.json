@@ -1,0 +1,43 @@
+{
+ "t": "FPS",
+ "what": "Forgent Power Solutions designs and builds electrical distribution equipment: switchgear, switchboards, panelboards, automatic transfer switches, transformers and related gear that move electricity safely from the grid into data centers, utility substations and heavy industrial plants.",
+ "customers": "Data center developers and operators, electric utilities and grid operators, and energy-intensive industrial facilities in the United States, often buying through contractors and distributors.",
+ "money": [
+  [
+   "Data centers",
+   "large",
+   "Power distribution equipment for new data center buildings"
+  ],
+  [
+   "Grid",
+   "large",
+   "Equipment for utility substations and transmission and distribution networks"
+  ],
+  [
+   "Industrial",
+   "smaller",
+   "Distribution gear for factories and other energy-heavy sites"
+  ],
+  [
+   "Revenue",
+   "$1.42 billion",
+   "Fiscal year to June 2026, up from $753 million a year earlier"
+  ]
+ ],
+ "moat": "A broad catalog that covers every major category of electrical distribution equipment, and customers who rank reliability and safety above price because a failure can shut down a site or injure people.",
+ "rivals": [
+  "Eaton|ETN",
+  "Hubbell|HUBB",
+  "Schneider Electric",
+  "Siemens",
+  "Powell Industries|POWL"
+ ],
+ "risks": [
+  "Demand is concentrated in data center construction, which could slow if spending on AI computing cools",
+  "Factory capacity, copper and steel costs and component supply limit how fast it can deliver",
+  "Recently listed on the NYSE, with former private-equity owners still holding a large stake",
+  "Large global competitors have deeper balance sheets and long customer relationships"
+ ],
+ "watch": "Order backlog and lead times, data center versus grid mix, factory expansions, and gross margin as copper and steel prices move.",
+ "updated": "2026-12"
+}

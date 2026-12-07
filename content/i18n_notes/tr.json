@@ -1503,6 +1503,21 @@
    "d": "2026-12-03",
    "headline": "Docusign’ın geliri %9,6 artışla 897 milyon dolara, hisse başına kârı 0,57 dolara çıktı; beklentiler yükseltildi",
    "takeaway": "Gelir 31 Ekim’de biten çeyrekte %9,6 artışla 896,9 milyon dolar oldu. Seyreltilmiş hisse başına kâr, azalan hisse sayısının da etkisiyle 0,40’tan 0,57 dolara yükseldi. IAM platformu artık yinelenen gelirin %17,4’ünü oluşturuyor, bir çeyrek önce %15,1’di; serbest nakit akışı 330,7 milyon dolar oldu ve yıllık beklenti 3,513–3,515 milyar dolara çıktı."
+  },
+  "S": {
+   "d": "2026-12-03",
+   "headline": "SentinelOne’ın geliri %22 artışla 314,7 milyon dolara çıktı, faaliyet marjı rekor kırdı; tahmin yükseltildi",
+   "takeaway": "31 Ekim’de biten çeyrekte gelir %22, yıllık yinelenen gelir %21 artışla 1,276 milyar dolara çıktı. Düzeltilmiş faaliyet marjı %6,8’den rekor %14,4’e, düzeltilmiş hisse başına kâr 0,07’den 0,11 dolara yükseldi; muhasebe esasına göre hisse başına 0,12 dolar zarar sürdü. Şirket yıllık tahminini yükseltti ve 300 milyon dolarlık geri alımı onayladı."
+  },
+  "HRL": {
+   "d": "2026-12-03",
+   "headline": "Hormel Foods 2026’da 12,1 milyar dolar satış ve 1,44 dolar düzeltilmiş hisse başına kâr açıkladı; 2027 tahmini 1,32–1,42",
+   "takeaway": "Yıllık satışlar %0,4 organik büyümeyle 12,1 milyar dolar oldu; düzeltilmiş faaliyet kârı %4,1 artışla 1,1 milyar dolara, faaliyet nakit akışı %32 yükseldi. Dördüncü çeyrekte organik satışlar %1,5 geriledi. Hormel 2027 için 1,32–1,42 dolar düzeltilmiş hisse başına kâr bekliyor; bu, bu yılki 1,44 doların altında."
+  },
+  "GWRE": {
+   "d": "2026-12-03",
+   "headline": "Guidewire’ın geliri %15 artışla 381,4 milyon dolara çıktı; abonelik geliri %29 yükseldi",
+   "takeaway": "31 Ekim’de biten çeyrekte gelir, abonelik ve destek gelirindeki %29’luk artışla 287,7 milyon dolara çıkmasının etkisiyle %15 artarak 381,4 milyon dolar oldu. Yıllık yinelenen gelir sabit kurla %19 artışla 1,262 milyar dolara ulaştı, hisse başına kâr 0,36’dan 0,42 dolara yükseldi. Sonuçlar tahmin aralığının üst ucunu aştı."
   }
  },
  "move": {
@@ -1754,6 +1769,41 @@
    "d": "2026-12-03",
    "headline": "Netskope, üçüncü çeyrek geliri %27 artıp kendi tahminini aşınca %30,8 yükseldi",
    "summary": "Netskope perşembe günü %30,8 artışla 37,03 dolara çıktı: üçüncü çeyrek geliri %27 artışla 233,3 milyon dolar oldu ve sonuçlar şirketin tahmin verdiği tüm ölçütlerde beklentinin üzerinde kaldı."
+  },
+  "FRHC": {
+   "d": "2026-12-04",
+   "headline": "Freedom Holding, SEC şirketi ve CEO’sunu dolandırıcılıkla suçlayınca %25,4 çöktü",
+   "summary": "Freedom Holding cuma günü %25,4 düşüşle 131,01 dolara indi. SEC, şirketin yurt dışındaki aracı kurumunun müşteriler için gerçekten ABD hissesi alıp almadığı konusunda yatırımcıları yanılttığı iddiasıyla şirkete ve CEO Timur Turlov’a dava açtı. Freedom iddiaları reddetti."
+  },
+  "S": {
+   "d": "2026-12-04",
+   "headline": "SentinelOne rekor marj, yükseltilen tahmin ve 300 milyon dolarlık geri alımla %20 sıçradı",
+   "summary": "SentinelOne cuma günü %20,0 artışla 31,89 dolara çıktı: üçüncü çeyrek geliri %22 artışla 314,7 milyon dolar oldu, düzeltilmiş faaliyet marjı %14,4 ile rekor kırdı, şirket yıllık tahminini yükseltti ve 300 milyon dolarlık hisse geri alımı onaylandı."
+  },
+  "DOCU": {
+   "d": "2026-12-04",
+   "headline": "Docusign güçlü çeyrek ve yükseltilen tahminle %15,1 yükseldi",
+   "summary": "Docusign cuma günü %15,1 artışla 88,28 dolara çıktı: üçüncü çeyrek geliri %9,6 artışla 896,9 milyon dolar oldu, hisse başına kâr 0,40’tan 0,57 dolara yükseldi ve şirket yıllık gelir tahminini 3.513–3.515 milyon dolara çıkardı."
+  },
+  "CRWV": {
+   "d": "2026-12-04",
+   "headline": "CoreWeave, OpenAI’deki yavaşlama endişeleri yapay zekâ altyapı hisselerini vurunca %12,2 düştü",
+   "summary": "CoreWeave cuma günü %12,2 düşüşle 47,94 dolara indi. OpenAI’de yavaşlama haberleri, yapay zekâ veri merkezlerine harcanan yüz milyarlarca doların beklenen getiriyi sağlayıp sağlamayacağı konusundaki şüpheleri yeniden canlandırdı."
+  },
+  "NBIS": {
+   "d": "2026-12-04",
+   "headline": "Nebius, OpenAI’deki yavaşlama endişeleri yapay zekâ altyapı hisselerini vurunca %11,5 düştü",
+   "summary": "Nebius cuma günü %11,5 düşüşle 101,65 dolara indi. OpenAI’de yavaşlama haberleri, yapay zekâ veri merkezlerine harcanan yüz milyarlarca doların beklenen getiriyi sağlayıp sağlamayacağı konusundaki şüpheleri yeniden canlandırdı."
+  },
+  "IREN": {
+   "d": "2026-12-04",
+   "headline": "IREN, OpenAI’deki yavaşlama endişeleri yapay zekâ altyapı hisselerini vurunca %11,2 düştü",
+   "summary": "IREN cuma günü %11,2 düşüşle 14,48 dolara indi. OpenAI’de yavaşlama haberleri, yapay zekâ veri merkezlerine harcanan yüz milyarlarca doların beklenen getiriyi sağlayıp sağlamayacağı konusundaki şüpheleri yeniden canlandırdı."
+  },
+  "APLD": {
+   "d": "2026-12-04",
+   "headline": "Applied Digital, OpenAI’deki yavaşlama endişeleri yapay zekâ altyapı hisselerini vurunca %10,4 düştü",
+   "summary": "Applied Digital cuma günü %10,4 düşüşle 14,49 dolara indi. OpenAI’de yavaşlama haberleri, yapay zekâ veri merkezlerine harcanan yüz milyarlarca doların beklenen getiriyi sağlayıp sağlamayacağı konusundaki şüpheleri yeniden canlandırdı."
   }
  }
 }

@@ -1,0 +1,37 @@
+{
+ "t": "CIFR",
+ "what": "Cipher Digital (formerly Cipher Mining) develops and runs large data centers for power-intensive computing. Having started as a bitcoin miner, it is converting and building sites in Texas to host AI and high-performance computing customers under long-term leases while still mining bitcoin.",
+ "customers": "AI cloud and technology companies leasing data center capacity, and the bitcoin network for its mining.",
+ "money": [
+  [
+   "Bitcoin mining",
+   "most current revenue",
+   "Bitcoin earned by its own machines"
+  ],
+  [
+   "Data center leasing",
+   "growing",
+   "Long-term leases for AI and HPC capacity"
+  ],
+  [
+   "Revenue",
+   "$224 million",
+   "Year 2025, up from $151 million in 2024; net loss $822 million"
+  ]
+ ],
+ "moat": "Secured power connections and land in Texas, which are scarce for new AI data centers.",
+ "rivals": [
+  "IREN|IREN",
+  "TeraWulf|WULF",
+  "Core Scientific|CORZ",
+  "Applied Digital|APLD"
+ ],
+ "risks": [
+  "Building AI data centers needs large funding and can be delayed",
+  "Depends on a few large customers",
+  "Bitcoin revenue moves with its price",
+  "Large losses from write-downs and other items"
+ ],
+ "watch": "Lease signings and delivery of AI capacity, financing, bitcoin price and losses.",
+ "updated": "2026-12"
+}

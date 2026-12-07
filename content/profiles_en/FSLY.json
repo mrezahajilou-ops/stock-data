@@ -1,0 +1,36 @@
+{
+ "t": "FSLY",
+ "what": "Fastly runs an edge cloud platform: a global network of servers that delivers websites, apps and video quickly, protects them against attacks with security tools such as web application firewalls and bot management, and lets developers run code at the edge.",
+ "customers": "Media, ecommerce, technology and financial companies with large websites and apps.",
+ "money": [
+  [
+   "Network services",
+   "the largest part",
+   "Content delivery priced by usage"
+  ],
+  [
+   "Security",
+   "growing",
+   "Web application and bot protection"
+  ],
+  [
+   "Revenue",
+   "$624 million",
+   "Year 2025, up from $544 million in 2024; net loss $122 million"
+  ]
+ ],
+ "moat": "A programmable network that developers like, and long relationships with large media and tech customers.",
+ "rivals": [
+  "Cloudflare|NET",
+  "Akamai|AKAM",
+  "Amazon CloudFront|AMZN"
+ ],
+ "risks": [
+  "Large customers make up a big share of revenue",
+  "Price competition in content delivery",
+  "Still not profitable",
+  "Outages can damage trust"
+ ],
+ "watch": "Revenue growth, customer concentration, security product growth and the path to profit.",
+ "updated": "2026-12"
+}

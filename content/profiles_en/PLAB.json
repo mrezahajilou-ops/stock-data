@@ -1,0 +1,36 @@
+{
+ "t": "PLAB",
+ "what": "Photronics makes photomasks, quartz or glass plates carrying microscopic circuit patterns used as masters to print chips and flat-panel displays. It runs manufacturing plants in the US, Europe, Taiwan, Korea and China.",
+ "customers": "Semiconductor foundries, chip designers and display makers.",
+ "money": [
+  [
+   "Integrated circuit photomasks",
+   "most",
+   "Masks for logic, memory and specialty chips"
+  ],
+  [
+   "Flat-panel display photomasks",
+   "rest",
+   "Masks for displays"
+  ],
+  [
+   "Revenue",
+   "$849 million",
+   "2025; net income $136 million"
+  ]
+ ],
+ "moat": "Few companies make photomasks at scale, and customer qualification makes switching slow.",
+ "rivals": [
+  "Toppan Photomask",
+  "Dai Nippon Printing",
+  "Chipmakers' in-house mask shops"
+ ],
+ "risks": [
+  "Chip cycle swings",
+  "Exposure to China",
+  "Capital spending needs",
+  "Customer concentration"
+ ],
+ "watch": "Watch high-end mask demand and Asian capacity additions.",
+ "updated": "2026-12"
+}

@@ -1,0 +1,37 @@
+{
+ "t": "TDC",
+ "what": "Teradata sells data analytics software and services for large enterprises, from its long-established data warehouse platform to its newer VantageCloud offering that runs on public clouds and on-premises, with tools for AI and machine learning.",
+ "customers": "Large banks, retailers, telecom companies, airlines, governments and healthcare organizations around the world.",
+ "money": [
+  [
+   "Recurring revenue",
+   "the largest part",
+   "Cloud subscriptions, software licenses and maintenance"
+  ],
+  [
+   "Consulting",
+   "smaller",
+   "Implementation and migration services"
+  ],
+  [
+   "Revenue",
+   "$1.66 billion",
+   "Year 2025, down from $1.75 billion in 2024; net income $130 million"
+  ]
+ ],
+ "moat": "Deep integration in large companies' most important data systems, which are costly and risky to move.",
+ "rivals": [
+  "Snowflake|SNOW",
+  "Databricks",
+  "Oracle|ORCL",
+  "Microsoft|MSFT"
+ ],
+ "risks": [
+  "Customers moving data to cloud-native rivals",
+  "Revenue has been shrinking",
+  "Pricing pressure as contracts renew",
+  "Execution of its cloud transition"
+ ],
+ "watch": "Cloud annual recurring revenue growth, total recurring revenue, customer retention and free cash flow.",
+ "updated": "2026-12"
+}

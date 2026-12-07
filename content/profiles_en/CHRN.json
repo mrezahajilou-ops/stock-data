@@ -1,0 +1,32 @@
+{
+ "t": "CHRN",
+ "what": "ChronoScale Holdings provides GPU computing capacity for AI, machine learning and other high-performance workloads through its Cloud business, formerly Applied Digital's cloud unit, and owns Ekso Bionics, an exoskeleton maker that it plans to sell. In 2026 it signed a partnership with Microsoft to deploy about 50 MW of AI compute.",
+ "customers": "AI companies and cloud customers renting GPU capacity, including Microsoft.",
+ "money": [
+  [
+   "Cloud",
+   "the largest part",
+   "GPU computing services"
+  ],
+  [
+   "Revenue",
+   "$72 million",
+   "Fiscal year to May 2026; net loss $50 million"
+  ]
+ ],
+ "moat": "Access to GPU clusters and data center capacity, with a large partnership with Microsoft.",
+ "rivals": [
+  "CoreWeave|CRWV",
+  "Nebius|NBIS",
+  "Applied Digital|APLD",
+  "Lambda"
+ ],
+ "risks": [
+  "Large capital needs for GPUs",
+  "Customer concentration",
+  "Rapid GPU obsolescence",
+  "Losses"
+ ],
+ "watch": "Microsoft deployment, new contracts, the Ekso sale and financing.",
+ "updated": "2026-12"
+}

@@ -1,0 +1,37 @@
+{
+ "t": "NTCT",
+ "what": "NetScout Systems sells network monitoring, performance and security software and appliances that watch traffic across networks to find problems and attacks, including DDoS protection through its Arbor products.",
+ "customers": "Telecom and cable operators, large enterprises and government agencies.",
+ "money": [
+  [
+   "Service assurance",
+   "the largest part",
+   "Network and application performance monitoring"
+  ],
+  [
+   "Cybersecurity",
+   "smaller",
+   "DDoS protection and threat detection"
+  ],
+  [
+   "Revenue",
+   "$859 million",
+   "Fiscal year to March 2026; net income $96 million, after a loss the year before from write-downs"
+  ]
+ ],
+ "moat": "Deep packet inspection technology embedded in large carrier and enterprise networks.",
+ "rivals": [
+  "Cisco|CSCO",
+  "Datadog|DDOG",
+  "Akamai|AKAM",
+  "Radware|RDWR"
+ ],
+ "risks": [
+  "Telecom spending is weak",
+  "Revenue has been flat for years",
+  "Competition from cloud monitoring tools",
+  "Customer concentration"
+ ],
+ "watch": "Revenue trends, cybersecurity growth, margins and buybacks.",
+ "updated": "2026-12"
+}

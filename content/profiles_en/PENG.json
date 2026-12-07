@@ -1,0 +1,41 @@
+{
+ "t": "PENG",
+ "what": "Penguin Solutions (formerly SMART Global Holdings) designs, builds and manages AI and high-performance computing infrastructure, and makes specialty memory products and LED lighting through its Cree LED business.",
+ "customers": "Enterprises, government and sovereign AI projects, cloud providers and electronics makers.",
+ "money": [
+  [
+   "Advanced computing",
+   "large",
+   "AI cluster design, deployment and management"
+  ],
+  [
+   "Integrated memory",
+   "large",
+   "Specialty memory modules"
+  ],
+  [
+   "Optimized LED",
+   "smaller",
+   "Cree LED products"
+  ],
+  [
+   "Revenue",
+   "$1.73 billion",
+   "Fiscal year to August 2026, up from $1.37 billion; net income $181 million"
+  ]
+ ],
+ "moat": "Experience deploying large GPU clusters and managing them over their life.",
+ "rivals": [
+  "Super Micro Computer|SMCI",
+  "Dell|DELL",
+  "Hewlett Packard Enterprise|HPE"
+ ],
+ "risks": [
+  "Large AI projects are lumpy",
+  "Memory prices are cyclical",
+  "Depends on GPU supply",
+  "Competition from larger server makers"
+ ],
+ "watch": "AI infrastructure bookings, memory demand, margins and debt.",
+ "updated": "2026-12"
+}

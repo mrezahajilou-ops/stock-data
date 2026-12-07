@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "mod-samsung-premarket-dec7",
+   "t": "2026-12-07T11:15:00Z",
+   "text": "$MOD jumps nearly 44% premarket after Bloomberg reported Samsung Electronics is in advanced talks to buy the AI cooling maker for about $15B.",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63905122/why-is-modexus-solutions-stock-skyrocketing-monday"
+  },
+  {
    "id": "citi-nvda-pt-190-dec7",
    "t": "2026-12-07T09:56:00Z",
    "text": "$NVDA Citi cuts price target to $190 from $240 on governance worries, the delayed filing and possible export curbs: \"Governance trumps fundamentals, for now.\"",
@@ -22,11 +29,25 @@
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
   },
   {
+   "id": "brent-9329-dec7",
+   "t": "2026-12-07T08:55:00Z",
+   "text": "Brent +1.8% to $93.29, WTI +1.8% to $84.67 as tanker attacks in the Middle East put focus on tightening supply.",
+   "src": "Reuters via Globe and Mail",
+   "url": "https://finwire.io/news/stock-markets-news/oil-rises-almost-2-on-supply-concerns-tanker-attacks"
+  },
+  {
    "id": "asia-close-dec7",
    "t": "2026-12-07T07:00:00Z",
    "text": "Asia: Nikkei -0.5% to 59,623.36, Kospi -0.3% to 5,223.94 as caution over AI-related shares persists.",
    "src": "AP",
    "url": "https://www.clickondetroit.com/business/2026/12/07/asian-shares-trade-mixed-as-caution-sets-in-over-ai-related-shares/"
+  },
+  {
+   "id": "taiex-507-dec7",
+   "t": "2026-12-07T05:30:00Z",
+   "text": "Taiwan's Taiex closes down 5.07% at 38,886.28, its fourth-largest single-day point drop; $TSM-listed TSMC -5.31% to NT$2,140 amid concerns over tighter US chip export controls.",
+   "src": "Focus Taiwan (CNA)",
+   "url": "https://focustaiwan.tw/business/202612070013"
   },
   {
    "id": "btc-rebound-47247-dec6",
@@ -1856,5 +1877,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-07T11:00:58Z"
+ "updated": "2026-12-07T11:30:43Z"
 }

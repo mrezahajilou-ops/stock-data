@@ -1,0 +1,41 @@
+{
+ "t": "PRLB",
+ "what": "Proto Labs, founded in Minnesota in 1999, is a digital manufacturer of custom parts. Engineers upload a 3D design, get an automated quote and receive parts made by injection molding, CNC machining, 3D printing or sheet metal fabrication, from prototypes to production runs. Parts come from its own factories in the US and Europe or from a network of partner manufacturers.",
+ "customers": "Product developers and engineers at companies in medical devices, industrial machinery, aerospace, electronics and consumer products.",
+ "money": [
+  [
+   "CNC machining",
+   "largest",
+   "Machined metal and plastic parts"
+  ],
+  [
+   "Injection molding",
+   "significant",
+   "Molded plastic parts"
+  ],
+  [
+   "3D printing and sheet metal",
+   "rest",
+   "Additive manufacturing and fabricated metal parts"
+  ],
+  [
+   "Revenue",
+   "$533 million",
+   "2025; net income $21 million"
+  ]
+ ],
+ "moat": "Automated quoting and production software that turns custom parts into a fast, repeatable process, plus a large base of engineers who reorder.",
+ "rivals": [
+  "Xometry|XMTR",
+  "Stratasys|SSYS",
+  "Local machine shops and contract manufacturers"
+ ],
+ "risks": [
+  "Weak industrial spending and product development budgets",
+  "Competition from lower-cost marketplaces",
+  "Pricing pressure",
+  "Slow growth in its own factories"
+ ],
+ "watch": "Watch customer counts, revenue per customer and growth of its partner network.",
+ "updated": "2026-12"
+}

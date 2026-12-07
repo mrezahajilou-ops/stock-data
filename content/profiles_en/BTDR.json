@@ -1,0 +1,36 @@
+{
+ "t": "BTDR",
+ "what": "Bitdeer Technologies, spun off from Bitmain and based in Singapore, operates bitcoin mining data centers in the US, Norway, Bhutan and elsewhere. It mines bitcoin for itself, designs and sells its own SEALMINER mining rigs, provides hosting and cloud hash rate, and is converting part of its power capacity to AI cloud and colocation.",
+ "customers": "Bitcoin miners buying rigs or hosting, cloud hash rate users, and AI computing customers.",
+ "money": [
+  [
+   "Self-mining",
+   "significant",
+   "Bitcoin mined"
+  ],
+  [
+   "Rig sales, hosting and cloud",
+   "rest",
+   "SEALMINER sales and services"
+  ],
+  [
+   "Revenue",
+   "$620 million",
+   "2025; net income $66 million"
+  ]
+ ],
+ "moat": "In-house mining chip design plus large owned power capacity.",
+ "rivals": [
+  "MARA Holdings|MARA",
+  "Riot Platforms|RIOT",
+  "Core Scientific|CORZ"
+ ],
+ "risks": [
+  "Bitcoin price and network difficulty",
+  "Execution of chip development",
+  "Power costs and availability",
+  "Share dilution"
+ ],
+ "watch": "Watch SEALMINER shipments, hashrate and AI cloud contracts.",
+ "updated": "2026-12"
+}

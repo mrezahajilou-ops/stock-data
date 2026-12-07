@@ -1,0 +1,36 @@
+{
+ "t": "CSTL",
+ "what": "Castle Biosciences, founded in 2008, offers molecular diagnostic tests that help doctors make treatment decisions. Its tests include DecisionDx-Melanoma and DecisionDx-SCC for skin cancers, TissueCypher for Barrett's esophagus, DecisionDx-UM for uveal melanoma, and AdvanceAD-Tx for atopic dermatitis, launched in a limited way in November 2025.",
+ "customers": "Dermatologists, gastroenterologists and other specialists ordering tests; paid by Medicare and commercial insurers.",
+ "money": [
+  [
+   "Dermatologic tests",
+   "majority",
+   "Skin cancer prognostic tests"
+  ],
+  [
+   "Gastroenterology tests",
+   "growing",
+   "TissueCypher for Barrett's esophagus"
+  ],
+  [
+   "Revenue",
+   "$344 million",
+   "2025; net loss $24 million"
+  ]
+ ],
+ "moat": "Proprietary gene-expression tests with clinical validation data and Medicare coverage.",
+ "rivals": [
+  "Natera|NTRA",
+  "Myriad Genetics|MYGN",
+  "Guardant Health|GH"
+ ],
+ "risks": [
+  "Medicare coverage changes",
+  "Reimbursement denials and pricing",
+  "Clinical adoption of new tests",
+  "Competition"
+ ],
+ "watch": "Watch test volumes, TissueCypher growth and Medicare decisions.",
+ "updated": "2026-12"
+}

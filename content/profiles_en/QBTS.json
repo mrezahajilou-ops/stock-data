@@ -1,0 +1,37 @@
+{
+ "t": "QBTS",
+ "what": "D-Wave Quantum builds quantum computers. It was the first company to sell commercial annealing quantum computers, which are designed for optimization problems, and it is also developing gate-model quantum computers. Customers mostly use its systems through its Leap cloud service.",
+ "customers": "Companies, research institutions and government agencies trying quantum computing for logistics, scheduling, materials and other problems.",
+ "money": [
+  [
+   "Quantum computing services",
+   "the largest part",
+   "Cloud access and professional services"
+  ],
+  [
+   "System sales",
+   "growing",
+   "On-premises quantum computers"
+  ],
+  [
+   "Revenue",
+   "$25 million",
+   "Year 2025; net loss $355 million"
+  ]
+ ],
+ "moat": "More than 25 years of quantum work and patents, and the only commercial annealing systems on the market.",
+ "rivals": [
+  "IonQ|IONQ",
+  "Rigetti Computing|RGTI",
+  "IBM|IBM",
+  "Quantum Computing Inc|QUBT"
+ ],
+ "risks": [
+  "Revenue is tiny compared with its market value",
+  "Quantum computers are still mostly experimental",
+  "Losses are large and growing",
+  "Large tech companies are investing heavily in rival approaches"
+ ],
+ "watch": "Bookings and system sales, gate-model progress, cash and share issuance.",
+ "updated": "2026-12"
+}

@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "id": "citi-nvda-pt-190-dec7",
+   "t": "2026-12-07T09:56:00Z",
+   "text": "$NVDA Citi cuts price target to $190 from $240 on governance worries, the delayed filing and possible export curbs: \"Governance trumps fundamentals, for now.\"",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html"
+  },
+  {
+   "id": "europe-futures-dec7",
+   "t": "2026-12-07T09:22:00Z",
+   "text": "Europe's Stoxx -0.15%, S&P 500 futures -0.1%, Nasdaq futures -0.50% as concerns over $NVDA and AI spending linger before the Fed's expected rate hike.",
+   "src": "Reuters via Yahoo",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/asia-shares-edge-down-wary-011220118.html"
+  },
+  {
+   "id": "23h-trading-debut-dec7",
+   "t": "2026-12-07T09:00:00Z",
+   "text": "Major US exchanges move to 23-hour weekday stock trading starting Monday; Nasdaq-100 futures -0.2% as a week with a Fed decision and chip earnings begins.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
+  },
+  {
+   "id": "asia-close-dec7",
+   "t": "2026-12-07T07:00:00Z",
+   "text": "Asia: Nikkei -0.5% to 59,623.36, Kospi -0.3% to 5,223.94 as caution over AI-related shares persists.",
+   "src": "AP",
+   "url": "https://www.clickondetroit.com/business/2026/12/07/asian-shares-trade-mixed-as-caution-sets-in-over-ai-related-shares/"
+  },
+  {
    "id": "btc-rebound-47247-dec6",
    "t": "2026-12-06T14:24:00Z",
    "text": "Bitcoin rises as much as 8.3% to $47,247 on Sunday, halting a four-day slide of nearly 30%; still down roughly 60% from its ~$126,000 record of October 2025.",
@@ -1828,5 +1856,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-06T21:00:46Z"
+ "updated": "2026-12-07T11:00:58Z"
 }

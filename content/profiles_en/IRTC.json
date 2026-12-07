@@ -1,0 +1,32 @@
+{
+ "t": "IRTC",
+ "what": "iRhythm makes the Zio heart monitors, small patches worn for up to two weeks that record a patient's heart rhythm, plus the AI-based service that analyzes the recordings and reports results to doctors.",
+ "customers": "Cardiologists, primary care doctors and hospitals, paid by Medicare and private insurers.",
+ "money": [
+  [
+   "Zio services",
+   "nearly all",
+   "Monitoring tests with Zio XT and Zio AT patches"
+  ],
+  [
+   "Revenue",
+   "$747 million",
+   "Year 2025, up from $592 million in 2024; net loss $45 million"
+  ]
+ ],
+ "moat": "A large database of heart rhythm recordings that trains its algorithms, and strong clinical evidence.",
+ "rivals": [
+  "Boston Scientific (Preventice)|BSX",
+  "Philips",
+  "Medtronic|MDT",
+  "Baxter"
+ ],
+ "risks": [
+  "Medicare payment rates for heart monitoring",
+  "FDA quality findings have required corrective work",
+  "Competition from smartwatches and other monitors",
+  "Still not profitable"
+ ],
+ "watch": "Test volumes, primary care adoption, new Zio products and margins.",
+ "updated": "2026-12"
+}

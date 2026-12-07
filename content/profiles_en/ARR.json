@@ -1,0 +1,37 @@
+{
+ "t": "ARR",
+ "what": "ARMOUR Residential REIT is a mortgage real estate investment trust. It borrows mostly through short-term repurchase agreements to buy residential mortgage-backed securities guaranteed by Fannie Mae, Freddie Mac or Ginnie Mae, and earns the gap between the interest on those securities and its funding costs. It is externally managed by ARMOUR Capital Management and pays monthly dividends.",
+ "customers": "Income-focused shareholders; it has no operating customers, as it invests in mortgage securities.",
+ "money": [
+  [
+   "Net interest income",
+   "core",
+   "Interest on agency mortgage securities minus repo borrowing costs"
+  ],
+  [
+   "Hedging and valuation results",
+   "large swings",
+   "Gains and losses on interest-rate swaps, futures and the securities themselves"
+  ],
+  [
+   "Net result",
+   "$323 million net income",
+   "2025"
+  ]
+ ],
+ "moat": "Little lasting moat; scale, access to repo funding and hedging skill matter most.",
+ "rivals": [
+  "AGNC Investment|AGNC",
+  "Annaly Capital|NLY",
+  "Dynex Capital|DX",
+  "Orchid Island Capital|ORC"
+ ],
+ "risks": [
+  "Interest-rate volatility hurting book value",
+  "Widening spreads between mortgage and Treasury yields",
+  "Leverage and repo funding pressure in stressed markets",
+  "Dividend cuts if earnings fall"
+ ],
+ "watch": "Watch book value per share, leverage and whether the dividend stays covered by earnings.",
+ "updated": "2026-12"
+}

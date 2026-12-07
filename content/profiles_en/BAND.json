@@ -1,0 +1,36 @@
+{
+ "t": "BAND",
+ "what": "Bandwidth provides cloud communications services. It owns and runs its own nationwide voice network and offers APIs and its Maestro platform for voice calls, messaging, emergency 911 calling and AI voice agents, used by companies such as Microsoft, Google, Zoom, Cisco, RingCentral, Genesys and Five9 to power their products.",
+ "customers": "Large technology and communications companies, contact-center software providers and enterprises.",
+ "money": [
+  [
+   "Cloud communications",
+   "most",
+   "Usage and platform fees for voice, messaging and 911"
+  ],
+  [
+   "Messaging surcharges",
+   "significant",
+   "Carrier fees passed through to customers"
+  ],
+  [
+   "Revenue",
+   "$754 million",
+   "2025; net loss $13 million"
+  ]
+ ],
+ "moat": "Owning its own network makes it a hard-to-replace supplier for big communications platforms.",
+ "rivals": [
+  "Twilio|TWLO",
+  "Sinch",
+  "Lumen Technologies|LUMN"
+ ],
+ "risks": [
+  "Customer concentration",
+  "Pricing pressure on messaging",
+  "Regulation of telecom and 911",
+  "Competition from larger platforms"
+ ],
+ "watch": "Watch growth in AI voice and enterprise customers.",
+ "updated": "2026-12"
+}

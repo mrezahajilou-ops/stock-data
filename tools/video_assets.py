@@ -2,7 +2,7 @@
 """Assets for a StockAnaliz YouTube video (workflow video-assets.yml -> branch "video").
 1) voiceover: one mp3 per scene with edge-tts from tools/video/<name>_script.json, plus durations.json
 2) site footage: 1920x1080 screenshots (top, and scrolled) and a smooth-scroll recording of each URL."""
-import asyncio, json, os, sys, subprocess
+import time, asyncio, json, os, sys, subprocess
 
 
 async def tts(script, out):
@@ -72,8 +72,48 @@ async def shots(urls, out):
         await b.close()
 
 
+def total_return(script, out):
+    """Optional "tr": [{"key", "start", "tickers": [..]}] -> tr.json: $1,000 growth with dividends reinvested (Yahoo adjusted close)."""
+    import urllib.request, datetime as dt
+    spec = json.load(open(script)).get("tr") or []
+    if not spec:
+        return
+    res = {}
+    for g in spec:
+        rows = {}
+        for t in g["tickers"]:
+            sym = t if isinstance(t, str) else t[0]
+            start = g.get("start") if isinstance(t, str) else t[1]
+            p1 = int(dt.datetime.fromisoformat(start).timestamp())
+            url = ("https://query1.finance.yahoo.com/v8/finance/chart/%s?period1=%d&period2=%d&interval=1d&events=div%%2Csplit"
+                   % (sym, p1, int(time.time())))
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0"})
+            try:
+                j = json.loads(urllib.request.urlopen(req, timeout=40).read())["chart"]["result"][0]
+                ts = j["timestamp"]; adj = j["indicators"]["adjclose"][0]["adjclose"]; cl = j["indicators"]["quote"][0]["close"]
+                pts = [(a, b, c) for a, b, c in zip(ts, adj, cl) if b]
+                a0 = pts[0][1]
+                series, last_m = [], None
+                for t_, a_, c_ in pts:
+                    m = dt.datetime.utcfromtimestamp(t_).strftime("%Y-%m")
+                    if m != last_m:
+                        series.append([m, round(1000 * a_ / a0, 2)]); last_m = m
+                series.append([dt.datetime.utcfromtimestamp(pts[-1][0]).strftime("%Y-%m-%d"), round(1000 * pts[-1][1] / a0, 2)])
+                rows[sym] = {"start": dt.datetime.utcfromtimestamp(pts[0][0]).strftime("%Y-%m-%d"), "first_close": pts[0][2],
+                             "last_close": pts[-1][2], "end": dt.datetime.utcfromtimestamp(pts[-1][0]).strftime("%Y-%m-%d"),
+                             "value": round(1000 * pts[-1][1] / a0, 2), "series": series}
+            except Exception as e:
+                rows[sym] = {"error": str(e)}
+            print(g["key"], sym, rows[sym].get("value"), rows[sym].get("error", ""))
+            time.sleep(1)
+        res[g["key"]] = rows
+    json.dump(res, open(os.path.join(out, "tr.json"), "w"), indent=1)
+
+
 if __name__ == "__main__":
     script, out, urls = sys.argv[1], sys.argv[2], sys.argv[3:]
     os.makedirs(out, exist_ok=True)
-    asyncio.run(tts(script, out))
+    total_return(script, out)
+    if json.load(open(script)).get("scenes"):
+        asyncio.run(tts(script, out))
     asyncio.run(shots(urls, out))

@@ -1,0 +1,37 @@
+{
+ "t": "DAVE",
+ "what": "Dave is a US digital bank (neobank). Through its app, members can get small cash advances called ExtraCash, open checking accounts with a debit card, build credit and find side work.",
+ "customers": "Millions of US consumers living paycheck to paycheck who want small advances and low-fee banking.",
+ "money": [
+  [
+   "Cash advance fees",
+   "the largest part",
+   "Fees on ExtraCash advances"
+  ],
+  [
+   "Subscriptions and interchange",
+   "smaller",
+   "Membership fees and debit card fees"
+  ],
+  [
+   "Revenue",
+   "$554 million",
+   "Year 2025, up from $347 million in 2024; net income $196 million"
+  ]
+ ],
+ "moat": "Underwriting models that predict repayment for small advances, and low customer acquisition costs.",
+ "rivals": [
+  "Chime|CHYM",
+  "SoFi|SOFI",
+  "MoneyLion",
+  "Cash App (Block)|XYZ"
+ ],
+ "risks": [
+  "Regulation of cash advance and overdraft-like products",
+  "Losses rise if customers can't repay",
+  "Depends on a partner bank",
+  "Competition from larger fintech companies"
+ ],
+ "watch": "Members, ExtraCash volume, loss rates, regulatory changes and margins.",
+ "updated": "2026-12"
+}

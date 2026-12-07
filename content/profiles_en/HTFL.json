@@ -1,0 +1,44 @@
+{
+ "t": "HTFL",
+ "what": "Heartflow is a medical technology company that uses AI and computational modeling to analyze heart CT scans. Its software builds a 3D model of a patient’s coronary arteries to show how narrowings affect blood flow and to measure plaque, helping doctors decide on treatment without invasive tests.",
+ "customers": "Hospitals, cardiology practices and imaging centers in the US and abroad, paid largely through insurer and Medicare reimbursement per analysis.",
+ "money": [
+  [
+   "Coronary analysis",
+   "nearly all",
+   "FFRct blood-flow analysis and plaque analysis from CT scans"
+  ],
+  [
+   "Revenue",
+   "$239 million",
+   "Last twelve months to September 2026, up from $87 million in 2023"
+  ],
+  [
+   "Gross margin",
+   "about 77%",
+   "Software-like margins on each analysis"
+  ]
+ ],
+ "moat": "Years of clinical studies behind its blood-flow analysis, inclusion in cardiology guidelines and reimbursement codes, and a large dataset of analyzed scans.",
+ "rivals": [],
+ "risks": [
+  "The company is still losing money: net loss of about $79 million over the last twelve months",
+  "Revenue depends on reimbursement rates from Medicare and insurers, which can change",
+  "Growth relies on more hospitals adopting CT-first heart testing",
+  "Larger imaging and AI companies could build competing analysis tools"
+ ],
+ "opportunities": [
+  "Revenue grew from about $126 million in 2024 to about $239 million over the last twelve months",
+  "Plaque analysis adds a second product sold on the same CT scans",
+  "Cash of about $168 million and no reported debt at September 30, 2026"
+ ],
+ "watch": "Growth in analyses performed, reimbursement for plaque analysis, gross margin and the path to breakeven.",
+ "updated": "2026-12",
+ "view": [
+  "Heart CT scanning is replacing older stress tests as a first step for many patients with chest pain, and Heartflow sits on top of that shift: it turns a standard CT scan into a functional picture of which blockages actually limit blood flow. That information can spare patients unnecessary invasive angiograms.",
+  "The business behaves like software sold per use. Revenue rose from about $87 million in 2023 to about $239 million over the last twelve months, with gross margins near 77%, while losses have narrowed as a share of revenue. The company went public in 2025, and its share count rose sharply as a result, so per-share comparisons before and after the listing are not meaningful.",
+  "At about $44.80 a share and a market value near $3.9 billion, Heartflow trades at about 16 times trailing sales with no profits yet; analysts still expect a small loss next year. High-growth medical technology companies in US market history have kept premium sales multiples only while growth stayed fast and losses kept shrinking."
+ ],
+ "bull": "CT-first heart testing spreads, plaque analysis wins broad reimbursement, and the company reaches profitability on rising volume.",
+ "bear": "Reimbursement is cut or adoption slows, keeping the company unprofitable at a high valuation."
+}

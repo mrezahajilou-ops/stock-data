@@ -1,0 +1,47 @@
+{
+ "t": "AVPT",
+ "what": "AvePoint makes software that helps organizations manage, protect and govern data in Microsoft 365 and other cloud collaboration tools. Its products handle backup, data security, access control, migration and records management, sold mainly as subscriptions.",
+ "customers": "Companies, government agencies and IT service providers that run Microsoft 365, Teams, SharePoint and similar platforms.",
+ "money": [
+  [
+   "SaaS subscriptions",
+   "largest and growing",
+   "Cloud data management, backup and governance"
+  ],
+  [
+   "Term licenses and maintenance",
+   "smaller",
+   "On-premises software and support"
+  ],
+  [
+   "Revenue",
+   "$488 million",
+   "Last twelve months to September 2026, up from $192 million in 2021"
+  ]
+ ],
+ "moat": "Deep integration with Microsoft’s cloud, a large partner channel, and a broad product set covering backup, governance and migration in one platform.",
+ "rivals": [
+  "Commvault|CVLT",
+  "Varonis Systems|VRNS"
+ ],
+ "risks": [
+  "Dependence on Microsoft’s platform: Microsoft could build more of these features itself",
+  "Competition from larger data protection and security vendors",
+  "Profits are still small relative to revenue, so the valuation rests on growth",
+  "International sales expose it to currency swings"
+ ],
+ "opportunities": [
+  "Rising demand to secure and govern data before companies use AI assistants on it",
+  "Cash of about $411 million and no reported debt",
+  "Net income turned positive in 2025 and rose to about $76 million over the last twelve months"
+ ],
+ "watch": "Annual recurring revenue growth, SaaS mix, operating margin and the trend in large customer wins.",
+ "updated": "2026-12",
+ "view": [
+  "Every company that moved its documents into Microsoft 365 also took on new problems: who can see what, how to back it up, how long to keep it and how to move it. AvePoint has built a business around those problems for two decades, and its software increasingly sells as a subscription bundled through partners.",
+  "Revenue grew from about $192 million in 2021 to about $488 million over the last twelve months, and the company moved from losses to a profit of about $76 million, with free cash flow of about $97 million. The share count rose in 2025, partly from warrant conversions, so EPS has grown more slowly than net income.",
+  "At $18.73 the shares trade at about 55 times trailing EPS of $0.34 and about 37 times analysts’ next-year estimate of about $0.51, and about 8 times sales. That is a growth-software valuation; software companies in US market history have kept such multiples only while recurring revenue kept growing at a high rate."
+ ],
+ "bull": "AI adoption makes data governance a must-buy, and recurring revenue keeps compounding with rising margins.",
+ "bear": "Microsoft expands its own tools into AvePoint’s market, slowing growth and compressing the multiple."
+}

@@ -1,0 +1,48 @@
+{
+ "t": "LUMN",
+ "what": "Lumen Technologies is a US network company that sells fiber connectivity, private networking, internet access, voice and cloud networking services to large enterprises, the public sector and other carriers. In February 2026 it sold its consumer fiber-to-the-home business to AT&T and now focuses on business customers, while keeping its older copper-based consumer lines.",
+ "customers": "Large companies, government agencies, wholesale carriers and data center operators, plus a shrinking base of copper-line households.",
+ "money": [
+  [
+   "Business segment",
+   "largest",
+   "Fiber, networking, internet and voice services for enterprises, government and carriers"
+  ],
+  [
+   "Mass markets",
+   "smaller, shrinking",
+   "Remaining copper-based consumer broadband and voice after the fiber sale"
+  ],
+  [
+   "Revenue",
+   "$11.46 billion",
+   "Last twelve months to September 2026, down from $19.7 billion in 2021"
+  ]
+ ],
+ "moat": "One of the largest US fiber backbone and metro networks, rights-of-way and central offices that would be very costly to rebuild, and long relationships with large enterprise and government buyers.",
+ "rivals": [
+  "AT&T|T",
+  "Verizon|VZ",
+  "Cogent Communications|CCOI"
+ ],
+ "risks": [
+  "Debt of about $13.3 billion against negative shareholders’ equity of about $1.7 billion",
+  "Revenue has fallen every year since 2021 as legacy voice and copper services shrink",
+  "Losses continue: net income was about −$668 million over the last twelve months",
+  "Free cash flow was negative over the last twelve months while the company invests in its network"
+ ],
+ "opportunities": [
+  "About $4.8 billion of the AT&T proceeds and cash on hand were earmarked to retire all super-priority debt, cutting interest by about $300 million a year",
+  "Demand from enterprises and cloud providers for high-capacity fiber routes between data centers",
+  "A simpler, business-only company after the consumer fiber sale"
+ ],
+ "watch": "Business revenue trends, interest savings after the debt paydown, free cash flow, and whether total revenue stops shrinking.",
+ "updated": "2026-12",
+ "view": [
+  "Lumen is the old CenturyLink and Level 3 combined, and for years the story has been a race between a shrinking legacy business and a heavy debt load. Revenue fell from about $19.7 billion in 2021 to about $11.5 billion over the last twelve months, partly from asset sales and partly from customers leaving copper voice and older data services.",
+  "The February 2026 sale of the consumer fiber business to AT&T for $5.75 billion in cash was the turning point management chose: it gave up the fastest-growing consumer asset to cut debt and focus on enterprises. The company kept its national fiber backbone, metro networks and central offices, which are the assets enterprise and hyperscale customers rent capacity on.",
+  "At about $3.87 a share and a market value near $4 billion, Lumen trades at roughly 0.35 times sales, but there are no profits to put a multiple on: analysts still expect a loss next year. Shareholder equity is negative, so the equity is a thin slice on top of a large debt stack; small changes in business revenue or interest costs move its value a lot."
+ ],
+ "bull": "Enterprise fiber demand from AI and cloud customers grows fast enough to stop the revenue decline while lower interest costs turn cash flow positive.",
+ "bear": "Legacy revenue keeps shrinking faster than new fiber revenue grows, and the remaining debt becomes hard to refinance."
+}

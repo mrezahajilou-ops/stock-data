@@ -1,0 +1,47 @@
+{
+ "t": "MBLY",
+ "what": "Mobileye develops the chips, software and maps that let cars see the road. Its EyeQ system-on-chip powers driver-assistance features such as automatic emergency braking and lane keeping in vehicles from many carmakers, and it is developing more advanced hands-off driving systems and robotaxi technology.",
+ "customers": "Car manufacturers and their suppliers worldwide, and robotaxi partners such as Volkswagen’s MOIA.",
+ "money": [
+  [
+   "EyeQ chips for driver assistance",
+   "nearly all",
+   "Chips and software sold per vehicle"
+  ],
+  [
+   "Advanced products",
+   "small, growing",
+   "SuperVision, Chauffeur and Drive for hands-off and driverless systems"
+  ],
+  [
+   "Revenue",
+   "$2.00 billion",
+   "Last twelve months to late September 2026"
+  ]
+ ],
+ "moat": "A dominant share of camera-based driver-assistance chips, design wins that lock in revenue for years per car model, and data from millions of vehicles on the road.",
+ "rivals": [
+  "NVIDIA|NVDA",
+  "Qualcomm|QCOM"
+ ],
+ "risks": [
+  "Revenue depends on car production and on carmakers’ own inventory decisions",
+  "Chinese carmakers increasingly build their own driver-assistance systems",
+  "Nvidia and Qualcomm compete for the next generation of advanced driving computers",
+  "A $3.79 billion non-cash goodwill impairment in the first quarter of 2026 produced a large reported loss"
+ ],
+ "opportunities": [
+  "Volkswagen Group robotaxi programs with MOIA moved toward commercial service",
+  "New design wins, including SuperVision and Surround ADAS with Mahindra",
+  "Cash of about $1.35 billion and no reported debt"
+ ],
+ "watch": "EyeQ shipments, advanced product launches with Volkswagen and others, robotaxi progress and gross margin.",
+ "updated": "2026-12",
+ "view": [
+  "Mobileye made camera-based driver assistance a standard feature: its EyeQ chips sit behind the windshield of a large share of new cars sold worldwide. Intel bought it in 2017 and listed part of it again in 2022, and the goodwill from that 2017 purchase is what was written down in 2026.",
+  "The reported numbers are dominated by that accounting. Net loss over the last twelve months was about $4.0 billion, almost all of it the $3.79 billion goodwill impairment booked in the first quarter of 2026 after the market value fell; underlying operations produced adjusted profit and free cash flow of about $317 million. Revenue has been roughly flat at about $1.9–2.1 billion since 2022.",
+  "At about $4.55 a share the stock trades at about 2 times sales and about 9.5 times analysts’ next-year EPS estimate of about $0.48. Auto suppliers in US market history have usually traded at modest multiples; Mobileye’s premium of earlier years depended on investors believing in its advanced driving and robotaxi products, which still have to turn into meaningful revenue."
+ ],
+ "bull": "Advanced systems and robotaxis reach volume production, restarting revenue growth on top of the steady EyeQ base.",
+ "bear": "Carmakers move to in-house or rival chips, and advanced programs are delayed."
+}

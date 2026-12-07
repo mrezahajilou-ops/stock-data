@@ -1,0 +1,44 @@
+{
+ "t": "IRON",
+ "what": "Disc Medicine is a clinical-stage biotech developing treatments for blood disorders by targeting how the body makes heme and controls iron. Its lead drug, bitopertin, is being developed for erythropoietic protoporphyria (EPP), a rare disease that causes severe pain on exposure to sunlight.",
+ "customers": "No product revenue yet; future patients would be people with EPP and other rare blood disorders, treated by hematologists and paid by insurers.",
+ "money": [
+  [
+   "Product revenue",
+   "none",
+   "No approved products"
+  ],
+  [
+   "Pipeline",
+   "main value",
+   "Bitopertin in EPP; selcodebart (DISC-0974) in anemia of myelofibrosis; DISC-3405"
+  ],
+  [
+   "Cash",
+   "about $683 million",
+   "Cash and investments at September 30, 2026"
+  ]
+ ],
+ "moat": "A pipeline built around heme and iron biology with several shots on goal, and orphan-disease markets where an approved drug faces little direct competition.",
+ "rivals": [],
+ "risks": [
+  "In February 2026 the FDA issued a Complete Response Letter rejecting accelerated approval of bitopertin, asking for results of the Phase 3 APOLLO study",
+  "Approval now depends on APOLLO, with an FDA decision expected only by mid-2027 if the data are positive",
+  "Losses of about $243 million over the last twelve months will continue without product revenue",
+  "Rare-disease markets are small, so pricing and patient identification matter a great deal"
+ ],
+ "opportunities": [
+  "Topline APOLLO data were expected in the fourth quarter of 2026, with a response to the FDA planned by year-end",
+  "The FDA agreed that bitopertin significantly lowers PPIX, the toxic molecule behind EPP",
+  "Selcodebart could move into pivotal trials in 2027"
+ ],
+ "watch": "APOLLO topline results, the timing of the FDA resubmission, and the next development steps for selcodebart.",
+ "updated": "2026-12",
+ "view": [
+  "EPP patients cannot spend more than minutes in sunlight without burning pain, because a molecule called protoporphyrin IX builds up in their blood and skin. Bitopertin, licensed from Roche in 2021, blocks a glycine transporter to reduce how much of that molecule the body produces, which is why lowering PPIX is the central measure in its trials.",
+  "The February 2026 setback was about evidence, not safety: the FDA accepted that bitopertin lowers PPIX but said the completed trials did not show that the drop translates into more time in sunlight, so accelerated approval was not possible. Disc then aligned with the agency that a successful Phase 3 APOLLO study can support a traditional approval, pushing a decision to about mid-2027.",
+  "With a market value of about $4 billion and about $683 million in cash, investors are valuing the pipeline at roughly $3.3 billion. Rare-disease biotechs in US market history have often re-rated sharply on a single pivotal readout, and APOLLO is that readout for Disc."
+ ],
+ "bull": "APOLLO succeeds, bitopertin is approved in 2027, and selcodebart adds a second late-stage program.",
+ "bear": "APOLLO fails to show clinical benefit, delaying or ending bitopertin’s path in EPP."
+}

@@ -1,0 +1,48 @@
+{
+ "t": "ELVN",
+ "what": "Enliven Therapeutics is a clinical-stage biotech developing small-molecule cancer drugs. Its lead drug, ELVN-001, is a highly selective inhibitor of the BCR::ABL protein that drives chronic myeloid leukemia (CML), designed for patients whose disease has come back or who could not tolerate earlier treatments.",
+ "customers": "No product revenue yet; future buyers would be hematologists and cancer centers treating CML, paid by insurers and health systems.",
+ "money": [
+  [
+   "Product revenue",
+   "none",
+   "No approved products"
+  ],
+  [
+   "Pipeline",
+   "main value",
+   "ELVN-001 in CML, moving into a Phase 3 trial"
+  ],
+  [
+   "Cash",
+   "about $884 million",
+   "Cash and investments at September 30, 2026"
+  ]
+ ],
+ "moat": "A drug designed to bind the active site of BCR::ABL with high selectivity, early data in heavily pretreated patients, and a cash balance that funds development for several years.",
+ "rivals": [
+  "Novartis|NVS",
+  "Takeda|TAK",
+  "Terns Pharmaceuticals|TERN"
+ ],
+ "risks": [
+  "Everything rests on one drug, ELVN-001, which is still in clinical trials",
+  "CML already has several effective drugs, including asciminib from Novartis, so a new drug must show clear advantages",
+  "Phase 3 trials are long and expensive, and results can differ from early-stage data",
+  "Losses of about $113 million over the last twelve months will continue until a product is approved"
+ ],
+ "opportunities": [
+  "Updated Phase 1 data in June 2026 showed a 61% overall major molecular response rate in the 80 mg once-daily cohort",
+  "The company reported alignment with the FDA on key parts of the Phase 3 ENABLE-2 design",
+  "Responses were reported as comparable whether or not patients had taken asciminib before"
+ ],
+ "watch": "Start and enrollment of the Phase 3 ENABLE-2 trial, longer-term safety and response data, and cash burn.",
+ "updated": "2026-12",
+ "view": [
+  "Chronic myeloid leukemia was the first cancer transformed by a targeted pill: imatinib turned it into a manageable disease for most patients in the early 2000s. The patients Enliven targets are those whose disease returns or who cannot tolerate the existing drugs, and that group keeps growing as patients live longer on treatment.",
+  "ELVN-001 is an ATP-competitive inhibitor, the same broad class as older CML drugs, but built to be far more selective so that it hits BCR::ABL without the off-target effects that limit some earlier drugs. Early trial data have shown good response rates in heavily pretreated patients, including those already given asciminib, the newest standard.",
+  "With no revenue, Enliven has no earnings to value; its market value of about $4 billion against about $884 million of cash means investors are paying roughly $3 billion for the chance that ELVN-001 wins approval and takes share. Single-asset biotechs in US market history have often moved 50% or more on one trial readout, in either direction."
+ ],
+ "bull": "Phase 3 confirms the early data and ELVN-001 becomes a preferred option for previously treated CML patients.",
+ "bear": "Phase 3 results disappoint or safety issues appear, leaving the company without a second major program."
+}

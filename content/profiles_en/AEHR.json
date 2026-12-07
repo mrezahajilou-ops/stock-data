@@ -1,0 +1,37 @@
+{
+ "t": "AEHR",
+ "what": "Aehr Test Systems makes equipment that tests and burns in semiconductors, stressing chips at high temperature to find early failures before they are used. Its FOX systems test whole wafers, single dies and packaged parts, used for silicon carbide power chips in electric vehicles, AI processors, hard-drive components and photonics.",
+ "customers": "Semiconductor makers and test service companies, with a small number of customers making up most sales.",
+ "money": [
+  [
+   "Test and burn-in systems",
+   "majority",
+   "FOX wafer-level and package-level systems"
+  ],
+  [
+   "Consumables and service",
+   "rest",
+   "WaferPak and DiePak contactors and support"
+  ],
+  [
+   "Net result",
+   "$7 million net loss",
+   "Fiscal year to May 2026, on revenue of $50 million"
+  ]
+ ],
+ "moat": "Specialized wafer-level burn-in technology with few direct competitors at scale.",
+ "rivals": [
+  "Advantest",
+  "Teradyne|TER",
+  "FormFactor|FORM",
+  "Cohu|COHU"
+ ],
+ "risks": [
+  "Heavy dependence on a few customers",
+  "Slowdown in electric-vehicle silicon carbide demand",
+  "Lumpy, order-driven revenue",
+  "Uncertain adoption in AI chip testing"
+ ],
+ "watch": "Watch new orders from AI chip customers and recovery in silicon carbide demand.",
+ "updated": "2026-12"
+}

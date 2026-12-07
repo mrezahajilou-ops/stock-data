@@ -1,0 +1,36 @@
+{
+ "t": "UPST",
+ "what": "Upstart runs an AI lending marketplace. Its models assess borrowers for personal loans, auto loans and home equity lines of credit; banks and credit unions fund the loans or buy them, and Upstart earns fees for referrals and platform services. It has also held some loans on its own balance sheet.",
+ "customers": "Consumers seeking loans, and the banks, credit unions and institutional investors that fund them.",
+ "money": [
+  [
+   "Fees",
+   "most of revenue",
+   "Referral, platform and servicing fees from lending partners"
+  ],
+  [
+   "Interest and other",
+   "smaller",
+   "Interest on loans held and fair-value changes"
+  ],
+  [
+   "Revenue",
+   "$1.04 billion",
+   "2025; net income $54 million"
+  ]
+ ],
+ "moat": "Large dataset of loan outcomes used to train its underwriting models, plus automated approval.",
+ "rivals": [
+  "LendingClub",
+  "SoFi|SOFI",
+  "Pagaya|PGY"
+ ],
+ "risks": [
+  "Dependence on outside funding from banks and investors",
+  "Credit losses in a weak economy",
+  "Regulation of AI-based lending",
+  "Interest-rate changes reducing loan demand"
+ ],
+ "watch": "Watch loan volumes, funding commitments and conversion rates.",
+ "updated": "2026-12"
+}

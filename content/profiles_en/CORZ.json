@@ -1,0 +1,37 @@
+{
+ "t": "CORZ",
+ "what": "Core Scientific builds and runs large data centers for power-hungry computing. It leases high-density space to AI and high-performance computing customers and mines bitcoin for its own account. At the end of 2025 it owned or leased ten data centers in seven US states with about 1.4 gigawatts of power capacity.",
+ "customers": "AI cloud companies such as CoreWeave that lease capacity for years, and the bitcoin network for its mining.",
+ "money": [
+  [
+   "Colocation for AI and HPC",
+   "growing",
+   "Long-term leases of powered data center space"
+  ],
+  [
+   "Bitcoin mining",
+   "shrinking",
+   "Bitcoin earned by its own mining machines"
+  ],
+  [
+   "Revenue",
+   "$319 million",
+   "Year 2025, down from $511 million in 2024 as mining was reduced; net loss $289 million"
+  ]
+ ],
+ "moat": "Secured power and sites that are hard to find, now being converted into AI data centers under long contracts.",
+ "rivals": [
+  "IREN|IREN",
+  "Cipher Mining|CIFR",
+  "Applied Digital|APLD",
+  "TeraWulf|WULF"
+ ],
+ "risks": [
+  "Depends heavily on one large AI customer",
+  "Converting sites costs a lot and can run late",
+  "Bitcoin revenue moves with the bitcoin price",
+  "Results include large swings from warrants and other items"
+ ],
+ "watch": "Progress converting sites for AI customers, new lease signings, the bitcoin price and debt.",
+ "updated": "2026-12"
+}

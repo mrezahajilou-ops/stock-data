@@ -1,0 +1,37 @@
+{
+ "t": "AAOI",
+ "what": "Applied Optoelectronics designs and makes fiber-optic networking products, from lasers to complete transceivers, for internet data centers, cable TV networks, telecom and fiber-to-the-home, with factories in the US, Taiwan and China.",
+ "customers": "Large cloud and internet companies building data centers, and cable TV operators.",
+ "money": [
+  [
+   "Data center",
+   "the largest part",
+   "Optical transceivers for links inside AI and cloud data centers"
+  ],
+  [
+   "Cable TV",
+   "large",
+   "Amplifiers and optical equipment for cable networks"
+  ],
+  [
+   "Revenue",
+   "$456 million",
+   "Year 2025, up from $249 million in 2024; net loss $38 million"
+  ]
+ ],
+ "moat": "It makes its own lasers in house, which helps cost and supply for high-speed transceivers.",
+ "rivals": [
+  "Lumentum|LITE",
+  "Coherent|COHR",
+  "Fabrinet|FN",
+  "Innolight"
+ ],
+ "risks": [
+  "A few large customers make up most of sales",
+  "Orders swing sharply with data center spending",
+  "Price competition from Chinese makers",
+  "Building capacity requires large investments"
+ ],
+ "watch": "800G and faster transceiver orders, customer concentration, gross margin and US production ramp.",
+ "updated": "2026-12"
+}

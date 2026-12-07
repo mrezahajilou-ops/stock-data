@@ -1,0 +1,32 @@
+{
+ "t": "MARA",
+ "what": "MARA Holdings is one of the largest bitcoin miners in the world. It runs mining machines at its own and hosted data centers, holds a large bitcoin treasury, and is expanding into energy assets and AI/high-performance computing infrastructure.",
+ "customers": "The bitcoin network, which pays block rewards and transaction fees.",
+ "money": [
+  [
+   "Bitcoin mining",
+   "nearly all",
+   "Block rewards and fees"
+  ],
+  [
+   "Revenue",
+   "$907 million",
+   "Year 2025, up from $656 million in 2024; net loss $1.31 billion, mainly from the fall in the value of its bitcoin holdings"
+  ]
+ ],
+ "moat": "Scale in mining capacity and owned power sites.",
+ "rivals": [
+  "Riot Platforms|RIOT",
+  "CleanSpark|CLSK",
+  "Cipher Digital|CIFR",
+  "Hut 8|HUT"
+ ],
+ "risks": [
+  "Results swing with the bitcoin price",
+  "Mining difficulty keeps rising",
+  "Halving events cut rewards",
+  "Debt and share issuance"
+ ],
+ "watch": "Bitcoin price, hashrate, cost per bitcoin and AI infrastructure plans.",
+ "updated": "2026-12"
+}

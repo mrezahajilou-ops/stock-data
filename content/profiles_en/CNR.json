@@ -1,0 +1,37 @@
+{
+ "t": "CNR",
+ "what": "Core Natural Resources, formed by the 2025 merger of CONSOL Energy and Arch Resources, mines coal in the United States. It produces metallurgical coal for steelmaking and thermal coal for power plants, mainly from Appalachia, and owns stakes in two marine export terminals.",
+ "customers": "Steelmakers and power plants in the US, Asia, Europe and other regions.",
+ "money": [
+  [
+   "Metallurgical coal",
+   "large",
+   "Coking coal sold to steelmakers"
+  ],
+  [
+   "Thermal coal",
+   "large",
+   "Coal for power plants, much of it exported"
+  ],
+  [
+   "Revenue",
+   "$4.17 billion",
+   "Year 2025, after the merger; net loss $153 million"
+  ]
+ ],
+ "moat": "Large low-cost mines and its own export terminal capacity, which gives access to world markets.",
+ "rivals": [
+  "Alpha Metallurgical|AMR",
+  "Warrior Met Coal|HCC",
+  "Peabody|BTU",
+  "Alliance Resource|ARLP"
+ ],
+ "risks": [
+  "Coal prices swing with steel demand and energy markets",
+  "Power plants keep moving away from coal",
+  "Mine accidents and fires can halt production",
+  "Environmental rules and cleanup costs"
+ ],
+ "watch": "Coal prices, export volumes, mine restarts and cash returns to shareholders.",
+ "updated": "2026-12"
+}

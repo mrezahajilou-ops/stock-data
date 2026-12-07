@@ -1,0 +1,37 @@
+{
+ "t": "FLY",
+ "what": "Firefly Aerospace is a US space company. It builds and launches the Alpha rocket for small satellites, makes the Blue Ghost lunar lander, which landed on the Moon in 2025 under a NASA contract, and develops spacecraft and a medium launch vehicle with Northrop Grumman.",
+ "customers": "NASA, the US Department of Defense and Space Force, and commercial satellite companies.",
+ "money": [
+  [
+   "Spacecraft and lunar missions",
+   "the largest part",
+   "Blue Ghost missions and spacecraft contracts"
+  ],
+  [
+   "Launch",
+   "smaller",
+   "Alpha rocket launches"
+  ],
+  [
+   "Revenue",
+   "$160 million",
+   "Year 2025, up from $61 million in 2024; net loss $298 million"
+  ]
+ ],
+ "moat": "A successful lunar landing and government contracts that require years of track record and security clearances.",
+ "rivals": [
+  "Rocket Lab|RKLB",
+  "Intuitive Machines|LUNR",
+  "Redwire|RDW",
+  "SpaceX"
+ ],
+ "risks": [
+  "Rocket failures can delay programs and hurt reputation",
+  "Depends on NASA and defense budgets",
+  "Losses continue while it builds new vehicles",
+  "Fixed-price contracts can produce cost overruns"
+ ],
+ "watch": "Alpha launch success and cadence, new lunar mission contracts, backlog and cash burn.",
+ "updated": "2026-12"
+}

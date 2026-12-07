@@ -1,0 +1,37 @@
+{
+ "t": "DLO",
+ "what": "dLocal is a payments company that lets global businesses accept and send payments in emerging markets. Through one connection, merchants can take local cards, bank transfers, cash payments and mobile wallets in more than 40 countries across Latin America, Africa and Asia.",
+ "customers": "Large global companies such as streaming services, ride-hailing and delivery apps, online retailers and software firms that sell in emerging markets.",
+ "money": [
+  [
+   "Pay-ins",
+   "the largest part",
+   "Processing local payments from consumers"
+  ],
+  [
+   "Pay-outs",
+   "smaller",
+   "Sending money to drivers, sellers and contractors"
+  ],
+  [
+   "Revenue",
+   "$1.09 billion",
+   "Year 2025, up from $746 million in 2024; net income $197 million"
+  ]
+ ],
+ "moat": "Licenses and local payment connections in many hard-to-reach markets, built since 2016.",
+ "rivals": [
+  "Adyen",
+  "Stripe",
+  "PagSeguro|PAGS",
+  "StoneCo|STNE"
+ ],
+ "risks": [
+  "Depends on a few large customers",
+  "Currency controls and devaluation in markets such as Argentina",
+  "Fees per transaction are falling",
+  "Payments regulation in many countries"
+ ],
+ "watch": "Total payment volume, take rate, customer concentration and new markets.",
+ "updated": "2026-12"
+}

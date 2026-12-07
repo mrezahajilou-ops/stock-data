@@ -1,0 +1,32 @@
+{
+ "t": "RGTI",
+ "what": "Rigetti Computing builds superconducting quantum computers and the chips inside them, and offers access to its systems over the cloud and through sales of on-premises systems.",
+ "customers": "Government research agencies, national labs, universities and companies exploring quantum computing.",
+ "money": [
+  [
+   "Research contracts and system sales",
+   "all",
+   "Government contracts, quantum system sales and cloud access"
+  ],
+  [
+   "Revenue",
+   "$7 million",
+   "Year 2025; net loss $216 million"
+  ]
+ ],
+ "moat": "Its own chip fabrication facility and years of work on superconducting qubits.",
+ "rivals": [
+  "IonQ|IONQ",
+  "D-Wave Quantum|QBTS",
+  "IBM|IBM",
+  "Quantum Computing Inc|QUBT"
+ ],
+ "risks": [
+  "Quantum computers are not yet useful for most commercial problems",
+  "Very small revenue compared with its market value",
+  "Large tech companies spend far more on quantum research",
+  "Depends on government research funding"
+ ],
+ "watch": "Qubit count and error rates, new system sales, government contracts and cash.",
+ "updated": "2026-12"
+}

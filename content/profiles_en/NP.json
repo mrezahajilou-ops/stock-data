@@ -1,0 +1,32 @@
+{
+ "t": "NP",
+ "what": "Neptune Insurance is a US flood insurance agency that uses data and machine learning to price and sell policies. It sells primary and excess flood insurance and parametric earthquake insurance through a nationwide network of agents, on behalf of insurers and reinsurers that carry the risk and pay the claims.",
+ "customers": "Homeowners and businesses that want private flood coverage, often instead of or on top of the federal flood program, buying through insurance agents.",
+ "money": [
+  [
+   "Commissions and fees",
+   "nearly all",
+   "A share of the premiums on policies it writes for its insurance partners"
+  ],
+  [
+   "Revenue",
+   "$160 million",
+   "Year 2025, up from $119 million in 2024; net income $37 million"
+  ]
+ ],
+ "moat": "Pricing models built on years of flood data and an automated platform that agents can use in minutes; it takes no insurance risk itself.",
+ "rivals": [
+  "National Flood Insurance Program",
+  "Root|ROOT",
+  "Lemonade|LMND",
+  "HCI Group|HCI"
+ ],
+ "risks": [
+  "Depends on its insurance partners continuing to provide capacity",
+  "Large flood losses could make partners raise prices or leave",
+  "Changes to the federal flood program",
+  "Competition from other private flood insurers"
+ ],
+ "watch": "Policies in force, premium growth, loss ratios for its partners and retention.",
+ "updated": "2026-12"
+}

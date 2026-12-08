@@ -365,7 +365,7 @@ def chart_cfg(D, L):
 
 
 def ranges(L, default):
-    return ''.join('<button data-y="%d"%s>%s</button>' % (y, ' class="on"' if y == default else '', l)
+    return '<span class="rg">%s</span>' % ''.join('<button data-y="%d"%s>%s</button>' % (y, ' class="on"' if y == default else '', l)
                    for y, l in ((5, L['y5']), (10, L['y10']), (20, L['y20']), (0, L['all'])))
 
 

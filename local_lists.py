@@ -60,4 +60,106 @@ BR = {  # B3 (São Paulo)
     'IRBR3.SA': 'IRB Re', 'YDUQ3.SA': 'Yduqs', 'COGN3.SA': 'Cogna', 'GOAU4.SA': 'Metalúrgica Gerdau', 'DIRR3.SA': 'Direcional',
     'CURY3.SA': 'Cury', 'VIVA3.SA': 'Vivara', 'SLCE3.SA': 'SLC Agrícola', 'STBP3.SA': 'Santos Brasil', 'INTB3.SA': 'Intelbras',
 }
-MARKETS = {'jp': JP, 'kr': KR, 'br': BR}
+DE = {  # Xetra (DAX and the largest MDAX names)
+    'SAP.DE': 'SAP', 'SIE.DE': 'Siemens', 'ALV.DE': 'Allianz', 'DTE.DE': 'Deutsche Telekom', 'AIR.DE': 'Airbus', 'MUV2.DE': 'Munich Re',
+    'RHM.DE': 'Rheinmetall', 'SHL.DE': 'Siemens Healthineers', 'IFX.DE': 'Infineon', 'MBG.DE': 'Mercedes-Benz Group', 'BMW.DE': 'BMW',
+    'VOW3.DE': 'Volkswagen', 'P911.DE': 'Porsche AG', 'PAH3.DE': 'Porsche SE', 'BAS.DE': 'BASF', 'BAYN.DE': 'Bayer', 'DB1.DE': 'Deutsche Börse',
+    'DBK.DE': 'Deutsche Bank', 'CBK.DE': 'Commerzbank', 'DHL.DE': 'DHL Group', 'ADS.DE': 'Adidas', 'EOAN.DE': 'E.ON', 'RWE.DE': 'RWE',
+    'ENR.DE': 'Siemens Energy', 'HEI.DE': 'Heidelberg Materials', 'HNR1.DE': 'Hannover Rück', 'MRK.DE': 'Merck KGaA', 'MTX.DE': 'MTU Aero Engines',
+    'BEI.DE': 'Beiersdorf', 'HEN3.DE': 'Henkel', 'FRE.DE': 'Fresenius', 'FME.DE': 'Fresenius Medical Care', 'VNA.DE': 'Vonovia',
+    'SY1.DE': 'Symrise', 'CON.DE': 'Continental', 'QIA.DE': 'Qiagen', 'ZAL.DE': 'Zalando', 'G1A.DE': 'GEA Group', 'SRT3.DE': 'Sartorius',
+    'BNR.DE': 'Brenntag', 'DTG.DE': 'Daimler Truck', 'HOT.DE': 'Hochtief', 'TKA.DE': 'Thyssenkrupp', 'LHA.DE': 'Lufthansa', 'PUM.DE': 'Puma',
+    'TLX.DE': 'Talanx', 'HAG.DE': 'Hensoldt', 'R3NK.DE': 'Renk', 'KGX.DE': 'Kion', 'SCR.DE': 'Scout24', 'NEM.DE': 'Nemetschek',
+    'KNIN.DE': 'Knorr-Bremse', 'EVK.DE': 'Evonik', 'LEG.DE': 'LEG Immobilien', 'AIXA.DE': 'Aixtron', 'TMV.DE': 'TeamViewer', 'DHER.DE': 'Delivery Hero',
+}
+FR = {  # Euronext Paris (CAC 40 and large SBF 120 names)
+    'MC.PA': 'LVMH', 'OR.PA': "L'Oréal", 'RMS.PA': 'Hermès', 'TTE.PA': 'TotalEnergies', 'SAN.PA': 'Sanofi', 'AIR.PA': 'Airbus',
+    'SU.PA': 'Schneider Electric', 'AI.PA': 'Air Liquide', 'EL.PA': 'EssilorLuxottica', 'BNP.PA': 'BNP Paribas', 'SAF.PA': 'Safran',
+    'CS.PA': 'AXA', 'DG.PA': 'Vinci', 'KER.PA': 'Kering', 'RI.PA': 'Pernod Ricard', 'BN.PA': 'Danone', 'ACA.PA': 'Crédit Agricole',
+    'GLE.PA': 'Société Générale', 'ORA.PA': 'Orange', 'ENGI.PA': 'Engie', 'CAP.PA': 'Capgemini', 'SGO.PA': 'Saint-Gobain', 'LR.PA': 'Legrand',
+    'HO.PA': 'Thales', 'DSY.PA': 'Dassault Systèmes', 'VIE.PA': 'Veolia', 'PUB.PA': 'Publicis', 'ML.PA': 'Michelin', 'STLAP.PA': 'Stellantis',
+    'RNO.PA': 'Renault', 'CA.PA': 'Carrefour', 'EN.PA': 'Bouygues', 'AC.PA': 'Accor', 'URW.PA': 'Unibail-Rodamco-Westfield', 'ERF.PA': 'Eurofins Scientific',
+    'STMPA.PA': 'STMicroelectronics', 'TEP.PA': 'Teleperformance', 'EDEN.PA': 'Edenred', 'AM.PA': 'Dassault Aviation', 'BVI.PA': 'Bureau Veritas',
+    'SW.PA': 'Sodexo', 'ENX.PA': 'Euronext', 'ALO.PA': 'Alstom', 'AF.PA': 'Air France-KLM', 'GET.PA': 'Getlink', 'BOL.PA': 'Bolloré',
+    'RXL.PA': 'Rexel', 'SPIE.PA': 'Spie', 'IPN.PA': 'Ipsen', 'BIM.PA': 'bioMérieux', 'AMUN.PA': 'Amundi', 'NK.PA': 'Imerys',
+}
+IT = {  # Borsa Italiana (FTSE MIB)
+    'ENEL.MI': 'Enel', 'ISP.MI': 'Intesa Sanpaolo', 'UCG.MI': 'UniCredit', 'ENI.MI': 'Eni', 'RACE.MI': 'Ferrari', 'STLAM.MI': 'Stellantis',
+    'G.MI': 'Generali', 'PRY.MI': 'Prysmian', 'LDO.MI': 'Leonardo', 'MONC.MI': 'Moncler', 'TRN.MI': 'Terna', 'SRG.MI': 'Snam',
+    'MB.MI': 'Mediobanca', 'BAMI.MI': 'Banco BPM', 'BMPS.MI': 'Monte dei Paschi di Siena', 'FBK.MI': 'FinecoBank', 'PST.MI': 'Poste Italiane',
+    'TIT.MI': 'Telecom Italia', 'CPR.MI': 'Campari', 'STMMI.MI': 'STMicroelectronics', 'NEXI.MI': 'Nexi', 'A2A.MI': 'A2A', 'HER.MI': 'Hera',
+    'IG.MI': 'Italgas', 'AMP.MI': 'Amplifon', 'DIA.MI': 'DiaSorin', 'REC.MI': 'Recordati', 'INW.MI': 'Inwit', 'BPE.MI': 'BPER Banca',
+    'IVG.MI': 'Iveco Group', 'BZU.MI': 'Buzzi', 'TEN.MI': 'Tenaris', 'AZM.MI': 'Azimut', 'UNI.MI': 'Unipol', 'PIRC.MI': 'Pirelli',
+    'SPM.MI': 'Saipem', 'LTMC.MI': 'Lottomatica', 'BC.MI': 'Brunello Cucinelli', 'BMED.MI': 'Banca Mediolanum', 'MFEB.MI': 'MFE-MediaForEurope',
+    'AVIO.MI': 'Avio', 'FCT.MI': 'Fincantieri', 'BGN.MI': 'Banca Generali', 'ERG.MI': 'ERG', 'WBD.MI': 'Webuild',
+}
+ES = {  # Bolsa de Madrid (IBEX 35)
+    'ITX.MC': 'Inditex', 'SAN.MC': 'Banco Santander', 'IBE.MC': 'Iberdrola', 'BBVA.MC': 'BBVA', 'CABK.MC': 'CaixaBank', 'TEF.MC': 'Telefónica',
+    'FER.MC': 'Ferrovial', 'AENA.MC': 'Aena', 'AMS.MC': 'Amadeus', 'REP.MC': 'Repsol', 'ELE.MC': 'Endesa', 'NTGY.MC': 'Naturgy',
+    'CLNX.MC': 'Cellnex', 'IAG.MC': 'IAG', 'ACS.MC': 'ACS', 'SAB.MC': 'Banco Sabadell', 'BKT.MC': 'Bankinter', 'MAP.MC': 'Mapfre',
+    'GRF.MC': 'Grifols', 'RED.MC': 'Redeia', 'ENG.MC': 'Enagás', 'ANA.MC': 'Acciona', 'ANE.MC': 'Acciona Energía', 'MRL.MC': 'Merlin Properties',
+    'IDR.MC': 'Indra', 'LOG.MC': 'Logista', 'MTS.MC': 'ArcelorMittal', 'ACX.MC': 'Acerinox', 'FDR.MC': 'Fluidra', 'COL.MC': 'Inmobiliaria Colonial',
+    'SLR.MC': 'Solaria', 'ROVI.MC': 'Laboratorios Rovi', 'UNI.MC': 'Unicaja', 'PUIG.MC': 'Puig', 'SCYR.MC': 'Sacyr',
+}
+MX = {  # Bolsa Mexicana de Valores (S&P/BMV IPC)
+    'WALMEX.MX': 'Walmart de México', 'AMXB.MX': 'América Móvil', 'GFNORTEO.MX': 'Banorte', 'FEMSAUBD.MX': 'FEMSA', 'GMEXICOB.MX': 'Grupo México',
+    'CEMEXCPO.MX': 'Cemex', 'BIMBOA.MX': 'Grupo Bimbo', 'GAPB.MX': 'Grupo Aeroportuario del Pacífico', 'ASURB.MX': 'Grupo Aeroportuario del Sureste',
+    'OMAB.MX': 'OMA (Aeropuertos del Centro Norte)', 'KOFUBL.MX': 'Coca-Cola FEMSA', 'AC.MX': 'Arca Continental', 'GCARSOA1.MX': 'Grupo Carso',
+    'TLEVISACPO.MX': 'Televisa', 'ORBIA.MX': 'Orbia', 'KIMBERA.MX': 'Kimberly-Clark de México', 'ALSEA.MX': 'Alsea', 'LABB.MX': 'Genomma Lab',
+    'CHDRAUIB.MX': 'Chedraui', 'Q.MX': 'Quálitas', 'BBAJIOO.MX': 'BanBajío', 'GFINBURO.MX': 'Grupo Financiero Inbursa', 'MEGACPO.MX': 'Megacable',
+    'PINFRA.MX': 'Pinfra', 'VESTA.MX': 'Vesta', 'GCC.MX': 'GCC', 'CUERVO.MX': 'Becle (José Cuervo)', 'GRUMAB.MX': 'Gruma', 'LIVEPOLC-1.MX': 'Liverpool',
+    'RA.MX': 'Regional', 'BOLSAA.MX': 'Grupo BMV',
+}
+TR = {  # Borsa İstanbul (BIST 30 and large BIST 100 names)
+    'THYAO.IS': 'Türk Hava Yolları', 'ASELS.IS': 'Aselsan', 'BIMAS.IS': 'BİM', 'KCHOL.IS': 'Koç Holding', 'SAHOL.IS': 'Sabancı Holding',
+    'TUPRS.IS': 'Tüpraş', 'AKBNK.IS': 'Akbank', 'GARAN.IS': 'Garanti BBVA', 'ISCTR.IS': 'İş Bankası', 'YKBNK.IS': 'Yapı Kredi',
+    'EREGL.IS': 'Ereğli Demir Çelik', 'FROTO.IS': 'Ford Otosan', 'TOASO.IS': 'Tofaş', 'SISE.IS': 'Şişecam', 'TCELL.IS': 'Turkcell',
+    'TTKOM.IS': 'Türk Telekom', 'PGSUS.IS': 'Pegasus', 'ENKAI.IS': 'Enka İnşaat', 'KRDMD.IS': 'Kardemir', 'PETKM.IS': 'Petkim', 'SASA.IS': 'SASA',
+    'HEKTS.IS': 'Hektaş', 'EKGYO.IS': 'Emlak Konut GYO', 'ARCLK.IS': 'Arçelik', 'ULKER.IS': 'Ülker', 'MGROS.IS': 'Migros', 'TAVHL.IS': 'TAV Havalimanları',
+    'AEFES.IS': 'Anadolu Efes', 'CCOLA.IS': 'Coca-Cola İçecek', 'DOAS.IS': 'Doğuş Otomotiv', 'OYAKC.IS': 'Oyak Çimento', 'ASTOR.IS': 'Astor Enerji',
+    'VAKBN.IS': 'VakıfBank', 'HALKB.IS': 'Halkbank', 'TSKB.IS': 'TSKB', 'GUBRF.IS': 'Gübretaş', 'ALARK.IS': 'Alarko Holding', 'SOKM.IS': 'Şok Marketler',
+    'TTRAK.IS': 'Türk Traktör', 'ENJSA.IS': 'Enerjisa', 'MAVI.IS': 'Mavi', 'KOZAL.IS': 'Koza Altın', 'AKSEN.IS': 'Aksa Enerji', 'TKFEN.IS': 'Tekfen Holding',
+    'OTKAR.IS': 'Otokar', 'BRSAN.IS': 'Borusan Boru', 'CIMSA.IS': 'Çimsa', 'AGHOL.IS': 'AG Anadolu Grubu',
+}
+ID = {  # Bursa Efek Indonesia (IDX: LQ45 and the largest names)
+    'BBCA.JK': 'Bank Central Asia', 'BBRI.JK': 'Bank Rakyat Indonesia', 'BMRI.JK': 'Bank Mandiri', 'BBNI.JK': 'Bank Negara Indonesia',
+    'TLKM.JK': 'Telkom Indonesia', 'ASII.JK': 'Astra International', 'BYAN.JK': 'Bayan Resources', 'AMMN.JK': 'Amman Mineral', 'TPIA.JK': 'Chandra Asri',
+    'BREN.JK': 'Barito Renewables', 'DSSA.JK': 'Dian Swastatika Sentosa', 'UNVR.JK': 'Unilever Indonesia', 'ICBP.JK': 'Indofood CBP', 'INDF.JK': 'Indofood Sukses Makmur',
+    'KLBF.JK': 'Kalbe Farma', 'GOTO.JK': 'GoTo Gojek Tokopedia', 'AADI.JK': 'Adaro Andalan Indonesia', 'ADRO.JK': 'Alamtri Resources (Adaro)', 'PTBA.JK': 'Bukit Asam',
+    'ANTM.JK': 'Aneka Tambang', 'INCO.JK': 'Vale Indonesia', 'MDKA.JK': 'Merdeka Copper Gold', 'CPIN.JK': 'Charoen Pokphand Indonesia', 'UNTR.JK': 'United Tractors',
+    'ISAT.JK': 'Indosat Ooredoo Hutchison', 'EXCL.JK': 'XLSmart', 'SMGR.JK': 'Semen Indonesia', 'INKP.JK': 'Indah Kiat Pulp & Paper', 'MAPI.JK': 'Mitra Adiperkasa',
+    'AMRT.JK': 'Sumber Alfaria Trijaya (Alfamart)', 'PGAS.JK': 'Perusahaan Gas Negara', 'MEDC.JK': 'Medco Energi', 'ITMG.JK': 'Indo Tambangraya Megah',
+    'BRIS.JK': 'Bank Syariah Indonesia', 'ARTO.JK': 'Bank Jago', 'EMTK.JK': 'Elang Mahkota Teknologi', 'JPFA.JK': 'Japfa Comfeed', 'HMSP.JK': 'HM Sampoerna',
+    'GGRM.JK': 'Gudang Garam', 'CUAN.JK': 'Petrindo Jaya Kreasi', 'PANI.JK': 'Pantai Indah Kapuk Dua', 'MYOR.JK': 'Mayora Indah', 'BBTN.JK': 'Bank Tabungan Negara',
+    'JSMR.JK': 'Jasa Marga', 'ACES.JK': 'Aspirasi Hidup Indonesia', 'MTEL.JK': 'Dayamitra Telekomunikasi (Mitratel)', 'TOWR.JK': 'Sarana Menara Nusantara',
+}
+VN = {  # HOSE (VN30 and the largest names)
+    'VCB.VN': 'Vietcombank', 'BID.VN': 'BIDV', 'CTG.VN': 'VietinBank', 'TCB.VN': 'Techcombank', 'MBB.VN': 'Ngân hàng Quân đội (MB)',
+    'VPB.VN': 'VPBank', 'ACB.VN': 'Ngân hàng Á Châu (ACB)', 'HPG.VN': 'Hòa Phát', 'VHM.VN': 'Vinhomes', 'VIC.VN': 'Vingroup', 'VRE.VN': 'Vincom Retail',
+    'VNM.VN': 'Vinamilk', 'MSN.VN': 'Masan', 'FPT.VN': 'FPT', 'MWG.VN': 'Thế Giới Di Động', 'GAS.VN': 'PV Gas', 'PLX.VN': 'Petrolimex',
+    'POW.VN': 'PV Power', 'SAB.VN': 'Sabeco', 'GVR.VN': 'Tập đoàn Cao su Việt Nam', 'SSI.VN': 'Chứng khoán SSI', 'VJC.VN': 'Vietjet Air',
+    'HDB.VN': 'HDBank', 'STB.VN': 'Sacombank', 'SHB.VN': 'SHB', 'TPB.VN': 'TPBank', 'LPB.VN': 'LPBank', 'BCM.VN': 'Becamex IDC', 'BVH.VN': 'Bảo Việt',
+    'SSB.VN': 'SeABank', 'VIB.VN': 'VIB', 'DGC.VN': 'Hóa chất Đức Giang', 'PNJ.VN': 'PNJ', 'REE.VN': 'REE', 'KDH.VN': 'Khang Điền', 'NVL.VN': 'Novaland',
+    'DIG.VN': 'DIC Corp', 'VND.VN': 'Chứng khoán VNDirect', 'GMD.VN': 'Gemadept', 'VCI.VN': 'Chứng khoán Vietcap', 'EIB.VN': 'Eximbank', 'MSB.VN': 'MSB',
+}
+SA = {  # Saudi Exchange (Tadawul)
+    '2222.SR': 'أرامكو السعودية', '1120.SR': 'مصرف الراجحي', '1180.SR': 'البنك الأهلي السعودي', '2010.SR': 'سابك', '7010.SR': 'إس تي سي',
+    '1211.SR': 'معادن', '1150.SR': 'مصرف الإنماء', '1010.SR': 'بنك الرياض', '1060.SR': 'البنك السعودي الأول', '1140.SR': 'بنك البلاد',
+    '2082.SR': 'أكوا باور', '5110.SR': 'السعودية للكهرباء', '2280.SR': 'المراعي', '4013.SR': 'مجموعة د. سليمان الحبيب', '7020.SR': 'موبايلي',
+    '1050.SR': 'البنك السعودي الفرنسي', '1080.SR': 'البنك العربي الوطني', '2020.SR': 'سابك للمغذيات الزراعية', '4190.SR': 'جرير', '4002.SR': 'المواساة',
+    '2050.SR': 'صافولا', '4300.SR': 'دار الأركان', '4280.SR': 'المملكة القابضة', '2310.SR': 'سبكيم', '1030.SR': 'البنك السعودي للاستثمار',
+    '8010.SR': 'التعاونية', '4164.SR': 'النهدي', '2290.SR': 'ينساب', '4003.SR': 'إكسترا', '1111.SR': 'مجموعة تداول', '7203.SR': 'علم',
+    '2223.SR': 'لوبريف', '4142.SR': 'كابلات الرياض', '4263.SR': 'سال السعودية للخدمات اللوجستية', '1303.SR': 'الصناعات الكهربائية',
+    '7202.SR': 'سلوشنز', '2350.SR': 'كيان السعودية', '1020.SR': 'بنك الجزيرة', '4001.SR': 'أسواق العثيم', '2081.SR': 'الخريف لتقنية المياه',
+    '1810.SR': 'سيرا القابضة', '4030.SR': 'البحري', '3030.SR': 'أسمنت السعودية', '2330.SR': 'المتقدمة', '4250.SR': 'جبل عمر',
+}
+AE = {  # Abu Dhabi Securities Exchange and Dubai Financial Market
+    'IHC.AE': 'العالمية القابضة', 'FAB.AE': 'بنك أبوظبي الأول', 'EMAAR.AE': 'إعمار العقارية', 'ENBD.AE': 'الإمارات دبي الوطني',
+    'ADNOCGAS.AE': 'أدنوك للغاز', 'EAND.AE': 'إي آند', 'TAQA.AE': 'طاقة', 'ALDAR.AE': 'الدار العقارية', 'DIB.AE': 'بنك دبي الإسلامي',
+    'ADCB.AE': 'بنك أبوظبي التجاري', 'ADIB.AE': 'مصرف أبوظبي الإسلامي', 'DEWA.AE': 'هيئة كهرباء ومياه دبي', 'ADNOCDRILL.AE': 'أدنوك للحفر',
+    'BOROUGE.AE': 'بروج', 'ADPORTS.AE': 'موانئ أبوظبي', 'SALIK.AE': 'سالك', 'AIRARABIA.AE': 'العربية للطيران', 'EMAARDEV.AE': 'إعمار للتطوير',
+    'ADNOCLS.AE': 'أدنوك للإمداد والخدمات', 'ADNOCDIST.AE': 'أدنوك للتوزيع', 'PUREHEALTH.AE': 'بيورهيلث', 'MULTIPLY.AE': 'ملتيبلاي',
+    'TECOM.AE': 'تيكوم', 'PARKIN.AE': 'باركن', 'EMPOWER.AE': 'إمباور', 'ALPHADHABI.AE': 'ألفا ظبي', 'DU.AE': 'دو', 'AGTHIA.AE': 'أغذية',
+    'FERTIGLB.AE': 'فيرتيغلوب', 'DFM.AE': 'سوق دبي المالي', 'MASQ.AE': 'بنك المشرق', 'CBD.AE': 'بنك دبي التجاري', 'ADNH.AE': 'أبوظبي الوطنية للفنادق',
+}
+MARKETS = {'jp': JP, 'kr': KR, 'br': BR, 'de': DE, 'fr': FR, 'it': IT, 'es': ES, 'mx': MX, 'tr': TR, 'id': ID, 'vn': VN, 'sa': SA, 'ae': AE}

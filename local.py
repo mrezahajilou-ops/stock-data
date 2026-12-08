@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""End-of-day data for the local exchanges of the language sites (Tokyo, Seoul, São Paulo).
+"""End-of-day data for the local exchanges of the language sites (Tokyo, Seoul, São Paulo; from Dec 2026 also Frankfurt,
+Paris, Milan, Madrid, Mexico City, Istanbul, Jakarta, Ho Chi Minh City, Riyadh and Abu Dhabi/Dubai).
 
 Source: Yahoo Finance (quoteSummary, fundamentals time series, chart) with the same session/crumb as estimates.py.
 Prices are end-of-day; all money values are in the company's own trading currency (JPY, KRW, BRL).
@@ -11,7 +12,8 @@ import estimates as Y
 from local_lists import MARKETS
 
 OUT = os.path.join(Y.ROOT, 'local')
-CUR = {'jp': 'JPY', 'kr': 'KRW', 'br': 'BRL'}
+CUR = {'jp': 'JPY', 'kr': 'KRW', 'br': 'BRL', 'de': 'EUR', 'fr': 'EUR', 'it': 'EUR', 'es': 'EUR', 'mx': 'MXN', 'tr': 'TRY',
+       'id': 'IDR', 'vn': 'VND', 'sa': 'SAR', 'ae': 'AED'}
 FLOW = ['TotalRevenue', 'OperatingIncome', 'NetIncomeCommonStockholders', 'OperatingCashFlow', 'CapitalExpenditure',
         'FreeCashFlow', 'DilutedEPS', 'CashDividendsPaid', 'GrossProfit']
 BAL = ['CashCashEquivalentsAndShortTermInvestments', 'TotalDebt', 'StockholdersEquity', 'TotalAssets']

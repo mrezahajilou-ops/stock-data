@@ -1,11 +1,25 @@
 {
  "items": [
   {
+   "id": "btc-quantum-dec8",
+   "t": "2026-12-08T11:15:00Z",
+   "text": "Bitcoin trades near $47,600 after a 20% slide this month to a two-year low as quantum-computing fears over its encryption intensified; developers target end-January 2027 for quantum-resistant drafts.",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/08/while-bitcoin-races-to-address-quantum-risk-only-8-of-european-banks-have-a-plan-in-motion"
+  },
+  {
    "id": "crwv-bkv-premarket-dec8",
    "t": "2026-12-08T10:30:00Z",
    "text": "$CRWV +5.07% premarket after Monday's fall on its share and pre-funded warrant issue plus an extra $3B investment from Jane Street. $BKV +11.67% after withdrawing a proposed $475M stock offering, citing adverse market conditions.",
    "src": "Benzinga",
    "url": "https://www.benzinga.com/markets/equities/26/12/63943636/stock-market-today-dow-jones-sp-500-futures-rise-as-iran-signals-hormuz-offer-bessent-flags-zero-iran-oil-revenue-tol-bkv-lulu-in-focus"
+  },
+  {
+   "id": "nvda-premarket-dec8",
+   "t": "2026-12-08T10:02:00Z",
+   "text": "$NVDA +1.4% premarket after shedding over 16% in the last four sessions. The 10-Q is delayed while Nvidia evaluates internal controls; Huang is to appear before the House intelligence committee on Dec 10.",
+   "src": "Reuters",
+   "url": "https://d2233.cms.socastsrm.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"
   },
   {
    "id": "us-futures-dec8",
@@ -2129,5 +2143,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-08T11:01:01Z"
+ "updated": "2026-12-08T11:30:36Z"
 }

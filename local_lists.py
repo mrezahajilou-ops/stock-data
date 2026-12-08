@@ -161,4 +161,23 @@ AE = {  # Dubai Financial Market (the data source has no Abu Dhabi Securities Ex
     'ALANSARI.AE': 'الأنصاري للخدمات المالية', 'DTC.AE': 'تاكسي دبي', 'TALABAT.AE': 'طلبات', 'SPINNEYS.AE': 'سبينيس', 'AJMANBANK.AE': 'مصرف عجمان',
     'GULFNAV.AE': 'الخليج للملاحة', 'SHUAA.AE': 'شعاع كابيتال', 'DIN.AE': 'دبي للتأمين', 'ASM.AE': 'المزايا القابضة', 'TABREED.AE': 'تبريد',
 }
-MARKETS = {'jp': JP, 'kr': KR, 'br': BR, 'de': DE, 'fr': FR, 'it': IT, 'es': ES, 'mx': MX, 'tr': TR, 'id': ID, 'vn': VN, 'sa': SA, 'ae': AE}
+CH = {  # SIX Swiss Exchange (SMI and the largest SMIM names)
+    'NESN.SW': 'Nestlé', 'ROG.SW': 'Roche', 'NOVN.SW': 'Novartis', 'UBSG.SW': 'UBS', 'ZURN.SW': 'Zurich Insurance', 'ABBN.SW': 'ABB',
+    'CFR.SW': 'Richemont', 'LONN.SW': 'Lonza', 'SIKA.SW': 'Sika', 'HOLN.SW': 'Holcim', 'ALC.SW': 'Alcon', 'GIVN.SW': 'Givaudan',
+    'SREN.SW': 'Swiss Re', 'PGHN.SW': 'Partners Group', 'SCMN.SW': 'Swisscom', 'GEBN.SW': 'Geberit', 'SLHN.SW': 'Swiss Life',
+    'KNIN.SW': 'Kühne+Nagel', 'LOGN.SW': 'Logitech', 'SOON.SW': 'Sonova', 'SGSN.SW': 'SGS', 'STMN.SW': 'Straumann', 'SCHP.SW': 'Schindler',
+    'BAER.SW': 'Julius Bär', 'EMSN.SW': 'EMS-Chemie', 'LISN.SW': 'Lindt & Sprüngli', 'VACN.SW': 'VAT Group', 'SDZ.SW': 'Sandoz',
+    'AMRZ.SW': 'Amrize', 'GALD.SW': 'Galderma', 'HBAN.SW': 'Helvetia Baloise', 'SPSN.SW': 'Swiss Prime Site', 'PSPN.SW': 'PSP Swiss Property',
+    'BARN.SW': 'Barry Callebaut', 'TEMN.SW': 'Temenos', 'AVOL.SW': 'Avolta', 'CLN.SW': 'Clariant', 'ADEN.SW': 'Adecco', 'BUCN.SW': 'Bucher Industries',
+    'SQN.SW': 'Swissquote', 'FHZN.SW': 'Flughafen Zürich', 'DKSH.SW': 'DKSH', 'BEAN.SW': 'Belimo', 'BANB.SW': 'Bachem', 'SFZN.SW': 'Siegfried',
+}
+AT = {  # Wiener Börse (ATX and prime market)
+    'EBS.VI': 'Erste Group', 'OMV.VI': 'OMV', 'VER.VI': 'Verbund', 'BG.VI': 'BAWAG Group', 'RBI.VI': 'Raiffeisen Bank International',
+    'ANDR.VI': 'Andritz', 'VIG.VI': 'Vienna Insurance Group', 'WIE.VI': 'Wienerberger', 'EVN.VI': 'EVN', 'TKA.VI': 'Telekom Austria',
+    'VOE.VI': 'voestalpine', 'UQA.VI': 'Uniqa', 'CAI.VI': 'CA Immobilien', 'POST.VI': 'Österreichische Post', 'LNZ.VI': 'Lenzing',
+    'DOC.VI': 'DO & CO', 'MMK.VI': 'Mayr-Melnhof Karton', 'SBO.VI': 'SBO', 'PAL.VI': 'Palfinger', 'ATS.VI': 'AT&S', 'FACC.VI': 'FACC',
+    'FLU.VI': 'Flughafen Wien', 'STR.VI': 'Strabag', 'RHIM.VI': 'RHI Magnesita', 'AGR.VI': 'Agrana', 'ZAG.VI': 'Zumtobel',
+    'SEM.VI': 'Semperit', 'ROS.VI': 'Rosenbauer', 'IIA.VI': 'Immofinanz', 'KTCG.VI': 'Kapsch TrafficCom', 'POS.VI': 'PORR', 'EAGB? ': '',
+}
+
+MARKETS = {'jp': JP, 'kr': KR, 'br': BR, 'de': DE, 'fr': FR, 'it': IT, 'es': ES, 'mx': MX, 'tr': TR, 'id': ID, 'vn': VN, 'sa': SA, 'ae': AE, 'ch': CH, 'at': AT}

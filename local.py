@@ -13,7 +13,7 @@ from local_lists import MARKETS
 
 OUT = os.path.join(Y.ROOT, 'local')
 CUR = {'jp': 'JPY', 'kr': 'KRW', 'br': 'BRL', 'de': 'EUR', 'fr': 'EUR', 'it': 'EUR', 'es': 'EUR', 'mx': 'MXN', 'tr': 'TRY',
-       'id': 'IDR', 'vn': 'VND', 'sa': 'SAR', 'ae': 'AED'}
+       'id': 'IDR', 'vn': 'VND', 'sa': 'SAR', 'ae': 'AED', 'ch': 'CHF', 'at': 'EUR'}
 FLOW = ['TotalRevenue', 'OperatingIncome', 'NetIncomeCommonStockholders', 'OperatingCashFlow', 'CapitalExpenditure',
         'FreeCashFlow', 'DilutedEPS', 'CashDividendsPaid', 'GrossProfit']
 BAL = ['CashCashEquivalentsAndShortTermInvestments', 'TotalDebt', 'StockholdersEquity', 'TotalAssets']

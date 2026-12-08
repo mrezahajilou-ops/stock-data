@@ -433,11 +433,13 @@ def hub(U, med, asof, L, M, F, h):
             '<section class="card"><h2>%s</h2><div class="tw"><table><thead><tr><th>%s</th><th>%s</th><th>%s</th><th>%s</th><th>%s</th><th>%s</th><th>%s</th></tr></thead>'
             '<tbody>%s</tbody></table></div><p class="note">%s</p></section>'
             '<section class="card"><h2>%s</h2>%s</section>'
-            '<section class="card"><h2>%s</h2><p>%s</p></section>'
+            '%s<section class="card"><h2>%s</h2><p>%s</p></section>'
             '<section class="card"><h2>%s</h2>%s</section><p class="dis">%s</p></article>'
             % (L['home'], M['hub_name'], M['h1'], T('hub_sub', date=fecha(asof), n=len(U)), intro,
                L['h_bymcap'], L['th_stock'], L['th_px'], L['th_day'], L['th_mcap'], L['th_pe'], L['th_pb'], L['th_dy'], rows, L['note_hub'],
-               L['h_bysec'], secs, L['h_us'], L['us_txt'], L['h_faq'], ''.join('<details><summary>%s</summary><p>%s</p></details>' % x for x in qa), L['dis_page']))
+               L['h_bysec'], secs,
+               ('<section class="card"><h2>%s</h2><div class="chips">%s</div></section>' % (M['sib_h'], ''.join('<a href="%s">%s</a>' % (u, e(n)) for u, n in M['sib'] if u != base))) if M.get('sib') else '',
+               L['h_us'], L['us_txt'], L['h_faq'], ''.join('<details><summary>%s</summary><p>%s</p></details>' % x for x in qa), L['dis_page']))
     title = M['title'].format(month=h['MONTH'])
     desc = T('hub_desc', n=len(U), exch=M['exch'], k=n_dy, date=fecha(asof))
     ld = [{'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [

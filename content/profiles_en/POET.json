@@ -1,0 +1,36 @@
+{
+ "t": "POET",
+ "what": "POET Technologies, incorporated in Ontario with operations in California, Singapore and Malaysia, designs photonic packaging based on its POET Optical Interposer. The platform integrates electronic and optical components on a single chip using wafer-level manufacturing, aiming to make optical engines for data-center transceivers at 800G, 1.6T and higher speeds cheaper to build.",
+ "customers": "Optical module makers and data-center equipment suppliers developing high-speed transceivers for AI networks.",
+ "money": [
+  [
+   "Product sales",
+   "small",
+   "Early sales of optical engines and samples"
+  ],
+  [
+   "Development",
+   "none",
+   "Mostly pre-revenue"
+  ],
+  [
+   "Revenue",
+   "$1 million",
+   "2025; net loss $63 million"
+  ]
+ ],
+ "moat": "Patented interposer platform that simplifies optical assembly.",
+ "rivals": [
+  "Lumentum|LITE",
+  "Coherent|COHR",
+  "Applied Optoelectronics|AAOI"
+ ],
+ "risks": [
+  "Turning design wins into volume orders",
+  "Continued losses and share dilution",
+  "Competition from much larger optical firms",
+  "Reliance on partners for manufacturing"
+ ],
+ "watch": "Watch volume production orders, revenue ramp and cash burn.",
+ "updated": "2026-12"
+}

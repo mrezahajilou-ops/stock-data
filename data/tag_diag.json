@@ -806,30 +806,6 @@
 "eps_diluted"
 ]
 },
-"ATEK": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"ATEKU": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"ATEKW": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "ATEX": {
 "candidates": {},
 "fy": 2026,
@@ -1429,14 +1405,6 @@
 "fy": 2025,
 "missing": [
 "revenue"
-]
-},
-"BKHA": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
 ]
 },
 "BKR": {
@@ -2699,6 +2667,13 @@
 "CYPH": {
 "candidates": {},
 "fy": 2025,
+"missing": [
+"revenue"
+]
+},
+"CYTOD": {
+"candidates": {},
+"fy": 2024,
 "missing": [
 "revenue"
 ]
@@ -5140,6 +5115,13 @@
 "revenue"
 ]
 },
+"LIVG": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"eps_diluted"
+]
+},
 "LMED": {
 "candidates": {},
 "fy": 2025,
@@ -6431,13 +6413,6 @@
 ]
 },
 "PALX": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"PASG": {
 "candidates": {},
 "fy": 2025,
 "missing": [
@@ -8905,6 +8880,13 @@
 "fy": 2023,
 "missing": [
 "revenue"
+]
+},
+"WQEY": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"eps_diluted"
 ]
 },
 "WRN": {

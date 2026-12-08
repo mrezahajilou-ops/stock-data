@@ -250,6 +250,21 @@ def fx_rate(cur, date):
     return (v, False) if v else (None, False)
 
 
+def fx_avg(cur, start, end):
+    """Average rate (units of cur per 1 USD) over a reporting period, for income and cash-flow figures.
+    Dec 2026: converting a whole year's revenue at the year-END rate turned exchange-rate swings into fake growth
+    (Spotify 2025: +24% shown, +9.7% reported in euros; Eni: +4.6% shown, -7.5% reported). Falls back to the
+    period-end rate when the history does not cover the period."""
+    h = FX_HIST.get(cur)
+    if h and start and end:
+        import bisect
+        i, j = bisect.bisect_left(h, (start, 0.0)), bisect.bisect_right(h, (end, float("inf")))
+        pts = [v for _, v in h[i:j] if v]
+        if len(pts) >= 20:
+            return len(pts) / sum(1.0 / v for v in pts), True
+    return fx_rate(cur, end)
+
+
 CUR_RE = re.compile(r"^([A-Z]{3})(/shares)?$")
 
 
@@ -303,7 +318,7 @@ def annual_series(facts, tags, kind, meta=None):
                     if abs(days(e9, f["start"])) <= 6 and 350 <= days(s9, f["end"]) <= 380:
                         rate = 1.0
                         if cur != "USD":
-                            rate, _ = fx_rate(cur, f["end"])
+                            rate, _ = fx_avg(cur, s9, f["end"])
                             if not rate:
                                 break
                         cands[f["end"]] = ((f["val"] + g["val"]) / rate, f["val"] / rate, g["val"] / rate, f.get("filed", ""))
@@ -322,7 +337,7 @@ def annual_series(facts, tags, kind, meta=None):
             fd = f.get("filed", "")
             val = f["val"]
             if cur != "USD":
-                rate, exact = fx_rate(cur, end)
+                rate, exact = fx_avg(cur, f.get("start"), end) if kind == "dur" else fx_rate(cur, end)
                 if not rate:
                     continue
                 val = val / rate

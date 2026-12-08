@@ -1,0 +1,81 @@
+"""Hand-written, page-specific additions (Dec 2026).
+
+Each site keeps files in <site>/content/page_extra/, one per page, named after the URL path with "/" -> "__"
+(/acciones/nvda/resultados-trimestrales/ -> acciones__nvda__resultados-trimestrales.json):
+
+    {"html": "<section class=\"card\">...</section>",       # inserted just before the page's FAQ block
+     "qa": [["question", "answer"], ...],                     # added at the top of the FAQ and of its FAQPage data
+     "faq_h": "Preguntas frecuentes",                         # heading if the page has no FAQ block yet
+     "until": "2027-03-31"}                                   # optional: after this date the file is ignored
+
+Used to answer, on a company's own page, what people actually search for (Search Console queries) with facts
+about that company. A page with no file is written exactly as before; nothing is ever removed from a page.
+"""
+import datetime
+import html as H
+import json
+import os
+import re
+
+_CACHE = {}
+
+
+def _load(cdir):
+    if cdir not in _CACHE:
+        m = {}
+        if os.path.isdir(cdir):
+            for f in os.listdir(cdir):
+                if f.endswith('.json'):
+                    try:
+                        m['/' + f[:-5].replace('__', '/').strip('/') + '/'] = json.load(open(os.path.join(cdir, f), encoding='utf-8'))
+                    except Exception as ex:
+                        print('page_extra: bad file', f, ex)
+        _CACHE[cdir] = m
+    return _CACHE[cdir]
+
+
+def _strip(s):
+    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', H.unescape(s))).strip()
+
+
+def apply(url, doc, cdir):
+    x = _load(cdir).get(url)
+    if not x:
+        return doc
+    if x.get('until') and str(datetime.date.today()) > x['until']:
+        return doc
+    add, qa = x.get('html', ''), [tuple(q) for q in x.get('qa', [])]
+    det = ''.join('<details><summary>%s</summary><p>%s</p></details>' % q for q in qa)
+    # the FAQ block: the last card whose heading is directly followed by <details>
+    faq = None
+    for m in re.finditer(r'<section class="card"><h2>[^<]*</h2>(?=<details>)', doc):
+        faq = m
+    if faq:
+        doc = doc[:faq.start()] + add + doc[faq.start():faq.end()] + det + doc[faq.end():]
+    else:
+        blk = add + ('<section class="card"><h2>%s</h2>%s</section>' % (x.get('faq_h', 'FAQ'), det) if qa else '')
+        i = doc.find('<p class="dis">')
+        if i < 0:
+            i = doc.find('</article>')
+        if i < 0:
+            print('page_extra: no place to insert on', url)
+            return doc
+        doc = doc[:i] + blk + doc[i:]
+    if qa:
+        ents = [{'@type': 'Question', 'name': _strip(q), 'acceptedAnswer': {'@type': 'Answer', 'text': _strip(a)}} for q, a in qa]
+        done = False
+        for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', doc, flags=re.S):
+            try:
+                j = json.loads(m.group(1))
+            except Exception:
+                continue
+            if isinstance(j, dict) and j.get('@type') == 'FAQPage':
+                j['mainEntity'] = ents + j.get('mainEntity', [])
+                doc = doc[:m.start(1)] + json.dumps(j, ensure_ascii=False) + doc[m.end(1):]
+                done = True
+                break
+        if not done:
+            s = '<script type="application/ld+json">%s</script>' % json.dumps(
+                {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': ents}, ensure_ascii=False)
+            doc = doc.replace('</head>', s + '</head>', 1)
+    return doc

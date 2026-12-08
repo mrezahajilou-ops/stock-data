@@ -570,6 +570,8 @@ function bars(out,price){
     s+='<line x1="'+x+'" x2="'+x+'" y1="4" y2="138" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/>'+
        '<text x="'+x+'" y="150" text-anchor="'+a+'" direction="rtl" fill="#fff" font-size="13" font-family="Vazirmatn,Tahoma">قیمت فعلی '+plain(price)+'</text>'}
   svg.innerHTML=s;
+  /* keep the current-price label inside the chart whatever the language direction */
+  try{var pt=svg.querySelector('text[y="150"]');if(pt){var bb=pt.getBBox(),x0=bb.x,wd=bb.width;if(!wd){wd=pt.textContent.length*7.3;var px0=+pt.getAttribute('x'),an=pt.getAttribute('text-anchor'),rtl=pt.getAttribute('direction')==='rtl';x0=an==='middle'?px0-wd/2:((an==='end')!==rtl)?px0-wd:px0}var dx=x0<2?2-x0:x0+wd>W-2?W-2-x0-wd:0;if(dx)pt.setAttribute('x',+pt.getAttribute('x')+dx)}}catch(e){}
 }
 function paywall(t){
   var login = LOGGED ? '' : '<a class="btn" style="background:transparent;border:1.5px solid var(--line);color:#fff!important" href="/account/login?return_url='+encodeURIComponent(location.pathname+'#'+t)+'">قبلاً خریدی؟ وارد حسابت شو</a>';

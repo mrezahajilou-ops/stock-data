@@ -1,32 +1,48 @@
 {
  "t": "JOBY",
- "what": "Joby Aviation is developing an all-electric air taxi that takes off and lands vertically (eVTOL). The aircraft is designed to carry a pilot and up to four passengers at up to 200 mph over routes of up to 100 miles. Joby plans to run its own air taxi services in cities, sell aircraft and expand into defense.",
- "customers": "Future passengers in cities such as New York, Los Angeles and Dubai, partners such as airlines and ride-hailing companies, and defense customers.",
+ "what": "Joby Aviation is developing an all-electric air taxi that takes off and lands vertically (eVTOL). The aircraft is designed to carry a pilot and up to four passengers at up to 200 mph over routes of up to about 100 miles. Joby plans to run its own air taxi service, has acquired the Blade passenger-flight business, and also works on defense contracts.",
+ "customers": "Today mainly Blade’s premium helicopter and seaplane passengers and defense customers; in future, city travelers on its own air taxi service and partners such as Toyota, Delta and Uber.",
  "money": [
   [
+   "Flight services (Blade)",
+   "most of current revenue",
+   "Premium short-hop passenger flights acquired with Blade"
+  ],
+  [
    "Revenue",
-   "$53 million",
-   "Year 2025, mainly from flight services and defense contracts"
+   "$149 million",
+   "Last twelve months to September 2026"
   ],
   [
    "Net loss",
-   "$930 million",
-   "Year 2025, as it pays for certification and manufacturing"
+   "$689 million",
+   "Last twelve months to September 2026, as it pays for certification and manufacturing"
   ]
  ],
- "moat": "Years of flight testing, progress through the FAA type certification process, and backing from Toyota and other investors.",
+ "moat": "Years of flight testing, progress into the fifth and final stage of FAA type certification, backing from Toyota and other investors, and its own Blade passenger network to launch services on.",
  "rivals": [
   "Archer Aviation|ACHR",
-  "Beta Technologies|BETA",
-  "Eve Air Mobility|EVTL",
-  "EHang|EH"
+  "EHang|EH",
+  "Embraer|ERJ"
  ],
  "risks": [
-  "The aircraft must still complete FAA certification before carrying paying passengers",
-  "Large cash needs before revenue arrives, which can dilute shareholders",
+  "The aircraft still has to finish FAA type certification before it can carry paying passengers, and the schedule has slipped before",
+  "Large cash needs before revenue arrives: the company raised up to $1 billion in stock and notes in early 2026, and more dilution is likely",
   "Building aircraft at scale is unproven",
   "Customer demand and pricing for air taxis are untested"
  ],
- "watch": "FAA certification steps, the start of commercial flights, production rates and cash burn.",
- "updated": "2026-12"
+ "opportunities": [
+  "Certification would make Joby one of the first eVTOL makers allowed to fly passengers in the United States",
+  "A US government pilot program for eVTOL operations before full certification",
+  "Defense versions of the aircraft"
+ ],
+ "watch": "Completion of FAA type certification, cash burn against cash on hand, and the start of passenger service.",
+ "updated": "2026-12",
+ "view": [
+  "Joby has spent more than a decade and billions of dollars developing its air taxi, and it is now in the final stage of FAA type certification, with conforming aircraft flying credit tests. It is generally regarded as one of the two US leaders in the field, together with Archer.",
+  "Financially it is still a development company. Revenue over the last twelve months was about $149 million, mostly from the Blade business it acquired, against a net loss of about $689 million and negative free cash flow of about $784 million. It has funded itself through repeated share sales, so the diluted share count has risen from about 295 million in 2021 to more than 800 million.",
+  "At about $3.60 a share and a market value near $3.7 billion, the stock has fallen sharply in 2026 as investors lost patience with the certification timeline. There are no earnings to value; the price depends on when certification comes, how much more capital is needed before then and whether air taxis can earn money at scale."
+ ],
+ "bull": "Certification arrives in 2027, passenger service starts in the first cities and Joby becomes the leader of a new transport category.",
+ "bear": "Certification slips again, cash burn forces more dilution, and air-taxi economics prove much weaker than hoped."
 }

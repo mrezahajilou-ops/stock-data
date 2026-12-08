@@ -1,7 +1,7 @@
 {
  "t": "STVN",
- "what": "Stevanato Group is an Italian maker of glass containers and drug-delivery systems for medicines, such as syringes, vials and cartridges, and of the machines used to inspect and assemble them. It is based near Padua and has plants in Europe, the United States, Asia and Latin America.",
- "customers": "Pharmaceutical and biotech companies, including makers of injectable drugs such as GLP-1 obesity and diabetes medicines, vaccines and biologics.",
+ "what": "Stevanato Group is an Italian maker of glass containers and drug-delivery systems for injectable medicines, such as prefillable syringes, vials and cartridges, and of the machines used to inspect and assemble them. It is based in Piombino Dese near Padua and has plants in Europe, the United States, Asia and Latin America.",
+ "customers": "Pharmaceutical and biotech companies, including makers of injectable GLP-1 obesity and diabetes medicines, vaccines and biologic drugs.",
  "money": [
   [
    "Biopharmaceutical and diagnostic solutions",
@@ -15,23 +15,33 @@
   ],
   [
    "Revenue",
-   "$1.39 billion",
-   "Year 2025; net income $164 million"
+   "$1.35 billion",
+   "Last twelve months to September 2026, converted from euros; net income $152 million"
   ]
  ],
- "moat": "Containers that become part of a drug's regulatory approval, so switching supplier requires new filings, plus long relationships with large drug makers.",
+ "moat": "Containers that become part of a drug’s regulatory filing, so a drugmaker switching supplier has to file again, plus long relationships with large pharmaceutical companies and high-value products such as ready-to-fill syringes.",
  "rivals": [
   "West Pharmaceutical Services|WST",
-  "Becton Dickinson|BDX",
-  "Schott Pharma",
-  "Gerresheimer"
+  "Becton Dickinson|BDX"
  ],
  "risks": [
-  "Customers cut orders when they run down inventories",
-  "New plants in the US and Italy weigh on margins until they fill up",
-  "Depends on demand for injectable drugs",
-  "Currency moves between the euro and the dollar"
+  "On 3 November 2026 the company said lower GLP-1 packaging orders from a single customer would slow growth to low single digits in 2027, and the shares fell by about a quarter that day",
+  "Heavy investment in new plants in Italy and Indiana has kept free cash flow near zero or negative for years",
+  "The engineering business is shrinking and the company is reviewing options for part of it",
+  "Results are reported in euros, so dollar figures move with the exchange rate"
  ],
- "watch": "Sales of high-value syringes, plant ramp-ups in Fishers (Indiana) and Latina (Italy), and gross margin.",
- "updated": "2026-12"
+ "opportunities": [
+  "Injectable biologics and GLP-1 drugs need more high-value syringes and cartridges",
+  "New plants should lift margins as they fill up",
+  "High-value solutions already make up close to half of revenue"
+ ],
+ "watch": "Order intake from large GLP-1 customers, the share of high-value products, utilization of the new plants and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Stevanato is a specialist supplier to the injectable-drug boom. High-value products such as ready-to-fill syringes and cartridges for auto-injectors grew strongly with GLP-1 obesity drugs and biologics, and reached about 46% of revenue in 2025. Revenue has grown from about $0.96 billion in 2021 to about $1.35 billion, with net margins of 11% to 16%.",
+  "The weakness has been cash and visibility. The company spent heavily on new capacity, so free cash flow was negative in 2022–2024 and barely positive in 2025, and its order book depends on a handful of large drugmakers. That risk became real in November 2026, when it warned that one GLP-1 customer would take fewer containers and that 2027 revenue growth would be only low single digits, while keeping its 2026 guidance.",
+  "At about $14 a share and a market value near $3.8 billion, the stock trades at about 25 times trailing earnings, down from much higher multiples in the past. The long-term demand for injectable packaging looks intact, but the stock now depends on whether new customers fill the gap left by the GLP-1 order cut and whether the new plants finally turn into cash."
+ ],
+ "bull": "New biologic and GLP-1 customers fill capacity, margins rise as the new plants mature and free cash flow turns clearly positive.",
+ "bear": "Customer concentration bites again, growth stays slow and heavy capital spending keeps eating the cash."
 }

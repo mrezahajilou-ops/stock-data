@@ -1,37 +1,48 @@
 {
  "t": "DIOD",
- "what": "Diodes Incorporated designs and makes discrete, analog and mixed-signal semiconductors: diodes, transistors, power management chips, switches and timing and connectivity products used in cars, factories, computers and consumer electronics.",
- "customers": "Makers of cars, industrial equipment, computers and consumer devices, largely in Asia, selling directly and through distributors.",
+ "what": "Diodes Incorporated designs and makes discrete, analog and mixed-signal semiconductors: diodes, rectifiers, transistors, MOSFETs, power-management chips, switches and timing and connectivity products. These are inexpensive standard parts, but nearly every electronic device needs many of them, from cars and factory equipment to computers, servers and phones.",
+ "customers": "Manufacturers of cars, industrial equipment, computers, servers and consumer devices, largely in Asia, served both directly and through electronics distributors.",
  "money": [
   [
    "Automotive and industrial",
    "the largest part",
-   "Power and analog chips for cars and factories"
+   "Power and analog chips for cars, factories and energy equipment"
   ],
   [
    "Computing, communications and consumer",
    "large",
-   "Components for PCs, phones and devices"
+   "Components for PCs, servers, phones and devices"
   ],
   [
    "Revenue",
-   "$1.48 billion",
-   "Year 2025; net income $66 million"
+   "$1.78 billion",
+   "Last twelve months to September 2026; net income $116 million"
   ]
  ],
- "moat": "A very broad catalog of standard chips, its own factories and long relationships with distributors and manufacturers in Asia.",
+ "moat": "A very broad catalog of standard chips, its own wafer fabs and packaging plants, and long relationships with distributors and manufacturers across Asia.",
  "rivals": [
   "ON Semiconductor|ON",
-  "Vishay|VSH",
-  "Nexperia",
-  "Alpha and Omega|AOSL"
+  "Vishay Intertechnology|VSH",
+  "Alpha and Omega Semiconductor|AOSL"
  ],
  "risks": [
-  "Chip demand moves in cycles, and profits fell sharply after 2022",
-  "Most sales are in Asia, which exposes it to trade tensions",
-  "Price competition from Chinese chipmakers",
-  "Factory utilization drives margins"
+  "Chip demand moves in cycles: revenue fell from $2.0 billion in 2022 to $1.31 billion in 2024 and profits fell much more",
+  "Most sales are in Asia, which exposes the company to trade tensions and tariffs",
+  "Chinese chipmakers compete hard on price in standard discrete parts",
+  "Margins depend heavily on how full its factories are"
  ],
- "watch": "Automotive and industrial demand, gross margin, factory utilization and inventory at distributors.",
- "updated": "2026-12"
+ "opportunities": [
+  "A recovery in automotive and industrial demand after a long inventory correction",
+  "Power chips for AI servers and data centers",
+  "Operating leverage: as factory utilization rises, profits can recover much faster than revenue"
+ ],
+ "watch": "Automotive and industrial demand, gross margin, factory utilization and inventory levels at distributors.",
+ "updated": "2026-12",
+ "view": [
+  "Diodes is a classic cyclical chipmaker. Revenue peaked at about $2.0 billion in 2022 with a 41% gross margin and a 16.6% net margin, then the industry-wide inventory correction cut revenue to $1.31 billion in 2024 and net income to $44 million. The business is now recovering: revenue over the last twelve months reached about $1.78 billion and net income $116 million.",
+  "Because Diodes owns its factories, the swing in profits is much bigger than the swing in sales. Every extra unit of volume through a partly empty fab costs little, so margins should improve if demand keeps recovering, and analysts expect earnings per share to rise sharply next year. The balance sheet is solid, with about $575 million of cash against $460 million of debt.",
+  "At about $80 a share and a market value near $3.7 billion, the stock trades at about 32 times trailing earnings but around 13 times what analysts expect for next year. That forward multiple only holds if the recovery continues; in previous chip cycles, expected recoveries have arrived later than hoped."
+ ],
+ "bull": "Automotive and industrial demand recovers, factories fill up and margins return toward the 2022 levels.",
+ "bear": "The recovery stalls, Chinese competitors keep pressure on prices, and earnings stay well below the 2022 peak."
 }

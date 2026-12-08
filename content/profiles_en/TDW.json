@@ -1,7 +1,7 @@
 {
  "t": "TDW",
- "what": "Tidewater owns and operates one of the largest fleets of offshore service vessels in the world, with 208 vessels at the end of 2025 working in more than 30 countries. Its ships carry supplies, crews and equipment to offshore oil and gas platforms and wind farms and support drilling and construction.",
- "customers": "Oil and gas companies, offshore drillers and contractors, and offshore wind developers.",
+ "what": "Tidewater owns and operates one of the largest fleets of offshore service vessels in the world, about 200 ships working in more than 30 countries. Its platform supply vessels, anchor handlers and crew boats carry supplies, crews and equipment to offshore oil and gas rigs and platforms and also support offshore wind work.",
+ "customers": "Oil majors, national oil companies and drilling contractors that charter vessels by the day, plus offshore wind developers.",
  "money": [
   [
    "Vessel charters",
@@ -10,23 +10,34 @@
   ],
   [
    "Revenue",
-   "$1.35 billion",
-   "Year 2025; net income $335 million"
+   "$1.37 billion",
+   "Last twelve months to September 2026; net income $265 million"
   ]
  ],
- "moat": "The largest fleet in its industry, with few new vessels being built because of high costs, which supports day rates.",
+ "moat": "The largest fleet in its industry, at a time when almost no new offshore supply vessels are being built because of high construction costs, which keeps supply tight and supports day rates.",
  "rivals": [
-  "Seacor Marine",
-  "Harvey Gulf",
-  "Bourbon",
-  "Solstad Offshore"
+  "SEACOR Marine|SMHI",
+  "Transocean|RIG",
+  "Oceaneering International|OII"
  ],
  "risks": [
   "Demand depends on offshore oil and gas spending, which follows oil prices",
-  "Day rates and vessel use can fall quickly in a downturn",
-  "Older vessels need costly maintenance or replacement",
+  "Day rates and vessel use can fall quickly in a downturn, as in 2015–2021 when the company went through bankruptcy",
+  "An aging fleet will eventually need costly replacement",
   "Operations in many countries carry political and currency risks"
  ],
- "watch": "Average day rates, vessel utilization, offshore drilling activity and share buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Very little new vessel supply should keep rates firm while offshore drilling stays active",
+  "Strong free cash flow used to pay down debt and buy back shares",
+  "Offshore wind adds another source of demand"
+ ],
+ "watch": "Average day rates, fleet utilization, offshore rig activity and capital returns.",
+ "updated": "2026-12",
+ "view": [
+  "Tidewater has turned from a bankruptcy case into a cash generator. After years of losses during the offshore slump, revenue rose from $371 million in 2021 to about $1.37 billion, as the industry consolidated and almost no new vessels were built, and day rates rose.",
+  "Net income reached $335 million in 2025, above operating income, which points to non-operating or tax items in that year, and about $265 million over the last twelve months. Free cash flow of roughly $270 million has funded debt repayment and share buybacks; the company had about $391 million of cash against $890 million of debt at the end of September.",
+  "At about $76 a share and a market value near $3.8 billion, the stock trades at about 14 times trailing earnings and 14 times free cash flow. The investment case rests on supply discipline continuing; the main risk is a fall in oil prices that cuts offshore drilling and with it day rates."
+ ],
+ "bull": "Offshore drilling stays strong, tight vessel supply keeps day rates rising, and free cash flow funds large buybacks.",
+ "bear": "Oil prices fall, offshore spending is cut and day rates drop back toward the levels that bankrupted the industry."
 }

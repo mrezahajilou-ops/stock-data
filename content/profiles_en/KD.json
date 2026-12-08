@@ -1,37 +1,48 @@
 {
  "t": "KD",
- "what": "Kyndryl is the world's largest IT infrastructure services company, spun off from IBM in 2021. It designs, runs and modernizes the computer systems of large companies and governments, including cloud, mainframe, network, security and digital workplace services, for thousands of customers in more than 60 countries.",
+ "what": "Kyndryl is the world’s largest IT infrastructure services company, spun off from IBM in 2021. It designs, runs and modernizes the computer systems of large companies and governments, including mainframes, data centers, cloud, networks, security and digital workplace services, for thousands of customers in more than 60 countries.",
  "customers": "Large companies and public institutions, especially in banking, insurance, retail and government; IBM remains an important partner and supplier.",
  "money": [
   [
    "Managed infrastructure services",
    "the largest part",
-   "Long-term contracts to run customers' IT systems"
+   "Multi-year contracts to run customers’ IT systems"
   ],
   [
-   "Consulting and Kyndryl Consult",
+   "Kyndryl Consult",
    "growing",
    "Advisory and modernization projects, including AI and cloud"
   ],
   [
    "Revenue",
-   "$15.09 billion",
-   "Fiscal year to March 2026; net income $198 million"
+   "$14.90 billion",
+   "Last twelve months to September 2026; net income $78 million"
   ]
  ],
- "moat": "Multi-year contracts and deep knowledge of customers' critical systems, which are risky and costly to move to another provider.",
+ "moat": "Multi-year contracts and deep knowledge of customers’ critical systems, which are risky and costly to move to another provider.",
  "rivals": [
   "Accenture|ACN",
   "DXC Technology|DXC",
-  "IBM|IBM",
-  "Tata Consultancy Services"
+  "IBM|IBM"
  ],
  "risks": [
-  "Revenue has been flat for years as older contracts shrink",
-  "Customers moving work to public cloud providers",
-  "Thin margins on many legacy contracts",
-  "Dependence on IBM technology and software licenses"
+  "In February 2026 the company disclosed an audit committee review of its cash management practices and free-cash-flow disclosures after voluntary information requests from the SEC’s enforcement division, and its CFO and general counsel left",
+  "It reported material weaknesses in its internal controls over financial reporting",
+  "Revenue has shrunk every year since the spin-off, from $18.3 billion in fiscal 2022 to about $15 billion",
+  "Debt of about $5.5 billion against equity of about $1.1 billion"
  ],
- "watch": "Signings, revenue growth in constant currency, margins and free cash flow.",
- "updated": "2026-12"
+ "opportunities": [
+  "Consulting and AI-related modernization work has been growing much faster than the core business",
+  "Moving customers from low-margin legacy contracts to better-priced ones has lifted the gross margin from 12% to about 22%",
+  "Large free cash flow targets if management delivers them"
+ ],
+ "watch": "The outcome of the SEC matter and the internal review, the restated or confirmed free-cash-flow figures, and whether revenue stops shrinking.",
+ "updated": "2026-12",
+ "view": [
+  "For three years after the spin-off, Kyndryl’s story was a slow but steady turnaround: revenue kept falling as unprofitable IBM-era contracts were renegotiated or dropped, but the gross margin rose from about 12% to about 22% and the company moved from losses to small profits from fiscal 2025.",
+  "That story was shaken in February 2026. With its fiscal third-quarter results, Kyndryl said its audit committee was reviewing cash management practices and disclosures around its adjusted free-cash-flow metric, following voluntary SEC information requests; the CFO and general counsel stepped down, the quarterly report was delayed and the company later disclosed material weaknesses. The stock fell more than 50% in a day.",
+  "At about $17 a share and a market value near $3.8 billion, Kyndryl trades at about 0.25 times sales and about 6 times the adjusted earnings analysts expect, but those numbers carry a credibility discount until the review and the SEC matter are resolved. The business still runs critical systems for large customers, which keeps revenue sticky; the question is how much its reported cash generation can be trusted."
+ ],
+ "bull": "The review finds no lasting problems, the turnaround in margins continues and cash flow proves as strong as management says.",
+ "bear": "The SEC matter widens, cash flow turns out weaker than reported, and revenue keeps shrinking under a heavy debt load."
 }

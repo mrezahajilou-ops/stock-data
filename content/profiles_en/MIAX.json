@@ -1,25 +1,25 @@
 {
  "t": "MIAX",
- "what": "Miami International Holdings runs financial exchanges built on its own trading technology. It operates four US options exchanges (MIAX Options, Pearl, Emerald and Sapphire), the MIAX Pearl Equities stock exchange, the MIAX Futures exchange (formerly the Minneapolis Grain Exchange) and the Bermuda Stock Exchange.",
- "customers": "Market makers, brokers and trading firms that send orders to its exchanges.",
+ "what": "Miami International Holdings builds and runs financial exchanges on its own trading technology. It operates four US options exchanges (MIAX Options, Pearl, Emerald and Sapphire), the MIAX Pearl Equities stock exchange, the MIAX Futures exchange (the former Minneapolis Grain Exchange) and the Bermuda Stock Exchange. It listed on the New York Stock Exchange in 2025.",
+ "customers": "Market makers, brokers and trading firms that send orders to its exchanges and pay for connections and market data.",
  "money": [
   [
    "Options trading",
    "the largest part",
-   "Fees on US options contracts traded on its exchanges"
+   "Fees on US options contracts traded on its four options exchanges"
   ],
   [
-   "Equities and futures",
+   "Equities, futures and international",
    "smaller",
-   "Stock trading fees and futures on agricultural and other products"
+   "Stock trading fees, futures and the Bermuda Stock Exchange"
   ],
   [
-   "Revenue",
-   "$1.36 billion",
-   "Year 2025, including fees passed through to other parties; net loss $70 million"
+   "Net revenue",
+   "$131 million",
+   "Third quarter of 2026, up 20% from a year earlier; GAAP net income $52.5 million"
   ]
  ],
- "moat": "Fast, reliable in-house trading technology and a broad set of US exchange and clearing licenses that are hard to obtain.",
+ "moat": "Fast, reliable in-house trading technology and a broad set of US exchange and clearing licenses that are slow and costly to obtain, plus a 17.4% share of US options trading in the third quarter of 2026.",
  "rivals": [
   "Cboe Global Markets|CBOE",
   "Nasdaq|NDAQ",
@@ -27,11 +27,23 @@
   "CME Group|CME"
  ],
  "risks": [
-  "Larger rivals compete hard on fees for options orders",
+  "Larger exchanges compete hard on fees: revenue per options contract fell 4.9% year on year in the third quarter of 2026",
   "Trading volumes fall when markets calm down",
-  "Exchange rules and fee caps set by the SEC",
-  "Its newer futures and equities businesses are still small"
+  "Exchange fees and rules are set under SEC oversight",
+  "The futures business is still loss-making and needs investment"
  ],
- "watch": "Market share in US options, trading volumes, growth of MIAX Futures and profitability.",
- "updated": "2026-12"
+ "opportunities": [
+  "US options volumes keep growing as more retail and institutional traders use them",
+  "High operating leverage: costs are largely fixed, so extra volume falls mostly to profit",
+  "Fee increases on connections and market data add revenue that does not depend on volume"
+ ],
+ "watch": "Options market share, revenue per contract, adjusted EBITDA margin and losses in the futures business.",
+ "updated": "2026-12",
+ "view": [
+  "MIAX’s reported profits need careful reading. Net income over the last twelve months was about $297 million, but the first quarter of 2026 alone included a $50.5 million gain on selling MIAXdx and a $70.2 million tax benefit from releasing a deferred-tax valuation allowance, and the second quarter had a $22.4 million discrete tax benefit. A year earlier, results were hit by a $107.7 million debt-extinguishment charge around the IPO.",
+  "The underlying business is clearer in the operating numbers: third-quarter 2026 net revenue (revenue minus fees passed through to others) rose 20% to $131.0 million and adjusted EBITDA rose 47% to $70.8 million, a 54% margin, while adjusted operating costs fell. That is the operating leverage exchanges are known for, though revenue was below the record second quarter and options pricing is drifting lower.",
+  "At about $39 a share and a market value near $3.9 billion, MIAX looks cheap at 13 times trailing GAAP earnings, but those earnings are inflated by one-off items; analysts expect underlying earnings per share closer to $1.89 next year, which puts the stock at about 21 times. It is a much smaller challenger to Cboe, Nasdaq and ICE in a market where scale matters."
+ ],
+ "bull": "Options volumes keep rising, MIAX holds or gains share, and its high-margin model turns growth into rapidly rising earnings.",
+ "bear": "Fee competition keeps eroding revenue per contract, volumes cool with calmer markets, and the futures push keeps losing money."
 }

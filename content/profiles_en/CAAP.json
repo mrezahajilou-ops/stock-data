@@ -1,37 +1,48 @@
 {
  "t": "CAAP",
- "what": "Corporación América Airports operates airports under government concessions in Argentina, Italy, Brazil, Uruguay, Ecuador and Armenia. In Argentina it runs most of the country's airports, including Buenos Aires Ezeiza, and abroad it runs airports such as Florence, Pisa, Brasília and Natal.",
- "customers": "Airlines and passengers, who pay regulated fees, and retailers, restaurants, parking and cargo users at its airports.",
+ "what": "Corporación América Airports operates airports under government concessions in Argentina, Italy, Brazil, Uruguay, Ecuador and Armenia. In Argentina it runs most of the country’s airports, including Buenos Aires Ezeiza and Aeroparque, and abroad it runs airports such as Florence, Pisa, Brasília, Natal, Carrasco in Montevideo, Guayaquil and Yerevan.",
+ "customers": "Airlines and passengers, who pay regulated fees, and retailers, restaurants, parking operators and cargo users at its airports.",
  "money": [
   [
    "Aeronautical",
    "the largest part",
-   "Passenger and landing fees set under the concessions"
+   "Passenger, landing and parking fees set under the concessions"
   ],
   [
    "Commercial",
    "large",
-   "Retail, food, parking, advertising and cargo"
+   "Duty-free and retail, food, parking, advertising, fuel and cargo"
   ],
   [
    "Revenue",
-   "$1.96 billion",
-   "Year 2025; net income $248 million"
+   "$2.27 billion",
+   "Last twelve months to September 2026; net income $319 million"
   ]
  ],
- "moat": "Long-term airport concessions, often decades long, that give it the only major airports in many of its markets.",
+ "moat": "Long-term airport concessions, often running for decades, that make it the only operator of the main airports in many of its markets, with commercial income growing alongside passenger numbers.",
  "rivals": [
   "ASUR|ASR",
   "Grupo Aeroportuario del Pacífico|PAC",
-  "OMA|OMAB",
-  "Aena"
+  "Grupo Aeroportuario Centro Norte|OMAB"
  ],
  "risks": [
-  "Argentina accounts for most of its business, so the peso and the Argentine economy matter",
-  "Concession terms and fees are set by governments",
-  "Air traffic falls in recessions or crises",
-  "Large investment commitments under its concessions"
+  "Argentina accounts for most of the business, so the peso, inflation and Argentine politics matter",
+  "Concession terms, fees and investment obligations are set and can be changed by governments",
+  "Air traffic falls in recessions or crises, as in 2020–2021 when revenue collapsed",
+  "Large investment commitments under the concessions"
  ],
- "watch": "Passenger traffic in Argentina and Italy, concession renewals and fee changes, and the peso.",
- "updated": "2026-12"
+ "opportunities": [
+  "Argentina’s air market opening to more airlines and routes",
+  "Commercial revenue per passenger growing faster than traffic",
+  "Extensions of concessions in exchange for new investment"
+ ],
+ "watch": "Passenger traffic in Argentina and Italy, commercial revenue per passenger, and changes to concession fees or terms.",
+ "updated": "2026-12",
+ "view": [
+  "Corporación América Airports is essentially a long-dated toll on air travel in Argentina, with smaller toll roads in Italy, Brazil, Uruguay, Ecuador and Armenia. Revenue recovered from $0.71 billion in 2021 to about $2.27 billion over the last twelve months, and net income from a loss to about $319 million.",
+  "The concessions are the asset: no competing airport serves Buenos Aires or Florence, and fees are regulated rather than competed down. Commercial revenue such as duty-free and parking adds an unregulated layer that grows with traffic. The company generates more free cash flow than net income, about $451 million over the last twelve months, and has about $814 million of cash against $1.08 billion of debt.",
+  "At about $23 a share and a market value near $3.8 billion, the stock trades at about 12 times trailing earnings and 5 times EV/EBITDA, well below Mexican airport operators. The discount reflects Argentina: currency swings, inflation and government decisions on fees can change the value of the concessions quickly."
+ ],
+ "bull": "Argentina’s stabilization and air-market opening drive strong traffic growth, and the valuation gap with Mexican airport operators narrows.",
+ "bear": "A new Argentine crisis hits traffic and the peso, or a government changes concession terms in ways that cut returns."
 }

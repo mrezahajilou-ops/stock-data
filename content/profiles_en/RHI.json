@@ -1,7 +1,7 @@
 {
  "t": "RHI",
- "what": "Robert Half is a staffing and consulting company. Under the Robert Half name it places contract and permanent professionals in finance and accounting, technology, marketing, legal and administrative roles, and through Protiviti it provides internal audit, risk, compliance, technology and business consulting.",
- "customers": "Companies of all sizes, especially small and mid-sized businesses, that need skilled professionals or consulting help.",
+ "what": "Robert Half is a staffing and consulting company founded in 1948. Under the Robert Half name it places contract and permanent professionals in finance and accounting, technology, marketing, legal and administrative roles, and through Protiviti it provides internal audit, risk, compliance, technology and business consulting.",
+ "customers": "Small, mid-sized and large employers that need temporary professionals, permanent hires or consulting help, mainly in the United States.",
  "money": [
   [
    "Contract talent solutions",
@@ -20,23 +20,35 @@
   ],
   [
    "Revenue",
-   "$5.38 billion",
-   "Year 2025, down from $5.80 billion in 2024; net income $133 million"
+   "$5.30 billion",
+   "Last twelve months to September 2026, against $7.24 billion in 2022; net income $122 million"
   ]
  ],
- "moat": "A well-known brand, a large database of candidates and long relationships with small and mid-sized employers.",
+ "moat": "A well-known brand, a large database of candidates and long relationships with small and mid-sized employers, plus Protiviti, which gives it a consulting business few staffing firms have.",
  "rivals": [
-  "Korn Ferry|KFY",
   "ManpowerGroup|MAN",
-  "Kelly Services|KELYA",
-  "Accenture|ACN"
+  "Korn Ferry|KFY",
+  "Kforce|KFRC",
+  "Insperity|NSP"
  ],
  "risks": [
-  "Hiring demand falls quickly when the economy slows",
-  "AI tools could reduce demand for some accounting and administrative roles",
-  "Revenue has declined for several years",
-  "Competition from online hiring platforms"
+  "Demand for contract and permanent hires falls quickly when the economy slows, and it has fallen for three years",
+  "AI tools may reduce demand for some finance, accounting and administrative roles",
+  "The dividend was larger than net income in 2025, which cannot continue without earnings recovering",
+  "Operating margins have shrunk from above 12% to near break-even"
  ],
- "watch": "Contract staffing revenue trends, Protiviti growth, gross margin and small-business hiring.",
- "updated": "2026-12"
+ "opportunities": [
+  "A pickup in hiring would lift both contract and permanent placement",
+  "Protiviti’s consulting work has held up better than staffing",
+  "No debt and a long record of returning cash to shareholders"
+ ],
+ "watch": "Revenue trends in contract talent, permanent placement fees, Protiviti growth and the operating margin.",
+ "updated": "2026-12",
+ "view": [
+  "Robert Half is going through one of the longest slowdowns in professional hiring in its history. Revenue fell from $7.24 billion in 2022 to about $5.30 billion over the last twelve months, and because staffing costs are partly fixed, net income fell much more, from $658 million to $122 million. The operating margin dropped from about 12% to about 1%.",
+  "The balance sheet is a strength: the company has no meaningful debt and has paid and raised its dividend for many years. But the dividend of about $238 million in 2025 exceeded net income of $133 million, so continuing it at this level depends on profits recovering. A big open question is whether AI permanently reduces demand for some of the accounting and administrative roles Robert Half fills.",
+  "At about $37 a share and a market value near $3.8 billion, the stock trades at about 0.7 times sales and around 30 times depressed trailing earnings, with a dividend yield above 6%. The stock is a bet on a hiring recovery; if it comes, earnings can rebound sharply, but the timing is uncertain."
+ ],
+ "bull": "Hiring recovers, revenue grows again and margins return toward their past levels, supporting the dividend.",
+ "bear": "Hiring stays weak and AI shrinks demand for its core roles, forcing a dividend cut."
 }

@@ -1,42 +1,53 @@
 {
  "t": "THO",
- "what": "Thor Industries is the world's largest maker of recreational vehicles. It builds towable trailers and motorhomes in North America under brands such as Airstream, Jayco, Keystone and Tiffin, and is one of the largest RV makers in Europe through the Erwin Hymer Group, with brands such as Hymer, Dethleffs and Bürstner.",
- "customers": "Mostly independent RV dealers in the United States, Canada and Europe, who sell to consumers.",
+ "what": "Thor Industries is the world’s largest maker of recreational vehicles. In North America it builds towable trailers and motorhomes under brands such as Airstream, Jayco, Keystone, Heartland and Tiffin, and in Europe it is one of the largest RV makers through the Erwin Hymer Group, with brands such as Hymer, Dethleffs, Bürstner and Carado.",
+ "customers": "Mostly independent RV dealers in the United States, Canada and Europe, who buy inventory from Thor and sell it to consumers, often financed with dealer floor-plan loans.",
  "money": [
   [
    "North American towables",
    "the largest part",
-   "Travel trailers and fifth wheels"
+   "Travel trailers and fifth wheels sold through dealers"
   ],
   [
    "North American motorized",
    "large",
-   "Motorhomes and camper vans"
+   "Class A, B and C motorhomes and camper vans"
   ],
   [
    "European RVs",
    "large",
-   "Motorhomes and caravans"
+   "Motorhomes and caravans from the Erwin Hymer Group"
   ],
   [
    "Revenue",
    "$9.61 billion",
-   "Fiscal year to July 2026; net income $178 million"
+   "Fiscal year to July 2026, against $16.3 billion at the fiscal 2022 peak; net income $178 million"
   ]
  ],
- "moat": "Scale in purchasing and manufacturing, many well-known brands and the widest dealer network in the industry.",
+ "moat": "Scale in purchasing chassis, appliances and materials, a portfolio of well-known brands that dealers want on their lots, and the widest dealer network in the industry on both sides of the Atlantic.",
  "rivals": [
-  "Winnebago|WGO",
-  "Forest River (Berkshire Hathaway)",
-  "Knaus Tabbert",
-  "Polaris|PII"
+  "Winnebago Industries|WGO",
+  "Polaris|PII",
+  "LCI Industries|LCII"
  ],
  "risks": [
-  "RV demand drops sharply when interest rates rise or consumers feel poorer",
-  "Dealers cut inventory quickly in downturns",
-  "Costs of steel, aluminum and chassis",
-  "Profits have fallen from their pandemic peak"
+  "RV purchases are a big discretionary item usually bought on credit, so demand drops sharply when interest rates rise or consumers feel poorer",
+  "Dealers cut orders quickly in downturns, so Thor’s sales swing more than retail demand",
+  "Margins have been squeezed: the operating margin was about 2.5% in fiscal 2026 against 9.5% in fiscal 2022",
+  "Chassis, steel, aluminum and tariff costs can rise faster than prices"
  ],
- "watch": "Dealer inventory levels, retail RV registrations, margins and interest rates.",
- "updated": "2026-12"
+ "opportunities": [
+  "Lower interest rates would help both consumers and dealers financing inventory",
+  "An aging used-RV fleet and a younger buyer base attracted during the pandemic support replacement demand",
+  "The European business adds a second, differently timed market"
+ ],
+ "watch": "Dealer inventory levels, retail registrations in North America and Europe, and the gross margin as volumes recover.",
+ "updated": "2026-12",
+ "view": [
+  "Thor is a cyclical manufacturer living through a long downturn. Revenue peaked at $16.3 billion in fiscal 2022, when the pandemic pushed many families into RVs, and has since fallen to about $9.6 billion as higher rates and dealer destocking cut volumes. Net income fell from $1.14 billion to $178 million over the same period.",
+  "The company has stayed solidly profitable and cash-generative through the slump, which says something about its cost discipline: it still produced free cash flow, paid a rising dividend and bought back shares. But the gross margin slid to about 12.6% in fiscal 2026 from 17.2% at the peak, a sign of price competition and lower factory utilization.",
+  "At about $73 a share and a market value near $3.8 billion, Thor trades at roughly 0.4 times sales and about 22 times trailing earnings, but trailing earnings are near a cyclical low. The stock is really a bet on how normal RV demand looks once rates and dealer inventories settle, which is impossible to time precisely."
+ ],
+ "bull": "A rate-driven recovery in RV demand lifts volumes and margins back toward pre-pandemic levels while the share count keeps shrinking.",
+ "bear": "Consumers stay cautious, dealers keep inventory lean, and price competition holds margins near current lows for years."
 }

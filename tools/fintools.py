@@ -787,7 +787,7 @@ def p_sy(L, ctx):
                 + "".join(f'<td data-v="{v:.6g}" data-f="{f}"></td>' for v, f in ((r["mc"], "b"), (r["dv"], "b"), (r["bb"], "b"), (r["dv"] + r["bb"], "b"), (y1, "p"), (y2, "p"), (y1 + y2, "P")))
                 + "</tr>")
     secs = sorted({r["s"] for r in rows if r["s"]})
-    sec_lab = ctx.get("sector_label") or (lambda s: s)
+    sec_lab = ctx.get("sector_label") or (lambda s, _l=ctx.get("lang"): sector_name(s, _l))
     body = (f'<h1>{ICON["sy"]} {L["n_sy"]}</h1><p class="sub">{_f(L, "sy_sub", len(rows))}</p>'
             f'<div class="card hero"><div class="k">{_f(L, "sy_k", len(rows))}</div><div class="big up" data-v="{tdv + tbb:.6g}" data-f="b"></div>'
             f'<div class="k" id="rzr-parts" data-a="{tdv:.6g}" data-b="{tbb:.6g}" data-c="{(tdv + tbb) / tmc:.6g}"></div></div>'
@@ -1115,6 +1115,30 @@ def home_card(L):
     return (f'<a class="tool" href="{L["url_hub"]}"><span class="i">🧰</span><span><b>{L["home_card"]}</b><small>{L["home_card_d"]}</small></span></a>')
 
 
+
+# Dec 2026: sector names in the site's own language (the shareholder-yield filter showed the English data values)
+_SECT_K = ['Basic Materials', 'Consumer Discretionary', 'Consumer Staples', 'Energy', 'Finance', 'Health Care', 'Industrials', 'Real Estate', 'Technology', 'Telecommunications', 'Utilities', 'Miscellaneous']
+_SECT = {
+    'ar': ['المواد الأساسية', 'السلع الكمالية', 'السلع الأساسية', 'الطاقة', 'المال', 'الرعاية الصحية', 'الصناعة', 'العقار', 'التكنولوجيا', 'الاتصالات', 'المرافق', 'أخرى'],
+    'fa': ['مواد اولیه', 'کالاهای غیرضروری', 'کالاهای اساسی', 'انرژی', 'مالی', 'سلامت', 'صنعتی', 'املاک', 'فناوری', 'مخابرات', 'خدمات عمومی', 'سایر'],
+    'es': ['Materiales básicos', 'Consumo discrecional', 'Consumo básico', 'Energía', 'Finanzas', 'Salud', 'Industria', 'Inmobiliario', 'Tecnología', 'Telecomunicaciones', 'Servicios públicos', 'Otros'],
+    'pt': ['Materiais básicos', 'Consumo discricionário', 'Consumo básico', 'Energia', 'Finanças', 'Saúde', 'Indústria', 'Imobiliário', 'Tecnologia', 'Telecomunicações', 'Utilidades públicas', 'Outros'],
+    'fr': ['Matériaux de base', 'Consommation discrétionnaire', 'Consommation de base', 'Énergie', 'Finance', 'Santé', 'Industrie', 'Immobilier', 'Technologie', 'Télécommunications', 'Services aux collectivités', 'Autres'],
+    'it': ['Materiali di base', 'Beni voluttuari', 'Beni di prima necessità', 'Energia', 'Finanza', 'Sanità', 'Industria', 'Immobiliare', 'Tecnologia', 'Telecomunicazioni', 'Servizi di pubblica utilità', 'Altro'],
+    'de': ['Grundstoffe', 'Zyklischer Konsum', 'Basiskonsum', 'Energie', 'Finanzen', 'Gesundheit', 'Industrie', 'Immobilien', 'Technologie', 'Telekommunikation', 'Versorger', 'Sonstige'],
+    'tr': ['Temel malzemeler', 'İsteğe bağlı tüketim', 'Temel tüketim', 'Enerji', 'Finans', 'Sağlık', 'Sanayi', 'Gayrimenkul', 'Teknoloji', 'Telekomünikasyon', 'Kamu hizmetleri', 'Diğer'],
+    'id': ['Bahan dasar', 'Konsumen non-primer', 'Konsumen primer', 'Energi', 'Keuangan', 'Kesehatan', 'Industri', 'Properti', 'Teknologi', 'Telekomunikasi', 'Utilitas', 'Lainnya'],
+    'vi': ['Nguyên vật liệu', 'Tiêu dùng không thiết yếu', 'Tiêu dùng thiết yếu', 'Năng lượng', 'Tài chính', 'Y tế', 'Công nghiệp', 'Bất động sản', 'Công nghệ', 'Viễn thông', 'Tiện ích', 'Khác'],
+    'ja': ['素材', '一般消費財', '生活必需品', 'エネルギー', '金融', 'ヘルスケア', '資本財', '不動産', 'テクノロジー', '通信', '公益', 'その他'],
+    'ko': ['소재', '경기소비재', '필수소비재', '에너지', '금융', '헬스케어', '산업재', '부동산', '기술', '통신', '유틸리티', '기타'],
+}
+
+
+def sector_name(s, lang):
+    v = _SECT.get(lang)
+    return v[_SECT_K.index(s)] if v and s in _SECT_K else s
+
+
 # ---------------------------------------------------------------------------------------------------------- build
 def build(sd, out, lang, chrome_html, flip, shell, write, site, monthly_url, stock_url, brand="",
           search="/assets/search.json", quotes="https://rz-events.mreza-hajilou.workers.dev/c/quotes.json", sector_label=None, feature="returns", extra_head=None, assets_base=""):
@@ -1146,7 +1170,7 @@ def build(sd, out, lang, chrome_html, flip, shell, write, site, monthly_url, sto
     for c in ccs:
         json.dump(cpis[c], open(os.path.join(d, c + ".json"), "w"), separators=(",", ":"))
     c0 = next((c for c in MKT.get(lang, MKT["en"])[0] if c != "us"), None) if lang != "en" else None
-    ctx = {"cpi": cp, "mr": mr, "sy": sy_rows(sd), "stock_url": stock_url, "usd": usd, "date": date, "sector_label": sector_label,
+    ctx = {"cpi": cp, "mr": mr, "sy": sy_rows(sd), "stock_url": stock_url, "usd": usd, "date": date, "sector_label": sector_label, "lang": lang,
            "inf_cc": ccs, "cpi0": cpis[ccs[0]], "curs": curs, "m": (lambda v, k=SC[curs[0]]: nice(v * k)),
            "mloc": mortgage_local(sd, c0) if c0 else None,
            "cgt_loc": [(c, CGT_RULES[c], L["cgt_loc"][c]) for c in CGT_SITE.get(lang, []) if c in L.get("cgt_loc", {})]}

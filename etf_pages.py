@@ -142,6 +142,47 @@ def sret(v, p):
         else '<span class="%s">%s</span>' % (cls, body)
 
 
+# Dec 2026: a few "index" values in the fund data are English descriptions, not index names (index names such as
+# "S&P 500" stay as they are). Each edition shows these in its own language.
+_IXK = ['Actively managed', 'Actively managed (Nasdaq-100 based)', 'Actively managed (S&P 500 based)', 'Bitcoin price',
+        'Ether price', 'Gold bullion', 'Gold price', 'Silver price', 'Nasdaq-100, three times daily',
+        'NYSE Semiconductor, three times daily']
+_IXT = {
+    'fa': ['مدیریت فعال', 'مدیریت فعال (بر پایه‌ی نزدک ۱۰۰)', 'مدیریت فعال (بر پایه‌ی اس‌اندپی ۵۰۰)', 'قیمت بیت‌کوین', 'قیمت اتریوم', 'شمش طلا', 'قیمت طلا', 'قیمت نقره', 'نزدک ۱۰۰، سه برابر روزانه', 'نیمه‌هادی‌های بورس نیویورک، سه برابر روزانه'],
+    'ar': ['إدارة نشطة', 'إدارة نشطة (على أساس ناسداك 100)', 'إدارة نشطة (على أساس إس آند بي 500)', 'سعر البيتكوين', 'سعر الإيثر', 'سبائك الذهب', 'سعر الذهب', 'سعر الفضة', 'ناسداك 100، ثلاثة أضعاف يومياً', 'أشباه الموصلات في بورصة نيويورك، ثلاثة أضعاف يومياً'],
+    'es': ['Gestión activa', 'Gestión activa (basado en el Nasdaq-100)', 'Gestión activa (basado en el S&P 500)', 'Precio del bitcoin', 'Precio del ether', 'Oro físico', 'Precio del oro', 'Precio de la plata', 'Nasdaq-100, tres veces diario', 'NYSE Semiconductor, tres veces diario'],
+    'pt': ['Gestão ativa', 'Gestão ativa (baseado no Nasdaq-100)', 'Gestão ativa (baseado no S&P 500)', 'Preço do bitcoin', 'Preço do ether', 'Ouro físico', 'Preço do ouro', 'Preço da prata', 'Nasdaq-100, três vezes diário', 'NYSE Semiconductor, três vezes diário'],
+    'fr': ['Gestion active', 'Gestion active (basée sur le Nasdaq-100)', 'Gestion active (basée sur le S&P 500)', 'Cours du bitcoin', "Cours de l'ether", 'Or physique', "Cours de l'or", "Cours de l'argent", 'Nasdaq-100, trois fois par jour', 'NYSE Semiconductor, trois fois par jour'],
+    'it': ['Gestione attiva', 'Gestione attiva (basata sul Nasdaq-100)', 'Gestione attiva (basata sullo S&P 500)', 'Prezzo del bitcoin', "Prezzo dell'ether", 'Oro fisico', "Prezzo dell'oro", "Prezzo dell'argento", 'Nasdaq-100, tre volte giornaliero', 'NYSE Semiconductor, tre volte giornaliero'],
+    'de': ['Aktiv verwaltet', 'Aktiv verwaltet (auf Basis des Nasdaq-100)', 'Aktiv verwaltet (auf Basis des S&P 500)', 'Bitcoin-Preis', 'Ether-Preis', 'Physisches Gold', 'Goldpreis', 'Silberpreis', 'Nasdaq-100, dreifach täglich', 'NYSE Semiconductor, dreifach täglich'],
+    'tr': ['Aktif yönetim', 'Aktif yönetim (Nasdaq-100 tabanlı)', 'Aktif yönetim (S&P 500 tabanlı)', 'Bitcoin fiyatı', 'Ether fiyatı', 'Fiziki altın', 'Altın fiyatı', 'Gümüş fiyatı', 'Nasdaq-100, günlük üç kat', 'NYSE Semiconductor, günlük üç kat'],
+    'id': ['Dikelola aktif', 'Dikelola aktif (berbasis Nasdaq-100)', 'Dikelola aktif (berbasis S&P 500)', 'Harga bitcoin', 'Harga ether', 'Emas batangan', 'Harga emas', 'Harga perak', 'Nasdaq-100, tiga kali harian', 'NYSE Semiconductor, tiga kali harian'],
+    'vi': ['Quản lý chủ động', 'Quản lý chủ động (dựa trên Nasdaq-100)', 'Quản lý chủ động (dựa trên S&P 500)', 'Giá bitcoin', 'Giá ether', 'Vàng vật chất', 'Giá vàng', 'Giá bạc', 'Nasdaq-100, gấp ba hằng ngày', 'NYSE Semiconductor, gấp ba hằng ngày'],
+    'ja': ['アクティブ運用', 'アクティブ運用（ナスダック100ベース）', 'アクティブ運用（S&P500ベース）', 'ビットコイン価格', 'イーサ価格', '金地金', '金価格', '銀価格', 'ナスダック100の日次3倍', 'NYSE半導体指数の日次3倍'],
+    'ko': ['액티브 운용', '액티브 운용(나스닥100 기반)', '액티브 운용(S&P 500 기반)', '비트코인 가격', '이더 가격', '금 실물', '금 가격', '은 가격', '나스닥100 일일 3배', 'NYSE 반도체 일일 3배'],
+}
+
+
+_UST = {'fa': 'اوراق خزانه‌ی آمریکا', 'ar': 'سندات الخزانة الأمريكية', 'es': 'Bono del Tesoro de EE. UU.', 'pt': 'Título do Tesouro dos EUA',
+        'fr': 'Obligation du Trésor américain', 'it': 'Titolo del Tesoro USA', 'de': 'US-Staatsanleihe', 'tr': 'ABD Hazine tahvili',
+        'id': 'Obligasi Treasury AS', 'vi': 'Trái phiếu Kho bạc Mỹ', 'ja': '米国債', 'ko': '미국 국채', 'en': 'US Treasury bond'}
+
+
+def hname(s, p):
+    """Holding name; bond funds list every Treasury issue under the issuer 'United States of America'."""
+    if (s or '').strip().lower() == 'united states of america':
+        v = _UST.get(getattr(p, 'lang', ''), 'US Treasury bond')
+        return v
+    return s
+
+def ixn(s, p):
+    """Index field of a fund in the edition's language when it is a description rather than an index name."""
+    tr = _IXT.get(getattr(p, 'lang', ''), None)
+    if tr and s in _IXK:
+        return tr[_IXK.index(s)]
+    return s or ''
+
+
 def ltr(s, p):
     """A ticker, a price or anything else Latin, kept from reordering the line around it."""
     return '<bdi dir="ltr" class="ltr">%s</bdi>' % e(s) if p.rtl else e(s)
@@ -316,7 +357,7 @@ def detail(sd, rec, spy, p, sector_labels=None):
             '<p class="sub">%s · %s · %s</p></div>'
             '<div class="px"><b>$%s</b><span>%s %s</span></div></div>'
             % (e(p.L('home')), p.u(), e(p.L('etfs')), ltr(t, p),
-               ltr(nm, p), ltr(t, p), ltr(rec['issuer'], p), ltr(rec['index'], p), rec['since'],
+               ltr(nm, p), ltr(t, p), ltr(rec['issuer'], p), (e(ixn(rec['index'], p)) if rec['index'] in _IXK else ltr(rec['index'], p)), rec['since'],
                _num(rec.get('price'), 2), e(p.L('y1')), sret(r.get('y1'), p)))
 
     about = ('<section class="card" id="e-idea"><h2>%s</h2><p class="lead">%s</p><p>%s</p></section>'
@@ -365,7 +406,7 @@ def detail(sd, rec, spy, p, sector_labels=None):
             '<tr%s><td class="hn">%s</td><td class="hw"><i><b style="width:%.1f%%"></b></i>%s</td></tr>'
             % (' class="hx"' if i >= 10 else '',
                ('<a href="%s">%s</a> <span class="tk2">%s</span>'
-                % (p.tool_url(h['t']), ltr(h['name'], p), ltr(h['t'], p))) if h.get('t') else ltr(h['name'], p),
+                % (p.tool_url(h['t']), ltr(h['name'], p), ltr(h['t'], p))) if h.get('t') else (e(hname(h['name'], p)) if hname(h['name'], p) != h['name'] else ltr(h['name'], p)),
                min(100.0, h['pct'] / mx * 100), _pct(h['pct'] / 100, 2)) for i, h in enumerate(top))
         more = ('<button type="button" class="hold-more" data-all="%s" data-less="%s">%s</button>'
                 % (e(p.L('holds_all', n=len(top))), e(p.L('holds_less')), e(p.L('holds_all', n=len(top))))) if len(top) > 10 else ''
@@ -414,7 +455,7 @@ def index_page(idx, recs, p):
         idea = (p.text.get(r['t']) or (r.get('idea'), ''))[0]
         rec = recs.get(r['t']) or {}
         local = pat % dict(issuer=rec.get('issuer') or r.get('issuer') or '',
-                           index=rec.get('index') or '')
+                           index=ixn(rec.get('index'), p))
         ty = focus.get(r.get('focus'), r.get('focus') or '')
         srch = ' '.join(x for x in (r['t'], r.get('name'), local, ty, idea) if x).lower()
         body_rows.append(
@@ -546,7 +587,7 @@ def compare_page(a, b, recs, p):
     ia = (p.text.get(a) or (A.get('idea'), ''))[0]
     ib = (p.text.get(b) or (B.get('idea'), ''))[0]
     rows = [(p.L('c_issuer'), ltr(A.get('issuer') or '', p), ltr(B.get('issuer') or '', p)),
-            (p.L('c_index'), ltr(A.get('index') or '', p), ltr(B.get('index') or '', p)),
+            (p.L('c_index'), (e(ixn(A.get('index'), p)) if A.get('index') in _IXK else ltr(A.get('index') or '', p)), (e(ixn(B.get('index'), p)) if B.get('index') in _IXK else ltr(B.get('index') or '', p))),
             (p.L('type'), e(focus.get(A.get('focus'), A.get('focus') or '')), e(focus.get(B.get('focus'), B.get('focus') or ''))),
             (p.L('price'), '$' + _num(A.get('price'), 2), '$' + _num(B.get('price'), 2))]
     for k in ('ytd', 'y1', 'y3', 'y5'):

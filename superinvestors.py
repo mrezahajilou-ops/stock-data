@@ -533,7 +533,13 @@ def main(MANAGERS=MANAGERS, tag='', nq=NQ, top_map=None):
         k2 = ' '.join(k.split()[:2])
         return byname2.get(k2) if len(k2) >= 6 else None
 
+    # Dec 2026: 13F short names that read badly on the pages (cut off mid-word); shown under their common name
+    SHORT_FIX = {'SPACE EXPLORATION TECHN-CL A': 'SpaceX', 'SPACE EXPLORATION TECHN': 'SpaceX'}
+
     def title(s):
+        k = (s or '').upper().strip()
+        if k in SHORT_FIX:
+            return SHORT_FIX[k]
         return ' '.join(w if len(w) <= 3 and w.isupper() and w not in ('INC', 'COM', 'NEW', 'THE', 'CO') else w.capitalize() for w in (s or '').split())
 
     # Corporate reorganisations that swap the CUSIP of the same listed share (holders keep their shares).

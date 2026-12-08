@@ -38,19 +38,22 @@ def jget(url):
 
 
 def timeseries(sym):
+    # Dec 2026: the endpoint answers at most 20 series per request; with 25 in one request it silently dropped revenue and
+    # EPS (TotalRevenue / DilutedEPS) for every company, so the pages had no revenue. Two requests of up to 13 types each.
     types = ['annual' + x for x in FLOW] + ['quarterly' + x for x in QF] + ['quarterly' + x for x in BAL] + ['trailing' + x for x in FLOW]
-    url = ('https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/%s?symbol=%s&type=%s&period1=%d&period2=%d&crumb=%s'
-           % (urllib.parse.quote(sym), urllib.parse.quote(sym), ','.join(types), int(time.time()) - 6 * 366 * 86400, int(time.time()) + 86400,
-              urllib.parse.quote(Y.CRUMB[0] or '')))
-    j = jget(url)
     out = {}
-    for s in ((j or {}).get('timeseries') or {}).get('result') or []:
-        ty = (s.get('meta') or {}).get('type', [None])[0]
-        if not ty:
-            continue
-        pts = [[p.get('asOfDate'), r(p.get('reportedValue'))] for p in (s.get(ty) or []) if p and r(p.get('reportedValue')) is not None]
-        if pts:
-            out[ty] = sorted(pts)
+    for part in (types[:13], types[13:]):
+        url = ('https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/%s?symbol=%s&type=%s&period1=%d&period2=%d&crumb=%s'
+               % (urllib.parse.quote(sym), urllib.parse.quote(sym), ','.join(part), int(time.time()) - 6 * 366 * 86400, int(time.time()) + 86400,
+                  urllib.parse.quote(Y.CRUMB[0] or '')))
+        j = jget(url)
+        for s in ((j or {}).get('timeseries') or {}).get('result') or []:
+            ty = (s.get('meta') or {}).get('type', [None])[0]
+            if not ty:
+                continue
+            pts = [[p.get('asOfDate'), r(p.get('reportedValue'))] for p in (s.get(ty) or []) if p and r(p.get('reportedValue')) is not None]
+            if pts:
+                out[ty] = sorted(pts)
     return out
 
 

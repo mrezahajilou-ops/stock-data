@@ -153,13 +153,12 @@ SA = {  # Saudi Exchange (Tadawul)
     '7202.SR': 'سلوشنز', '2350.SR': 'كيان السعودية', '1020.SR': 'بنك الجزيرة', '4001.SR': 'أسواق العثيم', '2081.SR': 'الخريف لتقنية المياه',
     '1810.SR': 'سيرا القابضة', '4030.SR': 'البحري', '3030.SR': 'أسمنت السعودية', '2330.SR': 'المتقدمة', '4250.SR': 'جبل عمر',
 }
-AE = {  # Abu Dhabi Securities Exchange and Dubai Financial Market
-    'IHC.AE': 'العالمية القابضة', 'FAB.AE': 'بنك أبوظبي الأول', 'EMAAR.AE': 'إعمار العقارية', 'ENBD.AE': 'الإمارات دبي الوطني',
-    'ADNOCGAS.AE': 'أدنوك للغاز', 'EAND.AE': 'إي آند', 'TAQA.AE': 'طاقة', 'ALDAR.AE': 'الدار العقارية', 'DIB.AE': 'بنك دبي الإسلامي',
-    'ADCB.AE': 'بنك أبوظبي التجاري', 'ADIB.AE': 'مصرف أبوظبي الإسلامي', 'DEWA.AE': 'هيئة كهرباء ومياه دبي', 'ADNOCDRILL.AE': 'أدنوك للحفر',
-    'BOROUGE.AE': 'بروج', 'ADPORTS.AE': 'موانئ أبوظبي', 'SALIK.AE': 'سالك', 'AIRARABIA.AE': 'العربية للطيران', 'EMAARDEV.AE': 'إعمار للتطوير',
-    'ADNOCLS.AE': 'أدنوك للإمداد والخدمات', 'ADNOCDIST.AE': 'أدنوك للتوزيع', 'PUREHEALTH.AE': 'بيورهيلث', 'MULTIPLY.AE': 'ملتيبلاي',
-    'TECOM.AE': 'تيكوم', 'PARKIN.AE': 'باركن', 'EMPOWER.AE': 'إمباور', 'ALPHADHABI.AE': 'ألفا ظبي', 'DU.AE': 'دو', 'AGTHIA.AE': 'أغذية',
-    'FERTIGLB.AE': 'فيرتيغلوب', 'DFM.AE': 'سوق دبي المالي', 'MASQ.AE': 'بنك المشرق', 'CBD.AE': 'بنك دبي التجاري', 'ADNH.AE': 'أبوظبي الوطنية للفنادق',
+AE = {  # Dubai Financial Market (the data source has no Abu Dhabi Securities Exchange listings)
+    'EMAAR.AE': 'إعمار العقارية', 'EMIRATESNBD.AE': 'الإمارات دبي الوطني', 'DIB.AE': 'بنك دبي الإسلامي', 'DEWA.AE': 'هيئة كهرباء ومياه دبي',
+    'SALIK.AE': 'سالك', 'AIRARABIA.AE': 'العربية للطيران', 'EMAARDEV.AE': 'إعمار للتطوير', 'TECOM.AE': 'تيكوم', 'PARKIN.AE': 'باركن',
+    'EMPOWER.AE': 'إمباور', 'DU.AE': 'دو', 'DFM.AE': 'سوق دبي المالي', 'MASQ.AE': 'بنك المشرق', 'CBD.AE': 'بنك دبي التجاري',
+    'ARMX.AE': 'أرامكس', 'DIC.AE': 'دبي للاستثمار', 'UPP.AE': 'الاتحاد العقارية', 'DEYAAR.AE': 'ديار للتطوير', 'AMANAT.AE': 'أمانات القابضة',
+    'ALANSARI.AE': 'الأنصاري للخدمات المالية', 'DTC.AE': 'تاكسي دبي', 'TALABAT.AE': 'طلبات', 'SPINNEYS.AE': 'سبينيس', 'AJMANBANK.AE': 'مصرف عجمان',
+    'GULFNAV.AE': 'الخليج للملاحة', 'SHUAA.AE': 'شعاع كابيتال', 'DIN.AE': 'دبي للتأمين', 'ASM.AE': 'المزايا القابضة', 'TABREED.AE': 'تبريد',
 }
 MARKETS = {'jp': JP, 'kr': KR, 'br': BR, 'de': DE, 'fr': FR, 'it': IT, 'es': ES, 'mx': MX, 'tr': TR, 'id': ID, 'vn': VN, 'sa': SA, 'ae': AE}

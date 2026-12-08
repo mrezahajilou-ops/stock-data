@@ -70,7 +70,7 @@ def chart(sym):
 
 def one(item):
     sym, name = item
-    url = ('https://query2.finance.yahoo.com/v10/finance/quoteSummary/%s?modules=price,summaryDetail,defaultKeyStatistics,financialData,assetProfile,calendarEvents&crumb=%s'
+    url = ('https://query2.finance.yahoo.com/v10/finance/quoteSummary/%s?modules=price,summaryDetail,defaultKeyStatistics,financialData,assetProfile,calendarEvents,incomeStatementHistory,incomeStatementHistoryQuarterly&crumb=%s'
            % (urllib.parse.quote(sym), urllib.parse.quote(Y.CRUMB[0] or '')))
     j = jget(url)
     res = (((j or {}).get('quoteSummary') or {}).get('result') or [None])[0]
@@ -102,6 +102,19 @@ def one(item):
         o['ts'] = timeseries(sym)
     except Exception as e:
         print('ts', sym, e)
+    # Dec 2026: the time-series endpoint no longer returns TotalRevenue / DilutedEPS; take revenue (and EPS where the
+    # statement has it) from the income-statement modules of the same quote call
+    ts = o.setdefault('ts', {})
+    for mod, key, pre in (('incomeStatementHistory', 'incomeStatementHistory', 'annual'),
+                          ('incomeStatementHistoryQuarterly', 'incomeStatementHistory', 'quarterly')):
+        rows = ((res.get(mod) or {}).get(key) or [])
+        rev = []
+        for x in rows:
+            d, v = r(x.get('endDate')), r(x.get('totalRevenue'))
+            if isinstance(d, (int, float)) and v:
+                rev.append([dt.datetime.utcfromtimestamp(d).strftime('%Y-%m-%d'), v])
+        if rev and not ts.get(pre + 'TotalRevenue'):
+            ts[pre + 'TotalRevenue'] = sorted(rev)
     try:
         o['wk'], meta = chart(sym)
     except Exception as e:

@@ -35,6 +35,7 @@ _SECT = {
 PACKS = {}
 
 PACKS['de'] = dict(
+    why_pe_odd='KGV: weggelassen, weil der Zwölfmonatsgewinn weit vom erwarteten Gewinn abweicht (meist ein Sondereffekt wie eine Abspaltung oder Abschreibung)',
     why_pe_bad='KGV: weggelassen, weil der Zwölfmonatsgewinn des Datenanbieters nicht zur Summe seiner letzten vier Quartale passt',
     at_lo='und notiert auf dem Tief der letzten 52 Wochen ({lo}).',
     ietf='de-DE', dec=',', xs='x', sector=_SECT['de'], other='Sonstige', stop='.', list_sep=', ', clause_sep='; ',
@@ -99,6 +100,7 @@ PACKS['de'] = dict(
 )
 
 PACKS['fr'] = dict(
+    why_pe_odd='PER : omis, car le bénéfice sur douze mois s’écarte fortement du bénéfice attendu (en général un élément exceptionnel, comme une scission ou une dépréciation)',
     why_pe_bad='PER : omis, car le bénéfice sur douze mois du fournisseur ne correspond pas à la somme de ses quatre derniers trimestres',
     at_lo='et cote à son plus bas sur 52 semaines ({lo}).',
     ietf='fr-FR', dec=',', xs='x', sector=_SECT['fr'], other='Autres', stop='.', list_sep=', ', clause_sep=' ; ',
@@ -163,6 +165,7 @@ PACKS['fr'] = dict(
 )
 
 PACKS['it'] = dict(
+    why_pe_odd='P/E: omesso perché l’utile a dodici mesi si discosta molto da quello atteso (di solito una voce straordinaria, come uno scorporo o una svalutazione)',
     why_pe_bad='P/E: omesso perché l’utile a dodici mesi del fornitore non corrisponde alla somma dei suoi ultimi quattro trimestri',
     at_lo='e quota sul minimo a 52 settimane ({lo}).',
     ietf='it-IT', dec=',', xs='x', sector=_SECT['it'], other='Altro', stop='.', list_sep=', ', clause_sep='; ',
@@ -227,6 +230,7 @@ PACKS['it'] = dict(
 )
 
 PACKS['es'] = dict(
+    why_pe_odd='PER: omitido porque el beneficio a doce meses se aleja mucho del esperado (normalmente por un efecto extraordinario, como una escisión o un deterioro)',
     why_pe_bad='PER: omitido porque el beneficio a doce meses del proveedor no cuadra con la suma de sus cuatro últimos trimestres',
     at_lo='y cotiza en el mínimo de 52 semanas ({lo}).',
     ietf='es', dec=',', xs='x', sector=_SECT['es'], other='Otros', stop='.', list_sep=', ', clause_sep='; ',
@@ -291,6 +295,7 @@ PACKS['es'] = dict(
 )
 
 PACKS['tr'] = dict(
+    why_pe_odd='F/K: 12 aylık kâr beklenen kârdan çok farklı olduğu için gösterilmedi (genellikle bölünme veya değer düşüklüğü gibi tek seferlik bir etki)',
     why_pe_bad='F/K: veri sağlayıcının 12 aylık kârı son dört çeyreğin toplamıyla uyuşmadığı için gösterilmedi',
     at_lo='52 haftanın en düşük seviyesinde ({lo}).',
     ietf='tr-TR', dec=',', xs='x', sector=_SECT['tr'], other='Diğer', stop='.', list_sep=', ', clause_sep='; ',
@@ -355,6 +360,7 @@ PACKS['tr'] = dict(
 )
 
 PACKS['id'] = dict(
+    why_pe_odd='PER: tidak ditampilkan karena laba 12 bulan jauh berbeda dari laba perkiraan (biasanya pos luar biasa seperti pemisahan usaha atau penurunan nilai)',
     why_pe_bad='PER: tidak ditampilkan karena laba 12 bulan dari penyedia data tidak cocok dengan jumlah empat kuartal terakhirnya',
     at_lo='berada di titik terendah 52 minggu ({lo}).',
     ietf='id-ID', dec=',', xs='x', sector=_SECT['id'], other='Lainnya', stop='.', list_sep=', ', clause_sep='; ',
@@ -419,6 +425,7 @@ PACKS['id'] = dict(
 )
 
 PACKS['vi'] = dict(
+    why_pe_odd='P/E: không hiển thị vì lợi nhuận 12 tháng chênh lệch lớn so với lợi nhuận dự phóng (thường do khoản bất thường như tách công ty hay trích lập)',
     why_pe_bad='P/E: không hiển thị vì lợi nhuận 12 tháng của nhà cung cấp dữ liệu không khớp với tổng bốn quý gần nhất',
     at_lo='đang ở mức thấp nhất 52 tuần ({lo}).',
     ietf='vi-VN', dec=',', xs=' lần', sector=_SECT['vi'], other='Khác', stop='.', list_sep=', ', clause_sep='; ',
@@ -485,6 +492,7 @@ PACKS['vi'] = dict(
 # Saqr (Arabic): no buy/sell wording at all (Reza's rule) -> analyst targets without the recommendation word; no Latin letters in
 # the sentences (codes of UAE companies are Latin tickers and stay as codes)
 PACKS['ar'] = dict(
+    why_pe_odd='مكرر الربحية: حُذف لأن ربح الاثني عشر شهراً يبتعد كثيراً عن الربح المتوقع (غالباً بسبب بند استثنائي مثل فصل نشاط أو شطب أصول)',
     why_pe_bad='مكرر الربحية: حُذف لأن ربح الاثني عشر شهراً لدى مزود البيانات لا يطابق مجموع آخر أربعة أرباع لديه',
     at_lo='ويتداول عند أدنى مستوى في 52 أسبوعاً ({lo}).',
     ietf='ar', dec='.', xs=' مرة', rtl=True, sector=_SECT['ar'], other='أخرى', stop='.', list_sep='، ', clause_sep='؛ ',

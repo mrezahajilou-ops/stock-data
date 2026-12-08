@@ -104,7 +104,13 @@ def clean(r, fx, cur):
             if key.endswith('DilutedEPS') or (key.endswith('TotalRevenue') and not conv_rev):
                 continue
             r['ts'][key] = [[d, v * fx] for d, v in pts]
+    r['pe_y'] = r.get('pe')   # the provider's own price / earnings per share, kept for the market-value check in build()
     ni = last(r, 'trailingNetIncomeCommonStockholders')
+    if r.get('sh') and r.get('mcap') and r.get('price') and ni and ni > 0 and r['pe_y'] and r['pe_y'] > 0:
+        # market value wrong = it matches neither price x shares nor the provider's own price/earnings (Lindt: a second share
+        # class counted at the first one's price). Either test alone is normal: several share classes (Volkswagen) or one-off
+        # profits (BASF)
+        r['mcap_bad'] = (not 0.75 <= r['price'] * r['sh'] / r['mcap'] <= 1.33) and not 0.6 <= (r['mcap'] / ni) / r['pe_y'] <= 1.67
     q = [v for _, v in series(r, 'quarterlyNetIncomeCommonStockholders')]
     if ni and len(q) >= 4 and sum(q[-4:]) and not 0.75 <= ni / sum(q[-4:]) <= 1.33:
         # the provider's 12-month profit does not match its own last four quarters: no P/E rather than a wrong one
@@ -124,6 +130,11 @@ def clean(r, fx, cur):
             r['pb'] = pb
     if r.get('pb') is not None and not 0 < r['pb'] < 200:
         r.pop('pb')
+    if r.get('pe') and r.get('fpe') and r['fpe'] > 0 and len(q) < 4 and not 0.3 <= r['fpe'] / r['pe'] <= 2.2:
+        # half-yearly reporters have no quarters to check the 12-month profit against; when it is this far from the
+        # expected profit (spin-offs, write-downs: Holcim after Amrize) neither P/E is shown
+        r['pe_odd'] = True
+        r.pop('pe', None); r.pop('fpe', None)
     if r.get('fpe') is not None and (r['fpe'] <= 0 or (r.get('pe') and not 0.3 <= r['fpe'] / r['pe'] <= 2.2)):
         r['fpe_bad' if r['fpe'] > 0 else 'fpe_neg'] = True
         r.pop('fpe')
@@ -248,8 +259,8 @@ def page(code, r, U, med, rank, paged, L, M, F, h):
     kv = [x for x in kv if x[1]]
     why = []
     if K[3] in gone:
-        why.append(L['why_pe_bad'] if r.get('pe_bad') else L['why_pe_loss'] if (ttm_ni is not None and ttm_ni < 0) else L['why_pe_none'])
-        if r.get('pe_bad') and K[4] in gone:
+        why.append(L['why_pe_bad'] if r.get('pe_bad') else L['why_pe_odd'] if r.get('pe_odd') else L['why_pe_loss'] if (ttm_ni is not None and ttm_ni < 0) else L['why_pe_none'])
+        if (r.get('pe_bad') or r.get('pe_odd')) and K[4] in gone:
             gone.remove(K[4])
     if K[6] in gone:
         why.append(L['why_div'])
@@ -287,7 +298,7 @@ def page(code, r, U, med, rank, paged, L, M, F, h):
     if r.get('pe') and med.get('pe'):
         rel = r['pe'] / med['pe']
         v.append(T('pe_rel', pe=F.x(r['pe']), rel=L['above'] if rel > 1.3 else L['below'] if rel < 0.75 else L['near'], med=F.x(med['pe']), n=n))
-    elif ttm_ni is not None and ttm_ni < 0 and not r.get('pe_bad'):
+    elif ttm_ni is not None and ttm_ni < 0 and not r.get('pe_bad') and not r.get('pe_odd'):
         v.append(T('pe_loss', loss=F.money(ttm_ni)))
     if r.get('pb') is not None:
         v.append(T('pb_lt1' if r['pb'] < 1 else 'pb_gt4' if r['pb'] > 4 else 'pb_mid', pb=F.x(r['pb'])))
@@ -460,6 +471,11 @@ def build(sd, lang, market, helpers, paged=()):
         return []
     fx, cur = d.get('usd_fx'), d.get('cur')
     U = {c: clean(r, fx, cur) for c, r in d['rows'].items() if r.get('price') and r.get('mcap')}
+    # market value that contradicts the provider's own price/earnings (share classes counted wrong: Lindt): no page at all
+    gone = sorted(c for c, r in U.items() if r.get('mcap_bad'))
+    if gone:
+        print('local_pages %s/%s: left out, market value inconsistent: %s' % (lang, market, ' '.join(gone)))
+    U = {c: r for c, r in U.items() if not r.get('mcap_bad')}
     # the same company twice (two share classes): keep the first in the list (the main line)
     seen, keep = set(), {}
     for c, r in U.items():

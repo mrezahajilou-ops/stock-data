@@ -38,8 +38,16 @@ def _strip(s):
     return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', H.unescape(s))).strip()
 
 
-def apply(url, doc, cdir):
-    x = _load(cdir).get(url)
+def apply(url, doc, cdir, seg=None):
+    """seg: the site's slug-map function (sites built from another site's generators write e.g. /acciones/e/estados-financieros/
+    and rename it to /azioni/e/bilanci/ afterwards); files may be named after either URL."""
+    m = _load(cdir)
+    x = m.get(url)
+    if not x and seg:
+        try:
+            x = m.get('/' + '/'.join(seg(p) for p in url.strip('/').split('/')) + '/')
+        except Exception:
+            x = None
     if not x:
         return doc
     if x.get('until') and str(datetime.date.today()) > x['until']:

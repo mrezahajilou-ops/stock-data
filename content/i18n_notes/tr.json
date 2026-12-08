@@ -1533,6 +1533,11 @@
    "d": "2026-12-01",
    "headline": "NIO’nun geliri 109.178 teslimatla %56 artışla 33,95 milyar yuana çıktı; net zarar neredeyse sıfırlandı",
    "takeaway": "NIO üçüncü çeyrekte %25,4 artışla 109.178 araç teslim etti, gelir %55,8 artışla 33,95 milyar yuana (5,06 milyar dolar) yükseldi. Araç marjı %14,7’den %17,2’ye çıktı, net zarar 3,48 milyardan 32,8 milyon yuana indi. Dördüncü çeyrek için 101.000–104.000 teslimat bekleniyor; bu geçen yılın aynı dönemine göre %17–19 daha az."
+  },
+  "SAIC": {
+   "d": "2026-12-03",
+   "headline": "SAIC’in geliri %4 artışla 1,93 milyar dolara, seyreltilmiş hisse başına kârı %34 yükseldi; yıllık tahmin artırıldı",
+   "takeaway": "30 Ekim’de biten çeyrekte gelir %4 artışla 1.932 milyon dolar oldu, organik büyüme yaklaşık %3. Faaliyet kârı %20 artışla 154 milyon dolara, net kâr %24 artışla 97 milyon dolara, seyreltilmiş hisse başına kâr ise daha az hisse sayısıyla %34 artışla 2,27 dolara çıktı. SAIC 2027 mali yılı gelir tahminini yaklaşık 7.375 milyon dolara, düzeltilmiş hisse başına kâr tahminini yaklaşık 11,50 dolara yükseltti."
   }
  },
  "move": {
@@ -1613,9 +1618,9 @@
    ]
   },
   "SNDK": {
-   "d": "2026-11-27",
-   "headline": "Sandisk, Şükran Günü sonrası toparlanan bellek hisseleriyle %16 yükseldi",
-   "summary": "Kasım ayındaki sert satışın ardından bellek ve depolama hisseleri cuma günkü kısa seansta toparlandı; Micron yaklaşık %7,6 yükseldi, Kioxia'nın flaş belleği Nvidia yapay zekâ sunucuları için ek bellek olarak kullanan gösterimi de yükselişe destek verdi."
+   "d": "2026-12-07",
+   "headline": "Sandisk, Nvidia öncülüğündeki çip satışlarında %11,4 düştü",
+   "summary": "Sandisk pazartesi günü %11,4 düşüşle 90,83 dolara indi; yarı iletken hisseleri satış baskısı altında kaldı, Nvidia yaklaşık %5, Nasdaq %1’den fazla geriledi. Flaş bellek üreticisi kendi tarafında bir haber açıklamadı; hisse 2026’da hâlâ güçlü artıda ama son bir ayda değerinin yaklaşık üçte birini kaybetti."
   },
   "ZS": {
    "d": "2026-12-03",
@@ -1819,6 +1824,21 @@
    "d": "2026-12-04",
    "headline": "Applied Digital, OpenAI’deki yavaşlama endişeleri yapay zekâ altyapı hisselerini vurunca %10,4 düştü",
    "summary": "Applied Digital cuma günü %10,4 düşüşle 14,49 dolara indi. OpenAI’de yavaşlama haberleri, yapay zekâ veri merkezlerine harcanan yüz milyarlarca doların beklenen getiriyi sağlayıp sağlamayacağı konusundaki şüpheleri yeniden canlandırdı."
+  },
+  "TSLA": {
+   "d": "2026-12-07",
+   "headline": "Tesla, SpaceX ile birleşme görüşmelerini değerleme anlaşmazlığıyla bitirince %10,4 düştü",
+   "summary": "Tesla pazartesi günü %10,4 düşüşle 368,12 dolara indi ve temmuzdan bu yana en kötü gününü yaşadı. Şirket açılıştan önce SEC’e yaptığı bildirimde SpaceX ile birleşme görüşmelerinin değerleme dahil şartlarda anlaşılamadan sona erdiğini açıkladı. Hisse, anlaşma haberleriyle iki haftada yaklaşık %23 yükselmişti."
+  },
+  "BHF": {
+   "d": "2026-12-07",
+   "headline": "Brighthouse Financial, hisse başı 70 dolarlık Aquarian birleşmesini feshedince %18,3 düştü",
+   "summary": "Brighthouse Financial pazartesi günü %18,3 düşüşle 35,76 dolara indi. Hayat ve emeklilik sigortacısı, Kasım 2025’te şirketi hisse başı 70 dolar nakitle, yaklaşık 4,1 milyar dolara almayı kabul eden Aquarian Capital iştirakiyle yaptığı birleşme anlaşmasını feshettiğini açıkladı; sigorta düzenleyicilerinin onayları 6 Aralık son tarihine yetişmemişti."
+  },
+  "MOD": {
+   "d": "2026-12-07",
+   "headline": "Modexus, Samsung’un 15 milyar dolarlık satın almayı tamamlamak üzere olduğu haberiyle %32,6 sıçradı",
+   "summary": "Daha önce Modine adını taşıyan veri merkezi soğutma üreticisi Modexus Solutions pazartesi günü %32,6 artışla 189,06 dolara çıktı. Bloomberg cuma akşamı Samsung Electronics’in şirketi yaklaşık 15 milyar dolara, cuma günkü piyasa değerinin neredeyse iki katına satın alma işlemini sonuçlandırmak üzere olduğunu bildirdi. İki şirket de anlaşmayı doğrulamadı."
   }
  }
 }

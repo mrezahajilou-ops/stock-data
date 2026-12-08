@@ -1,0 +1,36 @@
+{
+ "t": "CEVA",
+ "what": "Ceva, headquartered in Rockville, Maryland, licenses silicon and software intellectual property to chip and device makers. Its technology covers wireless connectivity (Bluetooth, Wi-Fi, UWB and cellular IoT), sensing and AI inference processors embedded in billions of devices. It earns license fees plus royalties on each chip shipped.",
+ "customers": "Semiconductor companies and device makers building earbuds, phones, wearables, cars and IoT devices.",
+ "money": [
+  [
+   "Licensing",
+   "significant",
+   "Upfront license and related fees"
+  ],
+  [
+   "Royalties",
+   "significant",
+   "Per-unit royalties on chips shipped"
+  ],
+  [
+   "Revenue",
+   "$110 million",
+   "2025; net loss $11 million"
+  ]
+ ],
+ "moat": "Wide wireless IP portfolio and royalties embedded in high-volume chips.",
+ "rivals": [
+  "Arm Holdings|ARM",
+  "Synopsys|SNPS",
+  "Cadence Design|CDNS"
+ ],
+ "risks": [
+  "Lumpy licensing deals",
+  "Dependence on few large customers",
+  "Weak smartphone and consumer electronics markets",
+  "Customers designing IP in-house"
+ ],
+ "watch": "Watch royalty revenue, AI processor licenses and Wi-Fi 7 adoption.",
+ "updated": "2026-12"
+}

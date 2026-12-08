@@ -1,0 +1,36 @@
+{
+ "t": "AEVA",
+ "what": "Aeva Technologies, based in Mountain View, California, develops 4D LiDAR sensors that measure distance and instant velocity using frequency modulated continuous wave (FMCW) technology on a chip. Its sensors are aimed at automated driving, industrial automation and other perception uses. It is moving to an outsourced manufacturing model.",
+ "customers": "Automakers and truck makers building automated driving systems, plus industrial and defense customers.",
+ "money": [
+  [
+   "Products",
+   "most",
+   "Sensor sales for development programs"
+  ],
+  [
+   "Services",
+   "small",
+   "Engineering and development services"
+  ],
+  [
+   "Revenue",
+   "$18 million",
+   "2025; net loss $145 million"
+  ]
+ ],
+ "moat": "FMCW LiDAR that measures velocity directly, protected by patents.",
+ "rivals": [
+  "Ouster|OUST",
+  "Innoviz|INVZ",
+  "Hesai|HSAI"
+ ],
+ "risks": [
+  "Slow adoption of LiDAR in vehicles",
+  "Reliance on a few automotive programs",
+  "Large losses and need for funding",
+  "Competition from cheaper Chinese LiDAR"
+ ],
+ "watch": "Watch production program wins, revenue growth and cash burn.",
+ "updated": "2026-12"
+}

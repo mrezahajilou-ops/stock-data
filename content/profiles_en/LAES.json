@@ -1,0 +1,36 @@
+{
+ "t": "LAES",
+ "what": "SEALSQ, headquartered in Switzerland and a subsidiary of WISeKey, designs secure semiconductor chips and digital certificates for devices that must be protected against hacking and counterfeiting. Its products include secure elements and microcontrollers, and it is investing in post-quantum cryptography, launching its Quantum Shield QS7001 chip in late 2025.",
+ "customers": "Makers of IoT devices, smart meters, payment and identity cards, and government and defense systems.",
+ "money": [
+  [
+   "Secure chips",
+   "most",
+   "Sale of secure elements and microcontrollers"
+  ],
+  [
+   "Certificates and software",
+   "small",
+   "Digital certificates, SaaS and licenses"
+  ],
+  [
+   "Revenue",
+   "$18 million",
+   "2025; net loss $34 million"
+  ]
+ ],
+ "moat": "Decades of secure-chip know-how and early work on post-quantum security.",
+ "rivals": [
+  "Infineon",
+  "NXP Semiconductors|NXPI",
+  "STMicroelectronics|STM"
+ ],
+ "risks": [
+  "Small revenue base with large losses",
+  "Dependence on the post-quantum market developing",
+  "Share dilution from capital raising",
+  "Reliance on outside foundries"
+ ],
+ "watch": "Watch QS7001 orders, revenue growth and cash burn.",
+ "updated": "2026-12"
+}

@@ -1315,7 +1315,7 @@ function lines(a,keys,cols){
     for(var n=1;n<L.length;n++)if(L[n].y<L[n-1].y+11)L[n].y=L[n-1].y+11;
     L.forEach(function(l){var far=Math.abs(l.y-l.want)>9,hitsPoint=L.some(function(o){return o!==l&&Math.abs(o.py-(l.y-4))<6});
       if((far||hitsPoint)&&i!==ys.length-1)return;
-      s+='<text x="'+X(i).toFixed(1)+'" y="'+l.y.toFixed(1)+'" text-anchor="middle" fill="'+cols[l.j]+'" font-size="10.5" font-weight="700" font-family="Vazirmatn,Tahoma">'+Math.round(l.v)+'</text>'})});
+      var last=i===ys.length-1;s+='<text x="'+(last?X(i)+3:X(i)).toFixed(1)+'" y="'+l.y.toFixed(1)+'" text-anchor="'+(last?'end':'middle')+'" fill="'+cols[l.j]+'" font-size="10.5" font-weight="700" font-family="Vazirmatn,Tahoma">'+Math.round(l.v)+'</text>'})});
   ys.forEach(function(y,i){s+='<text x="'+X(i).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" fill="'+(y.ttm?C.ok:C.mut)+'" font-size="'+(y.ttm?'10':'11')+'" font-weight="'+(y.ttm?'800':'400')+'">'+(y.ttm?'TTM':String(y.fy).slice(2))+'</text>'});
   return '<svg viewBox="0 0 '+W+' '+H+'" style="direction:ltr">'+s+'</svg>';
 }

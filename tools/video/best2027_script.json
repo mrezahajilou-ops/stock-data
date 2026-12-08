@@ -1,18 +1,66 @@
-{"voice":"en-US-AndrewMultilingualNeural","rate":"+4%",
- "scenes":[
- ["hook","Every December, investors ask the same question: what are the best stocks to buy for next year? We ran more than six thousand stocks through the screener on stockanaliz dot com, and only ten passed every test. Number one is more than forty percent below its October record, and the business behind it is still growing fast. Let's count them down."],
- ["how","Here's the screen, with data as of December seventh. We started with six thousand three hundred thirteen stocks. Four hundred thirty-three are US companies worth more than twenty billion dollars. Only twenty-four of those score at least three point eight out of five on our quality score, which rates value, future growth, track record, financial health and shareholder returns. Sixteen trade at least fifteen percent below our fair value estimate. Twelve also grew sales at least eight percent a year over five years, earn more than twelve percent on invested capital, and made a profit five years in a row. We allowed at most two companies from the same industry, which left out Applied Materials and Broadcom. That leaves ten."],
- ["d10","Number ten: Arista Networks. Arista makes the high-speed network switches that connect servers inside AI data centers. Sales grew twenty-nine percent in the last year and thirty-one percent a year over five years, with a thirty-nine percent net margin and no debt. It's the most expensive stock on this list, at about thirty-four times next year's expected earnings, but our model still puts fair value about forty percent above today's price."],
- ["d9","Number nine: Alphabet, the parent of Google, YouTube and Google Cloud. Revenue over the last twelve months was four hundred seventy-one billion dollars, up fifteen percent, with a thirty-three percent net margin. The stock trades at about twenty-one times next year's expected earnings, and our model's fair value is about forty percent above the current price."],
- ["d8","Number eight: Booking Holdings, the company behind Booking dot com, Priceline, Kayak and OpenTable. After its twenty-five-for-one stock split in April, one share costs about a hundred and fifty dollars. Revenue has grown thirty-two percent a year over five years, and the stock trades at about fifteen and a half times next year's expected earnings. Our model's fair value is about double today's price."],
- ["d7","Number seven: Lam Research. Lam builds the etching and deposition machines that chipmakers need to make memory and AI chips. Revenue grew twenty-six percent in the last year, with a thirty-one percent net margin. The stock trades at about seventeen times next year's expected earnings, and our model's fair value is about double the current price."],
- ["d6","Number six: Micron, one of the world's three big makers of memory chips, including the high-bandwidth memory used in AI servers. Revenue more than tripled in the last year, to a hundred thirty-three billion dollars. The stock trades at about nine times trailing earnings and under four times expected earnings. The main risk: memory is a cyclical business, and profits can fall as fast as they rose."],
- ["d5","Number five: Ameriprise Financial, which runs one of the biggest networks of financial advisers in America, plus asset management and insurance. It trades at about eleven times earnings, pays a one point four percent dividend, and our model puts fair value at more than double the current price."],
- ["d4","Number four: EMCOR, one of the largest electrical and mechanical contractors in the US. Data centers, hospitals and factories all need its wiring, cooling and piping. Revenue grew seventeen percent in the last year, to almost twenty billion dollars. It earns thirty-one percent on invested capital, trades at about nineteen times earnings, and our fair value is about forty percent higher."],
- ["d3","Number three: Comfort Systems USA, a smaller and faster-growing rival to EMCOR, also riding the data center building boom. Revenue grew thirty percent in the last year, and it earns thirty-five percent on invested capital. At about eleven hundred forty dollars a share, our model puts fair value at more than double the current price."],
- ["d2","Number two: Intuit, the maker of TurboTax, QuickBooks and Credit Karma. The stock has dropped hard this year, but the business kept growing: revenue rose fourteen percent in the last year, with a twenty-one percent net margin. Intuit scores four point eight out of five, tied for the best score on this list, trades at about fifteen times trailing earnings, and our fair value is almost ninety percent above the current price."],
- ["d1","And number one: Nvidia. The stock closed at about a hundred thirty-one dollars on December seventh, more than forty percent below its October record. But the business is still growing fast: revenue over the last twelve months was three hundred sixty-two billion dollars, up sixty-five percent, with a fifty-six percent net margin. At about fourteen times trailing earnings and nine times expected earnings, our model puts fair value at more than three times the current price. The risks: the big cloud companies could slow their AI spending, and competition in AI chips is growing."],
- ["recap","So here are the ten: Nvidia, Intuit, Comfort Systems, EMCOR, Ameriprise, Micron, Lam Research, Booking, Alphabet and Arista Networks. Four of them are chip or AI hardware companies, two build data centers, and four are software, finance and travel."],
- ["site","Every number in this video comes from stockanaliz dot com. Open any stock to see its score, fair value, financials and dividend history for free, or build your own screen. The link is in the description."],
- ["outro","Prices are from December seventh, and fair values are model estimates, not promises. This is a screen, not investment advice, so do your own research. Subscribe, and see you in the next video."]
- ]}
+{
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "scenes": [
+  [
+   "hook",
+   "Every December, investors ask the same question: what are the best stocks to buy for next year? We ran more than six thousand stocks through the screener on stockanaliz dot com, and only ten passed every test. Number one is more than forty percent below its October record, and the business behind it is still growing fast. Let's count them down."
+  ],
+  [
+   "how",
+   "Here's the screen, with data as of December seventh. We started with six thousand three hundred thirteen stocks. Four hundred thirty-three are US companies worth more than twenty billion dollars. Only twenty-four of those score at least three point eight out of five on our quality score, which rates value, future growth, track record, financial health and shareholder returns. Sixteen trade at least fifteen percent below our fair value estimate. Twelve also grew sales at least eight percent a year over five years, earn more than twelve percent on invested capital, and made a profit five years in a row. We allowed at most two companies from the same industry, which left out Applied Materials and Broadcom. That leaves ten."
+  ],
+  [
+   "d10",
+   "Number ten: Arista Networks. Arista makes the high-speed network switches that connect servers inside AI data centers. Revenue over the last twelve months grew forty-one percent, with a forty percent net margin and no debt. It's the most expensive stock on this list, at about thirty-four times next year's expected earnings, but our model still puts fair value about forty percent above today's price."
+  ],
+  [
+   "d9",
+   "Number nine: Alphabet, the parent of Google, YouTube and Google Cloud. Revenue over the last twelve months was four hundred seventy-one billion dollars, up twenty-two percent. The stock trades at about twenty-one times next year's expected earnings, and our model's fair value is about forty percent above the current price."
+  ],
+  [
+   "d8",
+   "Number eight: Booking Holdings, the company behind Booking dot com, Priceline, Kayak and OpenTable. After its twenty-five-for-one stock split in April, one share costs about a hundred and fifty dollars. Revenue has grown thirty-two percent a year over five years, and the stock trades at about fifteen and a half times next year's expected earnings. Our model's fair value is about double today's price."
+  ],
+  [
+   "d7",
+   "Number seven: Lam Research. Lam builds the etching and deposition machines that chipmakers need to make memory and AI chips. Revenue over the last twelve months grew thirty-three percent, with a thirty-two percent net margin. The stock trades at about seventeen times next year's expected earnings, and our model's fair value is about double the current price."
+  ],
+  [
+   "d6",
+   "Number six: Micron, one of the world's three big makers of memory chips, including the high-bandwidth memory used in AI servers. Revenue more than tripled in the last year, to a hundred thirty-three billion dollars. The stock trades at about nine times trailing earnings and under four times expected earnings. The main risk: memory is a cyclical business, and profits can fall as fast as they rose."
+  ],
+  [
+   "d5",
+   "Number five: Ameriprise Financial, which runs one of the biggest networks of financial advisers in America, plus asset management and insurance. It trades at about eleven times earnings, pays a one point four percent dividend, and our model puts fair value at more than double the current price."
+  ],
+  [
+   "d4",
+   "Number four: EMCOR, one of the largest electrical and mechanical contractors in the US. Data centers, hospitals and factories all need its wiring, cooling and piping. Revenue over the last twelve months grew twenty-two percent, to almost twenty billion dollars. It earns thirty-one percent on invested capital, trades at about nineteen times earnings, and our fair value is about forty percent higher."
+  ],
+  [
+   "d3",
+   "Number three: Comfort Systems USA, a smaller and faster-growing rival to EMCOR, also riding the data center building boom. Revenue over the last twelve months grew about fifty percent, and it earns thirty-five percent on invested capital. At about eleven hundred forty dollars a share, our model puts fair value at more than double the current price."
+  ],
+  [
+   "d2",
+   "Number two: Intuit, the maker of TurboTax, QuickBooks and Credit Karma. The stock has dropped hard this year, but the business kept growing: revenue over the last twelve months rose thirteen percent, with a twenty-two percent net margin. Intuit scores four point eight out of five, tied for the best score on this list, trades at about fifteen times trailing earnings, and our fair value is almost ninety percent above the current price."
+  ],
+  [
+   "d1",
+   "And number one: Nvidia. The stock closed at about a hundred thirty-one dollars on December seventh, more than forty percent below its October record. But the business is still growing fast: revenue over the last twelve months was three hundred sixty-two billion dollars, up ninety-three percent, with a sixty-two percent net margin. At about fourteen times trailing earnings and nine times expected earnings, our model puts fair value at more than three times the current price. The risks: the big cloud companies could slow their AI spending, and competition in AI chips is growing."
+  ],
+  [
+   "recap",
+   "So here are the ten: Nvidia, Intuit, Comfort Systems, EMCOR, Ameriprise, Micron, Lam Research, Booking, Alphabet and Arista Networks. Four of them sell chips or AI hardware, two build data centers, and the other four are Intuit, Ameriprise, Booking and Alphabet."
+  ],
+  [
+   "site",
+   "Every number in this video comes from stockanaliz dot com. Open any stock to see its score, fair value, financials and dividend history for free, or build your own screen. The link is in the description."
+  ],
+  [
+   "outro",
+   "Prices are from December seventh, and fair values are model estimates, not promises. This is a screen, not investment advice, so do your own research. Subscribe, and see you in the next video."
+  ]
+ ]
+}

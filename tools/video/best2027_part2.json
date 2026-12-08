@@ -1,0 +1,38 @@
+{
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+4%",
+ "scenes": [
+  [
+   "d10",
+   "Number ten: Arista Networks. Arista makes the high-speed network switches that connect servers inside AI data centers. Revenue over the last twelve months grew forty-one percent, with a forty percent net margin and no debt. It's the most expensive stock on this list, at about thirty-four times next year's expected earnings, but our model still puts fair value about forty percent above today's price."
+  ],
+  [
+   "d9",
+   "Number nine: Alphabet, the parent of Google, YouTube and Google Cloud. Revenue over the last twelve months was four hundred seventy-one billion dollars, up twenty-two percent. The stock trades at about twenty-one times next year's expected earnings, and our model's fair value is about forty percent above the current price."
+  ],
+  [
+   "d7",
+   "Number seven: Lam Research. Lam builds the etching and deposition machines that chipmakers need to make memory and AI chips. Revenue over the last twelve months grew thirty-three percent, with a thirty-two percent net margin. The stock trades at about seventeen times next year's expected earnings, and our model's fair value is about double the current price."
+  ],
+  [
+   "d4",
+   "Number four: EMCOR, one of the largest electrical and mechanical contractors in the US. Data centers, hospitals and factories all need its wiring, cooling and piping. Revenue over the last twelve months grew twenty-two percent, to almost twenty billion dollars. It earns thirty-one percent on invested capital, trades at about nineteen times earnings, and our fair value is about forty percent higher."
+  ],
+  [
+   "d3",
+   "Number three: Comfort Systems USA, a smaller and faster-growing rival to EMCOR, also riding the data center building boom. Revenue over the last twelve months grew about fifty percent, and it earns thirty-five percent on invested capital. At about eleven hundred forty dollars a share, our model puts fair value at more than double the current price."
+  ],
+  [
+   "d2",
+   "Number two: Intuit, the maker of TurboTax, QuickBooks and Credit Karma. The stock has dropped hard this year, but the business kept growing: revenue over the last twelve months rose thirteen percent, with a twenty-two percent net margin. Intuit scores four point eight out of five, tied for the best score on this list, trades at about fifteen times trailing earnings, and our fair value is almost ninety percent above the current price."
+  ],
+  [
+   "d1",
+   "And number one: Nvidia. The stock closed at about a hundred thirty-one dollars on December seventh, more than forty percent below its October record. But the business is still growing fast: revenue over the last twelve months was three hundred sixty-two billion dollars, up ninety-three percent, with a sixty-two percent net margin. At about fourteen times trailing earnings and nine times expected earnings, our model puts fair value at more than three times the current price. The risks: the big cloud companies could slow their AI spending, and competition in AI chips is growing."
+  ],
+  [
+   "recap",
+   "So here are the ten: Nvidia, Intuit, Comfort Systems, EMCOR, Ameriprise, Micron, Lam Research, Booking, Alphabet and Arista Networks. Four of them sell chips or AI hardware, two build data centers, and the other four are Intuit, Ameriprise, Booking and Alphabet."
+  ]
+ ]
+}

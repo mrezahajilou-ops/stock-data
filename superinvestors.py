@@ -26,7 +26,7 @@ TOP = 200       # holdings stored per manager (rest only counted)
 # id, CIK (or several, newest first, when a manager moved to a new SEC registration), words that must appear in the SEC filer name, person (en), firm (en), person (fa), firm (fa), style, bio (fa)
 MANAGERS = [
     ('buffett', 1067983, 'BERKSHIRE', 'Warren Buffett', 'Berkshire Hathaway', 'وارن بافت', 'برکشایر هاتاوی', 'ارزشی',
-     'مشهورترین سرمایه‌گذار دنیا؛ برکشایر سهم شرکت‌های باکیفیت رو برای سال‌های طولانی نگه می‌داره. از ۲۰۲۶ گرگ ایبل مدیرعامله و بافت رئیس هیئت‌مدیره است.'),
+     'مشهورترین سرمایه‌گذار دنیا؛ برکشایر سهم شرکت‌های باکیفیت رو برای سال‌های طولانی نگه می‌داره. از ژانویه‌ی ۲۰۲۶ گرگ ایبل مدیرعامله و از سپتامبر ۲۰۲۶ هوارد بافت، پسر وارن، رئیس هیئت‌مدیره است. وارن بافت ۱ دسامبر ۲۰۲۶ در ۹۶ سالگی درگذشت.'),
     ('ackman', (2026053, 1336528), 'PERSHING', 'Bill Ackman', 'Pershing Square', 'بیل اکمن', 'پرشینگ اسکوئر', 'متمرکز / فعال',
      'پورتفوی خیلی متمرکز (معمولاً کمتر از ۱۲ سهم) از شرکت‌های بزرگ و ساده؛ گاهی برای تغییر مدیریت فشار میاره.'),
     ('burry', 1649339, 'SCION', 'Michael Burry', 'Scion Asset Management', 'مایکل بِری', 'سایون', 'ارزشی / مخالف‌جریان',

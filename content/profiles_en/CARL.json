@@ -1,0 +1,35 @@
+{
+ "t": "CARL",
+ "what": "Carlsmed is a medical technology company making AI-enabled personalized spine surgery. Its aprevo platform uses software to plan each patient's surgery and makes custom 3D-printed interbody implants and single-use instruments for lumbar and cervical spine fusion, aiming to improve alignment and reduce revision surgeries.",
+ "customers": "Spine surgeons, hospitals and surgery centers in the US.",
+ "money": [
+  [
+   "aprevo implants",
+   "all",
+   "Personalized implants and instruments"
+  ],
+  [
+   "Other",
+   "none",
+   "No other material business"
+  ],
+  [
+   "Revenue",
+   "$51 million",
+   "2025; net loss $30 million"
+  ]
+ ],
+ "moat": "Patient-specific implants and outcome data built from each surgery.",
+ "rivals": [
+  "Medtronic|MDT",
+  "Globus Medical|GMED"
+ ],
+ "risks": [
+  "Hospital and payer adoption of higher-priced implants",
+  "Competition from large spine companies",
+  "Continued losses",
+  "Manufacturing scale-up"
+ ],
+ "watch": "Watch surgeon adoption, cervical product launch and gross margin.",
+ "updated": "2026-12"
+}

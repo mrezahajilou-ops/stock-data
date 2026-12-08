@@ -1,0 +1,34 @@
+{
+ "t": "DJCO",
+ "what": "Daily Journal Corporation publishes the Los Angeles and San Francisco Daily Journal newspapers for lawyers and judges and carries legal notices. Its larger business, Journal Technologies, supplies case management software to courts, prosecutors, public defenders, probation departments and other justice agencies. It also holds a large portfolio of marketable securities, long associated with its late chairman Charlie Munger.",
+ "customers": "Courts and justice agencies in the US and abroad, plus California lawyers and businesses placing legal notices.",
+ "money": [
+  [
+   "Journal Technologies",
+   "most",
+   "Software licenses, maintenance and implementation for courts"
+  ],
+  [
+   "Traditional publishing",
+   "small",
+   "Subscriptions, advertising and legal notices"
+  ],
+  [
+   "Revenue",
+   "$88 million",
+   "fiscal 2025; net income $112 million, boosted by investment gains"
+  ]
+ ],
+ "moat": "Court case-management systems are hard to replace once installed.",
+ "rivals": [
+  "Tyler Technologies|TYL"
+ ],
+ "risks": [
+  "Swings in its stock portfolio driving earnings",
+  "Long and costly court software implementations",
+  "Declining newspaper subscriptions",
+  "Government budget delays"
+ ],
+ "watch": "Watch Journal Technologies contract wins, implementation progress and portfolio value.",
+ "updated": "2026-12"
+}

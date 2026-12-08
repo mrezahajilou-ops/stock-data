@@ -71,14 +71,16 @@ class Fmt:
         if d == 4:   # 0.4900 -> 0.49, 0.3245 stays
             num = num.rstrip('0')
             num = num + '0' * max(0, 2 - len(num.split('.')[1]))
-        return ('−' if v < 0 else '') + self.M['price'] % dict(n=num)
+        out = self.M['price'] % dict(n=num)
+        return (('\u2066−\u2069' if self.L.get('rtl') else '−') + out) if v < 0 else out
 
     def pc(self, v, d=1, sign=False):
         if v is None:
             return None
         s = ('%.' + str(d) + 'f') % (abs(v) * 100)
         s = self.L.get('pct', '%s%%') % s
-        return (('+' if v >= 0 else '−') if sign else ('−' if v < 0 else '')) + s
+        out = (('+' if v >= 0 else '−') if sign else ('−' if v < 0 else '')) + s
+        return ('\u2066%s\u2069' % out) if (self.L.get('rtl') and out[:1] in '+−') else out
 
     def x(self, v):
         if v is None:

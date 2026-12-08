@@ -824,6 +824,27 @@ async function cDispatch(env) {
   // (2026-11-17), leaving the previous day's price on every page all night. Start it right after the close, retry later.
   const hu = new Date().getUTCHours(), wd = new Date().getUTCDay();
   if (mi >= 40 && mi < 45 && (((hu === 21 || hu === 22) && wd >= 1 && wd <= 5) || ((hu === 0 || hu === 3) && wd >= 2 && wd <= 6))) await go('prices.yml');
+  // Dec 2026: GitHub's own schedule dropped most runs of these jobs (key statistics 3 days old, the earnings calendar
+  // ran once a day instead of hourly). The worker starts them at their planned times; a job that already started within
+  // `h` hours (e.g. by GitHub's own schedule) is not started twice.
+  const goIfStale = async (wf, h) => {
+    try {
+      const r = await fetch(`https://api.github.com/repos/mrezahajilou-ops/stock-data/actions/workflows/${wf}/runs?per_page=1`,
+        { headers: { 'Authorization': 'Bearer ' + env.GH_TOKEN, 'Accept': 'application/vnd.github+json', 'User-Agent': 'rz-events' } });
+      const j = await r.json(), last = j.workflow_runs && j.workflow_runs[0] ? Date.parse(j.workflow_runs[0].created_at) : 0;
+      if (Date.now() - last > h * 3600e3) await go(wf);
+    } catch (e) { await go(wf); }
+  };
+  const w5 = (m) => mi >= m && mi < m + 5, wkday = wd >= 1 && wd <= 5, aftTrade = wd >= 2 && wd <= 6;
+  if (w5(50) && aftTrade && (hu === 7 || hu === 11)) await goIfStale('keystats.yml', 3);
+  if (w5(35) && ((wkday && hu >= 11 && hu <= 22) || hu === 5)) await goIfStale('calendar.yml', 0.6);
+  if (w5(50) && ((wkday && hu >= 11 && hu <= 22) || hu === 5)) await goIfStale('earnings.yml', 0.6);
+  if (w5(20) && ((wkday && hu >= 12) || hu === 6)) await goIfStale('earnings-pr.yml', 0.6);
+  if (w5(25) && hu % 2 === 0) await goIfStale('housing.yml', 1.5);
+  if (w5(45) && ((wkday && hu === 14) || (aftTrade && hu === 0))) await goIfStale('top30.yml', 3);
+  if (w5(40) && wkday && (hu === 9 || hu === 22)) await goIfStale('local.yml', 3);
+  if (w5(15) && hu === 6) await goIfStale('fatools.yml', 12);
+  if (w5(10) && aftTrade && hu === 8) await goIfStale('scrx.yml', 3);
   // English site (stockanaliz.com): GitHub's own schedule skips runs, so the worker starts its refresh every 4 hours
   // (archive + rebuild + IndexNow). Every rebuild also costs a Cloudflare Pages build (free plan: 500 a month).
   const hr = new Date().getUTCHours();

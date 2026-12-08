@@ -1,0 +1,34 @@
+{
+ "t": "CASS",
+ "what": "Cass Information Systems, based in St. Louis, processes and pays invoices for large companies. It rates, audits and pays freight invoices and pays facility bills such as electricity, gas, waste and telecom, and owns Cass Commercial Bank, which supports these payments and serves local businesses and faith-based organizations.",
+ "customers": "Large US manufacturers, distributors and retailers, plus churches and privately held businesses using its bank.",
+ "money": [
+  [
+   "Processing fees",
+   "significant",
+   "Fees for invoice processing and payment"
+  ],
+  [
+   "Net interest income",
+   "significant",
+   "Interest earned on client payment balances and loans"
+  ],
+  [
+   "Revenue",
+   "$191 million",
+   "2025; net income $35 million"
+  ]
+ ],
+ "moat": "Large volumes of freight and utility payments for major companies, which are hard to move.",
+ "rivals": [
+  "Bill Holdings|BILL"
+ ],
+ "risks": [
+  "Lower freight volumes",
+  "Interest-rate cuts reducing float income",
+  "Competition from payment software",
+  "Cyber security risk"
+ ],
+ "watch": "Watch transaction volumes, float balances and fee growth.",
+ "updated": "2026-12"
+}

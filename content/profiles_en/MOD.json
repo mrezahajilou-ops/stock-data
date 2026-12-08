@@ -1,1 +1,37 @@
-{"t": "MOD", "what": "This company engineers thermal management systems: equipment that moves heat away from machinery and buildings. Its products range from data centre cooling systems and commercial heating and ventilation equipment to radiators and cooling modules for vehicles and industrial engines.", "customers": "Data centre operators and their contractors, commercial building owners, school and institutional buyers of heating equipment, and vehicle and off-highway equipment manufacturers.", "money": [["Climate solutions", "~55%", "Data centre cooling, commercial HVAC, heat transfer products and indoor air quality equipment."], ["Performance technologies", "~45%", "Thermal systems for cars, trucks, agricultural and construction machinery and industrial engines."]], "moat": "Thermal systems are engineered into a customer's product or building and must be validated, so suppliers are chosen early and kept. The data centre cooling side benefits from scarce engineering capacity and long lead times for equipment, which lets suppliers select the work they take.", "rivals": ["Vertiv Holdings|VRT", "SPX Technologies|SPXC", "Lennox International|LII", "Dana Incorporated|DAN"], "risks": ["Free cash flow was about negative $9.9M in the trailing period, well below net income of $129.8M, as the company invests in capacity.", "The shares trade at roughly 56 times earnings, a high multiple that assumes the data centre growth continues for years.", "The vehicle thermal business is tied to automotive and construction equipment production, both cyclical and currently soft.", "Data centre cooling is attracting heavy investment from larger competitors such as Vertiv, so today's shortage of capacity may not last.", "Eight analysts average a $213.13 target against $134.56, a wide gap implying little consensus."], "opportunities": ["Revenue grew from $2.6B to $3.2B in the latest year shown, driven by data centre cooling demand.", "AI computing produces far more heat per rack than earlier servers, which raises spending on cooling equipment per facility.", "The business mix is shifting from low-margin vehicle parts toward higher-margin climate equipment, which should lift margins structurally.", "Debt of $574.4M against $73.5M of cash is manageable relative to earnings."], "watch": "Whether the data centre cooling order book keeps growing while cash flow turns positive. The growth is real but currently consumes cash, and a high multiple on a cash-burning business leaves no room for a stumble.", "updated": "2026-11"}
+{
+ "t": "MOD",
+ "what": "Modexus Solutions, called Modine until November 2026, engineers thermal management systems: equipment that moves heat away from machinery and buildings. Since spinning off its vehicle business into Gentherm in October 2026, it focuses on data centre cooling, commercial heating and ventilation, and heat transfer products.",
+ "customers": "Data centre operators and their contractors, commercial building owners, and school and institutional buyers of heating and ventilation equipment.",
+ "money": [
+  [
+   "Data centre cooling",
+   "the largest and fastest-growing part",
+   "Cooling systems for data centres, including those built for AI computing."
+  ],
+  [
+   "Commercial HVAC and heat transfer",
+   "the rest",
+   "Heating, ventilation, refrigeration coils and indoor air quality equipment."
+  ]
+ ],
+ "moat": "Thermal systems are engineered into a customer's building and must be validated, so suppliers are chosen early and kept. In data centre cooling, scarce engineering capacity and long equipment lead times let established suppliers choose the work they take.",
+ "rivals": [
+  "Vertiv Holdings|VRT",
+  "SPX Technologies|SPXC",
+  "Lennox International|LII",
+  "Trane Technologies|TT"
+ ],
+ "risks": [
+  "Free cash flow has been close to zero while the company invests in capacity, well below its reported profit",
+  "The shares trade at a high multiple of earnings that assumes data centre growth continues for years",
+  "Data centre cooling is attracting heavy investment from larger competitors such as Vertiv, so today's shortage of capacity may not last",
+  "Reported figures before October 2026 still include the vehicle business that has since been spun off, so year-on-year comparisons need care"
+ ],
+ "opportunities": [
+  "AI computing produces far more heat per rack than earlier servers, which raises spending on cooling equipment per facility",
+  "With the low-margin vehicle business gone, the remaining company is weighted toward higher-margin climate equipment",
+  "Debt is modest relative to earnings"
+ ],
+ "watch": "Whether the data centre cooling order book keeps growing while cash flow turns positive.",
+ "updated": "2026-12"
+}

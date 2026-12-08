@@ -1,0 +1,36 @@
+{
+ "t": "HIVE",
+ "what": "HIVE Digital Technologies runs data centers powered largely by renewable energy in Canada, Sweden and Paraguay. It uses cash from its Bitcoin hashrate business to fund expansion into AI and high-performance computing through its BUZZ HPC subsidiary, upgrading sites for GPU workloads.",
+ "customers": "The Bitcoin network (mining rewards) and AI customers renting GPU capacity.",
+ "money": [
+  [
+   "Digital currency mining",
+   "most",
+   "Bitcoin rewards"
+  ],
+  [
+   "HPC and AI cloud",
+   "small",
+   "GPU rental through BUZZ"
+  ],
+  [
+   "Revenue",
+   "$298 million",
+   "fiscal 2026; net loss $148 million"
+  ]
+ ],
+ "moat": "Low-cost renewable power sites.",
+ "rivals": [
+  "IREN|IREN",
+  "Bitfarms",
+  "Hut 8|HUT"
+ ],
+ "risks": [
+  "Bitcoin price swings",
+  "Mining difficulty increases",
+  "Capital needs for AI",
+  "Paraguay power risks"
+ ],
+ "watch": "Watch hashrate, power costs and BUZZ contracts.",
+ "updated": "2026-12"
+}

@@ -45,11 +45,12 @@ def apply(url, doc, cdir):
     if x.get('until') and str(datetime.date.today()) > x['until']:
         return doc
     add, qa = x.get('html', ''), [tuple(q) for q in x.get('qa', [])]
-    det = ''.join('<details><summary>%s</summary><p>%s</p></details>' % q for q in qa)
-    # the FAQ block: the last card whose heading is directly followed by <details>
+    # the FAQ block: the last card/panel whose heading is directly followed by <details> (saqr: panel + details.faq)
     faq = None
-    for m in re.finditer(r'<section class="card"><h2>[^<]*</h2>(?=<details>)', doc):
+    for m in re.finditer(r'<section class="(?:card|panel)"><h2[^>]*>[^<]*</h2>(?=<details[ >])', doc):
         faq = m
+    tag = re.match(r'<details[^>]*>', doc[faq.end():]).group(0) if faq else '<details>'
+    det = ''.join('%s<summary>%s</summary><p>%s</p></details>' % (tag, q, a) for q, a in qa)
     if faq:
         doc = doc[:faq.start()] + add + doc[faq.start():faq.end()] + det + doc[faq.end():]
     else:

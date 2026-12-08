@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "manu-saudi-dec8",
+   "t": "2026-12-08T15:19:00Z",
+   "text": "$MANU jumps 14% after The Telegraph reports growing interest from Saudi investors in buying the club in a deal that could value it at $8B-$10B.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/manchester-united-jumps-15-as-telegraph-reports-saudi-takeover-interest-5074141"
+  },
+  {
    "id": "us-open-dec8",
    "t": "2026-12-08T14:46:00Z",
    "text": "Wall Street opens higher after the AI-led drop: S&P 500 +0.18% to 7,235.29, Nasdaq +0.31% to 23,899.27, Dow +0.06% to 50,448.94; $NVDA on track to snap a four-session losing streak ahead of Wednesday's Fed decision.",
@@ -125,6 +132,13 @@
    "text": "Asia reverses early losses: Nikkei 225 +0.7% to 60,012.33 with Tokyo Electron +5.4% and SoftBank +7.5%; Kospi +2% to 5,328.41 with SK Hynix +2.9% and Samsung +0.8%; Taiex +0.2%.",
    "src": "AP",
    "url": "https://www.wsls.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+  },
+  {
+   "id": "openai-cfo-q4-dec8",
+   "t": "2026-12-08T04:09:00Z",
+   "text": "OpenAI CFO Sarah Friar reportedly told the Wells Fargo TMT conference that Q3 sales grew 140%-150% to $10B and Q4 growth will be similar, pushing back on a WSJ report of stalling revenue.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/openai-cfo-sarah-friar-reportedly-040939670.html"
   },
   {
    "id": "asia-open-dec8",
@@ -2227,5 +2241,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-08T15:30:37Z"
+ "updated": "2026-12-08T16:00:35Z"
 }

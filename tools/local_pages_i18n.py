@@ -35,6 +35,8 @@ _SECT = {
 PACKS = {}
 
 PACKS['de'] = dict(
+    why_pe_bad='KGV: weggelassen, weil der Zwölfmonatsgewinn des Datenanbieters nicht zur Summe seiner letzten vier Quartale passt',
+    at_lo='und notiert auf dem Tief der letzten 52 Wochen ({lo}).',
     ietf='de-DE', dec=',', xs='x', sector=_SECT['de'], other='Sonstige', stop='.', list_sep=', ', clause_sep='; ',
     rec={'strong_buy': 'Starker Kauf', 'buy': 'Kaufen', 'hold': 'Halten', 'underperform': 'Untergewichten', 'sell': 'Verkaufen'},
     kv=['Kurs (Schluss)', 'Tagesveränderung', 'Börsenwert', 'KGV (12 Monate)', 'KGV (erwartet)', 'KBV', 'Dividendenrendite', 'Dividende je Aktie (Jahr)',
@@ -67,7 +69,7 @@ PACKS['de'] = dict(
     next='Die nächsten Zahlen kommen um den {date}; die Werte dieser Seite werden am Handelstag danach ersetzt.',
     adr='{name} wird auch in den USA gehandelt (ADR {t}). Die Analyse in Dollar steht auf der <a href="{url}">Seite zu {t}</a>.',
     h_about='Die Aktie {code} heute eingeordnet', h_charts='Kurs und Ergebnisse', ch_px='Kurs über 5 Jahre (Wochenschluss)', ch_hi='Hoch %s', ch_lo='Tief %s',
-    rev_h='Umsatz', rev_fin_h='Erträge', op_h='Operatives Ergebnis', ni_h='Nettogewinn', fcf_h='Freier Cashflow', fy_odd='GJ {m}/{y}',
+    rev_h='Umsatz', rev_fin_h='Erträge', op_h='Operatives Ergebnis', ni_h='Nettogewinn', fcf_h='Freier Cashflow', fy_odd='{m}/{y}',
     note_fin='Für Banken und Versicherer sagen operatives Ergebnis und freier Cashflow wenig über das Geschäft aus (das Geld schwankt mit Einlagen und Prämien); sie fehlen daher.',
     note_usd='In US-Dollar berichtete Werte, zum Kurs vom {date} in Euro umgerechnet.',
     note_holes='„—“ heißt: der Datenanbieter hat diesen Jahreswert aus dem Geschäftsbericht nicht übernommen. Es bedeutet nicht null.',
@@ -97,6 +99,8 @@ PACKS['de'] = dict(
 )
 
 PACKS['fr'] = dict(
+    why_pe_bad='PER : omis, car le bénéfice sur douze mois du fournisseur ne correspond pas à la somme de ses quatre derniers trimestres',
+    at_lo='et cote à son plus bas sur 52 semaines ({lo}).',
     ietf='fr-FR', dec=',', xs='x', sector=_SECT['fr'], other='Autres', stop='.', list_sep=', ', clause_sep=' ; ',
     rec={'strong_buy': 'achat fort', 'buy': 'achat', 'hold': 'conserver', 'underperform': 'sous-performance', 'sell': 'vente'},
     kv=['Cours (clôture)', 'Variation du jour', 'Capitalisation', 'PER (12 mois)', 'PER attendu', 'Cours / valeur comptable', 'Rendement du dividende', 'Dividende par action (an)',
@@ -129,7 +133,7 @@ PACKS['fr'] = dict(
     next='Les prochains résultats sont attendus vers le {date} ; les chiffres de cette page sont remplacés la séance suivante.',
     adr='{name} est aussi cotée aux États-Unis (ADR {t}). L’analyse en dollars se trouve sur la <a href="{url}">page de {t}</a>.',
     h_about='Comment lire l’action {code} aujourd’hui', h_charts='Cours et résultats', ch_px='Cours sur 5 ans (clôture hebdomadaire)', ch_hi='plus haut %s', ch_lo='plus bas %s',
-    rev_h='Chiffre d’affaires', rev_fin_h='Produit net', op_h='Résultat opérationnel', ni_h='Bénéfice net', fcf_h='Flux de trésorerie disponible', fy_odd='exercice {m}/{y}',
+    rev_h='Chiffre d’affaires', rev_fin_h='Produit net', op_h='Résultat opérationnel', ni_h='Bénéfice net', fcf_h='Flux de trésorerie disponible', fy_odd='{m}/{y}',
     note_fin='Pour les banques et les assureurs, le résultat opérationnel et le flux de trésorerie disponible ne mesurent pas l’activité (la trésorerie varie avec les dépôts et les primes) ; ils sont donc omis.',
     note_usd='Montants publiés en dollars, convertis en euros au cours du {date}.',
     note_holes='« — » signifie que le fournisseur de données n’a pas repris le chiffre de cette année depuis les comptes de la société. Ce n’est pas un zéro.',
@@ -159,6 +163,8 @@ PACKS['fr'] = dict(
 )
 
 PACKS['it'] = dict(
+    why_pe_bad='P/E: omesso perché l’utile a dodici mesi del fornitore non corrisponde alla somma dei suoi ultimi quattro trimestri',
+    at_lo='e quota sul minimo a 52 settimane ({lo}).',
     ietf='it-IT', dec=',', xs='x', sector=_SECT['it'], other='Altro', stop='.', list_sep=', ', clause_sep='; ',
     rec={'strong_buy': 'acquisto forte', 'buy': 'acquisto', 'hold': 'mantenere', 'underperform': 'sottopesare', 'sell': 'vendita'},
     kv=['Prezzo (chiusura)', 'Variazione del giorno', 'Capitalizzazione', 'P/E (12 mesi)', 'P/E atteso', 'Prezzo / valore contabile', 'Rendimento da dividendo', 'Dividendo per azione (anno)',
@@ -191,7 +197,7 @@ PACKS['it'] = dict(
     next='I prossimi conti sono attesi intorno al {date}; i numeri di questa pagina vengono sostituiti nella seduta successiva.',
     adr='{name} è quotata anche negli Stati Uniti (ADR {t}). L’analisi in dollari è nella <a href="{url}">pagina di {t}</a>.',
     h_about='Come leggere il titolo {code} oggi', h_charts='Prezzo e risultati', ch_px='Prezzo a 5 anni (chiusura settimanale)', ch_hi='max %s', ch_lo='min %s',
-    rev_h='Fatturato', rev_fin_h='Ricavi', op_h='Risultato operativo', ni_h='Utile netto', fcf_h='Flusso di cassa libero', fy_odd='esercizio {m}/{y}',
+    rev_h='Fatturato', rev_fin_h='Ricavi', op_h='Risultato operativo', ni_h='Utile netto', fcf_h='Flusso di cassa libero', fy_odd='{m}/{y}',
     note_fin='Per banche e assicurazioni il risultato operativo e il flusso di cassa libero non misurano l’attività (la cassa oscilla con depositi e premi), per questo sono esclusi.',
     note_usd='Importi pubblicati in dollari e convertiti in euro al cambio del {date}.',
     note_holes='«—» significa che il fornitore di dati non ha riportato il valore di quell’anno dal bilancio della società. Non significa zero.',
@@ -221,6 +227,8 @@ PACKS['it'] = dict(
 )
 
 PACKS['es'] = dict(
+    why_pe_bad='PER: omitido porque el beneficio a doce meses del proveedor no cuadra con la suma de sus cuatro últimos trimestres',
+    at_lo='y cotiza en el mínimo de 52 semanas ({lo}).',
     ietf='es', dec=',', xs='x', sector=_SECT['es'], other='Otros', stop='.', list_sep=', ', clause_sep='; ',
     rec={'strong_buy': 'compra fuerte', 'buy': 'compra', 'hold': 'mantener', 'underperform': 'infraponderar', 'sell': 'venta'},
     kv=['Precio (cierre)', 'Variación del día', 'Capitalización', 'PER (12 meses)', 'PER esperado', 'Precio / valor contable', 'Rentabilidad por dividendo', 'Dividendo por acción (año)',
@@ -253,7 +261,7 @@ PACKS['es'] = dict(
     next='Los próximos resultados se esperan hacia el {date}; los datos de esta página se sustituyen en la sesión siguiente.',
     adr='{name} también cotiza en Estados Unidos (ADR {t}). El análisis en dólares está en la <a href="{url}">página de {t}</a>.',
     h_about='Cómo leer la acción {code} hoy', h_charts='Precio y resultados', ch_px='Precio a 5 años (cierre semanal)', ch_hi='máx. %s', ch_lo='mín. %s',
-    rev_h='Facturación', rev_fin_h='Margen bruto', op_h='Resultado operativo', ni_h='Beneficio neto', fcf_h='Flujo de caja libre', fy_odd='ejercicio {m}/{y}',
+    rev_h='Facturación', rev_fin_h='Margen bruto', op_h='Resultado operativo', ni_h='Beneficio neto', fcf_h='Flujo de caja libre', fy_odd='{m}/{y}',
     note_fin='En bancos y aseguradoras, el resultado operativo y el flujo de caja libre no miden el negocio (la caja oscila con depósitos y primas), por eso se omiten.',
     note_usd='Importes publicados en dólares y convertidos al tipo de cambio del {date}.',
     note_holes='«—» significa que el proveedor de datos no recogió la cifra de ese año de las cuentas de la empresa. No equivale a cero.',
@@ -283,6 +291,8 @@ PACKS['es'] = dict(
 )
 
 PACKS['tr'] = dict(
+    why_pe_bad='F/K: veri sağlayıcının 12 aylık kârı son dört çeyreğin toplamıyla uyuşmadığı için gösterilmedi',
+    at_lo='52 haftanın en düşük seviyesinde ({lo}).',
     ietf='tr-TR', dec=',', xs='x', sector=_SECT['tr'], other='Diğer', stop='.', list_sep=', ', clause_sep='; ',
     rec={'strong_buy': 'güçlü al', 'buy': 'al', 'hold': 'tut', 'underperform': 'endeksin altında', 'sell': 'sat'},
     kv=['Fiyat (kapanış)', 'Günlük değişim', 'Piyasa değeri', 'F/K (12 ay)', 'Beklenen F/K', 'PD/DD', 'Temettü verimi', 'Hisse başı temettü (yıllık)',
@@ -315,7 +325,7 @@ PACKS['tr'] = dict(
     next='Bir sonraki bilanço {date} civarında bekleniyor; bu sayfadaki rakamlar açıklamanın ardından gelen seansta yenilenir.',
     adr='{name} ABD’de de işlem görüyor (ADR {t}). Dolar bazlı analiz <a href="{url}">{t} sayfasında</a>.',
     h_about='{code} hissesi bugün nasıl okunur', h_charts='Fiyat ve sonuçlar', ch_px='5 yıllık fiyat (haftalık kapanış)', ch_hi='en yüksek %s', ch_lo='en düşük %s',
-    rev_h='Hasılat', rev_fin_h='Faaliyet gelirleri', op_h='Faaliyet kârı', ni_h='Net kâr', fcf_h='Serbest nakit akışı', fy_odd='{m}/{y} dönemi',
+    rev_h='Hasılat', rev_fin_h='Faaliyet gelirleri', op_h='Faaliyet kârı', ni_h='Net kâr', fcf_h='Serbest nakit akışı', fy_odd='{m}/{y}',
     note_fin='Banka ve sigorta şirketlerinde faaliyet kârı ve serbest nakit akışı işi ölçmez (nakit, mevduat ve primlerle dalgalanır); bu yüzden gösterilmiyor.',
     note_usd='Dolar olarak yayımlanan tutarlar {date} kuruyla TL’ye çevrildi.',
     note_holes='“—” veri sağlayıcının o yılın rakamını şirketin bilançosundan almadığı anlamına gelir; sıfır demek değildir.',
@@ -345,6 +355,8 @@ PACKS['tr'] = dict(
 )
 
 PACKS['id'] = dict(
+    why_pe_bad='PER: tidak ditampilkan karena laba 12 bulan dari penyedia data tidak cocok dengan jumlah empat kuartal terakhirnya',
+    at_lo='berada di titik terendah 52 minggu ({lo}).',
     ietf='id-ID', dec=',', xs='x', sector=_SECT['id'], other='Lainnya', stop='.', list_sep=', ', clause_sep='; ',
     rec={'strong_buy': 'beli kuat', 'buy': 'beli', 'hold': 'tahan', 'underperform': 'di bawah pasar', 'sell': 'jual'},
     kv=['Harga (penutupan)', 'Perubahan harian', 'Kapitalisasi pasar', 'PER (12 bulan)', 'PER perkiraan', 'PBV', 'Imbal hasil dividen', 'Dividen per saham (setahun)',
@@ -377,7 +389,7 @@ PACKS['id'] = dict(
     next='Laporan keuangan berikutnya diperkirakan sekitar {date}; angka di halaman ini diganti pada sesi perdagangan setelahnya.',
     adr='{name} juga diperdagangkan di AS (ADR {t}). Analisis dalam dolar ada di <a href="{url}">halaman {t}</a>.',
     h_about='Membaca saham {code} hari ini', h_charts='Harga dan kinerja', ch_px='Harga 5 tahun (penutupan mingguan)', ch_hi='tertinggi %s', ch_lo='terendah %s',
-    rev_h='Pendapatan', rev_fin_h='Pendapatan', op_h='Laba operasi', ni_h='Laba bersih', fcf_h='Arus kas bebas', fy_odd='tahun buku {m}/{y}',
+    rev_h='Pendapatan', rev_fin_h='Pendapatan', op_h='Laba operasi', ni_h='Laba bersih', fcf_h='Arus kas bebas', fy_odd='{m}/{y}',
     note_fin='Untuk bank dan asuransi, laba operasi dan arus kas bebas tidak mengukur bisnisnya (kas naik turun mengikuti simpanan dan premi), jadi tidak ditampilkan.',
     note_usd='Angka yang dilaporkan dalam dolar dikonversi ke rupiah dengan kurs {date}.',
     note_holes='“—” berarti penyedia data tidak mengambil angka tahun itu dari laporan perusahaan; bukan berarti nol.',
@@ -407,6 +419,8 @@ PACKS['id'] = dict(
 )
 
 PACKS['vi'] = dict(
+    why_pe_bad='P/E: không hiển thị vì lợi nhuận 12 tháng của nhà cung cấp dữ liệu không khớp với tổng bốn quý gần nhất',
+    at_lo='đang ở mức thấp nhất 52 tuần ({lo}).',
     ietf='vi-VN', dec=',', xs=' lần', sector=_SECT['vi'], other='Khác', stop='.', list_sep=', ', clause_sep='; ',
     rec={'strong_buy': 'mua mạnh', 'buy': 'mua', 'hold': 'nắm giữ', 'underperform': 'kém thị trường', 'sell': 'bán'},
     kv=['Giá (đóng cửa)', 'Thay đổi trong ngày', 'Vốn hóa', 'P/E (12 tháng)', 'P/E dự phóng', 'P/B', 'Tỷ suất cổ tức', 'Cổ tức mỗi cổ phiếu (năm)',
@@ -439,7 +453,7 @@ PACKS['vi'] = dict(
     next='Báo cáo kết quả tiếp theo dự kiến vào khoảng {date}; số liệu trên trang này được thay ở phiên giao dịch kế tiếp.',
     adr='{name} cũng được giao dịch tại Mỹ (mã {t}). Phân tích bằng đô la nằm ở <a href="{url}">trang {t}</a>.',
     h_about='Đọc cổ phiếu {code} hôm nay', h_charts='Giá và kết quả kinh doanh', ch_px='Giá 5 năm (đóng cửa theo tuần)', ch_hi='cao nhất %s', ch_lo='thấp nhất %s',
-    rev_h='Doanh thu', rev_fin_h='Tổng thu nhập hoạt động', op_h='Lợi nhuận hoạt động', ni_h='Lợi nhuận ròng', fcf_h='Dòng tiền tự do', fy_odd='năm tài chính {m}/{y}',
+    rev_h='Doanh thu', rev_fin_h='Tổng thu nhập hoạt động', op_h='Lợi nhuận hoạt động', ni_h='Lợi nhuận ròng', fcf_h='Dòng tiền tự do', fy_odd='{m}/{y}',
     note_fin='Với ngân hàng, công ty chứng khoán và bảo hiểm, lợi nhuận hoạt động và dòng tiền tự do không phản ánh hoạt động kinh doanh (dòng tiền biến động theo tiền gửi và phí bảo hiểm), nên không được hiển thị.',
     note_usd='Số liệu công bố bằng đô la, quy đổi sang đồng theo tỷ giá ngày {date}.',
     note_holes='“—” nghĩa là nhà cung cấp dữ liệu chưa lấy số liệu năm đó từ báo cáo của doanh nghiệp; không có nghĩa là bằng 0.',
@@ -471,6 +485,8 @@ PACKS['vi'] = dict(
 # Saqr (Arabic): no buy/sell wording at all (Reza's rule) -> analyst targets without the recommendation word; no Latin letters in
 # the sentences (codes of UAE companies are Latin tickers and stay as codes)
 PACKS['ar'] = dict(
+    why_pe_bad='مكرر الربحية: حُذف لأن ربح الاثني عشر شهراً لدى مزود البيانات لا يطابق مجموع آخر أربعة أرباع لديه',
+    at_lo='ويتداول عند أدنى مستوى في 52 أسبوعاً ({lo}).',
     ietf='ar', dec='.', xs=' مرة', rtl=True, sector=_SECT['ar'], other='أخرى', stop='.', list_sep='، ', clause_sep='؛ ',
     rec={'strong_buy': '', 'buy': '', 'hold': '', 'underperform': '', 'sell': ''},
     kv=['السعر (الإغلاق)', 'تغير اليوم', 'القيمة السوقية', 'مكرر الربحية (12 شهراً)', 'مكرر الربحية المتوقع', 'السعر إلى القيمة الدفترية', 'عائد التوزيعات', 'التوزيع للسهم (سنوياً)',
@@ -503,7 +519,7 @@ PACKS['ar'] = dict(
     next='تصدر النتائج التالية في حدود {date}، وتُستبدل أرقام هذه الصفحة في الجلسة التالية.',
     adr='',
     h_about='قراءة سهم {code} اليوم', h_charts='السعر والنتائج', ch_px='السعر على 5 سنوات (إغلاق أسبوعي)', ch_hi='الأعلى %s', ch_lo='الأدنى %s',
-    rev_h='الإيرادات', rev_fin_h='إيرادات العمليات', op_h='الربح التشغيلي', ni_h='صافي الربح', fcf_h='التدفق النقدي الحر', fy_odd='السنة المالية {m}/{y}',
+    rev_h='الإيرادات', rev_fin_h='إيرادات العمليات', op_h='الربح التشغيلي', ni_h='صافي الربح', fcf_h='التدفق النقدي الحر', fy_odd='{m}/{y}',
     note_fin='في البنوك وشركات التأمين لا يقيس الربح التشغيلي والتدفق النقدي الحر النشاط (يتقلب النقد مع الودائع والأقساط)، لذلك لا يظهران.',
     note_usd='أرقام منشورة بالدولار ومحوَّلة بسعر صرف {date}.',
     note_holes='تعني «—» أن مزود البيانات لم ينقل رقم تلك السنة من قوائم الشركة، ولا تعني صفراً.',
@@ -520,8 +536,8 @@ PACKS['ar'] = dict(
     desc='{name} ({code}): السعر {px} والقيمة السوقية {mcap}{pe}{dy}. نتائج سنوية ورسم بياني لخمس سنوات ومقارنة بالقطاع. محدّث في {date}.',
     desc_pe='، مكرر الربحية {pe}', desc_dy='، عائد التوزيعات {dy}',
     hub_p1='السعر ومكرر الربحية والقيمة الدفترية وعائد التوزيعات والنتائج السنوية لأكبر {n} شركة في {exch}، {names}. وتبلغ القيمة الإجمالية لهذه الشركات {tot}.',
-    hub_p2='في جلسة {date} ارتفعت {up} أسهم وتراجعت {dn}؛ وكان الأكثر ارتفاعاً {b} ({bp}) والأكثر تراجعاً {w} ({wp}).',
-    hub_p3='الوسيط في القائمة مكرر ربحية {pe} وسعر إلى قيمة دفترية {pb} وعائد توزيعات {dy}. و{k} أسهم توزع 5% أو أكثر على السعر الحالي. اضغط على الرمز لترى الرسم البياني لخمس سنوات والنتائج السنوية والمقارنة بالقطاع.',
+    hub_p2='في جلسة {date} بلغ عدد الأسهم المرتفعة {up} والمتراجعة {dn}؛ وكان الأكثر ارتفاعاً سهم {b} ({bp}) والأكثر تراجعاً سهم {w} ({wp}).',
+    hub_p3='الوسيط في القائمة مكرر ربحية {pe} وسعر إلى قيمة دفترية {pb} وعائد توزيعات {dy}. وعدد الأسهم التي توزع 5% أو أكثر على السعر الحالي {k}. اضغط على الرمز لترى الرسم البياني لخمس سنوات والنتائج السنوية والمقارنة بالقطاع.',
     hq1='متى تُحدَّث الأسعار؟', ha1='بعد كل جلسة في {exch}، بسعر الإغلاق. ليست أسعاراً لحظية.',
     hq2='ما الأسهم الموجودة في القائمة؟', ha2='أكبر {n} شركة في {exch} حسب القيمة السوقية، ومنها الأسهم القيادية في {idx}. وستتوسع القائمة.',
     hq3='لماذا يُحسب مكرر الربحية من القيمة السوقية؟', ha3='قسمة القيمة السوقية على ربح آخر اثني عشر شهراً تتجنب أخطاء تجزئة الأسهم وأسهم المنحة.',

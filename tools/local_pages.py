@@ -68,6 +68,9 @@ class Fmt:
         a = abs(v)
         d = 0 if self.M.get('pxd', 2) == 0 else (4 if a < 1 else 2)
         num = ('{:,.%df}' % d).format(a)
+        if d == 4:   # 0.4900 -> 0.49, 0.3245 stays
+            num = num.rstrip('0')
+            num = num + '0' * max(0, 2 - len(num.split('.')[1]))
         return ('−' if v < 0 else '') + self.M['price'] % dict(n=num)
 
     def pc(self, v, d=1, sign=False):
@@ -87,10 +90,25 @@ def clean(r, fx, cur):
     # a company that reports in US dollars: convert its statements into the trading currency at the day's rate
     r['usd'] = bool(fx and r.get('fcur') == 'USD' and cur != 'USD')
     if r['usd']:
+        # revenue comes from another source than the other series and is sometimes already in the trading currency
+        # (Turkish Airlines): convert it only if that brings it in line with market value / price-to-sales
+        rv = last(r, 'annualTotalRevenue')
+        tgt = (r['mcap'] / r['ps']) if (r.get('ps') and r.get('mcap')) else None
+        conv_rev = True
+        if rv and tgt and rv > 0:
+            import math
+            conv_rev = abs(math.log(rv * fx / tgt)) < abs(math.log(rv / tgt))
         for key, pts in (r.get('ts') or {}).items():
-            if not key.endswith('DilutedEPS'):
-                r['ts'][key] = [[d, v * fx] for d, v in pts]
+            if key.endswith('DilutedEPS') or (key.endswith('TotalRevenue') and not conv_rev):
+                continue
+            r['ts'][key] = [[d, v * fx] for d, v in pts]
     ni = last(r, 'trailingNetIncomeCommonStockholders')
+    q = [v for _, v in series(r, 'quarterlyNetIncomeCommonStockholders')]
+    if ni and len(q) >= 4 and sum(q[-4:]) and not 0.75 <= ni / sum(q[-4:]) <= 1.33:
+        # the provider's 12-month profit does not match its own last four quarters: no P/E rather than a wrong one
+        r['pe_bad'] = True
+        r.pop('pe', None); r.pop('fpe', None)
+        ni = None
     if ni and ni > 0 and r.get('mcap'):
         r['pe'] = r['mcap'] / ni
     elif ni is not None and ni <= 0:
@@ -126,6 +144,11 @@ def clean(r, fx, cur):
     r['fin'] = r.get('sector') == 'Financial Services'
     if r['fin']:
         r.pop('om', None)
+    # operating income series that disagrees with the reported operating margin (utilities such as Enel show impairments
+    # and hedging there): not shown, net income is shown instead
+    rv, op = dict(series(r, 'annualTotalRevenue')), dict(series(r, 'annualOperatingIncome'))
+    d = max(set(rv) & set(op), default=None)
+    r['op_bad'] = bool(d and rv[d] and r.get('om') is not None and abs(op[d] / rv[d] - r['om']) > max(0.06, abs(r['om']) * 0.5))
     return r
 
 
@@ -160,6 +183,42 @@ def line(wk, title, F, L):
             % (title, W, Hh, title, ''.join(lab), col, ' '.join(pts), xx, anc, e(L['ch_hi'] % F.px(hi)), xx, Hh - p - 6, anc, e(L['ch_lo'] % F.px(lo))))
 
 
+
+def bars(title, vals, fmt, color='#C9A961'):
+    """Small bar chart without script (same drawing as the language sites' newlist _bars), for editions that have none."""
+    vs = [(y, v) for y, v in vals if v is not None]
+    if len(vs) < 2:
+        return ''
+    hi = max(max(v for _, v in vs), 0)
+    lo = min(min(v for _, v in vs), 0)
+    span = (hi - lo) or 1
+    W, Hh, pad = 620, 200, 38
+    bw = (W - 20) / len(vs)
+    zero = pad + (hi / span) * (Hh - 2 * pad)
+    out = []
+    for i, (y, v) in enumerate(vs):
+        h = abs(v) / span * (Hh - 2 * pad)
+        x = 10 + i * bw + bw * 0.15
+        top = zero - h if v >= 0 else zero
+        out.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="3" fill="%s"><title>%s: %s</title></rect>' % (x, top, bw * 0.7, max(h, 1), color if v >= 0 else '#C8534F', y, fmt(v)))
+        out.append('<text x="%.1f" y="%d" text-anchor="middle" class="yl">%s</text>' % (x + bw * 0.35, Hh - 6, y))
+    last = vs[-1]
+    out.append('<text x="%.1f" y="%.1f" text-anchor="end" class="vl">%s</text>' % (min(W - 4, 10 + (len(vs) - 1) * bw + bw * 0.85), (zero - abs(last[1]) / span * (Hh - 2 * pad) - 8) if last[1] >= 0 else min(Hh - 22, zero + abs(last[1]) / span * (Hh - 2 * pad) + 24), fmt(last[1])))
+    return ('<figure class="fch"><figcaption>%s</figcaption><svg viewBox="0 0 %d %d" role="img" aria-label="%s" style="direction:ltr">'
+            '<line x1="10" x2="%d" y1="%.1f" y2="%.1f" class="ax0"/>%s</svg></figure>' % (title, W, Hh, title, W - 10, zero, zero, ''.join(out)))
+
+
+# chart and key-figure styles for editions whose stylesheet lacks them (Saqr)
+CSS = ('<style>.sa-stk .fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}'
+       '.sa-stk .fch{margin:0;border:1px solid var(--line);border-radius:12px;padding:10px 12px 6px}'
+       '.sa-stk .fch figcaption{font-weight:600;font-size:14.5px;margin-bottom:4px}.sa-stk .fch svg{width:100%;height:auto;display:block}'
+       '.sa-stk .fch .yl{fill:var(--muted);font-size:17px}.sa-stk .fch .vl{fill:currentColor;font-size:19px;font-weight:700}'
+       '.sa-stk .fch .ax0{stroke:var(--line);stroke-width:1.5}.sa-stk .kv small{display:block;font-size:12.5px;color:var(--muted)}'
+       '.sa-stk .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.sa-stk .px b{font-size:24px;display:block}'
+       '.sa-stk .px i{font-style:normal;margin-inline-end:8px}.sa-stk .px .up,.sa-stk td.up{color:#4FA37A}.sa-stk .px .dn,.sa-stk td.dn{color:#C8534F}'
+       '@media(max-width:600px){.sa-stk .fch .yl{font-size:24px}.sa-stk .fch .vl{font-size:27px}}'
+       '@media(max-width:700px){.sa-stk .fgrid{grid-template-columns:1fr;gap:10px}}</style>')
+
 # ---------------------------------------------------------------- one company
 def page(code, r, U, med, rank, paged, L, M, F, h):
     fecha = h['fecha']
@@ -184,7 +243,9 @@ def page(code, r, U, med, rank, paged, L, M, F, h):
     kv = [x for x in kv if x[1]]
     why = []
     if K[3] in gone:
-        why.append(L['why_pe_loss'] if (ttm_ni is not None and ttm_ni < 0) else L['why_pe_none'])
+        why.append(L['why_pe_bad'] if r.get('pe_bad') else L['why_pe_loss'] if (ttm_ni is not None and ttm_ni < 0) else L['why_pe_none'])
+        if r.get('pe_bad') and K[4] in gone:
+            gone.remove(K[4])
     if K[6] in gone:
         why.append(L['why_div'])
     if r.get('fpe_neg') and K[4] in gone:
@@ -214,13 +275,14 @@ def page(code, r, U, med, rank, paged, L, M, F, h):
         if r.get('hi52') and r.get('lo52'):
             off = r['price'] / r['hi52'] - 1
             s += T('off_hi', p=F.pc(-off), hi=F.px(r['hi52'])) if off < -0.02 else T('near_hi', hi=F.px(r['hi52']))
-            s += T('above_lo', p=F.pc(r['price'] / r['lo52'] - 1), lo=F.px(r['lo52']))
+            gap = r['price'] / r['lo52'] - 1
+            s += T('above_lo', p=F.pc(gap), lo=F.px(r['lo52'])) if gap >= 0.005 else T('at_lo', lo=F.px(r['lo52']))
         P.append(s.strip())
     v = []
     if r.get('pe') and med.get('pe'):
         rel = r['pe'] / med['pe']
         v.append(T('pe_rel', pe=F.x(r['pe']), rel=L['above'] if rel > 1.3 else L['below'] if rel < 0.75 else L['near'], med=F.x(med['pe']), n=n))
-    elif ttm_ni is not None and ttm_ni < 0:
+    elif ttm_ni is not None and ttm_ni < 0 and not r.get('pe_bad'):
         v.append(T('pe_loss', loss=F.money(ttm_ni)))
     if r.get('pb') is not None:
         v.append(T('pb_lt1' if r['pb'] < 1 else 'pb_gt4' if r['pb'] > 4 else 'pb_mid', pb=F.x(r['pb'])))
@@ -240,8 +302,12 @@ def page(code, r, U, med, rank, paged, L, M, F, h):
             cagr = (rev[-1][1] / rev[0][1]) ** (1 / (len(rev) - 1)) - 1
             s += T('cagr', y0=fy(rev[0][0]), p=F.pc(cagr, 1, True)) + ' '
         om = dict(op)
-        if not r['fin'] and b[0] in om and a[0] in om and a[1] and b[1]:
+        ok_m = False
+        if not r['fin'] and not r['op_bad'] and b[0] in om and a[0] in om and a[1] and b[1]:
             m0, m1 = om[a[0]] / a[1], om[b[0]] / b[1]
+            # only when the annual margin agrees with the reported operating margin (else one of the series is off)
+            ok_m = -1 < m1 < 1 and (r.get('om') is None or abs(m1 - r['om']) <= max(0.06, abs(r['om']) * 0.5))
+        if ok_m:
             s += T('om_up' if m1 > m0 + 0.005 else 'om_dn' if m1 < m0 - 0.005 else 'om_flat', a=F.pc(m0), b=F.pc(m1))
         P.append(s.strip())
     if len(qrev) >= 5 and qrev[-5][1]:
@@ -265,11 +331,11 @@ def page(code, r, U, med, rank, paged, L, M, F, h):
     charts = ''.join(x for x in (
         line(wk, L['ch_px'], F, L),
         bars(L['rev_fin_h'] if r['fin'] else L['rev_h'], [(fy(d), x) for d, x in rev], F.money),
-        bars(L['ni_h'] if r['fin'] else L['op_h'], [(fy(d), x) for d, x in (ni if r['fin'] else op)], F.money, '#7DBB8E')) if x)
+        bars(L['ni_h'] if (r['fin'] or r['op_bad']) else L['op_h'], [(fy(d), x) for d, x in (ni if (r['fin'] or r['op_bad']) else op)], F.money, '#7DBB8E')) if x)
     years = [d for d, _ in rev] or [d for d, _ in ni]
     Mx = {k: dict(series(r, k)) for k in ('annualTotalRevenue', 'annualOperatingIncome', 'annualNetIncomeCommonStockholders', 'annualFreeCashFlow')}
     cols = [(L['rev_fin_h'] if r['fin'] else L['rev_h'], 'annualTotalRevenue')]
-    if not r['fin']:
+    if not r['fin'] and not r['op_bad']:
         cols.append((L['op_h'], 'annualOperatingIncome'))
     cols.append((L['ni_h'], 'annualNetIncomeCommonStockholders'))
     if not r['fin']:
@@ -355,7 +421,7 @@ def hub(U, med, asof, L, M, F, h):
     intro = '<p>%s</p>' % T('hub_p1', n=len(U), exch=M['exch'], idx=M['idx'], names=M['examples'], tot=F.money(tot))
     if movers:
         best, worst = movers[-1], movers[0]
-        intro += '<p>%s</p>' % T('hub_p2', date=fecha(asof), up=up, dn=dn, b=best[0], bp=F.pc(best[1]['chg'], 2, True), w=worst[0], wp=F.pc(worst[1]['chg'], 2, True))
+        intro += '<p>%s</p>' % T('hub_p2', date=fecha(asof), up=up, dn=dn, b=e(best[1]['name']), bp=F.pc(best[1]['chg'], 2, True), w=e(worst[1]['name']), wp=F.pc(worst[1]['chg'], 2, True))
     intro += '<p>%s</p>' % T('hub_p3', pe=F.x(med.get('pe')) or '—', pb=F.x(med.get('pb')) or '—', dy=F.pc(med.get('divy'), 2) or '—', k=n_dy)
     qa = [(L['hq1'], T('ha1', exch=M['exch'])), (L['hq2'], T('ha2', n=len(U), exch=M['exch'], idx=M['idx'])), (L['hq3'], L['ha3'])]
     body = ('<article class="sa-list sa-stk"><nav class="crumbs"><a href="/">%s</a> › %s</nav><h1>%s</h1><p class="sub">%s</p>%s'

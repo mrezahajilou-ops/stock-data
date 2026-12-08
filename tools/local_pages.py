@@ -215,7 +215,10 @@ CSS = ('<style>.sa-stk .fgrid{display:grid;grid-template-columns:repeat(2,minmax
        '.sa-stk .fch .yl{fill:var(--muted);font-size:17px}.sa-stk .fch .vl{fill:currentColor;font-size:19px;font-weight:700}'
        '.sa-stk .fch .ax0{stroke:var(--line);stroke-width:1.5}.sa-stk .kv small{display:block;font-size:12.5px;color:var(--muted)}'
        '.sa-stk .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.sa-stk .px b{font-size:24px;display:block}'
-       '.sa-stk .px i{font-style:normal;margin-inline-end:8px}.sa-stk .px .up,.sa-stk td.up{color:#4FA37A}.sa-stk .px .dn,.sa-stk td.dn{color:#C8534F}'
+       '.sa-stk .kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}'
+       '.sa-stk .kv div{border:1px solid var(--line);border-radius:10px;padding:9px 12px}.sa-stk .kv b{display:block;font-size:16px}'
+       '.sa-stk .px span{display:block;font-size:14px;color:var(--muted)}.sa-stk .px em{font-style:normal;font-weight:700;color:inherit}'
+       '.sa-stk .px i{font-style:normal;font-size:16px;margin-inline-end:8px}.sa-stk .px .up,.sa-stk td.up{color:#4FA37A}.sa-stk .px .dn,.sa-stk td.dn{color:#C8534F}'
        '@media(max-width:600px){.sa-stk .fch .yl{font-size:24px}.sa-stk .fch .vl{font-size:27px}}'
        '@media(max-width:700px){.sa-stk .fgrid{grid-template-columns:1fr;gap:10px}}</style>')
 

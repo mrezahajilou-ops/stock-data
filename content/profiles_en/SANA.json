@@ -1,0 +1,36 @@
+{
+ "t": "SANA",
+ "what": "Sana Biotechnology, based in Seattle, is engineering cells as medicines. Its hypoimmune technology aims to let donor cells avoid rejection by the patient's immune system without immunosuppressive drugs. Its programs include islet cell therapies for type 1 diabetes and donor CAR-T cells for autoimmune diseases and cancer.",
+ "customers": "No approved products yet; future patients with type 1 diabetes, autoimmune diseases and cancers.",
+ "money": [
+  [
+   "Product sales",
+   "none",
+   "No approved products"
+  ],
+  [
+   "Funding",
+   "all",
+   "Equity raised from investors"
+  ],
+  [
+   "Net result",
+   "-$244 million",
+   "2025 net loss; no revenue"
+  ]
+ ],
+ "moat": "Broad patents on hypoimmune and in-body cell engineering, plus early human data with transplanted islet cells.",
+ "rivals": [
+  "Vertex Pharmaceuticals|VRTX",
+  "CRISPR Therapeutics|CRSP",
+  "Beam Therapeutics|BEAM"
+ ],
+ "risks": [
+  "Early-stage science that may not work in larger trials",
+  "High cash burn and need for new funding",
+  "Manufacturing complexity of cell therapies",
+  "Competing diabetes cell therapies"
+ ],
+ "watch": "Watch islet-cell trial data, insulin independence results and cash runway.",
+ "updated": "2026-12"
+}

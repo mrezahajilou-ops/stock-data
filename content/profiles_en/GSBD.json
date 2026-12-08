@@ -1,0 +1,36 @@
+{
+ "t": "GSBD",
+ "what": "Goldman Sachs BDC is a business development company managed by Goldman Sachs Asset Management. It lends mainly through senior secured loans to US middle-market companies and passes most of its income to shareholders as dividends. From 2012 through 2025 it originated about $9.9 billion of investments.",
+ "customers": "Middle-market companies, often owned by private equity sponsors, that borrow to fund growth or buyouts.",
+ "money": [
+  [
+   "Interest income",
+   "most",
+   "Mostly first-lien floating-rate loans"
+  ],
+  [
+   "Fees and dividends",
+   "small",
+   "Loan fees and dividends from portfolio holdings"
+  ],
+  [
+   "Net result",
+   "$119 million",
+   "2025 net income; total revenue not shown in our data"
+  ]
+ ],
+ "moat": "Access to Goldman Sachs' sourcing, credit research and lending relationships.",
+ "rivals": [
+  "Ares Capital|ARCC",
+  "Blue Owl Capital Corp|OBDC",
+  "Blackstone Secured Lending|BXSL"
+ ],
+ "risks": [
+  "Borrower defaults and non-accrual loans",
+  "Lower interest rates reducing income",
+  "Competition for loans squeezing spreads",
+  "Dividend cuts if earnings fall"
+ ],
+ "watch": "Watch non-accruals, net investment income per share and dividend coverage.",
+ "updated": "2026-12"
+}

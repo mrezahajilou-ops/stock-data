@@ -379,7 +379,28 @@
       ['Stock-based compensation', ser(v('sbc'), tv('StockBasedCompensation')), '']
     ];
     // quarterly: revenue / net income from SEC, other lines from the quarterly statements
-    var Q = q.slice(-20).reverse(), M = Q.map(function (x) { return match(KQ, x[0]); });
+    // diluted EPS / shares tagged directly in the 10-Q (c.d.q_sec, never derived) when Yahoo's quarterly row has none
+    var QS = (c.d && c.d.q_sec) || {}, QSR = Object.keys(QS).map(function (e) { return { end: e, sh: QS[e] && QS[e].sh, eps: QS[e] && QS[e].eps }; });
+    var Q = q.slice(-20).reverse(), M = Q.map(function (x) {
+      var r = match(KQ, x[0]), s = match(QSR, x[0], 10), o = {};
+      if (nn(r.DilutedAverageShares) && s.sh > 0) {
+        for (var key in r) o[key] = r[key];
+        o.DilutedAverageShares = s.sh; if (nn(o.DilutedEPS) && s.eps != null) o.DilutedEPS = s.eps;
+        o._qs = r;
+        return o;
+      }
+      return r;
+    });
+    // keep a 10-Q count only when it sits within -20%/+25% of the nearest earlier quarter's (a tagging slip such as
+    // CrowdStrike's 258M against ~1.04B, or a split not yet in the filing, stays blank)
+    M = M.map(function (x, i) {
+      if (!x._qs) return x;
+      for (var j = i + 1; j < M.length; j++) {
+        var p = M[j] && !M[j]._qs ? M[j].DilutedAverageShares : null;
+        if (p > 0) return (x.DilutedAverageShares / p > 0.8 && x.DilutedAverageShares / p < 1.25) ? x : x._qs;
+      }
+      return x._qs;
+    });
     function qy(i, j) { if (i + 4 >= Q.length) return D; var a = Q[i], b = Q[i + 4]; if (j === 2) return gpv(a[j], b[j]); return (!b[j] || b[j] <= 0 || nn(a[j])) ? D : sp(a[j] / b[j] - 1); }
     function mq(key, f) { return M.map(function (x) { return (f || usd)(x[key]); }); }
     function mg(key) { return M.map(function (x, i) { return (!nn(x[key]) && Q[i][1]) ? pct(x[key] / Q[i][1], 1) : D; }); }

@@ -1,32 +1,48 @@
 {
  "t": "BNL",
- "what": "Broadstone Net Lease is a real estate investment trust that owns single-tenant properties leased for long periods, mainly industrial buildings such as warehouses and factories, plus restaurants, retail and healthcare properties. At the end of 2025 it owned 771 properties in 44 US states and four Canadian provinces.",
- "customers": "Tenant companies that sign long net leases and pay most property costs themselves.",
+ "what": "Broadstone Net Lease is a real estate investment trust that owns about 750 single-tenant industrial, retail, restaurant and healthcare buildings across the US and Canada, leased to tenants on long net leases under which tenants pay taxes, insurance and maintenance. It increasingly develops new buildings for tenants (build-to-suit).",
+ "customers": "Companies leasing warehouses, factories, distribution centers, stores and restaurants on long-term leases.",
  "money": [
   [
    "Rental income",
-   "nearly all",
-   "Rent from net-leased properties, mostly industrial"
+   "nearly all revenue",
+   "$121.9 million of revenue in the third quarter of 2026, up 6.7%"
   ],
   [
-   "Revenue",
-   "$454 million",
-   "Year 2025; net income $96 million"
+   "AFFO",
+   "$0.39 per share",
+   "Third quarter of 2026, up 5.4%; 2026 guidance $1.55 to $1.57"
+  ],
+  [
+   "Build-to-suit pipeline",
+   "$456 million",
+   "Seven projects, including a $303 million facility in Colorado for a Fortune 20 tenant"
   ]
  ],
- "moat": "Long leases with built-in rent increases, and a growing program of build-to-suit industrial projects.",
+ "moat": "A diversified portfolio with built-in rent increases, almost full rent collection (99.9%) and a build-to-suit program that earns higher yields than buying existing buildings.",
  "rivals": [
-  "Realty Income|O",
   "W. P. Carey|WPC",
-  "Essential Properties|EPRT",
-  "NNN REIT|NNN"
+  "Realty Income|O",
+  "Essential Properties Realty Trust|EPRT"
  ],
  "risks": [
-  "Tenant bankruptcies can leave buildings empty",
-  "Higher interest rates raise borrowing costs",
-  "Growth depends on buying and developing properties at good returns",
-  "Some tenants are smaller private companies"
+  "Higher cost of capital makes new investments less profitable",
+  "Leverage rose to 6.6 times EBITDA",
+  "Tenant bankruptcies in a downturn",
+  "Construction risk on build-to-suit projects"
  ],
- "watch": "Development pipeline, rent collections, acquisitions and funds from operations per share.",
- "updated": "2026-12"
+ "opportunities": [
+  "Build-to-suit projects coming online at yields around 7% or more",
+  "Rent escalators in most leases",
+  "Forward equity sales that pre-fund growth"
+ ],
+ "watch": "AFFO per share, build-to-suit deliveries, leverage and rent collection.",
+ "updated": "2026-12",
+ "view": [
+  "Broadstone is a steady net-lease REIT that is leaning on development to grow. Third-quarter AFFO rose 5.4% to $0.39 a share as six build-to-suit projects started paying rent, and management raised the low end of its 2026 AFFO guidance to $1.55 to $1.57. Rent collection was 99.9%.",
+  "The growth engine is its build-to-suit pipeline, now $456 million, anchored by a $303 million advanced technology facility in Colorado for a Fortune 20 tenant. Funding these projects has become more expensive, and leverage reached 6.6 times EBITDA, which management has to manage carefully.",
+  "At about $18 a share and a market value near $3.5 billion, the stock trades at about 12 times 2026 AFFO guidance with a dividend yield of about 6.5%. REITs are valued on AFFO rather than net income; the price reflects modest growth and sensitivity to interest rates."
+ ],
+ "bull": "Build-to-suit projects deliver higher-yield growth while rates ease, lifting AFFO and the valuation.",
+ "bear": "Capital costs stay high, slowing new investment and keeping AFFO growth low."
 }

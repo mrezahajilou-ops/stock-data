@@ -1,36 +1,48 @@
 {
  "t": "ACHC",
- "what": "Acadia Healthcare runs behavioral health facilities in the United States: psychiatric hospitals, residential treatment centers and treatment programs for substance use, including comprehensive treatment centers for opioid addiction.",
- "customers": "Patients referred by doctors and courts, paid for by Medicaid, Medicare, commercial insurers and states.",
+ "what": "Acadia Healthcare runs behavioral health facilities in the US, including psychiatric hospitals, specialty treatment centers, residential treatment centers and comprehensive treatment centers for opioid addiction.",
+ "customers": "Patients with mental health and substance use disorders, paid for by Medicaid, Medicare, private insurers and government programs.",
  "money": [
   [
-   "Acute psychiatric hospitals",
+   "Acute inpatient psychiatric hospitals",
    "the largest part",
-   "Inpatient care for mental health conditions"
+   "Volumes up 7.5% in the third quarter of 2026"
   ],
   [
-   "Specialty and residential",
-   "large",
-   "Substance use treatment and residential programs"
+   "Specialty and comprehensive treatment centers",
+   "growing",
+   "Addiction treatment and outpatient services"
   ],
   [
    "Revenue",
-   "$3.31 billion",
-   "Year 2025; net loss $1.10 billion, driven by write-downs and legal costs"
+   "$895.3 million",
+   "Third quarter of 2026, up 5.1%; adjusted EPS $0.60"
   ]
  ],
- "moat": "A large network of licensed facilities, which are hard to open because of permits and staffing needs.",
+ "moat": "The largest standalone behavioral health provider in the US, with joint ventures with hospital systems and a network of addiction treatment clinics.",
  "rivals": [
   "Universal Health Services|UHS",
-  "HCA Healthcare|HCA",
-  "Ensign Group|ENSG"
+  "Select Medical|SEM",
+  "Encompass Health|EHC"
  ],
  "risks": [
   "Government investigations and lawsuits over patient care and billing",
-  "Medicaid funding cuts",
-  "Shortages of nurses and clinicians",
-  "New facility openings can be slow to fill"
+  "Dependence on Medicaid funding, which faces cuts",
+  "Rising wages",
+  "Net leverage of about 3.9 times EBITDA"
  ],
- "watch": "Patient volumes, legal and regulatory outcomes, Medicaid changes and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Strong demand for mental health and addiction care",
+  "New beds and joint-venture hospitals",
+  "Raised 2026 guidance for the third time"
+ ],
+ "watch": "Same-facility revenue, Medicaid policy, legal matters and margins.",
+ "updated": "2026-12",
+ "view": [
+  "Acadia is recovering after a difficult period. Third-quarter revenue rose 5.1% to $895.3 million, same-facility revenue grew 5.2% and adjusted EPS was $0.60, ahead of expectations, and management raised guidance for the third time. Part of the strength came from a $13.4 million accrual under a Florida supplemental payment program.",
+  "The company has been under scrutiny from government investigations and lawsuits over care and billing practices, which weighed on the stock. Over the last twelve months it reported a large net loss, driven by a very large loss recorded in the fourth quarter of 2025; nine-month 2026 net income was $49.5 million.",
+  "At about $36 a share and a market value near $3.3 billion, the stock trades at about 19 times analysts’ forward estimates. Results depend on Medicaid funding, the outcome of legal matters and whether new facilities fill up."
+ ],
+ "bull": "Demand for behavioral care stays strong and legal issues fade, restoring earnings growth.",
+ "bear": "Medicaid cuts or legal settlements hit revenue and profit."
 }

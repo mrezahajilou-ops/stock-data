@@ -1,37 +1,48 @@
 {
  "t": "IOVA",
- "what": "Iovance Biotherapeutics develops and sells tumor-infiltrating lymphocyte (TIL) cell therapies for solid tumors. Its product Amtagvi, approved in the US in 2024 for advanced melanoma, is made from each patient's own immune cells taken from a tumor, grown in large numbers and infused back; it also sells Proleukin (IL-2).",
- "customers": "Authorized cancer treatment centers in the US and, increasingly, other countries.",
+ "what": "Iovance Biotherapeutics makes Amtagvi, the first approved cell therapy for solid tumors, which uses a patient’s own tumor-infiltrating lymphocytes (TIL) to treat advanced melanoma. It also sells Proleukin (IL-2), used with Amtagvi, and is testing TIL therapy in lung cancer and sarcoma.",
+ "customers": "Patients with advanced melanoma treated at more than 100 authorized cancer centers, mostly in the US, with costs paid by insurers.",
  "money": [
   [
    "Amtagvi",
-   "the largest part",
-   "TIL cell therapy for advanced melanoma"
+   "most of revenue",
+   "About $102 million in the third quarter of 2026, up 77%"
   ],
   [
    "Proleukin",
-   "smaller",
-   "Interleukin-2 used with Amtagvi"
+   "the rest",
+   "About $20 million globally"
   ],
   [
    "Revenue",
-   "$264 million",
-   "Year 2025, up from $164 million in 2024; net loss $391 million"
+   "$121.5 million",
+   "Third quarter of 2026, up 80%; 2026 guidance $410 million to $420 million"
   ]
  ],
- "moat": "The first approved TIL therapy for a solid tumor and its own manufacturing center.",
+ "moat": "The first and only approved TIL therapy for solid tumors, with its own manufacturing center and years of know-how in a complex process.",
  "rivals": [
-  "Bristol Myers Squibb|BMY",
-  "Merck",
-  "Immunocore",
-  "Replimune"
+  "Bristol-Myers Squibb|BMY",
+  "Merck|MRK",
+  "Immunocore|IMCR"
  ],
  "risks": [
-  "Treatment is complex and offered only at specialized centers",
-  "Large losses and need for funding",
-  "Manufacturing capacity limits growth",
-  "Trials in lung and other cancers may not succeed"
+  "Still loss-making, though losses are shrinking",
+  "Complex, patient-specific manufacturing",
+  "Limited to melanoma until new approvals arrive",
+  "Leadership changes: an interim CEO runs the company"
  ],
- "watch": "Amtagvi sales and treatment centers, approvals outside the US, lung cancer trial results and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "More than 1,000 patients treated commercially and over 100 treatment centers",
+  "Trials in lung cancer, sarcoma and earlier-stage melanoma",
+  "Possible approvals in the UK and Switzerland in early 2027"
+ ],
+ "watch": "Amtagvi sales, treatment center growth, margins and pipeline data.",
+ "updated": "2026-12",
+ "view": [
+  "Iovance’s launch is gaining speed. Third-quarter revenue rose 80% to a record $121.5 million, gross margin rose to about 60% and the operating loss narrowed to $24 million from $94.9 million a year earlier. Management expects 2026 revenue of $410 million to $420 million, nearly 60% higher than in 2025.",
+  "More than 1,000 patients have now received Amtagvi commercially, and the network of treatment centers passed 100. The company says its cash should fund operations well into 2029, which reduces the risk of new share sales.",
+  "At about $6.70 a share and a market value near $3.1 billion, the stock trades at about 8 times trailing revenue. The valuation depends on Amtagvi growth continuing and on success in larger cancers such as lung cancer."
+ ],
+ "bull": "Amtagvi keeps growing, the company turns profitable and lung cancer data opens a much larger market.",
+ "bear": "Growth slows in melanoma and pipeline trials disappoint."
 }

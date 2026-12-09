@@ -1,37 +1,48 @@
 {
  "t": "TDC",
- "what": "Teradata sells data analytics software and services for large enterprises, from its long-established data warehouse platform to its newer VantageCloud offering that runs on public clouds and on-premises, with tools for AI and machine learning.",
- "customers": "Large banks, retailers, telecom companies, airlines, governments and healthcare organizations around the world.",
+ "what": "Teradata provides data analytics and data management software for large enterprises, running on customers’ own servers, in the public cloud (AWS, Azure, Google Cloud) or both. It is shifting customers to its cloud platform, VantageCloud, and adding AI capabilities.",
+ "customers": "Large banks, retailers, telecom operators, airlines, governments and manufacturers that analyze huge amounts of data.",
  "money": [
   [
    "Recurring revenue",
-   "the largest part",
-   "Cloud subscriptions, software licenses and maintenance"
+   "90% of revenue",
+   "$359 million in the third quarter of 2026, down 2%"
   ],
   [
    "Consulting",
-   "smaller",
-   "Implementation and migration services"
+   "about 9%",
+   "$37 million in the third quarter, down 21%"
   ],
   [
-   "Revenue",
-   "$1.66 billion",
-   "Year 2025, down from $1.75 billion in 2024; net income $130 million"
+   "Annual recurring revenue",
+   "$1.512 billion",
+   "Public cloud ARR $700 million, up 11%"
   ]
  ],
- "moat": "Deep integration in large companies' most important data systems, which are costly and risky to move.",
+ "moat": "Deep integration with the data systems of very large companies, which makes migrating away difficult and slow.",
  "rivals": [
   "Snowflake|SNOW",
-  "Databricks",
   "Oracle|ORCL",
   "Microsoft|MSFT"
  ],
  "risks": [
-  "Customers moving data to cloud-native rivals",
-  "Revenue has been shrinking",
-  "Pricing pressure as contracts renew",
-  "Execution of its cloud transition"
+  "Total revenue is shrinking as on-premise and consulting decline",
+  "Competition from cloud-native platforms such as Snowflake and Databricks",
+  "Customers moving workloads off Teradata during cloud migrations",
+  "Low overall ARR growth of 1% to 2%"
  ],
- "watch": "Cloud annual recurring revenue growth, total recurring revenue, customer retention and free cash flow.",
- "updated": "2026-12"
+ "opportunities": [
+  "Public cloud ARR growing 11%",
+  "AI and agent capabilities on its platform",
+  "Strong free cash flow and no debt"
+ ],
+ "watch": "Total ARR growth, cloud ARR, customer churn and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Teradata is a profitable company in slow decline at the top line. Third-quarter revenue fell 4% to $399 million and total annual recurring revenue grew only 1% to $1.51 billion, while public cloud ARR grew 11% to $700 million, now 46% of the total. Management raised its 2026 non-GAAP EPS guidance to $2.86 to $2.90.",
+  "The business throws off cash: adjusted free cash flow was $96 million in the quarter, and the company is now debt-free. The main debate is whether cloud growth can outrun the shrinking legacy base and fend off newer data platforms.",
+  "At about $36 a share and a market value near $3.3 billion, the stock trades at about 12.5 times guided non-GAAP EPS and about 4.5 times trailing free cash flow. The trailing GAAP P/E of about 8 is misleading, because trailing GAAP profit is far above the current quarterly level (third-quarter GAAP EPS was $0.40). The low multiples reflect expectations of a shrinking business."
+ ],
+ "bull": "Cloud migration and AI features stabilize ARR growth, and steady cash returns lift the valuation.",
+ "bear": "Customers keep moving to newer platforms, ARR starts to shrink and cash flow falls."
 }

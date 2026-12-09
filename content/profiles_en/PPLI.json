@@ -1,37 +1,48 @@
 {
  "t": "PPLI",
- "what": "People Inc. (the company formerly called IAC) owns People Inc., one of the largest US digital and print publishers with brands such as People, Better Homes & Gardens, Investopedia and Allrecipes, and Care.com, a marketplace for finding caregivers. It also holds large stakes in MGM Resorts and Turo.",
- "customers": "Readers and advertisers for its publishing brands, families and caregivers on Care.com.",
+ "what": "People Inc., formerly IAC, is a holding company built around People Inc. (formerly Dotdash Meredith), the largest US digital and print publisher, with more than 40 brands including PEOPLE, Allrecipes, Investopedia and Better Homes & Gardens. It also owns a large stake in MGM Resorts and other businesses.",
+ "customers": "Readers of its websites, magazines and social channels; advertisers; and tech platforms that license its content, such as Meta.",
  "money": [
   [
-   "People Inc. publishing",
-   "the largest part",
-   "Digital advertising, licensing and print magazines"
+   "Digital",
+   "about two-thirds of revenue",
+   "$288.5 million in the third quarter of 2026, up 2%; licensing up 49%"
   ],
   [
-   "Care.com",
-   "smaller",
-   "Subscriptions and services for families and employers"
+   "Print",
+   "shrinking",
+   "Magazines; revenue falling steadily"
   ],
   [
    "Revenue",
-   "$2.39 billion",
-   "Year 2025; net loss $104 million"
+   "$430.8 million",
+   "Third quarter of 2026, down 4%"
   ]
  ],
- "moat": "Well-known publishing brands with large audiences, and valuable investment stakes.",
+ "moat": "Trusted media brands with large audiences and content that AI and social platforms are willing to pay to license.",
  "rivals": [
-  "Ziff Davis|ZD",
   "New York Times|NYT",
-  "Fox|FOX",
-  "Google|GOOGL"
+  "Ziff Davis|ZD",
+  "Gannett|GCI"
  ],
  "risks": [
-  "AI search answers can reduce traffic to its websites",
-  "Print advertising is declining",
-  "Its value partly depends on the MGM Resorts stake",
-  "Care.com growth has been slow"
+  "Google search traffic has fallen about 70% over several years because of AI Overviews",
+  "Core web sessions fell 26% in the third quarter",
+  "Print revenue keeps declining",
+  "Value depends partly on the MGM Resorts stake"
  ],
- "watch": "Digital traffic and ad revenue, licensing deals with AI companies, Care.com and the MGM stake.",
- "updated": "2026-12"
+ "opportunities": [
+  "Licensing deals with AI and social platforms",
+  "Non-session revenue, now 43% of digital revenue, growing 15%",
+  "A legal claim against Google that management values at least in the hundreds of millions"
+ ],
+ "watch": "Digital revenue growth, licensing deals, web traffic and the MGM stake.",
+ "updated": "2026-12",
+ "view": [
+  "People Inc. shows how AI search is reshaping publishing. Its websites lost 26% of their core sessions in the third quarter as Google’s AI Overviews answered queries directly, and management said it has lost nearly 70% of its Google search traffic over several years. Digital revenue still grew 2% to $288.5 million because licensing revenue jumped 49%.",
+  "The company is shifting toward revenue that does not depend on web visits, such as licensing, social video, events and subscriptions, which reached 43% of digital revenue and grew 15%. Total revenue fell 4% to $430.8 million as print shrank, and GAAP results swing with the value of its MGM Resorts stake.",
+  "At about $43 a share and a market value near $3.2 billion, the stock has no meaningful trailing P/E because of past losses. Investors value it as a sum of parts: the publishing business plus the MGM stake and cash. The key question is whether new revenue grows fast enough to offset the loss of search traffic."
+ ],
+ "bull": "Licensing and other non-search revenue grow fast enough to restore digital growth.",
+ "bear": "Search traffic keeps collapsing faster than new revenue can replace it."
 }

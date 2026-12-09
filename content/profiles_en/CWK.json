@@ -1,42 +1,48 @@
 {
  "t": "CWK",
- "what": "Cushman & Wakefield is a global commercial real estate services firm. It helps companies lease and buy office, industrial and retail space, brokers property sales and financing, appraises properties, and manages buildings and facilities for owners and occupiers.",
- "customers": "Property owners, investors and companies renting space, in about 60 countries.",
+ "what": "Cushman & Wakefield is one of the world’s largest commercial real estate services firms. It helps companies lease offices and warehouses, advises on buying and selling buildings, manages properties and facilities, and provides valuations, with about 52,000 employees in 60 countries.",
+ "customers": "Corporate tenants, property owners, investors and lenders in offices, industrial buildings, retail and multifamily.",
  "money": [
   [
-   "Services",
-   "the largest part",
-   "Property, facilities and project management"
+   "Services (property and facility management)",
+   "about 65% of revenue",
+   "$1.82 billion in the third quarter of 2026, up 5%"
   ],
   [
    "Leasing",
-   "large",
-   "Commissions on lease deals"
+   "about 22%",
+   "$625.9 million, up 15%"
   ],
   [
    "Capital markets and valuation",
-   "smaller",
-   "Property sales, financing and appraisals"
-  ],
-  [
-   "Revenue",
-   "$10.29 billion",
-   "Year 2025, up from $9.45 billion in 2024; net income $88 million"
+   "the rest",
+   "Capital markets up 18% to $241.3 million"
   ]
  ],
- "moat": "A well-known global brand and long-term facility management contracts.",
+ "moat": "Global scale, a top-three brand in commercial real estate and recurring revenue from property and facility management.",
  "rivals": [
-  "CBRE|CBRE",
+  "CBRE Group|CBRE",
   "Jones Lang LaSalle|JLL",
-  "Newmark|NMRK",
-  "Colliers|CIGI"
+  "Colliers International|CIGI"
  ],
  "risks": [
-  "Deal activity drops when interest rates rise",
-  "Office leasing remains weak in many cities",
-  "Debt",
-  "Competition for top brokers"
+  "Transaction revenue falls sharply when interest rates rise",
+  "Debt of about $2.5 billion",
+  "Office market weakness in some regions",
+  "Thin GAAP margins"
  ],
- "watch": "Leasing and capital markets revenue, margins and debt reduction.",
- "updated": "2026-12"
+ "opportunities": [
+  "Office leasing recovery and data center demand",
+  "Seven straight quarters of double-digit adjusted EPS growth",
+  "Debt repayment"
+ ],
+ "watch": "Leasing and capital markets revenue, adjusted EBITDA margin and debt.",
+ "updated": "2026-12",
+ "view": [
+  "Cushman & Wakefield is benefiting from a recovery in property deals. Third-quarter revenue rose about 8% to $2.81 billion, with leasing up 15% and capital markets up 18%, and adjusted EPS rose 28% to $0.37, the seventh straight quarter of double-digit growth. GAAP EPS was $0.22.",
+  "The company has used cash to pay down debt in recent years. Its services business, about two-thirds of revenue, provides steady fees, while leasing and transactions add growth when markets recover.",
+  "At about $14 a share and a market value near $3.2 billion, the stock trades at about 8.5 times analysts’ forward estimates. Its trailing GAAP P/E of about 46 is distorted by thin GAAP profits, while larger rivals CBRE and JLL trade at higher multiples, reflecting Cushman’s higher debt."
+ ],
+ "bull": "Leasing and deal activity keep recovering and debt falls, closing the valuation gap with peers.",
+ "bear": "Higher rates freeze transactions again and debt limits flexibility."
 }

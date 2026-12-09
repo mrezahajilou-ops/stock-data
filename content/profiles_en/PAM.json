@@ -1,42 +1,49 @@
 {
  "t": "PAM",
- "what": "Pampa Energía is one of Argentina's largest energy companies. It generates electricity at its power plants, produces oil and natural gas in the Vaca Muerta shale and other fields, makes petrochemicals, and holds stakes in gas pipeline company TGS and power grid operator Transener.",
- "customers": "Argentina's wholesale power market, gas and oil buyers, and industrial customers.",
+ "what": "Pampa Energía is one of Argentina’s largest integrated energy companies. It generates about a fifth of the country’s electricity, produces natural gas and shale oil in the Vaca Muerta formation, including its Rincón de Aranda block, and owns stakes in gas transport (TGS) and power transmission.",
+ "customers": "Argentina’s wholesale power market and large industrial buyers, gas distributors and exporters, and buyers of crude oil.",
  "money": [
   [
    "Oil and gas",
-   "large",
-   "Gas and oil production, including Vaca Muerta"
+   "about 55% of EBITDA",
+   "Production of 99.7 thousand barrels of oil equivalent per day in the third quarter of 2026"
   ],
   [
    "Power generation",
-   "large",
-   "Electricity from thermal and renewable plants"
+   "about 40%",
+   "Segment EBITDA $160 million in the quarter, up 33%"
   ],
   [
-   "Petrochemicals and holdings",
-   "smaller",
-   "Chemicals and stakes in TGS and Transener"
-  ],
-  [
-   "Revenue",
-   "$2.00 billion",
-   "Year 2025; net income $377 million"
+   "Adjusted EBITDA",
+   "$398 million",
+   "Third quarter of 2026, up 23%; net income $129 million"
   ]
  ],
- "moat": "Large power and gas assets in Argentina's energy system and access to Vaca Muerta resources.",
+ "moat": "Efficient gas-fired power plants supplied by its own gas, a large shale oil block in Vaca Muerta and strong positions in Argentine energy infrastructure.",
  "rivals": [
   "YPF|YPF",
   "Vista Energy|VIST",
   "Central Puerto|CEPU",
-  "Edenor|EDN"
+  "Transportadora de Gas del Sur|TGS"
  ],
  "risks": [
-  "Argentina's economy, inflation and currency",
-  "Government control of energy prices",
-  "Gas demand depends on weather and exports",
-  "Large investments in shale drilling"
+  "Argentine politics, currency controls and regulation",
+  "Heavy spending on Rincón de Aranda and a fertilizer plant: free cash flow was negative",
+  "Net debt rose to about $1.7 billion",
+  "Oil and gas prices"
  ],
- "watch": "Gas and oil production growth, power prices, Argentina's policies and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Rincón de Aranda oil output expected to rise from about 26,000 to 45,000 barrels per day by early 2028",
+  "Higher power margins under Argentina’s new market rules",
+  "Investment incentives (RIGI) for its urea fertilizer plant"
+ ],
+ "watch": "Rincón de Aranda production, power margins, capital spending and Argentine policy.",
+ "updated": "2026-12",
+ "view": [
+  "Pampa is in a heavy investment phase. Third-quarter sales rose 34% to $790 million and adjusted EBITDA rose 23% to $398 million, helped by higher power margins, and net income jumped to $129 million from $23 million. Oil and gas contributed 55% of EBITDA.",
+  "Capital spending rose 85% to $585 million in the quarter as the company develops its Rincón de Aranda shale block and starts a fertilizer plant, so free cash flow was negative and net debt rose to about $1.7 billion. Management expects Rincón de Aranda production to reach 45,000 barrels a day in early 2028.",
+  "At about $61 per ADS and a market value near $3.3 billion, the stock trades at about 5 times trailing earnings. Low multiples are common for Argentine companies because of political and currency risk; results depend on the shale ramp-up and stable energy policy."
+ ],
+ "bull": "Rincón de Aranda reaches its production targets and Argentina stays on a market-friendly path, lifting cash flow.",
+ "bear": "Policy reversals or currency problems return while debt rises during heavy investment."
 }

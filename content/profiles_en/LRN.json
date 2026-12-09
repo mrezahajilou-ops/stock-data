@@ -1,37 +1,48 @@
 {
  "t": "LRN",
- "what": "Stride (formerly K12) runs online education. It provides curriculum, teachers, technology and support for virtual public schools and programs across the US, and offers career and adult learning through brands such as Galvanize and Tech Elevator.",
- "customers": "Public school districts and charter schools that run online schools, paid mostly with state funding per student, plus families and adult learners.",
+ "what": "Stride, formerly K12, runs online public schools and career education programs in partnership with school districts and charter boards across about 30 US states. Students learn at home through Stride’s curriculum and teachers, and states pay per student. It also offers career training in fields such as IT and healthcare.",
+ "customers": "Families choosing online public schooling for children from kindergarten to grade 12, the states and districts that fund them, and adults in career programs.",
  "money": [
   [
-   "General education",
-   "the largest part",
-   "Online K-12 schools"
+   "General Education",
+   "about 55% of revenue",
+   "Online K-12 schools; revenue per enrollment up 5%"
   ],
   [
-   "Career learning",
-   "large",
-   "Career-focused high school programs and adult training"
+   "Career Learning",
+   "about 45%",
+   "Career-focused high school programs and adult training; enrollment up 2%"
   ],
   [
    "Revenue",
-   "$2.52 billion",
-   "Fiscal year to June 2026; net income $338 million"
+   "$639.4 million",
+   "First fiscal quarter of 2027 (to September 2026), up 3%"
   ]
  ],
- "moat": "Contracts with schools in many states and years of curriculum and online teaching experience.",
+ "moat": "The largest operator of online public schools, with long-term contracts, state approvals and a curriculum built over 25 years.",
  "rivals": [
-  "Pearson",
+  "Pearson|PSO",
   "Grand Canyon Education|LOPE",
-  "Graham Holdings|GHC",
-  "Chegg|CHGG"
+  "Strategic Education|STRA"
  ],
  "risks": [
-  "Depends on state funding rules for online schools",
-  "Enrollment can swing with policy changes",
-  "Scrutiny of student results at virtual schools",
-  "Problems with new technology platforms can hurt enrollment"
+  "Enrollment fell 2.5% in the latest quarter",
+  "Dependence on state education funding and regulation",
+  "Reputation and academic outcome scrutiny",
+  "Gross margin falling as instructional costs rise"
  ],
- "watch": "Enrollment, revenue per student, state policy changes and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Career Learning programs",
+  "Rising funding per student",
+  "About $884 million of cash and share buybacks"
+ ],
+ "watch": "Enrollment, revenue per student, state funding and margins.",
+ "updated": "2026-12",
+ "view": [
+  "Stride’s growth has stalled after a long run. First-quarter fiscal 2027 revenue rose 3% to $639.4 million, but average enrollment fell 2.5% to 241,400, the first decline in a while, and adjusted EPS fell to $1.37 from $1.52. GAAP EPS was $1.45. A new CEO has started a reset focused on outcomes and execution.",
+  "The company remains profitable and cash-rich, with about $884 million of cash and investments. It guides fiscal 2027 revenue of $2.53 billion to $2.61 billion and adjusted operating income of $500 million to $530 million, assuming enrollment grows again in the next two quarters.",
+  "At about $84 a share and a market value near $3.5 billion, the stock trades at about 11.5 times trailing earnings and about 8 times analysts’ forward estimates. That low multiple reflects doubts about enrollment growth and policy risk around online schooling."
+ ],
+ "bull": "Enrollment returns to growth and funding per student keeps rising, lifting earnings again.",
+ "bear": "Enrollment keeps falling and costs rise, squeezing margins."
 }

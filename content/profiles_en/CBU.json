@@ -1,41 +1,48 @@
 {
  "t": "CBU",
- "what": "Community Financial System is a bank and financial services holding company based in Syracuse, New York. Community Bank operates branches in upstate New York, Pennsylvania, Vermont and Massachusetts, and the company runs benefit plan administration (BPAS), insurance and wealth management businesses.",
- "customers": "Consumers, small businesses, municipalities, and employers using retirement plan services.",
+ "what": "Community Financial System is a diversified financial company based in Syracuse, New York. It owns Community Bank, with about 200 branches in upstate New York, Pennsylvania, Vermont and western Massachusetts, plus benefit plan administration, insurance brokerage (OneGroup) and wealth management businesses.",
+ "customers": "Households and businesses in smaller cities and towns of the Northeast, and employers using its benefits and insurance services.",
  "money": [
   [
    "Banking",
-   "the largest part",
-   "Loans and deposits"
+   "about 65% of revenue",
+   "Net interest income of $143.5 million in the third quarter of 2026, up 12%"
   ],
   [
    "Employee benefit services",
-   "large",
-   "Retirement plan administration and trust"
+   "about 15%",
+   "Retirement plan administration and consulting"
   ],
   [
    "Insurance and wealth",
-   "smaller",
-   "Insurance agency and wealth management"
-  ],
-  [
-   "Revenue",
-   "$823 million",
-   "Year 2025; net income $210 million"
+   "about 20%",
+   "OneGroup insurance agency and wealth management"
   ]
  ],
- "moat": "Large fee businesses that make up a big share of revenue, plus stable deposits from small communities.",
+ "moat": "Low-cost deposits in small markets with little competition, and fee businesses that make up a large share of revenue.",
  "rivals": [
   "NBT Bancorp|NBTB",
-  "Tompkins Financial|TMP",
-  "M&T Bank|MTB"
+  "M&T Bank|MTB",
+  "KeyCorp|KEY"
  ],
  "risks": [
-  "Slow economic growth in its region",
-  "Interest rate changes affect margins",
-  "Fee businesses depend on markets",
-  "Acquisitions must be integrated"
+  "Net charge-offs rose to 0.18% because of two business loans",
+  "Reliance on acquisitions for growth",
+  "Slow-growing home markets",
+  "Rising rates reduced tangible book value"
  ],
- "watch": "Fee income growth, margins, credit quality and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Sixth straight quarter of record operating results",
+  "Margin expansion: net interest margin up 24 basis points to 3.54%",
+  "Investment around Micron’s planned chip plant near Syracuse"
+ ],
+ "watch": "Net interest margin, fee growth, credit and acquisitions.",
+ "updated": "2026-12",
+ "view": [
+  "Community Financial System is producing steady record results. Third-quarter operating EPS rose 16.5% to $1.27, the sixth straight record quarter, as the net interest margin widened to 3.54% and net interest income grew 12%. GAAP EPS was $1.21. The bank raised its dividend by 4.3% to $0.49 a quarter.",
+  "About a third of revenue comes from non-bank businesses such as benefit plan administration and insurance brokerage, which makes results steadier than at most banks. Credit losses rose slightly because of two business loans.",
+  "At about $58 a share and a market value near $3.1 billion, the stock trades at about 13 times trailing earnings and about 12 times analysts’ forward estimates, with a dividend yield of about 3.2%. That small premium to typical regional banks reflects its fee income and long dividend record."
+ ],
+ "bull": "Margin expansion and fee growth keep EPS rising at a double-digit pace.",
+ "bear": "Credit costs rise and slower growth in its home markets limit earnings."
 }

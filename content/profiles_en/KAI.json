@@ -1,37 +1,48 @@
 {
  "t": "KAI",
- "what": "Kadant makes equipment and parts that make industrial processing more efficient, especially for papermaking, packaging, recycling, wood products and bulk material handling, such as doctor blades, showers, filtration systems and conveyor components.",
- "customers": "Paper and packaging mills, recycling plants, wood processors and mining and bulk handling operations worldwide.",
+ "what": "Kadant makes equipment and parts for the paper, packaging, tissue and recycling industries, such as doctor blades, showers and fiber processing systems, along with material handling equipment for bulk goods and machinery for oriented strand board. Most of its revenue comes from replacement parts and consumables.",
+ "customers": "Paper and packaging mills, tissue makers, recyclers, wood products companies and mining and industrial firms worldwide.",
  "money": [
   [
-   "Parts and consumables",
-   "the largest part",
-   "Replacement parts that wear out regularly"
+   "Flow Control",
+   "the largest segment",
+   "Doctor blades, rotary joints and related parts"
   ],
   [
-   "Equipment",
-   "large",
-   "Capital equipment for new lines and upgrades"
+   "Industrial Processing and Material Handling",
+   "the rest",
+   "Fiber processing, wood processing and conveying equipment"
   ],
   [
    "Revenue",
-   "$1.05 billion",
-   "Year 2025; net income $102 million"
+   "$313.2 million",
+   "Third quarter of 2026, a record, up 15% (4% organic)"
   ]
  ],
- "moat": "A large installed base that buys high-margin replacement parts year after year.",
+ "moat": "A large installed base of equipment in mills worldwide that needs regular replacement parts, which make up most of its revenue.",
  "rivals": [
-  "Andritz",
-  "Valmet",
-  "Xylem|XYL",
-  "Flowserve|FLS"
+  "Valmet|VOYJF",
+  "Andritz|ADRZY",
+  "Graco|GGG"
  ],
  "risks": [
-  "Capital equipment orders swing with the economy",
-  "Paper and packaging industries are consolidating",
-  "Currency moves, with much of sales abroad",
-  "Integration of acquisitions"
+  "Large capital orders depend on mill investment cycles",
+  "Exposure to the paper and packaging industry",
+  "Acquisitions add integration risk and amortization",
+  "Global trade and currency swings"
  ],
- "watch": "Parts revenue share, bookings, margins and acquisitions.",
- "updated": "2026-12"
+ "opportunities": [
+  "Aftermarket parts, which are steady",
+  "Bookings up 22% in the third quarter",
+  "Acquisitions that broaden its product range"
+ ],
+ "watch": "Bookings, aftermarket demand, margins and acquisitions.",
+ "updated": "2026-12",
+ "view": [
+  "Kadant had a record quarter. Third-quarter revenue rose 15% to $313.2 million, mostly from acquisitions, with 4% organic growth; adjusted EPS rose 21% to $3.64 and GAAP EPS 26% to $2.96. Bookings rose 22% and operating cash flow reached a record $63 million. Management raised 2026 adjusted EPS guidance to $12.58 to $12.73.",
+  "The business is defensive for an industrial company because most of its revenue comes from parts that mills replace regularly. Large equipment orders are less predictable, and fourth-quarter guidance was below analysts’ estimates.",
+  "At about $277 a share and a market value near $3.3 billion, the stock trades at about 28 times trailing GAAP earnings and about 22 times analysts’ forward estimates. That premium reflects its steady aftermarket revenue and long record of profitable acquisitions."
+ ],
+ "bull": "Aftermarket demand stays steady and capital orders recover, lifting growth and margins.",
+ "bear": "Mill investment slows and industrial demand weakens, pressuring the premium valuation."
 }

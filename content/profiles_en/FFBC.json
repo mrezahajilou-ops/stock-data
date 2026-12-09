@@ -1,36 +1,48 @@
 {
  "t": "FFBC",
- "what": "First Financial Bancorp is a regional bank holding company based in Cincinnati. First Financial Bank serves customers in Ohio, Indiana, Kentucky and Illinois, and runs commercial finance businesses such as equipment leasing and franchise lending.",
- "customers": "Consumers and businesses in the Midwest, plus specialty finance clients nationwide.",
+ "what": "First Financial Bancorp is a regional bank based in Cincinnati with about 130 branches in Ohio, Indiana, Kentucky and Illinois. It also runs specialty businesses such as equipment finance, commercial finance and foreign exchange services for other banks.",
+ "customers": "Households, small and mid-sized businesses and commercial clients in the Midwest, plus banks and companies using its foreign exchange and finance services.",
  "money": [
   [
    "Net interest income",
-   "the largest part",
-   "Commercial, real estate and consumer loans"
+   "about 72% of revenue",
+   "$196.3 million in the third quarter of 2026, up 22.3%"
   ],
   [
-   "Fees",
-   "smaller",
-   "Wealth, foreign exchange, leasing and service fees"
+   "Fee income",
+   "about 28%",
+   "A record $77.6 million adjusted, from foreign exchange, wealth, cards and derivatives"
   ],
   [
-   "Revenue",
-   "$899 million",
-   "Year 2025; net income $256 million"
+   "Net income",
+   "$81.2 million",
+   "Third quarter of 2026, or $0.77 per share; adjusted EPS $0.84"
   ]
  ],
- "moat": "A strong regional franchise plus niche lending businesses that earn higher yields.",
+ "moat": "A high net interest margin above 4% and unusually diverse fee businesses for a bank of its size.",
  "rivals": [
+  "Fifth Third Bancorp|FITB",
   "Huntington Bancshares|HBAN",
-  "Fifth Third|FITB",
-  "Old National|ONB"
+  "Park National|PRK"
  ],
  "risks": [
-  "Commercial real estate loan quality",
-  "Interest rate changes squeeze margins",
-  "Integration of acquisitions",
-  "Competition from larger banks"
+  "A downgraded commercial real estate relationship raised classified assets",
+  "Integration of acquisitions, including Finward Bancorp",
+  "Higher operating expenses",
+  "Rising rates reduced tangible book value"
  ],
- "watch": "Net interest margin, loan growth, credit quality and acquisitions.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record fee income",
+  "Commercial and industrial loan growth",
+  "Finward Bancorp acquisition expected to close January 1, 2027"
+ ],
+ "watch": "Net interest margin, fee income, credit and the Finward integration.",
+ "updated": "2026-12",
+ "view": [
+  "First Financial had the best quarter in its history. Revenue reached a record $273.9 million, net income rose to $81.2 million, or $0.77 a share, and adjusted EPS was $0.84. The net interest margin widened to 4.07%, and fee income hit a record $77.6 million, 28% of revenue.",
+  "Growth has partly come from acquisitions, which increased the share count by about 10% in a year, so EPS grew more slowly than net income. Another deal, Finward Bancorp, is expected to close on January 1, 2027. One downgraded commercial real estate loan raised classified assets.",
+  "At about $29 a share and a market value near $3.1 billion, the stock trades at about 10 times trailing earnings and about 8.5 times analysts’ forward estimates, with a dividend yield of about 3.6%. That is a modest valuation for a bank earning returns on tangible equity near 19%."
+ ],
+ "bull": "A high margin, fee growth and acquisitions keep earnings rising at a double-digit pace.",
+ "bear": "Credit problems in commercial real estate and integration costs erode returns."
 }

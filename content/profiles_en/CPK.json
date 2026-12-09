@@ -1,37 +1,48 @@
 {
  "t": "CPK",
- "what": "Chesapeake Utilities is an energy delivery company. It distributes natural gas to homes and businesses in Delaware, Maryland and Florida, including Florida City Gas, distributes electricity in Florida, and runs propane delivery, natural gas transmission pipelines and renewable natural gas projects.",
- "customers": "Households, businesses and industrial users in the Delmarva Peninsula and Florida.",
+ "what": "Chesapeake Utilities is an energy delivery company that distributes natural gas and electricity on the Delmarva Peninsula (Delaware, Maryland and Virginia’s Eastern Shore) and in Florida, including Florida City Gas, bought in 2023. It also owns gas pipelines and unregulated propane and energy businesses.",
+ "customers": "Homes and businesses in Delmarva and Florida, two of the fastest-growing regions in the eastern US.",
  "money": [
   [
    "Regulated energy",
-   "the largest part",
-   "Natural gas and electric distribution and transmission"
+   "the large majority of profit",
+   "Gas distribution, transmission pipelines and electric service"
   ],
   [
    "Unregulated energy",
-   "smaller",
-   "Propane delivery and energy services"
+   "the rest",
+   "Propane, mobile gas services and renewable natural gas"
   ],
   [
-   "Revenue",
-   "$930 million",
-   "Year 2025; net income $140 million"
+   "Net income",
+   "$21.6 million",
+   "Third quarter of 2026, or $0.89 per share, up 9%"
   ]
  ],
- "moat": "Regulated service territories in fast-growing parts of Florida and Delaware.",
+ "moat": "Regulated monopolies in fast-growing service areas, with pipeline expansions that earn approved returns.",
  "rivals": [
-  "NiSource|NI",
-  "Atmos Energy|ATO",
   "UGI|UGI",
-  "New Jersey Resources|NJR"
+  "Atmos Energy|ATO",
+  "NiSource|NI"
  ],
  "risks": [
-  "Regulators set its allowed returns",
-  "Large spending on pipes and systems needs rate increases",
-  "Hurricanes in Florida",
-  "Propane demand depends on weather"
+  "Customer growth is slowing in its service areas",
+  "Large capital needs require new shares and debt",
+  "Regulatory decisions on rates",
+  "Propane earnings depend on weather"
  ],
- "watch": "Rate case outcomes, customer growth, capital spending and dividend growth.",
- "updated": "2026-12"
+ "opportunities": [
+  "Capital investment of more than $2.2 billion over five years",
+  "2028 EPS target of $7.75 to $8.00",
+  "Pipeline expansion projects in Florida"
+ ],
+ "watch": "Rate cases, customer growth, capital spending and financing.",
+ "updated": "2026-12",
+ "view": [
+  "Chesapeake Utilities is a growing small utility. Third-quarter EPS rose 9% to $0.89, driven by transmission projects and rate increases, and adjusted EPS for the first nine months rose 8.4%. It is investing $550 million to $600 million in 2026 and reaffirmed its 2028 EPS target of $7.75 to $8.00.",
+  "The main challenge is funding: capital spending exceeds cash flow, so the company regularly issues new shares and debt. Customer growth, while still above the national average, has slowed this year in both Delmarva and Florida.",
+  "At about $137 a share and a market value near $3.3 billion, the stock trades at about 21 times trailing earnings and about 16 times analysts’ forward estimates, with a dividend yield of about 2.1%. The premium to many utilities reflects its above-average growth."
+ ],
+ "bull": "Pipeline and rate investments drive high-single-digit EPS growth toward its 2028 target.",
+ "bear": "Slower customer growth and costly financing hold earnings below target."
 }

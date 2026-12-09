@@ -1,37 +1,48 @@
 {
  "t": "MHO",
- "what": "M/I Homes builds single-family homes in about 17 markets in the Midwest, the South and the Southeast, including Columbus, Cincinnati, Chicago, Texas, Florida and the Carolinas, and offers mortgages through its own finance arm.",
- "customers": "First-time, move-up and empty-nester homebuyers.",
+ "what": "M/I Homes is a homebuilder based in Columbus, Ohio, building single-family homes in 17 markets including Columbus, Cincinnati, Indianapolis, Chicago, Minneapolis, Detroit, Tampa, Orlando, Austin, Dallas, Houston, Charlotte, Raleigh and Nashville. It also provides mortgages to buyers.",
+ "customers": "First-time, move-up and empty-nester homebuyers, mostly in the Midwest, Florida, Texas and the Carolinas.",
  "money": [
   [
    "Homebuilding",
-   "nearly all",
-   "Sales of new homes"
+   "nearly all revenue",
+   "2,241 homes delivered in the third quarter of 2026 at an average of $460,000"
   ],
   [
    "Financial services",
    "small",
-   "Mortgage and title services"
+   "Mortgage and title services; $32.7 million of revenue"
   ],
   [
    "Revenue",
-   "$4.42 billion",
-   "Year 2025; net income $403 million"
+   "$1.08 billion",
+   "Third quarter of 2026, down 5%; net income $66.6 million"
   ]
  ],
- "moat": "Land positions in growing markets and a strong balance sheet with little debt.",
+ "moat": "A conservative balance sheet with low debt, well-located land and a long record in its markets.",
  "rivals": [
   "D.R. Horton|DHI",
   "Lennar|LEN",
-  "KB Home|KBH",
-  "Toll Brothers|TOL"
+  "Taylor Morrison|TMHC"
  ],
  "risks": [
-  "High mortgage rates hurt affordability",
-  "Incentives and rate buydowns reduce margins",
-  "Land and building costs",
-  "Housing demand can fall quickly"
+  "Higher mortgage rates and weaker demand",
+  "Gross margins falling: homebuilding margin dropped to 18.4% from 21.5%",
+  "Spending on mortgage rate buydowns to attract buyers",
+  "Inventory charges on slower communities"
  ],
- "watch": "New orders, gross margin, incentives and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Low debt: homebuilding debt-to-capital of 18% and $621 million of cash",
+  "Record book value of $130 per share",
+  "Share buybacks"
+ ],
+ "watch": "New contracts, gross margin, buyer incentives and book value.",
+ "updated": "2026-12",
+ "view": [
+  "M/I Homes is being squeezed by a slower housing market. Third-quarter revenue fell 5% to $1.08 billion and net income dropped to $66.6 million, or $2.56 a share, from $107 million, as the homebuilding gross margin fell to 18.4% because of mortgage rate buydowns and lower prices. New contracts fell 2%.",
+  "The balance sheet is very strong: record equity of $3.3 billion, $621 million of cash, no borrowings on its credit line and a homebuilding debt-to-capital ratio of 18%. The company bought back $50 million of stock in the quarter.",
+  "At about $128 a share and a market value near $3.2 billion, the stock trades at about 12 times trailing earnings and almost exactly at its book value of about $130 a share. That valuation reflects falling margins; results depend on mortgage rates and buyer demand."
+ ],
+ "bull": "Lower mortgage rates revive demand and margins recover from depressed levels.",
+ "bear": "Demand weakens further and margins keep falling as incentives grow."
 }

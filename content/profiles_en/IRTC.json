@@ -1,32 +1,48 @@
 {
  "t": "IRTC",
- "what": "iRhythm makes the Zio heart monitors, small patches worn for up to two weeks that record a patient's heart rhythm, plus the AI-based service that analyzes the recordings and reports results to doctors.",
- "customers": "Cardiologists, primary care doctors and hospitals, paid by Medicare and private insurers.",
+ "what": "iRhythm Technologies makes the Zio heart monitors: small patches worn on the chest for up to 14 days that record every heartbeat, with AI and technicians analyzing the data to detect arrhythmias such as atrial fibrillation. It bills insurers and Medicare for each test.",
+ "customers": "Cardiologists, primary care doctors and hospitals ordering heart monitoring for patients, paid by Medicare and private insurers.",
  "money": [
   [
-   "Zio services",
-   "nearly all",
-   "Monitoring tests with Zio XT and Zio AT patches"
+   "Zio Monitor",
+   "the largest part",
+   "Long-term continuous monitoring; volume growing strongly"
+  ],
+  [
+   "Zio AT and MCT",
+   "the rest",
+   "Mobile cardiac telemetry; Zio AT revenue was flat in the quarter"
   ],
   [
    "Revenue",
-   "$747 million",
-   "Year 2025, up from $592 million in 2024; net loss $45 million"
+   "$221.6 million",
+   "Third quarter of 2026, up 14.9%; GAAP net loss $29.9 million"
   ]
  ],
- "moat": "A large database of heart rhythm recordings that trains its algorithms, and strong clinical evidence.",
+ "moat": "A large database of more than 1.7 million patients that trains its algorithms, strong clinical evidence and wide insurance coverage.",
  "rivals": [
-  "Boston Scientific (Preventice)|BSX",
-  "Philips",
-  "Medtronic|MDT",
-  "Baxter"
+  "Boston Scientific|BSX",
+  "Philips|PHG",
+  "Baxter International|BAX"
  ],
  "risks": [
-  "Medicare payment rates for heart monitoring",
-  "FDA quality findings have required corrective work",
-  "Competition from smartwatches and other monitors",
-  "Still not profitable"
+  "GAAP losses continue",
+  "Medicare reimbursement rates can change",
+  "Zio AT growth has stalled",
+  "Integration of the VitalConnect acquisition"
  ],
- "watch": "Test volumes, primary care adoption, new Zio products and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Expansion into primary care",
+  "International markets such as Japan",
+  "Rising margins: adjusted EBITDA margin reached 23.1%"
+ ],
+ "watch": "Revenue growth, Zio AT trends, margins and reimbursement.",
+ "updated": "2026-12",
+ "view": [
+  "iRhythm is growing steadily and becoming more profitable on an adjusted basis. Third-quarter revenue rose 14.9% to $221.6 million, gross margin rose to 74.2% and adjusted EBITDA reached $51.2 million, or 23.1% of revenue. Management raised its 2026 revenue guidance to $890 million to $895 million.",
+  "Growth is slowing, though. Zio AT revenue was flat as customers delayed purchases around the VitalConnect integration, and the GAAP net loss widened to $29.9 million. The company holds about $561 million of cash and added a $300 million credit line.",
+  "At about $106 a share and a market value near $3.6 billion, the stock trades at about 4 times sales and has no meaningful GAAP P/E. The valuation depends on Zio Monitor growth continuing and margins rising enough to produce GAAP profits."
+ ],
+ "bull": "Zio Monitor keeps growing and margins rise, turning GAAP results positive.",
+ "bear": "Growth slows further and reimbursement pressure squeezes margins."
 }

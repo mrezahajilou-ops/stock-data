@@ -1,37 +1,47 @@
 {
  "t": "AGO",
- "what": "Assured Guaranty insures bonds. Its financial guaranty insurance guarantees payments on municipal bonds, infrastructure debt and structured finance securities in the US and abroad, and it has an investment stake in Sound Point, an asset manager.",
- "customers": "Municipalities, infrastructure issuers and investors buying insured bonds.",
+ "what": "Assured Guaranty is the leading financial guaranty insurer: it guarantees payments on municipal bonds, infrastructure debt and structured finance, so investors are paid even if the issuer defaults. It also has an asset management stake and invests a large portfolio.",
+ "customers": "US cities, states, hospitals, universities and infrastructure projects that issue bonds, and investors who buy the insured bonds.",
  "money": [
   [
-   "Insurance",
-   "nearly all",
-   "Premiums for guaranteeing bonds"
+   "Financial guaranty premiums",
+   "the core business",
+   "Gross written premiums of $127 million in the third quarter of 2026"
   ],
   [
-   "Asset management",
-   "smaller",
-   "Stake in Sound Point and investment returns"
+   "Investment income",
+   "a large part",
+   "Net investment income rose 9% in the first nine months"
   ],
   [
-   "Revenue",
-   "$1.11 billion",
-   "Year 2025; net income $503 million"
+   "Adjusted operating income",
+   "$86 million",
+   "Third quarter of 2026, or $1.94 per share"
   ]
  ],
- "moat": "The leading bond insurer with high credit ratings and decades of track record.",
+ "moat": "The dominant position in bond insurance with very strong credit ratings, decades of loss data and a large capital base.",
  "rivals": [
-  "Build America Mutual",
   "MBIA|MBI",
-  "Radian|RDN",
-  "MGIC|MTG"
+  "Radian Group|RDN"
  ],
  "risks": [
-  "Large defaults by insured issuers, such as past losses in Puerto Rico",
-  "Rating agency actions",
-  "Demand for bond insurance depends on interest rate spreads",
-  "Investment portfolio losses"
+  "Large defaults, such as Puerto Rico in the past, can cause big losses",
+  "Rising rates create unrealized losses in its bond portfolio",
+  "Demand for bond insurance depends on credit spreads",
+  "Buybacks have slowed"
  ],
- "watch": "New business written, losses on insured bonds, book value per share and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record adjusted book value of $192.60 per share",
+  "Strong new business production in public and structured finance",
+  "Steady buybacks that shrink the share count"
+ ],
+ "watch": "New business production, losses, book value per share and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Assured Guaranty is a capital compounder that trades below its book value. Third-quarter adjusted operating income was $86 million, or $1.94 a share, down from $124 million a year earlier because the prior year included one-off recoveries. GAAP net income was $78 million. Adjusted book value per share reached a record $192.60.",
+  "New business is strong: gross written premiums of $278 million and new business production of $280 million in the first nine months. Losses on its guarantees were minimal in the quarter. Rising rates cut GAAP equity per share to $122.91 because of unrealized losses on its bond portfolio.",
+  "At about $69 a share and a market value near $3.0 billion, the stock trades at about 10 times trailing earnings, about 0.56 times GAAP book value and about 0.36 times adjusted book value, with a dividend yield of about 2.2%. The discount reflects how little investors expect from bond insurers’ growth."
+ ],
+ "bull": "Strong new business and buybacks keep growing book value per share while losses stay low.",
+ "bear": "A major default or credit cycle brings large losses and the discount to book persists."
 }

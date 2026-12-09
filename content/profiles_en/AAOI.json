@@ -1,37 +1,48 @@
 {
  "t": "AAOI",
- "what": "Applied Optoelectronics designs and makes fiber-optic networking products, from lasers to complete transceivers, for internet data centers, cable TV networks, telecom and fiber-to-the-home, with factories in the US, Taiwan and China.",
- "customers": "Large cloud and internet companies building data centers, and cable TV operators.",
+ "what": "Applied Optoelectronics designs and makes optical transceivers and lasers that move data inside AI data centers, and equipment for cable TV networks. It makes its own laser chips in Texas, Taiwan and China and is building new US capacity.",
+ "customers": "Large cloud and AI data center operators (hyperscalers), and cable operators upgrading their networks.",
  "money": [
   [
-   "Data center",
-   "the largest part",
-   "Optical transceivers for links inside AI and cloud data centers"
+   "Datacenter",
+   "about 58% of revenue",
+   "$155.6 million in the third quarter of 2026, up 254%"
   ],
   [
-   "Cable TV",
-   "large",
-   "Amplifiers and optical equipment for cable networks"
+   "CATV (cable TV)",
+   "about 41%",
+   "Record $110.9 million in the third quarter"
   ],
   [
    "Revenue",
-   "$456 million",
-   "Year 2025, up from $249 million in 2024; net loss $38 million"
+   "$269.9 million",
+   "Third quarter of 2026, up 127%; net income $6.3 million"
   ]
  ],
- "moat": "It makes its own lasers in house, which helps cost and supply for high-speed transceivers.",
+ "moat": "Its own laser chip production, which few transceiver makers have, and US manufacturing at a time when customers want supply outside China.",
  "rivals": [
-  "Lumentum|LITE",
   "Coherent|COHR",
-  "Fabrinet|FN",
-  "Innolight"
+  "Lumentum|LITE",
+  "Fabrinet|FN"
  ],
  "risks": [
-  "A few large customers make up most of sales",
-  "Orders swing sharply with data center spending",
-  "Price competition from Chinese makers",
-  "Building capacity requires large investments"
+  "Very high customer concentration in a few hyperscalers",
+  "Heavy spending on new factories: about $501 million of capital investment in the third quarter",
+  "Construction delays and supply constraints",
+  "Fast product cycles, such as the shift from 800G to 1.6T"
  ],
- "watch": "800G and faster transceiver orders, customer concentration, gross margin and US production ramp.",
- "updated": "2026-12"
+ "opportunities": [
+  "AI data center demand for 800G and 1.6T transceivers",
+  "A new multi-year agreement with a Tier 1 hyperscaler",
+  "Fourth-quarter revenue guided at $385 million to $420 million"
+ ],
+ "watch": "Datacenter revenue, gross margin, factory ramp and cash needs.",
+ "updated": "2026-12",
+ "view": [
+  "Applied Optoelectronics is riding the AI data center boom. Third-quarter revenue more than doubled to a record $269.9 million, with datacenter sales up 254%, and the company returned to GAAP profit with net income of $6.3 million. It guided fourth-quarter revenue to $385 million to $420 million.",
+  "Growth requires heavy spending. The company invested about $501 million in capacity during the quarter, free cash flow is deeply negative, and construction delays have pushed back its expansion. Gross margin was 28.7%, below guidance, and one major customer shifted faster than expected from 800G to 1.6T products.",
+  "At about $35 a share and a market value near $3.2 billion, the stock trades at about 4 times trailing sales and about 13 times analysts’ forward estimates. The valuation depends on large hyperscaler orders continuing and on the company funding its expansion without heavy dilution."
+ ],
+ "bull": "AI demand stays strong, new capacity comes online and margins rise with scale.",
+ "bear": "Customers shift orders or delay purchases, leaving expensive new capacity underused and requiring new funding."
 }

@@ -1,42 +1,48 @@
 {
  "t": "OTTR",
- "what": "Otter Tail is a holding company with a regulated electric utility serving about 133,000 customers in western Minnesota, eastern North Dakota and northeastern South Dakota, plus manufacturing businesses that make PVC pipe and metal parts.",
- "customers": "Electricity customers in rural areas of the Upper Midwest, and buyers of PVC pipe and metal products.",
+ "what": "Otter Tail Corporation owns Otter Tail Power, an electric utility serving western Minnesota, eastern North Dakota and northeastern South Dakota, plus manufacturing businesses and PVC pipe makers. In recent years the PVC pipe business has earned unusually high profits.",
+ "customers": "About 133,000 electric customers in rural Upper Midwest communities, plus industrial, agricultural and construction customers for its manufactured products and PVC pipe.",
  "money": [
   [
    "Electric",
-   "large",
-   "Regulated electricity service"
+   "about half of earnings",
+   "Regulated utility; rate base growing about 10% a year"
   ],
   [
    "Plastics",
-   "large",
-   "PVC pipe for water, sewer and irrigation"
+   "a large but shrinking share",
+   "PVC pipe; segment net income fell 33% to $29.0 million in the third quarter"
   ],
   [
    "Manufacturing",
    "smaller",
-   "Metal fabrication and plastic parts"
-  ],
-  [
-   "Revenue",
-   "$1.30 billion",
-   "Year 2025; net income $276 million"
+   "Metal parts and plastic products for industrial and agricultural markets"
   ]
  ],
- "moat": "A regulated utility territory, plus a PVC pipe business that has earned high margins.",
+ "moat": "A regulated utility monopoly plus PVC pipe plants with low costs and strong regional positions.",
  "rivals": [
   "Xcel Energy|XEL",
   "MDU Resources|MDU",
-  "Allete",
-  "Westlake"
+  "Westlake|WLK"
  ],
  "risks": [
-  "PVC pipe prices have been falling from very high levels",
-  "Regulators set its allowed returns",
-  "Large spending on generation and transmission",
-  "Manufacturing demand moves with construction"
+  "PVC pipe prices are falling: down 9% in the third quarter",
+  "Plastics earnings expected to keep falling through 2027",
+  "A $103.5 million legal settlement booked in 2026",
+  "Regulatory decisions on its Minnesota rate case"
  ],
- "watch": "PVC pipe prices, utility rate cases, capital spending and dividend growth.",
- "updated": "2026-12"
+ "opportunities": [
+  "Utility rate base growing about 10% a year",
+  "Potential large new loads such as data centers",
+  "Long-term EPS growth target of 7% to 9%"
+ ],
+ "watch": "PVC pipe prices, rate cases, utility investment and large-load customers.",
+ "updated": "2026-12",
+ "view": [
+  "Otter Tail is a utility whose earnings have been lifted by an unusually profitable plastics business. Third-quarter EPS fell to $1.41 from $1.86 because PVC pipe prices and volumes fell while resin costs rose; the plastics segment’s net income dropped 33%. Management narrowed 2026 adjusted EPS guidance to $5.73 to $6.03; GAAP guidance of $3.89 to $4.19 includes a $103.5 million legal settlement.",
+  "Management expects plastics earnings to keep normalizing through 2027, while the utility grows its rate base by about 10% a year. Over time, that should shift the earnings mix back toward the more predictable electric business.",
+  "At about $75 a share and a market value near $3.2 billion, the stock trades at about 13 times adjusted 2026 EPS guidance and about 14 times analysts’ forward estimates, with a dividend yield of about 3%. The question is how far plastics earnings fall before utility growth offsets them."
+ ],
+ "bull": "Utility growth offsets the plastics decline sooner than expected, and new large loads add upside.",
+ "bear": "PVC prices keep falling, plastics profits shrink sharply and total earnings decline."
 }

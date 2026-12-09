@@ -1,36 +1,48 @@
 {
  "t": "AVA",
- "what": "Avista is a regulated utility based in Spokane, Washington. Avista Utilities provides electricity and natural gas in eastern Washington and northern Idaho and natural gas in Oregon, and Alaska Electric Light and Power serves Juneau, Alaska.",
- "customers": "Homes and businesses in its service territories.",
+ "what": "Avista is an electric and natural gas utility based in Spokane, Washington, serving customers in eastern Washington, northern Idaho and parts of Oregon, with hydroelectric dams on the Spokane and Clark Fork rivers. It also owns Alaska Electric Light & Power in Juneau and makes small investments in other companies.",
+ "customers": "About 420,000 electric and 380,000 gas customers, mostly households and businesses in the Inland Northwest.",
  "money": [
   [
    "Avista Utilities",
-   "nearly all",
-   "Electric and gas service at regulated rates"
+   "most of earnings",
+   "Electric and gas service in Washington, Idaho and Oregon"
   ],
   [
-   "Alaska Electric Light and Power",
+   "Alaska Electric Light & Power",
    "small",
-   "Electricity in Juneau"
+   "Electricity for Juneau"
   ],
   [
-   "Revenue",
-   "$1.96 billion",
-   "Year 2025; net income $193 million"
+   "Utility earnings",
+   "$0.38 per share",
+   "Third quarter of 2026; 2026 guidance $2.52 to $2.72"
   ]
  ],
- "moat": "Regulated local monopolies with significant hydroelectric generation.",
+ "moat": "A regulated monopoly with low-cost hydroelectric power and long-term relationships with regulators.",
  "rivals": [
   "IDACORP|IDA",
   "Portland General Electric|POR",
-  "NorthWestern Energy"
+  "NorthWestern Energy|NWE"
  ],
  "risks": [
-  "Wildfire risk and liability in the Pacific Northwest",
-  "Regulators set its allowed returns",
-  "Low water years reduce cheap hydro power",
-  "Heavy spending needs rate increases"
+  "Regulatory decisions in Washington, Idaho and Oregon",
+  "Wildfire risk in its service area",
+  "Power cost swings from weather and water levels",
+  "A paused data center opportunity"
  ],
- "watch": "Rate case outcomes, wildfire mitigation, hydro conditions and dividend growth.",
- "updated": "2026-12"
+ "opportunities": [
+  "Steady rate base growth from grid and generation investments",
+  "Potential large new customers such as data centers",
+  "A dividend yield of about 5%"
+ ],
+ "watch": "Rate cases, power costs, wildfire mitigation and large-load customers.",
+ "updated": "2026-12",
+ "view": [
+  "Avista is a slow-growing regulated utility. Third-quarter utility earnings were $0.38 a share, up from $0.37, and management confirmed 2026 utility guidance of $2.52 to $2.72. GAAP EPS was higher at $0.57 because of investment gains outside the utility.",
+  "A large-load opportunity, mainly data centers, that had raised hopes for faster growth earlier in the year has been put on hold. Without it, Avista relies on rate increases tied to its investments in the grid and power plants, with growth of a few percent a year.",
+  "At about $39 a share and a market value near $3.3 billion, the stock trades at about 15 times the midpoint of its utility earnings guidance with a dividend yield of about 5%. That is a typical valuation for a utility with modest growth and some wildfire risk."
+ ],
+ "bull": "Rate cases go smoothly and new large customers arrive, lifting growth above recent levels.",
+ "bear": "Unfavorable rate decisions or wildfire costs hold back earnings."
 }

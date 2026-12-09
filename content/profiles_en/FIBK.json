@@ -1,37 +1,48 @@
 {
  "t": "FIBK",
- "what": "First Interstate BancSystem is a bank holding company based in Billings, Montana. First Interstate Bank operates about 290 offices in 12 states across the Rocky Mountain, Midwest and Northwest regions.",
- "customers": "Consumers, small businesses, farmers and ranchers, and commercial clients in mostly rural and mid-sized communities.",
+ "what": "First Interstate BancSystem is a regional bank based in Billings, Montana, with branches across Montana, Wyoming, South Dakota, Idaho, Oregon, Washington and other western and midwestern states. It is shrinking parts of its footprint and loan book to improve returns.",
+ "customers": "Households, farms, ranches, small businesses and commercial clients in the Mountain West and northern plains.",
  "money": [
   [
    "Net interest income",
-   "the largest part",
-   "Commercial, agricultural, real estate and consumer loans"
+   "about 80% of revenue",
+   "$206.2 million in the third quarter of 2026; margin 3.53%"
   ],
   [
-   "Fees",
-   "smaller",
-   "Wealth management, card and service fees"
+   "Noninterest income",
+   "about 20%",
+   "Wealth management, card and deposit fees"
   ],
   [
-   "Revenue",
-   "$1.06 billion",
-   "Year 2025; net income $302 million"
+   "Net income",
+   "$62.2 million",
+   "Third quarter of 2026, or $0.65 per share"
   ]
  ],
- "moat": "A long-established community bank franchise and stable deposits across a wide rural footprint.",
+ "moat": "A long-established deposit franchise in rural and small-city markets where it is often one of the largest banks.",
  "rivals": [
   "Glacier Bancorp|GBCI",
-  "Zions|ZION",
-  "U.S. Bancorp|USB",
-  "Wells Fargo|WFC"
+  "Zions Bancorporation|ZION",
+  "U.S. Bancorp|USB"
  ],
  "risks": [
-  "Agricultural and commercial real estate loan quality",
-  "Branch sales and network changes",
-  "Deposit competition",
-  "Interest rate changes squeeze margins"
+  "The loan book is shrinking: down 11.7% from a year earlier",
+  "Net charge-offs rose to 0.28% of loans",
+  "Agricultural and commercial real estate exposure",
+  "Pressure from activist investors"
  ],
- "watch": "Loan growth, margins, credit quality and capital returns.",
- "updated": "2026-12"
+ "opportunities": [
+  "The net interest margin has risen for ten straight quarters",
+  "Large buybacks: the diluted share count is down 8% in a year",
+  "A dividend yield of about 5.6%"
+ ],
+ "watch": "Loan growth, net interest margin, credit costs and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "First Interstate is earning more per dollar of assets but getting smaller. Its net interest margin rose to 3.53% in the third quarter, the tenth straight quarterly increase, but loans are down 11.7% from a year earlier as it lets construction and indirect auto loans run off and sold branches in Nebraska, Arizona and Kansas.",
+  "Third-quarter net income was $62.2 million, or $0.65 a share, down from the second quarter, which included a $19.5 million gain on the Nebraska branch sale, and credit costs rose. The bank is returning capital aggressively, buying back $76 million of stock in the quarter.",
+  "At about $34 a share and a market value near $3.1 billion, the stock trades at about 10.5 times trailing earnings with a dividend yield of about 5.6%. The market is waiting to see whether loan balances stabilize, which management had targeted for the second half of the year."
+ ],
+ "bull": "Loans stabilize, the margin keeps rising and buybacks lift EPS.",
+ "bear": "The loan book keeps shrinking and credit costs rise, eroding earnings."
 }

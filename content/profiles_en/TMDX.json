@@ -1,36 +1,47 @@
 {
  "t": "TMDX",
- "what": "TransMedics makes the Organ Care System (OCS), a machine that keeps donor hearts, lungs and livers warm and functioning outside the body, and runs a national program that flies teams on its own aircraft to retrieve and transport organs for transplant.",
- "customers": "US transplant centers and hospitals, paid through transplant reimbursement.",
+ "what": "TransMedics makes the Organ Care System (OCS), which keeps donor hearts, lungs and livers functioning outside the body during transport, and runs the National OCS Program, which provides aircraft, surgeons and logistics to transplant centers. More usable organs mean more transplants.",
+ "customers": "US transplant centers and hospitals, which pay for OCS devices, disposables and logistics services.",
  "money": [
   [
-   "Services",
-   "the largest part",
-   "Organ retrieval, transport and logistics"
+   "Product revenue",
+   "about 56% of revenue",
+   "$113.4 million in the third quarter of 2026, up 29%"
   ],
   [
-   "Products",
-   "large",
-   "OCS devices and disposable sets"
+   "Service revenue",
+   "about 44%",
+   "Aviation and organ recovery services; $89.6 million, up 60%"
   ],
   [
    "Revenue",
-   "$605 million",
-   "Year 2025, up from $442 million in 2024; net income $190 million"
+   "$203.0 million",
+   "Third quarter of 2026, up 41%; net income $17.1 million"
   ]
  ],
- "moat": "FDA-approved devices for three organs and its own aviation fleet, which together are hard for rivals to copy.",
+ "moat": "The only FDA-approved system for warm perfusion of three organs, plus its own aviation fleet and surgical teams, which together are very hard to copy.",
  "rivals": [
-  "XVIVO Perfusion",
-  "OrganOx",
-  "Paragonix"
+  "Medtronic|MDT",
+  "Abbott|ABT"
  ],
  "risks": [
-  "Growth depends on more transplants being done",
-  "Running an aircraft fleet is costly and complex",
-  "Competition from other organ preservation devices",
-  "Scrutiny of fees and practices"
+  "Dependence on US transplant volumes and hospital adoption",
+  "Heavy investment in aircraft and logistics",
+  "Regulatory and reimbursement changes in organ transplantation",
+  "Competition from cold storage and other perfusion devices"
  ],
- "watch": "Transplant volumes, new trials for kidney and next-generation devices, margins and expansion abroad.",
- "updated": "2026-12"
+ "opportunities": [
+  "New trials for hearts and lungs (ENHANCE Heart and DENOVO Lung)",
+  "Expansion into Europe",
+  "OCS Kidney, aimed at the largest transplant market, with first human use planned in 2027"
+ ],
+ "watch": "Transplant case volumes, revenue growth, margins and trial progress.",
+ "updated": "2026-12",
+ "view": [
+  "TransMedics had its strongest quarter ever. Third-quarter revenue rose 41% to $203 million, or 35% organically, driven by rising liver and heart transplant volumes through its National OCS Program, and net income was $17.1 million. Management raised 2026 revenue guidance to $764 million to $774 million.",
+  "The company is investing for its next phase: new heart and lung trials, an expansion into Europe and an OCS Kidney program aimed at the largest transplant market. Operating expenses rose to $90.5 million from $61.3 million as a result.",
+  "At about $94 a share and a market value near $3.3 billion, the stock trades at about 4.5 times trailing sales and about 26 times trailing earnings. The valuation assumes continued fast growth as more transplant centers adopt its system and new organs are added."
+ ],
+ "bull": "Adoption keeps growing and new organs, especially kidneys, open much larger markets.",
+ "bear": "Transplant volume growth slows and heavy spending weighs on profits."
 }

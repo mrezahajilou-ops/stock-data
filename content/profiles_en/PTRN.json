@@ -1,31 +1,46 @@
 {
  "t": "PTRN",
- "what": "Pattern Group is an ecommerce company that sells consumer brands' products on online marketplaces such as Amazon. It buys products from brand partners and resells them to consumers on more than 70 marketplaces in over 100 countries, using its own data and AI tools to run advertising, pricing, content, forecasting and customer service.",
- "customers": "Consumer brands that want to grow online sales, and the shoppers who buy their products on marketplaces.",
+ "what": "Pattern Group helps consumer brands sell on online marketplaces, mainly Amazon. It buys products from brands and resells them, managing advertising, pricing, listings, logistics and brand protection, and expands brands to other marketplaces and countries. It went public in 2025.",
+ "customers": "Hundreds of consumer brands, such as health, beauty, household and sporting goods makers, that want to grow on Amazon and other marketplaces without doing it themselves.",
  "money": [
   [
-   "Product sales on marketplaces",
-   "nearly all",
-   "Pattern buys inventory from brands and sells it to consumers"
+   "Amazon marketplaces",
+   "about 90% of revenue",
+   "Selling partner brands’ products on Amazon in the US and abroad"
+  ],
+  [
+   "Other marketplaces",
+   "about 10%",
+   "$88 million in the third quarter of 2026, up 86%"
   ],
   [
    "Revenue",
-   "$2.50 billion",
-   "Year 2025, up from $1.80 billion in 2024; net income $16 million"
+   "$886 million",
+   "Third quarter of 2026, up 38%; net income $32 million"
   ]
  ],
- "moat": "Years of marketplace sales data and software that automate advertising and pricing across many countries, which brands find hard to build themselves.",
+ "moat": "Thirteen years of marketplace data, software that optimizes ads and pricing, and global logistics, which brands find hard to replicate in-house.",
  "rivals": [
-  "Global-e|GLBE",
-  "Amazon's own brand services|AMZN",
-  "Ecommerce agencies"
+  "Amazon|AMZN"
  ],
  "risks": [
-  "Depends heavily on Amazon's rules, fees and search algorithms",
-  "Thin profit margins because it resells products",
-  "Brand partners can leave or bring sales in-house",
-  "Tariffs and supply chains affect inventory costs"
+  "Heavy dependence on Amazon’s rules and fees",
+  "Low margins because it resells products",
+  "Losing large brand partners",
+  "Tariffs on imported goods"
  ],
- "watch": "Revenue growth, gross margin, the number of brand partners and its dependence on Amazon.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record new brand signings and net revenue retention of 127%",
+  "Growth outside Amazon and outside the US",
+  "No debt, $352 million of cash and share buybacks"
+ ],
+ "watch": "Revenue growth, net revenue retention, margins and non-Amazon growth.",
+ "updated": "2026-12",
+ "view": [
+  "Pattern is growing very fast as more brands outsource their marketplace sales. Third-quarter revenue rose 38% to $886 million, or about 42% adjusting for the timing of promotions, and net revenue retention reached 127%. Management raised its 2026 outlook to about $3.5 billion of revenue and $220 million of adjusted EBITDA.",
+  "Margins are thin because Pattern buys and resells the products: net income was $32 million in the quarter. It has no debt, $352 million of cash and generated $106 million of free cash flow over the last twelve months, while investing heavily in AI and software.",
+  "At about $23 a share and a market value near $4.0 billion, the stock trades at about 1.2 times sales and about 21 times trailing earnings. The valuation depends on growth continuing well above 30% while margins slowly rise."
+ ],
+ "bull": "Brands keep outsourcing, growth stays high and margins improve as the platform scales.",
+ "bear": "Amazon changes its rules or fees, or large brands leave, cutting growth and margins."
 }

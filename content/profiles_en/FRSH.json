@@ -1,37 +1,48 @@
 {
  "t": "FRSH",
- "what": "Freshworks sells cloud software for IT and customer service: Freshservice for IT service management and employee support, Freshdesk for customer service, and Freddy AI tools that automate support tasks. Nearly 75,000 companies use its products.",
- "customers": "Small and mid-sized businesses and growing numbers of larger companies around the world.",
+ "what": "Freshworks makes cloud software for IT service management (Freshservice) and customer service (Freshdesk), aimed at mid-sized companies and growing enterprises that want simpler, cheaper tools than the big incumbents. It was founded in India and is based in California.",
+ "customers": "About 75,000 businesses worldwide, especially mid-market companies, using its tools for IT help desks, asset management and customer support.",
  "money": [
   [
-   "Employee experience (Freshservice)",
-   "the largest part",
-   "IT service management subscriptions"
+   "Employee experience (EX)",
+   "about 59% of ARR",
+   "Freshservice; ARR $588 million, up 22%"
   ],
   [
-   "Customer experience (Freshdesk)",
-   "large",
-   "Customer support software subscriptions"
+   "Customer experience (CX)",
+   "about 41%",
+   "Freshdesk; ARR $404 million, up 4%"
   ],
   [
    "Revenue",
-   "$839 million",
-   "Year 2025, up from $720 million in 2024; net income $184 million, helped by a tax benefit"
+   "$245.4 million",
+   "Third quarter of 2026, up 14%; GAAP net income $18.3 million"
   ]
  ],
- "moat": "Software that is easier and cheaper to deploy than large enterprise rivals, with a large customer base.",
+ "moat": "Easy-to-deploy, lower-cost software that wins mid-market customers from larger vendors, with a cost base largely in India.",
  "rivals": [
   "ServiceNow|NOW",
-  "Salesforce|CRM",
-  "Zendesk",
-  "HubSpot|HUBS"
+  "Atlassian|TEAM",
+  "Salesforce|CRM"
  ],
  "risks": [
-  "Competition from larger software companies",
-  "AI could change how support software is priced",
-  "Smaller customers cut spending in downturns",
-  "Moving up to larger customers takes time"
+  "Customer service software (CX) is growing only 4%",
+  "Competition from ServiceNow, Atlassian and Salesforce",
+  "Net dollar retention of 104% is modest",
+  "AI could change how customer service software is bought and priced"
  ],
- "watch": "Freshservice growth, AI product adoption, net revenue retention and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "IT service and asset management growing above 20%",
+  "Selling more products to existing customers: 70% of Freshservice customers use only one EX product",
+  "High margins and buybacks"
+ ],
+ "watch": "EX ARR growth, net dollar retention, margins and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Freshworks has become a profitable, steadily growing software company. Third-quarter revenue rose 14% to $245.4 million, GAAP net income was $18.3 million against a loss a year earlier, and the non-GAAP operating margin reached 29.8%. Annual recurring revenue passed $1 billion.",
+  "Growth now comes mostly from IT service management, where ARR grew 22%, while the customer service business grew 4%. The company has shifted its sales teams accordingly and keeps buying back shares, which reduced the diluted share count to about 266 million.",
+  "At about $13 a share and a market value near $3.4 billion, the stock trades at about 3.5 times sales and about 18 times this year’s guided non-GAAP EPS of about $0.71. The trailing GAAP P/E is not a good guide, because trailing profit includes one-off items. The valuation reflects mid-teens growth with strong cash flow."
+ ],
+ "bull": "IT service management keeps growing above 20% and margins expand, lifting earnings quickly.",
+ "bear": "Competition and AI disruption slow both businesses and growth falls toward single digits."
 }

@@ -1,37 +1,48 @@
 {
  "t": "PRVA",
- "what": "Privia Health organizes independent physicians into medical groups. It gives practices technology, billing, administration and care management support, and joins them in value-based contracts with Medicare, Medicaid and commercial insurers that reward lower costs and better outcomes.",
- "customers": "Physician practices in a growing number of US states and the health plans and health systems it partners with.",
+ "what": "Privia Health partners with independent physician groups, giving them technology, billing, staff support and access to value-based care contracts, so doctors can stay independent while earning more from insurers and Medicare. It operates in about 15 states and Washington, D.C.",
+ "customers": "Primary care doctors and specialists who join its medical groups, and insurers and Medicare programs that pay it for keeping patients healthy at lower cost.",
  "money": [
   [
-   "Fee-for-service",
+   "Fee-for-service patient care",
    "the largest part",
-   "Practice revenue from patient visits"
+   "$433.1 million in the third quarter of 2026"
   ],
   [
    "Value-based care",
    "growing",
-   "Shared savings from accountable care organizations"
+   "1.676 million attributed lives, up 19.2%"
   ],
   [
    "Revenue",
-   "$2.12 billion",
-   "Year 2025, up from $1.74 billion in 2024; net income $23 million"
+   "$657.0 million",
+   "Third quarter of 2026, up 13.2%; net income $13.5 million"
   ]
  ],
- "moat": "A large network of doctors who keep ownership of their practices, plus long partnerships with health systems.",
+ "moat": "A model that lets doctors keep ownership of their practices, a large network of 5,893 providers and a record of profitable value-based contracts.",
  "rivals": [
   "agilon health|AGL",
-  "Oak Street Health (CVS)|CVS",
-  "Optum (UnitedHealth)|UNH",
-  "Aledade"
+  "Evolent Health|EVH",
+  "Astrana Health|ASTH"
  ],
  "risks": [
-  "Changes in Medicare value-based programs",
-  "Shared savings can swing year to year",
-  "Depends on keeping physicians in its network",
-  "Thin profit margins"
+  "Margins are thin: adjusted EBITDA grew only 6.3% in the third quarter",
+  "Changes to Medicare payment programs",
+  "Value-based care can produce losses if patient costs rise",
+  "Cash conversion was softer in the quarter"
  ],
- "watch": "Physicians added, value-based contract results, adjusted earnings and new markets.",
- "updated": "2026-12"
+ "opportunities": [
+  "Provider growth of about 12% a year",
+  "Expanding Medicare accountable care contracts, including the American Choice acquisition",
+  "Raised 2026 guidance for the third time"
+ ],
+ "watch": "Provider growth, attributed lives, care margin and cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Privia is growing steadily by adding doctors and value-based contracts. Third-quarter revenue rose 13.2% to $657 million, net income nearly doubled to $13.5 million and attributed lives rose 19.2%. Management raised 2026 guidance for the third time, to revenue of $2.50 billion to $2.55 billion and adjusted EBITDA of $154 million to $157 million.",
+  "Profit growth slowed in the quarter: adjusted EBITDA grew only 6.3%, well below the 21.9% pace for the first nine months, and margins narrowed. The company keeps expanding through small deals, such as a $36 million acquisition of a Medicare accountable care organization, and holds net cash.",
+  "At about $26 a share and a market value near $3.4 billion, the stock trades at about 25 times analysts’ forward estimates and about 22 times adjusted EBITDA guidance. The trailing GAAP P/E near 100 reflects thin current earnings rather than the business’s scale."
+ ],
+ "bull": "Doctors keep joining and value-based contracts pay off, lifting margins over time.",
+ "bear": "Medicare changes or rising patient costs squeeze margins in value-based care."
 }

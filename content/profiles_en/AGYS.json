@@ -1,37 +1,48 @@
 {
  "t": "AGYS",
- "what": "Agilysys sells software for the hospitality industry: property management systems for hotels and resorts, point-of-sale systems for restaurants and casinos, and related tools for inventory, reservations, payments and guest services.",
- "customers": "Hotels, resorts, casinos, cruise lines, universities, stadiums and food-service operators.",
+ "what": "Agilysys makes software for the hospitality industry: point-of-sale systems for restaurants and bars, hotel property management systems, inventory and procurement, and guest-facing apps. Its customers move increasingly to its cloud subscriptions.",
+ "customers": "Hotels, resorts, casinos, cruise lines, stadiums, universities and corporate dining operators.",
  "money": [
   [
-   "Subscription and maintenance",
-   "the largest part",
-   "Recurring software fees"
+   "Subscription",
+   "about 47% of revenue",
+   "$44.2 million in the second fiscal quarter of 2027, up 32.6%"
   ],
   [
-   "Products and services",
-   "smaller",
-   "Software licenses, hardware and implementation"
+   "Maintenance and services",
+   "the rest",
+   "Support for older systems and implementation work"
   ],
   [
    "Revenue",
-   "$319 million",
-   "Fiscal year to March 2026, up from $276 million; net income $39 million"
+   "$93.4 million",
+   "Second fiscal quarter of 2027 (to September 2026), up 17.7%, a 19th straight record"
   ]
  ],
- "moat": "Software built specifically for complex hospitality operations, with long customer relationships.",
+ "moat": "Specialized software that handles the complexity of large resorts and casinos, deep relationships in the industry and high switching costs once installed.",
  "rivals": [
-  "Oracle (Opera)|ORCL",
-  "Shiji",
-  "Sabre|SABR",
+  "Shift4 Payments|FOUR",
+  "Oracle|ORCL",
   "Toast|TOST"
  ],
  "risks": [
-  "Hotel and casino spending slows in downturns",
-  "Competition from larger software firms",
-  "Moving customers to cloud subscriptions takes time",
-  "Implementation delays"
+  "Hotel and casino spending depends on travel demand",
+  "Large customer projects can be delayed",
+  "A high valuation relative to earnings",
+  "Competition from larger software companies"
  ],
- "watch": "Subscription revenue growth, new customer wins, margins and cloud adoption.",
- "updated": "2026-12"
+ "opportunities": [
+  "Subscription revenue guided to grow at least 34% this fiscal year",
+  "Cross-selling more products to existing customers",
+  "Margin expansion: adjusted EBITDA guided at 25% of revenue"
+ ],
+ "watch": "Subscription growth, sales bookings, margins and deployments.",
+ "updated": "2026-12",
+ "view": [
+  "Agilysys keeps setting records. Revenue in the quarter to September 2026 rose 17.7% to $93.4 million, its 19th consecutive record quarter, as subscription revenue grew 32.6%. Gross margin rose to 64.6% and net income reached $13.2 million, or $0.46 a share.",
+  "Management raised its fiscal 2027 guidance to revenue of $374 million to $378 million, subscription growth of at least 34% and an adjusted EBITDA margin of 25%. The shift to subscriptions makes revenue more recurring and predictable.",
+  "At about $118 a share and a market value near $3.3 billion, the stock trades at about 9.7 times sales and about 38 times analysts’ forward estimates. That premium valuation assumes years of strong subscription growth and steadily rising margins."
+ ],
+ "bull": "Subscription growth stays above 30% and margins expand, justifying the premium valuation.",
+ "bear": "Hospitality spending slows or growth cools, and the high multiple contracts."
 }

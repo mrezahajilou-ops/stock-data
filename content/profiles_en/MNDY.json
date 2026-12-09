@@ -1,32 +1,48 @@
 {
  "t": "MNDY",
- "what": "monday.com sells a cloud work management platform used to plan projects, track work and run workflows, plus products for sales (CRM), software development and IT service.",
- "customers": "Teams at hundreds of thousands of businesses worldwide, from small companies to large enterprises.",
+ "what": "monday.com makes a work management platform that teams use to plan projects, track tasks, run CRM and service workflows, and build custom apps without coding. It is based in Tel Aviv and is adding AI agents to its products.",
+ "customers": "About 245,000 customers worldwide, from small businesses to more than 5,000 enterprise customers paying over $50,000 a year.",
  "money": [
   [
    "Subscriptions",
-   "nearly all",
-   "Monthly and annual seats"
+   "nearly all revenue",
+   "Seat-based plans for work management, CRM, dev and service"
+  ],
+  [
+   "AI products",
+   "small but growing",
+   "AI-related annual recurring revenue of about $36 million"
   ],
   [
    "Revenue",
-   "$1.23 billion",
-   "Year 2025, up from $972 million in 2024; net income $119 million"
+   "$377.5 million",
+   "Third quarter of 2026, up 19%; adjusted operating margin 24%"
   ]
  ],
- "moat": "An easy-to-use platform that spreads inside companies, with low-cost customer acquisition online.",
+ "moat": "A flexible, easy-to-use platform that spreads inside companies team by team, and a strong brand built through marketing.",
  "rivals": [
   "Atlassian|TEAM",
   "Asana|ASAN",
-  "Smartsheet",
-  "HubSpot|HUBS"
+  "Salesforce|CRM"
  ],
  "risks": [
-  "Slower seat growth as companies cut staff",
-  "AI tools could change how teams buy software",
-  "Online ad costs to acquire customers",
-  "Operations in Israel"
+  "Growth is slowing: fourth-quarter guidance implies about 14%",
+  "Weak demand from smaller businesses",
+  "AI agents could reduce the number of paid seats",
+  "Net dollar retention falling to about 107%"
  ],
- "watch": "Revenue growth, large-customer additions, net revenue retention and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Enterprise customers growing quickly",
+  "New products in CRM, service and development",
+  "About $1.1 billion of cash after large buybacks"
+ ],
+ "watch": "Revenue growth, net dollar retention, enterprise customers and AI revenue.",
+ "updated": "2026-12",
+ "view": [
+  "monday.com is profitable and still growing, but slower than investors expected. Third-quarter revenue rose 19% to $377.5 million and adjusted operating income nearly doubled to $89.4 million, but guidance for the fourth quarter implies growth of about 14%, as small-business demand weakens and the company shifts toward an AI-first model.",
+  "The stock has fallen sharply this year, and the company has bought back a large number of shares, reducing the share count to about 43 million. It still holds about $1.1 billion of cash, and enterprise customers paying over $50,000 grew to 5,038.",
+  "At about $68 a share and a market value near $2.9 billion, the stock trades at about 2 times sales and about 10 times analysts’ forward estimates, low levels for a profitable software company. The market is pricing in the risk that AI agents erode seat-based software sales."
+ ],
+ "bull": "Enterprise growth and AI products re-accelerate revenue, and the low valuation re-rates.",
+ "bear": "Seat-based demand keeps weakening as AI changes how work software is bought, and growth slides toward single digits."
 }

@@ -1,11 +1,25 @@
 {
  "items": [
   {
+   "id": "eia-crude-dec9",
+   "t": "2026-12-09T15:35:00Z",
+   "text": "EIA: US crude inventories +2.4M barrels in the week to Dec 4, to 424.6M — about 1% below the five-year average. Brent at $91.34 (+0.65%).",
+   "src": "OilPrice.com",
+   "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventories-Climb-Again.html"
+  },
+  {
    "id": "us-open-dec9",
    "t": "2026-12-09T14:40:00Z",
    "text": "Wall Street treads water ahead of the Fed: about 10 minutes in, Dow -0.1% to 50,704.09, S&P 500 unchanged at 7,258.60, Nasdaq +0.2% to 24,066.73.",
    "src": "AFP via Business Recorder",
    "url": "https://www.brecorder.com/news/40452824/us-stocks-tread-water-ahead-of-fed-decision"
+  },
+  {
+   "id": "memory-stocks-china-ai-dec9",
+   "t": "2026-12-09T13:30:00Z",
+   "text": "Memory stocks slide after a Chinese AI firm released software to cut reliance on memory storage: $SNDK -4.5%, $MU nearly -2% early Wednesday.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html"
   },
   {
    "id": "nvda-10q-rush-bloomberg-dec9",
@@ -2423,5 +2437,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-09T15:00:52Z"
+ "updated": "2026-12-09T16:00:40Z"
 }

@@ -2149,8 +2149,48 @@ def score(rec, mk, sector_pe):
     pe = mcap / ni if (mcap and ni and ni > 0) else None
     yeps = ref.get("teps") if isinstance(ref.get("teps"), (int, float)) else None
     pe_ni = pe
+    # 9 Dec 2026: Yahoo's trailing-EPS field lags its own statements after a report. Its net income is already
+    # the same twelve months as ours while the EPS still belongs to the quarter before, and that old EPS then set
+    # the P/E: Marvell 45.6 on an EPS of 3.22 that still held the year-ago disposal gain (filed: 1.57, P/E 94),
+    # Medtronic 23.0 on 4.07 (filed 5.20), Hormel 31.3 on 0.62 (10-K: 0.92), Central Garden 13.2 on 2.70 (10-K: 3.03).
+    # A filed EPS stands when the independent net income equals ours AND price / EPS agrees with market value /
+    # net income, i.e. the EPS is on the share count the market itself implies. A split inside the window fails the
+    # second test and a restated spin-off the first, so both still go to the independent figure as before.
+    yni = ref.get("ni") if isinstance(ref.get("ni"), (int, float)) else None
+    _home = bool(not stale and not rec.get("foreign") and (e.get("cur") or "USD") == "USD" and ni and ni > 0)
+    ni_same = bool(_home and yni and abs(yni / ni - 1) < 0.02)
+    # The mirror of newer_quarter() above: we already hold a quarter Yahoo's trailing figures do not. Either its
+    # earnings history stops a quarter before ours (Campbell's on the morning of its report), or its net income is
+    # exactly our twelve months to the quarter before (UNFI). Its trailing EPS is then a quarter old by construction.
+    y_behind = False
+    if _home and t.get("end"):
+        try:
+            _eh = e.get("eh") or []
+            if _eh and 20 < days(_eh[-1][0][:10], t["end"][:10]) <= 120:
+                y_behind = True
+            _q = [x for x in (rec.get("quarterly") or []) if isinstance(x[2], (int, float))]
+            if not y_behind and yni and _q and abs(days(_q[-1][0][:10], t["end"][:10])) <= 5:
+                _ya = [x for x in _q[:-1] if 350 <= days(x[0][:10], _q[-1][0][:10]) <= 380]
+                _prev = ni - _q[-1][2] + _ya[-1][2] if _ya else None
+                y_behind = bool(_prev and abs(yni / _prev - 1) < 0.02 and abs(yni / ni - 1) >= 0.02)
+        except Exception:
+            y_behind = False
+
+    def filed_eps_stands(eps_):
+        return bool((ni_same or y_behind) and pe_ni and price and isinstance(eps_, (int, float)) and eps_ > 0
+                    and abs(price / eps_ / pe_ni - 1) < 0.10)
+    # No trailing block: the fiscal year has just closed and the 10-K is in, so that year IS the last twelve months.
+    # Only a printed EPS counts (two decimals, a whole share count); a derived one (Visa: net income / class A
+    # shares) is not what the company reported.
+    fy_eps = None
+    if not t and not stale and not dcf_model.newer_quarter(e, last.get("fy_end")) and last.get("fy_end") \
+            and days(last["fy_end"], dt.date.today().isoformat()) <= 150:
+        _fe, _fs = last.get("eps_diluted"), last.get("shares_diluted")
+        if isinstance(_fe, (int, float)) and _fs and abs(_fe * 100 - round(_fe * 100)) < 1e-6 \
+                and float(_fs).is_integer() and filed_eps_stands(_fe):
+            fy_eps = _fe
     if not stale and t.get("eps") and t["eps"] > 0 and price and yeps and yeps > 0 and abs(t["eps"] / yeps - 1) > 0.10 \
-            and not t.get("rolled_from"):
+            and not t.get("rolled_from") and not filed_eps_stands(t["eps"]):
         pe = price / yeps  # our quarterly EPS disagrees with the independent figure (stock split, spin-off restatement)
         if pe_ni and not 0.2 < pe / pe_ni < 5 and rec.get("share_factor") not in (None, 1, 1000, 1e6):
             # the independent EPS can itself be on the wrong share basis right after a split (Sandisk 8:1 gave a
@@ -2160,6 +2200,8 @@ def score(rec, mk, sector_pe):
         pe = price / t["eps"]  # price / diluted EPS of the last four quarters (as Yahoo / stockanalysis)
     elif not stale and t.get("eps") is not None and t["eps"] <= 0:
         pe = None
+    elif fy_eps:
+        pe = price / fy_eps
     elif isinstance(ref.get("teps"), (int, float)) and price and (stale or t.get("eps") is None):
         pe = price / ref["teps"] if ref["teps"] > 0 else None
     pfcf = mcap / fcf if (mcap and fcf and fcf > 0) else None

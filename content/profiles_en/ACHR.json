@@ -1,32 +1,49 @@
 {
  "t": "ACHR",
- "what": "Archer Aviation is developing Midnight, an electric vertical take-off and landing (eVTOL) aircraft for air taxi services in cities, and is working on defense applications with partners such as Anduril. It is seeking FAA certification while preparing commercial launches in the US and the United Arab Emirates.",
- "customers": "Future passengers through partners such as United Airlines and Abu Dhabi Aviation, and defense customers.",
+ "what": "Archer Aviation is developing Midnight, a piloted electric air taxi that takes off and lands vertically, and plans passenger service around the 2028 Los Angeles Olympics. On December 1, 2026 it completed the all-stock purchase of three Boeing businesses: Wisk Aero (autonomous air taxis), Insitu (military surveillance drones) and SkyGrid (airspace software). The deal made Boeing its largest shareholder and gave Archer a defense business with real revenue.",
+ "customers": "Today mostly defense customers, through Insitu’s drones and its work with Anduril. Later, airlines and other operators of air-taxi services, and passengers on routes Archer flies itself.",
  "money": [
   [
-   "Revenue",
-   "none",
-   "No commercial service yet"
+   "Reported revenue",
+   "$5.1 million",
+   "Third quarter of 2026, before the Boeing businesses were added; includes first engine deliveries to Anduril"
   ],
   [
-   "Net loss",
-   "$618 million",
-   "Year 2025"
+   "Insitu (acquired December 2026)",
+   "more than $200 million a year",
+   "Uncrewed aircraft for intelligence and surveillance; not yet in Archer’s reported figures"
+  ],
+  [
+   "Air taxi (Midnight)",
+   "no revenue yet",
+   "Awaiting FAA type certification; piloted survey flights approved for Los Angeles"
   ]
  ],
- "moat": "Partnerships with automaker Stellantis for manufacturing and with airlines and governments for launch markets.",
+ "moat": "Archer has no proven moat yet. Its assets are an aircraft that is well into FAA testing, about $1.35 billion of cash and short-term investments at the end of September 2026, a role at the 2028 Olympics and, after the Boeing deal, autonomy and airspace software plus an established drone maker. Whether these add up to an advantage depends on certification and on operating costs that nobody has yet shown at scale.",
  "rivals": [
   "Joby Aviation|JOBY",
   "Beta Technologies|BETA",
-  "Eve Air Mobility|EVTL",
-  "EHang|EH"
+  "Eve Holding|EVEX",
+  "Vertical Aerospace|EVTL"
  ],
  "risks": [
-  "FAA certification is not yet complete",
-  "Large cash needs and share issuance",
-  "Manufacturing at scale is unproven",
-  "Demand and pricing for air taxis are untested"
+  "FAA type certification of Midnight has no fixed date",
+  "Cash burn: an adjusted EBITDA loss of $178.5 million in the third quarter of 2026, with $185 million to $205 million guided for the fourth",
+  "Dilution: the share count has more than tripled since 2023, and Boeing received about 155.3 million new shares plus warrants",
+  "Integrating three acquired businesses while still developing its own aircraft"
  ],
- "watch": "Certification milestones, UAE launch, production rate and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "Insitu brings more than $200 million of annual defense revenue",
+  "Piloted flights in Los Angeles under a new FAA certificate, ahead of planned passenger service for the 2028 Olympics",
+  "Defense work with Anduril and autonomy technology from Wisk"
+ ],
+ "watch": "Progress toward FAA type certification, quarterly cash use against the cash balance, the first combined results including Insitu, and the share count.",
+ "updated": "2026-12",
+ "view": [
+  "Archer changed shape at the end of 2026. On December 1 it closed the purchase of Boeing’s Wisk Aero, Insitu and SkyGrid, paying with about 155.3 million new shares plus warrants, which made Boeing its largest shareholder with a seat on the board. Insitu, a maker of surveillance drones, has more than $200 million of annual revenue, against the $5.1 million Archer itself reported for the third quarter. The financial figures on this page do not yet include the acquired businesses.",
+  "The core air-taxi business is still an expensive development project. In the third quarter Archer lost $274.6 million, and its adjusted EBITDA loss was $178.5 million; in the first nine months operations used $470.1 million of cash. It ended September with $1.35 billion of cash and short-term investments, which management says covers its plan for at least twelve months. Midnight received an FAA certificate that allows piloted survey flights in Los Angeles, a step toward the type certification needed to carry paying passengers, but not the same thing.",
+  "Earnings-based ratios cannot be used for a company at this stage. In early December 2026 the shares traded near $3.14, a market value of roughly $2.9 billion, or about 1.7 times book value, and well below the price in August when the Boeing deal was announced: the shares Boeing received were worth about $972 million then and about $545 million at the December 1 closing price of $3.51. The price reflects two things investors cannot yet measure: when Midnight will be certified, and how much more capital Archer needs before then."
+ ],
+ "bull": "Midnight wins certification on a workable timetable and Insitu’s defense revenue grows inside Archer.",
+ "bear": "Certification slips, cash burn forces more share sales and the acquisitions prove hard to run."
 }

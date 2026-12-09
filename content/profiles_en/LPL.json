@@ -1,37 +1,49 @@
 {
  "t": "LPL",
- "what": "LG Display is a South Korean maker of display panels, including OLED panels for TVs, smartphones, laptops, monitors and cars, and LCD panels.",
- "customers": "Electronics makers such as Apple, LG Electronics and carmakers.",
+ "what": "LG Display is a South Korean maker of display panels and one of the two leading producers of OLED screens. It supplies OLED panels for televisions, smartphones, tablets, notebooks and cars and still makes LCD panels for IT products; it sold its LCD television plant in Guangzhou, China, in 2025. Its US-listed shares are American depositary shares, each representing half of one common share. LG Electronics owns about 37% of the company.",
+ "customers": "Global makers of smartphones, tablets, notebooks, monitors, televisions and cars. A small number of large electronics brands, including its affiliate LG Electronics, account for most sales.",
  "money": [
   [
-   "OLED panels",
-   "the largest part",
-   "Panels for phones, TVs, IT and auto"
+   "Mobile and other small panels",
+   "39% of revenue (Q3 2025)",
+   "OLED screens for smartphones and watches; strongest in the second half of the year, when new phones launch"
   ],
   [
-   "LCD panels",
-   "smaller",
-   "Older display technology"
+   "IT panels",
+   "37%",
+   "Screens for notebooks, tablets and monitors, both LCD and OLED"
   ],
   [
-   "Revenue",
-   "$19.57 billion",
-   "Year 2025; net income $172 million, after a loss of $1.74 billion in 2024"
+   "TV and automotive panels",
+   "24%",
+   "Large OLED television panels (16%) and car displays (8%)"
   ]
  ],
- "moat": "Leading technology in large OLED panels and long relationships with major customers.",
+ "moat": "Large OLED panels are very hard to make at scale, and LG Display has been the main supplier of OLED television panels for more than a decade. In small and mid-size OLED it is one of the few qualified suppliers to the largest phone and tablet brands. The advantage is technical, not financial: panel making needs heavy investment, prices fall quickly and Chinese rivals keep adding capacity.",
  "rivals": [
-  "Samsung Display",
-  "BOE",
-  "AU Optronics",
-  "Sharp"
+  "Samsung Display|private",
+  "BOE Technology|private",
+  "AUO|AUOTY",
+  "Japan Display|JPDYY"
  ],
  "risks": [
-  "Display prices fall with competition from Chinese makers",
-  "Depends on a few large customers",
-  "Heavy capital spending and debt",
-  "Won exchange rate"
+  "Dependence on a few very large customers and on the timing of their product launches",
+  "Chinese competition in OLED",
+  "Debt of about $9 billion against a market value near $2.6 billion",
+  "Currency: a lower won-dollar exchange rate reduces the won value of its dollar sales"
  ],
- "watch": "OLED shipments, profitability, debt and capital spending.",
- "updated": "2026-12"
+ "opportunities": [
+  "A rising share of OLED, which reached 58% of revenue in the second quarter of 2026",
+  "OLED adoption in notebooks, tablets, monitors and cars",
+  "Positive free cash flow, which can be used to reduce debt"
+ ],
+ "watch": "Quarterly operating profit (the business is strongly seasonal), OLED share of revenue, net debt and the won-dollar exchange rate.",
+ "updated": "2026-12",
+ "view": [
+  "LG Display has returned to profit, but not smoothly. In 2025 it reported its first annual operating profit in four years, after rebuilding the business around OLED and selling its LCD television plant in China. In the third quarter of 2026 operating profit was KRW 250.6 billion on revenue of KRW 6.28 trillion, following a loss of KRW 107.7 billion in the second quarter. Compared with a year earlier, however, revenue fell 10% and operating profit fell 42%.",
+  "Management gave two reasons for the weaker year-on-year result: a lower won-dollar exchange rate, which reduces the won value of dollar sales, and rising prices for semiconductor components. Net profit of KRW 755.6 billion looks strong but was helped by foreign-exchange gains on financial items rather than by operations. The business is also seasonal. The second half is usually stronger than the first because phone makers launch new models in the autumn, so one good quarter says little about a full year.",
+  "The valuation shows how much doubt remains. In early December 2026 the ADS traded near $2.59, which values the equity at about $2.6 billion: roughly 0.55 times book value and 0.14 times trailing revenue of about $18.6 billion. Trailing twelve-month net income is still negative, so there is no trailing P/E, and analysts expect only a small profit in 2027. With debt of about $9.1 billion, most of the enterprise value belongs to lenders, and the equity is in effect a leveraged claim on whether OLED margins can stay positive through a full cycle."
+ ],
+ "bull": "OLED demand in phones, IT products and cars grows, capital spending stays low and cash flow pays down debt.",
+ "bear": "Chinese OLED capacity pushes prices down or a key customer moves orders while debt stays high."
 }

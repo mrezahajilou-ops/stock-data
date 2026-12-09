@@ -1,31 +1,49 @@
 {
  "t": "MD",
- "what": "Pediatrix Medical Group provides physician services for newborns, mothers and children, especially neonatal intensive care, maternal-fetal medicine and pediatric subspecialties, through affiliated physicians in 37 states. It exited most office-based practices and primary care in 2024.",
- "customers": "Hospitals that contract for its physicians, with care paid by commercial insurers and Medicaid.",
+ "what": "Pediatrix Medical Group is a national group of physicians that staffs hospital units for newborn and maternity care. Its doctors run neonatal intensive care units (NICUs), provide maternal-fetal medicine and hospital-based obstetric coverage, and practice pediatric subspecialties such as cardiology. The company was called Mednax until 2022.",
+ "customers": "Hospitals that contract with it to staff their units, and the commercial insurers and state Medicaid programs that pay for the care.",
  "money": [
   [
-   "Hospital-based services",
-   "nearly all",
-   "Neonatology, maternal-fetal medicine and other pediatric care"
+   "Neonatal and newborn care",
+   "largest service line",
+   "Physician staffing of hospital NICUs; NICU patient days were about flat in the third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$1.91 billion",
-   "Year 2025; net income $165 million"
+   "Maternal-fetal medicine and obstetrics",
+   "second-largest",
+   "Care for high-risk pregnancies and hospital-based obstetric coverage"
+  ],
+  [
+   "Hospital contract fees and other pediatric services",
+   "smaller",
+   "Administrative fees paid by hospital partners, and pediatric subspecialty practices"
   ]
  ],
- "moat": "The largest national network of neonatologists, long hospital relationships.",
+ "moat": "Scale in a narrow specialty. Pediatrix is the largest provider of neonatal physician services in the United States, with clinical data, recruiting reach and hospital relationships that a local group cannot match, and hospitals rarely change their NICU provider. Its weakness is that it controls neither its prices, which are set with insurers and Medicaid, nor its volumes, which follow the number of births.",
  "rivals": [
-  "AMN Healthcare|AMN",
-  "Envision Healthcare",
-  "TeamHealth"
+  "TeamHealth|private",
+  "Envision Healthcare|private",
+  "Ob Hospitalist Group|private",
+  "Sound Physicians|private"
  ],
  "risks": [
-  "Medicaid payment rates",
-  "Birth rates are declining",
-  "Physician recruitment",
-  "Insurer contract negotiations"
+  "Reimbursement: Medicaid pays for a large share of births, and commercial rates are negotiated",
+  "Flat or falling birth numbers limit volume",
+  "Physician pay inflation; clinical salaries are rising about 3% to 3.5% a year",
+  "Pricing gains have slowed: same-unit pricing added only 0.3% in the third quarter of 2026"
  ],
- "watch": "Patient volumes, payer mix, margins and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Buybacks: $83 million in the third quarter of 2026, with net debt of only about $266 million",
+  "A shift toward commercially insured patients, up 0.7 points in the third quarter",
+  "Small acquisitions of practices and adjacent services"
+ ],
+ "watch": "Same-unit revenue growth split into price and volume, payer mix, adjusted EBITDA against the $290 million to $300 million guided for 2026, and the share count.",
+ "updated": "2026-12",
+ "view": [
+  "Pediatrix has finished most of its restructuring. After leaving its office-based practices and other weaker units in 2024, the company earned $165 million in 2025 and has kept profit steady in 2026. Third-quarter revenue rose 1.7% to $501.4 million and adjusted EBITDA was $85.5 million, slightly below the $87.3 million of a year earlier but well above the $58 million of the first quarter. Management narrowed its 2026 adjusted EBITDA outlook to $290 million to $300 million, lifting the low end by $10 million.",
+  "The quality of growth is changing, though. Same-unit revenue rose only 0.6%, split evenly between price and volume, after pricing had added about 4% in each of the first two quarters. Net income fell to $47.0 million from $71.7 million, but the earlier figure included a $20.9 million gain on investments in businesses it had sold. Earnings per share are being helped by buybacks: the company spent $83 million on its own shares in the quarter, and the diluted share count fell to 79.7 million from 85.6 million a year earlier.",
+  "In early December 2026 the shares traded near $29.80, about 16 times trailing earnings of $1.84 a share and about 11 times free cash flow of $210 million. Debt is light: cash was $312 million at the end of September and net debt just over $266 million, less than one times EBITDA. For a business whose revenue grows 1% to 2% a year, the return to shareholders comes mainly from cash flow and a shrinking share count, so the price paid for that cash flow matters more than the growth rate."
+ ],
+ "bull": "Payer mix and collections stay strong, costs stay contained and buybacks keep lifting earnings per share.",
+ "bear": "Medicaid or commercial rates are cut, births decline and physician pay rises faster than revenue."
 }

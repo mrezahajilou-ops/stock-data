@@ -1,36 +1,49 @@
 {
  "t": "UWMC",
- "what": "UWM Holdings owns United Wholesale Mortgage, the largest US residential mortgage lender, which originates loans only through independent mortgage brokers, mostly conforming and government loans in all 50 states.",
- "customers": "Independent mortgage brokers and the homebuyers they serve.",
+ "what": "UWM Holdings is the parent of United Wholesale Mortgage, the largest wholesale mortgage lender in the United States and one of the largest home lenders overall. It works only through independent mortgage brokers instead of its own loan officers, and it keeps the right to service many of the loans it makes. Chairman and CEO Mat Ishbia and his family control the company.",
+ "customers": "Independent mortgage brokers, who bring it home buyers and homeowners who want to refinance.",
  "money": [
   [
-   "Loan production",
-   "the largest part",
-   "Gains on originating and selling mortgages"
+   "Loan production income",
+   "$415.0 million",
+   "Third quarter of 2026: gains on selling new loans, on $33.4 billion of originations at a 1.24% margin"
   ],
   [
-   "Loan servicing",
-   "large",
-   "Servicing fees"
+   "Loan servicing income",
+   "about $245 million",
+   "Fees for servicing loans it has made; midpoint of the company’s preliminary range for the quarter"
   ],
   [
-   "Revenue",
-   "$3.16 billion",
-   "Year 2025, up from $2.67 billion in 2024; net income $27 million"
+   "Interest income and other",
+   "the rest of $811.1 million revenue",
+   "Mainly interest earned on loans held before they are sold"
   ]
  ],
- "moat": "Scale and technology that make it the main partner for independent brokers.",
+ "moat": "Scale and technology in the broker channel: UWM closes loans quickly and at low cost, and brokers who use it get tools and pricing that smaller wholesale lenders struggle to match. None of that protects it from the mortgage cycle. Volume and margins follow interest rates, and 2026 showed that its balance sheet could be strained by a single hedging decision.",
  "rivals": [
   "Rocket Companies|RKT",
-  "PennyMac Financial|PFSI",
-  "loanDepot|LDI"
+  "loanDepot|LDI",
+  "PennyMac Financial Services|PFSI",
+  "CrossCountry Mortgage|private"
  ],
  "risks": [
-  "Mortgage volumes depend on interest rates",
-  "Servicing value swings",
-  "Lawsuits over broker practices",
-  "Founder control"
+  "Interest rates: refinancing volume fell by a third between the second and third quarters of 2026",
+  "Leverage, and the cost of new preferred equity that ranks ahead of common shareholders",
+  "Hedging and valuation swings in mortgage servicing rights, including a $603.2 million derivatives loss in the second quarter of 2026",
+  "Family control, a reported securities-fraud investigation and expected litigation over the failed Two Harbors deal"
  ],
- "watch": "Origination volume, margins, servicing portfolio and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Lower mortgage rates would bring refinancing volume back",
+  "Lower costs: expenses fell about 10% in the third quarter of 2026",
+  "Repaying the preferred equity over time from earnings, which is management’s stated aim"
+ ],
+ "watch": "Origination volume and gain margin, total equity and leverage, the cost of the preferred equity, and mortgage rates.",
+ "updated": "2026-12",
+ "view": [
+  "2026 has been a damaging year for UWM. Its planned purchase of Two Harbors, which would have nearly doubled its mortgage-servicing portfolio, fell through when Two Harbors chose CrossCountry Mortgage instead. A large hedge set up around that deal then produced a $603.2 million derivatives loss, leaving a second-quarter net loss of $451.9 million and a debt-to-equity ratio of 5.6 times. In response the company raised $1.65 billion of preferred equity, $1.5 billion of it from Oaktree and $150 million from an Ishbia family vehicle, planned a $400 million rights offering and suspended its common dividend.",
+  "The operating business is smaller but profitable. Third-quarter originations were $33.4 billion, down from $41.7 billion a year earlier, as higher mortgage rates cut refinancing, and the gain margin slipped to 1.24%. Net income was $212.6 million, but a $470.3 million gain in the value of servicing rights was almost exactly offset by a $481.5 million derivatives loss. Adjusted EBITDA, which leaves those items out, was $178.3 million against $211.1 million a year earlier. Expenses fell about 10% from the second quarter.",
+  "The share price sums up the year: about $1.06 in early December 2026, with analysts’ average target near $1.83. At the end of September total equity was $1.3 billion, alongside $1.5 billion of redeemable preferred stock whose holders are paid before common shareholders. Trailing earnings are roughly zero, so a trailing P/E means nothing here, and the multiple of about 8 times forward estimates depends on a recovery in volume that needs lower mortgage rates. The common stock is now a leveraged position on the rate cycle and on the company rebuilding its balance sheet."
+ ],
+ "bull": "Mortgage rates fall, volume and margins recover and earnings retire the preferred equity.",
+ "bear": "Rates stay high, volume keeps shrinking and the preferred dividend absorbs most of the profit."
 }

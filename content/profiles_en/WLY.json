@@ -1,37 +1,49 @@
 {
  "t": "WLY",
- "what": "John Wiley & Sons, founded in 1807, is a research and learning publisher. It publishes scientific, technical and medical journals and books, including open-access journals, licenses its content for AI training, and sells professional books such as the For Dummies series and academic learning materials.",
- "customers": "Universities, libraries, research institutions, researchers paying publication fees, students, professionals and AI companies licensing content.",
+ "what": "John Wiley & Sons is a research and learning publisher founded more than 200 years ago and based in Hoboken, New Jersey. It publishes about 2,500 scholarly journals, sells academic and professional books, courseware and assessments, and licenses its content to companies that build artificial-intelligence models. It has two share classes, WLY (Class A) and WLYB (Class B).",
+ "customers": "University and research libraries, research funders and authors who pay for journal subscriptions and open-access publishing; students, teachers and professionals; corporations; and technology companies that license content for AI.",
  "money": [
   [
    "Research",
-   "the largest part",
-   "Journal subscriptions, open-access fees and licensing"
+   "largest segment",
+   "Journal subscriptions, open-access fees and licensing; revenue grew 16% in the quarter to October 2026, or 8% without Emerald"
   ],
   [
    "Learning",
-   "large",
-   "Academic and professional books and courseware"
+   "smaller, under pressure",
+   "Academic and professional books, courseware and assessments"
   ],
   [
-   "Revenue",
-   "$1.68 billion",
-   "Fiscal year to April 2026; net income $222 million"
+   "AI licensing",
+   "more than $40 million in fiscal 2025",
+   "Content licensed to developers of AI models"
   ]
  ],
- "moat": "A large catalog of peer-reviewed journals that researchers need to publish in and read.",
+ "moat": "Journals with long-established reputations are hard to replace: researchers need to publish in them and libraries need to subscribe to them, so most research revenue recurs every year. The same peer-reviewed archive has become valuable a second time as trusted material for AI. The Learning business has much weaker protection.",
  "rivals": [
   "RELX (Elsevier)|RELX",
+  "Wolters Kluwer|WTKWY",
   "Pearson|PSO",
-  "Springer Nature",
-  "Scholastic|SCHL"
+  "McGraw Hill|MH"
  ],
  "risks": [
-  "Library budget pressure",
-  "Shift to open access changes revenue model",
-  "AI licensing deals are uneven from year to year",
-  "Declining print book sales"
+  "University library budgets and research funding",
+  "Decline in the Learning segment",
+  "Debt: leverage rose to about 2.7 times EBITDA after the Emerald purchase",
+  "AI tools that answer questions without sending readers to the source, and uneven timing of AI licensing deals"
  ],
- "watch": "Research revenue growth, AI licensing income, margins and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Growth in article output: submissions rose 31% in the first quarter of fiscal 2027",
+  "Emerald, bought in June 2026 for £337 million, adds nearly 500 journals and mostly recurring subscription revenue",
+  "AI licensing and cost savings; corporate expenses fell 6% in the latest quarter"
+ ],
+ "watch": "Organic growth in Research, the rate of decline in Learning, free cash flow (about $205 million targeted for fiscal 2027) and leverage.",
+ "updated": "2026-12",
+ "view": [
+  "Wiley reported its second fiscal quarter on December 8, 2026, and it was a clear improvement on the first quarter, when revenue fell. Revenue rose 8% to $457 million, with Research up 16%, or 8% without the Emerald acquisition, on strong demand to publish and to license content. Adjusted earnings per share rose 10% at constant currency to $1.19. GAAP earnings per share slipped 5% to $0.80 because of Emerald-related costs and higher interest expense.",
+  "Two things lie behind those numbers. First, in June 2026 Wiley paid £337 million (about $452 million) in cash for Emerald, a UK publisher of business and social-science research with nearly 500 journals; that lifted debt to roughly 2.7 times EBITDA and explains the higher interest cost. Second, the company is now mostly a research publisher: journal submissions grew 31% in the first quarter, while the Learning segment, which sells books and courseware, has been shrinking. Before this report, guidance for the fiscal year to April 2027 was adjusted earnings of $4.60 to $5.05 a share on revenue of $1.69 billion to $1.78 billion.",
+  "The shares traded near $53.30 in early December 2026, about 14 times trailing GAAP earnings of $3.83 a share and about 11 times free cash flow. The trailing figure is helped by an unusually large profit in the April 2026 quarter, so the multiple on guided adjusted earnings, roughly 11 times at the midpoint, is the more useful comparison. The dividend yield is about 3%. That is a modest price for a publisher with mostly recurring revenue; the discount reflects the debt, the weak Learning segment and uncertainty about what AI will do to publishers."
+ ],
+ "bull": "Research keeps growing in the high single digits, AI licensing repeats and cash flow pays down the Emerald debt.",
+ "bear": "Research funding cuts or AI substitution hit journal demand while Learning keeps shrinking."
 }

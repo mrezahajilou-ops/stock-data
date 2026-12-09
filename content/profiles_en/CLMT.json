@@ -1,42 +1,49 @@
 {
  "t": "CLMT",
- "what": "Calumet makes specialty products and renewable fuels. It produces solvents, waxes, lubricants and other specialty oils, sells branded products such as Royal Purple and Bel-Ray, and runs Montana Renewables, which makes renewable diesel and sustainable aviation fuel.",
- "customers": "Industrial and consumer goods makers, distributors and airlines.",
+ "what": "Calumet makes specialty petroleum products such as base oils, solvents, waxes and white oils, sells branded lubricants and fuels (Royal Purple, Bel-Ray, TruFuel), and owns Montana Renewables, one of the few commercial-scale producers of sustainable aviation fuel (SAF) in North America, at Great Falls, Montana. It converted from a partnership to a corporation in 2024.",
+ "customers": "Manufacturers that use specialty oils, solvents and waxes in their own products; retailers and distributors of its branded lubricants and fuels; and airlines, fuel distributors and refiners that buy renewable fuels.",
  "money": [
   [
-   "Specialty products",
-   "the largest part",
-   "Solvents, waxes, lubricants and fuels"
-  ],
-  [
-   "Performance brands",
-   "smaller",
-   "Branded lubricants and consumer products"
+   "Specialty Products and Solutions",
+   "$248.1 million",
+   "Third-quarter 2026 adjusted EBITDA, up from $80.2 million a year earlier on unusually high specialty margins"
   ],
   [
    "Montana/Renewables",
-   "smaller",
-   "Renewable diesel and sustainable aviation fuel"
+   "$110.6 million",
+   "Adjusted EBITDA with tax attributes, up from $17.1 million; renewable diesel, SAF, asphalt and conventional fuels"
   ],
   [
-   "Revenue",
-   "$4.14 billion",
-   "Year 2025; net loss $34 million"
+   "Performance Brands",
+   "$9.1 million",
+   "Royal Purple, Bel-Ray and TruFuel; down from $13.2 million"
   ]
  ],
- "moat": "Niche specialty products and one of the largest sustainable aviation fuel plants in North America.",
+ "moat": "In specialties, Calumet runs flexible plants that make many small-volume products to customer specifications, a business large refiners mostly avoid. In renewables, Montana Renewables has an early lead in SAF, a site close to northern feedstocks and to West Coast and Canadian fuel markets, and a loan guaranteed by the US Department of Energy that helps fund its expansion.",
  "rivals": [
   "HF Sinclair|DINO",
-  "Valero|VLO",
-  "Neste",
+  "Darling Ingredients|DAR",
+  "Valero Energy|VLO",
   "Par Pacific|PARR"
  ],
  "risks": [
-  "High debt",
-  "Renewable fuel credits and tax policy",
-  "Specialty margins move with crude oil",
-  "Expansion projects need funding"
+  "Debt of about $2.2 billion against negative shareholders’ equity, although leverage has fallen quickly in 2026",
+  "Renewable-fuel margins depend on government credits and blending rules",
+  "Reported earnings swing by hundreds of millions of dollars with non-cash items tied to renewable-fuel credits (RINs)",
+  "Specialty margins were unusually high in 2026 and can return to normal"
  ],
- "watch": "Debt reduction, Montana Renewables profitability, specialty margins and government loan funding.",
- "updated": "2026-12"
+ "opportunities": [
+  "SAF expansion at Montana Renewables toward 200 million gallons a year in 2028, at a much lower cost than first planned",
+  "Using cash flow to retire high-cost debt: about $265 million retired since July 2026, saving about $26 million of interest a year",
+  "A richer product mix in specialties and lower fixed costs"
+ ],
+ "watch": "Adjusted EBITDA by segment, the SAF production rate at Montana Renewables, net leverage (about 3 times in the third quarter of 2026) and specialty margins.",
+ "updated": "2026-12",
+ "view": [
+  "Calumet had an exceptional third quarter of 2026. Adjusted EBITDA with tax attributes was $347.2 million, against $92.5 million a year earlier. The specialty segment earned $248.1 million, about three times the year-earlier figure, as a shortage of specialty products lifted margins, and Montana Renewables posted a record result in its first full quarter under the new federal renewable-fuel volume rules. For the first nine months the total was $572.6 million, almost twice the $293 million earned in all of 2025.",
+  "Read the reported profit with care. Net income of $273.3 million included a $323.9 million non-cash benefit related to renewable-fuel credits (RINs), so the business itself earned less than the headline, and the trailing twelve months still show a net loss of about $194 million. What has changed in substance is the balance sheet. Calumet has retired about $265 million of debt since July, including $250 million of notes due in 2028, and net leverage has fallen to about 3 times EBITDA from more than 9 times at the start of 2025. In September it also cut the planned cost of its SAF expansion by about 85% and now targets 200 million gallons a year in 2028.",
+  "With negative trailing earnings and negative book equity, the usual P/E and price-to-book ratios say little here. In early December 2026 the shares traded near $29.60, a market value of about $2.6 billion; adding roughly $2.2 billion of debt and subtracting cash gives an enterprise value near $4.6 billion. Analysts expect a loss of about $0.74 a share for 2026 and earnings of about $3.28 in 2027, about 9 times at this price. That estimate assumes most of 2026’s margins hold, which is the main thing to test: specialty margins this high have not been normal for Calumet."
+ ],
+ "bull": "Specialty margins stay strong, SAF volumes rise as planned and free cash flow keeps retiring expensive debt.",
+ "bear": "Specialty margins return to normal or renewable-fuel credits weaken while more than $2 billion of debt remains."
 }

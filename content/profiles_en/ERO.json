@@ -1,37 +1,50 @@
 {
  "t": "ERO",
- "what": "Ero Copper is a Brazilian-focused copper and gold miner. It runs the Caraíba copper operations and the Tucumã copper mine, the Xavantina gold mine, and is exploring the Furnas copper project.",
- "customers": "Copper smelters and traders, and gold buyers.",
+ "what": "Ero Copper is a Vancouver-based mining company whose operations are all in Brazil. It produces copper at the Caraíba Operations in Bahia and at the newer Tucumã Operation in Pará, and gold at the Xavantina Operations in Mato Grosso.",
+ "customers": "Smelters and metal traders that buy its copper concentrate, and refiners that buy its gold.",
  "money": [
   [
-   "Copper",
-   "the largest part",
-   "Copper concentrate from Caraíba and Tucumã"
+   "Copper (Caraíba and Tucumã)",
+   "most of revenue",
+   "18,345 tonnes produced in the third quarter of 2026 at a C1 cash cost of $2.51 per pound"
   ],
   [
-   "Gold",
+   "Gold (Xavantina)",
    "smaller",
-   "Gold from Xavantina"
+   "25,258 ounces in the quarter, including gold recovered from old concentrate stockpiles"
   ],
   [
-   "Revenue",
-   "$786 million",
-   "Year 2025, up from $470 million in 2024; net income $264 million"
+   "2026 guidance",
+   "67,500 to 77,500 tonnes of copper",
+   "Plus 75,000 to 80,000 ounces of gold"
   ]
  ],
- "moat": "High-grade underground copper mines in Brazil and a growth pipeline.",
+ "moat": "High-grade underground copper at Caraíba, a second mine now in commercial production and gold from Xavantina. A miner has no pricing power; its advantage is its cost per pound and the life of its reserves. Ero’s guided cash cost of $2.25 to $2.45 per pound of copper leaves a wide margin at the copper prices of 2026.",
  "rivals": [
-  "Freeport-McMoRan|FCX",
-  "Southern Copper|SCCO",
   "Hudbay Minerals|HBM",
-  "Teck|TECK"
+  "Southern Copper|SCCO",
+  "Freeport-McMoRan|FCX",
+  "Capstone Copper|CSCCF",
+  "Lundin Mining|LUNMF"
  ],
  "risks": [
   "Copper and gold prices",
-  "Brazilian real and political risk",
-  "Mine ramp-ups such as Tucumã",
-  "Labor and energy costs"
+  "All mines are in Brazil: currency, tax and permitting risk in one country",
+  "Operating risk at underground mines and in the ramp-up of Tucumã",
+  "Unit costs above guidance: $2.51 per pound in the third quarter of 2026"
  ],
- "watch": "Copper production, Tucumã ramp-up, costs and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher output: the fourth quarter of 2026 is expected to be the strongest of the year at both copper operations",
+  "Fast debt reduction; net debt fell to $353.5 million and leverage to 0.5 times EBITDA",
+  "The Furnas copper-gold project in Brazil, which Ero is earning into with Vale Base Metals"
+ ],
+ "watch": "Copper production against the 67,500 to 77,500 tonne guidance, C1 cash cost per pound, gold output at Xavantina and net debt.",
+ "updated": "2026-12",
+ "view": [
+  "Ero has moved from construction to cash generation. Its second copper mine, Tucumã, reached commercial production in July 2025, and the third quarter of 2026 set records: copper production rose 6% from the prior quarter to 18,345 tonnes, operating cash flow rose 39% to $191.2 million and net income attributable to owners was $116.2 million, or $1.10 a share. Xavantina added 25,258 ounces of gold, most of it recovered from historic concentrate stockpiles.",
+  "The cash is going to the balance sheet. Net debt fell by about $100 million in the quarter to $353.5 million, and the ratio of net debt to EBITDA improved to 0.5 times from 1.2 times at the end of 2025. Costs deserve attention. The C1 cash cost of copper was $2.51 per pound in the quarter, above the full-year guidance of $2.25 to $2.45, and mined gold at Xavantina cost $3,607 an ounce on an all-in basis, so the gold result leans on a stockpile program that will not last forever. Management kept its 2026 copper guidance of 67,500 to 77,500 tonnes and expects the fourth quarter to be the strongest.",
+  "On trailing figures the stock looks inexpensive: about $22.10 in early December 2026, or 6 times trailing earnings of $3.71 a share, about 4.4 times EBITDA and 9 times free cash flow. Miners often trade at low multiples when metal prices are high, because the market does not assume the prices will last, so the multiple is as much a view on copper and gold as on Ero itself. The three analysts in our data have an average price target near $40."
+ ],
+ "bull": "Copper and gold prices hold, Tucumã and Caraíba meet guidance and debt keeps falling.",
+ "bear": "Metal prices fall or the Brazilian operations miss targets while unit costs stay above guidance."
 }

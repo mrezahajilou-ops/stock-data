@@ -1737,7 +1737,8 @@ def fill_from_yahoo(rec, e):
         de, eq = _yv(ts, "quarterlyStockholdersEquity", FX_LATEST)
         d0 = max([x for x in (dc, dd, de) if x] or [None])
         if d0 and d0 > last["fy_end"]:
-            rec["bs"] = {"end": d0, "cash": cash, "debt": debt, "equity": eq, "src": "yahoo"}
+            # partnerships (NMM) report partners' capital, and Yahoo gives stockholders' equity as exactly 0
+            rec["bs"] = {"end": d0, "cash": cash, "debt": debt, "equity": eq or None, "src": "yahoo"}
             da_, assets = _yv(ts, "quarterlyTotalAssets", FX_LATEST)
             if da_ == d0 and assets:
                 rec["bs"]["assets"] = assets

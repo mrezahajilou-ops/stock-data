@@ -1411,9 +1411,181 @@ def load_estimates():
         log("estimates unavailable", e)
 
 
+def _quarters_left(e):
+    """How many quarters of the fiscal year fy0 follow q0, the first quarter analysts estimate (0-3), else None."""
+    try:
+        m = round(days(e["q0"][:10], e["fy0"][:10]) / 91.3)
+    except Exception:
+        return None
+    return m if 0 <= m <= 3 else None
+
+
+def _aligned_year(m, a0, a1):
+    """The two annual estimates weighted for the four quarters that start at q0: (m + 1) quarters of this fiscal
+    year and the rest of the next one. Unlike the quarterly construction (two explicit quarters + half of next
+    year) it is right whatever the season, as long as the season repeats; unlike the day-weighted figure it covers
+    the same four quarters as the quarterly construction, so a fast grower is not shifted a quarter ahead."""
+    if m is None or not (isinstance(a0, (int, float)) and isinstance(a1, (int, float))):
+        return None
+    wq = (m + 1) / 4
+    return wq * a0 + (1 - wq) * a1
+
+
+def _pair_share(m, qa, qb, y0, y1):
+    """The share of a year that the two explicitly estimated quarters make up in the consensus itself, each
+    quarter measured against the fiscal year it belongs to (0.5 = two average quarters). When the pair straddles
+    the fiscal year end (m = 0: last quarter of this year + first of the next) steady growth cancels out of it."""
+    if m is None or any(not isinstance(x, (int, float)) for x in (qa, qb, y0, y1)):
+        return None
+    if m == 0:
+        return (qa / y0 + qb / y1) if (y0 > 0 and y1 > 0) else None
+    return ((qa + qb) / y0) if y0 > 0 else None
+
+
+def _same_quarters(rows, col, e, years):
+    """The two quarters analysts estimate explicitly (q0, q1) as reported `years` back, and the two quarters that
+    followed them: (pair, rest) from rows of [quarter end, ...] with the value in column col; None unless all four
+    quarters are there."""
+    q = [x for x in (rows or []) if isinstance(x, (list, tuple)) and len(x) > col and isinstance(x[col], (int, float))]
+    if not q or not e.get("q0") or not e.get("q1"):
+        return None
+
+    def at(base, back):
+        try:
+            hit = [x[col] for x in q if abs(days(str(x[0])[:10], base[:10]) - back) <= 20]
+        except Exception:
+            return None
+        return hit[-1] if hit else None
+    v = [at(e["q0"], 365 * years), at(e["q1"], 365 * years), at(e["q1"], 365 * years - 91), at(e["q1"], 365 * years - 182)]
+    return None if None in v else (v[0] + v[1], v[2] + v[3])
+
+
+def _rev_season(rec, e, share):
+    """Revenue: is the pair ahead the strong (+1) or weak (-1) half of this company's year? Returns (season, lean).
+    season: a stable thing - the pair's share of its four quarters is on the same side of one half in both of the
+    last two years (by 2 points or more), the two years are within 6 points of each other, the latest pair
+    differs the same way from the two quarters before it (growth or decline alone fails that), and the share the
+    consensus gives the coming pair (see _pair_share) is on that side too (3 points) and within 8 points of the
+    history. One lumpy quarter (a milestone payment, a one-time order) fails these, and a single readable year
+    is never enough (one lump can look like a season).
+    lean: the weaker reading used only next to other evidence - both years on the same side by a point or more,
+    with the same test against growth or decline; or, with a single readable year, that year by 8 points."""
+    pairs = [_same_quarters(rec.get("quarterly"), 1, e, 1), _same_quarters(rec.get("quarterly"), 1, e, 2)]
+    h = [(p[0] / (p[0] + p[1])) if (p and p[0] > 0 and p[1] > 0) else None for p in pairs]
+    season = lean = 0
+    if h[0] is not None and h[1] is not None:
+        for sgn in (1, -1):
+            if sgn * (pairs[0][0] - pairs[1][1]) > 0 and all(sgn * (x - 0.5) >= 0.01 for x in h):
+                lean = sgn
+                if share is not None and all(sgn * (x - 0.5) >= 0.02 for x in h) and abs(h[0] - h[1]) <= 0.06 \
+                        and sgn * (share - 0.5) >= 0.03 and abs(share - (h[0] + h[1]) / 2) <= 0.08:
+                    season = sgn
+    else:
+        one = h[0] if h[0] is not None else h[1]
+        if one is not None and abs(one - 0.5) >= 0.08:
+            lean = 1 if one > 0.5 else -1
+    return season, lean
+
+
+def _rev_season_year(qv, r0, r1, m, share, side):
+    """Revenue: the aligned year figure when a confirmed season makes it the better one than the quarterly
+    construction qv (off by 2% or more in the direction the season predicts), else None. Not when the two annual
+    estimates are far apart (outside 0.5x-3x: a year carrying a one-time payment)."""
+    yq = _aligned_year(m, r0, r1)
+    if not side or share is None or not yq or yq <= 0 or r0 <= 0 or not 0.5 <= r1 / r0 <= 3:
+        return None
+    r = qv / yq
+    return yq if ((1.02 < r <= 2.2) if side > 0 else (r < 0.98)) else None
+
+
+def _next_four(m, qa, qb, y0, y1, normal):
+    """The next four quarters from the two quarters analysts estimate explicitly (qa, qb) plus the two that follow
+    them, taken as average quarters of the fiscal year they fall in (m = quarters of this fiscal year after qa):
+    m = 0 or 1: both fall in the next fiscal year -> half of next year's estimate (avoids one-offs already booked
+              in this year's figure);
+    m = 2:     one falls in this year, one in the next -> a quarter of each (only when this year's estimate is a
+              normal year, see _year_is_normal; otherwise half of next year as above);
+    m = 3:     both are the rest of this fiscal year, so the four quarters ARE this fiscal year: its estimate.
+    Until 9 Dec 2026 "half of next year" was used at every m, which for a company early in its fiscal year
+    (Apple in December: fiscal 2027 just begun) counted half of the year AFTER next and overstated a grower's
+    next twelve months by up to half a year of growth."""
+    if any(not isinstance(x, (int, float)) for x in (qa, qb, y1)):
+        return None
+    if isinstance(y0, (int, float)):
+        if m == 3:
+            return y0
+        if m == 2 and normal:
+            return qa + qb + (y0 + y1) / 4
+    return qa + qb + y1 / 2
+
+
+def _ni_cycle(rec, e, k=2 / 3):
+    """Reported net income: +1 / -1 when the pair ahead was the strong / weak half of the year in BOTH of the last
+    two years (rest <= k x pair, or pair <= k x rest) and the latest pair also differs the same way from the two
+    quarters before it (plain growth or decline fails that), else 0."""
+    p1, p2 = _same_quarters(rec.get("quarterly"), 2, e, 1), _same_quarters(rec.get("quarterly"), 2, e, 2)
+    if not p1 or not p2:
+        return 0
+    if all(p[0] > 0 and p[1] <= k * p[0] for p in (p1, p2)) and p2[1] <= k * p1[0]:
+        return 1
+    if all(p[1] > 0 and p[0] <= k * p[1] for p in (p1, p2)) and p1[0] <= k * p2[1]:
+        return -1
+    return 0
+
+
+def _year_is_normal(e, y0, y1):
+    """Is this fiscal year's EPS estimate a normal year to weight with the next one? Not when it is a loss, when
+    the two years are far apart (outside 0.5x-3x: a year carrying a large gain or charge), or when a quarter of
+    it that is already reported came in far from what analysts expected for it (by more than the estimate itself
+    or an average quarter of next year, whichever is larger: an investment gain, a write-down - Alphabet and
+    Amazon in 2026). Such a year stays out of the forward figure; the quarterly construction avoids it."""
+    if not (isinstance(y0, (int, float)) and isinstance(y1, (int, float))) or y0 <= 0 or not 0.5 <= y1 / y0 <= 3:
+        return False
+    try:
+        for x in (e.get("eh") or []):
+            if len(x) > 2 and isinstance(x[1], (int, float)) and isinstance(x[2], (int, float)) \
+                    and 0 <= days(str(x[0])[:10], e["fy0"][:10]) < 345 and abs(x[1] - x[2]) > max(abs(x[2]), abs(y1) / 4):
+                return False
+    except Exception:
+        return False
+    return True
+
+
+def _eps_season_year(rec, e, m, qeps, rev):
+    """EPS: the aligned year figure when the two quarters analysts estimate explicitly are not average ones
+    because of a season, else None (the quarterly construction stays). rev = _rev_season() of the company.
+    dev = how far the consensus puts the pair above or below two average quarters of its own fiscal year(s); it
+    has to be 3% of a year or more. That gap counts as a season - and not as a one-off, a one-time dip in the
+    coming quarter, or estimates following a falling or rising path - when
+      A) the company's revenue shows that season, or
+      B) the same two quarters showed the same gap a year ago on the analysts' own basis (the earnings history
+         that comes with the estimates; same direction, within 40%) AND the reported figures agree: net income
+         shows the season in both of the last two years (_ni_cycle), or revenue leans that way in both;
+    and never when last year's quarters point the other way, when this year's estimate is not a normal year
+    (_year_is_normal), or when the quarterly figure is more than 2.2x the year figure (inconsistent estimates)."""
+    e0, e1 = e.get("e0"), e.get("e1")
+    yq = _aligned_year(m, e0, e1)
+    if not yq or yq <= 0 or not _year_is_normal(e, e0, e1):
+        return None
+    dev = (e["qe0"] - e0 / 4) + (e["qe1"] - (e1 if m == 0 else e0) / 4)
+    if abs(dev) < 0.03 * yq or qeps > 2.2 * yq:
+        return None
+    side = 1 if dev > 0 else -1
+    past = _same_quarters(e.get("eh"), 1, e, 1)
+    gap = (past[0] - past[1]) / 2 if past else None
+    if gap is not None and gap * dev <= 0:
+        return None
+    if rev[0] == side:
+        return yq
+    if gap is not None and abs(dev - gap) <= 0.4 * max(abs(dev), abs(gap)) and (rev[1] == side or _ni_cycle(rec, e) == side):
+        return yq
+    return None
+
+
 def forward(rec, mk):
-    """Forward multiples on the next twelve months (NTM) of analyst consensus: the current and next fiscal
-    year estimates weighted by how much of the current fiscal year is still ahead (FactSet/stockanalysis style)."""
+    """Forward multiples on the next twelve months (NTM) of analyst consensus. With quarterly estimates: the next
+    four quarters (see below). Without them: the current and next fiscal year estimates weighted by how much of the
+    current fiscal year is still ahead (FactSet/stockanalysis style)."""
     e = EST.get(rec["ticker"]) or {}
     out = {}
     mcap, price = (mk or {}).get("mcap"), (mk or {}).get("price")
@@ -1433,18 +1605,33 @@ def forward(rec, mk):
     cur = e.get("cur") or "USD"
     fx = 1.0 if cur == "USD" else (FX_LATEST.get(cur) or None)
     eps, revn = ntm(e.get("e0"), e.get("e1")), ntm(e.get("r0"), e.get("r1"))
-    # preferred: next four quarters = the two quarters analysts estimate explicitly + two average quarters of
-    # the next fiscal year (avoids one-off gains already booked in the current year's GAAP figure)
+    # preferred: the next four quarters = the two quarters analysts estimate explicitly + the two that follow them
+    # as average quarters of the fiscal year they fall in (_next_four; this keeps one-off gains already booked in
+    # the current year's figure out of it).
+    # 9 Dec 2026, two corrections to that construction:
+    # 1. Season. Two explicit quarters are not two average ones in a seasonal business. With the strong half of
+    #    the year ahead the figure overstated a year (NW Natural before the heating season: 5.6 against annual
+    #    estimates of 3.1 and 3.3 -> a forward P/E of 9 for a gas utility; Intuit before tax season), with the
+    #    weak half ahead it understated it (Airbnb 42.7 instead of 30, Carnival, Pool, CRH). When a season is
+    #    confirmed (_eps_season_year, _rev_season) the two annual estimates, weighted for the same four quarters
+    #    (_aligned_year), are used instead.
+    # 2. Position in the fiscal year. The two follow-on quarters were always taken from NEXT fiscal year, also for
+    #    a company early in its year, where they belong to THIS one (Apple in December: 34.0 instead of 37.3).
+    # Companies already on the day-weighted figure through the older rule (quarterly figure under half of it;
+    # KNF: two loss-making winter quarters ahead) stay on it unchanged.
+    m_q = _quarters_left(e)
+    sh_r = _pair_share(m_q, e.get("qr0"), e.get("qr1"), e.get("r0"), e.get("r1"))
+    rev = _rev_season(rec, e, sh_r)
     if e.get("qe0") is not None and e.get("qe1") is not None and e.get("e1") is not None:
-        qeps = e["qe0"] + e["qe1"] + e["e1"] / 2
-        # seasonal businesses (e.g. KNF: two loss-making winter quarters ahead) break the "two average quarters"
-        # assumption; keep the year-weighted figure when the quarterly version is far away from it
-        # (only the low side: a quarterly figure ABOVE the year-weighted one is the intended case of one-offs
-        # depressing the current-year estimate)
-        if not (eps and eps > 0) or qeps / eps >= 0.5:
-            eps = qeps
+        qeps = _next_four(m_q, e["qe0"], e["qe1"], e.get("e0"), e["e1"], _year_is_normal(e, e.get("e0"), e["e1"]))
+        if qeps is not None and (not (eps and eps > 0) or qeps / eps >= 0.5):
+            eps = (_eps_season_year(rec, e, m_q, qeps, rev) if m_q in (0, 1, 2) else None) or qeps
     if e.get("qr0") and e.get("qr1") and e.get("r1"):
-        revn = e["qr0"] + e["qr1"] + e["r1"] / 2
+        r0_ = e.get("r0")
+        qrev = _next_four(m_q, e["qr0"], e["qr1"], r0_, e["r1"],
+                          bool(isinstance(r0_, (int, float)) and r0_ > 0 and 0.5 <= e["r1"] / r0_ <= 3))
+        if qrev is not None:
+            revn = (_rev_season_year(qrev, r0_, e["r1"], m_q, sh_r, rev[0]) if m_q in (0, 1, 2) else None) or qrev
     # unit sanity: an estimate labelled USD but given in the home currency (KYIV: hryvnia EPS 66 vs a $11 share)
     # shows a forward P/E near zero. No listed company trades under 1.5x forward earnings -> no forward P/E.
     if cur == "USD" and eps and eps > 0 and price / eps < 1.5:

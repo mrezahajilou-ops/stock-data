@@ -1,42 +1,49 @@
 {
  "t": "GPI",
- "what": "Group 1 Automotive is one of the largest car dealership groups in the US and the UK. At the end of 2025 it had 145 US dealerships in 17 states and 109 UK dealerships, selling new and used vehicles, arranging financing and insurance, and running service, parts and collision centers.",
- "customers": "Car buyers and owners in the US (especially Texas, Oklahoma, California and the Northeast) and the UK.",
+ "what": "Group 1 Automotive is one of the largest car dealership groups in the United States and the United Kingdom, operating about 256 dealerships selling 38 brands of new and used cars, along with parts, service, collision repair and financing and insurance products.",
+ "customers": "Car buyers and owners in the US (mainly Texas, Oklahoma, California and the South) and in the UK, plus lenders and insurers that pay commissions.",
  "money": [
   [
    "New vehicles",
-   "the largest part of revenue",
-   "Sales of new cars from many brands"
+   "about half of revenue",
+   "Lower margins"
   ],
   [
    "Used vehicles, parts and service",
-   "large",
-   "Used cars and repair work with higher margins"
-  ],
-  [
-   "Finance and insurance",
-   "smaller",
-   "Loans, warranties and service contracts"
+   "most of gross profit",
+   "Record US customer-pay service revenue in the third quarter of 2026"
   ],
   [
    "Revenue",
-   "$22.57 billion",
-   "Year 2025, up from $19.93 billion in 2024; net income $325 million"
+   "$5.40 billion",
+   "Third quarter of 2026, down 6.7%"
   ]
  ],
- "moat": "Scale in two countries and a large, profitable service and parts business.",
+ "moat": "Scale in purchasing and back-office costs, a large service business that is less cyclical than car sales, and relationships with automakers that control franchise rights.",
  "rivals": [
   "AutoNation|AN",
   "Lithia Motors|LAD",
-  "Penske Automotive|PAG",
-  "Asbury Automotive|ABG"
+  "Penske Automotive Group|PAG",
+  "Asbury Automotive Group|ABG"
  ],
  "risks": [
-  "Car demand falls when rates are high",
-  "UK market weakness and electric-vehicle rules",
-  "Margins per vehicle are falling from their peak",
-  "Integration of acquisitions"
+  "Car sales and margins fall when demand weakens",
+  "Higher interest rates make car loans more expensive",
+  "Weakness in UK operations",
+  "Debt used for acquisitions and buybacks"
  ],
- "watch": "Gross profit per vehicle, UK profitability, service growth and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Parts and service growth",
+  "Acquisitions such as Hennessy",
+  "Buybacks reducing share count"
+ ],
+ "watch": "Same-store sales, gross profit per vehicle, service revenue and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Group 1’s earnings are under pressure as car margins normalize. Third-quarter revenue fell 6.7% to $5.40 billion and adjusted EPS fell to $9.36 from $10.45. GAAP EPS from continuing operations rose to $8.59 from $1.00, because the prior-year quarter included large charges.",
+  "The parts and service business remained strong, with record US customer-pay revenue and repair orders. The company completed the Hennessy acquisition and keeps buying back shares.",
+  "At about $235 a share and a market value near $2.8 billion, the stock trades at about 7.4 times trailing earnings and about 6.4 times analysts’ forward estimates. Low multiples are common for auto dealers because their profits depend on the car cycle."
+ ],
+ "bull": "Service growth and buybacks lift EPS even as car margins settle.",
+ "bear": "Car demand and margins fall further, cutting earnings."
 }

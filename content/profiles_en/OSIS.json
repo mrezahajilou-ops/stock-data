@@ -1,42 +1,48 @@
 {
  "t": "OSIS",
- "what": "OSI Systems makes specialized electronics in three areas: Rapiscan security screening systems for airports, ports and borders, Spacelabs patient monitoring equipment for hospitals, and optoelectronic components and contract manufacturing.",
- "customers": "Governments, airports, customs agencies and militaries; hospitals; and manufacturers buying components.",
+ "what": "OSI Systems makes security screening systems, such as X-ray scanners for airports, ports and borders, and optoelectronic components and electronics manufacturing services, as well as patient monitoring equipment for hospitals.",
+ "customers": "Airports, customs and border agencies, governments, militaries, hospitals and electronics companies around the world.",
  "money": [
   [
    "Security",
-   "the largest part",
-   "X-ray, CT and cargo scanning systems and services"
+   "about 65% of revenue",
+   "$264 million in the quarter to September 2026, up 4%"
   ],
   [
-   "Optoelectronics and manufacturing",
-   "large",
-   "Sensors and electronics made for other companies"
+   "Optoelectronics and Manufacturing",
+   "about 30%",
+   "Sensors, optics and electronics manufacturing"
   ],
   [
    "Healthcare",
-   "smaller",
-   "Patient monitors"
-  ],
-  [
-   "Revenue",
-   "$1.79 billion",
-   "Fiscal year to June 2026; net income $155 million"
+   "small",
+   "Patient monitoring; revenue down 14%"
   ]
  ],
- "moat": "Government certifications and long service contracts for its security systems.",
+ "moat": "Advanced screening technology, government certifications, and long service contracts on installed systems.",
  "rivals": [
-  "Smiths Detection",
   "Leidos|LDOS",
-  "Astrophysics",
-  "Nuctech"
+  "Smiths Group|SMGZY",
+  "Teledyne Technologies|TDY"
  ],
  "risks": [
-  "Large government orders are lumpy",
-  "International contracts carry political and collection risk",
-  "Cash tied up in long contracts",
-  "Competition from Chinese suppliers"
+  "Large government contracts are lumpy",
+  "Lower margins in the latest quarter",
+  "Weak healthcare business",
+  "Political risk in contracts such as Mexico"
  ],
- "watch": "Security backlog, large contract wins, margins and cash flow.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record backlog of $2.1 billion",
+  "Border and cargo security spending",
+  "Recurring service revenue"
+ ],
+ "watch": "Bookings, backlog, margins and EPS guidance.",
+ "updated": "2026-12",
+ "view": [
+  "OSI Systems started fiscal 2027 with record orders. Revenue in the quarter to September 2026 rose 5% to $403 million, GAAP EPS rose 28% to $1.51 and adjusted EPS rose 17% to $1.66. Bookings of $583 million pushed backlog to a record $2.1 billion.",
+  "Margins were weaker: gross margin fell to 30.7% and healthcare revenue fell 14%. Management raised its fiscal 2027 adjusted EPS guidance to $11.28 to $11.64, partly because of buybacks.",
+  "At about $203 a share and a market value near $3.2 billion, the stock trades at about 22 times trailing earnings and about 17 times analysts’ forward estimates. Large security contracts arrive unevenly, so quarterly results can swing even when the backlog is growing."
+ ],
+ "bull": "Backlog turns into strong revenue growth and margins recover.",
+ "bear": "Contracts are delayed and margins stay under pressure."
 }

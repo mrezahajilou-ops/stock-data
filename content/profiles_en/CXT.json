@@ -1,36 +1,48 @@
 {
  "t": "CXT",
- "what": "Crane NXT makes payment and security technology. Crane Payment Innovations builds bill and coin validators and payment systems for vending, gaming and retail, and Crane Currency designs and prints banknotes and supplies anti-counterfeiting security features and authentication products.",
- "customers": "Vending, casino, retail and transport operators, and central banks around the world.",
+ "what": "Crane NXT makes payment and authentication technology: it prints US currency paper and security features through Crane Currency, provides anti-counterfeiting technology after buying De La Rue’s authentication unit, and makes bill validators and payment systems for vending machines, casinos and retail.",
+ "customers": "The US Treasury and central banks, governments, brand owners seeking anti-counterfeiting features, and vending, gaming and retail equipment makers.",
  "money": [
   [
-   "Crane Payment Innovations",
-   "the largest part",
-   "Payment acceptance devices and software"
+   "Security and Authentication Technologies",
+   "about half of sales",
+   "$244 million in the third quarter of 2026, up 6%"
   ],
   [
-   "Security and authentication",
-   "large",
-   "Banknotes, security features and product authentication"
+   "Payment and Detection Technologies",
+   "about half",
+   "Bill validators, payment systems and traceability"
   ],
   [
-   "Revenue",
-   "$1.66 billion",
-   "Year 2025; net income $145 million"
+   "Sales",
+   "$497 million",
+   "Third quarter of 2026, up 12%"
   ]
  ],
- "moat": "Long relationships with central banks and proprietary micro-optic security features that are hard to copy.",
+ "moat": "A long-standing contract to supply US currency paper and proprietary micro-optic security features that are hard to copy.",
  "rivals": [
-  "De La Rue",
-  "Giesecke+Devrient",
-  "NCR Atleos|NATL"
+  "Diebold Nixdorf|DBD",
+  "NCR Atleos|NATL",
+  "Zebra Technologies|ZBRA"
  ],
  "risks": [
-  "Cash use is falling over time",
-  "Central bank orders are lumpy",
-  "Integration of acquisitions",
-  "Gaming and vending capital spending cycles"
+  "Debt from recent acquisitions",
+  "Weak demand in some payment hardware markets",
+  "Lower margins after acquisitions",
+  "Dependence on government currency orders"
  ],
- "watch": "Banknote and security orders, payment device demand, margins and acquisitions.",
- "updated": "2026-12"
+ "opportunities": [
+  "Currency redesigns worldwide",
+  "Authentication and traceability technology",
+  "Cash flow paying down debt"
+ ],
+ "watch": "Organic growth, margins, debt and adjusted EPS guidance.",
+ "updated": "2026-12",
+ "view": [
+  "Crane NXT is growing through acquisitions, but margins are lower. Third-quarter sales rose 12% to $497 million, mostly from acquisitions, with organic growth of 1%. Adjusted EPS was flat at $1.28 because of higher interest costs, while GAAP EPS fell to $0.66.",
+  "The currency business performed well, and management raised the midpoint of its adjusted EPS guidance to $4.32 to $4.42. Cash flow paid down $91 million of debt in the quarter.",
+  "At about $56 a share and a market value near $3.2 billion, the stock trades at about 13 times adjusted EPS guidance. The trailing GAAP P/E of about 25 includes acquisition costs and amortization."
+ ],
+ "bull": "Currency and authentication grow and debt falls, lifting earnings.",
+ "bear": "Payment hardware stays weak and margins remain lower."
 }

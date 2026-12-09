@@ -1,37 +1,48 @@
 {
  "t": "VERX",
- "what": "Vertex sells tax compliance software and data. Its products calculate sales, use and value-added taxes for each transaction, manage exemption certificates, prepare returns and support e-invoicing rules, connected to companies' ERP and ecommerce systems.",
- "customers": "Large and mid-sized companies in retail, manufacturing, technology and other industries, many of them in the Fortune 500.",
+ "what": "Vertex provides tax software that calculates sales tax, VAT and other indirect taxes for every transaction, files returns and handles e-invoicing. It connects to large companies’ ERP, e-commerce and billing systems.",
+ "customers": "Large and mid-sized companies, especially retailers, manufacturers and software firms, that must calculate and file taxes across many countries and US states.",
  "money": [
   [
    "Software subscriptions",
-   "nearly all",
-   "Cloud and on-premises tax software"
+   "about 85% of revenue",
+   "Cloud revenue $110.8 million, up 20.4%"
   ],
   [
    "Services",
-   "small",
-   "Implementation and support"
+   "the rest",
+   "Implementation and consulting"
   ],
   [
-   "Revenue",
-   "$748 million",
-   "Year 2025, up from $667 million in 2024; net income $7 million"
+   "Annual recurring revenue",
+   "$724.3 million",
+   "Up 11.7%"
   ]
  ],
- "moat": "Tax content for thousands of jurisdictions and deep integration into companies' ERP systems.",
+ "moat": "Deep integration with SAP, Oracle and other ERP systems, and tax content that is costly for customers to switch.",
  "rivals": [
-  "Avalara",
-  "Thomson Reuters (ONESOURCE)|TRI",
-  "SAP",
-  "Sovos"
+  "SAP|SAP",
+  "Thomson Reuters|TRI",
+  "Intuit|INTU"
  ],
  "risks": [
-  "Slower ERP upgrades delay new deals",
-  "Competition from Avalara and others",
-  "Moving customers to cloud takes time",
-  "E-invoicing rules change by country"
+  "GAAP losses and stock-based compensation",
+  "Competition from Avalara and ERP vendors",
+  "Loss of a payroll tax OEM customer",
+  "Slower customer expansion"
  ],
- "watch": "Annual recurring revenue growth, cloud revenue, net revenue retention and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "E-invoicing mandates in Europe, such as France",
+  "Cloud migration of customers",
+  "AI tools"
+ ],
+ "watch": "ARR growth, cloud revenue, retention and margins.",
+ "updated": "2026-12",
+ "view": [
+  "Vertex’s growth has picked up again. Third-quarter revenue rose 11% to $213.3 million, cloud revenue rose 20.4%, and ARR growth accelerated to 11.7%, helped by e-invoicing ARR more than doubling after France’s new mandate. Adjusted EBITDA rose 49% to $64.8 million.",
+  "Management raised 2026 guidance to revenue of $828.9 million to $830.9 million and adjusted EBITDA of $217.9 million to $219.9 million. GAAP results are close to breakeven because of stock compensation and amortization.",
+  "At about $18.50 a share and a market value near $3.0 billion, the stock trades at about 3.7 times sales and about 19 times analysts’ forward estimates of adjusted earnings. GAAP P/E is not meaningful because of losses."
+ ],
+ "bull": "E-invoicing and cloud demand keep growth above 10% and margins rise.",
+ "bear": "Competition and slower expansion limit growth."
 }

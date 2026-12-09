@@ -1,37 +1,48 @@
 {
  "t": "KLIC",
- "what": "Kulicke & Soffa makes equipment for assembling and packaging semiconductors: wire bonders, advanced packaging systems such as thermo-compression bonders, and equipment for electronics assembly, plus related tools and parts.",
- "customers": "Chip makers and outsourced assembly and test companies, mostly in Asia, plus automotive and industrial electronics makers.",
+ "what": "Kulicke & Soffa makes equipment that packages and connects semiconductor chips, including wire bonders, advanced packaging systems such as thermocompression bonders, and related tools and consumables. It is based in Singapore.",
+ "customers": "Semiconductor manufacturers and outsourced assembly and test companies, mostly in Asia, plus automotive and industrial electronics makers.",
  "money": [
   [
-   "Semiconductor equipment",
-   "the largest part",
-   "Wire bonders and advanced packaging equipment"
+   "Ball and wedge bonding equipment",
+   "the largest share",
+   "Used to connect chips with fine wires"
   ],
   [
-   "Aftermarket",
-   "smaller",
-   "Consumable tools, parts and services"
+   "Advanced solutions",
+   "growing",
+   "Thermocompression bonding for AI and memory chips"
   ],
   [
    "Revenue",
-   "$1.18 billion",
-   "Fiscal year to September 2026, up from $654 million; net income $183 million"
+   "$410.3 million",
+   "Fiscal fourth quarter 2026, up 131%"
   ]
  ],
- "moat": "The leading wire bonder maker with a large installed base, and growing advanced packaging technology.",
+ "moat": "A leading share in wire bonding equipment and strong relationships with Asian chip assemblers.",
  "rivals": [
-  "ASMPT",
-  "BE Semiconductor (Besi)",
-  "Amkor Technology|AMKR",
+  "ASMPT|ASMVY",
+  "BE Semiconductor Industries|BESIY",
   "Applied Materials|AMAT"
  ],
  "risks": [
-  "Chip equipment demand is highly cyclical",
-  "Most sales are in China and other parts of Asia",
-  "US export controls",
-  "Advanced packaging competition is intense"
+  "Semiconductor equipment demand is cyclical",
+  "Customer concentration in China and Asia",
+  "Trade restrictions",
+  "Rising operating costs"
  ],
- "watch": "Orders for wire bonders and advanced packaging, China demand, margins and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Advanced packaging for AI chips",
+  "Thermocompression bonding shipments expected to more than double in fiscal 2027",
+  "Cash and investments of $517 million"
+ ],
+ "watch": "Revenue, gross margin, advanced packaging orders and guidance.",
+ "updated": "2026-12",
+ "view": [
+  "Kulicke & Soffa is in a strong upturn. Fiscal fourth-quarter revenue more than doubled to $410.3 million and non-GAAP EPS rose to $1.52 from $0.28. For fiscal 2026, revenue was $1.18 billion and GAAP EPS $3.42.",
+  "Management expects fiscal first-quarter 2027 revenue of about $410 million, flat with the prior quarter despite normal seasonal declines, and non-GAAP EPS of about $1.65. It expects thermocompression bonding shipments, used in advanced packaging, to more than double in fiscal 2027.",
+  "At about $59 a share and a market value near $3.1 billion, the stock trades at about 17 times trailing earnings and about 8 times analysts’ forward estimates. Chip equipment profits swing with the industry cycle."
+ ],
+ "bull": "The chip upturn and advanced packaging keep revenue and margins high.",
+ "bear": "The cycle turns down and orders fall quickly."
 }

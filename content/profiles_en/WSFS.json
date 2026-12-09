@@ -1,37 +1,48 @@
 {
  "t": "WSFS",
- "what": "WSFS Financial is a bank holding company based in Wilmington, Delaware. WSFS Bank, one of the ten oldest US bank and trust companies operating under the same name, had $21.3 billion of assets at the end of 2025 and $97.4 billion of client assets under management and administration.",
- "customers": "Consumers and businesses in the Philadelphia and Delaware region and New Jersey, plus institutional trust and wealth clients nationwide.",
+ "what": "WSFS Financial is the parent of WSFS Bank, the largest locally headquartered bank in the Delaware and Greater Philadelphia region. Besides ordinary lending and deposits it runs a sizeable wealth and trust business, including Bryn Mawr Trust, and Cash Connect, which supplies cash to ATMs.",
+ "customers": "Businesses, real estate investors and households in Delaware, southeastern Pennsylvania and southern New Jersey, plus wealthy families, trusts and institutions that use its trust and custody services, and ATM operators that rent cash from Cash Connect.",
  "money": [
   [
    "Net interest income",
-   "the largest part",
-   "Loans and deposits in the Greater Philadelphia and Delaware region"
+   "about two-thirds of revenue",
+   "$196.6 million in the third quarter of 2026, the gap between what it earns on loans and securities and pays on deposits"
   ],
   [
-   "Wealth and trust",
-   "large",
-   "Wealth management, institutional trust and custody fees"
+   "Fee revenue",
+   "about one-third",
+   "$91.0 million in the third quarter; wealth and trust fees rose 30% from a year earlier"
   ],
   [
-   "Revenue",
-   "$1.07 billion",
-   "Year 2025; net income $287 million"
+   "Total net revenue",
+   "$287.6 million",
+   "Third quarter of 2026, up about 6%; net income $89.3 million"
   ]
  ],
- "moat": "The largest locally managed bank and trust company in its home region, with a sizable fee business that is less dependent on interest rates.",
+ "moat": "A large share of low-cost local deposits, deep relationships in its home region, and a wealth and trust franchise that earns fees without needing more loans or capital.",
  "rivals": [
+  "M&T Bank|MTB",
   "Fulton Financial|FULT",
-  "M&T Bank",
-  "TD Bank",
-  "Citizens Financial"
+  "Truist Financial|TFC"
  ],
  "risks": [
-  "Lower interest rates can squeeze lending margins",
-  "Commercial real estate loans can sour",
-  "Competition for deposits from large national banks",
-  "Some trust businesses depend on capital markets activity"
+  "Credit: problem assets rose in the third quarter on downgrades of multifamily and construction loans, and one student housing loan needed a specific reserve",
+  "Lower interest rates can squeeze the margin it earns on deposits",
+  "Cash Connect depends on ATM cash use, which is falling",
+  "Regional concentration in Delaware and the Philadelphia area"
  ],
- "watch": "Net interest margin, fee income growth, credit quality and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Wealth and trust fees growing much faster than the bank as a whole",
+  "Large buybacks: 748,970 shares repurchased in the third quarter alone at an average of $79.60",
+  "A loan book funded mainly by deposits, leaving room to lend more"
+ ],
+ "watch": "Net interest margin, wealth and trust fee growth, problem loans in commercial real estate and the pace of buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "WSFS is a steady, well-capitalized regional bank that has been earning more each quarter. Third-quarter net income rose to $89.3 million from $76.4 million a year earlier, and earnings per share rose 28% to $1.75 because buybacks also shrank the share count. Return on assets was 1.58% and the net interest margin 3.88%, both strong for a bank of its size.",
+  "What sets it apart from most regional banks is the fee side. Wealth and trust fees grew 30% in the quarter, and that segment’s pretax income rose more than 50%, so a growing part of profit does not depend on lending. The weak spots are credit, where some multifamily and construction loans were downgraded, and Cash Connect, which earns less as ATM volumes fall.",
+  "At about $72 a share and a market value near $3.7 billion, the stock trades at about 11 times trailing earnings and about 1.4 times book value, with a dividend yield of about 1.1%. Those are normal levels for a profitable regional bank; the main risks are a turn in commercial real estate credit and a lower margin if rates keep falling."
+ ],
+ "bull": "Fee growth and buybacks keep EPS rising at a double-digit pace while credit losses stay low.",
+ "bear": "Commercial real estate problems grow into real losses and lower rates squeeze the margin, flattening earnings."
 }

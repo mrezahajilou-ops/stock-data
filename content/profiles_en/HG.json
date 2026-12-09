@@ -1,37 +1,48 @@
 {
  "t": "HG",
- "what": "Hamilton Insurance Group is a Bermuda-based specialty insurer and reinsurer. It writes specialty insurance through Hamilton Global Specialty and its Lloyd's syndicate in London and Hamilton Select in the US, and reinsurance through Hamilton Re in Bermuda.",
- "customers": "Businesses buying specialty coverage through brokers, and insurance companies buying reinsurance.",
+ "what": "Hamilton Insurance Group is a Bermuda-based specialty insurer and reinsurer. It writes insurance and reinsurance through its Bermuda, International (including a Lloyd’s syndicate) and US platforms, and invests much of its capital in a fund managed by Two Sigma.",
+ "customers": "Businesses buying specialty insurance (casualty, property, marine, energy, political risk and others), and insurance companies buying reinsurance to protect their own books.",
  "money": [
   [
-   "International (Lloyd's and specialty)",
-   "large",
-   "Specialty property, casualty and marine insurance"
+   "Insurance and reinsurance premiums",
+   "most of revenue",
+   "Net premiums earned of $591.3 million in the third quarter of 2026, up 13.1%"
   ],
   [
-   "Bermuda reinsurance",
-   "large",
-   "Property catastrophe, casualty and specialty reinsurance"
+   "Investment income",
+   "volatile",
+   "$88.4 million in the third quarter, including $144.7 million from the Two Sigma Hamilton Fund and a loss on fixed income"
   ],
   [
-   "Revenue",
-   "$2.91 billion",
-   "Year 2025; net income $840 million"
+   "Net income",
+   "$81.5 million",
+   "Third quarter of 2026, or $0.81 per share; operating income $179.9 million, or $1.78"
   ]
  ],
- "moat": "Underwriting teams in London, Bermuda and the US, and an investment partnership with Two Sigma for its portfolio.",
+ "moat": "A diversified specialty book across Bermuda, London and the US, and an investment strategy with Two Sigma that has produced high returns.",
  "rivals": [
-  "Arch Capital|ACGL",
-  "RenaissanceRe|RNR",
   "Everest Group|EG",
-  "SiriusPoint|SPNT"
+  "Arch Capital|ACGL",
+  "RenaissanceRe|RNR"
  ],
  "risks": [
-  "Large hurricanes and other catastrophes can wipe out a year's profit",
-  "Insurance prices are falling in some lines",
-  "Investment results can swing",
-  "Casualty claims from past years can grow"
+  "Underwriting margins have weakened for three quarters: the combined ratio rose to 97.3% in the third quarter from 87.8% a year earlier",
+  "War and political risk losses, including $47.1 million of reserve strengthening for Ukraine",
+  "Investment results depend heavily on one hedge fund",
+  "Catastrophe losses can swing results sharply"
  ],
- "watch": "Combined ratio, catastrophe losses, premium growth and book value per share.",
- "updated": "2026-12"
+ "opportunities": [
+  "Premium growth: gross premiums written rose 17.3% in the third quarter",
+  "Favorable reserve releases outside the war losses",
+  "A low valuation relative to book value"
+ ],
+ "watch": "Combined ratio, catastrophe and war losses, Two Sigma fund returns and premium growth.",
+ "updated": "2026-12",
+ "view": [
+  "Hamilton’s results show two different stories. Underwriting is getting weaker: the combined ratio, which measures claims and expenses against premiums, rose to 97.3% in the third quarter from 87.8% a year earlier, mainly because of $47.1 million of extra reserves for Ukraine-related losses, and underwriting income fell to $15.5 million.",
+  "Investments carried the quarter. The Two Sigma Hamilton Fund earned $144.7 million, which is why operating income reached $179.9 million even as GAAP net income fell to $81.5 million from $136.2 million. For the first nine months, net income was $358.8 million and the combined ratio 94.1%.",
+  "At about $37 a share and a market value near $3.7 billion, the stock trades at about 7 times trailing earnings and about 1.25 times book value. That low multiple reflects the volatility of both specialty underwriting and hedge-fund returns; the company pays no dividend and returns capital through buybacks."
+ ],
+ "bull": "Premium growth continues, underwriting margins recover and Two Sigma keeps producing strong returns, lifting book value quickly.",
+ "bear": "War, catastrophe and casualty losses keep pushing the combined ratio up while fund returns weaken."
 }

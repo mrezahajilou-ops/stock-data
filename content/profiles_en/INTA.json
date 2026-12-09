@@ -1,37 +1,47 @@
 {
  "t": "INTA",
- "what": "Intapp sells cloud software built for professional firms: law firms, accounting and consulting firms, investment banks and private capital firms. Its tools manage client relationships, deal pipelines, conflict checks, compliance and time tracking, increasingly with AI features.",
- "customers": "Partner-led professional firms around the world, from large law firms to private equity firms.",
+ "what": "Intapp makes cloud software for professional firms: law firms, accounting and consulting firms, investment banks and private equity funds. Its products manage client relationships, conflicts checks, risk and compliance, time recording and deal pipelines, and add AI tools under the name Intapp Celeste.",
+ "customers": "About 2,750 firms in highly regulated professions, including many of the largest law and accounting firms; 142 clients each paid more than $1 million a year as of June 2026.",
  "money": [
   [
-   "Cloud subscriptions",
-   "the largest part",
-   "Annual software subscriptions"
+   "Subscription (cloud)",
+   "the largest and fastest-growing part",
+   "$125.5 million in the first fiscal quarter of 2027 (to September 2026), up 29%"
   ],
   [
-   "License, support and services",
-   "smaller",
-   "Older on-premises licenses and implementation"
+   "Licenses and professional services",
+   "the rest",
+   "On-premises licenses and implementation work, both shrinking as clients move to the cloud"
   ],
   [
    "Revenue",
-   "$578 million",
-   "Fiscal year to June 2026; net loss $41 million"
+   "$577.8 million",
+   "Fiscal year to June 2026, up 15%; cloud annual recurring revenue $515.3 million in September 2026, up 28%"
   ]
  ],
- "moat": "Software designed around the compliance rules of regulated professions, deeply embedded in firms' daily work.",
+ "moat": "Industry-specific software built around the compliance rules of professional firms, which generic business software does not handle, and deep integration into each firm’s workflow.",
  "rivals": [
-  "Thomson Reuters",
-  "Salesforce",
-  "Litera",
-  "Clearwater Analytics"
+  "Thomson Reuters|TRI",
+  "CS Disco|LAW"
  ],
  "risks": [
-  "Spending by professional firms slows when deal activity falls",
-  "Large software companies could target its markets",
-  "Still not profitable under GAAP",
-  "Moving customers from licenses to cloud takes time"
+  "GAAP losses continue because of large stock-based pay",
+  "Professional firms can delay software spending when their own business slows",
+  "Competition from larger software companies adding AI features",
+  "Revenue from on-premises licenses is shrinking"
  ],
- "watch": "Cloud annual recurring revenue growth, net revenue retention, large-customer count and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Cloud migration of existing clients, with net revenue retention of 123%",
+  "AI products sold on top of existing subscriptions",
+  "A strategic partnership with Microsoft"
+ ],
+ "watch": "Cloud ARR growth, net revenue retention, large-client counts and progress toward GAAP profit.",
+ "updated": "2026-12",
+ "view": [
+  "Intapp is a specialist software company in the middle of moving its clients to the cloud. Cloud annual recurring revenue grew 28% to $515.3 million in September 2026, and existing cloud clients spent 23% more over twelve months than a year earlier, which shows the products spread inside firms once adopted.",
+  "Profit is still a GAAP loss: about $28 million over the last twelve months, mainly because of stock-based pay. Cash flow is positive, with $146.8 million of operating cash flow in fiscal 2026, and the company has used part of it to buy back shares.",
+  "At about $48 a share and a market value near $3.7 billion, the stock trades at about 6 times sales and about 23 times free cash flow. The valuation assumes cloud revenue keeps growing in the high twenties and that stock-based pay shrinks relative to revenue, eventually turning GAAP profit positive."
+ ],
+ "bull": "Cloud migration and AI products keep subscription revenue growing near 30% while margins widen.",
+ "bear": "Professional firms cut spending, growth slows toward the mid-teens and the stock’s software multiple shrinks."
 }

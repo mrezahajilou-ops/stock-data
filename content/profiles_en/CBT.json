@@ -1,37 +1,46 @@
 {
  "t": "CBT",
- "what": "Cabot is a specialty chemicals company. It is a leading maker of carbon black, used to strengthen tires and rubber products, and makes specialty carbons, fumed metal oxides and conductive additives used in plastics, coatings, inks and lithium-ion batteries.",
- "customers": "Tire makers and industrial rubber producers, and makers of plastics, coatings, electronics and electric-vehicle batteries.",
+ "what": "Cabot Corporation makes carbon black, the material that strengthens car and truck tires, along with specialty carbons, fumed metal oxides, inkjet colorants and conductive additives for electric-vehicle batteries.",
+ "customers": "Tire makers, which buy most of its reinforcement materials, and makers of plastics, coatings, inks, adhesives and batteries.",
  "money": [
   [
-   "Reinforcement materials",
-   "the largest part",
-   "Carbon black for tires and rubber goods"
+   "Reinforcement Materials",
+   "the larger part",
+   "Carbon black for tires and rubber; segment EBIT $379 million in fiscal 2026"
   ],
   [
-   "Performance chemicals",
-   "large",
-   "Specialty carbons, fumed silica and battery materials"
+   "Performance Chemicals",
+   "smaller but higher growth",
+   "Specialty carbons, fumed silica and battery materials; segment EBIT $235 million in fiscal 2026"
   ],
   [
    "Revenue",
    "$3.74 billion",
-   "Fiscal year to September 2026; net income $213 million"
+   "Fiscal year to September 2026"
   ]
  ],
- "moat": "A global network of plants close to tire makers and long qualification processes for its materials.",
+ "moat": "A global network of plants close to tire factories, long customer relationships and technical know-how in specialty grades.",
  "rivals": [
-  "Orion|OEC",
-  "Birla Carbon",
-  "Koppers|KOP",
-  "Evonik"
+  "Orion|OEC"
  ],
  "risks": [
-  "Tire production slows when vehicle demand weakens",
-  "Raw material costs follow oil prices",
-  "Environmental rules on carbon black plants",
-  "Battery materials growth depends on EV demand"
+  "Lower pricing in its 2026 tire-industry contracts cut Reinforcement Materials profit: fourth-quarter EBIT fell 27% to $87 million",
+  "Weak demand in Europe, the Middle East and Africa, where volumes fell 7% in the fourth quarter",
+  "Exposure to tire production and auto markets",
+  "Restructuring charges weighed on reported earnings"
  ],
- "watch": "Tire volumes, pricing in yearly contracts, battery materials growth and cash returns to shareholders.",
- "updated": "2026-12"
+ "opportunities": [
+  "Battery materials: EBITDA of $43 million in fiscal 2026",
+  "Growth in Asia-Pacific, where volumes rose 10% in the fourth quarter",
+  "Steady buybacks and a dividend yield of about 2.6%"
+ ],
+ "watch": "Pricing in the 2027 tire contracts, Performance Chemicals margins and battery material growth.",
+ "updated": "2026-12",
+ "view": [
+  "Cabot had a weaker year in fiscal 2026. Adjusted EPS fell to $6.42 from $7.25 and GAAP EPS to $4.02 from $6.02, mainly because annual price agreements with tire makers were less favorable for calendar 2026. In the fourth quarter Reinforcement Materials EBIT fell 27% even though volumes grew 5%.",
+  "The specialty side held up better. Performance Chemicals EBIT rose 43% in the fourth quarter to $60 million on higher volumes and better margins, and battery materials produced $43 million of EBITDA for the year. Restructuring charges, excluded from adjusted EPS, explain much of the gap between GAAP and adjusted results.",
+  "At about $71 a share and a market value near $3.7 billion, the stock trades at about 18 times trailing GAAP earnings and about 11 times analysts’ forward estimates, with a dividend yield of about 2.6%. The next set of tire contracts will largely decide whether earnings recover."
+ ],
+ "bull": "Tire contract pricing improves for 2027 and specialty and battery materials keep growing, restoring earnings to past highs.",
+ "bear": "Tire pricing stays weak and European demand keeps falling, holding earnings near current levels."
 }

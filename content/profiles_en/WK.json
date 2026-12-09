@@ -1,37 +1,46 @@
 {
  "t": "WK",
- "what": "Workiva sells cloud software used by finance, accounting, risk and audit teams to prepare and file financial reports, sustainability reports and governance, risk and compliance documents. Its platform pulls data from companies' other systems and links it to reports so numbers stay consistent.",
- "customers": "Public and private companies, banks and government agencies, including many of the largest US public companies for their SEC filings.",
+ "what": "Workiva sells a cloud platform that companies use to prepare and file financial reports, SEC filings, sustainability reports and audit and risk documents. Teams work on the same data at once, and every number can be traced back to its source.",
+ "customers": "About 6,840 companies, including most large US public companies, mainly their finance, accounting, legal and compliance teams.",
  "money": [
   [
-   "Subscriptions",
-   "the largest part",
-   "Annual software subscriptions"
+   "Subscription and support",
+   "about 94% of revenue",
+   "$246.2 million in the third quarter of 2026, up 17.5%"
   ],
   [
    "Professional services",
-   "smaller",
-   "Setup and filing support"
+   "about 6%",
+   "$16.8 million in the third quarter, helped by XBRL services"
   ],
   [
    "Revenue",
-   "$885 million",
-   "Year 2025, up from $739 million in 2024; net loss $26 million"
+   "$263.0 million",
+   "Third quarter of 2026, up 17.3%"
   ]
  ],
- "moat": "Deep integration into customers' reporting processes and audit trails, which makes switching risky during reporting periods.",
+ "moat": "High switching costs once a company’s filings and controls run on the platform, and regulatory requirements such as SEC XBRL tagging that make its software necessary.",
  "rivals": [
-  "Donnelley Financial|DFIN",
-  "BlackLine|BL",
-  "Oracle",
-  "SAP"
+  "Donnelley Financial Solutions|DFIN"
  ],
  "risks": [
-  "Slower spending on sustainability reporting as rules are delayed or eased",
-  "Competition from larger enterprise software vendors",
-  "Still not consistently profitable under GAAP",
-  "AI could change how reports are prepared"
+  "Revenue growth has slowed from more than 20% to about 17% as earlier boosts from sustainability reporting and currency moves fade",
+  "Regulatory delays to sustainability reporting rules reduce one growth area",
+  "Stock-based pay remains large, so GAAP profit is much lower than adjusted profit",
+  "Shareholders’ equity is slightly negative after buybacks and convertible debt"
  ],
- "watch": "Subscription growth, net revenue retention, large-customer wins and operating margin.",
- "updated": "2026-12"
+ "opportunities": [
+  "Selling more products to existing customers: multi-solution customers produce 77% of subscription revenue",
+  "Rising margins: the non-GAAP operating margin reached 18.3%",
+  "AI features for drafting and checking reports"
+ ],
+ "watch": "Subscription growth, current remaining performance obligations, margins and customer counts.",
+ "updated": "2026-12",
+ "view": [
+  "Workiva has turned from a loss-making growth company into a profitable one. Third-quarter revenue rose 17.3% to $263.0 million, GAAP net income was $19.1 million against $2.8 million a year earlier, and free cash flow was $68.7 million. The non-GAAP operating margin rose 5.6 points to 18.3%.",
+  "Growth is slowing but steady: current remaining performance obligations, the contracted revenue due over the next year, rose 17% to $818.4 million, a sign that next year’s revenue is largely booked. New customers produced 48% of the quarter’s subscription growth and expansion at existing customers the rest.",
+  "At about $69 a share and a market value near $3.8 billion, the stock trades at about 3.7 times sales and about 17 times free cash flow, lower than many software companies growing at similar rates. The valuation depends on Workiva keeping growth in the mid-teens while margins keep widening."
+ ],
+ "bull": "Steady mid-teens growth, more products per customer and rising margins turn Workiva into a highly profitable compounder.",
+ "bear": "Growth slows further as regulatory tailwinds fade, leaving a mature business with modest profits."
 }

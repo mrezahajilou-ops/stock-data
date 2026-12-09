@@ -1,37 +1,48 @@
 {
  "t": "FLY",
- "what": "Firefly Aerospace is a US space company. It builds and launches the Alpha rocket for small satellites, makes the Blue Ghost lunar lander, which landed on the Moon in 2025 under a NASA contract, and develops spacecraft and a medium launch vehicle with Northrop Grumman.",
- "customers": "NASA, the US Department of Defense and Space Force, and commercial satellite companies.",
+ "what": "Firefly Aerospace builds small rockets (Alpha), lunar landers (Blue Ghost, which landed on the Moon in March 2025), spacecraft and engines, and through its SciTec unit provides software and data analysis for national security missions. It went public in August 2025.",
+ "customers": "NASA, the US Space Force and other defense agencies, satellite companies such as AST SpaceMobile, and commercial customers buying launches and lunar missions.",
  "money": [
   [
-   "Spacecraft and lunar missions",
+   "Space systems and lunar missions",
    "the largest part",
-   "Blue Ghost missions and spacecraft contracts"
+   "Blue Ghost missions under NASA’s lunar delivery program and spacecraft work"
   ],
   [
-   "Launch",
-   "smaller",
-   "Alpha rocket launches"
+   "Launch and engines",
+   "growing",
+   "Alpha launches and engine deliveries, including a contract with AST SpaceMobile worth more than $1.3 billion"
   ],
   [
    "Revenue",
-   "$160 million",
-   "Year 2025, up from $61 million in 2024; net loss $298 million"
+   "$110.7 million",
+   "Third quarter of 2026, up 259%; 2026 guidance $440 million to $450 million"
   ]
  ],
- "moat": "A successful lunar landing and government contracts that require years of track record and security clearances.",
+ "moat": "One of the few companies to land successfully on the Moon, a vertically integrated design and production chain, and a record backlog of about $1.7 billion.",
  "rivals": [
   "Rocket Lab|RKLB",
   "Intuitive Machines|LUNR",
-  "Redwire|RDW",
-  "SpaceX"
+  "Redwire|RDW"
  ],
  "risks": [
-  "Rocket failures can delay programs and hurt reputation",
-  "Depends on NASA and defense budgets",
-  "Losses continue while it builds new vehicles",
-  "Fixed-price contracts can produce cost overruns"
+  "Large losses: the net loss was $94.2 million in the third quarter",
+  "Alpha rocket delays: the next flight is targeted for the first quarter of 2027",
+  "Dependence on government budgets and a few large contracts",
+  "Cash burn is expected to rise as it builds capacity for the AST contract"
  ],
- "watch": "Alpha launch success and cadence, new lunar mission contracts, backlog and cash burn.",
- "updated": "2026-12"
+ "opportunities": [
+  "Backlog of about $1.7 billion, up from $1.3 billion in the first quarter",
+  "Selection for NASA’s CLPS 2 lunar program and the Space Force NITE-STAR contract",
+  "Engine deliveries to AST SpaceMobile from the second year of that contract"
+ ],
+ "watch": "Alpha’s return to flight, backlog growth, cash burn and the timing of large contract revenue.",
+ "updated": "2026-12",
+ "view": [
+  "Firefly is growing very fast from a small base. Third-quarter revenue nearly quadrupled to $110.7 million and the company narrowed its 2026 guidance to $440 million to $450 million, while backlog reached a record of about $1.7 billion after more than $300 million of new awards in the quarter.",
+  "Losses are large and will stay so for a while. The net loss was $94.2 million in the third quarter, and the company expects cash burn to rise into 2027 as it builds capacity for the AST SpaceMobile engine contract. Its namesake Alpha rocket keeps slipping: the next flight is now targeted for the first quarter of 2027.",
+  "At about $21 a share and a market value near $3.7 billion, the stock trades at about 10 times trailing sales. With $535 million of cash, it has room to fund growth for now; the valuation depends on converting the backlog into revenue and on Alpha flying reliably."
+ ],
+ "bull": "Alpha flies reliably, lunar and defense contracts keep growing and the backlog turns into profitable revenue.",
+ "bear": "Further rocket setbacks and rising cash burn force new share sales before the business turns profitable."
 }

@@ -1,32 +1,49 @@
 {
  "t": "DHT",
- "what": "DHT Holdings owns a fleet of very large crude carriers (VLCCs), tankers that each carry about two million barrels of crude oil on long-distance routes.",
- "customers": "Oil majors, national oil companies, refiners and traders, on spot voyages and time charters.",
+ "what": "DHT Holdings owns and operates very large crude carriers (VLCCs), the biggest oil tankers in regular use, each carrying about two million barrels. It is based in Bermuda with management in Oslo and Singapore, and hires its ships out on the spot market and on time charters.",
+ "customers": "Oil companies, refiners and commodity traders that need to move crude oil over long distances, mainly from the Middle East, the Americas and West Africa to Asia.",
  "money": [
   [
-   "VLCC charters",
-   "all",
-   "Spot voyages and time charters"
+   "Spot market voyages",
+   "most of revenue",
+   "Daily rates set by supply and demand; spot VLCCs earned $167,100 a day in the third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$498 million",
-   "Year 2025, down from $572 million in 2024; net income $211 million"
+   "Time charters",
+   "the rest",
+   "Fixed daily rates for months or years"
+  ],
+  [
+   "Net profit",
+   "$270.9 million",
+   "Third quarter of 2026; profit excluding one-off items $234.5 million, or $1.45 a share"
   ]
  ],
- "moat": "A simple pure VLCC fleet, low debt and a policy of paying out most of its earnings as dividends.",
+ "moat": "A modern, uniform fleet of the largest crude tankers, low running costs and low debt, which keep its cash breakeven among the lowest in the industry.",
  "rivals": [
   "Frontline|FRO",
   "International Seaways|INSW",
-  "Teekay Tankers|TNK",
-  "Okeanis"
+  "Nordic American Tankers|NAT",
+  "Okeanis Eco Tankers|ECO"
  ],
  "risks": [
-  "Tanker rates swing with OPEC output and oil trade",
-  "New VLCC orders could increase supply",
-  "Sanctions and conflicts change routes",
-  "Older ships face stricter environmental rules"
+  "VLCC rates are extremely volatile and can fall by more than half within months",
+  "Today’s high rates owe much to disrupted oil trade in the Middle East, which may not last",
+  "New VLCC orders across the industry can add supply in a few years",
+  "Dividends follow profits and fall when rates fall"
  ],
- "watch": "VLCC spot rates, fleet supply, dividends and ship sales or purchases.",
- "updated": "2026-12"
+ "opportunities": [
+  "An aging global VLCC fleet limits supply growth",
+  "Very low leverage of about 10.5% and $555 million of liquidity",
+  "A cash breakeven of about $20,600 a day for 2027, far below recent spot rates"
+ ],
+ "watch": "Spot VLCC rates, new tanker orders, and the size of each quarterly dividend.",
+ "updated": "2026-12",
+ "view": [
+  "DHT is a direct bet on crude tanker rates, and those rates were very high in 2026. Third-quarter net profit was $270.9 million, or $234.5 million excluding one-off items, and the company pays out 100% of that ordinary profit as a dividend; the third-quarter payment was its 67th in a row.",
+  "Because it pays out everything it earns, the dividend rises and falls with the market. The low debt and low breakeven mean DHT stays profitable even at modest rates, but income investors should expect very uneven payments from one quarter to the next.",
+  "At about $23 a share and a market value near $3.7 billion, the stock trades at about 5 times trailing earnings with a trailing dividend yield above 10%. Multiples that low are typical of shipping near the top of a cycle: the market assumes current rates will not last."
+ ],
+ "bull": "Tight supply and long voyages keep VLCC rates high for longer, and DHT keeps paying very large dividends.",
+ "bear": "Oil trade normalizes and rates fall back toward their long-term average, cutting profits and dividends sharply."
 }

@@ -1,37 +1,48 @@
 {
  "t": "LBTYA",
- "what": "Liberty Global is a holding company with three parts: Liberty Telecom, which owns or co-owns broadband, TV and mobile operators in Europe with about 80 million fixed and mobile connections; Liberty Growth, which holds stakes in about 70 technology, media, sports and infrastructure companies and funds; and Liberty Services, which provides technology and operating services mainly to its affiliates.",
- "customers": "Households and businesses in Belgium and Ireland, and in the UK and the Netherlands through joint ventures, plus its affiliated companies.",
+ "what": "Liberty Global is a holding company for European cable and mobile operators. It owns 90% of Ziggo Group, which combines VodafoneZiggo in the Netherlands and Telenet in Belgium and Luxembourg, plus Virgin Media Ireland, a 50% stake in Virgin Media O2 in the UK, network company Wyre in Belgium and a portfolio of investments called Liberty Growth.",
+ "customers": "About 80 million fixed and mobile connections across Europe: households and businesses buying broadband, TV and mobile service from its operators.",
  "money": [
   [
-   "Liberty Telecom",
+   "Ziggo Group",
    "the largest part",
-   "Broadband, TV and mobile subscriptions"
+   "VodafoneZiggo and Telenet: about 13 million customers and €6.6 billion of revenue"
   ],
   [
-   "Liberty Growth",
-   "investments",
-   "Stakes valued at about $3.4 billion at the end of 2025"
+   "Virgin Media O2 (50%)",
+   "large but not consolidated",
+   "UK joint venture with Telefónica; reported separately"
   ],
   [
    "Revenue",
-   "$4.88 billion",
-   "Year 2025; the net loss of $7.1 billion reflects write-downs and the deconsolidation of businesses"
+   "$1.92 billion",
+   "Third quarter of 2026, up 59% because VodafoneZiggo is now fully consolidated; about 1% higher on a like-for-like basis"
   ]
  ],
- "moat": "Large cable and fiber networks in its markets that are costly to replicate, and strong consumer brands.",
+ "moat": "Large cable and fiber networks with strong positions in their home markets, and a long record of creating value through spin-offs and asset sales.",
  "rivals": [
   "Vodafone|VOD",
-  "Deutsche Telekom",
-  "Orange",
-  "Charter Communications|CHTR"
+  "Telefonica|TEF",
+  "Comcast|CMCSA"
  ],
  "risks": [
-  "High debt at its operating companies",
-  "Intense competition from fiber and mobile operators in Europe",
-  "The structure of joint ventures and holding stakes makes the reported numbers hard to read",
-  "Value depends on selling or spinning off businesses at good prices"
+  "Very high debt: about $21.7 billion on the consolidated balance sheet",
+  "Fierce competition in European telecoms; every reportable segment had lower like-for-like adjusted EBITDA in the third quarter",
+  "Large reported losses from write-downs and investment value changes",
+  "A complex structure that is hard to value"
  ],
- "watch": "Asset sales and spin-offs, broadband subscriber trends, debt and the discount of the shares to the value of the holdings.",
- "updated": "2026-12"
+ "opportunities": [
+  "A planned spin-off and Amsterdam listing of Ziggo Group in 2027",
+  "€1.2–1.4 billion of planned asset sales, with proceeds used to repay debt",
+  "Investments in Liberty Growth valued at about $3.4 billion"
+ ],
+ "watch": "Progress toward the Ziggo Group listing, like-for-like EBITDA trends in each country, and asset sales.",
+ "updated": "2026-12",
+ "view": [
+  "Liberty Global is less an operating company than a vehicle for restructuring its European telecom assets. In July 2026 it bought Vodafone’s 50% of VodafoneZiggo, combining it with Telenet into Ziggo Group, and it plans to spin that group off with a listing in Amsterdam in 2027, as it did with Swiss operator Sunrise.",
+  "Reported figures jumped because of the consolidation: third-quarter revenue rose 59% to $1.92 billion. Like-for-like, revenue grew about 1% while adjusted EBITDA fell 13.7%, as Telenet paid more for content and the UK business weakened. Liberty Global reports large net losses most years because of write-downs and changes in the value of its investments, so the business is valued on cash flow and asset values instead.",
+  "At about $11 a share, the stock reflects the market’s view of the company’s assets minus its heavy debt, a sum-of-the-parts calculation rather than an earnings multiple. Returns depend on the spin-off and asset sales closing on good terms and on stabilizing results in competitive markets."
+ ],
+ "bull": "The Ziggo Group listing and asset sales unlock value that the market currently discounts, as the Sunrise spin-off did.",
+ "bear": "Competition keeps eroding EBITDA, debt stays high and the spin-offs fail to close the gap between asset value and share price."
 }

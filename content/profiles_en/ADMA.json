@@ -1,37 +1,48 @@
 {
  "t": "ADMA",
- "what": "ADMA Biologics makes plasma-derived medicines for people with weak immune systems. Its products include Asceniv and Bivigam (immune globulins) and Nabi-HB, made at its plant in Boca Raton, Florida, and it runs plasma collection centers.",
- "customers": "Hospitals, infusion centers and specialty pharmacies treating patients with primary immunodeficiency.",
+ "what": "ADMA Biologics makes plasma-derived immune globulin medicines in the US. Its main product, Asceniv, treats patients with primary immunodeficiency; it also sells Bivigam and runs its own plasma collection centers, controlling its supply chain from donor to finished drug.",
+ "customers": "Patients with weakened immune systems, treated by immunologists in hospitals and infusion centers, through specialty distributors and pharmacies.",
  "money": [
   [
-   "Biomanufacturing",
-   "nearly all",
-   "Immune globulin products"
+   "Asceniv",
+   "about 88% of revenue",
+   "$124.7 million in the third quarter of 2026, up 31%"
   ],
   [
-   "Plasma centers",
-   "smaller",
-   "Plasma collection and sales"
+   "Bivigam",
+   "declining",
+   "$15.4 million in the quarter, hurt by pricing pressure"
   ],
   [
    "Revenue",
-   "$510 million",
-   "Year 2025, up from $426 million in 2024; net income $147 million"
+   "$141.1 million",
+   "Third quarter of 2026, up 5%; gross margin 71%"
   ]
  ],
- "moat": "FDA-approved plasma products, which take years to develop and need a supply of high-titer plasma.",
+ "moat": "A vertically integrated plasma supply, a specialized product made from high-antibody plasma, and FDA-approved manufacturing that is hard to replicate.",
  "rivals": [
   "Grifols|GRFS",
-  "Takeda|TAK",
-  "CSL",
-  "Octapharma"
+  "Takeda Pharmaceutical|TAK",
+  "Kamada|KMDA"
  ],
  "risks": [
-  "Plasma supply and costs",
-  "Depends on one manufacturing plant",
-  "FDA inspections",
+  "Heavy dependence on Asceniv",
+  "Pricing pressure in standard immune globulin",
+  "Plasma supply and manufacturing risks",
   "Competition from much larger plasma companies"
  ],
- "watch": "Asceniv growth, yield improvements, plasma supply and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Asceniv demand among new patients",
+  "Yield improvements that raise output",
+  "SG-001, a potential new product in development"
+ ],
+ "watch": "Asceniv sales, gross margin, plasma supply and guidance.",
+ "updated": "2026-12",
+ "view": [
+  "ADMA’s profits are rising faster than its sales because of a richer product mix. Third-quarter revenue rose 5% to $141.1 million, but Asceniv revenue grew 31% while lower-margin products declined, lifting gross margin to 71% from 56%. Net income was $49.9 million and adjusted EBITDA $77.3 million.",
+  "Management reiterated 2026 revenue of at least $530 million and raised its minimum adjusted EBITDA and net income guidance. The company bought back 2.7 million shares in the quarter.",
+  "At about $13 a share and a market value near $2.9 billion, the stock trades at about 17 times trailing earnings and about 15 times analysts’ forward estimates. The business depends heavily on one product’s growth."
+ ],
+ "bull": "Asceniv keeps growing and margins stay high, lifting earnings.",
+ "bear": "Asceniv growth slows and Bivigam keeps declining, flattening revenue."
 }

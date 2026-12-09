@@ -1,37 +1,49 @@
 {
  "t": "NHI",
- "what": "National Health Investors is a real estate investment trust that owns and finances senior housing communities, skilled nursing facilities and medical properties, mostly leased to operators, and increasingly operates senior housing through managers.",
- "customers": "Senior housing and skilled nursing operators renting its properties, and residents in its operated communities.",
+ "what": "National Health Investors is a healthcare real estate investment trust that owns senior housing, independent and assisted living communities, and skilled nursing facilities across the US. It leases most properties to operators and runs some through managers.",
+ "customers": "Senior housing and care operators that lease its properties, and seniors living in communities it owns and operates through managers.",
  "money": [
   [
-   "Real estate investments",
-   "the largest part",
-   "Rent and interest from operators"
+   "Leased real estate",
+   "most of income",
+   "Triple-net leases to senior housing and care operators"
   ],
   [
-   "Senior housing operating portfolio",
+   "Senior housing operating portfolio (SHOP)",
    "growing",
-   "Resident fees from communities it owns and operates through managers"
+   "Resident fees $47.7 million in the third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$376 million",
-   "Year 2025; net income $142 million"
+   "FFO guidance",
+   "$4.68–4.70 per share",
+   "2026, lowered in November"
   ]
  ],
- "moat": "Long leases with operators and a growing need for senior housing as the population ages.",
+ "moat": "Long-term leases with operators, a conservative balance sheet and decades of experience in senior housing.",
  "rivals": [
   "Welltower|WELL",
   "Ventas|VTR",
-  "Omega Healthcare|OHI",
-  "CareTrust REIT|CTRE"
+  "Omega Healthcare Investors|OHI",
+  "LTC Properties|LTC"
  ],
  "risks": [
-  "Operators can struggle with labor costs and occupancy",
-  "Medicare and Medicaid rules affect nursing operators",
-  "Higher interest rates raise funding costs",
-  "Concentration in a few large tenants"
+  "Operator financial problems",
+  "Its operated senior housing portfolio fell short of expectations",
+  "Rising labor costs at senior communities",
+  "Interest rates affect REIT valuations"
  ],
- "watch": "Occupancy in senior housing, tenant rent coverage, acquisitions and the dividend.",
- "updated": "2026-12"
+ "opportunities": [
+  "Aging US population drives senior housing demand",
+  "Reinvesting proceeds from the NHC portfolio sale",
+  "Low debt after the sale"
+ ],
+ "watch": "FFO per share, occupancy, new investments and dividend coverage.",
+ "updated": "2026-12",
+ "view": [
+  "NHI is reshaping its portfolio. It sold its 35-property skilled nursing portfolio leased to National HealthCare on 1 July for a $541.6 million gain, which pushed third-quarter GAAP EPS to $11.47. Its recurring measure, normalized FFO, fell to $1.12 a share from $1.32, and management lowered 2026 guidance to $4.68 to $4.70.",
+  "The company is moving money from skilled nursing into private-pay senior housing, including properties it operates through managers. Those operated properties underperformed in the quarter.",
+  "At about $62 a share and a market value near $3.0 billion, the stock trades at about 13 times 2026 FFO guidance with a dividend yield of about 6%. The trailing P/E of about 4 is meaningless because of the one-time sale gain."
+ ],
+ "bull": "Senior housing demand grows and new investments raise FFO.",
+ "bear": "Operating properties keep underperforming and reinvestment is slow, weighing on FFO."
 }

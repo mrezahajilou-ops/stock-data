@@ -1,36 +1,48 @@
 {
  "t": "VCEL",
- "what": "Vericel makes cell therapies and specialty biologics for sports medicine and severe burns: MACI, which uses a patient's own cells to repair knee cartilage, Epicel skin grafts for life-threatening burns, and NexoBrid, which removes burned tissue.",
- "customers": "Orthopedic surgeons and burn centers in the US.",
+ "what": "Vericel develops and sells advanced cell therapies and specialty biologics for sports medicine and severe burns. Its main products are MACI, which repairs knee cartilage using the patient’s own cells, and Epicel and NexoBrid for burn care.",
+ "customers": "Orthopedic surgeons treating cartilage injuries, and hospital burn centers treating severe burns, in the US.",
  "money": [
   [
    "MACI",
-   "the largest part",
-   "Knee cartilage repair"
+   "about 79% of revenue",
+   "$67.4 million in the third quarter of 2026, up 21%"
   ],
   [
-   "Burn care",
-   "smaller",
-   "Epicel and NexoBrid"
+   "Burn care (Epicel, NexoBrid)",
+   "about 21%",
+   "$18.0 million, up 52%"
   ],
   [
    "Revenue",
-   "$276 million",
-   "Year 2025, up from $237 million in 2024; net income $17 million"
+   "$85.4 million",
+   "Third quarter of 2026, up 26%; gross margin 73%"
   ]
  ],
- "moat": "FDA-approved cell therapies that are complex to make, and surgeon training built over years.",
+ "moat": "Complex cell manufacturing, FDA approvals and surgeon training programs that are difficult for rivals to copy.",
  "rivals": [
-  "Smith & Nephew",
-  "Organogenesis|ORGO",
-  "MiMedx"
+  "Smith & Nephew|SNN",
+  "Stryker|SYK",
+  "MiMedx Group|MDXG"
  ],
  "risks": [
-  "Growth depends on more surgeons adopting MACI",
-  "Burn care sales are lumpy",
-  "Manufacturing problems could interrupt supply",
+  "A high valuation",
+  "Dependence on MACI",
+  "Manufacturing and capacity risks",
   "Insurance coverage decisions"
  ],
- "watch": "MACI growth, arthroscopic MACI uptake, new facility ramp-up and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "MACI Arthro, a less invasive surgery",
+  "A possible MACI Ankle indication",
+  "A new manufacturing facility"
+ ],
+ "watch": "MACI growth, margins, burn care and new indications.",
+ "updated": "2026-12",
+ "view": [
+  "Vericel keeps growing at more than 20% a year. Third-quarter revenue rose 26% to $85.4 million, MACI revenue rose 21%, its sixth straight quarter of 20%-plus growth, and burn care revenue rose 52%. Net income nearly tripled to $14.2 million.",
+  "Management raised MACI revenue guidance to $290 million to $292 million and burn care guidance to about $54 million. Record biopsies point to more implants ahead.",
+  "At about $63 a share and a market value near $3.2 billion, the stock trades at about 10 times sales and about 63 times analysts’ forward estimates. The valuation assumes years of strong growth and rising margins."
+ ],
+ "bull": "MACI keeps growing quickly and new indications expand its market.",
+ "bear": "Growth slows and the high valuation contracts."
 }

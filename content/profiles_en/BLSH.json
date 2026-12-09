@@ -1,37 +1,48 @@
 {
  "t": "BLSH",
- "what": "Bullish runs a digital asset platform for institutions. It operates the Bullish crypto exchange, provides trading and market infrastructure services, and owns CoinDesk, the crypto news and data business.",
- "customers": "Institutional traders, market makers and crypto firms, and readers and users of CoinDesk data and indices.",
+ "what": "Bullish runs a regulated digital asset exchange for institutional investors, and owns CoinDesk, the crypto news and data company that also publishes crypto price indices. It went public on the New York Stock Exchange in August 2025.",
+ "customers": "Institutional traders, market makers, brokers and asset managers trading cryptocurrencies, plus readers and companies using CoinDesk news, data and indices.",
  "money": [
   [
-   "Market infrastructure",
-   "the largest part",
-   "Trading and exchange services"
+   "Subscriptions, services and other",
+   "about two-thirds of adjusted revenue",
+   "Data, indices, liquidity services and CoinDesk"
   ],
   [
-   "Information services",
-   "smaller",
-   "CoinDesk news, data and indices"
+   "Transaction revenue",
+   "about one-third",
+   "Exchange trading fees"
   ],
   [
-   "Net result",
-   "−$765 million",
-   "Year 2025; our revenue figure includes the gross value of digital assets it sells, so it overstates the size of the business"
+   "Adjusted revenue",
+   "$84.4 million",
+   "Third quarter of 2026, up 10%"
   ]
  ],
- "moat": "A regulated exchange focused on institutions and CoinDesk's well-known brand.",
+ "moat": "Licenses in the US, Germany, Hong Kong and Gibraltar, institutional-grade technology, and CoinDesk’s brand and index business.",
  "rivals": [
-  "Coinbase|COIN",
+  "Coinbase Global|COIN",
   "Galaxy Digital|GLXY",
-  "Robinhood|HOOD",
-  "Circle|CRCL"
+  "CME Group|CME"
  ],
  "risks": [
-  "Trading volumes and earnings swing with crypto prices",
+  "Revenue depends on crypto prices and trading volumes",
+  "Large holdings of digital assets make GAAP profits swing",
   "Regulation of crypto exchanges",
-  "Losses on digital assets it holds",
-  "Competition from larger exchanges"
+  "Competition from bigger exchanges"
  ],
- "watch": "Trading volume, adjusted revenue, crypto prices and regulatory approvals.",
- "updated": "2026-12"
+ "opportunities": [
+  "Services for traditional finance firms using blockchain",
+  "The acquisition of Equiniti, expected to close in January 2027",
+  "A $300 million buyback"
+ ],
+ "watch": "Adjusted revenue, trading volume, digital asset values and the Equiniti deal.",
+ "updated": "2026-12",
+ "view": [
+  "Bullish’s reported profits are driven by the value of its crypto holdings. Third-quarter net income was $576.3 million, almost all from a $598.4 million gain on its digital assets. The operating business is much smaller: adjusted revenue rose 10% to $84.4 million and adjusted EBITDA rose 24% to $35.6 million, helped by lower advertising spending.",
+  "The company is expanding into services for traditional financial firms, hired former NYSE president Stacey Cunningham, and announced a $300 million buyback. It also trimmed its full-year service revenue range.",
+  "At about $21 a share and a market value near $3.3 billion, the stock is well below its IPO price of $37. GAAP P/E and price-to-sales ratios are not meaningful because results include crypto revaluation and gross trading flows; analysts’ forward estimates imply about 50 times earnings."
+ ],
+ "bull": "Institutional crypto adoption grows and new services add steady revenue.",
+ "bear": "Crypto prices and volumes fall, cutting revenue and the value of its holdings."
 }

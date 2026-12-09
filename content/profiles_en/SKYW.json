@@ -1,36 +1,48 @@
 {
  "t": "SKYW",
- "what": "SkyWest owns SkyWest Airlines, the largest US regional airline, which flies smaller jets as United Express, Delta Connection, American Eagle and Alaska Airlines under contracts with those airlines. It also leases aircraft and runs SkyWest Charter.",
- "customers": "Major airlines that pay SkyWest under capacity purchase agreements, and charter passengers.",
+ "what": "SkyWest is the largest US regional airline holding company. It flies about 500 smaller jets on short routes for United, Delta, American and Alaska under their brands, and also leases aircraft and runs some routes on its own account.",
+ "customers": "United Airlines, Delta Air Lines, American Airlines and Alaska Airlines, which pay SkyWest fixed fees for flying, plus passengers on prorate routes.",
  "money": [
   [
-   "Flying agreements",
-   "the largest part",
-   "Fees from major airlines for operating regional flights"
+   "Capacity purchase agreements",
+   "most of revenue",
+   "Fixed fees per aircraft and flight from major airlines"
   ],
   [
-   "Leasing and other",
+   "Prorate and charter flying",
    "smaller",
-   "Aircraft leases, prorate flying and charters"
+   "Revenue shared with partners; exposed to fuel costs"
   ],
   [
    "Revenue",
-   "$4.06 billion",
-   "Year 2025, up from $3.53 billion in 2024; net income $428 million"
+   "$1.12 billion",
+   "Third quarter of 2026, up 6%"
   ]
  ],
- "moat": "Long contracts with all four large US airlines and the largest regional fleet.",
+ "moat": "Long-term contracts with all four major US airlines, the largest regional fleet and a supply of pilots and scope-compliant aircraft.",
  "rivals": [
-  "Republic Airways",
-  "Envoy (American Airlines)|AAL",
-  "Endeavor Air (Delta)|DAL"
+  "Republic Airways|RJET",
+  "Allegiant Travel|ALGT",
+  "Sun Country Airlines|SNCY"
  ],
  "risks": [
-  "Depends on contracts with a few airlines",
-  "Pilot shortages and wage costs",
-  "Aircraft and engine availability",
-  "Changes to rules on pilot hours and training"
+  "Pilot shortages and training costs",
+  "Fuel costs on prorate routes",
+  "Dependence on a few major airline partners",
+  "Large debt to buy aircraft"
  ],
- "watch": "Block hours, contract extensions, pilot hiring and new aircraft deliveries.",
- "updated": "2026-12"
+ "opportunities": [
+  "Growth with new E175 jets: over 300 expected by the end of 2027",
+  "Steady fixed-fee contracts",
+  "Buybacks"
+ ],
+ "watch": "Block hours, aircraft deliveries, fuel costs and EPS guidance.",
+ "updated": "2026-12",
+ "view": [
+  "SkyWest is a steady, contract-based airline business. Third-quarter revenue rose 6% to $1.12 billion and EPS rose to $3.08 from $2.81, as its partners flew more hours. Higher fuel prices hurt its prorate flying, and management cut its 2026 EPS expectation to about $10.60 from about $11.",
+  "A change in the depreciation life of its E175 jets lowered costs in the quarter. Management expects 2027 EPS to be similar to 2026, with block hours up 1% to 2%, while it adds new jets and keeps buying back shares.",
+  "At about $77 a share and a market value near $2.9 billion, the stock trades at about 7.5 times trailing earnings and about 4 times trailing free cash flow. The low multiple reflects airline industry risk and limited near-term earnings growth."
+ ],
+ "bull": "New aircraft and contract extensions keep earnings steady and fund buybacks.",
+ "bear": "Pilot costs and fuel rise and major partners cut regional flying."
 }

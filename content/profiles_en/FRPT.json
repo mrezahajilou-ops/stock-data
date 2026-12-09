@@ -1,32 +1,48 @@
 {
  "t": "FRPT",
- "what": "Freshpet makes fresh, refrigerated dog and cat food sold from its own branded refrigerators in stores. Its products are made from fresh meat and vegetables in its own US kitchens.",
- "customers": "Pet owners buying at supermarkets, mass merchants, pet stores and online, mainly in the US.",
+ "what": "Freshpet makes fresh, refrigerated dog and cat food sold from its own branded fridges in more than 30,000 US and Canadian stores, plus online. It cooks its meals at its own plants in Pennsylvania, Texas and Ohio.",
+ "customers": "Pet owners buying through supermarkets, mass merchants, pet stores and online retailers.",
  "money": [
   [
-   "Fresh pet food",
-   "all",
-   "Refrigerated rolls, bags and bowls for dogs and cats"
+   "Dog food",
+   "the large majority",
+   "Fresh rolls, bags and bowls"
   ],
   [
-   "Revenue",
-   "$1.10 billion",
-   "Year 2025, up from $975 million in 2024; net income $139 million"
+   "Cat food and treats",
+   "small",
+   "Growing slowly"
+  ],
+  [
+   "Net sales",
+   "$317.8 million",
+   "Third quarter of 2026, up 10%"
   ]
  ],
- "moat": "More than 30,000 Freshpet-branded store fridges and fresh-food factories that are costly to build.",
+ "moat": "A leading position in fresh pet food, thousands of its own store fridges and specialized fresh-food plants.",
  "rivals": [
-  "General Mills (Blue Buffalo)|GIS",
-  "Nestlé Purina",
+  "General Mills|GIS",
   "Chewy|CHWY",
-  "The Farmer's Dog"
+  "J.M. Smucker|SJM"
  ],
  "risks": [
-  "Growth has slowed as more households join slowly",
-  "Large factory spending",
-  "Competition from fresh dog food delivered at home",
-  "Activist pressure and management changes"
+  "Slowing growth from its earlier 25%-plus pace",
+  "Competition from new fresh pet food brands",
+  "Consumer spending pressure",
+  "Heavy capital spending on plants"
  ],
- "watch": "Household penetration, sales growth, gross margin and free cash flow.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher margins from efficiency: adjusted gross margin 50%",
+  "Lower capital spending and positive free cash flow",
+  "Growth in household penetration"
+ ],
+ "watch": "Sales growth, gross margin, adjusted EBITDA and capital spending.",
+ "updated": "2026-12",
+ "view": [
+  "Freshpet is growing more slowly but making more money per meal. Third-quarter net sales rose 10% to $317.8 million, all from volume, and adjusted gross margin rose to 50%, its best in more than seven years. Adjusted EBITDA rose to $64.5 million.",
+  "Net income fell to $29.7 million from $101.7 million, but last year’s figure included a one-time $77.9 million tax benefit. Management raised 2026 sales growth guidance to 12% to 13%, cut planned capital spending and expects higher free cash flow.",
+  "At about $63 a share and a market value near $3.1 billion, the stock trades at about 2.5 times sales and about 14 times 2026 adjusted EBITDA guidance. The trailing P/E is distorted by the 2025 tax benefit."
+ ],
+ "bull": "Growth stays near double digits and margins keep rising, lifting cash flow.",
+ "bear": "Competition slows growth further and margins stall."
 }

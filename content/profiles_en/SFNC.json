@@ -1,37 +1,48 @@
 {
  "t": "SFNC",
- "what": "Simmons First National is a bank holding company based in Pine Bluff, Arkansas. Simmons Bank operates in Arkansas, Missouri, Tennessee, Texas, Oklahoma and Kansas, and had $24.5 billion of assets.",
- "customers": "Consumers, small businesses, commercial clients and agricultural borrowers.",
+ "what": "Simmons First National is a regional bank holding company based in Pine Bluff, Arkansas, with branches in Arkansas, Missouri, Tennessee, Texas, Oklahoma and Kansas.",
+ "customers": "Consumers, small and mid-sized businesses, commercial real estate borrowers, farmers and wealth management clients in the South and Midwest.",
  "money": [
   [
    "Net interest income",
-   "the largest part",
-   "Commercial, real estate, agricultural and consumer loans"
+   "about 80% of revenue",
+   "$204.0 million in the third quarter of 2026"
   ],
   [
-   "Fees",
-   "smaller",
-   "Wealth, mortgage and service fees"
+   "Fee income",
+   "about 20%",
+   "$47.2 million: deposits, wealth, mortgage"
   ],
   [
-   "Net result",
-   "−$398 million",
-   "Year 2025 in our data, after net income of $153 million in 2024"
+   "Net interest margin",
+   "3.92%",
+   "Up 8 basis points from the previous quarter"
   ]
  ],
- "moat": "A long-established regional bank with a large deposit base across the mid-South.",
+ "moat": "Long-standing community relationships and low-cost deposits in smaller markets.",
  "rivals": [
+  "Cadence Bank|CADE",
   "Home BancShares|HOMB",
-  "Trustmark|TRMK",
-  "UMB Financial|UMBF",
   "BOK Financial|BOKF"
  ],
  "risks": [
-  "Commercial real estate loan quality",
-  "Interest rate changes affect margins",
-  "Deposit competition",
-  "Low profitability compared with peers"
+  "Commercial real estate loan exposure",
+  "Loans paid off faster than new ones are made",
+  "One-time charges from branch closures and efficiency programs",
+  "Interest rate changes"
  ],
- "watch": "Net interest margin, earnings recovery, credit quality and capital.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher margins as old low-rate loans reprice",
+  "Cost savings from closing 26 branches",
+  "Net interest income guided to grow 9% to 11% in 2026"
+ ],
+ "watch": "Net interest margin, loan growth, credit quality and expenses.",
+ "updated": "2026-12",
+ "view": [
+  "Simmons is improving its profitability after restructuring its balance sheet. In 2025 it sold low-yielding securities, causing a large loss in that year’s third quarter; since then its margin has risen to 3.92%. Third-quarter 2026 adjusted EPS was $0.54, while GAAP EPS was $0.32 because of about $40 million of one-time charges for efficiency measures.",
+  "Management is choosing profitable relationships over loan volume, closing 26 branches and expects net interest income growth near the top of its 9% to 11% range for 2026.",
+  "At about $20 a share and a market value near $2.9 billion, the stock trades at about 10 times trailing earnings and about 9 times analysts’ forward estimates, with a dividend yield of about 4.3%. Return on tangible equity is improving but still trails stronger regional banks."
+ ],
+ "bull": "Margins keep rising and cost cuts lift returns toward peers.",
+ "bear": "Loan balances shrink and credit problems emerge, holding back earnings."
 }

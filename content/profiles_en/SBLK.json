@@ -1,32 +1,48 @@
 {
  "t": "SBLK",
- "what": "Star Bulk Carriers is one of the largest US-listed dry bulk shipping companies. Its fleet carries iron ore, coal, grain, bauxite, fertilizers and steel products worldwide, and it is led by Petros Pappas.",
- "customers": "Mining companies, commodity traders, steel makers and grain houses chartering its ships.",
+ "what": "Star Bulk Carriers is one of the largest US-listed dry bulk shipping companies. Based in Greece, it owns one of the largest fleets of bulk carriers, from Supramax to Capesize ships, which carry iron ore, coal, grain, bauxite and other raw materials around the world.",
+ "customers": "Mining companies, steelmakers, grain traders, utilities and commodity traders that charter ships to move bulk cargoes.",
  "money": [
   [
-   "Charter revenue",
-   "all",
-   "Voyage and time charters for its bulk carriers"
+   "Capesize and Newcastlemax",
+   "the largest ships",
+   "Iron ore and coal on long routes"
   ],
   [
-   "Revenue",
-   "$1.04 billion",
-   "Year 2025, down from $1.27 billion in 2024; net income $84 million"
+   "Kamsarmax, Panamax, Ultramax and Supramax",
+   "most of the fleet",
+   "Grain, coal, minerals and minor bulk"
+  ],
+  [
+   "Voyage revenue",
+   "$366.9 million",
+   "Third quarter of 2026, up 39%"
   ]
  ],
- "moat": "A large, modern fleet with low operating costs and a policy of paying out a large share of profit.",
+ "moat": "A large, diverse and fuel-efficient fleet with low operating costs, and a policy of paying out all free cash flow.",
  "rivals": [
-  "Genco Shipping|GNK",
-  "Golden Ocean",
-  "SFL|SFL",
-  "Eagle Bulk"
+  "Genco Shipping & Trading|GNK",
+  "Safe Bulkers|SB",
+  "Diana Shipping|DSX"
  ],
  "risks": [
-  "Dry bulk rates swing with China's demand for iron ore and coal",
-  "New ship deliveries can push rates down",
-  "Environmental rules on ship emissions",
-  "Trade disputes and route disruptions"
+  "Dry bulk rates move with China’s demand for iron ore and coal",
+  "Dividends swing with rates",
+  "New ship orders could add supply",
+  "Fuel and environmental regulation costs"
  ],
- "watch": "Dry bulk charter rates, Chinese steel output, dividends and fleet changes.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher fleetwide rates booked for the fourth quarter",
+  "Low debt after repayments",
+  "Fleet renewal with new Kamsarmax ships"
+ ],
+ "watch": "Daily charter rates, fleet size, dividends and debt.",
+ "updated": "2026-12",
+ "view": [
+  "Star Bulk is benefiting from a stronger dry bulk market. Third-quarter net income rose to $141.9 million from $18.5 million a year earlier, as the average daily rate per ship rose to $24,616 from $16,634. The company raised its quarterly dividend to $1.00 a share, the highest since 2022, under its policy of paying out free cash flow.",
+  "Management said fourth-quarter bookings point to even higher rates. It is also selling older ships, taking delivery of new ones and repaying debt, keeping leverage low.",
+  "At about $29 a share and a market value near $3.3 billion, the stock trades at about 8 times trailing earnings and about 7.5 times analysts’ forward estimates. Recent dividends annualize to a high yield, but payouts follow freight rates, which can fall quickly."
+ ],
+ "bull": "Firm freight rates keep cash flow and dividends high.",
+ "bear": "Chinese demand weakens and rates fall, cutting dividends."
 }

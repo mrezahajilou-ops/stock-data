@@ -1,30 +1,25 @@
 {
  "t": "ABG",
- "what": "Asbury Automotive Group is one of the largest car dealership groups in the United States. It sells new and used vehicles of many brands, offers service and repair, arranges financing and insurance, and runs Total Care Auto, its own insurance and service contract business.",
- "customers": "Car buyers and owners in states such as Texas, Florida, Colorado, Georgia and the Mid-Atlantic.",
+ "what": "Asbury Automotive Group is one of the largest car dealership groups in the United States, with franchised dealerships selling new and used cars, service and parts departments, collision centers, and its own finance and insurance business called Total Care Auto.",
+ "customers": "Car buyers and owners in states including Texas, Florida, Georgia, Colorado, Massachusetts and the Mid-Atlantic, buying from brands such as Toyota, Honda, Mercedes-Benz, BMW, Lexus and Ford.",
  "money": [
   [
    "New vehicles",
-   "the largest part of revenue",
-   "Sales of new cars and trucks"
+   "about half of revenue",
+   "$2.3 billion in the third quarter of 2026"
   ],
   [
-   "Used vehicles, parts and service",
-   "large",
-   "Used cars, repairs and maintenance, which earn higher margins"
+   "Used vehicles",
+   "about a third",
+   "Used retail and wholesale; same-store used retail units fell about 10% year to date"
   ],
   [
-   "Finance and insurance",
-   "smaller",
-   "Loans, warranties and service contracts"
-  ],
-  [
-   "Revenue",
-   "$18.00 billion",
-   "Year 2025; net income $492 million"
+   "Parts, service, and finance and insurance",
+   "most of gross profit",
+   "High-margin service work and loan and warranty products"
   ]
  ],
- "moat": "Scale in purchasing and advertising, a digital buying platform and a high-margin service business.",
+ "moat": "Scale in attractive Sun Belt and Northeast markets, strong brand franchises and a large, steady service business.",
  "rivals": [
   "AutoNation|AN",
   "Lithia Motors|LAD",
@@ -32,11 +27,23 @@
   "Group 1 Automotive|GPI"
  ],
  "risks": [
-  "Car sales fall when interest rates rise",
-  "New vehicle margins are falling as supply returns",
-  "Tariffs on imported cars and parts",
-  "Debt from acquisitions"
+  "Vehicle affordability is weak because of high prices and interest rates",
+  "New vehicle margins keep shrinking",
+  "Debt from acquisitions, including Herb Chambers",
+  "Disruption from switching all stores to the new Tekion software"
  ],
- "watch": "Gross profit per vehicle, parts and service growth, acquisition integration and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "The Tekion system, now in every store, which should improve efficiency",
+  "Total Care Auto, which keeps finance and insurance profit in-house",
+  "An aging US vehicle fleet that needs service"
+ ],
+ "watch": "Gross profit per vehicle, service growth, used-car volumes and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Asbury’s profits are falling from the very high levels car dealers earned after the pandemic. Third-quarter revenue fell 8% to $4.4 billion and net income fell 29% to $105 million, or $5.84 a share; adjusted EPS was $6.16 against $7.17 a year earlier. New and used car margins keep shrinking as affordability weighs on buyers.",
+  "The company spent 2026 converting every store to the Tekion dealer software and rolling out its own finance and insurance products, Total Care Auto, both of which management expects to improve efficiency. Total Care Auto also defers some revenue for now, which depresses near-term reported results.",
+  "At about $193 a share and a market value near $3.5 billion, the stock trades at about 8 times trailing earnings, a low multiple typical for auto dealers. The market assumes profits per vehicle keep normalizing; the service business and the new systems are what could hold earnings up."
+ ],
+ "bull": "Tekion and Total Care Auto lift efficiency, service keeps growing and buybacks shrink the share count.",
+ "bear": "Car affordability worsens, margins keep falling and debt limits flexibility."
 }

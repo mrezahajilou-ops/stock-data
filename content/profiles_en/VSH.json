@@ -1,12 +1,12 @@
 {
  "t": "VSH",
- "what": "Vishay Intertechnology makes one of the world's largest ranges of basic electronic parts: semiconductors such as MOSFETs, diodes and optoelectronics, and passive components such as resistors, inductors and capacitors. These parts manage power and signals in cars, factories, computers and defense equipment.",
- "customers": "Makers of cars, industrial machines, computers, telecom equipment and military and medical devices, often through distributors.",
+ "what": "Vishay Intertechnology makes discrete semiconductors such as MOSFETs, diodes and optoelectronics, and passive components such as resistors, capacitors and inductors. These basic parts go into almost every electronic product, from cars and factory equipment to servers and phones.",
+ "customers": "Manufacturers in automotive, industrial, computing, aerospace, defense and medical markets, served directly and through distributors worldwide.",
  "money": [
   [
    "Semiconductors",
-   "about half",
-   "MOSFETs, diodes and optoelectronic parts"
+   "about half of revenue",
+   "MOSFETs, diodes and optoelectronic components"
   ],
   [
    "Passive components",
@@ -15,23 +15,34 @@
   ],
   [
    "Revenue",
-   "$3.07 billion",
-   "Year 2025; net loss $9 million"
+   "$978.9 million",
+   "Third quarter of 2026, a record, up 23.8%; book-to-bill 1.29"
   ]
  ],
- "moat": "A very broad catalog of parts that customers design into products for many years, and long-standing relationships in automotive and defense.",
+ "moat": "One of the broadest catalogs of basic electronic components, long qualification with carmakers and industrial customers, and its own factories.",
  "rivals": [
-  "ON Semiconductor|ON",
-  "Diodes|DIOD",
-  "Murata",
-  "TDK"
+  "onsemi|ON",
+  "Diodes Inc|DIOD",
+  "Littelfuse|LFUS"
  ],
  "risks": [
-  "Demand moves in cycles with car and industrial production",
-  "Large spending on new plants weighs on profit and cash flow",
-  "Price competition, especially from Asian makers",
-  "Most factories are in Europe and Asia, exposing it to currency moves"
+  "The component industry is cyclical, with inventory swings",
+  "Heavy capital spending on new capacity",
+  "Free cash flow expected to be negative in the fourth quarter",
+  "Competition from Asian manufacturers"
  ],
- "watch": "Orders and backlog, factory utilization, margin recovery and capital spending.",
- "updated": "2026-12"
+ "opportunities": [
+  "Strong orders: book-to-bill of 1.29 and a $2.2 billion backlog",
+  "AI servers and power infrastructure, with about $200 million of AI-related revenue targeted in 2026",
+  "Margin gains from higher factory use"
+ ],
+ "watch": "Book-to-bill, gross margin, capital spending and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Vishay is in a strong upturn. Third-quarter revenue reached a record $978.9 million, up 23.8%, and the gross margin rose six points to 25.5%; net earnings were $59.0 million, or $0.37 a share, against a loss a year earlier. Orders ran well ahead of shipments, with a book-to-bill of 1.29 and a backlog of 6.6 months.",
+  "The company spent heavily in recent years to add capacity under its Vishay 3.0 plan, which depressed profits and cash flow but is now paying off as demand from industrial customers and AI data centers rises. Management guides fourth-quarter revenue of about $990 million and a gross margin near 26%, but expects negative free cash flow because of capital spending.",
+  "At about $24 a share and a market value near $3.6 billion, the stock trades at about 38 times trailing earnings, which include weak quarters, and about 14 times analysts’ forward estimates. Results depend on how long the component upcycle lasts."
+ ],
+ "bull": "The upcycle and AI demand keep factories full, pushing margins back toward past highs.",
+ "bear": "Customers stop restocking, orders fall and heavy capacity spending weighs on returns."
 }

@@ -1,32 +1,48 @@
 {
  "t": "BFH",
- "what": "Bread Financial is a US credit card company. It issues private-label and co-brand cards for retailers and brands in travel, beauty, jewelry and apparel, as well as its own Bread Cashback general-purpose cards, pay-over-time loans and online savings accounts.",
- "customers": "US consumers using store and co-brand cards, and the retail and travel brands it partners with.",
+ "what": "Bread Financial issues private-label and co-branded credit cards for retailers and brands, as well as its own Bread Cashback card, installment loans and online savings accounts. Its partners include Ulta, Signet Jewelers, Sephora, Caesars and many others.",
+ "customers": "Millions of US consumers who shop with partner brands, and retailers that use its cards to build customer loyalty.",
  "money": [
   [
-   "Credit card interest and fees",
-   "nearly all",
-   "Interest on balances and card fees"
+   "Credit card loans",
+   "nearly all revenue",
+   "$18.9 billion of loans at September 2026, up 7%"
   ],
   [
    "Revenue",
-   "$3.85 billion",
-   "Year 2025; net income $518 million"
+   "$1.02 billion",
+   "Third quarter of 2026, up 5%"
+  ],
+  [
+   "Net income",
+   "$156 million",
+   "Third quarter of 2026; down 17% only because the prior year had a $38 million tax benefit"
   ]
  ],
- "moat": "Long partnerships with major brands and data from decades of retail card lending.",
+ "moat": "Long partner contracts with well-known brands, a large deposit base and decades of data on retail card customers.",
  "rivals": [
   "Synchrony Financial|SYF",
   "Capital One|COF",
-  "American Express|AXP",
-  "Ally Financial|ALLY"
+  "American Express|AXP"
  ],
  "risks": [
-  "Card losses rise when consumers struggle",
-  "Losing a large retail partner",
-  "Rules on late fees and interest rates",
-  "Depends on deposits and debt markets for funding"
+  "Credit losses: its customers are more sensitive to a downturn than prime card users",
+  "Regulation of late fees and card rates",
+  "Losing or renewing large partners on worse terms",
+  "Net interest margin likely peaked, according to management"
  ],
- "watch": "Net loss rate, delinquencies, new partner signings and capital returns.",
- "updated": "2026-12"
+ "opportunities": [
+  "Improving credit: the net loss rate fell to 6.40% from 7.39%",
+  "Growing consumer deposits, now 53% of funding",
+  "Buybacks and a credit rating upgrade from Moody’s"
+ ],
+ "watch": "Net loss rate, delinquencies, loan growth and partner renewals.",
+ "updated": "2026-12",
+ "view": [
+  "Bread Financial is in a better position than a year ago. Third-quarter loans grew 7% to $18.9 billion, revenue rose 5% to $1.02 billion and pre-tax income rose 6%, while the net loss rate fell to 6.40% from 7.39%. Net income fell 17% to $156 million only because the year-earlier quarter included a one-time tax benefit.",
+  "Management raised its 2026 outlook for the third time, now expecting a net loss rate between 6.9% and 7.0%, and renewed key partners such as Signet and Sephora. It also completed a bank merger and won a ratings upgrade from Moody’s. The main caution is that interest margins may have peaked as late fees fall and deposit costs rise.",
+  "At about $89 a share and a market value near $3.4 billion, the stock trades at about 7 times trailing earnings. That low multiple is typical for card lenders serving less creditworthy customers, whose losses can jump in a recession."
+ ],
+ "bull": "Credit keeps improving and loans keep growing, lifting returns and supporting buybacks.",
+ "bear": "A weaker economy pushes losses back up while margins narrow."
 }

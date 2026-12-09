@@ -1,42 +1,47 @@
 {
  "t": "HOG",
- "what": "Harley-Davidson makes heavyweight motorcycles, parts, accessories and clothing, owns a stake in the electric motorcycle maker LiveWire, and lends to dealers and riders through Harley-Davidson Financial Services.",
- "customers": "Riders buying through independent Harley-Davidson dealers in the US and around the world.",
+ "what": "Harley-Davidson makes heavyweight motorcycles and sells parts, accessories and apparel under its iconic brand. It also owns a majority of LiveWire, an electric motorcycle maker, and runs Harley-Davidson Financial Services, which provides loans to buyers and dealers.",
+ "customers": "Motorcycle riders mainly in North America, Europe and Asia-Pacific, buying through about 1,200 dealers.",
  "money": [
   [
-   "Motorcycles and related products",
-   "the largest part",
-   "Motorcycles, parts, accessories and apparel"
+   "Motor Company (HDMC)",
+   "nearly all revenue",
+   "$964 million in the third quarter of 2026, down 10% on lower shipments"
   ],
   [
-   "Financial services",
-   "large",
-   "Loans to riders and dealer financing"
+   "Financial Services (HDFS)",
+   "a smaller, more stable part",
+   "Moved to an asset-light model after selling most loans in 2025"
   ],
   [
    "LiveWire",
-   "small",
-   "Electric motorcycles"
-  ],
-  [
-   "Revenue",
-   "$4.47 billion",
-   "Year 2025, down from $5.19 billion in 2024; net income $339 million"
+   "small, loss-making",
+   "$7.9 million of revenue in the quarter; operating loss of $17.8 million"
   ]
  ],
- "moat": "One of the world's best-known brands, with a loyal community of riders and dealers.",
+ "moat": "One of the strongest brand loyalties in consumer products, a large dealer network and a dominant share of US heavyweight motorcycles.",
  "rivals": [
-  "Polaris (Indian)|PII",
-  "Honda",
-  "BMW",
-  "Ducati"
+  "Polaris|PII",
+  "BRP|DOOO"
  ],
  "risks": [
-  "Its core riders are getting older",
-  "Sales of expensive bikes fall when rates are high",
-  "Tariffs between the US and the EU",
-  "Loan losses in its finance arm"
+  "Aging core customers and a shrinking heavyweight motorcycle market",
+  "Tariffs and trade disputes",
+  "LiveWire’s continuing losses",
+  "Weak demand for expensive discretionary purchases"
  ],
- "watch": "Motorcycle shipments, new CEO's strategy, dealer inventory and finance arm credit.",
- "updated": "2026-12"
+ "opportunities": [
+  "North American retail sales up 9% in the third quarter, the fourth quarter of growth in a row",
+  "Leaner dealer inventories after a 26% reduction",
+  "Higher margins: gross margin rose 1.7 points to 28.1%"
+ ],
+ "watch": "Retail sales, dealer inventory, margins and LiveWire losses.",
+ "updated": "2026-12",
+ "view": [
+  "Harley-Davidson is trying to restore its core business under a new CEO and strategy called Back to the Bricks. North American retail sales rose 9% in the third quarter, the fourth straight quarter of growth, and dealer inventory fell 26%. The company deliberately shipped fewer motorcycles, so HDMC revenue fell 10% to $964 million, but gross margin rose to 28.1%.",
+  "Consolidated profit fell sharply because the year-earlier quarter included a large gain from selling most of HDFS’s loans. Net income was $43 million against $377 million, and over the last twelve months the company reported a loss. Management raised its full-year guidance for HDMC and HDFS for the second time this year.",
+  "At about $32 a share and a market value near $3.2 billion, the stock trades at about 27 times analysts’ forward estimates, which assume a strong recovery in earnings, with a dividend yield of about 2.3%. The key question is whether retail demand keeps improving once dealer inventories are back in balance."
+ ],
+ "bull": "Retail demand keeps recovering and higher margins restore earnings toward past levels.",
+ "bear": "Demand fades as the rider base ages and tariffs and LiveWire losses weigh on profits."
 }

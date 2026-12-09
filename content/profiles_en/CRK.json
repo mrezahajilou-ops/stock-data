@@ -1,32 +1,48 @@
 {
  "t": "CRK",
- "what": "Comstock Resources is a US natural gas producer. Almost all of its reserves are in the Haynesville and Bossier shales of North Louisiana and East Texas, close to Gulf Coast markets and LNG export terminals, and it is exploring a newer area called the Western Haynesville.",
- "customers": "Gas marketers, utilities and buyers along the Gulf Coast, including those supplying LNG export plants.",
+ "what": "Comstock Resources produces natural gas from the Haynesville shale in East Texas and North Louisiana, and is developing a large new area called the Western Haynesville. It is controlled by Jerry Jones, owner of the Dallas Cowboys.",
+ "customers": "Gas buyers along the US Gulf Coast, including utilities, industrial users and liquefied natural gas export plants.",
  "money": [
   [
    "Natural gas sales",
-   "nearly all",
-   "Gas produced from Haynesville and Bossier wells"
+   "nearly all revenue",
+   "$359 million in the third quarter of 2026 including hedging gains"
   ],
   [
-   "Revenue",
-   "$2.22 billion",
-   "Year 2025, up from $1.25 billion in 2024; net income $396 million"
+   "Production",
+   "about 1.33 Bcfe per day",
+   "Third quarter of 2026, up 9% from a year earlier"
+  ],
+  [
+   "Net income",
+   "$25 million",
+   "Third quarter of 2026; adjusted EBITDAX $266 million"
   ]
  ],
- "moat": "A large acreage position close to Gulf Coast LNG demand, controlled by Jerry Jones, its majority shareholder.",
+ "moat": "Large acreage close to Gulf Coast LNG export plants, very low production costs of about $0.80 per Mcfe, and a controlling owner who has funded the company through downturns.",
  "rivals": [
   "Expand Energy|EXE",
   "EQT|EQT",
-  "Antero Resources|AR",
-  "Range Resources|RRC"
+  "Antero Resources|AR"
  ],
  "risks": [
-  "Earnings move with natural gas prices, which swing a lot",
-  "Haynesville wells are deep and costly to drill",
-  "Debt is high relative to cash flow in weak price years",
-  "Western Haynesville is still being tested"
+  "Natural gas prices: it realized only $2.61 per Mcfe before hedging in the third quarter",
+  "High drilling costs in the Western Haynesville, which rose further in the third quarter",
+  "Debt of about $3.4 billion",
+  "Spending has been well above cash flow"
  ],
- "watch": "Natural gas prices, LNG export demand, well results in the Western Haynesville and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "A $1.65 billion asset sale to SOCAR to cut debt",
+  "A $450 million drilling venture funded by Jerry Jones",
+  "Rising gas demand from LNG exports and power plants, including a planned power project in Anderson County"
+ ],
+ "watch": "Gas prices, Western Haynesville well costs, debt reduction and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Comstock is growing gas production but struggling to make money at current prices. Third-quarter production rose 9% to about 1.33 Bcfe a day, yet net income was only $25 million because it realized just $2.61 per Mcfe before hedges, and its spending of $383 million far exceeded operating cash flow of $208 million.",
+  "Two deals change the financial picture: a $1.65 billion asset sale to SOCAR to repay debt and a $450 million drilling partnership funded by Jerry Jones, which management says will produce free cash flow from the fourth quarter. The open question is the Western Haynesville, where drilling and completion costs rose again in the third quarter.",
+  "At about $12 a share and a market value near $3.4 billion, the stock is priced mainly on future gas prices and the value of its Western Haynesville acreage, since current earnings are thin. It is one of the most gas-price-sensitive stocks among US producers."
+ ],
+ "bull": "LNG export demand lifts gas prices and the Western Haynesville proves profitable, turning Comstock into a large cash generator.",
+ "bear": "Gas prices stay low and costs stay high, keeping free cash flow weak and debt heavy."
 }

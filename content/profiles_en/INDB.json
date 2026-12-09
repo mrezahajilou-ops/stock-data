@@ -1,37 +1,48 @@
 {
  "t": "INDB",
- "what": "Independent Bank Corp. owns Rockland Trust, a Massachusetts bank founded in 1907 with more than 150 branches, mainly in Eastern Massachusetts and Worcester County, plus commercial and mortgage lending centers and wealth management offices.",
- "customers": "Consumers, small businesses and commercial clients in Massachusetts and Rhode Island.",
+ "what": "Independent Bank Corp. is the parent of Rockland Trust, a community bank with about 120 branches in Eastern Massachusetts, Rhode Island and, after buying Enterprise Bancorp in July 2025, northern Massachusetts and southern New Hampshire. It also has a sizeable wealth management business.",
+ "customers": "Households, small businesses and commercial clients in New England, plus wealth management clients.",
  "money": [
   [
    "Net interest income",
-   "the largest part",
-   "Commercial, real estate and consumer loans"
+   "about 85% of revenue",
+   "$220.7 million in the third quarter of 2026; net interest margin 3.89%"
   ],
   [
-   "Fees",
-   "smaller",
-   "Wealth management, deposit and interchange fees"
+   "Noninterest income",
+   "about 15%",
+   "$41.3 million in the third quarter, including wealth management fees"
   ],
   [
-   "Revenue",
-   "$858 million",
-   "Year 2025, up from $690 million after an acquisition; net income $205 million"
+   "Net income",
+   "$89.7 million",
+   "Third quarter of 2026, a record $1.90 per share"
   ]
  ],
- "moat": "A dense branch network and a long-standing local brand in its home markets.",
+ "moat": "A dense branch network and strong local brand in Eastern Massachusetts, with a stable base of relationship deposits.",
  "rivals": [
   "Eastern Bankshares|EBC",
-  "Berkshire Hills",
-  "Citizens Financial",
-  "M&T Bank"
+  "Berkshire Hills Bancorp|BHLB",
+  "Citizens Financial|CFG"
  ],
  "risks": [
-  "Commercial real estate loan quality",
-  "Integrating acquired banks",
-  "Competition for deposits",
-  "Lower interest rates can reduce margins"
+  "Commercial real estate, including some office loans with new credit problems",
+  "Deposit costs rose in the third quarter",
+  "A core systems conversion in progress",
+  "Concentration in one region"
  ],
- "watch": "Integration of its latest acquisition, margins, credit quality and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Returns already above management’s targets: return on assets 1.42% and return on tangible equity 15.4%",
+  "Commitment to return at least 100% of profits through dividends and buybacks",
+  "A rising commercial loan pipeline"
+ ],
+ "watch": "Net interest margin, office loan credit, buybacks and the core conversion.",
+ "updated": "2026-12",
+ "view": [
+  "Independent Bank had its best quarter on record in the third quarter of 2026. Net income was $89.7 million, or $1.90 a share, up 12% from the second quarter, as the net interest margin widened to 3.89%. Return on assets reached 1.42% and return on tangible equity 15.4%, both above targets that management had set for the fourth quarter.",
+  "The Enterprise Bancorp acquisition, which closed in July 2025, has been absorbed: a year earlier, merger costs and acquired-loan provisions cut quarterly profit to $34.3 million. The bank is now returning all of its profit to shareholders, buying back $57.4 million of stock in the third quarter. The watch point is credit, where new problems appeared in office loans.",
+  "At about $76 a share and a market value near $3.5 billion, the stock trades at about 11 times trailing earnings and about 9 times analysts’ forward estimates, with a dividend yield of about 3%. Those are modest multiples for a bank earning returns at this level, reflecting caution about New England commercial real estate."
+ ],
+ "bull": "Higher returns, buybacks and stable credit lift earnings per share steadily.",
+ "bear": "Office loan problems grow and deposit costs rise, eating into the improved returns."
 }

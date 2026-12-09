@@ -1,31 +1,48 @@
 {
  "t": "SGRY",
- "what": "Surgery Partners runs a national network of outpatient surgical facilities, mainly ambulatory surgery centers and some surgical hospitals, usually co-owned with local physicians, plus related services such as anesthesia.",
- "customers": "Patients referred by surgeons, paid mostly by commercial insurers, Medicare and Medicaid.",
+ "what": "Surgery Partners owns and operates short-stay surgical facilities in the US, mainly ambulatory surgery centers where patients go home the same day, often in partnership with local physicians. In October 2026 it agreed to be taken private by HealthSpan Partners, an affiliate of Bon Secours Mercy Health, with Bain Capital staying as a major owner.",
+ "customers": "Patients having orthopedic, eye, GI, pain and other outpatient procedures, paid for by insurers, Medicare and Medicaid, and the surgeons who use its centers.",
  "money": [
   [
-   "Surgical facilities",
-   "nearly all",
-   "Fees for outpatient surgery in orthopedics, spine, cardiology and other specialties"
+   "Surgical facility services",
+   "nearly all revenue",
+   "Fees for procedures at about 180 locations"
   ],
   [
    "Revenue",
-   "$3.31 billion",
-   "Year 2025; net loss $78 million"
+   "$815.3 million",
+   "Third quarter of 2026, down 0.8% after selling its Idaho Falls hospitals; same-facility revenue up 6.0%"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$132.7 million",
+   "Third quarter of 2026, down 2.7%"
   ]
  ],
- "moat": "Partnerships with local surgeons and a shift of surgery from hospitals to lower-cost outpatient centers.",
+ "moat": "Partnerships with physicians who co-own centers, and a cost advantage over hospitals for routine procedures.",
  "rivals": [
-  "Tenet Healthcare (USPI)|THC",
+  "Tenet Healthcare|THC",
   "HCA Healthcare|HCA",
-  "Universal Health Services|UHS"
+  "UnitedHealth Group|UNH"
  ],
  "risks": [
-  "High debt",
-  "Insurers and Medicare control payment rates",
-  "Depends on physician partners",
-  "Growth relies on acquisitions"
+  "The take-private deal must still close, expected in the first quarter of 2027",
+  "High debt: net leverage of about 4.4 times EBITDA",
+  "Losses on a GAAP basis",
+  "Reimbursement rates from insurers and Medicare"
  ],
- "watch": "Case volumes, payer rates, acquisitions and debt levels.",
- "updated": "2026-12"
+ "opportunities": [
+  "$25.00 per share in cash if the deal closes, plus up to $1.61 in ticking fees if it is delayed",
+  "Continued shift of surgery from hospitals to outpatient centers",
+  "Same-facility revenue growth of 6%"
+ ],
+ "watch": "Approvals and the closing of the HealthSpan deal.",
+ "updated": "2026-12",
+ "view": [
+  "Surgery Partners’ share price is now set by its pending sale. HealthSpan Partners agreed in October 2026 to buy the company at $23.50 a share, then raised the price to $25.00 in cash after a rival bid of $28.00, reportedly from UnitedHealth, which the board rejected over regulatory and timing risk. Holders can receive up to $1.61 more in ticking fees if the deal closes after March 1, 2027.",
+  "The underlying business grows modestly but carries heavy debt. Third-quarter revenue slipped 0.8% to $815.3 million after the sale of its Idaho Falls hospitals, while same-facility revenue grew 6.0%. It reported a net loss of $21.1 million, and net debt is about 4.4 times EBITDA.",
+  "At about $26 a share, the stock trades close to the offer, which means the market expects the deal to close. The main risk is that it fails, in which case the shares would be valued as a heavily indebted, loss-making operator again."
+ ],
+ "bull": "The deal closes and holders receive $25.00 in cash, plus any ticking fees.",
+ "bear": "The deal falls apart and the stock falls back to a standalone valuation."
 }

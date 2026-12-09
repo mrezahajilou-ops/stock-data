@@ -1,32 +1,46 @@
 {
  "t": "GPGI",
- "what": "GPGI (formerly CompoSecure) is a holding company that buys and runs businesses for the long term. It owns CompoSecure, which makes premium metal credit cards and secure authentication products, and Husky, a maker of injection molding systems for food, packaging and medical products. The businesses are run by Resolute Holdings under a management agreement.",
- "customers": "Card issuers such as large banks and fintechs for CompoSecure; food, beverage, packaging and medical manufacturers for Husky.",
+ "what": "GPGI, formerly CompoSecure, is a holding company that owns and runs industrial businesses for the long term. It owns CompoSecure, the leading maker of metal payment cards, and Husky, a maker of injection molding machines, molds and hot runners used to produce plastic bottles, caps, food packaging and medical parts, bought in January 2026.",
+ "customers": "Banks and fintech companies that issue premium metal credit and debit cards, and packaging, beverage, food and medical companies that buy Husky’s equipment and aftermarket parts and service.",
  "money": [
   [
-   "CompoSecure",
-   "large",
-   "Metal payment cards and the Arculus authentication platform"
+   "Husky",
+   "the larger part",
+   "Injection molding systems, molds and a recurring aftermarket of parts and service"
   ],
   [
-   "Husky",
-   "large",
-   "Injection molding equipment, molds and aftermarket service"
+   "CompoSecure",
+   "smaller but more profitable",
+   "Record adjusted net sales of $140.7 million in the third quarter of 2026, up 16.4%, with a 43.5% adjusted EBITDA margin"
+  ],
+  [
+   "Pro forma adjusted net sales",
+   "$509.6 million",
+   "Third quarter of 2026, up 4.5%; full-year 2026 guidance $2.03 billion to $2.06 billion"
   ]
  ],
- "moat": "CompoSecure leads the niche for premium metal cards with long issuer relationships; Husky has a large installed base that generates repeat parts and service business.",
+ "moat": "CompoSecure dominates the metal card niche with patented manufacturing and long bank relationships; Husky has a large installed base of machines that need replacement parts and service for years.",
  "rivals": [
-  "IDEMIA",
-  "Thales",
-  "Milacron",
-  "Engel"
+  "Hillenbrand|HI"
  ],
  "risks": [
-  "Its strategy depends on future acquisitions being bought at good prices",
-  "Debt used to fund acquisitions",
-  "Fees to Resolute Holdings, the external manager",
-  "Card volumes depend on a small number of large issuers"
+  "Husky’s margins have been under pressure and promised cost savings are late",
+  "GAAP accounts show the operating businesses as equity investments, which makes reported revenue look like zero and the figures hard to read",
+  "Debt taken on for the Husky deal, refinanced at about $2.1 billion in January 2026",
+  "Demand for packaging machinery swings with resin prices and customer investment cycles"
  ],
- "watch": "Husky integration and margins, new acquisitions, debt reduction, and the reported figures as both businesses are consolidated.",
- "updated": "2026-12"
+ "opportunities": [
+  "CompoSecure keeps winning new bank and fintech card programs",
+  "Husky orders, pipeline and aftermarket sales are improving, according to management",
+  "The holding structure is built to add more acquisitions over time"
+ ],
+ "watch": "Husky margins and orders, CompoSecure growth, free cash flow and debt reduction.",
+ "updated": "2026-12",
+ "view": [
+  "GPGI is now a small conglomerate rather than a card maker. After buying Husky in January 2026 it reports mostly on a pro forma, adjusted basis, because GAAP rules require it to show its operating businesses as equity-method investments. On that adjusted basis, third-quarter net sales were $509.6 million, up 4.5%, and adjusted EBITDA $146.3 million at a 28.7% margin; GAAP net income was $76.0 million.",
+  "The two businesses are moving in different directions. CompoSecure set records, with adjusted sales up 16.4% and an EBITDA margin of 43.5%, while Husky’s margins weakened and cost savings arrived later than planned. Management trimmed its 2026 profit outlook to adjusted EBITDA of $520 million to $550 million and expects free cash flow of $250 million to $300 million.",
+  "At about $16 a share and a market value near $4.6 billion, the stock is valued on adjusted figures, since GAAP earnings are not comparable from year to year. Measured against guided free cash flow, the market value is about 15 to 18 times; the outcome depends on Husky’s recovery and on how well the holding company invests its cash."
+ ],
+ "bull": "Husky returns to growth with better margins while CompoSecure keeps growing, and the holding company compounds cash through further deals.",
+ "bear": "Husky stays weak, debt limits flexibility and the complex accounting keeps investors cautious."
 }

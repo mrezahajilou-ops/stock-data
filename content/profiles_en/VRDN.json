@@ -1,31 +1,48 @@
 {
  "t": "VRDN",
- "what": "Viridian Therapeutics is a biotech company developing antibody medicines for autoimmune and rare diseases. Its lead program targets the IGF-1R receptor to treat thyroid eye disease, and it is also developing FcRn inhibitors for several autoimmune disorders and a TSHR program for thyroid eye disease and Graves' disease.",
- "customers": "If approved, doctors treating patients with thyroid eye disease and other autoimmune conditions.",
+ "what": "Viridian Therapeutics is a biotech company focused on thyroid eye disease, an autoimmune condition that causes eye bulging, double vision and pain. Its first drug, Lumvoa (veligrotug), was approved by the FDA in June 2026, and it is developing a second, injectable treatment called elegrobart.",
+ "customers": "Patients with thyroid eye disease, treated by eye specialists and endocrinologists, with the drug paid for by insurers.",
  "money": [
   [
-   "Revenue",
-   "$71 million",
-   "Year 2025, from collaborations rather than product sales"
+   "Lumvoa",
+   "new product",
+   "Intravenous treatment given every three weeks over 12 weeks; launched in June 2026"
+  ],
+  [
+   "Collaboration revenue",
+   "small",
+   "Payments from partners; revenue was about $26 million over the last twelve months"
   ],
   [
    "Net loss",
-   "$343 million",
-   "Year 2025, funded by cash raised from investors"
+   "about $454 million",
+   "Last twelve months to September 2026, reflecting launch and research costs"
   ]
  ],
- "moat": "Antibody engineering aimed at more convenient dosing than existing treatments, and late-stage clinical data in thyroid eye disease.",
+ "moat": "Lumvoa is the first thyroid eye disease treatment approved with data in both active and chronic disease, giving it a broader label than the existing drug.",
  "rivals": [
-  "Amgen (Tepezza)|AMGN",
-  "argenx|ARGX",
+  "Amgen|AMGN",
+  "Argenx|ARGX",
   "Immunovant|IMVT"
  ],
  "risks": [
-  "Its value rests on approval and launch of its first product",
-  "Amgen's Tepezza already leads the thyroid eye disease market",
-  "Losses continue until sales begin, which can require more share sales",
-  "Clinical or regulatory setbacks would hit the shares hard"
+  "Lumvoa competes with Amgen’s established drug Tepezza",
+  "Safety warnings include hearing problems, high blood sugar and infusion reactions",
+  "Large losses continue while sales build",
+  "Commercial launch execution is unproven"
  ],
- "watch": "FDA review of its thyroid eye disease antibody, launch preparations, FcRn trial data and cash runway.",
- "updated": "2026-12"
+ "opportunities": [
+  "Lumvoa’s label covers both active and chronic disease",
+  "Elegrobart, an injection that could be given at home, with a planned FDA filing in 2027",
+  "About $955 million of cash with no debt"
+ ],
+ "watch": "Lumvoa prescriptions and sales each quarter, insurance coverage, and progress on elegrobart.",
+ "updated": "2026-12",
+ "view": [
+  "Viridian has just become a commercial company. The FDA approved Lumvoa on June 26, 2026, under priority review, making it only the second drug for thyroid eye disease and the first whose label includes data in both active and chronic disease. The approval rested on two positive phase 3 trials, THRIVE and THRIVE-2.",
+  "The main question is how much of the market it can win from Amgen’s Tepezza, which has had the field to itself. Lumvoa’s broader label is an advantage, but launches take time and the company is still losing money heavily: about $454 million over the last twelve months. It holds about $955 million of cash and no debt, which funds the launch and the elegrobart program for some time.",
+  "At about $39 a share and a market value near $4.4 billion, the stock is valued on future sales, not current results. The valuation depends on Lumvoa sales ramping quickly and on elegrobart, an injection that patients could take more easily, reaching approval."
+ ],
+ "bull": "Lumvoa takes a large share of the thyroid eye disease market and elegrobart extends the franchise.",
+ "bear": "The launch is slow against Tepezza and losses force the company to raise more money."
 }

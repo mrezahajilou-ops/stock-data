@@ -1,32 +1,48 @@
 {
  "t": "ZIM",
- "what": "ZIM is an Israeli container shipping company that moves goods in containers on global trade routes, mostly with ships it charters from other owners rather than owning them.",
- "customers": "Importers, exporters and freight forwarders shipping goods between Asia, the Americas, Europe and the Mediterranean.",
+ "what": "ZIM Integrated Shipping Services is an Israeli container shipping line that runs global routes with a mostly chartered fleet, focused on trans-Pacific and other niche trades. Germany’s Hapag-Lloyd agreed in 2026 to buy it for $35 per share in cash.",
+ "customers": "Importers, exporters, retailers and freight forwarders shipping goods in containers between Asia, North America, Europe and other regions.",
  "money": [
   [
    "Ocean freight",
-   "nearly all",
-   "Rates paid per container moved"
+   "nearly all revenue",
+   "962,000 containers (TEUs) carried in the third quarter of 2026 at an average of $2,480 each"
   ],
   [
    "Revenue",
-   "$6.90 billion",
-   "Year 2025, down from $8.43 billion in 2024; net income $479 million"
+   "$2.71 billion",
+   "Third quarter of 2026, up 53%"
+  ],
+  [
+   "Net income",
+   "$830 million",
+   "Third quarter of 2026, up from $123 million; adjusted net income $717 million"
   ]
  ],
- "moat": "Little lasting advantage: it is smaller than the largest carriers, but its chartered fleet lets it add or cut capacity faster.",
+ "moat": "A flexible, mostly chartered fleet that can be moved quickly between routes, and strong positions in the trans-Pacific trade.",
  "rivals": [
   "Matson|MATX",
-  "Maersk",
-  "Hapag-Lloyd",
+  "A.P. Moller-Maersk|AMKBY",
   "Danaos|DAC"
  ],
  "risks": [
-  "Freight rates swing widely with global trade and ship supply",
-  "Many new ships are being delivered across the industry",
-  "Conflict in the Red Sea and the Middle East affects routes and costs",
-  "Charter costs stay fixed even when rates fall"
+  "The Hapag-Lloyd deal needs regulatory approvals, including Israel’s golden share",
+  "Freight rates swing sharply and can collapse",
+  "High charter costs if rates fall",
+  "Security risks around shipping routes"
  ],
- "watch": "Freight rates, Red Sea shipping routes, charter costs and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "$35 per share in cash if the sale closes, targeted for the first quarter of 2027",
+  "Large free cash flow while rates stay high",
+  "Dividends in the meantime"
+ ],
+ "watch": "Approvals for the Hapag-Lloyd deal, freight rates and dividends.",
+ "updated": "2026-12",
+ "view": [
+  "ZIM’s stock is now driven by its sale to Hapag-Lloyd at $35 a share in cash, agreed in early 2026 at a large premium. Closing is targeted for the first quarter of 2027 but still needs regulatory approvals, including Israeli government approval under its golden share in the company.",
+  "Meanwhile, the business is earning a lot. Higher freight rates lifted third-quarter revenue 53% to $2.71 billion, and net income jumped to $830 million from $123 million a year earlier. Free cash flow of about $1.2 billion in the quarter cut net debt, and the company raised its full-year guidance.",
+  "At about $33 a share, the stock trades a few dollars below the $35 offer. That gap reflects the remaining risk that approvals fail or are delayed; if the deal collapsed, the shares would be valued on volatile shipping earnings instead."
+ ],
+ "bull": "The deal closes on schedule and holders receive $35 in cash, after collecting dividends.",
+ "bear": "Israeli approval is withheld, the deal fails and the stock falls back with freight rates."
 }

@@ -1,36 +1,48 @@
 {
  "t": "SLG",
- "what": "SL Green Realty is the largest office landlord in Manhattan. The real estate investment trust owns, manages and develops office towers in New York City, including One Vanderbilt next to Grand Central Terminal, and also invests in real estate debt.",
- "customers": "Financial, legal, media and technology companies renting offices in Manhattan.",
+ "what": "SL Green Realty is Manhattan’s largest office landlord, owning or holding stakes in office towers such as One Vanderbilt, 11 Madison Avenue and 420 Lexington Avenue. It also runs a debt fund, owns retail and residential properties, and operates restaurants and hospitality at some buildings.",
+ "customers": "Banks, law firms, media companies, tech firms and other office tenants in Manhattan.",
  "money": [
   [
    "Office rents",
-   "the largest part",
-   "Rent from Manhattan office buildings"
+   "most of revenue",
+   "Manhattan same-store office occupancy 95.0% including signed leases"
   ],
   [
    "Debt and preferred equity",
-   "smaller",
-   "Interest on real estate loans"
+   "growing",
+   "SLG Opportunistic Debt Fund of $1.3 billion"
   ],
   [
-   "Revenue",
-   "$1.00 billion",
-   "Year 2025; net loss $97 million"
+   "FFO",
+   "$1.59 per share",
+   "Third quarter of 2026; 2026 guidance $6.50 to $6.70"
   ]
  ],
- "moat": "Top-quality buildings in Midtown Manhattan, where demand for the best offices has stayed strong.",
+ "moat": "Unmatched scale and relationships in the Manhattan office market, and newer, high-end buildings in Midtown that tenants prefer.",
  "rivals": [
-  "Vornado Realty|VNO",
-  "BXP|BXP",
-  "Empire State Realty|ESRT"
+  "Vornado Realty Trust|VNO",
+  "Boston Properties|BXP",
+  "Paramount Group|PGRE"
  ],
  "risks": [
-  "Remote and hybrid work limit office demand",
-  "High debt and refinancing costs",
-  "Concentration in one city",
-  "Property values fall when interest rates rise"
+  "High debt and interest costs, which have hurt FFO",
+  "Reliance on asset sales to raise cash",
+  "Office demand could weaken in a downturn or with more remote work",
+  "Complex joint ventures"
  ],
- "watch": "Manhattan leasing volume, occupancy, asset sales and debt refinancing.",
- "updated": "2026-12"
+ "opportunities": [
+  "Manhattan office demand has recovered strongly: same-store cash NOI rose 5.0%",
+  "Rising rents at top buildings",
+  "Gains from asset sales and its debt fund"
+ ],
+ "watch": "Leasing volume, occupancy, interest costs and asset sales.",
+ "updated": "2026-12",
+ "view": [
+  "SL Green is benefiting from Manhattan’s office recovery. Its same-store office occupancy reached 95.0% including signed leases, same-store cash NOI rose 5.0% in the third quarter and it signed about two million square feet of leases in the first nine months. Third-quarter FFO was $1.59 a share, flat from a year earlier.",
+  "Headline numbers include one-off gains. GAAP EPS of $1.01 came mostly from property sales, and the higher 2026 FFO guidance of $6.50 to $6.70 includes $1.10 a share from selling a stake in its food and beverage business. Financing costs remain a drag, and over the last twelve months the company reported a net loss.",
+  "At about $49 a share and a market value near $3.5 billion, the stock trades at about 7.5 times 2026 FFO guidance, or about 9 times excluding the one-off stake sale, with a dividend yield of about 5%. The low multiple reflects heavy debt and lingering doubts about office demand."
+ ],
+ "bull": "Manhattan leasing keeps strengthening, rents rise and asset sales cut debt, lifting FFO.",
+ "bear": "High interest costs and slower asset sales squeeze FFO even as leasing improves."
 }

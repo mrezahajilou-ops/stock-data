@@ -1,32 +1,48 @@
 {
  "t": "CURB",
- "what": "Curbline Properties is a real estate investment trust that owns small convenience shopping centers on busy roads, usually with drive-through restaurants, coffee shops, banks and services. It was spun off from SITE Centers in 2024.",
- "customers": "Tenants such as quick-service restaurants, coffee chains, banks, phone stores and medical and personal services.",
+ "what": "Curbline Properties is a real estate investment trust that owns small convenience shopping centers on busy roads in wealthy suburbs, typically anchored by coffee shops, quick-service restaurants, banks and other everyday services. It was spun off from SITE Centers in 2024 and grows mainly by buying centers.",
+ "customers": "Tenants such as Starbucks, Chipotle, banks, cell phone stores, medical offices and salons, which serve shoppers on quick trips.",
  "money": [
   [
    "Rental income",
-   "nearly all",
-   "Rent from convenience shopping centers"
+   "nearly all revenue",
+   "$71.1 million of revenue in the third quarter of 2026, up 46% on acquisitions"
   ],
   [
-   "Revenue",
-   "$183 million",
-   "Year 2025, up from $121 million in 2024 as it bought more properties; net income $40 million"
+   "Operating FFO",
+   "$0.32 per share",
+   "Third quarter of 2026, up 14%; 2026 guidance $1.25 to $1.27"
+  ],
+  [
+   "Acquisitions",
+   "$233.9 million",
+   "23 centers bought in the third quarter alone"
   ]
  ],
- "moat": "A focus on small, easy-to-lease centers and a debt-light balance sheet that lets it keep buying properties.",
+ "moat": "Simple buildings with low maintenance costs, many small tenants and high demand from service businesses, in a fragmented market where it can buy centers one by one.",
  "rivals": [
   "Regency Centers|REG",
-  "Phillips Edison|PECO",
-  "Kite Realty|KRG",
+  "Kimco Realty|KIM",
   "Federal Realty|FRT"
  ],
  "risks": [
-  "Growth depends on buying properties at good prices",
-  "Tenant failures among small businesses",
-  "Higher interest rates can lower property values and raise borrowing costs",
-  "Still a young public company"
+  "Growth depends on raising equity and debt to buy more centers",
+  "A higher cost of capital makes acquisitions less profitable",
+  "Net income is small because of depreciation and interest",
+  "Tenant failures in a consumer slowdown"
  ],
- "watch": "Acquisition volume, occupancy, rent growth and funds from operations per share.",
- "updated": "2026-12"
+ "opportunities": [
+  "Many small centers available to buy from private owners",
+  "Strong leasing: new lease spreads of 22.2% on a cash basis",
+  "Signed leases that start paying rent by March 2027"
+ ],
+ "watch": "Acquisition volume, cost of capital, leasing spreads and OFFO per share.",
+ "updated": "2026-12",
+ "view": [
+  "Curbline is a young REIT growing fast through acquisitions. Third-quarter revenue rose 46% to $71.1 million after it bought 23 convenience centers for $233.9 million, and operating FFO rose 14% to $0.32 a share. Management raised its 2026 OFFO guidance for the third time, to $1.25 to $1.27.",
+  "Per-share growth is slower than revenue growth because the company issues new shares to fund purchases. Leasing is strong, with new rents 22% above old ones on a cash basis and the portfolio 96.4% leased, but management acknowledged that capital has become more expensive. Net income was just $7.4 million in the quarter because of depreciation.",
+  "At about $29 a share and a market value near $3.5 billion, the stock trades at about 23 times guided 2026 OFFO with a dividend yield of about 2.4%. That is a premium multiple for a shopping center REIT, reflecting expectations of years of acquisition-led growth."
+ ],
+ "bull": "Steady acquisitions at good yields and strong leasing keep OFFO per share growing quickly.",
+ "bear": "Higher capital costs slow acquisitions and the premium valuation compresses."
 }

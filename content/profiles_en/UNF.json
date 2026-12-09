@@ -1,36 +1,48 @@
 {
  "t": "UNF",
- "what": "UniFirst rents, cleans and sells uniforms and workwear in North America, and provides floor mats, towels, restroom supplies and first aid and safety products to businesses through weekly route service.",
- "customers": "Manufacturers, auto shops, restaurants, hospitals, utilities and many other businesses that need uniforms and facility supplies.",
+ "what": "UniFirst rents, cleans and delivers work uniforms and workwear, and supplies floor mats, restroom products, first aid kits and safety supplies to businesses in the United States, Canada and Europe. It also runs specialized garment services for nuclear and cleanroom facilities.",
+ "customers": "About 300,000 business locations, including factories, auto shops, food companies, hospitals and retailers, served on weekly delivery routes.",
  "money": [
   [
-   "Core laundry operations",
-   "the largest part",
-   "Uniform and workwear rental and cleaning"
+   "Uniform & Facility Service Solutions",
+   "about 90% of revenue",
+   "Route-based uniform rental and facility products; organic growth of 4.6% in the fourth fiscal quarter"
   ],
   [
-   "Specialty garments and first aid",
-   "smaller",
-   "Cleanroom and nuclear garments, first aid and safety"
+   "First Aid & Safety and specialty garments",
+   "about 10%",
+   "First aid supplies and nuclear and cleanroom garment services"
   ],
   [
    "Revenue",
-   "$2.52 billion",
-   "Fiscal year to August 2026; net income $109 million"
+   "$2.523 billion",
+   "Fiscal year to August 2026, up 3.7%"
   ]
  ],
- "moat": "Dense delivery routes and long rental contracts that make it costly for customers to switch.",
+ "moat": "Dense delivery routes, industrial laundries and long customer contracts that are costly for rivals to replicate.",
  "rivals": [
   "Cintas|CTAS",
-  "Vestis",
+  "Vestis|VSTS",
   "Aramark|ARMK"
  ],
  "risks": [
-  "Customer job losses reduce uniform demand",
-  "Labor, fuel and energy costs at its laundries",
-  "Much larger rival Cintas competes hard on price",
-  "Investment in new software systems"
+  "The FTC and seven states sued in December 2026 to block Cintas’s acquisition",
+  "Merger and ERP project costs have cut profits",
+  "Margins well below those of Cintas",
+  "Demand depends on employment levels at customer businesses"
  ],
- "watch": "Organic growth, operating margin, customer retention and any acquisition talks.",
- "updated": "2026-12"
+ "opportunities": [
+  "A $350 million break fee from Cintas if the deal is blocked",
+  "Better customer retention and new accounts",
+  "Efficiency gains once the ERP system is complete"
+ ],
+ "watch": "The FTC lawsuit, the court timetable and the Cintas deal outcome.",
+ "updated": "2026-12",
+ "view": [
+  "UniFirst’s stock now trades on the fate of its sale to Cintas. Cintas agreed in March 2026 to pay $155 in cash plus 0.7720 Cintas shares for each UniFirst share, valued at $310 at signing. On December 2, the FTC, seven states and the District of Columbia sued in Boston to block the deal, arguing it would raise prices for uniform rental and laundry services.",
+  "The business itself is steady but not very profitable. Fiscal 2026 revenue rose 3.7% to $2.52 billion, but net income fell to $109.5 million from $148.3 million, because merger and ERP costs cut EPS by $2.08. UniFirst has suspended guidance and earnings calls while the deal is pending.",
+  "At about $195 a share and a market value near $3.5 billion, the price is far below the deal’s value, showing that the market now sees a large chance the merger fails. If it fails, Cintas owes UniFirst $350 million, and UniFirst would be valued as a standalone company that earns lower margins than its rival."
+ ],
+ "bull": "Cintas wins in court or settles with regulators, and holders receive the cash and stock.",
+ "bear": "The deal is blocked and UniFirst is valued on its own modest margins, despite the $350 million break fee."
 }

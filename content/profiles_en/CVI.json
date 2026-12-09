@@ -1,37 +1,49 @@
 {
  "t": "CVI",
- "what": "CVR Energy owns two oil refineries, in Coffeyville, Kansas and Wynnewood, Oklahoma, that make gasoline, diesel and other fuels, and holds a large stake in CVR Partners, which makes nitrogen fertilizer. Carl Icahn controls the company.",
- "customers": "Fuel wholesalers, retailers and farmers in the US Mid-Continent.",
+ "what": "CVR Energy owns two oil refineries in Coffeyville, Kansas, and Wynnewood, Oklahoma, and controls CVR Partners, a nitrogen fertilizer producer. In November 2026 it agreed to buy Marathon Petroleum’s St. Paul Park and Mandan refineries. Carl Icahn’s companies own a majority of the shares.",
+ "customers": "Fuel distributors and retailers in the US Mid-Continent buying gasoline and diesel, and farmers buying nitrogen fertilizer.",
  "money": [
   [
-   "Petroleum",
-   "nearly all of revenue",
-   "Refined fuels from its two refineries"
+   "Petroleum refining",
+   "most of revenue",
+   "Net sales $3.14 billion in the third quarter of 2026; adjusted EBITDA $565 million"
   ],
   [
    "Nitrogen fertilizer",
    "smaller",
-   "Ammonia and UAN fertilizer through CVR Partners"
+   "CVR Partners; affected by a planned plant turnaround in the third quarter"
   ],
   [
-   "Revenue",
-   "$7.16 billion",
-   "Year 2025; net income $27 million"
+   "Net income",
+   "$570 million",
+   "Third quarter of 2026, a record, including a $314 million favorable change in renewable fuel obligations"
   ]
  ],
- "moat": "Refineries located near cheap inland crude oil supplies.",
+ "moat": "Refineries in a region with limited fuel supply, access to discounted Canadian and inland crude, and low transport costs to local markets.",
  "rivals": [
-  "PBF Energy|PBF",
-  "Delek US|DK",
-  "Par Pacific|PARR",
-  "Valero|VLO"
+  "Marathon Petroleum|MPC",
+  "Valero Energy|VLO",
+  "HF Sinclair|DINO",
+  "PBF Energy|PBF"
  ],
  "risks": [
-  "Refining profits swing with fuel prices",
-  "Costs of buying renewable fuel credits",
-  "Fertilizer prices move with natural gas and crop prices",
-  "Decisions are shaped by its controlling shareholder"
+  "Refining margins swing sharply with fuel demand and crude prices",
+  "More debt to buy the Marathon refineries",
+  "Renewable fuel rules and compliance costs",
+  "Icahn control limits the influence of minority holders"
  ],
- "watch": "Refining margins, renewable fuel credit costs, fertilizer prices and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Refining margins expected by management to stay above mid-cycle for 12 to 24 months",
+  "About $70 million of yearly synergies from the Marathon deal by 2028",
+  "Dividend restored at $0.10 a quarter"
+ ],
+ "watch": "Refining margins, the Marathon deal closing, debt and fertilizer prices.",
+ "updated": "2026-12",
+ "view": [
+  "CVR Energy had the best quarter in its history. Record crack spreads lifted the adjusted refining margin to $34.97 a barrel from $12.87, petroleum adjusted EBITDA rose to $565 million and free cash flow reached $593 million. Net income of $570 million was boosted by a $314 million favorable change in renewable fuel obligations after the EPA granted a waiver.",
+  "Management is using the windfall to expand: it agreed to buy Marathon Petroleum’s St. Paul Park and Mandan refineries, which would nearly double its refining capacity, and plans to cut debt after the deal closes. Earlier in 2026 the company had suspended its dividend during weak margins; it now pays $0.10 a quarter.",
+  "At about $29 a share and a market value near $3.3 billion, the stock trades at about 11 times trailing earnings, which include weak quarters earlier in the year, and about 3 times analysts’ forward estimates. Very low forward multiples are normal for refiners near a margin peak, because investors expect margins to fall back."
+ ],
+ "bull": "Strong margins last into 2027 and the Marathon refineries add large cash flow that pays down debt.",
+ "bear": "Margins fall back just as debt rises for the acquisition, squeezing returns."
 }

@@ -1,32 +1,48 @@
 {
  "t": "HIMS",
- "what": "Hims & Hers Health runs an online health platform where customers consult licensed providers and get prescription treatments delivered. It offers hair loss, sexual health, dermatology, mental health and weight loss treatments, including compounded and branded GLP-1 drugs.",
- "customers": "Consumers in the US paying monthly subscriptions, mostly without insurance, and a growing number in Europe.",
+ "what": "Hims & Hers Health runs an online health platform where customers get prescriptions and treatments for weight loss, hair loss, sexual health, dermatology, mental health and other conditions through telehealth consultations and subscriptions, under the Hims and Hers brands. It has expanded to the UK, Germany and other countries.",
+ "customers": "About 2.8 million subscribers, mostly in the US, paying out of pocket for convenient, private access to treatments.",
  "money": [
   [
-   "Online revenue",
-   "nearly all",
-   "Subscriptions for treatments and consultations"
+   "US revenue",
+   "about three-quarters",
+   "$657.1 million in the third quarter of 2026, up 21%"
+  ],
+  [
+   "International revenue",
+   "about one-quarter",
+   "Growing through acquisitions in Europe"
   ],
   [
    "Revenue",
-   "$2.35 billion",
-   "Year 2025, up from $1.48 billion in 2024; net income $128 million"
+   "$890.4 million",
+   "Third quarter of 2026, up 49%; net loss $33 million"
   ]
  ],
- "moat": "A strong consumer brand, millions of subscribers and its own pharmacies and labs.",
+ "moat": "A well-known consumer health brand, its own pharmacies and labs, and data from millions of customers.",
  "rivals": [
-  "Teladoc|TDOC",
-  "WW International|WW",
-  "Ro",
-  "Novo Nordisk|NVO"
+  "Teladoc Health|TDOC",
+  "Novo Nordisk|NVO",
+  "Eli Lilly|LLY"
  ],
  "risks": [
-  "FDA and state rules on compounded drugs",
-  "Weight loss sales depend on deals with drugmakers",
-  "Heavy marketing spending",
-  "Scrutiny of its advertising and prescribing practices"
+  "Subscribers fell by about 100,000 in the third quarter, the first decline in years",
+  "Margins fell sharply as it shifts from compounded to branded weight loss drugs",
+  "Regulation of compounded drugs and telehealth prescribing",
+  "Legal and reputational risks"
  ],
- "watch": "Subscriber growth, weight loss revenue, regulatory decisions and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "New treatments such as testosterone therapy and peptides",
+  "International expansion in the UK and Germany",
+  "A large, recurring subscription base"
+ ],
+ "watch": "Subscriber numbers, gross margin, weight loss revenue and regulation.",
+ "updated": "2026-12",
+ "view": [
+  "Hims & Hers is growing revenue fast but its profitability has slipped. Third-quarter revenue rose 49% to $890.4 million, yet the company swung to a $33 million net loss from a profit a year earlier, as gross margin fell to 57% from 74% with the shift toward branded weight loss drugs and international expansion. Subscribers fell by about 100,000 to 2.8 million, though they were still 13% higher than a year earlier.",
+  "Management cut its 2026 adjusted EBITDA guidance for the third time this year, to $257 million to $277 million, and said it held back marketing in US weight loss ahead of new launches. The stock fell sharply after the report and is down roughly half this year.",
+  "At about $14 a share and a market value near $3.3 billion, the stock trades at about 1.2 times sales and has no meaningful P/E. That low sales multiple reflects doubts about margins and subscriber growth; results depend on whether new treatments and markets restore growth and profit."
+ ],
+ "bull": "New treatments and international growth bring subscribers back and margins recover.",
+ "bear": "Subscribers keep falling, margins stay low and regulation of compounded drugs tightens."
 }

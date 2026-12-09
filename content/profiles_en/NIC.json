@@ -1,36 +1,48 @@
 {
  "t": "NIC",
- "what": "Nicolet Bankshares is a bank holding company based in Green Bay, Wisconsin. Nicolet National Bank serves businesses and individuals through more than 50 branches in Wisconsin, Michigan and Minnesota, and offers trust, brokerage, wealth management and retirement plan services.",
- "customers": "Families, farmers, small and mid-sized businesses in the Upper Midwest.",
+ "what": "Nicolet Bankshares is the parent of Nicolet National Bank, based in Green Bay, Wisconsin. After buying MidWestOne Financial in February 2026, it operates more than 100 branches in Wisconsin, Michigan, Iowa and Minnesota, and offers wealth management.",
+ "customers": "Households, farms, small and mid-sized businesses in the Upper Midwest, plus wealth management clients.",
  "money": [
   [
    "Net interest income",
-   "the largest part",
-   "Commercial, agricultural, real estate and consumer loans"
+   "about 80% of revenue",
+   "$142.2 million in the third quarter of 2026, up 79% after the MidWestOne deal"
   ],
   [
-   "Fees",
-   "smaller",
-   "Wealth management, mortgage and service fees"
+   "Noninterest income",
+   "about 20%",
+   "$32.2 million in the third quarter, including wealth management and mortgage"
   ],
   [
-   "Revenue",
-   "$392 million",
-   "Year 2025; net income $151 million"
+   "Net income",
+   "$63.7 million",
+   "Third quarter of 2026, or $2.96 per share; core EPS $3.15"
   ]
  ],
- "moat": "A community-bank model with local decision-making and a growing footprint through acquisitions.",
+ "moat": "A strong local brand, a high net interest margin of 4.19%, and a record of profitable acquisitions in the Upper Midwest.",
  "rivals": [
   "Associated Banc-Corp|ASB",
-  "Old National|ONB",
-  "First Interstate|FIBK"
+  "Old National Bancorp|ONB",
+  "Bank First|BFC"
  ],
  "risks": [
-  "Agricultural lending depends on farm incomes",
-  "Integration of acquired banks",
-  "Deposit competition",
-  "Interest rate changes squeeze margins"
+  "Integrating MidWestOne, which nearly doubled its size",
+  "Agricultural lending exposed to farm income",
+  "Regional concentration in the Upper Midwest",
+  "Competition for deposits"
  ],
- "watch": "Loan growth, credit quality, acquisitions and returns on equity.",
- "updated": "2026-12"
+ "opportunities": [
+  "Very high returns: core return on tangible equity of 22%",
+  "Margin expansion and cost savings from the merger",
+  "Buybacks"
+ ],
+ "watch": "Net interest margin, merger savings, credit and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Nicolet is one of the most profitable regional banks in the US. Third-quarter net income was $63.7 million, or $2.96 a share, and core EPS was $3.15, with a net interest margin of 4.19% and a core return on tangible equity of 22%. It completed the integration and systems conversion of MidWestOne during the quarter.",
+  "The MidWestOne deal, closed in February 2026, added about $6.1 billion of assets and expanded the bank into Iowa and the Twin Cities. Year-over-year comparisons therefore show large jumps; compared with the second quarter, core EPS rose from $2.99 to $3.15 on a wider margin and lower costs.",
+  "At about $158 a share and a market value near $3.3 billion, the stock trades at about 17 times trailing earnings, which include periods before the merger, and about 12 times analysts’ forward estimates. That premium to most regional banks reflects its unusually high returns."
+ ],
+ "bull": "Merger savings and a high margin keep returns well above peers, compounding book value quickly.",
+ "bear": "Integration problems or farm-credit losses erode the high returns that justify the premium."
 }

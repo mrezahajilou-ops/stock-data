@@ -1,41 +1,48 @@
 {
  "t": "AWR",
- "what": "American States Water owns Golden State Water, which supplies water to about one million people in California, Bear Valley Electric Service in the Big Bear area, and American States Utility Services, which runs water and wastewater systems on US military bases under long contracts.",
- "customers": "Households and businesses in California served at regulated rates, and the US government for military bases.",
+ "what": "American States Water owns Golden State Water, a regulated water utility serving about one million people in California, and Bear Valley Electric Service, a small electric utility. Its American States Utility Services unit runs water and wastewater systems on US military bases under long-term contracts.",
+ "customers": "Households and businesses in its California service areas, and the US government through contracts on military bases.",
  "money": [
   [
    "Water utility",
-   "the largest part",
-   "Regulated water service in California"
+   "about two-thirds of earnings",
+   "Golden State Water; rates set by the California Public Utilities Commission"
   ],
   [
-   "Contracted services",
-   "large",
-   "Water and wastewater systems at military bases"
+   "Contracted services (ASUS)",
+   "about one-sixth",
+   "Military base utility contracts; expected to add $0.63 to $0.67 per share in 2026"
   ],
   [
    "Electric utility",
    "small",
-   "Electricity in the Big Bear Lake area"
-  ],
-  [
-   "Revenue",
-   "$658 million",
-   "Year 2025; net income $130 million"
+   "Bear Valley Electric in the San Bernardino mountains"
   ]
  ],
- "moat": "Regulated local monopolies and 50-year contracts on military bases.",
+ "moat": "Regulated monopolies with approved returns on investment, plus 50-year military contracts that are rarely re-bid.",
  "rivals": [
+  "American Water Works|AWK",
   "California Water Service|CWT",
-  "SJW Group",
-  "American Water Works|AWK"
+  "SJW Group|HTO"
  ],
  "risks": [
-  "Rates are set by California regulators",
-  "Droughts and wildfires in California",
-  "Large spending on pipes and systems",
-  "Higher interest rates make utility shares less attractive to income investors"
+  "California regulators decide rates and allowed returns",
+  "Wildfire risk in its electric service area",
+  "Heavy capital spending that requires new shares and debt",
+  "Profit on military contracts can vary with costs and contract changes"
  ],
- "watch": "California rate cases, new military base contracts and dividend growth.",
- "updated": "2026-12"
+ "opportunities": [
+  "Steady rate increases from pipe and system investments",
+  "New military base contracts",
+  "One of the longest records of dividend increases among US companies"
+ ],
+ "watch": "Rate cases, capital spending, ASUS contract awards and dividend growth.",
+ "updated": "2026-12",
+ "view": [
+  "American States Water is a steady, slow-growing utility. Third-quarter EPS was $1.06, the same as a year earlier, or up $0.05 excluding swings in retirement plan investments. Year-to-date reported EPS rose 11%, helped by new water rates approved by California regulators.",
+  "Its regulated businesses are investing $185 million to $220 million in infrastructure this year, which raises the asset base on which it earns returns. The military base business, ASUS, is expected to contribute $0.63 to $0.67 a share in 2026, though it earned slightly less in the third quarter because of higher costs.",
+  "At about $90 a share and a market value near $3.6 billion, the stock trades at about 25 times trailing earnings with a dividend yield of about 2.3%. That premium multiple for a utility reflects its record of dividend growth and the stability of its earnings."
+ ],
+ "bull": "Rate base growth and new military contracts keep earnings and dividends rising steadily.",
+ "bear": "Tougher rate decisions or wildfire costs slow growth, and the premium valuation compresses."
 }

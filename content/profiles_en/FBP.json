@@ -1,35 +1,47 @@
 {
  "t": "FBP",
- "what": "First BanCorp is a bank holding company based in Puerto Rico. Its bank, FirstBank, offers consumer, mortgage, auto and commercial lending and deposits in Puerto Rico, the US and British Virgin Islands and Florida.",
- "customers": "Consumers and businesses in Puerto Rico, the Virgin Islands and Florida.",
+ "what": "First BanCorp is the holding company for FirstBank, the second-largest bank in Puerto Rico, which also operates in the US and British Virgin Islands and in Florida.",
+ "customers": "Households, small businesses and companies in Puerto Rico and the Virgin Islands, including auto, mortgage and consumer borrowers, and commercial clients in Florida.",
  "money": [
   [
-   "Puerto Rico banking",
-   "the largest part",
-   "Consumer, auto, mortgage and commercial lending"
+   "Net interest income",
+   "about 85% of revenue",
+   "$227.5 million in the third quarter of 2026; net interest margin 4.73%"
   ],
   [
-   "Florida and Virgin Islands",
-   "smaller",
-   "Commercial and consumer banking"
+   "Noninterest income",
+   "about 15%",
+   "$32.6 million in the third quarter"
   ],
   [
-   "Revenue",
-   "$1.00 billion",
-   "Year 2025; net income $345 million"
+   "Net income",
+   "$96.1 million",
+   "Third quarter of 2026, or $0.63 per share"
   ]
  ],
- "moat": "One of the two largest banks in Puerto Rico, with a strong deposit base in a concentrated market.",
+ "moat": "A leading share of deposits and loans in Puerto Rico, a concentrated market with only a few large banks, and very low-cost local deposits.",
  "rivals": [
   "Popular|BPOP",
   "OFG Bancorp|OFG"
  ],
  "risks": [
-  "Depends on Puerto Rico's economy and population trends",
-  "Hurricanes can disrupt the island economy",
-  "Consumer and auto loan losses can rise",
-  "Federal funding to Puerto Rico can change"
+  "Puerto Rico’s economy, population decline and hurricane risk",
+  "Consumer and auto credit losses rose to 55 basis points of loans",
+  "Funding costs are rising",
+  "Margin guidance has softened"
  ],
- "watch": "Loan growth, credit quality, net interest margin and capital returns.",
- "updated": "2026-12"
+ "opportunities": [
+  "Reconstruction spending and business investment in Puerto Rico",
+  "Commercial loan growth",
+  "Capital returns: 84% of third-quarter earnings returned to shareholders"
+ ],
+ "watch": "Net interest margin, consumer credit, loan growth and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "First BanCorp is one of the most profitable banks in the US. It earned $96.1 million, or $0.63 a share, in the third quarter, and its return on assets of 1.98% marked the 19th quarter in a row above 1.5%. That reflects Puerto Rico’s concentrated banking market and its low-cost deposit base.",
+  "Growth is slowing at the margin. Net interest income slipped to $227.5 million, management softened its margin outlook, and net charge-offs rose to 0.55% of loans, mainly in auto and consumer lending. Commercial lending is growing, and the bank keeps returning most of its earnings through dividends and buybacks.",
+  "At about $23 a share and a market value near $3.4 billion, the stock trades at about 10 times trailing earnings with a dividend yield of about 4.3%. That low multiple for a bank this profitable reflects the risks of depending on one island economy."
+ ],
+ "bull": "Puerto Rico’s economy keeps improving, credit stays stable and buybacks lift EPS.",
+ "bear": "An economic slowdown or storm raises credit losses and margins narrow."
 }

@@ -1,37 +1,48 @@
 {
  "t": "CNR",
- "what": "Core Natural Resources, formed by the 2025 merger of CONSOL Energy and Arch Resources, mines coal in the United States. It produces metallurgical coal for steelmaking and thermal coal for power plants, mainly from Appalachia, and owns stakes in two marine export terminals.",
- "customers": "Steelmakers and power plants in the US, Asia, Europe and other regions.",
+ "what": "Core Natural Resources mines coal in the United States. It was formed in January 2025 by the merger of CONSOL Energy and Arch Resources, and owns the large Pennsylvania Mining Complex, which produces high-energy thermal coal, and the Leer and Leer South mines in West Virginia, which produce coking coal for steelmaking. It also runs a coal export terminal in Baltimore.",
+ "customers": "Steelmakers in Asia, Europe and the Americas, power plants and industrial users in the US and abroad.",
  "money": [
   [
-   "Metallurgical coal",
-   "large",
-   "Coking coal sold to steelmakers"
+   "High CV thermal coal",
+   "the largest volume",
+   "Coal from the Pennsylvania Mining Complex, mostly for power plants and exports"
   ],
   [
-   "Thermal coal",
-   "large",
-   "Coal for power plants, much of it exported"
+   "Metallurgical coal",
+   "higher value",
+   "Coking coal from Leer and Leer South; realized about $120 per ton in the third quarter of 2026"
   ],
   [
    "Revenue",
-   "$4.17 billion",
-   "Year 2025, after the merger; net loss $153 million"
+   "$1.15 billion",
+   "Third quarter of 2026, up 14%; net income $9.0 million"
   ]
  ],
- "moat": "Large low-cost mines and its own export terminal capacity, which gives access to world markets.",
+ "moat": "Low-cost underground longwall mines producing premium coal, and its own export terminal, which keeps costs low on seaborne sales.",
  "rivals": [
-  "Alpha Metallurgical|AMR",
-  "Warrior Met Coal|HCC",
-  "Peabody|BTU",
-  "Alliance Resource|ARLP"
+  "Alpha Metallurgical Resources|AMR",
+  "Peabody Energy|BTU",
+  "Warrior Met Coal|HCC"
  ],
  "risks": [
-  "Coal prices swing with steel demand and energy markets",
-  "Power plants keep moving away from coal",
-  "Mine accidents and fires can halt production",
-  "Environmental rules and cleanup costs"
+  "Coal prices are volatile and set by global markets",
+  "Mining problems: geological conditions and contractor costs hurt the third quarter",
+  "Fires and accidents, such as the Leer South fire in 2025",
+  "Long-term decline in coal use for power"
  ],
- "watch": "Coal prices, export volumes, mine restarts and cash returns to shareholders.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher seaborne thermal and coking coal prices late in 2026",
+  "Rising US power demand from data centers",
+  "Large buybacks and dividends: $90 million returned in the third quarter"
+ ],
+ "watch": "Coal prices, cost per ton, production at Leer South, and cash returns.",
+ "updated": "2026-12",
+ "view": [
+  "Core Natural Resources had a weak quarter after a strong one. Third-quarter revenue rose 14% to $1.15 billion, but net income was only $9.0 million, or $0.18 a share, because geological problems, contractor costs and delayed shipments raised costs; adjusted EBITDA was $165.2 million. The second quarter had been lifted by $125.4 million of insurance proceeds from the Leer South fire.",
+  "Prices moved in its favor late in the year: management said seaborne thermal and coking coal prices strengthened through the third quarter and into October. The company keeps returning cash, with $90 million paid out in the third quarter, and its debt is modest at about $456 million against $428 million of cash.",
+  "At about $71 a share and a market value near $3.4 billion, the stock trades at about 12 times analysts’ forward earnings and below 5 times EBITDA. Low multiples are normal for coal producers, whose profits rise and fall with commodity prices; results depend on prices staying firm and on smoother mining."
+ ],
+ "bull": "Coal prices stay firm and mining improves, producing large free cash flow for buybacks and dividends.",
+ "bear": "Coal prices fall back and operational problems persist, cutting profits sharply."
 }

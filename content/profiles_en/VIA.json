@@ -1,32 +1,48 @@
 {
  "t": "VIA",
- "what": "Via Transportation sells software and services that run public transit. Its platform plans and schedules bus routes, operates on-demand shared rides, school bus routing and paratransit, and in some cities Via also operates the service itself.",
- "customers": "City and regional transit agencies, school districts, universities and companies, in the US and other countries.",
+ "what": "Via Transportation provides software and services for public transit. Cities and transit agencies use its platform to plan routes and schedules, run on-demand minibuses and paratransit, manage school buses and, in some cases, have Via operate entire transit networks.",
+ "customers": "868 cities, transit agencies, school districts and other public bodies, mostly in the United States, plus customers in Germany and other countries.",
  "money": [
   [
-   "Software and operations for transit",
-   "nearly all",
-   "Long-term contracts with public agencies"
+   "United States",
+   "about three-quarters of revenue",
+   "$110.2 million in the third quarter of 2026, up 42%"
+  ],
+  [
+   "Germany and rest of world",
+   "the rest",
+   "Germany $18.4 million in the quarter, roughly flat"
   ],
   [
    "Revenue",
-   "$434 million",
-   "Year 2025, up from $338 million in 2024; net loss $96 million"
+   "$143.5 million",
+   "Third quarter of 2026, up 31%; 98% recurring subscription fees"
   ]
  ],
- "moat": "Long contracts with hundreds of public agencies and data from millions of rides that improve routing.",
+ "moat": "A full-stack platform that combines planning software with operations, and long contracts with public agencies that rarely switch providers.",
  "rivals": [
-  "Uber|UBER",
+  "Uber Technologies|UBER",
   "Lyft|LYFT",
-  "Transdev",
-  "Trapeze"
+  "Tyler Technologies|TYL"
  ],
  "risks": [
-  "Depends on public transit budgets and government grants",
-  "Contracts can be rebid or cancelled",
-  "Still loss-making",
-  "Growth requires winning large city contracts"
+  "Still unprofitable on a GAAP basis: net loss of $18.8 million in the third quarter",
+  "Dependence on public budgets and transit funding",
+  "Slow growth in Germany",
+  "Currency costs from operations in Israel"
  ],
- "watch": "New agency contracts, revenue retention, margins and the path to profit.",
- "updated": "2026-12"
+ "opportunities": [
+  "Local ballot measures that will provide about $30 billion of transit funding",
+  "Network deals in which Via runs an entire transit system",
+  "First positive adjusted EBITDA quarter expected in the fourth quarter of 2026"
+ ],
+ "watch": "Revenue growth, customer count, network deals and the path to profit.",
+ "updated": "2026-12",
+ "view": [
+  "Via is a fast-growing transit software company that went public in 2025. Third-quarter revenue rose 31% to $143.5 million, faster than in the first two quarters, with US revenue up 42%; the customer count rose 22% to 868. Nearly all revenue is recurring subscription fees.",
+  "Losses are shrinking. The adjusted EBITDA loss narrowed to $3.2 million from $8.7 million a year earlier, and management guided to its first positive adjusted EBITDA quarter in the fourth quarter. On a GAAP basis it still lost $18.8 million in the third quarter. It holds about $323 million of cash and no debt.",
+  "At about $42 a share and a market value near $3.5 billion, the stock trades at about 6 times its annual revenue run rate of $574 million. That valuation assumes growth near 30% continues for years and that the company turns its growing revenue into real profit."
+ ],
+ "bull": "Cities keep moving transit operations onto Via’s platform, growth stays high and margins expand quickly.",
+ "bear": "Public budgets tighten, growth slows and the path to GAAP profit stretches out."
 }

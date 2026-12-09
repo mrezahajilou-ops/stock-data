@@ -1,42 +1,49 @@
 {
  "t": "POST",
- "what": "Post Holdings is a packaged food company. It makes breakfast cereals (Post, Malt-O-Meal, Honey Bunches of Oats), pet food (Rachael Ray Nutrish, Nature's Recipe), refrigerated potatoes and eggs through Michael Foods, and Bob Evans side dishes, plus cereals in the UK under Weetabix.",
- "customers": "Supermarkets, mass merchants and pet stores, and restaurants and food-service companies.",
+ "what": "Post Holdings is a consumer packaged goods holding company. It makes breakfast cereals such as Honey Bunches of Oats, Pebbles and Grape-Nuts, pet food through brands like Rachael Ray Nutrish and Kibbles ’n Bits, Weetabix in the UK, refrigerated side dishes such as Bob Evans, and egg and potato products for restaurants through Michael Foods.",
+ "customers": "Grocery and mass retailers such as Walmart, restaurant chains and foodservice distributors, and UK supermarkets.",
  "money": [
   [
    "Post Consumer Brands",
-   "the largest part",
-   "Cereal, pet food and peanut butter"
+   "about half of sales",
+   "Cereal and pet food; net sales $4.11 billion in fiscal 2026"
   ],
   [
    "Foodservice",
-   "large",
+   "about a quarter",
    "Eggs and potato products for restaurants and institutions"
   ],
   [
-   "Refrigerated retail and Weetabix",
-   "smaller",
-   "Side dishes, eggs and UK cereals"
-  ],
-  [
-   "Revenue",
-   "$8.12 billion",
-   "Fiscal year to September 2026; net income $317 million"
+   "Refrigerated Retail and Weetabix",
+   "the rest",
+   "Side dishes, sausage and UK cereal"
   ]
  ],
- "moat": "Leading brands in value cereal and eggs for food service, plus scale in manufacturing.",
+ "moat": "Leading positions in niche categories, low-cost manufacturing and a management team known for disciplined acquisitions and buybacks.",
  "rivals": [
   "General Mills|GIS",
-  "Kellanova",
-  "Conagra|CAG",
-  "TreeHouse Foods"
+  "Kellanova|K",
+  "Smucker|SJM",
+  "Cal-Maine Foods|CALM"
  ],
  "risks": [
-  "Cereal sales are falling as eating habits change",
-  "Bird flu outbreaks can cut egg supply",
-  "High debt from many acquisitions",
-  "Retailers push for lower prices"
+  "Cereal volumes are in long-term decline",
+  "Pet food volumes are falling",
+  "Egg prices normalizing after bird flu, which cuts Foodservice profit",
+  "High debt from acquisitions"
  ],
- "watch": "Cereal volumes, pet food growth, egg supply, debt and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Cost savings and plant closures",
+  "Large share buybacks: $100.3 million in the fourth quarter alone",
+  "Bolt-on acquisitions in categories it understands"
+ ],
+ "watch": "Volumes in cereal and pet food, egg pricing, and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Post Holdings is a cash machine run for per-share value rather than growth. Fiscal 2026 net sales were flat at $8.12 billion and net earnings were $316.6 million, but diluted EPS rose to $6.09 from $5.46 because buybacks shrank the share count. Free cash flow increased to $563.2 million.",
+  "The next year looks weaker. Management guided fiscal 2027 adjusted EBITDA to $1.45 billion to $1.50 billion, below fiscal 2026, as egg prices normalize after bird flu and pet food volumes fall. Fourth-quarter sales dropped 13%, partly because of the sale of the pasta and Crystal Farms businesses.",
+  "At about $79 a share and a market value near $3.4 billion, the stock trades at about 13 times trailing earnings and about 6 times free cash flow, a low multiple that reflects slow-shrinking categories and heavy debt. Shareholder returns depend largely on buybacks and on management’s acquisition choices."
+ ],
+ "bull": "Cost cuts and steady buybacks keep EPS rising even with flat sales.",
+ "bear": "Volume declines in cereal and pet food accelerate and debt limits buybacks."
 }

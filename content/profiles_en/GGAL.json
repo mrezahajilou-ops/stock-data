@@ -1,37 +1,48 @@
 {
  "t": "GGAL",
- "what": "Grupo Financiero Galicia is an Argentine financial holding company. Its main subsidiary, Banco Galicia, is one of Argentina's largest private banks, and the group also runs consumer credit, insurance, asset management and digital banking businesses.",
- "customers": "Individuals, small businesses and large companies across Argentina.",
+ "what": "Grupo Financiero Galicia is one of Argentina’s largest private financial groups. It owns Banco Galicia, the Naranja X credit card and fintech business, Galicia Asset Management, which runs the Fima mutual funds, and Galicia Seguros, an insurer. It bought HSBC’s Argentine operations in 2024.",
+ "customers": "Millions of Argentine households and businesses that use its bank accounts, loans, credit cards, digital wallet, funds and insurance.",
  "money": [
   [
    "Banco Galicia",
    "the largest part",
-   "Loans, deposits, payments and cards for consumers and companies"
+   "Net income of ARS 134.9 billion in the third quarter of 2026"
   ],
   [
-   "Consumer finance and insurance",
-   "smaller",
-   "Credit cards and personal loans for lower-income customers, insurance and asset management"
+   "Naranja X, asset management and insurance",
+   "the rest",
+   "Naranja X earned ARS 29.3 billion and asset management ARS 48.5 billion in the quarter"
   ],
   [
-   "Revenue",
-   "$5.27 billion",
-   "Year 2025; net income $131 million, down from $1.0 billion in 2024"
+   "Net income",
+   "ARS 229 billion",
+   "Third quarter of 2026, down 16% from the second quarter; ROE 9.3%"
   ]
  ],
- "moat": "One of the largest branch and digital networks among Argentina's private banks, with a large deposit base and a well-known brand.",
+ "moat": "A leading deposit and customer base in Argentina, strong digital channels through Naranja X, and scale gained from buying HSBC Argentina.",
  "rivals": [
   "Banco Macro|BMA",
   "BBVA Argentina|BBAR",
-  "Grupo Supervielle|SUPV",
-  "Santander Argentina"
+  "Banco Santander|SAN"
  ],
  "risks": [
-  "Results depend heavily on Argentina's economy, inflation and currency",
-  "Government rules on interest rates, the exchange rate and bank capital can change quickly",
-  "Loan losses can rise fast when the economy weakens",
-  "Figures in dollars move sharply with the peso"
+  "Argentina’s economy, inflation and currency policy dominate results",
+  "Bad loans rose sharply in consumer lending; Naranja X’s non-performing loan ratio was 17.8%",
+  "Lower interest rates are squeezing margins: net interest income fell 13% from the second quarter",
+  "Results are reported in inflation-adjusted pesos, which makes comparisons difficult"
  ],
- "watch": "Argentine inflation and the peso, loan growth, loan losses and the return on equity.",
- "updated": "2026-12"
+ "opportunities": [
+  "Loan growth if Argentina’s economy stabilizes and credit demand returns",
+  "Lower costs after integrating HSBC Argentina; the efficiency ratio improved to 39.4%",
+  "Growth in funds and insurance as savers move into investments"
+ ],
+ "watch": "Asset quality, loan growth, ROE and Argentina’s inflation and interest rates.",
+ "updated": "2026-12",
+ "view": [
+  "Galicia’s results show a bank adjusting to a calmer but less profitable Argentina. Third-quarter net income was ARS 229 billion, a large recovery from a loss a year earlier but 16% below the second quarter, and the annualized return on equity was 9.3%. Net interest income fell 13% from the second quarter as loan and bond yields declined with inflation.",
+  "Costs and credit are improving. After integrating HSBC Argentina, expenses fell 31% from a year earlier and the efficiency ratio improved to 39.4%. Loan loss provisions fell 12% from the second quarter, though consumer credit remains weak, especially at Naranja X.",
+  "At about $27 per ADS and a market value near $4.3 billion, the stock trades below its book value. Its value depends far more on Argentina’s economy than on the bank’s own decisions: inflation, interest rates, the peso and loan demand will decide whether ROE can return to the mid-teens."
+ ],
+ "bull": "Argentina’s stabilization brings strong loan growth and better credit, lifting returns well above current levels.",
+ "bear": "Economic or currency shocks return, bad loans rise again and profitability stays low."
 }

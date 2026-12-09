@@ -1,32 +1,48 @@
 {
  "t": "LEGN",
- "what": "Legend Biotech develops and makes cell therapies for cancer. Its main product, Carvykti (cilta-cel), is a CAR-T therapy for multiple myeloma that it sells together with Johnson & Johnson's Janssen, and it works on further cell therapies for blood cancers, solid tumors and other diseases.",
- "customers": "Hospitals and specialized cancer centers treating patients with multiple myeloma, with sales shared with Janssen.",
+ "what": "Legend Biotech is a cell therapy company that co-developed and sells CARVYKTI, a CAR-T treatment for multiple myeloma, a blood cancer, in partnership with Johnson & Johnson. It also develops other CAR-T and in vivo cell therapies.",
+ "customers": "Patients with multiple myeloma treated at specialized cancer centers, mostly in the US, Europe and China, with costs covered by insurers and health systems.",
  "money": [
   [
-   "Carvykti collaboration",
-   "nearly all",
-   "Legend's share of Carvykti sales and related income"
+   "CARVYKTI collaboration revenue",
+   "nearly all revenue",
+   "$353.2 million in the third quarter of 2026; global net trade sales of about $710 million, up 36%"
   ],
   [
-   "Revenue",
-   "$1.03 billion",
-   "Year 2025, up from $627 million in 2024; net loss $297 million"
+   "License revenue",
+   "small",
+   "Payments from Novartis and other partners"
+  ],
+  [
+   "Net income",
+   "$51.7 million",
+   "Third quarter of 2026, against a loss of $39.6 million a year earlier"
   ]
  ],
- "moat": "Carvykti's strong clinical results in multiple myeloma and the specialized manufacturing that CAR-T therapies require.",
+ "moat": "CARVYKTI’s strong data, including half of patients in one study alive and progression-free five years after a single infusion, and J&J’s global commercial reach.",
  "rivals": [
-  "Bristol Myers Squibb (Abecma)|BMY",
-  "Arcellx",
-  "Johnson & Johnson bispecific antibodies|JNJ",
-  "Pfizer"
+  "Bristol-Myers Squibb|BMY",
+  "Arcellx|ACLX",
+  "Gilead Sciences|GILD"
  ],
  "risks": [
-  "Depends almost entirely on one product",
-  "Manufacturing capacity limits how many patients can be treated",
-  "Competition from off-the-shelf bispecific antibodies",
-  "Profit split with Janssen and costs of building plants"
+  "Competition from other CAR-T and bispecific antibody treatments",
+  "Manufacturing capacity and complexity",
+  "Profits are shared with J&J",
+  "Management has said 2027 sales estimates look high"
  ],
- "watch": "Carvykti sales and manufacturing capacity, use in earlier lines of treatment, and the path to profit.",
- "updated": "2026-12"
+ "opportunities": [
+  "Use in earlier lines of treatment, now recommended in updated guidelines",
+  "Fast growth outside the US: up 86% in the third quarter",
+  "Pipeline including in vivo CAR-T"
+ ],
+ "watch": "CARVYKTI sales, profitability and earlier-line use.",
+ "updated": "2026-12",
+ "view": [
+  "Legend Biotech has reached profitability on the back of CARVYKTI. Global net trade sales rose 36% to about $710 million in the third quarter, revenue rose 32% to $359.5 million and the company earned $51.7 million against a loss a year earlier. Part of the improvement came from a $24 million one-time credit in stock-based pay.",
+  "Long-term data are strong: half of patients in one study remained alive and progression-free five years after a single infusion, and updated US guidelines recommend referring patients for T-cell therapy at first relapse. Management expects double-digit sales growth in 2027 but said current consensus for that year looks high.",
+  "At about $17 a share and a market value near $3.3 billion, the stock trades at about 2.4 times trailing revenue. That modest multiple reflects competition in myeloma, profit sharing with J&J and uncertainty about how fast CARVYKTI can grow from here."
+ ],
+ "bull": "Earlier-line use and global growth keep CARVYKTI sales rising and profits growing.",
+ "bear": "Competing therapies slow growth and the company’s profits stay thin."
 }

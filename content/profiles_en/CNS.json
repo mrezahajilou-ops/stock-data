@@ -1,32 +1,48 @@
 {
  "t": "CNS",
- "what": "Cohen & Steers is an investment manager specializing in real assets and income: listed real estate (REITs), preferred securities, infrastructure, resource equities and commodities, offered through mutual funds, closed-end funds, ETFs and accounts for institutions.",
- "customers": "Individual investors through advisers and brokers, and pension funds, endowments and other institutions worldwide.",
+ "what": "Cohen & Steers is an asset manager specializing in real assets: listed real estate (REITs), infrastructure, preferred securities, commodities and natural resources. It manages mutual funds, closed-end funds, active ETFs and accounts for institutions.",
+ "customers": "Individual investors through financial advisers and brokers, and institutions such as pension funds, endowments and sovereign wealth funds.",
  "money": [
   [
-   "Management fees",
-   "nearly all",
-   "Fees on assets in its funds and accounts"
+   "Wealth vehicles (open-end funds and ETFs)",
+   "about half of assets",
+   "$47.7 billion at September 2026"
   ],
   [
-   "Revenue",
-   "$556 million",
-   "Year 2025; net income $153 million"
+   "Institutional accounts",
+   "about 38%",
+   "$36.2 billion"
+  ],
+  [
+   "Closed-end funds",
+   "the rest",
+   "Permanent capital that does not face redemptions"
   ]
  ],
- "moat": "A long record and well-known name in listed real estate and preferred securities.",
+ "moat": "One of the oldest and best-known specialists in listed real estate, with a strong long-term performance record and a brand among financial advisers.",
  "rivals": [
   "T. Rowe Price|TROW",
   "Franklin Resources|BEN",
-  "Artisan Partners|APAM",
-  "Janus Henderson"
+  "Invesco|IVZ"
  ],
  "risks": [
-  "Fees fall when real estate and income markets drop",
-  "Investors moving to cheaper index funds",
-  "Higher interest rates can hurt REITs and preferred stocks",
-  "Outflows from actively managed funds"
+  "Real estate and income investments fall out of favor when interest rates rise",
+  "Market declines reduce assets and fees: assets fell to $95.9 billion from $100 billion in the third quarter",
+  "Industry fee pressure from passive funds",
+  "Concentration in real estate strategies"
  ],
- "watch": "Assets under management, fund flows, fee rates and new ETF and private real estate products.",
- "updated": "2026-12"
+ "opportunities": [
+  "Investment performance improved sharply in the third quarter",
+  "Active ETFs growing quickly",
+  "Demand for real assets and private real estate"
+ ],
+ "watch": "Assets under management, net flows, fee rates and investment performance.",
+ "updated": "2026-12",
+ "view": [
+  "Cohen & Steers’s results follow the value of real estate and income securities. Assets under management were $95.9 billion at the end of September, up 5.6% from a year earlier but down from $100 billion in June because of the market decline in September. Third-quarter revenue rose about 11% to $157 million.",
+  "Investment performance, which drives flows, improved sharply: 74% of assets beat their benchmarks in the quarter, up from 40% in the second quarter. The company keeps costs under control, with an adjusted operating margin of 37.2%, and pays a dividend that yields about 4%.",
+  "At about $67 a share and a market value near $3.5 billion, the stock trades at about 21 times trailing earnings. That is above many asset managers and reflects its specialist brand; results depend heavily on interest rates and demand for real estate investments."
+ ],
+ "bull": "Falling rates revive demand for real estate and income funds, lifting assets and fees.",
+ "bear": "Higher rates keep real assets out of favor and assets drift lower."
 }

@@ -1,36 +1,47 @@
 {
  "t": "TKC",
- "what": "Turkcell is Türkiye's largest mobile operator. It provides mobile and fixed broadband, TV and digital services, runs data centers and cloud services, and owns Paycell for payments. It had 46.2 million subscribers at the end of 2025, with smaller operations in Belarus and Northern Cyprus.",
- "customers": "Consumers and businesses in Türkiye, and some in Belarus and Northern Cyprus.",
+ "what": "Turkcell is Turkey’s largest mobile operator. It also provides fiber broadband and TV, runs data centers and cloud services, and owns Techfin businesses including Paycell, a payments company, and Financell, a consumer lender. It launched 5G in Turkey in 2026.",
+ "customers": "Tens of millions of Turkish mobile and home internet customers, businesses buying data center, cloud and digital services, and merchants using Paycell.",
  "money": [
   [
-   "Turkcell Türkiye",
-   "the largest part",
-   "Mobile, fixed broadband, TV and digital services"
+   "Mobile and fixed services in Turkey",
+   "most of revenue",
+   "Strong postpaid growth: 701,000 new postpaid lines in the third quarter of 2026"
   ],
   [
-   "Techfin and international",
-   "smaller",
-   "Paycell payments, financing and operations outside Türkiye"
+   "Techfin and digital business services",
+   "growing",
+   "Paycell revenue up 22.7%; data center and cloud growing quickly"
   ],
   [
    "Revenue",
-   "$4.28 billion",
-   "Year 2024 (latest year in our data); net income $604 million"
+   "TRY 82 billion",
+   "Third quarter of 2026, up 6.2% in inflation-adjusted terms; EBITDA margin 44.2%"
   ]
  ],
- "moat": "The leading mobile network and brand in Türkiye, with the most subscribers and broad spectrum holdings.",
+ "moat": "The largest mobile network and customer base in Turkey, valuable spectrum including 5G, and a broad digital ecosystem.",
  "rivals": [
-  "Türk Telekom",
-  "Vodafone Türkiye|VOD",
-  "VEON|VEON"
+  "Vodafone|VOD",
+  "Telefonica|TEF"
  ],
  "risks": [
-  "Very high inflation and a weak lira in Türkiye",
-  "Spectrum auctions require large payments",
-  "Government regulation of prices and services",
-  "Results reported in dollars swing with the currency"
+  "High inflation and a weak lira cut results when measured in dollars",
+  "Currency losses on foreign debt",
+  "Regulation and taxes in Turkey",
+  "Competition with Vodafone Turkey and Türk Telekom"
  ],
- "watch": "Real (inflation-adjusted) revenue growth, average revenue per user, spending on 5G spectrum and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "5G services launched in 2026",
+  "Data center and cloud demand",
+  "Payments and consumer lending through Paycell and Financell"
+ ],
+ "watch": "Real revenue growth, EBITDA margin, the lira and inflation.",
+ "updated": "2026-12",
+ "view": [
+  "Turkcell keeps growing in real terms despite a difficult economy. Third-quarter revenue rose 6.2% after adjusting for inflation to TRY 82 billion, and the EBITDA margin improved to 44.2%. Net income fell 3.8% to TRY 6.7 billion, mainly because of currency losses, partly offset by monetary gains and lower taxes.",
+  "Growth is broad. Postpaid customers keep rising, Techfin revenue grew 8.9% with a much higher margin, and Paycell now earns most of its revenue outside the Turkcell group. The company launched 5G in 2026 and pays out part of its profit as dividends.",
+  "At about $4 per ADS and a market value near $3.5 billion, the stock trades at about 7 times trailing earnings and about 2 times EV/EBITDA, low multiples that reflect the risks of investing in Turkey: inflation, a weakening lira and policy surprises. For dollar-based investors, results depend as much on the currency as on the business."
+ ],
+ "bull": "Turkey’s inflation falls and the lira stabilizes, letting Turkcell’s real growth show through in dollar terms.",
+ "bear": "Inflation and currency weakness continue, eroding dollar returns despite solid operations."
 }

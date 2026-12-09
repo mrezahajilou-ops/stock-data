@@ -1,32 +1,48 @@
 {
  "t": "CVBF",
- "what": "CVB Financial is the holding company for Citizens Business Bank, one of the largest banks based in Southern California. It focuses on lending to and taking deposits from small and mid-sized businesses, including dairy and agricultural customers in California's Central Valley.",
- "customers": "Small and mid-sized businesses, their owners and professionals, mainly in Southern and Central California.",
+ "what": "CVB Financial is the holding company for Citizens Business Bank, one of the largest banks headquartered in California, based in Ontario in the Inland Empire. It focuses on business banking for small and mid-sized companies, and bought Heritage Bank of Commerce in Silicon Valley in April 2026.",
+ "customers": "Small and mid-sized businesses, real estate owners, dairy and agribusiness customers, and their owners across California.",
  "money": [
   [
    "Net interest income",
-   "nearly all",
-   "Loans to businesses and commercial real estate, funded mostly by business deposits"
+   "most of revenue",
+   "$179.1 million in the third quarter of 2026, up 55% after the Heritage deal"
   ],
   [
-   "Revenue",
-   "$515 million",
-   "Year 2025; net income $209 million"
+   "Fee income",
+   "small",
+   "Deposit fees, wealth management and other services"
+  ],
+  [
+   "Net earnings",
+   "$78.1 million",
+   "Third quarter of 2026, or $0.44 per share; 198 consecutive profitable quarters"
   ]
  ],
- "moat": "A large base of low-cost business deposits and decades of relationship banking in its home region.",
+ "moat": "Very low-cost deposits: noninterest-bearing deposits are 53.5% of the total, which keeps its funding cost under 1%.",
  "rivals": [
   "East West Bancorp|EWBC",
-  "Banc of California|BANC",
-  "Cathay General|CATY",
-  "Western Alliance|WAL"
+  "Westamerica Bancorporation|WABC",
+  "Banc of California|BANC"
  ],
  "risks": [
-  "Commercial real estate loans can sour in a downturn",
-  "Loan growth has been slow",
-  "Falling interest rates can squeeze margins",
-  "Concentration in California's economy"
+  "Loan demand weakened in the third quarter",
+  "Unrealized losses on securities rose by $115.5 million as rates increased",
+  "Commercial real estate exposure in California",
+  "Integrating Heritage Bank of Commerce"
  ],
- "watch": "Loan growth, deposit costs, credit quality and acquisitions.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher margins as more of its assets shift into loans",
+  "Cost savings from the Heritage acquisition",
+  "Share buybacks"
+ ],
+ "watch": "Net interest margin, loan growth, deposit costs and credit quality.",
+ "updated": "2026-12",
+ "view": [
+  "CVB Financial is one of the steadiest banks in the US: the third quarter of 2026 was its 198th profitable quarter in a row. Net earnings rose to $78.1 million, or $0.44 a share, from $48.3 million in the second quarter, when Heritage merger costs were larger, and the net interest margin rose to 3.89%.",
+  "Its strength is funding: more than half its deposits pay no interest, so its cost of funds was just 0.96%. The Heritage acquisition, closed in April 2026, raised total assets to $20.5 billion. The weak spots were slower loan originations and larger unrealized losses on its securities as rates rose.",
+  "At about $21 a share and a market value near $3.6 billion, the stock trades at about 13 times trailing earnings and about 11 times analysts’ forward estimates, with a dividend yield of about 3.9%. Those levels are normal for a conservative regional bank; the main questions are loan demand and California commercial real estate."
+ ],
+ "bull": "The Heritage deal and low-cost deposits lift returns while credit stays clean.",
+ "bear": "Loan demand stays weak and rate moves hurt the securities book and margins."
 }

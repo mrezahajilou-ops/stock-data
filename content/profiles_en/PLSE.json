@@ -1,32 +1,48 @@
 {
  "t": "PLSE",
- "what": "Pulse Biosciences is a medical device company developing nanosecond pulsed-field ablation, a way to destroy targeted tissue with extremely short electrical pulses instead of heat. It is developing systems for treating heart rhythm disorders such as atrial fibrillation and for soft tissue such as thyroid nodules.",
- "customers": "Not yet broadly selling. Future customers would be cardiologists, cardiac surgeons and other specialists in hospitals.",
+ "what": "Pulse Biosciences is a medical device company developing nanosecond pulsed field ablation (nsPFA), a way of using very short electrical pulses to destroy targeted tissue without heat. It is testing a catheter and a surgical clamp to treat atrial fibrillation and also sells a system for soft-tissue ablation.",
+ "customers": "Cardiac electrophysiologists and heart surgeons treating atrial fibrillation, and surgeons ablating benign thyroid nodules and other soft tissue.",
  "money": [
   [
-   "Revenue",
-   "none yet",
-   "Products are still in clinical development"
+   "Product sales",
+   "almost none",
+   "About $1 million of revenue over the last twelve months"
+  ],
+  [
+   "Pipeline",
+   "the main value",
+   "nPulse cardiac catheter and NanoClamp-AF surgical clamp, both in pivotal studies"
   ],
   [
    "Net loss",
-   "$73 million",
-   "Year 2025, funded by investors"
+   "about $84 million",
+   "Last twelve months to September 2026"
   ]
  ],
- "moat": "Patents on its nanosecond pulse technology, which aims to avoid the heat damage of older ablation methods.",
+ "moat": "Patented nanosecond pulse technology that may cause less damage to nearby tissue than other ablation methods, with FDA Breakthrough Device designation for its cardiac clamp.",
  "rivals": [
-  "Medtronic|MDT",
   "Boston Scientific|BSX",
-  "Johnson & Johnson MedTech|JNJ",
+  "Medtronic|MDT",
   "AtriCure|ATRC"
  ],
  "risks": [
-  "Products still need FDA clearance or approval for their main uses",
-  "Large companies already sell pulsed-field ablation systems for the heart",
-  "Losses continue until sales begin",
-  "Clinical results may not match expectations"
+  "Almost no revenue and continuing losses",
+  "Competition from large companies that already sell pulsed field ablation systems",
+  "Clinical trials may not show clear advantages",
+  "Approval and reimbursement timelines are uncertain"
  ],
- "watch": "Clinical trial results, FDA decisions on its cardiac and soft-tissue systems, and cash runway.",
- "updated": "2026-12"
+ "opportunities": [
+  "Pivotal trials for both cardiac products",
+  "Early European data showing about 90% freedom from atrial arrhythmia at 12 months",
+  "A fast-growing market for pulsed field ablation in atrial fibrillation"
+ ],
+ "watch": "Pivotal trial results, FDA submissions and cash burn.",
+ "updated": "2026-12",
+ "view": [
+  "Pulse Biosciences is valued entirely on its technology, not its sales. It received FDA approval to start pivotal studies of both its nPulse cardiac catheter and its NanoClamp-AF surgical clamp, and early European data for the catheter showed about 90% of patients free of atrial arrhythmia after a year.",
+  "The company has almost no revenue and lost about $84 million over the last twelve months. It enters a market where Boston Scientific, Medtronic and Johnson & Johnson already sell pulsed field ablation systems, so it needs to show clear advantages in safety, speed or durability to win share.",
+  "At about $50 a share and a market value near $3.6 billion, the stock has no sales or earnings multiple. Investors are betting on positive pivotal data and FDA approvals in a large and growing market; failure in either trial would hit the valuation hard."
+ ],
+ "bull": "Pivotal trials succeed and nsPFA wins a meaningful share of the atrial fibrillation market.",
+ "bear": "Trials fail to show clear benefits and larger competitors keep the market."
 }

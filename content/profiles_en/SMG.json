@@ -1,36 +1,47 @@
 {
  "t": "SMG",
- "what": "Scotts Miracle-Gro is the largest US maker of lawn and garden products, with brands such as Scotts lawn care, Miracle-Gro plant food and soil, Ortho pest control and Roundup for home use. Its Hawthorne unit sells hydroponics supplies.",
- "customers": "Home improvement and mass retailers such as Home Depot, Lowe's and Walmart, and the homeowners who shop there.",
+ "what": "Scotts Miracle-Gro is North America’s leading maker of consumer lawn and garden products, including Scotts grass seed and fertilizer, Miracle-Gro soils and plant food, Ortho pest control and Roundup for home use. It has exited most of its Hawthorne hydroponics business.",
+ "customers": "Homeowners and gardeners buying through Home Depot, Lowe’s, Walmart and other retailers, mostly in the spring season.",
  "money": [
   [
-   "U.S. Consumer",
-   "the largest part",
-   "Lawn, garden, soil and pest-control products"
+   "US Consumer",
+   "nearly all revenue",
+   "Lawn food, grass seed, soils, plant food and controls"
   ],
   [
-   "Hawthorne",
-   "smaller",
-   "Hydroponics and indoor growing supplies"
-  ],
-  [
-   "Revenue",
+   "Net sales",
    "$3.29 billion",
-   "Fiscal year to September 2026; net income $104 million"
+   "Fiscal year to September 2026, up 1%"
+  ],
+  [
+   "Adjusted EPS",
+   "$4.48",
+   "Fiscal 2026; fiscal 2027 guidance $4.70 to $4.90"
   ]
  ],
- "moat": "Leading brands and strong positions with the largest home and garden retailers.",
+ "moat": "The best-known brands in lawn and garden care, with leading shelf space at the big home improvement chains.",
  "rivals": [
   "Central Garden & Pet|CENT",
-  "Spectrum Brands|SPB",
-  "Tractor Supply|TSCO"
+  "Spectrum Brands|SPB"
  ],
  "risks": [
-  "Sales depend on spring weather",
-  "A few large retailers account for most sales",
-  "Debt remains high after losses in Hawthorne",
-  "Urea and other input costs"
+  "Weather drives sales: a cold or wet spring can hurt the whole year",
+  "Debt: net leverage of 3.89 times EBITDA",
+  "Retailers holding more inventory, which slows orders",
+  "About $100 million of commodity cost pressure in fiscal 2027"
  ],
- "watch": "Spring season sales, margins, debt reduction and the future of Hawthorne.",
- "updated": "2026-12"
+ "opportunities": [
+  "Gross margin gains from supply chain savings",
+  "Price increases and new products",
+  "Debt reduction toward 3.0 to 3.5 times leverage by fiscal 2029"
+ ],
+ "watch": "Spring sales, gross margin, retailer inventories and debt reduction.",
+ "updated": "2026-12",
+ "view": [
+  "Scotts Miracle-Gro is slowly repairing itself after the hydroponics bust. Fiscal 2026 sales grew 1% to $3.29 billion, gross margin rose by a point to about 32%, adjusted EPS reached $4.48 and net leverage fell to 3.89 times after it repaid $250 million of notes. The fourth quarter is always a loss because almost nothing is sold in the off-season.",
+  "Management guides fiscal 2027 adjusted EPS of $4.70 to $4.90 on sales growth of 2% to 4%, relying on pricing, cost savings and an acquisition, while facing about $100 million of commodity cost pressure and retailers that are holding extra inventory.",
+  "At about $59 a share and a market value near $3.4 billion, the stock trades at about 18 times trailing GAAP earnings and about 12 times guided adjusted EPS, with a dividend yield of about 4.4%. Results depend on spring weather, retailer orders and continued debt reduction."
+ ],
+ "bull": "Margins keep improving, debt falls and steady growth lifts earnings toward past highs.",
+ "bear": "A bad spring or cost inflation hits sales while high debt limits room to respond."
 }

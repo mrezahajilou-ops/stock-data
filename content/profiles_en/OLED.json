@@ -1,36 +1,47 @@
 {
  "t": "OLED",
- "what": "Universal Display develops and licenses phosphorescent OLED technology and sells the light-emitting materials used to make OLED screens more energy efficient.",
- "customers": "Display makers such as Samsung Display, LG Display and BOE, who supply screens for phones, TVs, laptops and cars.",
+ "what": "Universal Display develops and licenses phosphorescent OLED technology and sells the organic emitter materials used in OLED screens. Display makers such as Samsung, LG and BOE pay it for materials and royalties when they make screens for phones, TVs, laptops, watches and car displays.",
+ "customers": "Display manufacturers in South Korea, China and Japan, mainly Samsung Display, LG Display and BOE, which supply Apple, Samsung and other device makers.",
  "money": [
   [
    "Material sales",
-   "the largest part",
-   "Phosphorescent emitter materials"
+   "about half of revenue",
+   "$79.7 million in the third quarter of 2026, down from $82.6 million"
   ],
   [
-   "Royalties and licenses",
-   "large",
-   "Fees for using its patented technology"
+   "Royalty and license fees",
+   "about half",
+   "$75.5 million in the third quarter, up from $53.3 million"
   ],
   [
    "Revenue",
-   "$651 million",
-   "Year 2025; net income $242 million"
+   "$160.4 million",
+   "Third quarter of 2026, up 15%; 2026 guidance near the low end of $630 million to $670 million"
   ]
  ],
- "moat": "A large patent portfolio and materials that are hard to replace in OLED production, with high profit margins.",
+ "moat": "Thousands of patents in phosphorescent OLED, long-term license agreements with every major display maker, and materials that are hard to replace once qualified.",
  "rivals": [
-  "Merck KGaA",
-  "Idemitsu Kosan",
-  "Duksan"
+  "Merck KGaA|MKKGY",
+  "Samsung Electronics|SSNLF"
  ],
  "risks": [
-  "A few display makers account for most of its sales",
-  "Smartphone and TV demand moves in cycles",
-  "Patent expirations and challenges",
-  "A long-awaited blue phosphorescent material still has to reach production"
+  "Dependence on a few large customers, especially Samsung Display",
+  "Margin pressure: material sales gross margin fell to 50% from 60%",
+  "Delays in commercializing phosphorescent blue",
+  "Weak demand for phones and consumer electronics"
  ],
- "watch": "OLED panel capacity growth, sales to its largest customers and progress on blue phosphorescent materials.",
- "updated": "2026-12"
+ "opportunities": [
+  "New OLED factories for laptops and tablets (Gen 8.6 lines)",
+  "Foldable phones, including Apple’s first",
+  "Phosphorescent blue, which could make OLED screens much more efficient"
+ ],
+ "watch": "Material sales, royalty revenue, customer capacity plans and progress on blue.",
+ "updated": "2026-12",
+ "view": [
+  "Universal Display is a highly profitable technology licensor in a slow-growing market. Third-quarter revenue rose 15% to $160.4 million because royalty fees jumped, while material sales slipped and the margin on materials fell to 50% from 60%. Net income was $78.9 million, including a $28.9 million investment gain; excluding it, adjusted net income was $56.2 million.",
+  "Growth over the past five years has been slow, and management expects 2026 revenue near the low end of its $630 million to $670 million range, with margin pressure continuing into 2027. The long-term case rests on more OLED screens in laptops, tablets and foldables, and on its phosphorescent blue material.",
+  "At about $75 a share and a market value near $3.4 billion, the stock trades at about 15 times trailing earnings and about 16 times analysts’ forward estimates, with a dividend yield of about 2.7% and $433 million of cash. That is a modest multiple for a business with very high margins, which reflects slow growth and dependence on a few customers."
+ ],
+ "bull": "OLED spreads to laptops and foldables and blue reaches commercial use, lifting growth again.",
+ "bear": "Customer pricing pressure and weak electronics demand keep revenue flat and margins falling."
 }

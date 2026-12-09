@@ -1,37 +1,48 @@
 {
  "t": "UCB",
- "what": "United Community Banks is a regional bank holding company based in Greenville, South Carolina. Through United Community Bank it serves customers in Georgia, South Carolina, North Carolina, Tennessee, Florida and Alabama, and it lends nationally through government-backed small business (SBA/USDA) loans and equipment finance. It had $28.0 billion of assets at the end of 2025.",
- "customers": "Consumers, small and mid-sized businesses and commercial real estate borrowers in the Southeast.",
+ "what": "United Community Banks is a regional bank based in Greenville, South Carolina, with branches across the Southeast in Georgia, the Carolinas, Tennessee, Florida and Alabama. It serves businesses and households with loans, deposits, wealth management and SBA lending.",
+ "customers": "Small and mid-sized businesses, commercial real estate borrowers, and households in fast-growing Southeastern markets.",
  "money": [
   [
    "Net interest income",
-   "the largest part",
-   "The gap between interest earned on loans and paid on deposits"
+   "most of revenue",
+   "Net interest margin of 3.68% in the third quarter of 2026"
   ],
   [
-   "Fees",
-   "smaller",
-   "Mortgage banking, wealth management and service charges"
+   "Noninterest income",
+   "the rest",
+   "$40.7 million of operating fee income in the third quarter"
   ],
   [
-   "Revenue",
-   "$1.06 billion",
-   "Year 2025; net income $328 million"
+   "Operating net income",
+   "$93.7 million",
+   "Third quarter of 2026, or $0.77 per share; GAAP result was a net loss of $139.7 million because of one-off actions"
   ]
  ],
- "moat": "A dense branch network in fast-growing Southeast markets and a record of growing through small bank acquisitions.",
+ "moat": "A large deposit base in growing Southeastern markets, strong capital and a long record of bolt-on bank acquisitions.",
  "rivals": [
   "Pinnacle Financial|PNFP",
   "SouthState|SSB",
-  "Synovus",
-  "Hancock Whitney|HWC"
+  "Synovus Financial|SNV"
  ],
  "risks": [
-  "Commercial real estate loans can sour in a downturn",
-  "Lower interest rates can squeeze net interest margins",
-  "Competition for deposits from larger banks and online lenders",
-  "Integrating acquired banks"
+  "Commercial real estate lending is a large part of its loan book",
+  "Margins can narrow if interest rates fall",
+  "Integrating acquired banks such as Peach State",
+  "Competition for deposits from larger banks"
  ],
- "watch": "Net interest margin, deposit costs, loan growth, credit quality and further acquisitions.",
- "updated": "2026-12"
+ "opportunities": [
+  "Core loan growth of nearly 10% annualized in the third quarter",
+  "A cleaner, higher-yielding balance sheet after selling Navitas and restructuring its securities",
+  "Share buybacks and a rising dividend"
+ ],
+ "watch": "Net interest margin, loan growth, credit costs and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "United Community reshaped its balance sheet in the third quarter of 2026. It sold its Navitas equipment finance business for $2.0 billion in cash, sold long-dated securities with a $2.5 billion cost basis to reinvest at higher yields, and completed the Peach State Bank acquisition. Those moves produced a GAAP net loss of $139.7 million, or $1.16 a share.",
+  "The underlying bank is growing. Operating net income rose 8% from the second quarter to $93.7 million, or $0.77 a share, core loans grew at about 10% annualized and the net interest margin held at 3.68%. Management expects fourth-quarter operating EPS of $0.80 to $0.83, raised the quarterly dividend to $0.26 and bought back $50 million of stock.",
+  "At about $33 a share and a market value near $4.0 billion, the trailing P/E is distorted by the one-off loss; on analysts’ estimates for next year the stock trades at about 10 times earnings, with a dividend yield of about 3.1%. Those levels are normal for a regional bank, and results now depend on loan growth and credit in its home region."
+ ],
+ "bull": "The restructured balance sheet lifts margins and steady Southeastern growth drives earnings higher.",
+ "bear": "Commercial real estate losses rise or rate cuts squeeze margins, offsetting the restructuring benefits."
 }

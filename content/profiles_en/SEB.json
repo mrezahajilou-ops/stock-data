@@ -1,42 +1,49 @@
 {
  "t": "SEB",
- "what": "Seaboard is a diversified US conglomerate. It produces and processes pork, trades and mills grain in Africa and other regions, runs container shipping between the US, the Caribbean and Latin America, grows and refines sugar in Argentina, generates power in the Dominican Republic, and owns a stake in turkey producer Butterball.",
- "customers": "Food retailers and processors, flour and feed buyers in many countries, and shippers in the Caribbean and Latin America.",
+ "what": "Seaboard Corporation is a diversified agribusiness and transportation conglomerate based in Kansas. It raises and processes pork, trades and mills grain in Africa, South America and elsewhere, runs a container shipping line serving the Caribbean and Latin America, produces renewable fuels and owns a power plant in the Dominican Republic. The Bresky family controls it.",
+ "customers": "Grocery chains and food processors buying pork, flour mills and food companies in developing countries, shippers to the Caribbean and Latin America, and fuel blenders.",
  "money": [
   [
-   "Commodity trading and milling",
-   "the largest part of revenue",
-   "Grain trading and flour and feed mills"
+   "Commodity Trading and Milling",
+   "about half of sales",
+   "$1.50 billion in the third quarter of 2026; operating income $54 million"
   ],
   [
    "Pork",
-   "large",
-   "Pork production and processing"
+   "a large part",
+   "$461 million of sales in the third quarter, with an $80 million operating loss"
   ],
   [
-   "Marine",
-   "large",
-   "Container shipping"
-  ],
-  [
-   "Revenue",
-   "$9.75 billion",
-   "Year 2025; net income $496 million"
+   "Marine and Liquid Fuels",
+   "the rest",
+   "Marine sales $425 million in the quarter, up 13%"
   ]
  ],
- "moat": "Integrated operations in hard-to-serve markets and a strong balance sheet controlled by the Bresky family.",
+ "moat": "A mix of unrelated businesses that rarely all do badly at once, a strong balance sheet and patient family ownership.",
  "rivals": [
   "Tyson Foods|TSN",
-  "Smithfield Foods|SFD",
   "Archer-Daniels-Midland|ADM",
-  "Bunge"
+  "Bunge|BG",
+  "Matson|MATX"
  ],
  "risks": [
-  "Hog and grain prices swing widely",
-  "Operations in emerging markets carry currency and political risk",
-  "Shipping rates are cyclical",
-  "Large holdings of investments can swing results"
+  "Pork margins swing with hog and feed prices; the segment lost $80 million in the third quarter",
+  "Commodity trading in volatile emerging markets",
+  "Shipping rates and fuel costs",
+  "Very thin trading in the stock and family control"
  ],
- "watch": "Pork margins, commodity trading results, shipping rates and investment gains or losses.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher profits in commodity trading and milling",
+  "Marine cargo volume growth",
+  "Biofuel credits for its renewable fuel plants"
+ ],
+ "watch": "Pork margins, commodity trading results and marine volumes.",
+ "updated": "2026-12",
+ "view": [
+  "Seaboard’s quarterly results swing with its biggest cyclical businesses. Third-quarter sales rose 9% to $2.77 billion, but operating income fell to $13 million from $84 million because the pork segment swung to an $80 million loss. Commodity trading, marine and liquid fuels all improved. Net earnings were $28 million, or $29.23 a share.",
+  "Over the first nine months, the mix worked better: net earnings rose to $300 million from $243 million. The company has a large equity base of about $5.5 billion, pays a small quarterly dividend of $2.25 a share and does not hold earnings calls or give guidance.",
+  "At about $3,537 a share and a market value near $3.4 billion, the stock trades at about 6 times trailing earnings and well below its book value. That discount is common for family-controlled conglomerates with cyclical businesses and little communication with investors."
+ ],
+ "bull": "Pork margins recover while trading and shipping stay strong, lifting earnings well above the current depressed level.",
+ "bear": "Pork losses persist and commodity and shipping cycles turn down together."
 }

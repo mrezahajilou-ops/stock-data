@@ -1,31 +1,48 @@
 {
  "t": "CDP",
- "what": "COPT Defense Properties is a real estate investment trust that owns office and data center properties next to or inside key US defense installations, such as Fort Meade and the National Security Agency in Maryland, Redstone Arsenal in Alabama and sites in Northern Virginia.",
- "customers": "The US government and defense and intelligence contractors working on national security programs.",
+ "what": "COPT Defense Properties is a real estate investment trust that owns office and data center buildings next to key US defense and intelligence installations, such as Fort Meade in Maryland, Redstone Arsenal in Huntsville and other bases. Tenants include the US government and defense contractors.",
+ "customers": "The US government, defense contractors such as Northrop Grumman and Booz Allen, and cloud providers needing secure space near military and intelligence missions.",
  "money": [
   [
    "Defense/IT portfolio",
-   "nearly all",
-   "Rent from buildings near defense and intelligence missions"
+   "about 90% of the 25.3 million square feet",
+   "95.2% occupied and 96.2% leased at September 2026"
   ],
   [
-   "Revenue",
-   "$764 million",
-   "Year 2025; net income $152 million"
+   "Other office",
+   "the rest",
+   "Regional office properties in Baltimore and elsewhere"
+  ],
+  [
+   "FFO per share",
+   "$0.71",
+   "Third quarter of 2026, up 2.9%; 2026 guidance $2.80"
   ]
  ],
- "moat": "Properties next to secure government sites, often built to classified-work standards, with tenants that rarely leave.",
+ "moat": "Locations next to secure government installations, which are hard to replicate, and tenants that need specialized, often classified, facilities.",
  "rivals": [
   "Easterly Government Properties|DEA",
   "Highwoods Properties|HIW",
-  "Brandywine Realty|BDN"
+  "Boston Properties|BXP"
  ],
  "risks": [
-  "Depends on US defense and intelligence budgets",
-  "Concentration in a few defense locations and tenants",
-  "Higher interest rates raise financing costs",
-  "Development projects must be leased before they pay off"
+  "Dependence on US defense and intelligence budgets",
+  "Net debt of about 5.9 times EBITDA",
+  "Interest rates affect REIT valuations and funding costs",
+  "Lower tenant retention this year as it recaptures some space"
  ],
- "watch": "Defense budget trends, lease renewals, new development leasing and funds from operations.",
- "updated": "2026-12"
+ "opportunities": [
+  "Rising defense spending on cybersecurity, intelligence and missile defense",
+  "New developments, including $88 million in Huntsville",
+  "Vacancy leasing well above its original target"
+ ],
+ "watch": "Occupancy, leasing, defense budgets and FFO growth.",
+ "updated": "2026-12",
+ "view": [
+  "COPT Defense is a niche REIT tied to US national security spending. Its Defense/IT buildings were 95.2% occupied at the end of September, third-quarter FFO per share rose 2.9% to $0.71 and management raised its 2026 FFO guidance to $2.80 a share. EPS, which includes depreciation, was $0.41.",
+  "Demand is strong: it raised its vacancy leasing target for the year to 625,000 square feet and committed $88 million to two new buildings in Huntsville, Alabama. Its development pipeline of eight properties is 64% leased, which reduces the risk of building ahead of demand.",
+  "At about $31 a share and a market value near $3.5 billion, the stock trades at about 11 times its 2026 FFO guidance, with a dividend yield of about 4.2%. REITs are usually valued on FFO rather than net income; the price reflects steady but modest growth tied to defense budgets."
+ ],
+ "bull": "Higher defense and intelligence spending fills new buildings and lifts FFO growth.",
+ "bear": "Budget cuts or a government shutdown reduce demand, and higher rates weigh on the valuation."
 }

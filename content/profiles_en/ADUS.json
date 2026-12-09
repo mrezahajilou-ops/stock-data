@@ -1,37 +1,50 @@
 {
  "t": "ADUS",
- "what": "Addus HomeCare provides home care services: personal care for elderly and disabled people (mostly Medicaid and dual-eligible), plus hospice and home health, through about 262 offices in 23 states.",
- "customers": "State Medicaid programs, managed care organizations and Medicare.",
+ "what": "Addus HomeCare provides care at home for elderly, chronically ill and disabled people. Most of its business is personal care: aides who help with bathing, dressing, meals and housekeeping so that clients can stay out of nursing homes. It also provides hospice care and a small amount of home health nursing. The company is based in Frisco, Texas, and works in more than 20 states.",
+ "customers": "State Medicaid programs and the managed-care plans that run them pay for most personal care; Medicare pays for hospice and home health.",
  "money": [
   [
    "Personal care",
-   "the largest part",
-   "Help with daily activities at home"
+   "about three-quarters of revenue",
+   "Non-medical help at home, paid mostly by state Medicaid programs; its largest states include Illinois, Texas and New Mexico"
   ],
   [
-   "Hospice and home health",
-   "smaller",
-   "End-of-life and skilled care at home"
+   "Hospice",
+   "most of the rest",
+   "End-of-life care paid by Medicare"
   ],
   [
-   "Revenue",
-   "$1.42 billion",
-   "Year 2025, up from $1.16 billion in 2024; net income $96 million"
+   "Home health",
+   "4.6% of revenue",
+   "Skilled nursing and therapy at home; returned to organic growth in the third quarter of 2026"
   ]
  ],
- "moat": "Density in key states such as Illinois, New York and Texas, and relationships with Medicaid programs.",
+ "moat": "Scale and density in a fragmented, state-regulated business. Addus is among the largest personal-care providers in its main states, which helps it recruit aides, win referrals from managed-care plans and handle the paperwork that defeats small agencies. Its prices, however, are set by state budgets.",
  "rivals": [
+  "BrightSpring Health Services|BTSG",
   "Aveanna Healthcare|AVAH",
-  "Enhabit",
-  "BrightSpring|BTSG",
-  "Amedisys"
+  "The Pennant Group|PNTG",
+  "Chemed (VITAS)|CHE",
+  "Help at Home|private"
  ],
  "risks": [
-  "Medicaid funding and rate changes",
-  "Caregiver wages and shortages",
-  "Acquisition integration",
-  "Federal Medicaid rules"
+  "Reimbursement set by state Medicaid budgets and federal Medicaid policy",
+  "Hiring and keeping caregivers; wage pressure",
+  "Concentration in a few states, led by Illinois",
+  "Acquisition risk: the pending $275 million AccentCare deal is expected to lower margins at first"
  ],
- "watch": "Medicaid rate increases, caregiver hiring, acquisitions and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "The AccentCare personal care purchase adds about $280 million of annual revenue, nearly 19% more",
+  "An aging population and states’ preference for home care over nursing homes",
+  "Low debt after rapid repayment, which leaves room for more acquisitions"
+ ],
+ "watch": "Organic growth in personal care, state rate changes, adjusted EBITDA margin (13.2% in the third quarter of 2026) and the closing and integration of the AccentCare business.",
+ "updated": "2026-12",
+ "view": [
+  "Addus turns modest revenue growth into faster profit growth, quarter after quarter. In the third quarter of 2026 net service revenue rose 7.0% to $387.7 million, net income rose to $28.6 million, or $1.54 a share, from $22.8 million, and adjusted EBITDA rose 13.5% to $51.2 million. Rate increases in Illinois, Texas and New Mexico, the HomeCourt acquisition and tighter overhead all helped, and interest expense fell to $0.7 million from $2.6 million because the company has repaid most of its debt.",
+  "The next step is its largest since it bought Gentiva’s personal care business in late 2024. In September 2026 Addus agreed to pay about $275 million for AccentCare’s personal care operations outside New York, which bring roughly $280 million of annual revenue in Texas, Illinois, California and Arizona; the deal awaits regulatory approval. Management has been open that the acquired business earns lower margins and that organic growth in personal care will be slower in early 2027.",
+  "In early December 2026 the shares traded near $120, about 20 times trailing earnings of $6.01 a share, 16 times forward estimates and 13.5 times EBITDA. That is a middle-of-the-road price for a healthcare-services company with low debt and steady growth. What the price cannot settle is politics: almost all of Addus’s revenue comes from government programs, so the stock moves on Medicaid budget news as much as on its own results."
+ ],
+ "bull": "States keep funding home care, the AccentCare deal closes and is integrated well, and margins keep rising.",
+ "bear": "Medicaid cuts or frozen rates meet rising caregiver wages, and the acquisition holds margins down for longer."
 }

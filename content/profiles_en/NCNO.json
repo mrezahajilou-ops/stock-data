@@ -1,37 +1,50 @@
 {
  "t": "NCNO",
- "what": "nCino sells cloud banking software that helps banks and credit unions manage loan origination, account opening, credit analysis and portfolio management, built on Salesforce.",
- "customers": "Banks and credit unions of all sizes in the US and internationally.",
+ "what": "nCino sells cloud software that banks and credit unions use to open accounts, make and manage loans and bring on new customers. Its platform, built on Salesforce, covers commercial, small-business, consumer and mortgage lending, and customers pay by subscription. The company is based in Wilmington, North Carolina, and now describes its product as a platform for AI agents in banking.",
+ "customers": "Banks and credit unions of all sizes, from community lenders to global banks, in the United States and abroad, and independent mortgage lenders.",
  "money": [
   [
-   "Subscriptions",
-   "nearly all",
-   "Software subscriptions"
+   "Subscription revenue excluding US mortgage",
+   "$127.3 million",
+   "Quarter to October 2026, up 13%; commercial, consumer and international banking software"
   ],
   [
-   "Services",
-   "smaller",
-   "Implementation"
+   "US mortgage subscription revenue",
+   "$19.1 million",
+   "Down 9% as higher rates cut loan volumes"
   ],
   [
-   "Revenue",
-   "$595 million",
-   "Fiscal year to January 2026, up from $541 million; net income $5 million"
+   "Professional services and other",
+   "$17.2 million",
+   "Implementation work; the rest of $163.6 million of total revenue"
   ]
  ],
- "moat": "Deep integration into banks' lending processes, which are costly to replace.",
+ "moat": "Bank software is hard to replace. Once a lender runs its loan process on nCino, with its data, compliance checks and staff training built around it, switching is costly and risky, so customers tend to renew and add modules. Selling to banks is slow, though, and nCino depends on Salesforce’s platform.",
  "rivals": [
   "Q2 Holdings|QTWO",
-  "Fiserv|FISV",
-  "Jack Henry|JKHY",
-  "Alkami|ALKT"
+  "Alkami Technology|ALKT",
+  "Jack Henry & Associates|JKHY",
+  "Blend Labs|BLND",
+  "Intercontinental Exchange (ICE Mortgage Technology)|ICE"
  ],
  "risks": [
-  "Bank consolidation reduces customers",
-  "Slow software spending by banks",
-  "Dependence on Salesforce",
-  "Pricing changes"
+  "The US mortgage business shrinks when interest rates rise",
+  "Slower growth: total revenue rose 7% in the latest quarter",
+  "Dependence on Salesforce’s platform",
+  "Banks delaying technology spending or merging with each other"
  ],
- "watch": "Subscription revenue growth, large bank wins, margins and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "International growth, with record bookings in Europe, the Middle East and Africa",
+  "AI features sold to existing customers",
+  "Rising margins and cash flow: free cash flow guidance of $141 million to $144 million for fiscal 2027"
+ ],
+ "watch": "Subscription revenue growth excluding mortgage, the mortgage business, adjusted operating margin (28% in the latest quarter), free cash flow and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "nCino has changed from a fast-growing, loss-making software company into a slower, profitable one. In the quarter to October 2026 revenue rose 7% to $163.6 million and subscription revenue 10%; excluding US mortgage, where volumes are falling as rates rise, subscriptions grew 13%. GAAP operating income rose 71% to $20.1 million, the adjusted operating margin reached 28%, and free cash flow was $23.9 million against $4.9 million a year earlier.",
+  "The mortgage business is the drag. US mortgage subscription revenue fell 9% to $19.1 million and management lowered its fourth-quarter mortgage forecast, although it raised full-year guidance for profit and cash flow: total revenue of $645 million to $647 million, adjusted operating income of $173.5 million to $175.5 million and free cash flow of $141 million to $144 million. Outside the United States the company reported record bookings in Europe, the Middle East and Africa. It also bought back about $20 million of stock in the quarter and has $288.5 million drawn on its credit facility.",
+  "At about $19.10 in early December 2026 the stock trades at more than 60 times trailing GAAP earnings of $0.31 a share, which mostly shows how small those earnings still are. On cash the picture is different: a market value of about $2.0 billion is roughly 14 times this year’s guided free cash flow, about 3 times revenue and about 13 times forward estimates. For subscription software that is a low multiple, and it reflects doubts about growth: revenue is rising at a single-digit rate and one of its businesses moves with the mortgage cycle."
+ ],
+ "bull": "Non-mortgage subscriptions keep growing above 10%, AI products sell and margins keep rising.",
+ "bear": "Bank technology budgets tighten, mortgage volumes fall further and growth slows to low single digits."
 }

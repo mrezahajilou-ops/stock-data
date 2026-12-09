@@ -1,37 +1,50 @@
 {
  "t": "NEOG",
- "what": "Neogen makes food safety and animal safety products: tests for pathogens, allergens, toxins and hygiene used by food processors, plus genomics testing, veterinary instruments and biosecurity products. It merged with 3M's food safety business in 2022.",
- "customers": "Meat, poultry, dairy and other food processors, farms, veterinarians and labs.",
+ "what": "Neogen makes tests and other products that keep food and animals safe. Food producers use its test kits and Petrifilm plates to check for bacteria, allergens and toxins; farmers and veterinarians use its instruments, disinfectants and genetic tests. In 2022 it merged with 3M’s food-safety business, a deal that doubled its size and has taken years to digest. The company is based in Lansing, Michigan.",
+ "customers": "Food and beverage processors, meat and dairy producers, testing laboratories, livestock producers, veterinarians and distributors.",
  "money": [
   [
-   "Food safety",
-   "the largest part",
-   "Diagnostic tests and culture media"
+   "Food Safety",
+   "$163.2 million",
+   "Quarter to August 2026, up 7.4%; tests for bacteria, allergens and toxins, including Petrifilm"
   ],
   [
-   "Animal safety",
-   "smaller",
-   "Veterinary, biosecurity and genomics products"
+   "Animal Safety",
+   "$59.6 million",
+   "Up 4.2%; veterinary instruments, biosecurity products and genomics, a business it has agreed to sell"
   ],
   [
-   "Revenue",
-   "$870 million",
-   "Fiscal year to May 2026; net loss $8 million, after a $1.1 billion loss the prior year from write-downs"
+   "Fiscal 2027 guidance",
+   "$885 million to $890 million of revenue",
+   "Adjusted EBITDA of $181 million to $183 million; both raised in October 2026"
   ]
  ],
- "moat": "A broad food safety test portfolio and long relationships with food processors.",
+ "moat": "Food testing is required by regulators and by customers, the tests are used up every day, and changing methods means revalidating a plant’s procedures. Petrifilm, acquired from 3M, is a standard product in food laboratories worldwide. The merger damaged that position for a time, and Neogen is still moving Petrifilm production into its own plant.",
  "rivals": [
-  "IDEXX|IDXX",
-  "Thermo Fisher|TMO",
-  "bioMérieux",
-  "Eurofins"
+  "bioMérieux|BMXMF",
+  "Thermo Fisher Scientific|TMO",
+  "IDEXX Laboratories|IDXX",
+  "Eurofins Scientific|ERFSF",
+  "Hygiena|private"
  ],
  "risks": [
-  "Integration of the 3M business has been difficult",
-  "High debt",
-  "Operational problems in production",
-  "Competition"
+  "Execution: moving Petrifilm manufacturing from 3M to Lansing over several quarters, starting in November 2026",
+  "Debt left from the 3M deal, about $800 million",
+  "Reported losses continue: a net loss of $11.9 million in the quarter to August 2026",
+  "Weak spending by food producers and farmers in a downturn"
  ],
- "watch": "Organic growth, margins, integration progress and debt reduction.",
- "updated": "2026-12"
+ "opportunities": [
+  "Core revenue growth has returned: 8.1% in the latest quarter",
+  "Sale of the genomics business, which would simplify the company and reduce debt",
+  "Margin recovery once the merger integration and the plant move are finished"
+ ],
+ "watch": "Core revenue growth, adjusted EBITDA margin (18.7% in the latest quarter), the Petrifilm transfer, the genomics sale and debt.",
+ "updated": "2026-12",
+ "view": [
+  "Neogen is in the repair phase after a merger that went badly. Combining with 3M’s food-safety unit in 2022 brought strong products but also integration failures, and in fiscal 2025 the company wrote off more than $1 billion of the value it had paid. A new chief executive, Mike Nassif, took over in 2025. The quarter to August 2026 was the best evidence so far that the repair is working: revenue rose 6.5% to $222.8 million, core growth was 8.1%, adjusted EBITDA was $41.6 million and management raised its full-year guidance.",
+  "The improvement needs two qualifications. About 3 points of the growth came from easy comparisons and the timing of orders, and under accounting rules Neogen still lost $11.9 million in the quarter, against a profit a year earlier that had included a gain on a divestiture. The hardest operational task is still ahead: from November 2026 Neogen begins moving production of Petrifilm, its most important product line, from 3M’s plant into its own in Lansing, a transfer planned to take several quarters. The sale of its genomics business is also waiting for regulatory approval.",
+  "With losses over the last twelve months there is no trailing P/E. In early December 2026 the shares traded near $11.10, about 2.7 times sales and 1.2 times book value, and roughly 30 times forward earnings estimates. With about $600 million of net debt, the enterprise value is roughly 17 times this fiscal year’s guided adjusted EBITDA. That is a full price for a business still proving itself, and it rests on the view that a food-testing company with consumable products should earn much higher margins than Neogen does today."
+ ],
+ "bull": "The Petrifilm move goes smoothly, core growth holds in the mid-single digits and margins recover.",
+ "bear": "The plant transfer disrupts supply again, or growth fades once the easy comparisons pass."
 }

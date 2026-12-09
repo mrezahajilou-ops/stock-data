@@ -1,37 +1,50 @@
 {
  "t": "ONDS",
- "what": "Ondas is a defense and security technology company. Its Ondas Autonomous Systems unit sells autonomous drone systems (Optimus) and counter-drone systems (Iron Drone and Sentrycs), and Ondas Networks makes private wireless radio networks for railroads and critical infrastructure.",
- "customers": "Militaries, governments, security agencies, critical infrastructure operators and railroads.",
+ "what": "Ondas is a fast-growing defense-technology group built largely through acquisitions. Its businesses make autonomous drones, systems that detect and stop hostile drones, long-endurance surveillance aircraft, ground vehicles and precision-strike weapons, mostly for armed forces and security agencies. It began as a maker of private wireless networks for railroads, now a small part of the company.",
+ "customers": "Defense ministries, armed forces, border and homeland-security agencies and operators of critical infrastructure in the United States, Israel, Europe and elsewhere.",
  "money": [
   [
-   "Autonomous systems",
-   "the largest part",
-   "Drones and counter-drone systems"
-  ],
-  [
-   "Networks",
-   "small",
-   "Private wireless radios"
-  ],
-  [
    "Revenue",
-   "$51 million",
-   "Year 2025, up from $7 million in 2024; net loss $132 million"
+   "$167.5 million",
+   "Third quarter of 2026, against $10.1 million a year earlier; up 64% on a pro forma organic basis"
+  ],
+  [
+   "Backlog",
+   "$835 million",
+   "Up 36% from the prior quarter after $214 million of new orders"
+  ],
+  [
+   "Cash and short-term investments",
+   "$820.3 million",
+   "At the end of September 2026, after about $431 million was spent on acquisitions in the quarter"
   ]
  ],
- "moat": "FAA type-certified autonomous drone systems and counter-drone technology used in Israel and Europe.",
+ "moat": "Ondas does not yet have a proven moat. It has assembled a broad catalog of autonomous and counter-drone systems at a time when armed forces are buying them urgently, and its backlog shows real demand. Whether a company built from many recent acquisitions can produce at scale and at a profit is still unproven.",
  "rivals": [
   "AeroVironment|AVAV",
-  "Kratos|KTOS",
-  "Red Cat|RCAT",
-  "DroneShield"
+  "Kratos Defense & Security Solutions|KTOS",
+  "Red Cat Holdings|RCAT",
+  "Elbit Systems|ESLT",
+  "Anduril Industries|private"
  ],
  "risks": [
-  "Large losses and frequent share issuance",
-  "Depends on defense contracts",
-  "Very high valuation relative to revenue",
-  "Competition"
+  "Heavy losses: an operating loss of $189.5 million in the third quarter of 2026",
+  "Integration of many acquisitions made in a short time",
+  "Dilution: the company funds itself by issuing shares, and stock-based pay is large",
+  "A lower gross margin (21.8% in the third quarter) and dependence on government budgets"
  ],
- "watch": "Orders and backlog, acquisitions, cash and progress toward profit.",
- "updated": "2026-12"
+ "opportunities": [
+  "Revenue targets of at least $550 million for 2026 and at least $1.1 billion for 2027",
+  "Rising military demand for drones and counter-drone systems",
+  "Management’s goal of positive adjusted EBITDA for the whole company by the third quarter of 2027"
+ ],
+ "watch": "Revenue against the targets, gross margin, backlog, cash use and the share count.",
+ "updated": "2026-12",
+ "view": [
+  "Ondas is growing at a speed that makes ordinary comparisons useless. Third-quarter 2026 revenue was $167.5 million, more than 16 times the year-earlier figure and double the second quarter. Most of that came from acquisitions, among them the surveillance-aircraft maker DZYNE Technologies, but on a pro forma basis, as if it had owned all its businesses in both periods, revenue still rose 64%. New orders were $214 million and the backlog reached $835 million. Management raised its 2026 revenue target to at least $550 million and set a first 2027 target of at least $1.1 billion.",
+  "The costs are just as large. The operating loss was $189.5 million in the quarter, gross margin fell to 21.8% from 43.1% in the second quarter as lower-margin strike products grew, and the company spent about $431 million of cash on acquisitions. The reported nine-month profit of $206.9 million is misleading: it comes from a large one-time gain in the first quarter, while operations lost money. Management says spending was front-loaded ahead of the revenue ramp and now aims for positive adjusted EBITDA across the company by the third quarter of 2027.",
+  "There are no earnings to value, and even the share count is a moving target because Ondas pays for acquisitions and growth with new shares. At about $4.04 in early December 2026 our data put the market value near $2.4 billion, roughly book value and a little over 2 times the 2027 revenue target; the ten analysts in our data have an average price target near $16.70. The gap between that target and the price shows how divided opinion is. The business has demand; what it has not yet shown is a profit."
+ ],
+ "bull": "Backlog converts to revenue on schedule, margins recover and the group reaches positive EBITDA in 2027.",
+ "bear": "Integration problems, low margins and continued share issuance leave shareholders with growth but no profit."
 }

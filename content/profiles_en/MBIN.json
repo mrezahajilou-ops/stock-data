@@ -1,41 +1,49 @@
 {
  "t": "MBIN",
- "what": "Merchants Bancorp is a bank holding company based in Carmel, Indiana. Its main businesses are multi-family and healthcare facility mortgage lending and servicing (including government-agency loans and low-income housing tax credit syndication), mortgage warehouse lending to mortgage companies, and community banking.",
- "customers": "Apartment developers, mortgage companies, healthcare facility owners and local customers.",
+ "what": "Merchants Bancorp is an Indiana bank holding company with about $21 billion of assets and an unusual mix of businesses. It originates and services loans for apartment buildings and healthcare properties, many backed by government programs; it finances other mortgage lenders through warehouse lines; and it runs a traditional bank in Indiana. The company is based in Carmel, Indiana.",
+ "customers": "Developers and owners of apartment and healthcare properties, mortgage lenders that borrow against loans they are about to sell, and businesses, farmers and households in Indiana.",
  "money": [
   [
-   "Multi-family mortgage banking",
-   "large",
-   "Agency loan origination, servicing and syndication"
+   "Net interest income",
+   "$144.2 million",
+   "Third quarter of 2026, up 13%; net interest margin about 2.8%"
   ],
   [
-   "Mortgage warehousing",
-   "large",
-   "Short-term loans to mortgage lenders"
+   "Noninterest income",
+   "$80.8 million",
+   "Up 88%, including positive fair-value changes of $28.2 million on servicing rights and $19.1 million on a derivative"
   ],
   [
-   "Banking",
-   "large",
-   "Deposits and loans"
-  ],
-  [
-   "Revenue",
-   "$681 million",
-   "Year 2025; net income $219 million"
+   "Balance sheet",
+   "$20.9 billion of assets",
+   "Net loans of $12.2 billion and deposits of $15.0 billion"
   ]
  ],
- "moat": "Specialized lending niches with strong efficiency and fee income.",
+ "moat": "A low-cost model. Merchants has few branches, makes loans that it can sell or that government agencies back, and turns its balance sheet over quickly, which has produced an efficiency ratio and returns better than most banks’. Tangible book value per share has reached a new high for 31 quarters in a row. The model depends on mortgage and apartment-finance markets, and profit fell in 2025 as credit costs rose.",
  "rivals": [
-  "Western Alliance|WAL",
+  "Walker & Dunlop|WD",
   "Axos Financial|AX",
-  "Walker & Dunlop|WD"
+  "Customers Bancorp|CUBI",
+  "Arbor Realty Trust|ABR"
  ],
  "risks": [
-  "Multi-family credit quality",
-  "Mortgage market volumes",
-  "Deposit costs",
-  "Concentration in specialized lending"
+  "Credit quality: nonperforming loans of $180.3 million and criticized loans of $460.1 million at the end of September 2026",
+  "Interest rates, which move mortgage volumes, servicing values and funding costs",
+  "Earnings include fair-value gains that can reverse",
+  "Preferred shares rank ahead of common shareholders"
  ],
- "watch": "Loan growth, credit quality, fee income and capital.",
- "updated": "2026-12"
+ "opportunities": [
+  "Deposits up 15% in 2026 to $15.0 billion",
+  "Demand for apartment and affordable-housing finance",
+  "Lower credit costs: the provision for credit losses fell 59% from a year earlier"
+ ],
+ "watch": "Nonperforming and criticized loans, the provision for credit losses, net interest margin, gains on loan sales and tangible book value per share.",
+ "updated": "2026-12",
+ "view": [
+  "Merchants reported a very strong third quarter of 2026. Net income was $105.2 million, 92% more than a year earlier, and diluted earnings were $2.06 a share. Net interest income rose 13% to $144.2 million and the provision for credit losses fell 59% to $12.0 million. For the first nine months net income was $251.2 million, up 66%, and tangible book value reached $41.64 a share, 15% higher than a year before.",
+  "Part of the jump will not repeat. Noninterest income included $28.2 million of gains in the value of servicing rights and $19.1 million on an interest-rate floor derivative; both rise when interest rates rise, the same conditions that reduce loan sales, and both can reverse. Credit also needs watching. Nonperforming loans fell 12% in the quarter to $180.3 million, but loans graded as criticized rose to $460.1 million, and management said it remains focused on movement within those categories. Profit in 2025 was about a third lower than in 2024, a reminder that this bank’s earnings swing more than most.",
+  "In early December 2026 the shares traded near $46.90, about 7.7 times trailing earnings of $6.07 a share, 8 times forward estimates and 1.13 times tangible book value, with a dividend yield near 0.9%. That is a low price for a bank with these returns. The discount is the market’s judgment on how lasting the earnings are: they depend on mortgage markets, on fair-value items and on a loan book that has recently produced losses."
+ ],
+ "bull": "Credit problems keep shrinking, deposits keep growing and loan sales recover when rates ease.",
+ "bear": "Criticized loans turn into losses and fair-value gains reverse."
 }

@@ -1,36 +1,50 @@
 {
  "t": "HCI",
- "what": "HCI Group is an insurance holding company that writes homeowners insurance mainly in Florida through Homeowners Choice and TypTap, and owns Exzeo, its insurance software business.",
- "customers": "Homeowners in Florida and other southeastern and northeastern states.",
+ "what": "HCI Group is a Tampa-based insurance holding company. Its insurers, including Homeowners Choice and TypTap, sell home insurance mainly in Florida, and it manages two policyholder-owned exchanges, CORE and Tailrow. It also owns a majority of Exzeo, an insurance-software company that it listed on the stock market in November 2025, and a small real-estate business.",
+ "customers": "Homeowners and condominium owners in Florida and a growing number of other states, and other insurers that use Exzeo’s software.",
  "money": [
   [
-   "Insurance premiums",
-   "nearly all",
-   "Homeowners policies"
+   "Gross premiums earned",
+   "$316 million",
+   "Third quarter of 2026, up from $301 million a year earlier"
   ],
   [
-   "Software and other",
-   "small",
-   "Exzeo software and real estate"
+   "Premiums ceded to reinsurers",
+   "$97 million",
+   "Down from $106 million; the cost of protection against hurricanes"
   ],
   [
-   "Revenue",
-   "$901 million",
-   "Year 2025, up from $750 million in 2024; net income $299 million"
+   "Net investment income",
+   "$22 million",
+   "Up from $18 million as invested assets grew"
   ]
  ],
- "moat": "Its own underwriting software and data, and experience in Florida's market.",
+ "moat": "Technology and data in a market that many insurers left. HCI built its own underwriting and claims software, now sold through Exzeo, and uses it to choose homes policy by policy, including when it takes over policies from Citizens, Florida’s state-backed insurer. That has produced loss ratios far below the industry’s. The advantage is only as good as the weather and the reinsurance program: one severe hurricane season can erase several quarters of profit.",
  "rivals": [
-  "Universal Insurance|UVE",
+  "Universal Insurance Holdings|UVE",
+  "Heritage Insurance|HRTG",
+  "American Integrity Insurance|AII",
   "Slide Insurance|SLDE",
-  "Heritage Insurance|HRTG"
+  "Citizens Property Insurance|private"
  ],
  "risks": [
-  "Hurricanes",
-  "Reinsurance costs",
-  "Florida regulation and litigation",
-  "Concentration in one state"
+  "Hurricanes: earnings depend on Florida’s storm seasons and on the price of reinsurance",
+  "A softening, more competitive Florida market, which management noted in the third quarter of 2026",
+  "Concentration in one state",
+  "Part of the profit belongs to outside owners of Exzeo and to the policyholder exchanges"
  ],
- "watch": "Policies in force, reinsurance costs, hurricane losses and Exzeo.",
- "updated": "2026-12"
+ "opportunities": [
+  "Operating leverage: expenses are growing more slowly than premiums",
+  "Exzeo selling its software to outside insurers",
+  "Expansion beyond Florida and growing investment income"
+ ],
+ "watch": "Gross loss ratio (20.7% in the third quarter of 2026), reinsurance costs, premium growth, the hurricane season and Exzeo’s revenue from outside customers.",
+ "updated": "2026-12",
+ "view": [
+  "HCI is earning at a rate few insurers reach. In the third quarter of 2026 pre-tax income was $116 million and net income after non-controlling interests $83 million, or $6.45 a diluted share, up from $4.90 a year earlier. Gross premiums earned rose to $316 million from $301 million while the amount paid to reinsurers fell to $97 million from $106 million. The gross loss ratio was 20.7%, helped by quiet weather and a small favorable revision of earlier claims estimates.",
+  "Two features of those numbers deserve attention. The first is how much depends on weather: the third quarter, the heart of the hurricane season, passed without a major loss for the company in both 2025 and 2026. A year like 2024, when Hurricane Helene alone cost $40 million in one quarter, looks very different. The second is that growth is slowing. Premiums earned rose about 5%, and management described the Florida market as softening and more competitive, so the recent profit growth has come from lower reinsurance cost and tighter expenses, not from volume.",
+  "In early December 2026 the shares traded near $184, about 7.4 times trailing earnings of $24.75 a share and 2 times book value, with a small dividend yield of about 0.9%. A single-digit P/E on record earnings is the market’s way of saying it does not expect them to last: catastrophe insurers are usually valued on what they earn across good and bad storm years together. Analysts’ estimates point the same way, with earnings expected to slip from about $22.67 a share in 2026 to $21.10 in 2027."
+ ],
+ "bull": "Storm seasons stay mild, reinsurance gets cheaper and Exzeo wins outside customers.",
+ "bear": "A major Florida hurricane, higher reinsurance prices or a price war erase the unusually high margins."
 }

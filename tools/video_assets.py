@@ -13,7 +13,22 @@ async def tts(script, out):
         fn = os.path.join(out, "vo_%s.mp3" % key)
         for attempt in range(8):
             try:
-                await edge_tts.Communicate(text, d["voice"], rate=d.get("rate", "+0%")).save(fn)
+                # stream instead of save(): also keep when each word is spoken (vo_<key>.json: [kind, start s, length s, text]),
+                # so the edit can show a number at the moment the voice says it
+                try:
+                    com = edge_tts.Communicate(text, d["voice"], rate=d.get("rate", "+0%"), boundary="WordBoundary")
+                except TypeError:   # older edge-tts: word boundaries are the default
+                    com = edge_tts.Communicate(text, d["voice"], rate=d.get("rate", "+0%"))
+                words = []
+                with open(fn, "wb") as f:
+                    async for ch in com.stream():
+                        if ch["type"] == "audio":
+                            f.write(ch["data"])
+                        elif ch["type"] in ("WordBoundary", "SentenceBoundary"):
+                            words.append([ch["type"][0], round(ch["offset"] / 1e7, 3), round(ch["duration"] / 1e7, 3), ch["text"]])
+                if os.path.getsize(fn) < 2000:
+                    raise RuntimeError("empty audio")
+                json.dump(words, open(os.path.join(out, "vo_%s.json" % key), "w"))
                 break
             except Exception as e:
                 print("retry", key, attempt, str(e)[:80])
@@ -68,6 +83,39 @@ async def shots(urls, out):
                 await pg.wait_for_timeout(33)
             await pg.wait_for_timeout(1200)
             await ctx.close()
+            # a crisp (2x) capture of the whole page plus where its headings, cards, list items and table rows sit
+            # (full<i>.jpg, boxes<i>.json in page pixels): lets the edit zoom into a section and outline a number
+            try:
+                ctx2 = await b.new_context(viewport={"width": 1920, "height": 1080}, device_scale_factor=2)
+                pg2 = await ctx2.new_page()
+                try:
+                    await pg2.goto(u, wait_until="networkidle", timeout=60000)
+                except Exception as e:
+                    print("goto2", u, e)
+                await pg2.wait_for_timeout(2500)
+                if click:
+                    try:
+                        await pg2.get_by_text(click, exact=True).first.click(timeout=8000)
+                        await pg2.wait_for_timeout(2000)
+                    except Exception as e:
+                        print("click2", click, e)
+                await pg2.evaluate("document.querySelectorAll('.rzpw-rem,.rzpw-bar').forEach(e=>e.remove())")
+                h2 = await pg2.evaluate("document.documentElement.scrollHeight")
+                for y in range(0, min(h2, 6000), 900):   # let lazy parts load
+                    await pg2.evaluate("window.scrollTo(0,%d)" % y)
+                    await pg2.wait_for_timeout(150)
+                await pg2.evaluate("window.scrollTo(0,0)")
+                await pg2.wait_for_timeout(600)
+                boxes = await pg2.evaluate("""() => [...document.querySelectorAll('h1,h2,h3,section,.kv>div,li,tr,p.sub,p.note,a.btn,button')].map(e => {
+                    const r = e.getBoundingClientRect();
+                    return [e.tagName, Math.round(r.x), Math.round(r.y + scrollY), Math.round(r.width), Math.round(r.height), (e.innerText || '').slice(0, 90)]
+                }).filter(b => b[3] > 0 && b[4] > 0)""")
+                json.dump(boxes, open(os.path.join(out, "boxes%02d.json" % i), "w"))
+                await pg2.screenshot(path=os.path.join(out, "full%02d.jpg" % i), type="jpeg", quality=88, full_page=True,
+                                     clip={"x": 0, "y": 0, "width": 1920, "height": min(h2, 5400)})
+                await ctx2.close()
+            except Exception as e:
+                print("full", u, str(e)[:200])
             print("shot", i, u, h)
         await b.close()
 
@@ -110,10 +158,57 @@ def total_return(script, out):
     json.dump(res, open(os.path.join(out, "tr.json"), "w"), indent=1)
 
 
+def div_history(script, out):
+    """Optional "div": {"start": "YYYY-MM-DD", "tickers": [..]} -> div.json. Per ticker: "m" = first close of each month
+    [date, close adjusted for splits, close adjusted for splits and dividends], "div" = every dividend
+    [ex-date, amount per share (split-adjusted), close and adjusted close that day, close and adjusted close the day before],
+    "split" = splits and spin-offs as Yahoo records them. Enough to work out what a past purchase pays today."""
+    import urllib.request, datetime as dt
+    spec = json.load(open(script)).get("div")
+    if not spec:
+        return
+    p1 = int(dt.datetime.fromisoformat(spec["start"]).replace(tzinfo=dt.timezone.utc).timestamp())
+    day = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%d")
+    res = {}
+    for sym in spec["tickers"]:
+        url = ("https://query1.finance.yahoo.com/v8/finance/chart/%s?period1=%d&period2=%d&interval=1d&events=div%%2Csplit"
+               % (sym, p1, int(time.time())))
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0"})
+        for attempt in range(4):
+            try:
+                j = json.loads(urllib.request.urlopen(req, timeout=40).read())["chart"]["result"][0]
+                rows = [(t, c, a) for t, c, a in zip(j["timestamp"], j["indicators"]["quote"][0]["close"],
+                                                     j["indicators"]["adjclose"][0]["adjclose"]) if c and a]
+                monthly, last_m = [], None
+                for t, c, a in rows:
+                    if day(t)[:7] != last_m:
+                        monthly.append([day(t), round(c, 4), round(a, 4)]); last_m = day(t)[:7]
+                monthly.append([day(rows[-1][0]), round(rows[-1][1], 4), round(rows[-1][2], 4)])
+                idx = {day(t): i for i, (t, c, a) in enumerate(rows)}
+                ev = j.get("events") or {}
+                divs = []
+                for v in sorted(ev.get("dividends", {}).values(), key=lambda v: v["date"]):
+                    i = idx.get(day(v["date"]))
+                    cur = rows[i] if i is not None else (None, None, None)
+                    prev = rows[i - 1] if i else (None, None, None)
+                    divs.append([day(v["date"]), v["amount"], cur[1], cur[2], prev[1], prev[2]])
+                splits = [[day(v["date"]), v.get("numerator"), v.get("denominator")]
+                          for v in sorted(ev.get("splits", {}).values(), key=lambda v: v["date"])]
+                res[sym] = {"m": monthly, "div": divs, "split": splits}
+                break
+            except Exception as e:
+                res[sym] = {"error": str(e)[:200]}
+                time.sleep(4)
+        print("div", sym, len(res[sym].get("m", [])), len(res[sym].get("div", [])), res[sym].get("split"), res[sym].get("error", ""))
+        time.sleep(1)
+    json.dump(res, open(os.path.join(out, "div.json"), "w"))
+
+
 if __name__ == "__main__":
-    script, out, urls = sys.argv[1], sys.argv[2], sys.argv[3:]
+    script, out, urls = sys.argv[1], sys.argv[2], [u for u in sys.argv[3:] if u.startswith("http")]   # "none" = no footage
     os.makedirs(out, exist_ok=True)
     total_return(script, out)
+    div_history(script, out)
     if json.load(open(script)).get("scenes"):
         asyncio.run(tts(script, out))
     asyncio.run(shots(urls, out))

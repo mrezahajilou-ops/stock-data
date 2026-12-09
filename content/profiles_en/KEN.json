@@ -1,36 +1,48 @@
 {
  "t": "KEN",
- "what": "Kenon Holdings is a Singapore-based holding company. Its main asset is a majority stake in OPC Energy, which builds and runs power plants in Israel and the United States and is listed in Tel Aviv, and it also owns a stake in ZIM Integrated Shipping.",
- "customers": "Electricity buyers in Israel and the US through OPC, and shippers through ZIM.",
+ "what": "Kenon Holdings is a holding company whose main asset is a controlling stake of about 46% in OPC Energy, which owns and develops power plants in Israel and, through CPV, in the US. It has exited its stake in shipping company ZIM and pays large dividends.",
+ "customers": "Shareholders seeking exposure to OPC’s power generation business; OPC sells electricity to utilities, businesses and power markets in Israel and the US.",
  "money": [
   [
-   "OPC Energy",
-   "nearly all of revenue",
-   "Power generation in Israel and the US"
+   "OPC Energy (about 46%)",
+   "the main asset",
+   "Power plants in Israel and the US"
   ],
   [
-   "ZIM stake",
-   "investment",
-   "Stake in container shipping company ZIM"
+   "OPC revenue",
+   "$379 million",
+   "Second quarter of 2026; US revenue $176 million"
   ],
   [
-   "Revenue",
-   "$872 million",
-   "Year 2025; net income $66 million"
+   "Dividend",
+   "$3.85 per share",
+   "Paid in April 2026, about $200 million"
   ]
  ],
- "moat": "Its value comes from OPC's power plants and growing US gas and renewable portfolio.",
+ "moat": "A controlling stake in a growing power company with gas-fired and renewable plants in two markets.",
  "rivals": [
-  "Ormat|ORA",
-  "Brookfield Renewable|BEPC",
-  "Vistra|VST"
+  "Vistra|VST",
+  "NRG Energy|NRG",
+  "Talen Energy|TLN"
  ],
  "risks": [
-  "The shares follow OPC's stock and ZIM's results",
-  "Security situation in Israel",
-  "Power plant construction costs",
-  "Holding company discount to asset value"
+  "OPC is heavily indebted and capital intensive",
+  "Holding company discount",
+  "Power price swings",
+  "Regional geopolitical risks"
  ],
- "watch": "OPC growth in the US, ZIM dividends and Kenon's capital returns.",
- "updated": "2026-12"
+ "opportunities": [
+  "US power demand from data centers",
+  "New OPC projects",
+  "Cash returns to shareholders"
+ ],
+ "watch": "OPC results, new projects, dividends and the share price of OPC.",
+ "updated": "2026-12",
+ "view": [
+  "Kenon is now mainly a vehicle for OPC Energy. OPC’s adjusted EBITDA, including its share of associated companies, rose to $131 million in the second quarter of 2026 from $90 million a year earlier, driven by its US business, CPV.",
+  "Kenon paid a $3.85 per share dividend in April 2026 and has exited its ZIM shipping stake. OPC has raised new capital, including a private share placement and new bonds, to fund its pipeline of US power projects.",
+  "At about $64 a share and a market value near $3.3 billion, the stock’s value depends mainly on OPC’s share price and growth. The trailing P/E of about 27 reflects OPC’s earnings after minority interests."
+ ],
+ "bull": "OPC’s US projects grow profits and Kenon keeps returning cash.",
+ "bear": "Power markets weaken or OPC’s debt burden rises."
 }

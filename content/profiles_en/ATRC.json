@@ -1,36 +1,48 @@
 {
  "t": "ATRC",
- "what": "AtriCure makes surgical devices for atrial fibrillation (AFib) and related procedures: ablation systems used during and without open-heart surgery, the AtriClip device that closes the heart's left atrial appendage to reduce stroke risk, and cryoICE devices for post-surgery pain management.",
- "customers": "Cardiothoracic surgeons and hospitals in the US, Europe and other regions.",
+ "what": "AtriCure makes medical devices for treating atrial fibrillation (AFib) during heart surgery, managing the left atrial appendage with its AtriClip devices, and controlling pain after surgery with cryoablation probes.",
+ "customers": "Cardiac and thoracic surgeons and hospitals in the US and internationally.",
  "money": [
   [
-   "Open-heart products",
-   "the largest part",
-   "Ablation and AtriClip used during heart surgery"
-  ],
-  [
-   "Pain management and minimally invasive",
+   "Open ablation",
    "growing",
-   "cryoICE nerve blocking and hybrid AFib procedures"
+   "US open ablation revenue up 20.8% in the third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$535 million",
-   "Year 2025, up from $465 million in 2024; net loss $11 million"
+   "Appendage management (AtriClip)",
+   "the largest franchise",
+   "FLEX-Mini and PRO-Mini clips"
+  ],
+  [
+   "Pain management (cryoSPHERE)",
+   "fast growing",
+   "Post-operative pain"
   ]
  ],
- "moat": "Leading devices for surgical AFib treatment, supported by clinical trials, and close ties with heart surgeons.",
+ "moat": "Leadership in surgical AFib treatment, strong clinical evidence and surgeon relationships.",
  "rivals": [
   "Medtronic|MDT",
   "Boston Scientific|BSX",
-  "Johnson & Johnson MedTech|JNJ"
+  "Johnson & Johnson|JNJ"
  ],
  "risks": [
-  "Catheter-based treatments compete for AFib patients",
-  "Hospital budgets and reimbursement",
-  "Trial results may not expand use",
-  "Still close to break-even"
+  "Pulsed field ablation catheters reducing hybrid procedures",
+  "Clinical trial outcomes",
+  "Low GAAP profits",
+  "Competition from large medtech companies"
  ],
- "watch": "LeAAPS trial results, AtriClip growth, pain management sales and profitability.",
- "updated": "2026-12"
+ "opportunities": [
+  "LeAAPS and BoxX-NoAF trials that could expand clip use",
+  "Pain management growth",
+  "Target of $1 billion revenue by 2030"
+ ],
+ "watch": "Revenue growth, adjusted EBITDA and trial results.",
+ "updated": "2026-12",
+ "view": [
+  "AtriCure keeps growing at mid-teens rates and has become profitable. Third-quarter revenue rose 15% to $154.5 million, with US revenue up 17%, and adjusted EBITDA rose 51% to $26.8 million. Net income was $4.1 million.",
+  "Management raised its 2026 adjusted EBITDA guidance to $91 million to $94 million and revenue guidance to $606 million to $610 million. Its minimally invasive ablation sales are declining as cardiologists use new catheters, but other franchises are growing faster.",
+  "At about $61 a share and a market value near $3.1 billion, the stock trades at about 5 times sales. GAAP P/E is very high because profits are only just starting."
+ ],
+ "bull": "Trials expand its market and margins keep rising.",
+ "bear": "Catheter competition slows growth."
 }

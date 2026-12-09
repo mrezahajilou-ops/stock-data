@@ -1,37 +1,48 @@
 {
  "t": "WRBY",
- "what": "Warby Parker designs and sells prescription glasses, sunglasses and contact lenses at accessible prices through its own stores and online, and offers eye exams in many of its stores.",
- "customers": "Consumers in the US and Canada, with growing use of vision insurance.",
+ "what": "Warby Parker designs and sells prescription glasses, sunglasses and contact lenses through its own stores, website and shop-in-shops at Target, and offers eye exams. It is launching AI-powered smart glasses with Google.",
+ "customers": "Consumers buying affordable designer eyewear, often with vision insurance, through about 364 stores and online.",
  "money": [
   [
-   "Eyewear",
-   "the largest part",
-   "Glasses and sunglasses"
+   "Glasses",
+   "most of revenue",
+   "Prescription and non-prescription frames"
   ],
   [
    "Contacts and eye exams",
    "growing",
-   "Contact lenses and exams"
+   "Recurring purchases"
   ],
   [
    "Revenue",
-   "$872 million",
-   "Year 2025, up from $771 million in 2024; net income $2 million"
+   "$244.7 million",
+   "Third quarter of 2026, up 10.4%"
   ]
  ],
- "moat": "A direct-to-consumer brand that controls design, pricing and the customer experience, plus a growing store network.",
+ "moat": "A strong brand, vertically integrated design and pricing, and a growing store network.",
  "rivals": [
-  "EssilorLuxottica (LensCrafters)",
-  "National Vision|EYE",
-  "1-800 Contacts",
-  "Costco|COST"
+  "EssilorLuxottica|ESLOY",
+  "National Vision Holdings|EYE",
+  "The Cooper Companies|COO"
  ],
  "risks": [
-  "Growth depends on opening new stores profitably",
-  "Competition from much larger EssilorLuxottica",
-  "Consumer spending slowdowns",
-  "Tariffs on frames made abroad"
+  "Low profits",
+  "Competition from EssilorLuxottica",
+  "Smart glasses launch costs",
+  "Consumer spending"
  ],
- "watch": "Store openings, same-store sales, eye exam growth and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Intelligent Eyewear launch in December 2026",
+  "New stores and Target shop-in-shops",
+  "Eye exam growth"
+ ],
+ "watch": "Revenue growth, store openings, adjusted EBITDA and smart glasses.",
+ "updated": "2026-12",
+ "view": [
+  "Warby Parker is growing steadily but its profits are thin. Third-quarter revenue rose 10.4% to $244.7 million, adjusted EBITDA was $28.6 million and net income $5.6 million. It opened 12 stores, reaching 364.",
+  "Its first Intelligent Eyewear collection, developed with Google, opened for pre-orders in November, and management expects fourth-quarter revenue growth of 15% to 20%. 2026 revenue guidance is $966 million to $976 million.",
+  "At about $24 a share and a market value near $2.9 billion, the stock trades at about 3 times sales and about 41 times analysts’ forward estimates. Its trailing P/E is very high because profits are so small."
+ ],
+ "bull": "Smart glasses and store growth accelerate revenue and margins.",
+ "bear": "Smart glasses disappoint and costs keep profits small."
 }

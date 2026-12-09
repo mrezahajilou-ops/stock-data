@@ -1,32 +1,48 @@
 {
  "t": "IHS",
- "what": "IHS Holding is one of the largest independent owners of mobile phone towers in emerging markets. It leases space on its towers to mobile operators in Nigeria, Brazil, South Africa, Côte d'Ivoire, Cameroon, Zambia and Rwanda, covering about 647 million people.",
- "customers": "Mobile network operators such as MTN and Airtel.",
+ "what": "IHS Towers owns and operates tens of thousands of mobile phone towers, mainly in Nigeria, plus other African and Middle Eastern markets, and rents space on them to mobile operators such as MTN and Airtel. MTN has agreed to buy the company.",
+ "customers": "Mobile network operators such as MTN Nigeria and Airtel, which rent tower space under long-term contracts.",
  "money": [
   [
-   "Tower leasing",
-   "nearly all",
-   "Long-term contracts for space on its towers"
+   "Nigeria",
+   "about 73% of revenue",
+   "$359.4 million in the third quarter of 2026, up 34%"
   ],
   [
-   "Revenue",
-   "$1.58 billion",
-   "Year 2025; net income $144 million, after a large loss in 2024"
+   "Other markets",
+   "the rest",
+   "After selling Rwanda, Latin America and I-Systems"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$282.7 million",
+   "Third quarter of 2026, up 8%"
   ]
  ],
- "moat": "Large tower portfolios with long contracts that are hard for operators to replace.",
+ "moat": "The largest tower portfolio in Nigeria, with long-term contracts and price escalators tied to inflation and the dollar.",
  "rivals": [
   "American Tower|AMT",
   "SBA Communications|SBAC",
-  "Helios Towers",
   "Crown Castle|CCI"
  ],
  "risks": [
-  "Nigerian naira devaluation",
-  "Depends on a few large customers, especially MTN",
-  "Debt in dollars",
-  "Political and economic risk in Africa"
+  "Nigerian currency swings and inflation",
+  "Diesel and power costs",
+  "High debt",
+  "Concentration in one country and few customers"
  ],
- "watch": "Nigeria currency, contract renewals, asset sales and debt reduction.",
- "updated": "2026-12"
+ "opportunities": [
+  "The pending MTN takeover",
+  "Strong free cash flow: adjusted levered free cash flow $197.7 million in the quarter",
+  "5G and data growth in Africa"
+ ],
+ "watch": "Nigeria results, currency, free cash flow and the MTN deal.",
+ "updated": "2026-12",
+ "view": [
+  "IHS’s results are improving as Nigeria’s currency stabilizes. Third-quarter revenue from continuing operations rose 21% to $490.5 million, adjusted EBITDA rose 8% to $282.7 million and adjusted levered free cash flow rose 25% to $197.7 million. It reported a small net loss of $8.2 million.",
+  "The company has sold assets in Rwanda, Latin America and Brazil’s I-Systems to cut debt and focus on its core, and MTN has agreed to acquire the company. Revenue in Nigeria rose 34% to $359.4 million, helped by contract price escalators and a stronger naira.",
+  "At about $8.50 a share and a market value near $2.8 billion, the stock trades at about 6 times EV/EBITDA and about 4 times trailing free cash flow. Its price is now closely tied to the terms and timing of the MTN deal."
+ ],
+ "bull": "The MTN deal closes as planned.",
+ "bear": "The deal falters and currency or debt problems return."
 }

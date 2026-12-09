@@ -1,37 +1,49 @@
 {
  "t": "ARCB",
- "what": "ArcBest is a US freight transportation company. Its ABF Freight business is one of the largest less-than-truckload (LTL) carriers, and its Asset-Light business arranges truckload, managed transportation and other logistics using third-party carriers.",
- "customers": "Shippers of all sizes needing freight moved across North America.",
+ "what": "ArcBest is a US freight transportation and logistics company. Its main business is ABF Freight, a unionized less-than-truckload (LTL) carrier, and it also offers truckload brokerage, managed transportation and moving services.",
+ "customers": "Manufacturers, retailers and distributors shipping freight across North America.",
  "money": [
   [
-   "Asset-based (ABF Freight)",
-   "the largest part",
-   "Less-than-truckload shipping"
+   "Asset-Based (ABF Freight)",
+   "about two-thirds of revenue",
+   "$798.6 million in the third quarter of 2026"
   ],
   [
-   "Asset-light",
-   "large",
-   "Truckload brokerage and managed transportation"
+   "Asset-Light",
+   "about a third",
+   "Truckload brokerage and managed logistics; returned to profit"
   ],
   [
    "Revenue",
-   "$4.01 billion",
-   "Year 2025, down from $4.18 billion in 2024; net income $60 million"
+   "$1.2 billion",
+   "Third quarter of 2026, up 15%"
   ]
  ],
- "moat": "A national LTL terminal network that is costly to build.",
+ "moat": "A national LTL network, decades of customer relationships and logistics services beyond trucking.",
  "rivals": [
   "Old Dominion Freight Line|ODFL",
   "Saia|SAIA",
   "XPO|XPO",
-  "J.B. Hunt|JBHT"
+  "TFI International|TFII"
  ],
  "risks": [
-  "Freight demand is weak in an industrial slowdown",
-  "Unionized labor costs at ABF",
-  "Price competition in LTL",
-  "Brokerage margins are thin"
+  "Freight demand cycles",
+  "Unionized labor costs",
+  "Competition from non-union LTL carriers",
+  "Impairment and restructuring charges earlier in 2026"
  ],
- "watch": "LTL tonnage and pricing, operating ratio, asset-light profitability and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Tonnage growth: up 9.6% per day",
+  "Price increases of about 5% on contract renewals",
+  "2028 targets of $12 to $15 adjusted EPS"
+ ],
+ "watch": "Tonnage, pricing, operating ratio and EPS.",
+ "updated": "2026-12",
+ "view": [
+  "ArcBest’s freight business is recovering. Third-quarter revenue rose 15% to $1.2 billion, net income rose to $51.7 million, or $2.30 a share, and adjusted EPS was $2.62. ABF Freight’s tonnage rose 9.6% per day and its adjusted operating ratio improved by 2.1 points to 90.4%.",
+  "Tighter truckload capacity has pushed more freight to LTL carriers, and the brokerage business returned to profit. Management sees early signs of a demand upturn and reaffirmed its 2028 targets.",
+  "At about $131 a share and a market value near $2.9 billion, the stock trades at about 16 times analysts’ forward estimates. The trailing GAAP P/E of about 100 reflects impairment and restructuring charges earlier in 2026."
+ ],
+ "bull": "The freight recovery lifts tonnage and margins.",
+ "bear": "Freight demand weakens again."
 }

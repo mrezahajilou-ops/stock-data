@@ -1,32 +1,49 @@
 {
  "t": "UEC",
- "what": "Uranium Energy Corp mines and develops uranium using in-situ recovery (ISR), a method that dissolves uranium underground and pumps it to the surface. It produces at Christensen Ranch in Wyoming and Burke Hollow in South Texas and holds uranium inventories and development projects.",
- "customers": "Nuclear utilities and uranium traders.",
+ "what": "Uranium Energy Corp is a US uranium mining company that produces uranium using in-situ recovery (ISR) in Wyoming and Texas and holds a large portfolio of projects in the US and Canada. It also holds a physical uranium inventory and is planning a US conversion facility.",
+ "customers": "Nuclear utilities buying uranium for power plants, plus traders; the company sells into the spot and contract markets.",
  "money": [
   [
-   "Uranium sales",
-   "nearly all",
-   "Sales of uranium concentrate"
+   "Wyoming production (Christensen Ranch)",
+   "the main source",
+   "65,392 pounds in the quarter to July 2026"
   ],
   [
-   "Revenue",
-   "$37 million",
-   "Fiscal year to July 2026; net loss $137 million"
+   "Texas production (Burke Hollow)",
+   "ramping up",
+   "17,352 pounds in its first full quarter"
+  ],
+  [
+   "Liquidity",
+   "$753 million",
+   "Including $495 million cash, no debt, July 2026"
   ]
  ],
- "moat": "Licensed processing plants and ISR projects in the US, where few uranium producers operate.",
+ "moat": "Fully permitted US mines, low-cost ISR technology and a strong debt-free balance sheet.",
  "rivals": [
   "Cameco|CCJ",
   "Energy Fuels|UUUU",
-  "enCore Energy",
-  "Denison Mines|DNN"
+  "enCore Energy|EU",
+  "Ur-Energy|URG"
  ],
  "risks": [
-  "Uranium prices can swing",
-  "Ramping up new mines often takes longer than planned",
-  "Revenue is small compared with its market value",
-  "Nuclear policy changes"
+  "Uranium price swings",
+  "Small production so far",
+  "Losses",
+  "Execution risk in ramping up mines"
  ],
- "watch": "Production ramp-up, uranium prices, sales contracts and US nuclear policy.",
- "updated": "2026-12"
+ "opportunities": [
+  "US policy support for domestic nuclear fuel",
+  "Production growth from new mines",
+  "Growing nuclear power demand"
+ ],
+ "watch": "Production, costs per pound, uranium prices and projects.",
+ "updated": "2026-12",
+ "view": [
+  "Uranium Energy is ramping up production. In its fiscal fourth quarter to July 2026, production rose 157% to 82,744 pounds and total cost fell to about $36.54 a pound. For fiscal 2026, combined production was 229,294 pounds.",
+  "The company has no debt and $753 million of liquidity, and is developing more projects, including a planned US uranium conversion facility. It reports its fiscal first-quarter 2027 results on 10 December.",
+  "At about $6 a share and a market value near $3.0 billion, the stock trades at about 80 times trailing sales and has losses, so its value rests on uranium prices and future production growth."
+ ],
+ "bull": "Uranium prices rise and production grows quickly.",
+ "bear": "Uranium prices fall or the ramp-up stalls."
 }

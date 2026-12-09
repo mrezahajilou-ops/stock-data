@@ -1,37 +1,48 @@
 {
  "t": "ACMR",
- "what": "ACM Research makes wafer processing equipment for chipmakers, including single-wafer and batch cleaning tools, electroplating, furnace, track and deposition equipment. Most of its business is done through its Shanghai-listed subsidiary in China.",
- "customers": "Semiconductor makers, mostly in mainland China, and some in Taiwan, Korea and the US.",
+ "what": "ACM Research makes wafer cleaning, electroplating, furnace and advanced packaging equipment for semiconductor manufacturers. Most of its business is run through its majority-owned subsidiary ACM Shanghai, which serves Chinese chipmakers.",
+ "customers": "Chipmakers and packaging companies, mainly in mainland China, and increasingly in Korea, Taiwan and the US.",
  "money": [
   [
    "Cleaning equipment",
-   "the largest part",
-   "Wet cleaning tools"
+   "the largest category",
+   "Single-wafer and batch cleaning tools"
   ],
   [
-   "Plating, furnace and other",
-   "large",
-   "ECP, furnace, track and PECVD tools"
+   "Electroplating and advanced packaging",
+   "fast growing",
+   "Including panel-level tools for AI chips"
   ],
   [
    "Revenue",
-   "$901 million",
-   "Year 2025, up from $782 million in 2024; net income $94 million"
+   "$367.7 million",
+   "Third quarter of 2026, up 37%"
   ]
  ],
- "moat": "Strong position with Chinese chipmakers and its own cleaning technologies.",
+ "moat": "Differentiated cleaning technologies and strong positions with Chinese chipmakers investing in local supply chains.",
  "rivals": [
   "Lam Research|LRCX",
   "Applied Materials|AMAT",
-  "Tokyo Electron",
-  "SCREEN Holdings"
+  "Tokyo Electron|TOELY"
  ],
  "risks": [
-  "US export controls and entity list restrictions",
-  "Depends on Chinese chip investment",
-  "Competition from much larger toolmakers",
-  "Complex ownership through its Chinese subsidiary"
+  "US export restrictions and China exposure",
+  "Minority shareholders in ACM Shanghai",
+  "Customer concentration",
+  "Investment losses affecting GAAP profits"
  ],
- "watch": "Orders and shipments, export rules, new products and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "China’s push for local chip equipment",
+  "Record backlog of $2.5 billion",
+  "Expansion outside China"
+ ],
+ "watch": "Revenue, backlog, margins and trade policy.",
+ "updated": "2026-12",
+ "view": [
+  "ACM Research is growing fast on Chinese demand for local equipment. Third-quarter revenue rose 37% to $367.7 million, backlog rose 88% to $2.5 billion and non-GAAP EPS was $0.55. GAAP EPS was only $0.02 because of a $39.1 million unrealized loss on an investment held by ACM Shanghai.",
+  "Management raised 2026 revenue guidance to $1.24 billion to $1.28 billion, growth of 38% to 42%, and is doubling factory space in Shanghai. Orders and shipments both grew strongly, led by electroplating and advanced packaging tools.",
+  "At about $39 a share and a market value near $2.8 billion, the stock trades at about 15 times analysts’ forward estimates and about 2.4 times sales. The low multiple reflects trade and political risk."
+ ],
+ "bull": "Chinese demand and global expansion keep growth strong.",
+ "bear": "Trade restrictions tighten and growth slows."
 }

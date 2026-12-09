@@ -1,42 +1,48 @@
 {
  "t": "HURN",
- "what": "Huron Consulting Group is a professional services firm based in Chicago. It advises hospitals and health systems, universities and research institutions, and companies on strategy, operations, technology (including Workday, Oracle and Salesforce implementations) and finance.",
- "customers": "Healthcare providers, higher education institutions and commercial companies.",
+ "what": "Huron Consulting is a professional services firm that advises hospitals, universities and businesses on strategy, operations, technology and finance, and provides managed services such as revenue cycle work for health systems.",
+ "customers": "Hospitals and health systems, universities and research institutions, and commercial companies.",
  "money": [
   [
    "Healthcare",
-   "the largest part",
-   "Consulting and managed services for hospitals"
+   "about half of revenue",
+   "$255.8 million in the third quarter of 2026, up 16.5%"
   ],
   [
    "Education",
-   "large",
+   "about a quarter",
    "Consulting and technology for universities"
   ],
   [
    "Commercial",
-   "smaller",
-   "Corporate consulting and digital services"
-  ],
-  [
-   "Revenue",
-   "$1.70 billion",
-   "Year 2025, up from $1.52 billion in 2024; net income $105 million"
+   "the rest",
+   "Financial advisory and digital services"
   ]
  ],
- "moat": "Deep expertise and long relationships with hospitals and universities.",
+ "moat": "Deep expertise in healthcare and higher education, long client relationships and a large digital practice.",
  "rivals": [
   "FTI Consulting|FCN",
-  "Booz Allen Hamilton|BAH",
   "CRA International|CRAI",
   "Accenture|ACN"
  ],
  "risks": [
-  "Hospital and university budget pressure",
-  "Cuts to federal research and health funding",
-  "Consultant retention",
-  "Project timing"
+  "Hospital and university budget pressures",
+  "Government funding changes",
+  "Consultant utilization",
+  "Integration of acquisitions"
  ],
- "watch": "Revenue growth by segment, margins, managed services and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Healthcare managed services nearly doubling",
+  "Highest margins in eight years",
+  "Buybacks"
+ ],
+ "watch": "Revenue growth, utilization, margins and EPS guidance.",
+ "updated": "2026-12",
+ "view": [
+  "Huron is growing steadily with improving margins. Revenues before reimbursable expenses rose 11.6% to a record $482.5 million in the third quarter, adjusted EPS rose 25% to $2.62 and the adjusted EBITDA margin reached 16%, the highest in eight years. GAAP EPS was $1.75 after a $5.9 million credit loss on an investment.",
+  "Healthcare managed services revenue nearly doubled after the RelateCare deal, and management raised its 2026 adjusted EPS guidance. Growth came from all three segments, with healthcare revenue up 16.5% to a record.",
+  "At about $182 a share and a market value near $2.9 billion, the stock trades at about 19 times analysts’ forward estimates. The trailing GAAP P/E of about 27 includes acquisition and other one-time costs."
+ ],
+ "bull": "Healthcare demand keeps growth and margins rising.",
+ "bear": "Client budgets tighten and growth slows."
 }

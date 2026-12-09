@@ -1,36 +1,48 @@
 {
  "t": "FHB",
- "what": "First Hawaiian is the bank holding company for First Hawaiian Bank, founded in 1858 and the oldest and largest bank in Hawaii, with branches in Hawaii, Guam and Saipan.",
- "customers": "Consumers, businesses and governments in Hawaii and the Western Pacific.",
+ "what": "First Hawaiian is the largest bank in Hawaii, with branches across the islands and in Guam and Saipan. It has agreed to an all-stock merger with TriCo Bancshares of California, creating a larger Pacific-region bank.",
+ "customers": "Consumers, businesses, commercial real estate owners and wealth clients in Hawaii, Guam and Saipan.",
  "money": [
   [
    "Net interest income",
-   "the largest part",
-   "Loans and deposits"
+   "about 75% of revenue",
+   "$174.1 million in the third quarter of 2026"
   ],
   [
-   "Fees",
-   "smaller",
-   "Card, trust, deposit and service fees"
+   "Fee income",
+   "about 25%",
+   "Card fees, service charges and trust income"
   ],
   [
-   "Revenue",
-   "$881 million",
-   "Year 2025; net income $276 million"
+   "Net interest margin",
+   "3.30%",
+   "Up 5 basis points from the previous quarter"
   ]
  ],
- "moat": "The leading deposit share in Hawaii, a market with few competitors.",
+ "moat": "A leading deposit share in Hawaii, a stable local market with little outside competition.",
  "rivals": [
   "Bank of Hawaii|BOH",
   "Central Pacific Financial|CPF",
-  "Banc of California|BANC"
+  "TriCo Bancshares|TCBK"
  ],
  "risks": [
-  "Depends on Hawaii's economy and tourism",
-  "Natural disasters",
-  "Interest rate changes",
-  "Slow population growth"
+  "Higher credit losses: net charge-offs jumped to 0.60% of loans in the quarter",
+  "Merger integration with TriCo",
+  "Slow loan growth in Hawaii",
+  "Tourism-dependent local economy"
  ],
- "watch": "Deposit costs, loan growth, credit quality and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Rising margin as deposit costs fall",
+  "Cost savings from the TriCo merger",
+  "Strong capital: CET1 ratio of 13.5%"
+ ],
+ "watch": "Margin, credit quality, merger progress and dividends.",
+ "updated": "2026-12",
+ "view": [
+  "First Hawaiian’s third quarter was hurt by one-time costs and a credit problem. Net income fell to $63.7 million, or $0.52 a share, from $73.4 million in the second quarter, as net charge-offs rose to $21.9 million and merger costs were booked. A tax settlement added a $24.3 million expense but a larger $31.0 million tax benefit.",
+  "The core bank improved: net interest income rose to $174.1 million and the margin widened to 3.30%. Loans fell slightly, and management lowered its loan growth outlook. The merger with TriCo is expected to create a bank with about $34 billion of assets.",
+  "At about $22 a share and a market value near $2.7 billion, the stock trades at about 10 times trailing earnings and about 9 times analysts’ forward estimates, with a dividend yield of about 4.7%."
+ ],
+ "bull": "The merger delivers savings and margins keep rising.",
+ "bear": "Credit losses rise and integration disappoints."
 }

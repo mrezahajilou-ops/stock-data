@@ -30,10 +30,10 @@ def merge(old, new):
     for key in ROWS:
         prev = {r.get('end'): r for r in (old.get(key) or []) if isinstance(r, dict)}
         # Dec 2026: Yahoo also drops whole period rows (every field of the quarter empty); keep the old row for
-        # an end the new file no longer lists, as long as the new file still covers later periods
+        # an end the new file no longer lists (a reported period does not change)
         have = {r.get('end') for r in (new.get(key) or []) if isinstance(r, dict)}
         newest = max([e for e in have if e] or [''])
-        keep = [r for e, r in prev.items() if e and e not in have and e < newest]
+        keep = [r for e, r in prev.items() if e and e not in have]
         if keep and isinstance(new.get(key), list):
             new[key] = sorted(new[key] + keep, key=lambda r: r.get('end') or '')
             filled += len(keep)

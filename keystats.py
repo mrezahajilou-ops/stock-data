@@ -19,7 +19,10 @@ OUT = os.path.join(ROOT, 'keystats')
 
 INC = ['TotalRevenue', 'CostOfRevenue', 'GrossProfit', 'ResearchAndDevelopment', 'SellingGeneralAndAdministration', 'OperatingExpense',
        'OperatingIncome', 'InterestExpense', 'InterestIncome', 'PretaxIncome', 'TaxProvision', 'NetIncome', 'NetIncomeCommonStockholders',
-       'BasicEPS', 'DilutedEPS', 'BasicAverageShares', 'DilutedAverageShares', 'EBITDA', 'EBIT', 'TaxRateForCalcs']
+       'BasicEPS', 'DilutedEPS', 'BasicAverageShares', 'DilutedAverageShares', 'EBITDA', 'EBIT', 'TaxRateForCalcs',
+       # Dec 2026: Yahoo returns TotalRevenue and EBITDA empty; the same figures come as OperatingRevenue / NormalizedEBITDA
+       'OperatingRevenue', 'NormalizedEBITDA']
+ALIAS = {'TotalRevenue': 'OperatingRevenue', 'EBITDA': 'NormalizedEBITDA'}
 BAL = ['CashAndCashEquivalents', 'OtherShortTermInvestments', 'CashCashEquivalentsAndShortTermInvestments', 'AccountsReceivable', 'Inventory',
        'OtherCurrentAssets', 'CurrentAssets', 'NetPPE', 'Goodwill', 'OtherIntangibleAssets', 'TotalAssets', 'AccountsPayable',
        'CurrentDebt', 'CurrentLiabilities', 'LongTermDebt', 'TotalDebt', 'TotalLiabilitiesNetMinorityInterest', 'StockholdersEquity',
@@ -48,6 +51,11 @@ def timeseries(t, types, freq):
                 break
             except Exception as e:
                 time.sleep(4 * (a + 1))
+    for old, new in ALIAS.items():
+        if new in out:
+            if old not in out:
+                out[old] = out[new]
+            del out[new]
     # pivot: {date: {field: value}}
     piv = {}
     for k, ser in out.items():

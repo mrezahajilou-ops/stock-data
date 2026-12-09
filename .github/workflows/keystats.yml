@@ -74,9 +74,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           path: src
-          sparse-checkout: tools/ks_merge.py
-      - name: Keep statement fields the new fetch dropped (same period end only)
-        run: python3 src/tools/ks_merge.py ks new
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            tools/ks_merge.py
+            data/stocks/
+      - name: Keep statement fields the new fetch dropped (same period end only); newest-quarter diluted shares/EPS from 10-Q figures
+        run: python3 src/tools/ks_merge.py ks new src/data/stocks
       - name: Publish to branch "keystats" (new files over the old ones; one commit, no history)
         run: |
           cp -f new/*.json ks/ 2>/dev/null || true

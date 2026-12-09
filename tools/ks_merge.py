@@ -5,6 +5,26 @@ A statement row for the same period end does not change, so a field missing from
 row with the same 'end'. New values always win; periods and fields the new file does not have are not invented."""
 import json, os, sys
 ROWS = ('q_inc', 'q_bal', 'q_cf', 'a_inc', 'a_bal', 'a_cf')
+import datetime as _dt
+def _days(a, b):
+    return abs((_dt.date.fromisoformat(b[:10]) - _dt.date.fromisoformat(a[:10])).days)
+def sec_fill(new, q_sec):
+    """Dec 2026: Yahoo's newest quarterly rows come without diluted shares and EPS. Fill them from the 3-month figures
+    the company tagged directly in its 10-Q (build.py q_sec: never derived, so never a fiscal 4th quarter), only when the
+    count is within -20%/+25% of the previous quarter's (a stock split or a share-class basis difference is left blank)."""
+    rows = [r for r in (new.get('q_inc') or []) if isinstance(r, dict) and r.get('end')]
+    n = 0
+    for i, r in enumerate(rows):
+        if r.get('DilutedAverageShares') is not None or i == 0:
+            continue
+        hit = [v for e, v in (q_sec or {}).items() if v and v.get('sh') and _days(e, r['end']) <= 10]
+        prev = rows[i - 1].get('DilutedAverageShares')
+        if not hit or not prev or not 0.8 < hit[-1]['sh'] / prev < 1.25:
+            continue
+        r['DilutedAverageShares'] = hit[-1]['sh']; n += 1
+        if r.get('DilutedEPS') is None and hit[-1].get('eps') is not None:
+            r['DilutedEPS'] = hit[-1]['eps']; n += 1
+    return n
 def merge(old, new):
     filled = 0
     for key in ROWS:
@@ -18,6 +38,7 @@ def merge(old, new):
     return filled
 if __name__ == '__main__':
     old_dir, new_dir = sys.argv[1], sys.argv[2]
+    stocks_dir = sys.argv[3] if len(sys.argv) > 3 else None   # stock-data data/stocks (q_sec from build.py)
     n = tot = 0
     for f in os.listdir(new_dir):
         if not f.endswith('.json'): continue
@@ -28,6 +49,12 @@ if __name__ == '__main__':
         except Exception:
             continue
         k = merge(old, new)
+        ps = os.path.join(stocks_dir, f) if stocks_dir else None
+        if ps and os.path.exists(ps):
+            try:
+                k += sec_fill(new, json.load(open(ps)).get('q_sec'))
+            except Exception:
+                pass
         if k:
             n += 1; tot += k
             json.dump(new, open(os.path.join(new_dir, f), 'w'), separators=(',', ':'))

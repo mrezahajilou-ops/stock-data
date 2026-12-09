@@ -478,6 +478,27 @@ def quarterly(facts, tags, n=12, unit="USD"):
     return {}
 
 
+def q_direct(facts, tags, unit):
+    """{quarter_end: value} of 3-month figures tagged DIRECTLY in a 10-Q (never derived from year-to-date sums, so
+    never a fiscal 4th quarter), last 4 quarters. Used for diluted shares and EPS of the newest quarters while
+    Yahoo's statement rows lack them (Dec 2026)."""
+    for tag in tags:
+        ns, name = tag.split(":")
+        pts = ((facts.get(ns, {}).get(name) or {}).get("units", {})).get(unit) or []
+        out = {}
+        for f in pts:
+            st, en = f.get("start"), f.get("end")
+            if not st or not en or f.get("form") not in ("10-Q", "10-Q/A") or not 80 <= days(st, en) <= 115:
+                continue
+            if f.get("val") is None:
+                continue
+            if en not in out or f.get("filed", "") >= out[en][1]:
+                out[en] = (f["val"], f.get("filed", ""))
+        if out:
+            return {k: out[k][0] for k in sorted(out)[-4:]}
+    return {}
+
+
 def latest_inst(facts, tags, after=""):
     """Most recent balance-sheet value (10-Q or 10-K), USD only: (value, end). Tags are tried in priority order;
     a lower-priority tag is only used when it is more recent than everything found so far."""
@@ -1051,7 +1072,7 @@ def build_company(cik, entry, facts):
     summary["years"] = len(rows)
     last = rows[-1]
     # last 12 quarters of revenue and net income (charts on the stock page); USD filers only
-    qrows, ttm_rec, bs = [], None, None
+    qrows, ttm_rec, bs, q_sec = [], None, None, None
     # a company that moved from a foreign home-currency filing (20-F/6-K) to US 10-K reporting in USD (Summit
     # Therapeutics: UK plc until 2020) keeps its old GBP facts. When the newest foreign-currency year is 2+ years
     # behind the latest fiscal year, the company is a USD filer today: quarterly, TTM and the foreign flag follow that.
@@ -1111,6 +1132,11 @@ def build_company(cik, entry, facts):
             qr[k] = max(v, (q_alts[0] or {}).get(e) or 0)
         qr = dict(sorted(qr.items())[-12:])
         qn = quarterly(facts, CONCEPTS["net_income"][1])
+        _qs = q_direct(facts, ["us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+                               "us-gaap:WeightedAverageNumberOfShareOutstandingBasicAndDiluted"], "shares")
+        _qe = q_direct(facts, ["us-gaap:EarningsPerShareDiluted", "us-gaap:EarningsPerShareBasicAndDiluted"], "USD/shares")
+        if _qs or _qe:
+            q_sec = {k: {"sh": _qs.get(k), "eps": _qe.get(k)} for k in sorted(set(_qs) | set(_qe))[-4:]}
         for k in sorted(set(qr) | set(qn))[-12:]:
             qrows.append([k, qr.get(k), nearest(qn, k, 10) if qn else None])
         # trailing twelve months (what most sites use for P/E, P/S, P/FCF, EV/EBITDA)
@@ -1220,6 +1246,7 @@ def build_company(cik, entry, facts):
         "summary": summary,
         "annual": rows,
         "quarterly": qrows,
+        "q_sec": q_sec,
         "ttm": ttm_rec,
         "bs": bs,
     }

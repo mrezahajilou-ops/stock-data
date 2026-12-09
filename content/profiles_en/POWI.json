@@ -1,32 +1,50 @@
 {
  "t": "POWI",
- "what": "Power Integrations designs high-voltage power conversion chips used in chargers, appliances, LED lighting, industrial equipment, electric vehicles and renewable energy, including its InnoSwitch and gallium nitride (GaN) products.",
- "customers": "Makers of consumer electronics, appliances, industrial equipment and cars, mostly through distributors in Asia.",
+ "what": "Power Integrations designs chips that convert high-voltage electricity from the wall socket into the low-voltage power that electronics need. Its integrated circuits are used in chargers for phones and laptops, home appliances and industrial equipment, and increasingly in electric vehicles and data-center power supplies. Many use its own gallium-nitride (GaN) technology, branded PowiGaN. The company is based in San Jose, California, and outside foundries make its chips.",
+ "customers": "Makers of power supplies and electronics, mostly in Asia, that sell into appliances, consumer devices, phones and computers, and industrial equipment. Most sales go through distributors.",
  "money": [
   [
-   "Power conversion ICs",
-   "nearly all",
-   "Chips for AC-DC and high-voltage power conversion"
+   "Industrial",
+   "43% of revenue (Q2 2026)",
+   "Motor drives, metering, tools, renewable energy and high-power uses; revenue up 13% in the first nine months of 2026"
   ],
   [
-   "Revenue",
-   "$444 million",
-   "Year 2025, up from $419 million in 2024; net income $22 million"
+   "Consumer and appliances",
+   "large share",
+   "Power supplies for home appliances, air conditioners and televisions"
+  ],
+  [
+   "Communications and computer",
+   "smaller",
+   "Chargers for phones, tablets and notebooks"
   ]
  ],
- "moat": "Patented high-voltage designs and early leadership in GaN power chips.",
+ "moat": "A proprietary high-voltage chip process, more than thirty years of specialized design know-how and a patent portfolio that it has defended in court. Its chips combine functions that rivals deliver with several parts, and its own GaN technology gives it an efficiency edge. Gross margins near 55% are the evidence.",
  "rivals": [
-  "Monolithic Power|MPWR",
-  "ON Semiconductor|ON",
+  "Monolithic Power Systems|MPWR",
+  "onsemi|ON",
+  "Infineon Technologies|IFNNY",
   "STMicroelectronics|STM",
-  "Infineon"
+  "Navitas Semiconductor|NVTS"
  ],
  "risks": [
-  "Demand is cyclical",
-  "Most sales are in Asia",
-  "Chinese competitors",
-  "Slow growth in consumer markets"
+  "Cyclical demand, especially from makers of appliances and consumer electronics",
+  "Distributor inventory: channel stock rose to 11.8 weeks in the third quarter of 2026",
+  "Competition in GaN from larger chipmakers",
+  "A high multiple on depressed earnings"
  ],
- "watch": "Industrial and auto demand, GaN adoption, margins and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record GaN revenue in 2026 and strong design wins",
+  "New markets: high-power industrial uses, electric vehicles and data-center power",
+  "Lower costs after a restructuring; non-GAAP operating expenses fell 10% from a year earlier"
+ ],
+ "watch": "Quarterly revenue against guidance, weeks of inventory at distributors, gross margin and GaN design wins in vehicles and data centers.",
+ "updated": "2026-12",
+ "view": [
+  "After three weak years, Power Integrations’ sales are growing again, slowly. Revenue rose in each quarter of 2026, from $108.3 million in the first to $125.5 million in the third, which was 6% above a year earlier, and GAAP net income was $18.3 million, or $0.32 a share, against a small loss a year before. Growth came from GaN products and from industrial customers, where revenue is up 13% so far this year. A restructuring early in the year also cut costs.",
+  "The recovery has a soft spot. Inventory held by distributors rose to 11.8 weeks in the quarter, which means the company shipped more than end customers bought, and the fourth-quarter revenue guidance of $118 million to $126 million has a midpoint below the third quarter’s result. Management still expects full-year growth of about 7%. Its confidence shows in the dividend, which rises to $0.22 a quarter in 2027, and in a balance sheet with about $288 million of cash and no debt.",
+  "At about $40.20 in early December 2026 the shares trade at more than 50 times trailing earnings of $0.78 a share, because those earnings are still far below what the company made at its peak; on analysts’ estimates the multiple is about 23 times forward earnings, and the dividend yield is about 2.1%. The price assumes that revenue and margins return toward earlier levels and that the new GaN markets in vehicles and data centers become material. The market value is about $2.2 billion, roughly 5 times sales."
+ ],
+ "bull": "Industrial and GaN demand keeps growing, distributor inventory clears and new markets add to sales.",
+ "bear": "Channel inventory forces a pause in shipments, or larger rivals take the new GaN markets."
 }

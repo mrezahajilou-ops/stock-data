@@ -1,31 +1,49 @@
 {
  "t": "LKFT",
- "what": "Lakefront Biotherapeutics (formerly Galapagos) is a Belgian biotech company that is reshaping itself to acquire and develop medicines in oncology and immunology. Its pipeline includes GLPG3667, a TYK2 inhibitor for dermatomyositis and lupus, and a cell therapy program; Gilead is a major shareholder.",
- "customers": "No significant product sales; revenue mainly reflects accounting for its agreement with Gilead.",
+ "what": "Lakefront Biotherapeutics is the new name, since May 2026, of the Belgian biotechnology company Galapagos. After winding down its cell-therapy business it is a small team with a large cash balance and one main program: gamgertamig, an antibody-based medicine for autoimmune diseases that it develops together with Gilead Sciences, its largest shareholder. Its US-listed shares are American depositary shares.",
+ "customers": "None yet in the usual sense. Revenue today is mostly royalties and payments from partners; future income depends on medicines that are still in clinical trials.",
  "money": [
   [
-   "Revenue",
-   "$1.31 billion",
-   "Year 2025, mostly the release of about €1.07 billion of deferred income from the Gilead agreement"
+   "Cash and financial investments",
+   "€2.18 billion",
+   "At the end of September 2026, down from €3.05 billion at the end of 2025 after its share of the Ouro Medicines purchase"
   ],
   [
-   "Net income",
-   "$377 million",
-   "Year 2025"
+   "Revenue",
+   "€26 million",
+   "First nine months of 2026, down 88%"
+  ],
+  [
+   "Net profit",
+   "€13.9 million",
+   "First nine months of 2026, helped by lower costs and financial income"
   ]
  ],
- "moat": "A large cash balance to fund business development deals.",
+ "moat": "Cash and a partnership with Gilead. Lakefront has no approved product of its own. Its position rests on about €2.2 billion of cash and investments, a half share in a promising early-stage medicine and a management team hired to buy or license further programs. That is a set of options, not a moat.",
  "rivals": [
-  "Gilead|GILD",
-  "Bristol Myers Squibb|BMY",
-  "Takeda|TAK"
+  "argenx|ARGX",
+  "Sanofi|SNY",
+  "Johnson & Johnson|JNJ",
+  "Amgen|AMGN"
  ],
  "risks": [
-  "Its strategy depends on finding and buying good drug programs",
-  "Clinical trials may fail",
-  "Gilead relationship and governance",
-  "Restructuring costs"
+  "Gamgertamig is still in early trials and could fail",
+  "Money spent on new deals may not create value; the company has already closed a large cell-therapy effort",
+  "Gilead’s influence as largest shareholder and partner",
+  "Currency: most of its cash is held in US dollars while it reports in euros"
  ],
- "watch": "New deals, GLPG3667 trial results, cash use and strategy updates.",
- "updated": "2026-12"
+ "opportunities": [
+  "Gamgertamig is expected to enter registrational studies in 2027",
+  "About €2.2 billion of cash and investments to license or buy more programs",
+  "Share buybacks: one €50 million program completed and a second one started"
+ ],
+ "watch": "Cash at year-end against the guidance of at least €2 billion, clinical data on gamgertamig, and what the company buys next.",
+ "updated": "2026-12",
+ "view": [
+  "Lakefront is best understood as a cash-rich company starting again. As Galapagos it spent years on a partnership with Gilead and then on cell therapy, and in 2025 it decided to wind that business down. In 2026 it changed its name and took a 50% share in Gilead’s $1.675 billion purchase of Ouro Medicines, whose lead medicine, gamgertamig, is in early trials for autoimmune blood disorders and is expected to begin registrational studies in 2027. Lakefront pays for development up to that point; the cost of the later studies is shared equally.",
+  "The numbers on this page need translating. The trailing P/E of about 3 comes from a one-off accounting gain at the end of 2025, when the old Gilead agreement was amended, and says nothing about earning power: revenue in the first nine months of 2026 was only €26 million, down 88%, and the small profit of €13.9 million came from lower costs and financial income. What matters is cash. It stood at €2.18 billion at the end of September, down from €3.05 billion at the start of the year, and management expects at least €2 billion at year-end after starting a second €50 million buyback.",
+  "In early December 2026 the ADS traded near $37.60, a market value of about $2.5 billion, which is roughly the value of the cash and investments and about 0.7 times book value. In other words the market is paying little or nothing for the pipeline and for future deals, and is in effect asking whether management will spend the cash well. The three analysts in our data have an average price target near $30, below the current price."
+ ],
+ "bull": "Gamgertamig succeeds in registrational trials and management adds programs at sensible prices.",
+ "bear": "The lead medicine disappoints or the cash is spent on deals that do not pay off."
 }

@@ -1,37 +1,49 @@
 {
  "t": "TRN",
- "what": "Trinity Industries is a North American railcar company. It leases a large fleet of railcars, builds new railcars such as tank and freight cars, and provides maintenance and digital services.",
- "customers": "Railroads, shippers in chemicals, energy, agriculture and construction, and leasing companies.",
+ "what": "Trinity Industries owns and leases one of the largest fleets of railcars in North America and also builds new railcars, mainly tank and freight cars, at plants in the United States and Mexico. It manages cars for other owners, maintains and repairs them, and sells parts. The company is based in Dallas.",
+ "customers": "Railroads, shippers of chemicals, energy products, grain and construction materials, and leasing companies and investors that buy railcars.",
  "money": [
   [
-   "Railcar leasing and services",
-   "the most profit",
-   "Leasing and maintenance"
+   "Railcar Leasing and Services",
+   "$286.3 million",
+   "Third-quarter 2026 revenue; fleet 97% utilized, renewals priced 4.1% above expiring leases"
   ],
   [
-   "Rail products",
-   "the largest part of revenue",
-   "Manufacturing new railcars"
+   "Rail Products",
+   "$339.5 million",
+   "Railcar manufacturing and parts, before sales to its own leasing arm are removed; 2,030 cars delivered, backlog $1.6 billion"
   ],
   [
-   "Revenue",
-   "$2.16 billion",
-   "Year 2025, down from $3.08 billion in 2024; net income $253 million"
+   "Gains on railcar sales",
+   "$39 million so far in 2026",
+   "Net gains from selling leased railcars to investors, a regular but uneven source of profit"
   ]
  ],
- "moat": "A large leasing fleet and integrated manufacturing and services.",
+ "moat": "The combination of a builder and a lessor: Trinity can build cars for its own fleet, lease them, maintain them and later sell them to investors, earning at each step. Railcars last for decades and leases run for years, so with utilization near 97% the leasing income is steady. Manufacturing is the opposite: orders swing sharply with freight demand, and Trinity shares that market with one main rival.",
  "rivals": [
-  "Greenbrier|GBX",
+  "Greenbrier Companies|GBX",
   "GATX|GATX",
   "Wabtec|WAB",
   "FreightCar America|RAIL"
  ],
  "risks": [
-  "Railcar orders are cyclical",
-  "Lease rates depend on demand",
-  "Steel costs",
-  "Debt"
+  "Railcar orders are cyclical; industry deliveries in 2026 are expected to be below 25,000 cars",
+  "Debt of about $5.3 billion, most of it backed by the lease fleet",
+  "Earnings depend partly on gains from selling railcars, which vary from quarter to quarter",
+  "Lease-rate growth has slowed: the company’s forward measure of new rates against expiring rates was only 0.1% at the end of September 2026"
  ],
- "watch": "Lease rates, fleet utilization, deliveries and backlog.",
- "updated": "2026-12"
+ "opportunities": [
+  "A tightening railcar market: the North American fleet is shrinking and fewer cars are in storage",
+  "Orders exceeded deliveries in the third quarter of 2026, and order rates rose 40% from the prior quarter",
+  "A simpler structure after restructuring its railcar investment partnerships, plus a new leasing venture in India"
+ ],
+ "watch": "Fleet utilization and lease renewal rates, railcar orders and backlog, the Rail Products margin and gains on railcar sales.",
+ "updated": "2026-12",
+ "view": [
+  "Trinity’s reported profit looks better than its operating trend, and the reason is worth knowing. In the second quarter of 2026 the company booked a non-cash pre-tax gain of $132 million when it restructured its last railcar investment partnership, and the final quarter of 2025 was also lifted by an unusually large profit. Those items are why trailing earnings are about $4.00 a share while management guides to $2.20 to $2.40 for 2026, a figure that itself includes a gain on the sale of a plant.",
+  "Underneath, the picture is mixed but improving. In the third quarter revenue rose 18% to $535.1 million, yet earnings from continuing operations fell to $0.27 a share from $0.38, because gains on railcar sales were lower and the leasing segment is smaller after the partnership changes. The lease fleet is 97% utilized and renewals were priced 4.1% above expiring leases. In manufacturing, deliveries rose 29% from the second quarter to 2,030 cars, orders of 2,190 exceeded deliveries and the backlog stands at $1.6 billion, although the segment margin is still thin at about 5%.",
+  "At about $29.70 in early December 2026 the stock is priced at roughly 13 times the midpoint of 2026 guidance, not the 7 times that the trailing P/E suggests, and it yields about 4.1%. Debt of about $5.3 billion is large next to a market value of $2.3 billion, but most of it is secured on leased railcars that earn contracted rent. The case for and against rests on the cycle: railcar building is at a low level, with industry deliveries below 25,000 cars this year, and the stock responds to signs that orders are turning."
+ ],
+ "bull": "Railcar orders recover from a cyclical low while lease rates keep rising on a tight fleet.",
+ "bear": "Freight demand weakens, orders stay low and gains on railcar sales shrink."
 }

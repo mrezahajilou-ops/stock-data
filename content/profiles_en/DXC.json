@@ -1,37 +1,50 @@
 {
  "t": "DXC",
- "what": "DXC Technology is an IT services company formed in 2017 from Hewlett Packard Enterprise's services business and CSC. It runs and modernizes IT infrastructure and applications for large companies and governments, and sells industry software such as insurance software.",
- "customers": "Large companies and public sector organizations worldwide, including many in the Fortune 500.",
+ "what": "DXC Technology is a large IT services company formed in 2017 from the merger of Computer Sciences Corporation and the services arm of Hewlett Packard Enterprise. It runs data centers, networks and applications for big companies and governments, provides consulting and engineering, and sells software and services to insurers. It is based in Ashburn, Virginia.",
+ "customers": "Large corporations and public agencies around the world, in banking, insurance, manufacturing, healthcare and the public sector.",
  "money": [
   [
-   "Global infrastructure solutions",
-   "large",
-   "Running data centers, cloud and workplace IT"
+   "Global Infrastructure Services",
+   "$1,427 million",
+   "Outsourced data centers, cloud, security and workplace IT; down 10.0% organically in the quarter to September 2026"
   ],
   [
-   "Global business services",
-   "large",
-   "Applications, consulting and insurance software"
+   "Consulting and Engineering Services",
+   "$1,213 million",
+   "Consulting, applications and engineering; down 3.3%"
   ],
   [
-   "Revenue",
-   "$12.64 billion",
-   "Fiscal year to March 2026; net income $18 million"
+   "Insurance Services",
+   "$394 million",
+   "Software and services for insurers; up 23.1%, helped by a contract change; a sale of this business is under discussion"
   ]
  ],
- "moat": "Long-term contracts running critical systems that are risky for clients to move.",
+ "moat": "Long contracts and systems that are hard to move. DXC runs critical, often old, systems for large clients, and replacing a provider is risky and slow, so revenue declines gradually and does not collapse. Its insurance software has a large installed base. But the core outsourcing business has been shrinking for years as clients move work to cloud providers and cheaper rivals.",
  "rivals": [
-  "Kyndryl|KD",
   "Accenture|ACN",
   "IBM|IBM",
-  "EPAM Systems|EPAM"
+  "Kyndryl|KD",
+  "Cognizant|CTSH",
+  "Infosys|INFY"
  ],
  "risks": [
-  "Revenue has been shrinking for years",
-  "Clients moving to cloud and AI tools",
-  "Price pressure on renewals",
-  "Turnaround execution"
+  "Revenue has fallen for years; fiscal 2027 guidance is for an organic decline of 5.0% to 5.5%",
+  "Weak bookings: the book-to-bill ratio was 0.80 in the September 2026 quarter",
+  "Debt of about $3.7 billion",
+  "AI tools could reduce demand for labor-heavy IT services"
  ],
- "watch": "Bookings, revenue trends, margins and free cash flow.",
- "updated": "2026-12"
+ "opportunities": [
+  "Free cash flow of roughly $1 billion a year, large next to a $2.4 billion market value",
+  "A possible sale of the insurance business, which the company has confirmed it is discussing",
+  "New AI-based services, which management says are beginning to win follow-on work"
+ ],
+ "watch": "Organic revenue growth, book-to-bill, adjusted EBIT margin, free cash flow and any deal for the insurance unit.",
+ "updated": "2026-12",
+ "view": [
+  "DXC is a shrinking business that still produces a lot of cash, and the stock is a judgment about which of those facts matters more. In the quarter to September 2026 revenue was $3.03 billion, down 4.0% organically; the infrastructure outsourcing segment fell 10%, while insurance services grew 23% with help from a contract change. Adjusted earnings were $0.67 a share, down 20%, and GAAP earnings only $0.15. Bookings of $2.4 billion were 0.80 times revenue, which points to further decline.",
+  "Management then lowered its outlook for the fiscal year to March 2027: revenue of $11.91 billion to $11.98 billion, an organic fall of 5.0% to 5.5%, and adjusted earnings of $2.25 to $2.50 a share, down from $2.40 to $2.90. Bookings and the conversion of its sales pipeline had fallen short of plan. Two things soften the picture. Free cash flow was $405 million in the first half, up from $337 million, and the company confirmed that it is in talks about a possible sale of its insurance business, its one growing segment.",
+  "The valuation is extreme in the cheap direction. In early December 2026 the shares traded near $15.50, about 6.5 times the midpoint of the new adjusted-earnings guidance, 0.2 times revenue and a little over 2 times trailing free cash flow of about $1.0 billion; the GAAP P/E of about 22 is higher because reported profit carries restructuring and other charges. A market value of $2.4 billion sits beside $3.7 billion of debt and $1.6 billion of cash. A price like this implies that investors expect cash flow to shrink along with revenue; the seven analysts in our data have an average target of $12.50, below the current price."
+ ],
+ "bull": "Bookings stabilize, the insurance unit is sold at a good price and cash flow retires debt and shares.",
+ "bear": "Revenue keeps falling about 5% a year, margins shrink and cash flow follows."
 }

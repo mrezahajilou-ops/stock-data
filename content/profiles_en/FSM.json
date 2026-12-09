@@ -1,37 +1,49 @@
 {
  "t": "FSM",
- "what": "Fortuna Mining is a gold and silver producer with mines in West Africa and Latin America, including Séguéla in Côte d'Ivoire, Lindero in Argentina and Caylloma in Peru, and the Diamba Sud development project in Senegal.",
- "customers": "Gold and silver buyers and smelters.",
+ "what": "Fortuna Mining is a Vancouver-based precious-metals producer with three operating mines: Séguéla in Côte d’Ivoire and Lindero in Argentina, both gold mines, and Caylloma in Peru, which produces silver, lead and zinc. It is developing the Diamba Sud gold project in Senegal. In 2025 it sold its older mines in Mexico and Burkina Faso.",
+ "customers": "Refiners and metal traders that buy its gold and its silver-lead and zinc concentrates.",
  "money": [
   [
-   "Gold",
-   "the largest part",
-   "Gold from West Africa and Argentina"
+   "Séguéla (Côte d’Ivoire)",
+   "largest mine",
+   "33,744 ounces of gold in the third quarter of 2026, held back by a contractor problem and a temporary stoppage"
   ],
   [
-   "Silver and base metals",
-   "smaller",
-   "Silver, lead and zinc from Peru"
+   "Lindero (Argentina)",
+   "second",
+   "26,024 ounces of gold, up 25% from the prior quarter"
   ],
   [
-   "Revenue",
-   "$947 million",
-   "Year 2025, up from $677 million in 2024; net income $287 million"
+   "Caylloma (Peru)",
+   "smallest",
+   "Silver, lead and zinc; expected to beat its 2026 guidance"
   ]
  ],
- "moat": "Low-cost Séguéla mine and a pipeline of West African projects.",
+ "moat": "Séguéla, a young gold mine with a growing reserve, and a balance sheet with more cash than debt. Like every miner, Fortuna has no control over the price of what it sells; what it controls is cost, mine life and where it chooses to operate, and its mines are in countries with higher political risk than North America.",
  "rivals": [
-  "Endeavour Mining",
-  "Pan American Silver|PAAS",
-  "SSR Mining|SSRM",
-  "B2Gold|BTG"
+  "B2Gold|BTG",
+  "IAMGOLD|IAG",
+  "Perseus Mining|PMNXF",
+  "Endeavour Mining|EDVMF"
  ],
  "risks": [
-  "Political and security risks in West Africa",
   "Gold and silver prices",
-  "Mine life and reserve replacement",
-  "Taxes and royalties can rise"
+  "Political and tax risk in Côte d’Ivoire, Senegal and Argentina",
+  "Problems at a single mine matter: Séguéla’s third-quarter issues raised costs for the whole company",
+  "Building two projects at once, the Séguéla expansion and Diamba Sud"
  ],
- "watch": "Production and costs, Diamba Sud, gold prices and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "A $109 million, 30% expansion of the Séguéla plant, aimed at more than 200,000 ounces a year from the second half of 2028",
+  "Diamba Sud in Senegal, where it also completed the $200 million Bambadji acquisition",
+  "A target of about 500,000 gold-equivalent ounces a year from the second half of 2028, roughly 60% more than today"
+ ],
+ "watch": "Quarterly production against the 281,000 to 305,000 ounce guidance for 2026, all-in sustaining cost per ounce, and progress and spending on the two growth projects.",
+ "updated": "2026-12",
+ "view": [
+  "Fortuna’s third quarter of 2026 was weaker than the ones before it, for reasons that look temporary. Production was 69,665 gold-equivalent ounces, down from 72,217 in the second quarter, because a mining contractor’s equipment problems and a short site-wide stoppage cut output at Séguéla, its largest mine. Attributable net income from continuing operations fell 61% from a year earlier to $47.8 million, or $0.16 a share. Even so the business produced $90.8 million of free cash flow from operations, and management kept its full-year production guidance.",
+  "The more important news is about growth. The board approved a $109 million expansion of the Séguéla plant, and Fortuna completed the $200 million purchase of Bambadji in Senegal, where it is developing the Diamba Sud project. Together the projects are meant to lift annual output by about 60%, to roughly 500,000 gold-equivalent ounces, from the second half of 2028. That means about two years of construction spending before the new ounces arrive, funded from a balance sheet that held $455 million of cash against $241 million of debt at the end of September.",
+  "On trailing numbers the shares look inexpensive, as gold miners often do when the gold price is high: about $8.84 in early December 2026, or 10 times trailing earnings of $0.86 a share, about 6.5 times free cash flow and 3 times EBITDA. The market value is about $2.6 billion. Those multiples do not assume that today’s gold price lasts, and the third quarter showed how quickly a problem at one mine reaches the bottom line. The stock is a view on gold first and on Fortuna’s ability to build two projects on time second."
+ ],
+ "bull": "Gold stays high, Séguéla returns to plan and the two projects deliver about 500,000 ounces a year from 2028.",
+ "bear": "Gold falls, costs rise or a West African project is delayed or taxed more heavily."
 }

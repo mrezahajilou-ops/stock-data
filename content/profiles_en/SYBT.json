@@ -1,37 +1,50 @@
 {
  "t": "SYBT",
- "what": "Stock Yards Bancorp owns Stock Yards Bank & Trust, a bank based in Louisville, Kentucky, serving Louisville, Lexington, central Kentucky, Indianapolis and Cincinnati, with a large wealth management and trust business.",
- "customers": "Businesses, consumers and wealth clients in Kentucky, Indiana and Ohio.",
+ "what": "Stock Yards Bancorp is the holding company of Stock Yards Bank & Trust, a commercial bank founded in 1904 in Louisville, Kentucky. It has about $10.3 billion of assets and 82 branches in Kentucky, Indiana and Ohio, and an unusually large wealth-management and trust business for a bank of its size. In 2026 it merged with Field & Main Bancorp, which extended it into western Kentucky.",
+ "customers": "Small and mid-sized businesses, professionals, households and wealthy families in Louisville, central and northern Kentucky, Indianapolis and Cincinnati.",
  "money": [
   [
    "Net interest income",
-   "the largest part",
-   "Commercial, real estate and consumer loans"
+   "about three-quarters of revenue",
+   "Up 20% in the third quarter of 2026; net interest margin 3.88%"
   ],
   [
-   "Wealth management and fees",
-   "large",
-   "Trust, investment and service fees"
+   "Wealth management and trust",
+   "largest fee business",
+   "Record revenue in the quarter"
   ],
   [
-   "Revenue",
-   "$397 million",
-   "Year 2025, up from $352 million in 2024; net income $140 million"
+   "Treasury management, cards and brokerage",
+   "other fee income",
+   "Treasury management and brokerage fees also reached records"
   ]
  ],
- "moat": "A well-regarded local bank with a sizable wealth business and strong credit history.",
+ "moat": "A long record in its home market and a fee business most community banks lack. Deep local relationships give it loyal deposits, and credit quality has stayed strong. Wealth-management and trust income does not depend on interest rates, which steadies earnings.",
  "rivals": [
-  "Community Trust Bancorp|CTBI",
-  "Fifth Third|FITB",
-  "PNC|PNC",
-  "First Merchants|FRME"
+  "Republic Bancorp|RBCAA",
+  "First Financial Bancorp|FFBC",
+  "Old National Bancorp|ONB",
+  "Fifth Third Bancorp|FITB",
+  "WesBanco|WSBC"
  ],
  "risks": [
-  "Commercial real estate loans",
-  "Interest rate changes",
-  "Competition from large banks",
-  "Acquisition integration"
+  "Interest rates and deposit costs drive the net interest margin",
+  "Losses on commercial real estate and business loans in a downturn",
+  "Crossing $10 billion of assets brings lower debit-card fee income and more regulation",
+  "A premium valuation for a bank, at about 1.7 times book value"
  ],
- "watch": "Loan growth, wealth fees, margins and credit quality.",
- "updated": "2026-12"
+ "opportunities": [
+  "Loan growth across its markets; loans rose 15% in twelve months, including the merger",
+  "Integration of Field & Main and expansion in western Kentucky",
+  "Growth in wealth-management, treasury-management and brokerage fees"
+ ],
+ "watch": "Net interest margin, loan and deposit growth, credit losses, fee income and the timing of the $10 billion asset threshold.",
+ "updated": "2026-12",
+ "view": [
+  "Stock Yards reported record earnings again in the third quarter of 2026: net income of $43.5 million, or $1.40 a share, against $36.2 million, or $1.23, a year earlier. Net interest income rose 20% as loans grew and the net interest margin widened by 0.32 points to 3.88%, and fees from wealth management, treasury management and brokerage all reached records. It was the first full quarter that included Field & Main, and the result absorbed merger costs, a card-fraud loss and a provision on a defaulted security.",
+  "Growth is partly bought and partly organic. Loans rose $1.06 billion, or 15%, over twelve months, helped by the merger; against the prior quarter they grew 1%, and deposits slipped 1%. Management expects loan payoffs to remain a drag in the near term. Assets were about $10.3 billion at the end of September, just above the $10 billion line beyond which US banks lose part of their debit-card fee income and face more supervision. That test is applied at year-end, and management has said it intends to finish 2026 below it.",
+  "The market pays more for Stock Yards than for most regional banks. In early December 2026 the shares traded near $69.70, about 13.4 times trailing earnings of $5.19 a share, 12 times forward estimates and 1.7 times book value, with a dividend yield of about 1.9%. Many regional banks trade at a lower multiple of book value, so the premium is a price for consistency: steady loan growth, strong credit quality and a large fee business. It leaves less room than usual if margins narrow or credit costs rise."
+ ],
+ "bull": "Loan growth continues, the margin holds near 3.9% and the fee businesses keep setting records.",
+ "bear": "Deposit costs rise or credit losses appear while the stock carries a premium valuation."
 }

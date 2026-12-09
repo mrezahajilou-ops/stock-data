@@ -1,37 +1,50 @@
 {
  "t": "BCC",
- "what": "Boise Cascade makes engineered wood products and plywood and runs one of the largest US wholesale distributors of building materials, selling lumber, panels, siding, decking, doors, roofing and other products.",
- "customers": "Lumberyards, home improvement stores, builders and manufactured housing makers.",
+ "what": "Boise Cascade is one of the largest US wholesale distributors of building materials and a leading North American maker of engineered wood products and plywood. Its distribution arm sells lumber, panels, siding, decking and other products from about 40 locations to lumber dealers and home centers. Its Wood Products arm makes laminated veneer lumber (LVL), I-joists and plywood, and sells much of that output through the distribution arm.",
+ "customers": "Lumber dealers, home-improvement centers, specialty distributors and industrial users; in the end, home builders and remodelers.",
  "money": [
   [
-   "Building materials distribution",
-   "the largest part",
-   "Wholesale distribution of building products"
+   "Building Materials Distribution",
+   "$1,669.5 million",
+   "Third-quarter 2026 sales, up 7%; segment EBITDA $66.9 million"
   ],
   [
-   "Wood products",
-   "smaller",
-   "Engineered wood (LVL and I-joists) and plywood"
+   "Wood Products",
+   "$461.2 million",
+   "Sales including those to its own distribution arm, up 16%; segment EBITDA $42.7 million against $14.5 million a year earlier"
   ],
   [
-   "Revenue",
-   "$6.41 billion",
-   "Year 2025, down from $6.72 billion in 2024; net income $133 million"
+   "Consolidated",
+   "$1.80 billion",
+   "Net income of $36.4 million, or $1.04 a share"
   ]
  ],
- "moat": "A national distribution network and integrated engineered wood production.",
+ "moat": "An integrated model: Boise Cascade makes engineered wood and plywood and also runs a national distribution network, so its mills have a dependable outlet and its customers can buy many product lines from one supplier. Scale in distribution brings purchasing power and wide inventory. Neither business has pricing power in commodity products, and both follow housing starts.",
  "rivals": [
   "Builders FirstSource|BLDR",
+  "BlueLinx Holdings|BXC",
+  "Weyerhaeuser|WY",
   "Louisiana-Pacific|LPX",
-  "UFP Industries|UFPI",
-  "Weyerhaeuser|WY"
+  "UFP Industries|UFPI"
  ],
  "risks": [
-  "Housing starts and remodeling activity",
-  "Commodity lumber and panel prices",
-  "Tariffs on Canadian lumber",
-  "Competition"
+  "Housing starts: total US starts fell 4% in the third quarter of 2026, and management expects mid-single-digit declines in 2027",
+  "Commodity wood prices, which move both sales and margins",
+  "Changes among its suppliers, which management says it is working through",
+  "Thin distribution margins: segment EBITDA was about 4% of sales"
  ],
- "watch": "Housing starts, wood products margins, distribution growth and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "A recovery in home building",
+  "Acquisitions in distribution: Holden Humphrey in the Northeast and two California facilities bought in late 2026",
+  "A strong balance sheet: $385 million of cash and $780 million of liquidity at the end of September 2026"
+ ],
+ "watch": "US housing starts, prices for plywood and engineered wood, distribution margins and capital returns.",
+ "updated": "2026-12",
+ "view": [
+  "Boise Cascade’s profit has fallen a long way since the housing boom: net income was $484 million in 2023, $376 million in 2024 and $133 million in 2025. The third quarter of 2026 showed a clear improvement. Sales rose 8% to $1.80 billion and net income rose 67% to $36.4 million, or $1.04 a share, even though US housing starts fell 4%. The gain came from Wood Products, where volumes of laminated veneer lumber rose 18% and the segment swung from a loss of $12.1 million to a profit of $16.1 million.",
+  "Distribution, the larger business, went the other way: sales rose 7% but segment income slipped 6% to $51.3 million as margins narrowed. Management is cautious about what comes next. It expects seasonal slowing in the fourth quarter, with dealers reducing inventory, and it projects a mid-single-digit decline in housing starts in 2027. The company has kept investing through the downturn, buying Holden Humphrey in the Northeast at the end of 2025 and two California distribution facilities in late 2026, and it changed chief executive in March 2026, when Jeff Strom succeeded Nate Jorgensen.",
+  "In early December 2026 the shares traded near $62, about 18 times trailing earnings of $3.40 a share. That multiple looks high for a cyclical company only because earnings are depressed; on assets the stock is priced close to book value, at about 1.05 times, and at about 6.6 times EBITDA, with a dividend yield near 1.4%. Cash of $385 million against $517 million of debt gives the company room to wait. What the price really measures is the earning power of the business in a normal housing market, not this year’s profit."
+ ],
+ "bull": "Housing starts recover, wood prices firm and the enlarged distribution network earns better margins.",
+ "bear": "Housing stays weak through 2027 and commodity prices fall, keeping earnings low."
 }

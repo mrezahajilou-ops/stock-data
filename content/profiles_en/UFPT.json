@@ -1,36 +1,49 @@
 {
  "t": "UFPT",
- "what": "UFP Technologies makes custom components and products for medical device companies, such as parts for surgical robots, wound care, wearables and infection prevention, using specialized foams, films and plastics.",
- "customers": "Large medical device makers, including surgical robot and orthopedic companies.",
+ "what": "UFP Technologies designs and makes components, packaging and single-use devices for medical-device companies, using foams, films and plastics. Its products include drapes for surgical robots, parts for patient beds and handling systems, infection-control, cardiovascular and orthopedic items and sterile packaging. It is based in Newburyport, Massachusetts, and has grown through a series of acquisitions.",
+ "customers": "Large medical-device makers. A few of them account for much of its sales, and the largest is a maker of robotic surgery systems. A smaller part of sales goes to aerospace, defense, automotive and industrial customers.",
  "money": [
   [
-   "Medical",
-   "the largest part",
-   "Custom medical components and devices"
+   "MedTech",
+   "most of sales",
+   "Grew 12.5% in the third quarter of 2026; robotic surgery, patient handling, infection control, cardiovascular and orthopedic products"
   ],
   [
-   "Other markets",
-   "smaller",
-   "Aerospace, consumer and industrial products"
+   "Other engineered products",
+   "the rest",
+   "Custom parts for aerospace, defense, automotive and industrial customers"
   ],
   [
-   "Revenue",
-   "$603 million",
-   "Year 2025, up from $504 million in 2024; net income $68 million"
+   "Acquisitions",
+   "ongoing",
+   "Recent deals include TPI, an injection molder bought in 2025; the credit facility is being enlarged for bigger purchases"
   ]
  ],
- "moat": "Specialized materials know-how and regulated manufacturing that customers rarely change.",
+ "moat": "Medical-device makers qualify a supplier’s materials, processes and plants and then rarely switch, so UFP’s programs tend to last for the life of the device. It helps with engineering early in a product’s design and can make parts in several plants, including a lower-cost site in the Dominican Republic. The other side of that closeness is concentration: losing or resetting one large program would be felt.",
  "rivals": [
-  "Integer Holdings",
-  "Viant",
-  "ICU Medical|ICUI"
+  "Integer Holdings|private",
+  "Jabil|JBL",
+  "Tekni-Plex|private",
+  "Viant Medical|private"
  ],
  "risks": [
-  "Customer concentration in a few large device makers",
-  "Integration of acquisitions",
-  "Medical device demand",
-  "Debt from acquisitions"
+  "Customer concentration: its largest customer accounts for a big share of sales",
+  "Valuation: about 32 times trailing earnings leaves little room for a miss",
+  "Execution on program transfers and new plants, which have lagged plan at times",
+  "Acquisition risk as deals get larger"
  ],
- "watch": "Organic growth, surgical robot demand, acquisitions and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Growth in robotic surgery and other procedures",
+  "New programs ramping up in the Dominican Republic",
+  "More acquisitions, including in injection molding"
+ ],
+ "watch": "Organic sales growth (11.1% in the third quarter of 2026), gross margin (29.4%), sales to the largest customers and the size and price of acquisitions.",
+ "updated": "2026-12",
+ "view": [
+  "UFP Technologies keeps growing at a steady double-digit rate. Third-quarter 2026 sales rose 11.6% to $172.4 million, almost all of it organic, and gross margin widened to 29.4% from 27.7% as plants ran more efficiently. Net income rose 25.8% to $20.6 million, or $2.64 a share ($2.88 on the company’s adjusted basis). For the first nine months, sales were up 10.3% to $500.6 million and net income up 16.2% to $59.0 million.",
+  "Two details matter more than the headline. Sales to the top five MedTech customers grew 11.7% in the first nine months, the same rate as MedTech sales overall, which eases the old worry that growth depended on one robotic-surgery customer, although that customer remains a large share of sales. And management is preparing for bigger acquisitions: TPI, an injection molder bought in 2025, has done better than expected, and the company is expanding its credit facility to pursue larger deals. Debt is low today, about $117 million against roughly $120 million of trailing EBITDA.",
+  "Quality of this kind is not cheap. In early December 2026 the shares traded near $310, about 32 times trailing earnings of $9.81 a share, 27 times forward estimates and about 21 times EBITDA; free cash flow of $64 million is less than 3% of the $2.4 billion market value. The company pays no dividend and reinvests in plants and acquisitions. At this multiple the stock needs growth near 10% and stable margins to continue for years, and it has little protection if a large program is lost."
+ ],
+ "bull": "Procedure growth, new programs and well-priced acquisitions keep earnings growing at a double-digit rate.",
+ "bear": "A large customer moves work in-house or to a rival, or a big acquisition disappoints, at a high starting multiple."
 }

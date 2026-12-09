@@ -1,32 +1,49 @@
 {
  "t": "STOK",
- "what": "Stoke Therapeutics develops RNA medicines (antisense oligonucleotides) that increase the production of a missing protein. Its lead drug, zorevunersen, is in late-stage testing as a potential disease-modifying treatment for Dravet syndrome, a severe genetic epilepsy; it partnered with Biogen outside North America.",
- "customers": "No approved products yet; future neurologists treating children with Dravet syndrome.",
+ "what": "Stoke Therapeutics is a biotechnology company in Bedford, Massachusetts, that develops RNA medicines designed to raise the body’s production of a protein that patients lack. Its lead drug, zorevunersen, is in a Phase 3 trial for Dravet syndrome, a severe genetic epilepsy that begins in infancy. Biogen holds the rights to the drug outside North America.",
+ "customers": "None yet. If zorevunersen is approved, the patients would be children and adults with Dravet syndrome, treated at specialist epilepsy centers.",
  "money": [
   [
    "Collaboration revenue",
-   "all",
-   "Payments from Biogen"
+   "$11.3 million",
+   "Third quarter of 2026, from its partners"
   ],
   [
-   "Revenue",
-   "$184 million",
-   "Year 2025, up from $37 million in 2024; net loss $7 million"
+   "Net loss",
+   "$73.6 million",
+   "Third quarter of 2026, almost double a year earlier as trial and launch-preparation costs rose"
+  ],
+  [
+   "Cash and investments",
+   "$358.8 million",
+   "At the end of September 2026"
   ]
  ],
- "moat": "Its TANGO platform and potentially the first disease-modifying drug for Dravet syndrome.",
+ "moat": "If it works, zorevunersen would be the first medicine to treat the genetic cause of Dravet syndrome and not only the seizures, protected by patents and by the difficulty of copying an RNA drug given by spinal injection. Until the Phase 3 result is known, that is a hypothesis supported by several years of open-label data, not a moat.",
  "rivals": [
-  "UCB (Fintepla)",
-  "Jazz Pharmaceuticals (Epidiolex)|JAZZ",
-  "Ionis|IONS",
-  "Xenon|XENE"
+  "Jazz Pharmaceuticals|JAZZ",
+  "UCB|UCBJY",
+  "Praxis Precision Medicines|PRAX",
+  "Encoded Therapeutics|private"
  ],
  "risks": [
-  "Its value depends on Phase 3 results",
-  "Drug is given into the spinal fluid, which limits use",
-  "Need for more funding",
-  "Competition in epilepsy"
+  "Everything depends on one Phase 3 trial, with results expected in the third quarter of 2027",
+  "Rising losses: $73.6 million in the third quarter of 2026, with spending still increasing",
+  "More share sales are likely before any product revenue",
+  "Regulatory risk, and commercial risk in a small patient population"
  ],
- "watch": "Phase 3 EMPEROR trial results, regulatory plans and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "Phase 3 enrollment of 162 patients is complete, and the FDA has agreed how a key secondary measure of cognition and behavior will be analyzed",
+  "A US filing planned for the second half of 2027 and a possible launch in early 2028",
+  "A second program, STK-002 for an inherited form of vision loss, with first data expected in the first half of 2027"
+ ],
+ "watch": "The EMPEROR Phase 3 readout in the third quarter of 2027, cash and the rate of spending, and any new financing.",
+ "updated": "2026-12",
+ "view": [
+  "Stoke is a single-event stock. Its lead drug, zorevunersen, aims to treat the cause of Dravet syndrome by raising production of a sodium-channel protein that patients lack. The pivotal EMPEROR trial finished enrolling 162 patients in 2026, and the result is expected in the third quarter of 2027, followed by a US application in the second half of that year and, if all goes well, a launch in early 2028. In its latest report the company said the FDA had agreed that a key secondary endpoint on cognition and behavior can be measured with a composite of four Vineland-3 scales.",
+  "The cost of getting there is rising. The net loss almost doubled to $73.6 million in the third quarter of 2026 as research spending rose to $59.8 million and selling and administrative costs to $28.7 million, much of it to prepare for a launch, and management said spending would step up again in the fourth quarter. Cash and investments were $358.8 million at the end of September. At the third-quarter rate of loss that is a little over a year of spending, which leaves little margin beyond the date of the trial result unless the company raises more money.",
+  "There are no earnings to value. In early December 2026 the shares traded near $35, a market value of about $2.3 billion, or about 6.5 times book value, for a company with one late-stage drug. The 13 analysts in our data have an average price target near $46. A price like this already assumes a good chance of success: a clear failure in Phase 3 would remove most of the value, and a clear success would turn the question to how large the market for a Dravet treatment really is."
+ ],
+ "bull": "EMPEROR shows clear benefits on seizures and development, and the drug is approved and launched in 2028.",
+ "bear": "The Phase 3 trial misses, or approval is delayed while losses and dilution grow."
 }

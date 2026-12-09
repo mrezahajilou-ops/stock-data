@@ -1,36 +1,49 @@
 {
  "t": "HCM",
- "what": "HUTCHMED is a biopharmaceutical company based in China and Hong Kong that discovers and sells targeted cancer and immunology drugs, including fruquintinib (Fruzaqla, sold by Takeda outside China), savolitinib and surufatinib.",
- "customers": "Hospitals and doctors in China, and partners such as Takeda and AstraZeneca that sell its drugs abroad.",
+ "what": "HUTCHMED is a Hong Kong-based drug company that discovers and sells cancer medicines. Its main product is fruquintinib, a colorectal-cancer pill sold as ELUNATE in China, with Eli Lilly, and as FRUZAQLA elsewhere, by Takeda. It also sells surufatinib (SULANDA) and savolitinib (ORPATHYS) in China and runs a drug-distribution business there. CK Hutchison is its largest shareholder. Each US-listed ADS represents five ordinary shares.",
+ "customers": "Hospitals and patients in China, reached through its own sales force and partners, and Takeda, which pays royalties and buys fruquintinib for markets outside China.",
  "money": [
   [
-   "Oncology/immunology",
-   "the largest part",
-   "Drug sales and royalties"
+   "Oncology products",
+   "$121.4 million",
+   "First half of 2026, up 23%; manufacturing revenue, royalties and service fees on its cancer drugs"
   ],
   [
-   "Other ventures",
-   "smaller",
-   "Prescription drug distribution in China"
+   "Partner milestones, R&D services and licensing",
+   "$40.9 million",
+   "Includes an $18.1 million milestone from Eli Lilly"
   ],
   [
-   "Revenue",
-   "$549 million",
-   "Year 2025; net income $457 million, including a large gain from selling a joint venture stake"
+   "Other Ventures",
+   "$116.0 million",
+   "Low-margin distribution of prescription drugs in China, down 14%"
   ]
  ],
- "moat": "In-house drug discovery and partnerships with large global drug makers.",
+ "moat": "A drug-discovery group in China that has taken several medicines it invented to approval, including one, fruquintinib, now approved or launched in 41 countries. Global partners Takeda, Eli Lilly and AstraZeneca carry much of the selling effort. By our data the company holds roughly $1.3 billion more cash than debt, which lets it fund research without raising capital.",
  "rivals": [
+  "BeOne Medicines (BeiGene)|ONC",
   "Zai Lab|ZLAB",
-  "BeiGene (BeOne)",
-  "Takeda|TAK"
+  "Exelixis|EXEL",
+  "Bayer|BAYRY"
  ],
  "risks": [
-  "China drug pricing pressure",
-  "Depends on partners for sales outside China",
-  "Trial results",
-  "US-China tensions"
+  "Drug pricing and reimbursement policy in China",
+  "Dependence on fruquintinib and on partners’ sales efforts",
+  "Clinical-trial failures; several late-stage results are still to come",
+  "Political tension between the United States and China affecting Chinese drug developers"
  ],
- "watch": "Fruzaqla sales abroad, savolitinib approvals, pipeline results and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "FRUZAQLA’s roll-out outside the United States, where in-market sales rose about 70% in the first half of 2026",
+  "New uses in China: fruquintinib for kidney cancer and savolitinib for stomach cancer were approved in 2026",
+  "A new antibody-targeted conjugate (ATTC) platform now in early human trials"
+ ],
+ "watch": "Oncology and immunology revenue against the 2026 guidance of $330 million to $450 million, FRUZAQLA sales reported by Takeda, research spending and trial results.",
+ "updated": "2026-12",
+ "view": [
+  "HUTCHMED’s first half of 2026 showed a recovery in its core business that the headline hides. Total revenue was flat at $278.3 million because the low-margin drug-distribution arm shrank, but oncology and immunology revenue rose 13% to $162.3 million and product revenue from its cancer drugs rose 23%. In China, ELUNATE sales grew 41% and SULANDA sales 45%; outside the United States, in-market sales of FRUZAQLA rose about 70% as Takeda launched it in more countries.",
+  "Profit comparisons need care. Net income fell to $15.9 million from $455.0 million, but the 2025 figure included a $416.3 million gain from selling a 45% stake in a Shanghai joint venture. Without that gain, profit was about $39 million then against $15.9 million now, with research spending of $78.8 million, 9% more than a year earlier. Management kept its 2026 guidance for oncology and immunology revenue at $330 million to $450 million; the wide range reflects milestone payments from partners, which are hard to time.",
+  "The trailing P/E of about 150 is not a useful guide, because the last twelve months contain almost no profit. In early December 2026 the ADS traded near $15.10, a market value of about $2.6 billion. By our data the company holds roughly $1.3 billion more cash than debt, so the market values the drug business itself at about $1.4 billion, around 3.5 times this year’s guided oncology and immunology revenue at the midpoint. The stock is therefore a judgment on the pipeline and on FRUZAQLA’s global sales, with the cash as a cushion."
+ ],
+ "bull": "FRUZAQLA keeps growing worldwide, China sales recover and the new conjugate platform produces partnered drugs.",
+ "bear": "China pricing pressure, a trial failure or weaker partner sales leave revenue at the low end of guidance."
 }

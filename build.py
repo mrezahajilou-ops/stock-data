@@ -1637,7 +1637,9 @@ def fill_from_yahoo(rec, e):
     #     from the XBRL feed), and fill single missing fields when both cover the same period
     end, row = _yrow(ts, "trailing", -1, FX_LATEST)
     t = rec.get("ttm")
-    if rev_ok and end and row.get("revenue") and row["revenue"] > 0 and end <= today:
+    if not rev_ok and row.get("net_income") is not None:
+        row["revenue"] = None   # stand-in revenue disagrees: trailing profit, cash flow and EPS only
+    if end and end <= today and ((row.get("revenue") and row["revenue"] > 0) or (not rev_ok and row.get("net_income") is not None)):
         yt = {"end": end, "revenue": row.get("revenue"), "net_income": row.get("net_income"), "cfo": row.get("cfo"),
               "capex": row.get("capex"), "op_income": row.get("op_income"), "da": None, "dividends": row.get("dividends"),
               "eps": row.get("eps_diluted"), "dps": safe_div(row.get("dividends"), row.get("shares_diluted")),
@@ -1655,7 +1657,7 @@ def fill_from_yahoo(rec, e):
             if _m is not None and not (-1.0 if _k == "gross_profit" else -3.0) <= _m <= 1.0:
                 yt[_k] = None
         base_rev = (t or {}).get("revenue") or rev0
-        plausible = (not base_rev) or 0.3 < row["revenue"] / base_rev < 5.0
+        plausible = (not base_rev) or row["revenue"] is None or 0.3 < row["revenue"] / base_rev < 5.0
         if not t:
             if days(last["fy_end"], end) >= 45 and plausible:
                 rec["ttm"] = yt

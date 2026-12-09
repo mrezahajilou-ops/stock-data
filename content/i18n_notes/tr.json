@@ -1568,6 +1568,11 @@
    "d": "2026-12-02",
    "headline": "Macy’s karşılaştırılabilir satışları altı çeyrektir artırıyor, yıllık beklentiyi yükseltti; Bloomingdale’s %5,8 büyüdü",
    "takeaway": "Macy’s, Inc.’in karşılaştırılabilir satışları üçüncü çeyrekte beklentinin üzerinde %1,0 arttı, net satışlar ise %0,3 azalarak 4,7 milyar dolara indi. GAAP hisse başına kâr 0,06 dolar, düzeltilmiş hisse başına sonuç ise beklentiden iyi olarak 0,06 dolar zarar oldu. Şirket yıl için karşılaştırılabilir satışlarda %1,2–1,6 artış ve 2,20–2,35 dolar düzeltilmiş hisse başına kâr bekliyor."
+  },
+  "AZO": {
+   "d": "2026-12-08",
+   "headline": "AutoZone’un satışları %7,2 artışla 4,96 milyar dolara, seyreltilmiş hisse başına kârı %21 artışla 37,51 dolara çıktı",
+   "takeaway": "AutoZone’un 21 Kasım’da biten 12 haftalık dönemde net satışları %7,2 artışla 4.961,5 milyon dolar oldu; aynı mağaza satışları şirket genelinde %3,7, ABD’de %3,5 arttı. Faaliyet kârı %14,7 artışla 899,4 milyon dolara, seyreltilmiş hisse başına kâr daha az hisseyle %21 artışla 37,51 dolara yükseldi."
   }
  },
  "move": {
@@ -1766,9 +1771,9 @@
    "summary": "Fortinet perşembe günü %11,3 yükselişle 164,58 dolara çıktı. NSA kuantum sonrası şifrelemeye geçişin hızlandırılması çağrısında bulundu, dokuz büyük teknoloji şirketi de bu çağrıyı destekledi."
   },
   "SAIL": {
-   "d": "2026-12-03",
-   "headline": "SailPoint, NSA’nın kuantum sonrası şifreleme uyarısıyla siber güvenlik hisseleri yükselirken %17,6 arttı",
-   "summary": "SailPoint perşembe günü %17,6 yükselişle 27,46 dolara çıktı. NSA kuantum sonrası şifrelemeye geçişin hızlandırılması çağrısında bulundu, dokuz büyük teknoloji şirketi de bu çağrıyı destekledi."
+   "d": "2026-12-08",
+   "headline": "SailPoint, sonuçları ve yükseltilen kâr beklentisiyle %11,1 yükseldi, siber güvenlik hisseleri toparlandı",
+   "summary": "SailPoint salı günü %11,1 artışla 26,19 dolara çıktı. Kimlik güvenliği şirketinin üçüncü çeyrek geliri %17 artışla 328,6 milyon dolar oldu ve şirket düzeltilmiş faaliyet kârı beklentisini yükseltti. Fortinet %9,6, CrowdStrike %4,8 yükseldi."
   },
   "OKTA": {
    "d": "2026-12-03",
@@ -1869,6 +1874,21 @@
    "d": "2026-12-07",
    "headline": "Modexus, Samsung’un 15 milyar dolarlık satın almayı tamamlamak üzere olduğu haberiyle %32,6 sıçradı",
    "summary": "Daha önce Modine adını taşıyan veri merkezi soğutma üreticisi Modexus Solutions pazartesi günü %32,6 artışla 189,06 dolara çıktı. Bloomberg cuma akşamı Samsung Electronics’in şirketi yaklaşık 15 milyar dolara, cuma günkü piyasa değerinin neredeyse iki katına satın alma işlemini sonuçlandırmak üzere olduğunu bildirdi. İki şirket de anlaşmayı doğrulamadı."
+  },
+  "COGT": {
+   "d": "2026-12-08",
+   "headline": "Cogent Biosciences, FDA’nın ilk ilacının onayını erteleyeceğini beklediğini açıklayınca %31,9 çöktü",
+   "summary": "Cogent Biosciences salı günü %31,9 düşüşle 26,20 dolara indi. Şirket, FDA’nın ana ilacı bezuclastinib için 30 Aralık’taki karar tarihini uzatmasını ve onaydan önce bir güvenlik programı istemesini beklediğini açıkladı; basına göre gerekçe ciddi karaciğer hasarı riski."
+  },
+  "CHTR": {
+   "d": "2026-12-08",
+   "headline": "Charter, AT&T zayıf bir genişbant çeyreği işaret edince %11,5 yükselerek Temmuz 2024’ten beri en iyi gününü yaşadı",
+   "summary": "Charter Communications salı günü %11,5 artışla 178,39 dolara, Comcast %8,5 yükseldi. AT&T’nin CEO’su dördüncü çeyrekte genişbant abone artışının daha düşük olacağını söyledi; bu, fiberin kablo müşterilerini hızla aldığı endişesini hafifletti. Charter ayrıca 2 milyar dolarlık maliyet tasarrufu hedefi koydu."
+  },
+  "MANU": {
+   "d": "2026-12-08",
+   "headline": "Manchester United, olası Suudi satın alma teklifi haberleriyle %13,9 yükseldi",
+   "summary": "Manchester United salı günü %13,9 artışla 24,26 dolara çıktı. Hafta sonu çıkan haberlere göre şirketler ve özel yatırımcılardan oluşan bir Suudi konsorsiyumu kulübün yarısını ya da tamamını almayı değerlendiriyor. Kulüp ve sahipleri yorum yapmadı."
   }
  }
 }

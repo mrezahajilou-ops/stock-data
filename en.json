@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "btc-above-50k-dec9",
+   "t": "2026-12-09T16:45:00Z",
+   "text": "Bitcoin climbs back above $50,000 ahead of the Fed decision.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+  },
+  {
+   "id": "us-midmorning-kiplinger-dec9",
+   "t": "2026-12-09T16:30:00Z",
+   "text": "Stocks turn higher on Fed day: Nasdaq +0.5% at 24,139, S&P 500 +0.4% at 7,282.",
+   "src": "Kiplinger",
+   "url": "https://kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+  },
+  {
    "id": "eia-crude-dec9",
    "t": "2026-12-09T15:35:00Z",
    "text": "EIA: US crude inventories +2.4M barrels in the week to Dec 4, to 424.6M — about 1% below the five-year average. Brent at $91.34 (+0.65%).",
@@ -2444,5 +2458,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-09T16:30:44Z"
+ "updated": "2026-12-09T17:00:38Z"
 }

@@ -1,32 +1,49 @@
 {
  "t": "VVX",
- "what": "V2X provides mission support services, mainly to the US military: base operations, logistics, aircraft and vehicle maintenance, training, communications and engineering, at 349 locations in 49 countries and territories.",
- "customers": "The US Department of Defense and other US and allied government agencies.",
+ "what": "V2X provides support services to the US military and other government agencies: it runs bases and training ranges, maintains and modernizes aircraft and vehicles, manages logistics and operates communications and other technical systems, in the United States and overseas. It was formed in 2022 by the merger of Vectrus and Vertex and is based in Reston, Virginia.",
+ "customers": "The US Army, Air Force and Navy, other federal agencies and allied governments. Almost all revenue comes from US government contracts.",
  "money": [
   [
-   "Government contracts",
-   "nearly all",
-   "Long-term services contracts"
+   "Revenue",
+   "$1.27 billion",
+   "Third quarter of 2026, up 9%; $3.78 billion for the first nine months, up 16%"
   ],
   [
-   "Revenue",
-   "$4.48 billion",
-   "Year 2025, up from $4.32 billion in 2024; net income $78 million"
+   "Backlog",
+   "$12.8 billion",
+   "Of which $2.6 billion is funded; orders were about 1.2 times revenue in the quarter"
+  ],
+  [
+   "2026 guidance",
+   "$4.95 billion to $5.10 billion of revenue",
+   "Adjusted EBITDA of $352.5 million to $367.5 million and adjusted EPS of $6.15 to $6.55, all raised in November 2026"
   ]
  ],
- "moat": "Experience and clearances to operate at remote military bases worldwide.",
+ "moat": "Long contracts, a large backlog and a workforce already in place at bases around the world. Incumbents on military support contracts are hard to displace because the work needs cleared staff, local presence and a record of performance. Margins are thin, about 7% of revenue at the adjusted EBITDA level, because the government negotiates prices and rebids contracts.",
  "rivals": [
-  "Leidos|LDOS",
-  "CACI|CACI",
-  "SAIC|SAIC",
-  "Amentum|AMTM"
+  "KBR|KBR",
+  "Amentum|AMTM",
+  "Parsons|PSN",
+  "Leidos|LDOS"
  ],
  "risks": [
-  "Contract rebids and protests",
-  "US defense budget changes",
-  "Thin margins",
-  "Debt"
+  "Dependence on US defense budgets and on a few large contracts that are rebid from time to time",
+  "Thin margins: adjusted EBITDA is about 7% of revenue",
+  "Debt of about $1.05 billion",
+  "Lower activity in the Middle East, which management expects in 2027"
  ],
- "watch": "Contract awards, backlog, margins and debt reduction.",
- "updated": "2026-12"
+ "opportunities": [
+  "A backlog of $12.8 billion, about two and a half times annual revenue",
+  "Growth in the Asia-Pacific region and in modernization work",
+  "Falling leverage: about 2.0 times EBITDA expected by the end of 2026"
+ ],
+ "watch": "Book-to-bill and backlog, adjusted EBITDA margin, cash flow, net leverage and the outcome of contract rebids.",
+ "updated": "2026-12",
+ "view": [
+  "V2X has put together a year of steady growth. Third-quarter 2026 revenue rose 9% to $1.27 billion, net income rose 30% to $32.0 million and diluted earnings per share rose 32% to $1.01; on the company’s adjusted basis earnings were $1.64 a share, up 19%. For the first nine months revenue is up 16%. Management raised its full-year guidance on every measure, to revenue of $4.95 billion to $5.10 billion and adjusted earnings of $6.15 to $6.55 a share.",
+  "The backlog is the main support for the outlook. It stood at $12.8 billion in early October, with orders running at about 1.4 times revenue over the past twelve months. The gap between GAAP and adjusted earnings is large, $1.01 against $1.64 in the quarter, largely because the adjusted figure leaves out the amortization of intangible assets from the 2022 merger and similar items. For 2027 management expects growth overall, with the Asia-Pacific region and modernization work rising, national-security programs flat in the first half and the Middle East lower.",
+  "In early December 2026 the shares traded near $83.60, about 27 times trailing GAAP earnings of $3.14 a share but about 13 times the midpoint of this year’s adjusted-earnings guidance, and about 11 times EBITDA once $1.05 billion of debt is counted. The market value is about $2.6 billion on roughly $5 billion of revenue. For a contractor with 7% margins the multiple of sales will always be low; what matters is whether the backlog turns into revenue at steady margins and whether debt keeps falling."
+ ],
+ "bull": "The backlog converts on schedule, new awards keep orders above revenue and debt falls.",
+ "bear": "A large contract is lost in a rebid, or defense budgets shift away from overseas support work."
 }

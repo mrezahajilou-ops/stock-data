@@ -1,37 +1,50 @@
 {
  "t": "DAN",
- "what": "Dana makes drivetrain and motion products for vehicles: axles, driveshafts, transmissions and electric-drive systems for light vehicles, and for commercial and off-highway vehicles. In 2025 it agreed to sell its off-highway business to Allison Transmission.",
- "customers": "Automakers such as Ford and Stellantis, and commercial truck and equipment makers.",
+ "what": "Dana makes drivetrain and thermal parts for vehicles: axles, driveshafts, transmissions, sealing and cooling products and electric-drive components, for light trucks, commercial trucks and other vehicles. It sold its Off-Highway business to Allison Transmission and has agreed to combine with Eaton’s Mobility business in a deal expected to close in early 2027. The company is based in Maumee, Ohio.",
+ "customers": "Vehicle makers, especially producers of pickups, SUVs and commercial trucks, and distributors of replacement parts.",
  "money": [
   [
-   "Light vehicle drive systems",
-   "about 70%",
-   "Axles and driveshafts for cars and trucks"
+   "Sales",
+   "$2.04 billion",
+   "Third quarter of 2026, up from $1.92 billion on stronger commercial-vehicle demand"
   ],
   [
-   "Commercial vehicle",
-   "about 30%",
-   "Drivetrains for trucks and buses"
+   "Adjusted EBITDA",
+   "$218 million",
+   "10.7% of sales, up from 8.5% a year earlier"
   ],
   [
-   "Revenue",
-   "$7.50 billion",
-   "Year 2025; net income $85 million"
+   "2026 guidance",
+   "$7.75 billion to $7.85 billion of sales",
+   "Adjusted EBITDA of $800 million to $850 million and adjusted EPS of $1.75 to $2.25"
   ]
  ],
- "moat": "Long-term supply positions on high-volume truck and SUV platforms.",
+ "moat": "Long supply contracts for parts that are engineered into a vehicle for its whole production life, and decades of work with the main truck makers. That gives steady volume but not pricing power: vehicle makers press suppliers on price every year, and Dana’s profits depend on a few large vehicle programs.",
  "rivals": [
-  "American Axle",
   "BorgWarner|BWA",
+  "Allison Transmission|ALSN",
   "Cummins|CMI",
-  "ZF"
+  "Magna International|MGA",
+  "ZF Friedrichshafen|private"
  ],
  "risks": [
-  "Dependence on Ford and Stellantis truck programs",
-  "Auto production cycles",
-  "EV program delays",
-  "Debt"
+  "Dependence on vehicle production volumes and on a few large customer programs",
+  "Integration of Eaton’s Mobility business, which will greatly enlarge the company",
+  "Tariffs and swings in commodity costs",
+  "Uncertain demand for electric-vehicle components"
  ],
- "watch": "Margins after the off-highway sale, debt reduction, buybacks and customer volumes.",
- "updated": "2026-12"
+ "opportunities": [
+  "Cost savings of $325 million expected by the end of 2026",
+  "The Eaton Mobility combination, with $250 million of targeted yearly savings",
+  "Lower debt and large buybacks after the Off-Highway sale"
+ ],
+ "watch": "Adjusted EBITDA margin (10.7% in the third quarter of 2026), free cash flow, the closing of the Eaton Mobility deal and commercial-truck demand.",
+ "updated": "2026-12",
+ "view": [
+  "Dana is in the middle of remaking itself, and the figures on this page reflect that. The trailing P/E of about 2 is produced by a gain of roughly $1.1 billion in the first quarter of 2026 on the sale of its Off-Highway business to Allison Transmission; it says nothing about ongoing earnings, which management guides at $1.75 to $2.25 a share on its adjusted basis for 2026. The sale proceeds went to cut debt and to buy back shares, including $200 million in the third quarter and a further $100 million planned before year-end.",
+  "The remaining business is performing better. Third-quarter sales rose to $2.04 billion from $1.92 billion on stronger commercial-vehicle demand, and adjusted EBITDA rose to $218 million, 10.7% of sales against 8.5% a year earlier, as a cost program now expected to save $325 million came through. Reported results from continuing operations were still a small loss, $0.13 a share, because of debt-repayment charges and a foreign tax settlement. The next step is larger: in June 2026 Dana agreed to combine with Eaton’s Mobility business in a transaction valued at about $5.1 billion, after which Eaton’s shareholders will own just over half of the company. Closing is expected around the end of March 2027.",
+  "At about $19.80 in early December 2026 the stock trades at roughly 10 times the midpoint of this year’s adjusted-earnings guidance and about 5.6 times EBITDA, with a dividend yield of about 2.4%. Those are ordinary multiples for an auto supplier. What is unusual is how much will change: after the Eaton deal the company will have about $11 billion of sales, new shareholders holding half the stock and a savings target of $250 million a year, so today’s figures describe a company that will look quite different a year from now."
+ ],
+ "bull": "Cost savings hold, truck demand stays firm and the Eaton Mobility combination delivers its savings.",
+ "bear": "Vehicle production falls, the integration stumbles and margins slip back."
 }

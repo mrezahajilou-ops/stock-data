@@ -1,41 +1,48 @@
 {
  "t": "PENG",
- "what": "Penguin Solutions (formerly SMART Global Holdings) designs, builds and manages AI and high-performance computing infrastructure, and makes specialty memory products and LED lighting through its Cree LED business.",
- "customers": "Enterprises, government and sovereign AI projects, cloud providers and electronics makers.",
+ "what": "Penguin Solutions designs, builds and runs computing systems for artificial intelligence and high-performance computing: clusters of servers, storage and networking with its own management software. It also makes memory modules and, under the Cree LED brand, LED chips. The company was called SMART Global Holdings until 2024 and is based in Fremont, California.",
+ "customers": "AI cloud providers, enterprises, research laboratories and government agencies that build AI data centers; equipment makers that buy memory; and lighting makers that buy LEDs.",
  "money": [
   [
-   "Advanced computing",
-   "large",
-   "AI cluster design, deployment and management"
+   "Integrated Memory",
+   "$340.8 million",
+   "Quarter to August 2026; memory modules and flash products"
   ],
   [
-   "Integrated memory",
-   "large",
-   "Specialty memory modules"
+   "Advanced Computing",
+   "$154.0 million",
+   "AI and high-performance computing systems, software and services"
   ],
   [
    "Optimized LED",
-   "smaller",
-   "Cree LED products"
-  ],
-  [
-   "Revenue",
-   "$1.73 billion",
-   "Fiscal year to August 2026, up from $1.37 billion; net income $181 million"
+   "$71.9 million",
+   "Cree LED chips and components"
   ]
  ],
- "moat": "Experience deploying large GPU clusters and managing them over their life.",
+ "moat": "More than two decades of experience building and operating large computing clusters, and software and services that manage them after they are switched on. Customers without that expertise, such as newer AI cloud providers, pay for it. The hardware itself earns low margins and is also sold by much larger rivals, and the memory business rises and falls with memory prices.",
  "rivals": [
   "Super Micro Computer|SMCI",
-  "Dell|DELL",
+  "Dell Technologies|DELL",
   "Hewlett Packard Enterprise|HPE"
  ],
  "risks": [
-  "Large AI projects are lumpy",
-  "Memory prices are cyclical",
-  "Depends on GPU supply",
-  "Competition from larger server makers"
+  "Large, irregular orders from a small number of customers",
+  "A thin gross margin, about 28%, and dependence on the supply of processors and memory",
+  "Negative free cash flow in fiscal 2026 as working capital grew",
+  "Competition from far larger server makers"
  ],
- "watch": "AI infrastructure bookings, memory demand, margins and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Fiscal 2027 guidance of about 40% sales growth",
+  "Seventeen new AI infrastructure customers in fiscal 2026, including several AI cloud providers",
+  "Software and managed-service revenue on top of hardware"
+ ],
+ "watch": "Net sales growth against the 40% guided for fiscal 2027, gross margin, the number and size of AI infrastructure customers and cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Penguin’s results turned sharply in the second half of fiscal 2026. Revenue growth went from roughly flat in the first half to 48% in the third quarter and 68% in the fourth, when net sales reached $566.7 million. For the year to August 28, 2026, net sales rose 26% to $1.73 billion and GAAP earnings were $2.60 a diluted share, against $0.28 the year before. Management credits its new AI Factory platform and a deliberate focus on AI data centers; it added 17 AI infrastructure customers during the year.",
+  "Look at where the sales came from, though. In the fourth quarter the largest segment was Integrated Memory, at $340.8 million, well ahead of Advanced Computing at $154.0 million. Memory revenue swings with memory prices, which were unusually strong in 2026, so not all of the growth reflects the AI business itself. Cash flow also lagged profit: free cash flow was negative by about $163 million for the year as working capital grew. For fiscal 2027 management guides to sales growth of about 40%, give or take 10 points, a gross margin near 27% and GAAP earnings of $3.50 a share, give or take $0.70.",
+  "In early December 2026 the stock traded near $40.70, about 16 times fiscal 2026 GAAP earnings and about 11.6 times the midpoint of the fiscal 2027 GAAP guidance, with a market value of about $2.5 billion, roughly 1.4 times trailing sales. The eight analysts in our data have an average price target near $86, about double the price. That gap suggests the market trusts the guidance, or the quality of earnings that depend on memory prices and a few large AI orders, less than analysts do."
+ ],
+ "bull": "AI data-center orders keep arriving, software and services lift margins and guidance is met.",
+ "bear": "Memory prices fall, a few large customers delay orders and cash flow stays negative."
 }

@@ -1,32 +1,49 @@
 {
  "t": "ARDT",
- "what": "Ardent Health operates community hospitals and health networks in mid-sized US cities, mostly in Texas, Oklahoma, New Mexico, New Jersey, Idaho and Kansas, often in joint ventures with academic medical centers and health systems.",
- "customers": "Patients in its markets, paid by commercial insurers, Medicare and Medicaid.",
+ "what": "Ardent Health owns and operates 30 acute-care hospitals and more than 200 clinics and other care sites in mid-sized cities in Texas, Oklahoma, New Mexico, New Jersey, Idaho and Kansas. Several hospitals are joint ventures with universities and non-profit health systems. The company is based in Brentwood, Tennessee, and listed its shares in 2024.",
+ "customers": "Patients and their insurers: commercial health plans, Medicare, Medicaid and state supplemental-payment programs.",
  "money": [
   [
-   "Hospital services",
-   "nearly all",
-   "Inpatient, outpatient and emergency care"
+   "Total revenue",
+   "$1.62 billion",
+   "Third quarter of 2026, up 3.1%; adjusted admissions up 2.9%"
   ],
   [
-   "Revenue",
-   "$6.32 billion",
-   "Year 2025, up from $5.97 billion in 2024; net income $136 million"
+   "Adjusted EBITDA",
+   "$138 million",
+   "After rent; adjusted EBITDAR, before rent on leased hospitals, was $180 million"
+  ],
+  [
+   "2026 guidance",
+   "$6.4 billion to $6.7 billion of revenue",
+   "Adjusted EBITDA of $500 million to $535 million; revenue is expected near the low end"
   ]
  ],
- "moat": "Partnerships with well-known academic medical centers and leading positions in its local markets.",
+ "moat": "Strong positions in mid-sized cities where it is often one of two or three hospital systems, and partnerships with academic and non-profit systems that bring doctors and reputation. Hospitals are a regulated, capital-heavy business with few new entrants. Prices, though, are set largely by government programs and negotiated with insurers, and Ardent leases many of its buildings.",
  "rivals": [
   "HCA Healthcare|HCA",
-  "Community Health Systems|CYH",
   "Tenet Healthcare|THC",
+  "Community Health Systems|CYH",
   "Universal Health Services|UHS"
  ],
  "risks": [
-  "Medicaid and Medicare payment changes",
-  "Labor costs and nurse shortages",
-  "Insurer payment negotiations",
-  "Debt and lease obligations"
+  "Government payment policy, including Medicaid supplemental programs",
+  "Insurers denying or delaying payment of claims",
+  "Rising professional fees, up 7.4% in the third quarter of 2026",
+  "Rent on leased hospitals: the gap between EBITDAR and EBITDA was about $42 million in the quarter"
  ],
- "watch": "Patient volumes, payer mix, margins and Medicaid policy.",
- "updated": "2026-12"
+ "opportunities": [
+  "A cost program: salaries, wages and benefits fell about 4% from a year earlier",
+  "Growth in outpatient sites in its existing cities",
+  "Low net debt, 0.8 times EBITDA, for expansion or acquisitions"
+ ],
+ "watch": "Adjusted admissions growth, revenue per adjusted admission, labor and professional-fee costs, and adjusted EBITDA against guidance.",
+ "updated": "2026-12",
+ "view": [
+  "Ardent’s third quarter of 2026 was a recovery after a difficult 2025. Revenue rose 3.1% to $1.62 billion on a 2.9% increase in adjusted admissions, adjusted EBITDA was $138 million and net income attributable to the company was $44.5 million, or $0.31 a share, against a loss of $23.5 million a year earlier. Salaries, wages and benefits fell about 4% as the company cut contract labor under a cost program it calls IMPACT. Management raised the low end of its 2026 adjusted EBITDA guidance, to a range of $500 million to $535 million.",
+  "Not everything improved. Surgeries fell 1.9%, with inpatient surgeries down 5.0%, professional fees rose 7.4%, and management expects full-year revenue toward the low end of its $6.4 billion to $6.7 billion range. Chief executive Dave Caspers has set out a narrow agenda: steadier results, EBITDA growth and careful use of capital. As part of that, Ardent agreed to hand full ownership of its Kansas hospital to its joint-venture partner, and it cut planned capital spending for 2026 to $210 million to $250 million.",
+  "In early December 2026 the shares traded near $16.60, about 16 times trailing earnings of $1.03 a share, 12 times forward estimates and roughly 6 times EBITDA, with a market value of $2.3 billion on more than $6 billion of revenue. Hospital companies usually trade at low multiples of sales because margins are thin and policy risk is high. Ardent’s valuation also has to allow for the long-term leases on many of its hospitals, which act like debt but are not counted in its net debt of 0.8 times EBITDA."
+ ],
+ "bull": "Volumes keep growing, labor costs stay under control and margins rise toward those of larger hospital operators.",
+ "bear": "Cuts to Medicaid payments or more insurer denials squeeze margins that are already thin."
 }

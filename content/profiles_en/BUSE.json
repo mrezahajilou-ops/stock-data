@@ -1,37 +1,49 @@
 {
  "t": "BUSE",
- "what": "First Busey is a financial holding company based in Leawood, Kansas, with $18.1 billion of assets. Busey Bank serves Illinois, Missouri, Florida, Indiana and Kansas, and it grew by acquiring CrossFirst Bankshares in 2025. It also runs wealth management and FirsTech payments.",
- "customers": "Consumers, businesses and wealth clients in the Midwest and Florida.",
+ "what": "First Busey is a regional bank holding company with about $18.6 billion of assets. Busey Bank serves businesses and households in Illinois, Missouri, Indiana and Florida and, since its 2025 merger with CrossFirst Bankshares, in Kansas, Oklahoma, Texas, Colorado, Arizona and New Mexico. It also has a sizable wealth-management business and a payments processor, FirsTech. Its headquarters is in Leawood, Kansas.",
+ "customers": "Small and mid-sized businesses, commercial real-estate owners, farmers, households and wealth-management clients.",
  "money": [
   [
-   "Banking",
-   "the largest part",
-   "Loans and deposits"
+   "Net interest income",
+   "$153.1 million",
+   "Third quarter of 2026; net interest margin 3.58%"
   ],
   [
-   "Wealth management and payments",
-   "large",
-   "Trust, investment and payment processing fees"
+   "Noninterest income",
+   "$40.4 million",
+   "Wealth management, payments processing and service fees; wealth revenue was about $20 million, up 15%"
   ],
   [
-   "Revenue",
-   "$720 million",
-   "Year 2025, up from $462 million in 2024 after its acquisition; net income $135 million"
+   "Deposits",
+   "$15.54 billion",
+   "Growing at an annual rate of about 11% for two quarters; loans equal 82.5% of deposits"
   ]
  ],
- "moat": "A large wealth business and a diversified fee base.",
+ "moat": "A long-established deposit base in Illinois and other mid-sized markets, a wealth-management arm with a pre-tax margin near 50%, and conservative lending. The CrossFirst merger added faster-growing commercial markets in the Southwest. Like other regional banks it has little pricing power, and its results follow interest rates and credit quality.",
  "rivals": [
-  "Old National|ONB",
-  "First Merchants|FRME",
-  "Commerce Bancshares|CBSH",
-  "UMB Financial|UMBF"
+  "Old National Bancorp|ONB",
+  "Wintrust Financial|WTFC",
+  "UMB Financial|UMBF",
+  "Commerce Bancshares|CBSH"
  ],
  "risks": [
-  "Merger integration",
-  "Commercial real estate loans",
-  "Interest rate changes",
-  "Deposit competition"
+  "Credit losses: one commercial relationship caused a partial charge-off and a higher provision in the third quarter of 2026",
+  "A net interest margin that narrowed to 3.58% from 3.72% in the prior quarter",
+  "Shrinking loan balances while the loan book is repositioned",
+  "Integration of a large merger across many states"
  ],
- "watch": "Merger cost savings, margins, wealth fees and credit quality.",
- "updated": "2026-12"
+ "opportunities": [
+  "Deposit growth of about 11% a year",
+  "Wealth-management revenue up 15.5% from a year earlier",
+  "Buybacks: $59.6 million in the third quarter of 2026, with the stock a little below book value"
+ ],
+ "watch": "Net interest margin, credit costs and non-performing assets (0.45% of assets), loan growth and the efficiency ratio (54.4%).",
+ "updated": "2026-12",
+ "view": [
+  "First Busey’s third quarter of 2026 was held back by a single problem loan. Net income was $55.8 million, or $0.61 a share, down from $63.2 million in the second quarter, because one commercial borrower in its Central region was partly written off and moved to non-accrual status, lifting the provision for credit losses to $9.6 million from $2.2 million. Apart from that, management said underlying trends were solid: operating revenue was stable at $194.3 million and wealth-management revenue rose 15.5% from a year earlier.",
+  "The balance sheet is being reshaped after the 2025 merger with CrossFirst. Deposits grew at an annual rate of about 11% for a second quarter, to $15.54 billion, while loans declined as planned, partly because about $65 million of lender-finance loans were moved to held for sale; loans now equal 82.5% of deposits, down from 87.2%. The net interest margin slipped to 3.58% from 3.72%. The company used its capital to repurchase 1.97 million shares for $59.6 million during the quarter.",
+  "In early December 2026 the shares traded near $26.50, about 10.8 times trailing earnings of $2.46 a share, 10 times forward estimates and a little below book value, with a dividend yield of about 4%. A price below book value for a bank earning about 13% on its tangible equity suggests investors want proof that the merger is paying off and that credit costs will stay contained. Non-performing assets were 0.45% of total assets at the end of September."
+ ],
+ "bull": "The merger delivers its savings, loan growth resumes in the Southwest and credit costs stay low.",
+ "bear": "More problem loans appear, the margin narrows further and the larger bank proves harder to run."
 }

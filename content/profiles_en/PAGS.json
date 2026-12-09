@@ -1,37 +1,50 @@
 {
  "t": "PAGS",
- "what": "PagSeguro Digital (PagBank) is a Brazilian fintech that provides payment terminals and online payment processing for micro, small and medium businesses and individual entrepreneurs, plus a full digital bank with accounts, cards, credit and investments.",
- "customers": "Millions of small merchants and consumers in Brazil.",
+ "what": "PagSeguro Digital, which trades as PagBank, is a Brazilian payments company and digital bank. It processes card and instant payments for millions of small merchants through its card readers and online tools, and it offers those merchants and consumers digital accounts, cards, loans and investments. It is controlled by the Brazilian media group UOL and reports in Brazilian reais.",
+ "customers": "Small businesses, street vendors and self-employed people in Brazil that accept card and Pix payments, and about 33.6 million customers in total.",
  "money": [
   [
    "Payments",
-   "the largest part",
-   "Fees on card payments"
+   "about 74% of net revenue",
+   "Fees for processing R$131.4 billion of payment volume in the third quarter of 2026, up 1.2%"
   ],
   [
-   "Financial services",
-   "growing",
-   "Banking, credit and investment products"
+   "Banking",
+   "26% of net revenue",
+   "R$891 million, up 20%: interest on loans and customer balances, cards and accounts; 32% of gross profit"
   ],
   [
-   "Revenue",
-   "$3.59 billion",
-   "Year 2025, up from $3.04 billion in 2024; net income $372 million"
+   "Net income",
+   "R$584 million",
+   "R$611 million on the company’s adjusted basis, up 7%"
   ]
  ],
- "moat": "The largest payment acceptance network for small merchants in Brazil and an integrated digital bank.",
+ "moat": "A very large base of small merchants that few banks served before, plus a banking licence that lets it fund itself with customers’ deposits (R$42.8 billion) and lend to the same clients. Brazil’s payments market is fiercely competitive, and Pix, the central bank’s free instant-payment system, limits what processors can charge.",
  "rivals": [
   "StoneCo|STNE",
   "Nu Holdings|NU",
   "MercadoLibre (Mercado Pago)|MELI",
-  "Cielo"
+  "Itaú Unibanco (Rede)|ITUB",
+  "Cielo|private"
  ],
  "risks": [
-  "High Brazilian interest rates raise funding costs",
-  "Competition in payments",
-  "Brazilian real moves",
-  "Credit losses"
+  "High Brazilian interest rates raise funding costs and credit losses",
+  "Price competition in card processing and the spread of Pix",
+  "Currency: profits are in reais, the shares trade in dollars",
+  "Payment volume is barely growing: up 1.2% in the third quarter of 2026"
  ],
- "watch": "Payment volume, deposits, credit portfolio growth and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Banking: loans up 25% to R$5.2 billion and banking revenue up 20%",
+  "Lower interest rates in Brazil would cut its financial costs",
+  "Large cash returns: at least R$1 billion a year through 2028 plus a new $150 million buyback"
+ ],
+ "watch": "Payment volume, growth and credit quality of the loan book, financial costs, and dividends and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "PagBank is slowly becoming more of a bank than a payments processor. In the third quarter of 2026 the volume of payments it processed rose only 1.2%, to R$131.4 billion, and total revenue was flat at R$5.1 billion. Banking revenue, however, rose 20% to R$891 million and now provides 26% of net revenue and 32% of gross profit, as loans grew 25% to R$5.2 billion and deposits 8% to R$42.8 billion. Net income was R$584 million, up 5.3%, or R$611 million on the company’s adjusted basis.",
+  "The company is also returning a great deal of cash. It says it gave about R$2.1 billion back to shareholders through dividends and buybacks over twelve months, approved distributions of at least R$1 billion a year through 2028, announced a dividend of $0.26 a share to be paid on December 30, 2026, and authorized a new buyback of up to $150 million. That is possible because profit is steady and the payments business needs little new capital. The question for growth is whether lending can expand without a rise in credit losses while Brazilian interest rates are high.",
+  "In early December 2026 the shares traded near $7.76, which by our data is about 5.7 times trailing earnings and 0.85 times book value, with a market value of about $2.3 billion. The $0.26 dividend alone is 3.4% of the price. Multiples this low are common for Brazilian financial companies and reflect currency risk, high local interest rates and doubts about growth in the core payments business. The 14 analysts in our data have an average price target near $10.40."
+ ],
+ "bull": "Lending grows with contained losses, Brazilian interest rates fall and cash returns continue.",
+ "bear": "Payment margins erode further, credit losses rise or the real weakens."
 }

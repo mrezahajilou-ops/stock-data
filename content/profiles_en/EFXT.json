@@ -1,41 +1,49 @@
 {
  "t": "EFXT",
- "what": "Enerflex provides natural gas infrastructure. It rents out natural gas compression and processing equipment, owns energy infrastructure under long contracts, builds compression and processing equipment, and offers after-market service, with operations in the Americas, the Middle East and Asia.",
- "customers": "Oil and gas producers and midstream companies.",
+ "what": "Enerflex builds, owns and services equipment that compresses, processes and treats natural gas, and increasingly gas-fired power plants placed next to the customers that use the electricity. It sells engineered systems, operates gas infrastructure under multi-year contracts in North America, Latin America and the Middle East, and provides parts and maintenance. The company is based in Calgary and bought its US rival Exterran in 2022.",
+ "customers": "Natural-gas producers, pipeline and midstream companies, national oil companies and, more recently, data-center developers that need on-site power.",
  "money": [
   [
-   "Energy infrastructure",
-   "large",
-   "Compression and processing assets under contract"
+   "Engineered Systems",
+   "backlog of $2.14 billion",
+   "Record bookings of $1.02 billion in the third quarter of 2026; the backlog is double that of a year earlier"
   ],
   [
-   "After-market services",
-   "large",
-   "Parts and service"
+   "Energy Infrastructure",
+   "$1.18 billion of contracted revenue",
+   "Compression and processing plants that it owns and operates under multi-year contracts"
   ],
   [
-   "Engineered systems",
-   "large",
-   "Building compression and processing equipment"
-  ],
-  [
-   "Revenue",
-   "$2.57 billion",
-   "Year 2025; net income $64 million"
+   "After-Market Services",
+   "recurring",
+   "Parts, maintenance and overhauls; with Energy Infrastructure, about 68% of gross margin before depreciation"
   ]
  ],
- "moat": "Long-term infrastructure contracts and a global service network.",
+ "moat": "A full offer from design and fabrication to ownership, operation and service, in a business where reliability matters more than price. About two-thirds of gross margin comes from contracted infrastructure and after-market service, which are steadier than equipment sales. Equipment orders remain cyclical, and the company competes with larger US compression owners.",
  "rivals": [
   "Archrock|AROC",
-  "USA Compression|USAC",
-  "Kodiak Gas Services|KGS"
+  "Kodiak Gas Services|KGS",
+  "USA Compression Partners|USAC",
+  "Baker Hughes|BKR"
  ],
  "risks": [
-  "Energy investment cycles",
-  "Operations in countries such as Argentina, Mexico and the Middle East",
-  "Debt",
-  "Project execution"
+  "Engineered-systems orders follow natural-gas investment cycles",
+  "The contracted Energy Infrastructure backlog has been shrinking",
+  "Operations in the Middle East and Latin America carry political and payment risk",
+  "About $125 million of factory expansion through 2027 is needed to deliver the new orders"
  ],
- "watch": "Contracted infrastructure growth, margins, debt and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Gas-fired power beside data centers: a backlog of more than 1.75 gigawatts including early fourth-quarter awards",
+  "Rising natural-gas production and LNG exports in North America",
+  "Low debt, about 0.6 times EBITDA on the bank measure, after years of repayment"
+ ],
+ "watch": "Engineered Systems bookings and margins, the Energy Infrastructure backlog, free cash flow and delivery of the power-generation projects.",
+ "updated": "2026-12",
+ "view": [
+  "Enerflex’s third quarter of 2026 combined weaker current results with much stronger future orders. Revenue fell about 20% from a year earlier to $623 million and adjusted EBITDA slipped to $129 million from $145 million, because the prior year had included large project deliveries. But bookings in Engineered Systems reached a record $1.02 billion, lifting that backlog to $2.14 billion, twice the level of a year before. Net earnings rose to $55 million from $37 million, and free cash flow was $102 million.",
+  "The new orders come largely from a newer market for Enerflex: gas-fired power plants built beside data centers and other large users that cannot wait for a grid connection. Including awards early in the fourth quarter, that backlog exceeds 1.75 gigawatts, and management says its margins are better than the company’s historical average. Delivering it will require about $125 million of factory expansion through 2027. Meanwhile the older, steadier business, plants that Enerflex owns and operates under contract, has a shrinking backlog of $1.18 billion, and the company is selling most of its Asia-Pacific operations.",
+  "The trailing P/E of about 36 overstates the price, because the last twelve months include a loss of $57 million in the final quarter of 2025. In early December 2026 the shares traded near $21.10, about 11 times forward earnings estimates, 7 times EBITDA and 8.5 times free cash flow, at a market value of about $2.6 billion. Debt is low after several years of repayment, and the dividend was raised in October, though the yield is under 1%. The stock now trades on the size and profitability of its power-generation order book more than on its history as a compression company."
+ ],
+ "bull": "Power-generation projects are delivered at good margins and demand for gas infrastructure stays strong.",
+ "bear": "Project delays or cost overruns hit the new orders, and the contracted infrastructure base keeps shrinking."
 }

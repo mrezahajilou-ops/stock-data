@@ -1,37 +1,49 @@
 {
  "t": "ATEN",
- "what": "A10 Networks sells application delivery and security products: load balancers, DDoS protection, firewalls and network traffic management, as hardware, software and cloud services.",
- "customers": "Telecom and cable providers, cloud companies and enterprises, many outside the US.",
+ "what": "A10 Networks makes hardware and software that manage and protect traffic on large networks and applications. Its products spread loads between servers, translate network addresses for carriers and block denial-of-service (DDoS) attacks, and they are increasingly used in data centers built for artificial intelligence. The company is based in San Jose, California.",
+ "customers": "Telecom and cable operators, cloud providers and large enterprises in North America, Japan and other regions. Its largest customer accounts for a significant share of revenue.",
  "money": [
   [
-   "Products",
-   "large",
-   "Hardware and software appliances"
+   "Product revenue",
+   "$58.5 million",
+   "Third quarter of 2026, up 35.7%"
   ],
   [
-   "Services",
-   "large",
-   "Support and subscriptions"
+   "Service revenue",
+   "$33.0 million",
+   "Support and subscriptions, up 4.7%"
   ],
   [
-   "Revenue",
-   "$291 million",
-   "Year 2025, up from $262 million in 2024; net income $42 million"
+   "Service-provider customers",
+   "$53.3 million",
+   "About 58% of revenue, almost double a year earlier; the rest comes from enterprises"
   ]
  ],
- "moat": "High-performance products trusted by large service providers.",
+ "moat": "Specialized technology that handles very high traffic volumes in little space and with little power, long relationships with large carriers and gross margins near 80%. A10 is a small company in markets it shares with much larger rivals, and its results depend heavily on the spending plans of a few big customers.",
  "rivals": [
   "F5|FFIV",
   "Radware|RDWR",
   "Cloudflare|NET",
-  "Akamai|AKAM"
+  "Akamai Technologies|AKAM"
  ],
  "risks": [
-  "Service provider spending is lumpy",
-  "Larger competitors",
-  "Shift to cloud services",
-  "Customer concentration"
+  "Customer concentration, including a warrant agreement with its largest customer that could add shares",
+  "Large, irregular orders from carriers and cloud providers",
+  "A high valuation: about 59 times trailing earnings",
+  "Competition from larger networking and security companies"
  ],
- "watch": "Revenue growth, enterprise and AI data center demand, margins and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Demand from AI data-center buildouts and rising network traffic",
+  "Security products, including DDoS protection",
+  "Management’s 2029 targets of $500 million of revenue and $2.00 of adjusted earnings per share"
+ ],
+ "watch": "Product revenue growth, revenue from customers other than the largest one, gross margin and progress toward the 2029 targets.",
+ "updated": "2026-12",
+ "view": [
+  "A10 Networks reported a record third quarter of 2026. Revenue rose 22.6% to $91.5 million, product revenue rose 35.7%, and revenue from service providers almost doubled to $53.3 million as carriers and cloud operators added capacity for AI traffic. GAAP earnings were $0.23 a share and adjusted earnings $0.31, with adjusted EBITDA at 32.2% of revenue. Management raised its full-year growth guidance to about 16% from 12% to 14%.",
+  "Management also set a long-range goal: $500 million of revenue and $2.00 of adjusted earnings per share in 2029, without acquisitions, which would require revenue to grow about 14% a year. Two cautions apply. Much of the quarter’s surge came from service providers, whose orders are large and irregular, and A10 has a warrant agreement with its largest customer that ties part of its share count to that relationship. The company did say that revenue from all its other customers grew at a double-digit rate. It keeps returning cash, with $23.0 million of buybacks and $4.4 million of dividends in the quarter.",
+  "Investors have already priced in a good deal of this. In early December 2026 the shares traded near $38.10, well above the $26.18 average price at which the company bought back stock during the third quarter, and equal to about 59 times trailing earnings of $0.65 a share, 32 times forward estimates and 9 times sales. The seven analysts in our data have an average price target near $36.70, slightly below the price. At these multiples the stock depends on AI-driven demand lasting and on the 2029 targets being reached."
+ ],
+ "bull": "AI and carrier demand stay strong and A10 grows toward its 2029 targets with margins near 80%.",
+ "bear": "A large customer pauses orders and growth falls back to single digits at a high valuation."
 }

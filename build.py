@@ -1095,10 +1095,11 @@ def build_company(cik, entry, facts):
                 lnc, e_lnc = latest_inst(facts, CONCEPTS["op_lease_nc"][1], last["fy_end"])
                 lc, e_lc = latest_inst(facts, CONCEPTS["op_lease_c"][1], last["fy_end"])
                 ls, e_ls = ((lnc or 0) + ((lc or 0) if near(e_lc) else 0), e_lnc) if near(e_lnc) else (None, None)
+            _da = ((dl or 0) + ((ds or 0) if near(e_ds) else 0)) if near(e_dl) else 0   # long-term + current portion
+            _db = (dt_ or 0) if near(e_dt) else 0                                         # a tag that is already the total
             bs = {"end": e_eq, "equity": eq,
                   "cash": ((c or 0) if near(e_c) else 0) + ((si or 0) if near(e_si) else 0) or None,
-                  "debt": max(((dl or 0) + ((ds or 0) if near(e_ds) else 0)) if near(e_dl) else 0,
-                              ((dt_ or 0) if near(e_dt) else 0)) if (near(e_dl) or near(e_dt)) else None}
+                  "debt": max(_da, _db) if (near(e_dl) or near(e_dt)) else None}
             if not near(e_c):
                 bs["cash"] = None
             if entry.get("ticker") in dcf_model.CLIENT_MONEY:
@@ -1113,6 +1114,13 @@ def build_company(cik, entry, facts):
                 le, e_le = latest_inst(facts, CONCEPTS["liab_eq"][1], last["fy_end"])
                 if near(e_le) and le is not None and eq is not None:
                     bs["liabilities"] = le - eq
+            # 9 Dec 2026: borrowings can never be larger than total liabilities. Neogen's 10-Q gave $1,554M of
+            # "debt" against $1,217M of liabilities (two tags for the same notes added together), which put its
+            # enterprise value about $780M too high. Keep the largest candidate that fits; when none fits there is
+            # no figure here and the page uses the debt of the last annual balance sheet.
+            if bs["debt"] and bs.get("liabilities") and bs["liabilities"] > 0 and bs["debt"] > bs["liabilities"]:
+                _fit = [x for x in (_da, _db) if 0 < x <= bs["liabilities"]]
+                bs["debt"] = max(_fit) if _fit else None
             if bs["debt"] is not None and near(e_ls) and ls:
                 bs["debt"] += ls
         qr = quarterly(facts, CONCEPTS["revenue"][1])

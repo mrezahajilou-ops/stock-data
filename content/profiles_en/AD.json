@@ -1,31 +1,48 @@
 {
  "t": "AD",
- "what": "Array Digital Infrastructure (formerly US Cellular) leases space on its cell towers to wireless carriers after selling its wireless operations to T-Mobile in 2025. It owned 4,450 towers in 19 states at the end of 2025 and holds stakes in wireless operators and spectrum licenses. TDS owns most of it.",
- "customers": "Wireless carriers such as T-Mobile, Verizon and AT&T renting tower space.",
+ "what": "Array Digital Infrastructure, formerly U.S. Cellular, owns about 4,400 cell towers in the US and leases space on them to wireless carriers, after selling its wireless business to T-Mobile in 2025. It is majority-owned by TDS and also owns stakes in other wireless partnerships.",
+ "customers": "Wireless carriers such as T-Mobile that rent space on its towers.",
  "money": [
   [
-   "Tower leasing",
-   "nearly all",
-   "Rent from carriers on its towers"
+   "Tower site rental",
+   "most of operating revenue",
+   "$52.5 million in the third quarter of 2026, up 14%"
   ],
   [
-   "Revenue",
-   "$163 million",
-   "Year 2025; net income $49 million"
+   "Equity in wireless partnerships",
+   "large income source",
+   "Minority stakes in other wireless businesses"
+  ],
+  [
+   "Spectrum sales",
+   "one-time",
+   "Large gains from selling licenses"
   ]
  ],
- "moat": "Towers in place with long leases, including a long-term agreement with T-Mobile.",
+ "moat": "A large tower portfolio with long-term leases and room to add more tenants per tower.",
  "rivals": [
   "American Tower|AMT",
-  "SBA Communications|SBAC",
-  "Crown Castle|CCI"
+  "Crown Castle|CCI",
+  "SBA Communications|SBAC"
  ],
  "risks": [
-  "Depends on a few large carriers",
-  "Spectrum sales and timing",
-  "Tower growth depends on carrier spending",
-  "Controlled by TDS"
+  "Few tower tenants per site today",
+  "Dependence on a few carriers",
+  "Control by TDS",
+  "Uneven earnings from one-time gains"
  ],
- "watch": "Tower tenant additions, spectrum sales, distributions to shareholders and costs.",
- "updated": "2026-12"
+ "opportunities": [
+  "Adding more tenants to towers",
+  "Cash from remaining spectrum sales",
+  "Cost efficiency"
+ ],
+ "watch": "Site rental revenue, colocations, spectrum sales and dividends.",
+ "updated": "2026-12",
+ "view": [
+  "Array’s first year as a tower company is going steadily. Third-quarter revenue rose 14% to $53.9 million as site rental revenue grew, and colocations increased for a second straight quarter. Net income attributable to shareholders was $69.6 million, much of it from its stakes in wireless partnerships.",
+  "Remaining spectrum sales to T-Mobile received regulatory approval in October and are expected to close in 2026. TDS said in September that it is no longer pursuing its earlier proposal regarding Array, and management reaffirmed 2026 guidance.",
+  "At about $34 a share and a market value near $2.9 billion, the stock trades at about 4.6 times trailing earnings, which are inflated by about $585 million of spectrum sale gains, and about 32 times analysts’ forward estimates."
+ ],
+ "bull": "Tower leasing growth lifts recurring earnings.",
+ "bear": "Tenant growth disappoints and one-time gains fade."
 }

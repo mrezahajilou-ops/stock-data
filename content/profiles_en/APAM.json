@@ -1,32 +1,48 @@
 {
  "t": "APAM",
- "what": "Artisan Partners is an investment manager that runs actively managed strategies through independent investment teams in equities, fixed income and alternatives, for institutions and individual investors worldwide.",
- "customers": "Pension funds, endowments, sovereign wealth funds and individual investors through advisers.",
+ "what": "Artisan Partners is an investment management firm that runs equity, credit and alternative strategies through autonomous investment teams for institutions and individual investors.",
+ "customers": "Pension funds, endowments, financial advisers and individual investors through mutual funds and separate accounts.",
  "money": [
   [
    "Management fees",
-   "nearly all",
-   "Fees based on assets under management"
+   "nearly all revenue",
+   "$312.5 million in the third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$1.20 billion",
-   "Year 2025, up from $1.11 billion in 2024; net income $290 million"
+   "Assets under management",
+   "$168.7 billion",
+   "September 2026"
+  ],
+  [
+   "Credit strategies",
+   "growing",
+   "Net inflows of about $290 million in the quarter"
   ]
  ],
- "moat": "Talented investment teams with long track records and a high-value, specialized lineup.",
+ "moat": "Talented investment teams with strong long-term performance.",
  "rivals": [
   "T. Rowe Price|TROW",
   "Franklin Resources|BEN",
-  "Federated Hermes|FHI",
   "Victory Capital|VCTR"
  ],
  "risks": [
-  "Outflows from active funds to index funds",
-  "Fees fall when markets drop",
-  "Key portfolio managers leaving",
-  "Underperformance"
+  "Outflows from active equity funds",
+  "Stock market declines",
+  "Loss of key investment staff",
+  "Fee pressure from passive funds"
  ],
- "watch": "Net flows, assets under management, new strategies and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Credit and alternative strategies",
+  "Strong long-term performance",
+  "High dividend payout"
+ ],
+ "watch": "Assets under management, net flows, fees and dividends.",
+ "updated": "2026-12",
+ "view": [
+  "Artisan’s assets fell in the third quarter because of a large client rebalancing. Assets under management fell 8% from the previous quarter to $168.7 billion, including about $6 billion removed from its Global Value strategy, while revenue still rose 3.7% to $312.5 million.",
+  "Credit strategies kept attracting money, and 92% of assets beat their benchmarks over 10 years. The company pays out most of its earnings as dividends, so its quarterly dividend moves with its results.",
+  "At about $35 a share and a market value near $2.5 billion, the stock trades at about 8 times trailing earnings and about 10 times analysts’ forward estimates, with a dividend yield of about 10%."
+ ],
+ "bull": "Credit growth and markets offset equity outflows.",
+ "bear": "Outflows continue and markets weaken."
 }

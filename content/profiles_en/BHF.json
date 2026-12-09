@@ -1,37 +1,48 @@
 {
  "t": "BHF",
- "what": "Brighthouse Financial is one of the largest US providers of annuities and life insurance, spun off from MetLife in 2017. It sells variable, fixed, index-linked and income annuities and life insurance through independent distributors, and manages a large book of older policies.",
- "customers": "Individuals saving for or living in retirement, buying through banks, brokers and independent agents.",
+ "what": "Brighthouse Financial is one of the largest US providers of annuities and life insurance, spun off from MetLife in 2017. In December 2026 it ended its agreed sale to Aquarian Capital.",
+ "customers": "Retirement savers and life insurance buyers, through banks, brokers and financial advisers.",
  "money": [
   [
    "Annuities",
-   "the largest part",
-   "Fees and spreads on annuity products"
+   "most of the business",
+   "Variable, fixed and index-linked annuities"
   ],
   [
-   "Life and run-off",
-   "large",
-   "Life insurance and older policies in run-off"
+   "Life insurance",
+   "the rest",
+   "Term and universal life"
   ],
   [
-   "Revenue",
-   "$6.77 billion",
-   "Year 2025, up from $4.72 billion in 2024; net income $433 million"
+   "Holding company liquidity",
+   "about $1 billion",
+   "September 2026"
   ]
  ],
- "moat": "Scale in annuities and established distribution relationships.",
+ "moat": "Large scale in US annuities and a wide distribution network.",
  "rivals": [
-  "Equitable Holdings|EQH",
-  "Corebridge Financial|CRBG",
+  "Jackson Financial|JXN",
   "Lincoln National|LNC",
-  "Jackson Financial|JXN"
+  "Corebridge Financial|CRBG"
  ],
  "risks": [
-  "Results swing with stock markets and interest rates because of hedging",
-  "Capital levels at its insurance companies",
-  "Long-term guarantees on older products",
-  "Credit losses in investments"
+  "Sensitivity to stock market and interest rate moves",
+  "Capital requirements",
+  "Uncertainty after the failed sale",
+  "Complex accounting results"
  ],
- "watch": "Capital ratios, annuity sales, hedging results and any change in ownership.",
- "updated": "2026-12"
+ "opportunities": [
+  "A new sale process",
+  "Strong annuity sales",
+  "Low valuation"
+ ],
+ "watch": "Capital ratios, sales, buybacks and the sale process.",
+ "updated": "2026-12",
+ "view": [
+  "Brighthouse’s planned sale has fallen through. On December 7, 2026 it terminated its $70-a-share agreement with Aquarian Capital because the buyer could not deliver binding financing commitments before the December 6 deadline. The shares fell about 18% to around $36.",
+  "The company said sales remain strong. Its estimated combined risk-based capital ratio was 415% to 435% at the end of September, within its target range, and it held about $1 billion of liquid assets at the holding company.",
+  "At about $37 a share and a market value near $2.1 billion, the stock trades at about 4 times trailing earnings and about 2 times analysts’ forward estimates, far below book value. Its earnings are volatile because of hedging and accounting effects."
+ ],
+ "bull": "A new buyer or strong capital returns lift the share price.",
+ "bear": "Market swings strain capital and no buyer emerges."
 }

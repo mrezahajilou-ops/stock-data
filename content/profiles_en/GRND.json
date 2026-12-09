@@ -1,36 +1,47 @@
 {
  "t": "GRND",
- "what": "Grindr runs a social networking and dating app for gay, bi, trans and queer people, used in almost every country, with free and paid subscriptions such as Grindr XTRA and Unlimited.",
- "customers": "Millions of monthly active users, many paying subscriptions, plus advertisers.",
+ "what": "Grindr runs the world’s largest social networking and dating app for gay, bisexual, transgender and queer people, earning money from subscriptions and advertising. It bought telehealth company Freddie in November 2026.",
+ "customers": "LGBTQ users worldwide who pay for premium features, and advertisers.",
  "money": [
   [
-   "Direct revenue",
-   "the largest part",
-   "Subscriptions and add-ons"
+   "App-based revenue",
+   "most of revenue",
+   "Subscriptions such as Grindr XTRA and Unlimited"
   ],
   [
-   "Indirect revenue",
-   "smaller",
-   "Advertising and partnerships"
+   "Advertising",
+   "the rest",
+   "Brand advertising"
   ],
   [
    "Revenue",
-   "$440 million",
-   "Year 2025, up from $345 million in 2024; net income $95 million"
+   "$141.4 million",
+   "Third quarter of 2026, up 22%"
   ]
  ],
- "moat": "The leading app in its community worldwide, with strong network effects.",
+ "moat": "A dominant global network with strong engagement that is hard for rivals to copy.",
  "rivals": [
   "Match Group|MTCH",
-  "Bumble|BMBL",
-  "Tinder"
+  "Bumble|BMBL"
  ],
  "risks": [
-  "Privacy and data security concerns",
-  "App store fees and rules",
-  "Legal restrictions in some countries",
-  "Controlling shareholders"
+  "Legal and privacy issues",
+  "Rising costs and stock compensation",
+  "Slowing growth",
+  "Negative book equity and debt"
  ],
- "watch": "Paying users, revenue growth, new products and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "New premium tier Edge",
+  "Health services through Freddie",
+  "Higher revenue per user"
+ ],
+ "watch": "Revenue growth, adjusted EBITDA margin and new products.",
+ "updated": "2026-12",
+ "view": [
+  "Grindr keeps growing revenue fast. Third-quarter revenue rose 22% to $141.4 million and adjusted EBITDA rose 13% to $61.7 million, a 44% margin. A legal settlement charge led to a GAAP net loss of $6.6 million.",
+  "Management raised 2026 guidance to at least $560 million of revenue and $236 million of adjusted EBITDA, and gave an early 2027 outlook of at least $705 million of revenue. The adjusted EBITDA margin is expected to be lower in 2027.",
+  "At about $15 a share and a market value near $2.7 billion, the stock trades at about 26 times analysts’ forward estimates and about 18 times trailing free cash flow."
+ ],
+ "bull": "New products and health services keep growth strong.",
+ "bear": "Costs rise and growth slows."
 }

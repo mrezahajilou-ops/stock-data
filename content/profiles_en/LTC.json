@@ -1,42 +1,48 @@
 {
  "t": "LTC",
- "what": "LTC Properties is a real estate investment trust that invests in senior housing and skilled nursing properties through triple-net leases, mortgage loans and, increasingly, properties it operates through managers (SHOP).",
- "customers": "Senior housing and nursing operators renting or borrowing against its properties.",
+ "what": "LTC Properties is a real estate investment trust that owns and finances seniors housing and skilled nursing properties. It is shifting toward owning senior housing directly through its SHOP structure, sharing in operating results.",
+ "customers": "Seniors housing and nursing operators that lease its properties, and residents of communities it now operates through managers.",
  "money": [
   [
-   "Rental income",
-   "large",
-   "Triple-net leases to operators"
+   "SHOP (senior housing operating)",
+   "45% of net operating income",
+   "Growing quickly through acquisitions"
   ],
   [
-   "Senior housing operating portfolio",
-   "growing",
-   "Resident fees from communities run by managers"
-  ],
-  [
-   "Interest income",
-   "smaller",
-   "Mortgage and other loans"
+   "Triple-net leases and loans",
+   "the rest",
+   "Rent and interest from operators"
   ],
   [
    "Revenue",
-   "$263 million",
-   "Year 2025, up from $210 million in 2024; net income $118 million"
+   "$115.2 million",
+   "Third quarter of 2026, up from $69.3 million"
   ]
  ],
- "moat": "Long relationships with operators and a monthly dividend history.",
+ "moat": "Long relationships with regional operators and a growing operating portfolio in seniors housing.",
  "rivals": [
-  "National Health Investors|NHI",
-  "Omega Healthcare|OHI",
-  "CareTrust REIT|CTRE",
-  "Sabra Health Care|SBRA"
+  "Welltower|WELL",
+  "Ventas|VTR",
+  "Omega Healthcare Investors|OHI"
  ],
  "risks": [
-  "Operator financial problems",
-  "Medicare and Medicaid changes",
-  "Senior housing occupancy",
-  "Higher interest rates"
+  "Dependence on operators",
+  "Occupancy and labor costs in senior housing",
+  "Interest rates",
+  "Acquisition integration"
  ],
- "watch": "SHOP growth, occupancy, operator rent coverage and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Aging population",
+  "About $1 billion of SHOP acquisitions in 2026",
+  "Higher earnings from operating portfolio"
+ ],
+ "watch": "Core FFO, SHOP occupancy and acquisitions.",
+ "updated": "2026-12",
+ "view": [
+  "LTC is transforming into a growth-focused senior housing owner. Third-quarter revenue rose to $115.2 million and core FFO rose 2.9% to $0.71 a share. Net income was $346.4 million because of a $323.9 million gain on property sales.",
+  "SHOP acquisitions have reached about $950 million through October, and the SHOP portfolio now makes up 45% of net operating income, expected to reach about 50% by year-end.",
+  "At about $43 a share and a market value near $2.4 billion, the stock trades at about 15 times annualized core FFO, with a dividend yield of about 5.2%. The trailing P/E of about 4.5 is distorted by the property sale gain."
+ ],
+ "bull": "Senior housing demand lifts SHOP earnings.",
+ "bear": "Occupancy or operator problems hurt results."
 }

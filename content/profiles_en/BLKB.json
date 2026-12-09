@@ -1,31 +1,47 @@
 {
  "t": "BLKB",
- "what": "Blackbaud sells cloud software for nonprofits, foundations, schools, healthcare organizations and corporations for fundraising, donor management, financial management, education management and corporate giving.",
- "customers": "Nonprofits, private schools, universities, hospitals' foundations and companies.",
+ "what": "Blackbaud provides cloud software for nonprofits, schools, foundations, healthcare organizations and companies’ giving programs, covering fundraising, financial management, education management and corporate giving.",
+ "customers": "Nonprofits, private schools, universities, hospitals, foundations and corporations.",
  "money": [
   [
    "Recurring revenue",
-   "nearly all",
-   "Software subscriptions and transaction fees"
+   "98% of revenue",
+   "$287.0 million in the third quarter of 2026"
   ],
   [
    "Revenue",
-   "$1.13 billion",
-   "Year 2025; net income $115 million, after a 2024 loss from selling EVERFI"
+   "$292.6 million",
+   "Third quarter of 2026, up 4.1%"
+  ],
+  [
+   "Operating cash flow",
+   "$141.7 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "Deep integration into nonprofit fundraising and the leading position in its niche.",
+ "moat": "Deep specialization in nonprofit software and high switching costs.",
  "rivals": [
   "Salesforce|CRM",
-  "Workday|WDAY",
-  "Bonterra"
+  "Intuit|INTU"
  ],
  "risks": [
-  "Data breach legal costs",
   "Slow growth",
-  "Nonprofit budgets",
-  "Competition"
+  "Debt used for buybacks",
+  "Past data security incident",
+  "Competition from larger software firms"
  ],
- "watch": "Organic revenue growth, margins, buybacks and legal costs.",
- "updated": "2026-12"
+ "opportunities": [
+  "AI tools for fundraising",
+  "Buybacks: more than 7% of shares this year",
+  "Strong free cash flow"
+ ],
+ "watch": "Revenue growth, margins, free cash flow and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Blackbaud is a slow-growing but highly cash-generative software company. Third-quarter revenue rose 4.1% to $292.6 million, non-GAAP EPS was $1.36 and GAAP EPS $1.02. Operating cash flow was $141.7 million.",
+  "The company has bought back more than 7% of its shares this year while lowering leverage to 2.3 times. It expects 2026 results in the upper half of its ranges, with non-GAAP EPS of $5.15 to $5.25.",
+  "At about $53 a share and a market value near $2.0 billion, the stock trades at about 9 times analysts’ forward estimates and about 6 times trailing free cash flow."
+ ],
+ "bull": "AI tools and buybacks lift per-share earnings.",
+ "bear": "Growth stays slow and debt limits flexibility."
 }

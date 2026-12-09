@@ -1,37 +1,48 @@
 {
  "t": "NOG",
- "what": "Northern Oil and Gas is a non-operating oil and gas producer. Rather than drilling itself, it owns minority working interests in wells run by other companies in the Williston, Permian, Appalachian and Uinta basins, paying its share of costs and receiving its share of production.",
- "customers": "Oil and gas purchasers and marketers.",
+ "what": "Northern Oil and Gas is a non-operating oil and gas company that owns minority stakes in wells run by other operators in the Williston, Permian, Uinta and Appalachian basins.",
+ "customers": "Refiners and marketers buying oil and natural gas.",
  "money": [
   [
-   "Oil sales",
-   "the largest part",
-   "Oil from its share of wells"
+   "Production",
+   "156,239 boe per day",
+   "Third quarter of 2026, up 19%, 48% oil"
   ],
   [
-   "Gas and NGLs",
-   "smaller",
-   "Natural gas and liquids"
+   "Oil and gas sales",
+   "$697.7 million",
+   "Third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$2.48 billion",
-   "Year 2025, up from $2.23 billion in 2024; net income $39 million, after hedging and write-down effects"
+   "Free cash flow",
+   "$148.6 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "Diversification across thousands of wells and many operators, with low overhead.",
+ "moat": "A diversified, low-overhead model that buys into wells drilled by experienced operators.",
  "rivals": [
+  "Permian Resources|PR",
   "Chord Energy|CHRD",
-  "Magnolia Oil & Gas|MGY",
-  "Crescent Energy|CRGY",
-  "Civitas Resources"
+  "Matador Resources|MTDR"
  ],
  "risks": [
-  "Oil prices",
-  "Depends on operators' drilling decisions",
-  "Acquisitions financed with debt",
-  "Hedging results"
+  "Oil and gas price swings",
+  "No control over drilling decisions",
+  "Debt from acquisitions",
+  "Derivative losses"
  ],
- "watch": "Production, acquisitions, free cash flow and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record production",
+  "Acquisitions",
+  "High dividend"
+ ],
+ "watch": "Production, free cash flow, debt and dividends.",
+ "updated": "2026-12",
+ "view": [
+  "Northern Oil and Gas set production records in the third quarter. Output rose 19% to 156,239 barrels of oil equivalent a day, adjusted EBITDA reached a record $444.5 million and free cash flow was $148.6 million. Adjusted EPS was $1.32.",
+  "A $308 million non-cash loss on derivatives led to a GAAP net loss of $111.8 million. The company cut debt by more than $100 million and raised its 2026 production guidance without raising its spending budget.",
+  "At about $22 a share and a market value near $2.4 billion, the stock trades at about 5 times analysts’ forward estimates and about 3 times EV/EBITDA, with a dividend yield of about 8%. Trailing GAAP results show a loss."
+ ],
+ "bull": "Production growth and buybacks reward shareholders.",
+ "bear": "Oil prices fall and debt limits flexibility."
 }

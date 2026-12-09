@@ -1437,6 +1437,10 @@ def forward(rec, mk):
             eps = qeps
     if e.get("qr0") and e.get("qr1") and e.get("r1"):
         revn = e["qr0"] + e["qr1"] + e["r1"] / 2
+    # unit sanity: an estimate labelled USD but given in the home currency (KYIV: hryvnia EPS 66 vs a $11 share)
+    # shows a forward P/E near zero. No listed company trades under 1.5x forward earnings -> no forward P/E.
+    if cur == "USD" and eps and eps > 0 and price / eps < 1.5:
+        eps = None
     if cur == "USD":
         if eps and eps > 0:
             out["fwd_pe"] = price / eps
@@ -1447,10 +1451,10 @@ def forward(rec, mk):
         ref_ = e.get("ref") or {}
         fpe = ref_.get("fpe") if isinstance(ref_.get("fpe"), (int, float)) else None
         feps = e.get("feps") if isinstance(e.get("feps"), (int, float)) else None
-        if fpe and fpe > 0:
+        if fpe and fpe >= 1.5:
             out["fwd_pe"] = fpe
             out["fwd_eps"] = price / fpe
-        elif feps and feps > 0 and ref_.get("price") and 0.5 < price / ref_["price"] < 2:
+        elif feps and feps > 0 and ref_.get("price") and 0.5 < price / ref_["price"] < 2 and price / feps >= 1.5:
             out["fwd_pe"] = price / feps
             out["fwd_eps"] = feps
     if revn and revn > 0 and fx:

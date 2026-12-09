@@ -1580,24 +1580,13 @@ def fill_from_yahoo(rec, e):
     today = dt.date.today().isoformat()
     # Dec 2026: Yahoo's TotalRevenue series is gone and OperatingRevenue stands in for it (estimates.py). For some
     # companies that is a different line (AB InBev: gross of excise taxes, +39%; AerCap: leasing revenue only, -13%).
-    # Check it against the years the filings already give, converted at the same average rates: off by more than
-    # 5% -> Yahoo's revenue is not used at all (no added year, no Yahoo TTM, no Yahoo quarterly table).
-    cal = []
-    for d, v, cur in ts.get("annualTotalRevenue") or []:
-        row = next((a for a in rec["annual"] if a.get("src") != "yahoo" and a.get("revenue") and a.get("fy_end")
-                    and abs(days(a["fy_end"], d)) <= 20), None)
-        if not row or not v or not d:
-            continue
-        if (cur or "USD").upper() == "USD":
-            rate = 1.0
-        else:
-            rate, _ = fx_avg((cur or "").upper(), (dt.date.fromisoformat(d) - dt.timedelta(days=364)).isoformat(), d)
-        if rate:
-            cal.append(v / rate / row["revenue"])
-    if cal:
-        cal.sort()
-        c = cal[len(cal) // 2]
-        if not 0.95 < c < 1.05:
+    # Check it against Yahoo's own trailing revenue from the quote summary (same provider, same currency, no FX):
+    # more than 2% apart -> Yahoo's revenue is not used at all (no added year, no Yahoo TTM, no quarterly table).
+    _tr = (ts.get("annualTotalRevenue") and ts.get("trailingTotalRevenue")) or []
+    _ref = ((e or {}).get("ref") or {}).get("rev")
+    if _tr and isinstance(_ref, (int, float)) and _ref > 0 and _tr[-1][1]:
+        c = _tr[-1][1] / _ref
+        if not 0.98 < c < 1.02:
             rec["yahoo_rev_mismatch"] = round(c, 3)
     rev_ok = "yahoo_rev_mismatch" not in rec
     # (2) missing fiscal years

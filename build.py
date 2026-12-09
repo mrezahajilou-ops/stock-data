@@ -2728,6 +2728,16 @@ def finish(recs, market):
             if not n:
                 c = min(SPL, key=lambda c: abs(math.log(q / c)))
                 n = c if abs(q / c - 1) < 0.25 else None
+                # 9 Dec 2026: an EPS gap alone is not a split. A one-off gain in the last fiscal year (Boyd Gaming
+                # 2025: $22.56 a share against a trailing $6.81, a "3-for-1 split") or a collapsed share price (Verra
+                # Mobility, "4-for-1") looks the same, and ten companies had every year's share count multiplied and
+                # every year's EPS divided by a split that never happened. A split multiplies the share count too:
+                # the latest count in the filings, or the one the market price implies, must have moved with it.
+                if n:
+                    now_ = (r.get("ttm") or {}).get("shares_diluted") or (r.get("bs") or {}).get("shares_out")
+                    moved = [now_ / last["shares_diluted"] if (now_ and last.get("shares_diluted")) else None, k2]
+                    if not any(x and 0.6 < x / n < 1.6 for x in moved):
+                        n = None
             if n:
                 for row in r["annual"]:
                     for f in ("shares_diluted", "shares_out"):
@@ -2738,7 +2748,9 @@ def finish(recs, market):
                             row[f] = r4(row[f] / n)
                 r["share_factor"] = n
                 fixed.append(r["ticker"])
-            elif mk["price"] / eps < 2:
+            elif mk["price"] / eps < 2 and not (k2 and 0.6 < k2 < 1.6):
+                # (not when the filed share count agrees with the market's: then the EPS is on the right basis and
+                # simply large against the price - a collapsed share price or a one-off gain)
                 # per-share history on an unknown old basis: restate from net figures and today's share count
                 for row in r["annual"]:
                     row["shares_diluted"] = implied

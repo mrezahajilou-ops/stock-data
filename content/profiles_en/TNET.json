@@ -1,37 +1,48 @@
 {
  "t": "TNET",
- "what": "TriNet is a professional employer organization (PEO) that runs HR for small and mid-sized businesses. It handles payroll, health insurance and other benefits, compliance and HR advice, becoming the co-employer of its clients' workers.",
- "customers": "Small and mid-sized businesses in technology, finance, professional services, life sciences and other industries.",
+ "what": "TriNet is a professional employer organization (PEO) that handles payroll, health benefits, workers’ compensation, HR and compliance for small and mid-sized businesses by becoming a co-employer of their staff.",
+ "customers": "Small and medium-sized businesses in technology, finance, life sciences, nonprofits and professional services, covering about 295,000 worksite employees.",
  "money": [
   [
-   "Professional services fees",
-   "smaller",
-   "Fees for HR, payroll and compliance services"
-  ],
-  [
    "Insurance services",
-   "the largest part",
-   "Premiums for health and workers' compensation coverage"
+   "about 85% of revenue",
+   "$1.0 billion in the third quarter of 2026, down 4%"
   ],
   [
-   "Revenue",
-   "$5.01 billion",
-   "Year 2025; net income $155 million"
+   "Professional services",
+   "about 13%",
+   "$157 million, down 7%"
+  ],
+  [
+   "Insurance cost ratio",
+   "89%",
+   "Inside its 87.5%–90.5% target range"
   ]
  ],
- "moat": "Pooled buying power for benefits and industry-specific service for its clients.",
+ "moat": "Industry-specific HR services, buying power for health insurance and deep expertise in employment rules.",
  "rivals": [
-  "ADP|ADP",
   "Paychex|PAYX",
-  "Insperity",
-  "Justworks"
+  "Automatic Data Processing|ADP",
+  "Insperity|NSP"
  ],
  "risks": [
-  "Health care costs can rise faster than what it charges",
-  "Clients cut staff in downturns",
-  "Competition from software payroll providers",
-  "Client retention"
+  "Health care costs rising faster than prices",
+  "Lost clients after price increases: worksite employees down 11%",
+  "Small business hiring slowdowns",
+  "Competition from software-only HR providers"
  ],
- "watch": "Worksite employees, insurance cost ratio, client retention and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Insurance margins back in target range",
+  "Returning sales growth through brokers",
+  "AI tools that lower service costs"
+ ],
+ "watch": "Worksite employees, insurance cost ratio, retention and EPS.",
+ "updated": "2026-12",
+ "view": [
+  "TriNet is shrinking to rebuild profitability. Third-quarter revenue fell 5% to $1.2 billion and worksite employees fell 11% to about 295,000 after it raised health plan prices. But its insurance cost ratio improved to 89%, within its target range, and new sales grew again.",
+  "Net income was $31 million, or $0.65 a share, and adjusted EBITDA $89 million. Management expects 2026 EPS at the high end of its $2.85 to $3.35 range and keeps returning cash through buybacks and dividends.",
+  "At about $66 a share and a market value near $3.0 billion, the stock trades at about 18 times trailing earnings and about 14 times analysts’ forward estimates, with a dividend yield of about 1.8%."
+ ],
+ "bull": "Retention recovers and insurance margins stay healthy, restoring growth.",
+ "bear": "Health costs rise again and client losses continue."
 }

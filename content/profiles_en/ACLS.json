@@ -1,36 +1,48 @@
 {
  "t": "ACLS",
- "what": "Axcelis Technologies designs and makes ion implantation equipment, machines that add precise amounts of atoms into silicon wafers during chipmaking. Its Purion product family is used especially for power chips, including silicon carbide, as well as memory and logic. In 2025 it agreed to merge with Veeco Instruments.",
- "customers": "Semiconductor makers worldwide, with a large share in China.",
+ "what": "Axcelis Technologies makes ion implantation equipment, which chipmakers use to inject atoms into silicon wafers to change their electrical properties. It focuses on power chips, memory and mature process chips, and has agreed to merge with Veeco Instruments.",
+ "customers": "Semiconductor manufacturers in China, Korea, the US, Europe and Japan, especially makers of power devices, memory and image sensors.",
  "money": [
   [
-   "Ion implantation systems",
-   "the largest part",
-   "Purion implanters"
+   "Systems",
+   "about 60% of revenue",
+   "Ion implanters"
   ],
   [
-   "Aftermarket",
-   "large",
-   "Spare parts, upgrades and service"
+   "Customer Solutions and Innovation (CS&I)",
+   "about 40%",
+   "Record services and parts revenue"
   ],
   [
    "Revenue",
-   "$839 million",
-   "Year 2025, down from $1.02 billion in 2024; net income $120 million"
+   "$237.8 million",
+   "Third quarter of 2026, up 11%"
   ]
  ],
- "moat": "Specialized technology in high-energy and power-device implanters, and a large installed base for service.",
+ "moat": "Specialized ion implant technology, especially for silicon carbide power chips, and a large installed base that generates service revenue.",
  "rivals": [
   "Applied Materials|AMAT",
-  "Sumitomo Heavy Industries",
-  "Onto Innovation|ONTO"
+  "Lam Research|LRCX",
+  "Veeco Instruments|VECO"
  ],
  "risks": [
-  "Chip equipment demand moves in cycles",
-  "US export limits on sales to China",
-  "Slowdown in silicon carbide and electric vehicle chips",
-  "Merger integration with Veeco"
+  "Heavy dependence on China",
+  "A slowdown in power chip investment",
+  "The Veeco merger still needs Chinese regulatory approval",
+  "Customer concentration: top ten customers about two-thirds of revenue"
  ],
- "watch": "Orders and backlog, China sales, the Veeco merger and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Rising bookings: book-to-bill of 1.5",
+  "Memory and power chip recovery",
+  "Cost savings from the Veeco merger"
+ ],
+ "watch": "Bookings, backlog, margins and the Veeco merger.",
+ "updated": "2026-12",
+ "view": [
+  "Axcelis’s orders are recovering. Third-quarter revenue rose 11% to $237.8 million and non-GAAP EPS was $1.26, while bookings jumped to $222 million, a book-to-bill of 1.5, the highest since 2023. Management expects fourth-quarter revenue of about $275 million.",
+  "GAAP EPS of $1.21 included a $0.30 tax benefit. Backlog rose to $531 million, and services and parts revenue set another record. The merger with Veeco Instruments is still waiting for approval from China’s market regulator.",
+  "At about $103 a share and a market value near $3.2 billion, the stock trades at about 31 times trailing earnings and about 17 times analysts’ forward estimates. The company holds a large cash balance."
+ ],
+ "bull": "Orders keep rising and the Veeco merger creates a stronger equipment company.",
+ "bear": "China demand weakens or the merger stalls."
 }

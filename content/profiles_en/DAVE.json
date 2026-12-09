@@ -1,37 +1,48 @@
 {
  "t": "DAVE",
- "what": "Dave is a US digital bank (neobank). Through its app, members can get small cash advances called ExtraCash, open checking accounts with a debit card, build credit and find side work.",
- "customers": "Millions of US consumers living paycheck to paycheck who want small advances and low-fee banking.",
+ "what": "Dave is a US neobank built around a mobile app. Its best-known product, ExtraCash, gives members small cash advances of a few hundred dollars before payday; it also offers checking accounts, a debit card, budgeting tools and a new pay-in-four card called Dave Flex.",
+ "customers": "Lower- and middle-income Americans living paycheck to paycheck who want to avoid bank overdraft fees, about 3 million of whom transact monthly.",
  "money": [
   [
-   "Cash advance fees",
-   "the largest part",
-   "Fees on ExtraCash advances"
+   "ExtraCash fees",
+   "about 85% of revenue",
+   "Originations $2.5 billion in the third quarter of 2026, up 23%"
   ],
   [
-   "Subscriptions and interchange",
-   "smaller",
-   "Membership fees and debit card fees"
+   "Subscriptions",
+   "about 9%",
+   "$17.3 million, up 74% after a fee increase"
   ],
   [
    "Revenue",
-   "$554 million",
-   "Year 2025, up from $347 million in 2024; net income $196 million"
+   "$197.7 million",
+   "Third quarter of 2026, up 31%"
   ]
  ],
- "moat": "Underwriting models that predict repayment for small advances, and low customer acquisition costs.",
+ "moat": "Low-cost digital member acquisition and an AI underwriting model (CashAI) trained on years of transaction data.",
  "rivals": [
-  "Chime|CHYM",
-  "SoFi|SOFI",
-  "MoneyLion",
-  "Cash App (Block)|XYZ"
+  "Chime Financial|CHYM",
+  "Upstart Holdings|UPST",
+  "SoFi Technologies|SOFI"
  ],
  "risks": [
-  "Regulation of cash advance and overdraft-like products",
-  "Losses rise if customers can't repay",
-  "Depends on a partner bank",
-  "Competition from larger fintech companies"
+  "Regulation of cash advances and fees",
+  "Credit losses if members’ finances weaken",
+  "Reliance on two partner banks",
+  "Competition from Chime and other neobanks"
  ],
- "watch": "Members, ExtraCash volume, loss rates, regulatory changes and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Larger advances after the CashAI upgrade",
+  "Dave Flex card rollout in 2027",
+  "Record new member growth"
+ ],
+ "watch": "Monthly transacting members, revenue per user, delinquency rates and guidance.",
+ "updated": "2026-12",
+ "view": [
+  "Dave is growing fast and is highly profitable. Third-quarter revenue rose 31% to $197.7 million, adjusted EBITDA rose 39% to $82 million, and the company added a record 1.1 million new members. Credit improved, with the 28-day past-due rate falling to about 2%.",
+  "Management raised 2026 guidance to revenue of $746 million to $750 million and adjusted EBITDA of $327 million to $330 million. GAAP net income of $64 million in the quarter included $26 million of non-cash gains.",
+  "At about $241 a share and a market value near $3.1 billion, the stock trades at about 18 times trailing earnings and about 11 times analysts’ forward estimates. The stock has risen many times over in two years; regulatory risk around consumer fees is the main concern."
+ ],
+ "bull": "Member growth and larger advances keep revenue rising quickly.",
+ "bear": "Regulation or rising credit losses hurt its fee model."
 }

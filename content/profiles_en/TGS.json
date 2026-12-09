@@ -1,41 +1,48 @@
 {
  "t": "TGS",
- "what": "Transportadora de Gas del Sur is Argentina's largest natural gas pipeline company. It transports gas from the south of the country to Buenos Aires and other regions, processes natural gas liquids at its Cerri complex, and runs midstream pipelines and treatment in the Vaca Muerta shale.",
- "customers": "Gas distributors, power plants, industrial users and exporters of liquids.",
+ "what": "Transportadora de Gas del Sur is Argentina’s largest natural gas pipeline company, transporting about 60% of the gas consumed in the country through more than 5,700 miles of pipelines. It also processes natural gas liquids such as propane and butane and offers midstream services in the Vaca Muerta shale field.",
+ "customers": "Gas distribution companies, power plants and industrial users in Argentina, plus buyers of propane, butane and ethane at home and abroad.",
  "money": [
   [
-   "Gas transportation",
-   "large",
-   "Regulated tariffs for moving gas"
+   "Regulated gas transportation",
+   "a large share of profit",
+   "Tariffs set by Argentina’s regulator"
   ],
   [
-   "Liquids production",
-   "large",
-   "Ethane, propane, butane and gasoline from gas processing"
+   "Liquids production and sales",
+   "a large share",
+   "Ethane, propane, butane and natural gasoline"
   ],
   [
-   "Midstream",
+   "Midstream and other services",
    "growing",
-   "Gathering and treatment in Vaca Muerta"
-  ],
-  [
-   "Revenue",
-   "$1.05 billion",
-   "Year 2025, up from $752 million in 2024; net income $260 million"
+   "Vaca Muerta gathering, conditioning and pipelines"
   ]
  ],
- "moat": "A license to run about 9,000 km of pipelines that carry most of Argentina's gas.",
+ "moat": "Ownership of Argentina’s main southern gas pipeline network and a key processing complex at Bahía Blanca.",
  "rivals": [
   "Pampa Energía|PAM",
-  "YPF|YPF",
-  "Central Puerto|CEPU"
+  "Vista Energy|VIST",
+  "YPF|YPF"
  ],
  "risks": [
-  "Tariffs are set by the government",
-  "Argentina's economy and currency",
-  "Liquids prices follow global markets",
-  "Large investment in Vaca Muerta pipelines"
+  "Argentina’s inflation, currency controls and policy changes",
+  "Regulated tariff revisions",
+  "Heavy spending on new projects",
+  "Peso swings affect reported results"
  ],
- "watch": "Tariff updates, Vaca Muerta pipeline projects, liquids prices and the peso.",
- "updated": "2026-12"
+ "opportunities": [
+  "Perito Moreno pipeline expansion with dollar tariffs",
+  "A $3.2 billion natural gas liquids project",
+  "Growth in Vaca Muerta production"
+ ],
+ "watch": "Tariff decisions, project progress, Vaca Muerta volumes and debt.",
+ "updated": "2026-12",
+ "view": [
+  "TGS is investing heavily in Vaca Muerta growth while its regulated business faces pressure. Third-quarter net income fell to ARS 110.5 billion from ARS 149.5 billion, as lower regulated transportation results and higher financial costs outweighed stronger liquids. A reset of pipeline contracts has reduced regulated profit for several years.",
+  "The company is expanding the Perito Moreno pipeline, with capacity paid in dollar tariffs over 15 years, and building a large plant to extract and export natural gas liquids, which received approval under Argentina’s large-investment incentive regime.",
+  "At about $21 per ADS and a market value near $3.1 billion, the stock trades at about 8 times trailing earnings and about 5 times EV/EBITDA. Its value depends heavily on Argentine economic policy and the success of its new projects."
+ ],
+ "bull": "Vaca Muerta growth and new projects add dollar-linked income.",
+ "bear": "Policy changes or weaker tariffs cut profits while spending is high."
 }

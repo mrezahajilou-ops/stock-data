@@ -1,36 +1,48 @@
 {
  "t": "CLBT",
- "what": "Cellebrite sells digital investigation software. Its tools let police, government agencies and companies lawfully extract and analyze data from phones, computers and the cloud, manage digital evidence and test mobile app security.",
- "customers": "Law enforcement, militaries, intelligence agencies and companies in more than 100 countries, used in over 1.5 million investigations a year.",
+ "what": "Cellebrite makes digital forensics software and tools that let police, governments and companies extract and analyze data from phones, computers and cloud accounts for investigations. It is based in Israel.",
+ "customers": "Law enforcement agencies, defense and intelligence agencies, governments and corporate investigators in more than 100 countries.",
  "money": [
   [
-   "Subscriptions",
-   "the largest part",
-   "Recurring software licenses"
+   "Subscription software",
+   "about 90% of revenue",
+   "Annual recurring revenue $528.5 million, up 20%"
   ],
   [
-   "Services and hardware",
-   "smaller",
-   "Training and devices"
+   "Hardware and services",
+   "the rest",
+   "Devices and training"
   ],
   [
    "Revenue",
-   "$476 million",
-   "Year 2025, up from $401 million in 2024; net income $78 million"
+   "$149.0 million",
+   "Third quarter of 2026, up 18%"
   ]
  ],
- "moat": "Leading tools for unlocking and extracting data from phones, trusted by courts and agencies.",
+ "moat": "The leading brand in mobile forensics, with deep technical know-how to unlock devices and long relationships with police forces.",
  "rivals": [
-  "Magnet Forensics",
   "Axon Enterprise|AXON",
-  "Palantir|PLTR"
+  "Palantir Technologies|PLTR",
+  "Motorola Solutions|MSI"
  ],
  "risks": [
-  "Phone makers keep strengthening encryption",
-  "Government budgets and procurement cycles",
-  "Privacy and human-rights scrutiny of sales to some countries",
-  "Competition"
+  "Government budget cycles",
+  "Privacy and human rights controversies",
+  "US sales execution problems earlier in 2026",
+  "Competition from smaller forensic tool makers"
  ],
- "watch": "Annual recurring revenue growth, US federal sales, cloud products and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Cloud and AI products such as Genesis",
+  "Recovering US federal demand",
+  "Strong free cash flow"
+ ],
+ "watch": "ARR growth, net retention, margins and guidance.",
+ "updated": "2026-12",
+ "view": [
+  "Cellebrite steadied its business in the third quarter after a guidance cut and CEO change in the summer. ARR rose 20% to $528.5 million, revenue rose 18% to $149.0 million and adjusted EBITDA reached $53.6 million, all above its targets. GAAP net income was $26.7 million.",
+  "Management reaffirmed 2026 ARR guidance of $550 million to $560 million, raised adjusted EBITDA guidance and slightly trimmed revenue guidance because more revenue now comes from cloud subscriptions recognized over time.",
+  "At about $12 a share and a market value near $3.0 billion, the stock trades at about 18 times analysts’ forward estimates and about 21 times trailing free cash flow. The trailing GAAP P/E of about 47 reflects stock compensation and other costs."
+ ],
+ "bull": "Cloud and AI products keep ARR growing near 20% with strong margins.",
+ "bear": "Growth slows and government budgets tighten."
 }

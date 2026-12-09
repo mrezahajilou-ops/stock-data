@@ -1,42 +1,49 @@
 {
  "t": "PARR",
- "what": "Par Pacific owns oil refineries and fuel distribution in the western US: refineries in Hawaii, Washington, Wyoming and Montana, plus retail gas stations and convenience stores in Hawaii and the Pacific Northwest, and logistics assets such as terminals and pipelines.",
- "customers": "Fuel wholesalers, airlines, the military and drivers at its own stations, mainly in Hawaii and the US Northwest and Rockies.",
+ "what": "Par Pacific owns and operates oil refineries in Hawaii, Washington, Wyoming and Montana, along with pipelines, terminals and retail fuel stations, mostly in Hawaii and the Pacific Northwest. It also makes renewable diesel in Hawaii.",
+ "customers": "Drivers, airlines, utilities, the military and fuel distributors in Hawaii and the western US, markets with few competing suppliers.",
  "money": [
   [
    "Refining",
-   "nearly all of revenue",
-   "Fuel from its four refineries"
+   "most of revenue and profit",
+   "Adjusted EBITDA $396 million in the third quarter of 2026 excluding exemption benefits"
   ],
   [
-   "Retail",
-   "smaller",
-   "Gas stations and convenience stores"
-  ],
-  [
-   "Logistics",
-   "smaller",
-   "Pipelines, terminals and storage"
+   "Retail and logistics",
+   "steady",
+   "Gas stations and pipelines"
   ],
   [
    "Revenue",
-   "$7.47 billion",
-   "Year 2025; net income $369 million"
+   "$3.05 billion",
+   "Third quarter of 2026, up 52%"
   ]
  ],
- "moat": "Refineries in isolated markets such as Hawaii and the Rockies, where few competitors operate.",
+ "moat": "Refineries in isolated markets such as Hawaii, where supply from elsewhere is expensive, and a vertically integrated network.",
  "rivals": [
-  "Delek US|DK",
-  "HF Sinclair|DINO",
+  "Delek US Holdings|DK",
+  "CVR Energy|CVI",
   "PBF Energy|PBF",
-  "CVR Energy|CVI"
+  "HF Sinclair|DINO"
  ],
  "risks": [
-  "Refining margins swing with fuel prices",
-  "Costs of renewable fuel credits",
-  "Unplanned refinery outages",
-  "Hawaii's economy and air travel affect demand"
+  "Refining margins are volatile",
+  "Small refinery exemption benefits may not repeat",
+  "Refinery outages and turnarounds",
+  "Becoming a full cash taxpayer in 2027"
  ],
- "watch": "Refining margins, Hawaii renewable fuels project, buybacks and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Strong refining margins in its markets",
+  "Renewable diesel turning profitable",
+  "Net cash balance sheet and buybacks"
+ ],
+ "watch": "Refining margins, throughput, exemption decisions and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Par Pacific earned very strong profits this year. Third-quarter adjusted EPS was $10.70 and adjusted EBITDA $646 million, but those included a one-time $222 million benefit from small refinery exemptions; excluding it, adjusted EPS was about $6.93. GAAP net income was $353.3 million, or $7.11 a share.",
+  "A maintenance turnaround cut Hawaii’s output in the quarter, and the refinery has since returned to full operations. The company reached a net cash position for the first time and its renewable diesel unit earned its first profit.",
+  "At about $64 a share and a market value near $3.2 billion, the stock trades at about 3.3 times trailing earnings and about 2.3 times EV/EBITDA. Analysts expect next year’s earnings to be well below this year’s as margins and one-time benefits fade."
+ ],
+ "bull": "Margins stay high and cash funds buybacks and growth.",
+ "bear": "Refining margins fall and exemptions are not repeated."
 }

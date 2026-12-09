@@ -1,42 +1,49 @@
 {
  "t": "BELFB",
- "what": "Bel Fuse makes electronic components for power, connectivity and circuit protection: power supplies and converters, connectors, cable assemblies, magnetics and fuses. In 2024 it bought Enercon, an Israeli maker of power solutions for aerospace and defense.",
- "customers": "Makers of networking, defense, aerospace, rail, EV and industrial equipment, directly and through distributors.",
+ "what": "Bel Fuse designs and makes electronic components that power, protect and connect electronic systems: power supplies and converters, magnetics, connectors and cable assemblies, and circuit protection. Its Enercon unit makes power systems for defense and aerospace.",
+ "customers": "Makers of networking and data center equipment, defense and aerospace contractors, industrial and medical equipment makers, and electronics distributors.",
  "money": [
   [
-   "Power solutions and protection",
-   "the largest part",
-   "Power supplies, converters and circuit protection"
+   "Power Solutions and Protection",
+   "about half of sales",
+   "Includes Enercon defense power systems"
   ],
   [
-   "Connectivity solutions",
-   "large",
+   "Connectivity Solutions",
+   "about a third",
    "Connectors and cable assemblies"
   ],
   [
-   "Magnetic solutions",
-   "smaller",
+   "Magnetic Solutions",
+   "the rest",
    "Transformers and inductors"
-  ],
-  [
-   "Revenue",
-   "$675 million",
-   "Year 2025, up from $535 million in 2024; net income $62 million"
   ]
  ],
- "moat": "Customized parts designed into customers' products for many years, especially in defense and aerospace.",
+ "moat": "Specialized, qualified parts that are designed into customers’ systems for years, especially in defense.",
  "rivals": [
-  "Littelfuse|LFUS",
-  "Vicor|VICR",
   "Amphenol|APH",
-  "TE Connectivity|TEL"
+  "Vicor|VICR",
+  "TE Connectivity|TEL",
+  "Littelfuse|LFUS"
  ],
  "risks": [
-  "Demand swings with networking and industrial cycles",
-  "Operations in Israel, China and India carry geopolitical risk",
-  "Integration of Enercon",
-  "Tariffs and supply chain costs"
+  "Demand cycles in networking and industrial markets",
+  "Integration of Enercon and buying out its remaining 20%",
+  "Exposure to Israeli and Chinese operations",
+  "Customer inventory swings"
  ],
- "watch": "Defense and aerospace growth, networking demand, margins and debt from the Enercon deal.",
- "updated": "2026-12"
+ "opportunities": [
+  "Data center and AI networking demand",
+  "Defense spending",
+  "Record bookings and higher margins"
+ ],
+ "watch": "Sales growth, bookings, gross margin and Enercon.",
+ "updated": "2026-12",
+ "view": [
+  "Bel Fuse is growing quickly on data center and defense demand. Third-quarter sales rose 23% to $220.5 million, gross margin improved to 40.9% and adjusted EBITDA reached $52.5 million, 23.8% of sales. Bookings were a record and exceeded sales.",
+  "Management guided fourth-quarter sales of $220 million to $240 million, unusually strong for a seasonally slow quarter. GAAP earnings this year include adjustments to the value of the remaining Enercon stake that it plans to buy.",
+  "At about $208 per Class B share and a market value near $3.0 billion, the stock trades at about 17 times analysts’ forward estimates. The trailing P/E of about 49 is inflated by those accounting adjustments."
+ ],
+ "bull": "Data center and defense demand keep sales and margins rising.",
+ "bear": "Networking demand cools and growth slows."
 }

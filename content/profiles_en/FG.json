@@ -1,37 +1,48 @@
 {
  "t": "FG",
- "what": "F&G Annuities & Life sells fixed annuities and life insurance to individuals and pension risk transfer and funding agreements to institutions. It had about 778,000 policyholders at the end of 2025 and is majority owned by Fidelity National Financial, with assets managed by Blackstone.",
- "customers": "Retirees and savers buying annuities through agents and banks, and companies transferring pensions.",
+ "what": "F&G Annuities & Life sells fixed indexed annuities, multi-year guaranteed annuities, indexed life insurance and pension risk transfer products. It is majority-owned by Fidelity National Financial and invests premiums largely with Blackstone’s help.",
+ "customers": "Retirement savers buying annuities through independent agents, banks and broker-dealers, and companies transferring pension obligations.",
  "money": [
   [
-   "Investment income",
-   "the largest part",
-   "Income on its investment portfolio"
+   "Retail annuities and life",
+   "the core business",
+   "Record core retail sales of $2.1 billion in the third quarter of 2026"
   ],
   [
-   "Premiums and fees",
-   "large",
-   "Annuity and life insurance products"
+   "Institutional and pension risk transfer",
+   "smaller",
+   "Funding agreements and pension deals"
   ],
   [
-   "Revenue",
-   "$5.73 billion",
-   "Year 2025; net income $265 million"
+   "Assets under management",
+   "$56.2 billion retained",
+   "$76.2 billion before reinsurance"
   ]
  ],
- "moat": "Distribution through independent agents and banks, and investment management by Blackstone.",
+ "moat": "Broad distribution through independent agents and the investment capabilities of its partners.",
  "rivals": [
   "Corebridge Financial|CRBG",
-  "American Equity",
-  "Athene",
-  "Reinsurance Group of America|RGA"
+  "Jackson Financial|JXN",
+  "Prudential Financial|PRU"
  ],
  "risks": [
-  "Credit losses in its investment portfolio",
-  "Falling interest rates reduce annuity demand",
-  "Competition from private-equity-backed insurers",
-  "Regulatory changes"
+  "Investment returns, especially on alternative assets, fell short of targets",
+  "Interest rate changes",
+  "Complex accounting with large mark-to-market swings",
+  "Credit risk in its investment portfolio"
  ],
- "watch": "Annuity sales, investment spreads, assets under management and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Growing retail annuity demand from retirees",
+  "Fee income from reinsuring part of new business",
+  "Book value per share excluding AOCI of $51.37"
+ ],
+ "watch": "Sales, adjusted earnings, return on equity and investment returns.",
+ "updated": "2026-12",
+ "view": [
+  "F&G’s reported profits swing widely with accounting effects. Third-quarter GAAP net earnings were $736 million, or $5.48 a share, driven by $648 million of favorable mark-to-market effects, while adjusted net earnings fell to $96 million, or $0.74 a share, from $165 million a year earlier.",
+  "Lower returns on alternative investments held back earnings, and adjusted return on equity was only 6.7%. The company is reinsuring a large share of new annuities to save capital while selling a record amount of core retail products.",
+  "At about $20.50 a share and a market value near $2.7 billion, the stock trades at about 0.4 times book value excluding AOCI and about 5 times analysts’ forward estimates. The trailing P/E of about 3 is distorted by mark-to-market gains."
+ ],
+ "bull": "Investment returns recover and growth lifts returns on equity.",
+ "bear": "Weak investment returns keep earnings low."
 }

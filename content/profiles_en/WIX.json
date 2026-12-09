@@ -1,37 +1,48 @@
 {
  "t": "WIX",
- "what": "Wix runs a cloud platform for building and running websites. Users design sites with drag-and-drop and AI tools, and add online stores, bookings, payments, marketing and hosting; it had about 304 million registered users at the end of 2025.",
- "customers": "Small businesses, creators and individuals, plus agencies and freelancers building sites for clients.",
+ "what": "Wix.com is an Israeli company whose platform lets people and businesses build websites, online stores and apps without coding. It owns Base44, an AI app-building platform, and offers Wix Studio for professional designers and agencies.",
+ "customers": "Small businesses, freelancers, designers and agencies worldwide, paying monthly or yearly subscriptions and transaction fees.",
  "money": [
   [
    "Creative subscriptions",
-   "the largest part",
-   "Premium plans and domains"
+   "about 70% of revenue",
+   "Up 14% in the third quarter of 2026"
   ],
   [
    "Business solutions",
-   "growing",
-   "Payments, apps and commerce tools"
+   "about 30%",
+   "Payments and commerce tools, up 10%"
   ],
   [
-   "Revenue",
-   "$1.99 billion",
-   "Year 2025, up from $1.76 billion in 2024; net income $51 million"
+   "Annual recurring revenue",
+   "$2.02 billion",
+   "Up 15%; Base44 ARR near $250 million"
   ]
  ],
- "moat": "An easy-to-use platform with hundreds of millions of users and a strong brand.",
+ "moat": "A large user base, strong brand and integrated tools for web creation, commerce and payments.",
  "rivals": [
-  "Squarespace",
-  "GoDaddy|GDDY",
   "Shopify|SHOP",
-  "WordPress"
+  "GoDaddy|GDDY",
+  "Figma|FIG"
  ],
  "risks": [
-  "AI could change how websites are built",
-  "Marketing costs to win users",
-  "Operations in Israel",
-  "Competition"
+  "AI tools making website building cheaper and more competitive",
+  "High spending on Base44 marketing and AI costs",
+  "Lower free cash flow guidance",
+  "Debt used to fund its tender offer"
  ],
- "watch": "Bookings growth, partner revenue, AI product adoption and free cash flow.",
- "updated": "2026-12"
+ "opportunities": [
+  "Base44 growth",
+  "Studio Two for professionals",
+  "Fewer shares after a $1.6 billion tender offer"
+ ],
+ "watch": "Bookings, ARR, Base44 growth and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Wix is investing heavily in AI, which has hurt its stock. Third-quarter revenue rose 13% to $570.2 million and bookings rose 11%, helped by Base44, whose ARR is nearing $250 million, but it reported a net loss of $13.7 million and cut its free cash flow margin guidance to about 16%.",
+  "The company bought back about a quarter of its shares in a $1.6 billion tender offer funded partly by debt, and named co-founder Nir Zohar co-CEO. Base44’s gross margin improved sharply to 58%.",
+  "At about $64 a share and a market value near $2.7 billion, the stock trades at about 1.2 times sales, about 11 times analysts’ forward estimates and about 7.5 times trailing free cash flow. GAAP P/E is not meaningful because of losses."
+ ],
+ "bull": "Base44 becomes a major growth engine and margins recover.",
+ "bear": "AI competition erodes its core business while spending stays high."
 }

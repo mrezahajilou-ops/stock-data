@@ -1,31 +1,48 @@
 {
  "t": "IDYA",
- "what": "IDEAYA Biosciences develops targeted cancer drugs. Its lead drug, darovasertib, is being tested for uveal melanoma, a rare eye cancer, and it has a pipeline of synthetic lethality drugs and antibody-drug conjugates.",
- "customers": "No approved products yet; partners pay license and milestone fees.",
+ "what": "IDEAYA Biosciences is a precision oncology biotech developing targeted cancer drugs. Its lead drug, darovasertib, is being developed with crizotinib for metastatic uveal melanoma, a rare eye cancer, and it has a pipeline of antibody-drug conjugates and synthetic lethality drugs.",
+ "customers": "Future patients with uveal melanoma, small cell lung cancer and other cancers; Servier holds rights to darovasertib outside the US.",
  "money": [
   [
-   "Collaboration revenue",
-   "all",
-   "License and milestone payments"
+   "Darovasertib",
+   "lead program",
+   "NDA filed with the FDA in the third quarter of 2026"
+  ],
+  [
+   "IDE849 (DLL3 ADC)",
+   "second program",
+   "Data in small cell lung cancer"
   ],
   [
    "Revenue",
-   "$219 million",
-   "Year 2025; net loss $114 million"
+   "small",
+   "Partner payments"
   ]
  ],
- "moat": "A leading position in uveal melanoma and a broad precision-oncology pipeline.",
+ "moat": "Expertise in synthetic lethality and a leading position in uveal melanoma.",
  "rivals": [
-  "Immunocore",
-  "Bristol Myers Squibb|BMY",
-  "Revolution Medicines|RVMD"
+  "Immunocore|IMCR",
+  "Revolution Medicines|RVMD",
+  "Exelixis|EXEL"
  ],
  "risks": [
-  "Its value depends on trial results and approvals",
-  "Uveal melanoma is a small market",
-  "Large losses",
-  "Competition"
+  "FDA decision on darovasertib",
+  "Clinical trial failures",
+  "Heavy losses",
+  "A small target market"
  ],
- "watch": "Registrational trial results for darovasertib, FDA plans and cash runway.",
- "updated": "2026-12"
+ "opportunities": [
+  "Potential first US approval",
+  "IDE849 registrational plans",
+  "Large cash balance funding operations for years"
+ ],
+ "watch": "FDA review, launch preparations and pipeline data.",
+ "updated": "2026-12",
+ "view": [
+  "IDEAYA is approaching its first possible product approval. It completed an NDA filing in the third quarter for darovasertib plus crizotinib in metastatic uveal melanoma, after a Phase 2/3 trial showed a significant improvement in progression-free survival compared with other treatments.",
+  "The company closed one Phase 3 trial because of enrollment problems, saving $100 million to $125 million that it will redirect to other programs such as IDE849, a DLL3-targeted drug for small cell lung cancer. The third-quarter loss was $1.22 a share.",
+  "At about $28 a share and a market value near $2.7 billion, its value depends mostly on the FDA decision and its pipeline. Ratios such as P/E and P/S are not meaningful at this stage."
+ ],
+ "bull": "Darovasertib is approved and the pipeline adds more products.",
+ "bear": "The FDA delays approval or trials disappoint."
 }

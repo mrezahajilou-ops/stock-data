@@ -1,32 +1,49 @@
 {
  "t": "BSM",
- "what": "Black Stone Minerals is one of the largest owners of oil and natural gas mineral and royalty interests in the US, with interests in millions of acres across many basins, especially the Haynesville and Permian. It earns royalties without paying drilling costs.",
- "customers": "Oil and gas companies that drill on its acreage and pay royalties.",
+ "what": "Black Stone Minerals owns mineral and royalty interests across millions of acres in the US, earning royalties on oil and natural gas produced by other companies on its land. It is a partnership that pays most of its cash as distributions.",
+ "customers": "Oil and gas producers drilling on its acreage, such as in the Shelby Trough of East Texas and Louisiana, the Permian and other basins.",
  "money": [
   [
-   "Mineral and royalty income",
-   "nearly all",
-   "Royalties from oil and gas production"
+   "Oil and gas royalties",
+   "most of revenue",
+   "$122.7 million in the third quarter of 2026, 63% from oil"
   ],
   [
-   "Revenue",
-   "$470 million",
-   "Year 2025; net income $270 million"
+   "Production",
+   "34.5 thousand barrels of oil equivalent a day",
+   "Mineral and royalty volumes, up 6% from the prior quarter"
+  ],
+  [
+   "Distribution",
+   "$0.35 per unit",
+   "Third quarter, up 9%; coverage 1.25 times"
   ]
  ],
- "moat": "A huge acreage base where others pay to drill, with low costs and no debt-heavy capital spending.",
+ "moat": "Huge mineral acreage that needs no drilling capital, plus development agreements that bring operators to its land.",
  "rivals": [
-  "Texas Pacific Land|TPL",
-  "Kimbell Royalty|KRP",
+  "Viper Energy|VNOM",
+  "Kimbell Royalty Partners|KRP",
   "Dorchester Minerals|DMLP",
-  "Sitio Royalties"
+  "Texas Pacific Land|TPL"
  ],
  "risks": [
-  "Natural gas and oil prices",
-  "Drilling activity on its acreage",
-  "Production declines without new wells",
-  "Distribution cuts in weak years"
+  "Oil and gas price swings",
+  "Depends on operators’ drilling decisions",
+  "Natural gas price weakness",
+  "Distributions vary with cash flow"
  ],
- "watch": "Gas prices, drilling activity in the Haynesville, production and distributions.",
- "updated": "2026-12"
+ "opportunities": [
+  "Shelby Trough development for LNG and power demand",
+  "Rising distributions",
+  "Low debt: about $195 million"
+ ],
+ "watch": "Production, prices, operator activity and distribution coverage.",
+ "updated": "2026-12",
+ "view": [
+  "Black Stone Minerals is benefiting from more drilling on its land. Third-quarter oil and gas revenue rose 6% from the prior quarter to $122.7 million, production rose 6%, adjusted EBITDA was $104.1 million and net income $52.4 million. It raised its distribution for the second straight quarter to $0.35 per unit.",
+  "The partnership is pushing development of its Shelby Trough natural gas acreage through agreements with operators, aiming at future gas demand from LNG exports and power generation. Debt is low at about $195 million.",
+  "At about $13.45 per unit and a market value near $2.9 billion, the units yield about 10% based on the new distribution and trade at about 13 times trailing earnings."
+ ],
+ "bull": "More drilling on its acreage lifts production and distributions.",
+ "bear": "Lower gas prices slow drilling and cut payouts."
 }

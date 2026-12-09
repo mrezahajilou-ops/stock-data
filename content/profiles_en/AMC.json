@@ -1,37 +1,48 @@
 {
  "t": "AMC",
- "what": "AMC Entertainment is the largest movie theater chain in the world, with theaters in the United States and Europe (through Odeon), selling tickets, food and drinks and premium formats such as IMAX and Dolby Cinema.",
- "customers": "Moviegoers, plus advertisers and companies renting screens.",
+ "what": "AMC Entertainment is the world’s largest movie theater chain, with hundreds of theaters and thousands of screens in the US and Europe. It earns money from tickets, food and drinks, premium formats such as IMAX and Dolby, and advertising.",
+ "customers": "Moviegoers in the US and Europe, plus film studios that share ticket revenue and advertisers.",
  "money": [
   [
    "Admissions",
-   "the largest part",
-   "Movie tickets"
+   "about half of revenue",
+   "Attendance up 28% to 74.9 million in the third quarter of 2026"
   ],
   [
    "Food and beverage",
-   "large",
-   "Popcorn, drinks and other concessions"
+   "about a third",
+   "Record revenue per patron"
   ],
   [
    "Revenue",
-   "$4.85 billion",
-   "Year 2025; net loss $632 million"
+   "$1.71 billion",
+   "Third quarter of 2026, up 32%, a record"
   ]
  ],
- "moat": "The largest theater network and loyalty program, with many premium screens.",
+ "moat": "The largest theater network, a big loyalty program and many premium screens.",
  "rivals": [
-  "Cinemark|CNK",
-  "Marcus Corp|MCS",
-  "IMAX|IMAX",
-  "Streaming services such as Netflix|NFLX"
+  "Cinemark Holdings|CNK",
+  "Marcus|MCS",
+  "IMAX|IMAX"
  ],
  "risks": [
-  "Very high debt",
-  "Fewer films and shorter theater windows",
-  "Streaming competition",
-  "Heavy share issuance in the past"
+  "Very high debt and lease obligations",
+  "A history of large share dilution",
+  "Box office depends on studio release schedules",
+  "Competition from streaming"
  ],
- "watch": "Box office trends, attendance, debt refinancing and cash burn.",
- "updated": "2026-12"
+ "opportunities": [
+  "A strong film slate and higher attendance",
+  "Premium formats: 8% of US screens but 31% of admissions revenue",
+  "A refinancing that pushed most maturities to 2031 and 2033"
+ ],
+ "watch": "Attendance, revenue per patron, adjusted EBITDA, free cash flow and debt.",
+ "updated": "2026-12",
+ "view": [
+  "AMC had the best quarter in its 106-year history. Third-quarter revenue rose 32% to a record $1.71 billion, attendance rose 28% to 74.9 million and adjusted EBITDA nearly tripled to $347.5 million. Free cash flow was $109.3 million, and management expects positive free cash flow for 2026.",
+  "In October it refinanced about 97% of its debt, extending maturities to 2031 and 2033. Debt remains very large, however, at roughly $3.7 billion plus lease obligations, and the company has repeatedly issued new shares in the past.",
+  "At about $3.30 a share and a market value near $2.9 billion, the stock trades at about 0.5 times sales, but its enterprise value including debt and leases is far larger. GAAP results are still loss-making over the past year."
+ ],
+ "bull": "Strong box office and premium formats keep cash flow positive and reduce debt.",
+ "bear": "A weaker film slate or more dilution hurts shareholders."
 }

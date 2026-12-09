@@ -1,37 +1,49 @@
 {
  "t": "FLYW",
- "what": "Flywire runs a payments platform for complex, high-value cross-border payments. It helps universities, hospitals, travel companies and businesses collect payments from customers worldwide, with local payment methods, currency conversion and billing software.",
- "customers": "Universities, healthcare providers, travel companies and B2B businesses, and the students, patients and customers who pay them.",
+ "what": "Flywire provides payment software for complex, high-value cross-border payments: international tuition for universities, healthcare bills, travel bookings and business-to-business invoices. Payers can pay in their own currency through many local methods.",
+ "customers": "Universities and their international students, hospitals and health systems, travel and hospitality companies, and businesses with cross-border invoices.",
  "money": [
   [
-   "Transaction revenue",
-   "the largest part",
-   "Fees on payments, mostly education"
+   "Education",
+   "the largest vertical",
+   "International student payments and student financial software"
   ],
   [
-   "Platform and other",
-   "smaller",
-   "Software and services"
+   "Travel, healthcare and B2B",
+   "growing",
+   "Hotels, tour operators, hospitals and companies"
   ],
   [
    "Revenue",
-   "$623 million",
-   "Year 2025, up from $492 million in 2024; net income $13 million"
+   "$250.3 million",
+   "Third quarter of 2026, up 25%"
   ]
  ],
- "moat": "Integrations with institutions' billing systems and a global network of local payment options.",
+ "moat": "A global payment network with local banking connections in many countries and software built for each vertical.",
  "rivals": [
+  "Adyen|ADYEY",
+  "Payoneer Global|PAYO",
   "Western Union|WU",
-  "Paymentus|PAY",
-  "Remitly|RELY",
-  "Global Payments|GPN"
+  "Paymentus Holdings|PAY"
  ],
  "risks": [
-  "Visa and immigration policies affect international students",
-  "Currency volatility",
+  "Student visa policies in the US, UK, Canada and Australia",
+  "Currency swings",
   "Competition in payments",
-  "Depends heavily on the education sector"
+  "Lower gross margins as volume shifts"
  ],
- "watch": "Payment volume, international student flows, travel and B2B growth, and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Growth outside education",
+  "Margin expansion: adjusted EBITDA margin 32.5% in the third quarter",
+  "Strong free cash flow"
+ ],
+ "watch": "Payment volume, revenue growth, margins and education policy.",
+ "updated": "2026-12",
+ "view": [
+  "Flywire had a strong peak season. Third-quarter revenue rose 25% to $250.3 million, payment volume rose 28% to $17.8 billion and adjusted EBITDA rose 39% to $79.5 million. Net income was $74.5 million, but that included a one-time tax benefit of about $39 million.",
+  "Management raised its 2026 guidance and signed about 180 new clients across 31 countries. Education still dominates, but travel, healthcare and B2B payments are growing.",
+  "At about $24 a share and a market value near $2.9 billion, the stock trades at about 20 times analysts’ forward estimates and about 22 times trailing free cash flow. The trailing P/E is distorted by the tax benefit."
+ ],
+ "bull": "Diversification and margins drive steady earnings growth.",
+ "bear": "Student visa restrictions hurt its education business."
 }

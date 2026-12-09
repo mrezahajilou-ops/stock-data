@@ -1,36 +1,48 @@
 {
  "t": "WOR",
- "what": "Worthington Enterprises makes building and consumer products: pressure cylinders and tanks, water systems and heating products, and brands such as Coleman camping gas, Bernzomatic torches and Balloon Time helium kits. It also owns stakes in the ClarkDietrich and WAVE joint ventures. It separated its steel business in 2023.",
- "customers": "Home improvement and outdoor retailers, HVAC and plumbing distributors, and construction customers.",
+ "what": "Worthington Enterprises makes products for building and consumer markets: water heater and HVAC components, pressure cylinders for propane and refrigerants, camping and outdoor gas cylinders, and ceiling systems through its WAVE joint venture.",
+ "customers": "Home builders, HVAC contractors, water heater makers, retailers such as Home Depot and Walmart, and data center builders.",
  "money": [
   [
-   "Building products",
-   "the largest part",
-   "Cylinders, water systems and joint venture income"
+   "Building Products",
+   "the larger segment",
+   "Including WAVE ceilings and ClarkDietrich joint ventures"
   ],
   [
-   "Consumer products",
-   "large",
-   "Camping, torch, tools and celebration products"
+   "Consumer Products",
+   "smaller",
+   "Camping cylinders, tools and outdoor products"
   ],
   [
-   "Revenue",
-   "$1.38 billion",
-   "Fiscal year to May 2026; net income $156 million"
+   "Net sales",
+   "$343.9 million",
+   "Fiscal first quarter 2027, up 13%"
   ]
  ],
- "moat": "Well-known brands and profitable joint ventures in ceiling systems and steel framing.",
+ "moat": "Leading brands in niche products and profitable joint ventures with Armstrong and ClarkDietrich.",
  "rivals": [
-  "Masco|MAS",
-  "Watts Water|WTS",
-  "Stanley Black & Decker|SWK"
+  "Watts Water Technologies|WTS",
+  "A. O. Smith|AOS",
+  "Masco|MAS"
  ],
  "risks": [
-  "Construction and remodeling slowdowns",
+  "Housing and construction cycles",
+  "Refrigerant transition affecting cylinder demand",
   "Steel costs",
-  "Consumer spending on outdoor goods",
-  "Integration of acquisitions"
+  "Dependence on joint venture income"
  ],
- "watch": "Building products growth, joint venture earnings, margins and acquisitions.",
- "updated": "2026-12"
+ "opportunities": [
+  "Tanks for data center liquid cooling",
+  "Acquisitions",
+  "Strong free cash flow"
+ ],
+ "watch": "Sales growth, joint venture income, free cash flow and new products.",
+ "updated": "2026-12",
+ "view": [
+  "Worthington is growing through acquisitions and new products. Sales in the quarter to August 2026 rose 13% to $343.9 million, net earnings rose 22% to $42.6 million and free cash flow nearly doubled to $54.0 million. Tanks for data center liquid cooling generated $13 million in the quarter alone.",
+  "Much of its profit comes from joint ventures, which contributed $40.6 million in the quarter, more than the company’s own operating income. The quarter also benefited from about $4 million of tariff refunds.",
+  "At about $57 a share and a market value near $2.8 billion, the stock trades at about 17 times trailing earnings and about 15 times analysts’ forward estimates, with a dividend yield of about 1.4%."
+ ],
+ "bull": "Data center products and acquisitions lift growth.",
+ "bear": "Construction weakness hurts joint venture income."
 }

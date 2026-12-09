@@ -1590,13 +1590,18 @@ def fill_from_yahoo(rec, e):
             rec["yahoo_rev_mismatch"] = round(c, 3)
     rev_ok = "yahoo_rev_mismatch" not in rec
     # (2) missing fiscal years
-    ann = (ts.get("annualTotalRevenue") or []) if rev_ok else []
+    ann = ts.get("annualTotalRevenue") or []
     added = 0
     for i, (d, v, cur) in enumerate(ann):
         if not d or d <= last["fy_end"] or d > today or days(last["fy_end"], d) < 300:
             continue
         end, row = _yrow(ts, "annual", i, FX_LATEST)
-        if not row.get("revenue") or row["revenue"] <= 0 or (rev0 and not 0.3 < row["revenue"] / rev0 < 5.0):
+        if not rev_ok:
+            # the stand-in revenue line is a different figure: keep the year (profit, cash flow, EPS) without revenue
+            row["revenue"] = None
+            if row.get("net_income") is None:
+                continue
+        elif not row.get("revenue") or row["revenue"] <= 0 or (rev0 and not 0.3 < row["revenue"] / rev0 < 5.0):
             continue
         new = {k: None for k in last}
         new.update({"fy_end": d, "fy": int(d[:4]), "filed": None, "src": "yahoo"})
@@ -1614,7 +1619,7 @@ def fill_from_yahoo(rec, e):
         r = new["revenue"]
         new["net_margin"] = safe_div(new.get("net_income"), r)
         new["fcf_margin"] = safe_div(new.get("fcf"), r)
-        new["revenue_growth"] = (r / last["revenue"] - 1) if last.get("revenue") else None
+        new["revenue_growth"] = (r / last["revenue"] - 1) if (r and last.get("revenue")) else None
         new["net_income_growth"] = (new["net_income"] / last["net_income"] - 1) if (new.get("net_income") and last.get("net_income") and last["net_income"] > 0) else None
         new["payout"] = safe_div(new.get("dividends"), new.get("net_income")) if (new.get("net_income") or 0) > 0 else None
         new["eps_diluted_growth"] = (new["eps_diluted"] / last["eps_diluted"] - 1) if (new.get("eps_diluted") and last.get("eps_diluted") and last["eps_diluted"] > 0) else None
@@ -1624,7 +1629,7 @@ def fill_from_yahoo(rec, e):
         new["fcf_per_share"] = safe_div(new.get("fcf"), new.get("shares_diluted"))
         new["revenue_per_share"] = safe_div(r, new.get("shares_diluted"))
         rec["annual"].append(new)
-        last = new; rev0 = r; added += 1
+        last = new; rev0 = r or rev0; added += 1
     if added:
         rec["latest"] = {k: last.get(k) for k in rec["latest"]}
         rec["fx_approx"] = True

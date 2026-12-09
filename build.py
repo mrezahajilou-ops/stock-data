@@ -1428,7 +1428,13 @@ def forward(rec, mk):
     # preferred: next four quarters = the two quarters analysts estimate explicitly + two average quarters of
     # the next fiscal year (avoids one-off gains already booked in the current year's GAAP figure)
     if e.get("qe0") is not None and e.get("qe1") is not None and e.get("e1") is not None:
-        eps = e["qe0"] + e["qe1"] + e["e1"] / 2
+        qeps = e["qe0"] + e["qe1"] + e["e1"] / 2
+        # seasonal businesses (e.g. KNF: two loss-making winter quarters ahead) break the "two average quarters"
+        # assumption; keep the year-weighted figure when the quarterly version is far away from it
+        # (only the low side: a quarterly figure ABOVE the year-weighted one is the intended case of one-offs
+        # depressing the current-year estimate)
+        if not (eps and eps > 0) or qeps / eps >= 0.5:
+            eps = qeps
     if e.get("qr0") and e.get("qr1") and e.get("r1"):
         revn = e["qr0"] + e["qr1"] + e["r1"] / 2
     if cur == "USD":
@@ -1699,6 +1705,28 @@ def fill_from_yahoo(rec, e):
             t["ebitda"] = ref["ebitda"] / rate
             t.setdefault("filled", []).append("ebitda")
     # latest balance sheet
+    sb = rec.get("bs") or {}
+    if sb and sb.get("src") != "yahoo":
+        # SEC balance sheet with gaps: REITs and other co-registrants (UE, HIW) tag debt with entity-specific
+        # concepts and sometimes stop tagging plain StockholdersEquity, leaving debt=None and a quarters-old
+        # balance sheet. Fill the debt from Yahoo when it is as recent, and switch to Yahoo's balance sheet when
+        # the SEC one is more than a quarter behind the latest reported quarter.
+        dd, debt = _yv(ts, "quarterlyTotalDebt", FX_LATEST)
+        tend = (rec.get("ttm") or {}).get("end") or ""
+        if dd and debt is not None and sb.get("end") and days(sb["end"], dd) > 45 and dd >= tend[:10]:
+            dc, cash = _yv(ts, "quarterlyCashCashEquivalentsAndShortTermInvestments", FX_LATEST)
+            de, eq = _yv(ts, "quarterlyStockholdersEquity", FX_LATEST)
+            if de == dd and eq:
+                nb = {"end": dd, "cash": cash if dc == dd else None, "debt": debt, "equity": eq, "src": "yahoo"}
+                da_, assets = _yv(ts, "quarterlyTotalAssets", FX_LATEST)
+                if da_ == dd and assets:
+                    nb["assets"] = assets
+                    if eq:
+                        nb["liabilities"] = assets - eq
+                for k in ("shares_out", "goodwill", "intangibles", "ppe"):
+                    if sb.get(k) is not None:
+                        nb[k] = sb[k]
+                rec["bs"] = nb
     if not rec.get("bs"):
         dc, cash = _yv(ts, "quarterlyCashCashEquivalentsAndShortTermInvestments", FX_LATEST)
         dd, debt = _yv(ts, "quarterlyTotalDebt", FX_LATEST)

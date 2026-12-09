@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "nvda-10q-rush-bloomberg-dec9",
+   "t": "2026-12-09T13:00:00Z",
+   "text": "$NVDA is rushing to finish its delayed quarterly financials by end of day today, the last day of the SEC grace period, with no further extension possible; missing it would put a key fundraising tool at risk.",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk"
+  },
+  {
+   "id": "woof-q3-premarket-dec9",
+   "t": "2026-12-09T12:50:00Z",
+   "text": "$WOOF -16.9% premarket after Q3 missed on both lines: adjusted EPS $0.00 vs. $0.04 expected, net sales $1.46B vs. $1.47B (-0.3% YoY); net loss of $1.0M vs. $9.3M profit a year earlier.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-petco-health-and-wellness-stock-sliding-today-93CH-5075725"
+  },
+  {
    "id": "cpb-q1-dec9",
    "t": "2026-12-09T12:15:00Z",
    "text": "$CPB fiscal Q1 adjusted EPS $0.45 vs. $0.44 expected; revenue $2.64B vs. $2.58B expected; net profit $99M.",
@@ -2381,5 +2395,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-09T12:30:38Z"
+ "updated": "2026-12-09T13:01:35Z"
 }

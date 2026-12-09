@@ -1,32 +1,42 @@
 {
  "t": "DYN",
- "what": "Dyne Therapeutics is a clinical-stage biotech developing treatments for genetic muscle diseases. Its FORCE platform attaches drugs to an antibody that carries them into muscle; its lead programs target Duchenne muscular dystrophy (exon 51) and myotonic dystrophy type 1 (DM1).",
+ "what": "Dyne Therapeutics is a clinical-stage biotech developing treatments for genetic muscle diseases. Its FORCE platform attaches drugs to an antibody that carries them into muscle. Its most advanced program, z-rostudirsen (DYNE-251) for Duchenne muscular dystrophy amenable to exon 51 skipping, is under FDA priority review with a decision date of January 21, 2027; its second, z-basivarsen, targets myotonic dystrophy type 1 (DM1).",
  "customers": "No approved products yet. If approved, neuromuscular specialists treating patients with these rare diseases.",
  "money": [
   [
-   "Revenue",
-   "none",
-   "Clinical-stage company"
+   "Z-rostudirsen (DYNE-251)",
+   "lead program",
+   "Duchenne, exon 51; accelerated-approval application under FDA review"
   ],
   [
-   "Net loss",
-   "$446 million",
-   "Year 2025"
+   "Z-basivarsen",
+   "second program",
+   "Myotonic dystrophy type 1; ACHIEVE trial data planned for early 2027"
+  ],
+  [
+   "Other programs",
+   "early stage",
+   "Other Duchenne exons and facioscapulohumeral dystrophy"
   ]
  ],
  "moat": "Its muscle-targeting platform and patents, plus clinical data that could support accelerated approvals.",
  "rivals": [
   "Sarepta Therapeutics|SRPT",
-  "Avidity Biosciences",
+  "Novartis|NVS",
   "PepGen|PEPG",
   "Wave Life Sciences|WVE"
  ],
  "risks": [
-  "Its value depends on FDA approvals",
+  "Its value depends on FDA decisions; the first rests on a surrogate marker, dystrophin production",
   "Safety issues in muscle-targeted drugs could slow programs",
   "Large and rising losses",
-  "Competitors are developing similar approaches"
+  "Competitors are developing similar approaches, including Novartis after it bought Avidity"
  ],
- "watch": "FDA filings for its Duchenne and DM1 programs, trial data and cash runway.",
- "updated": "2026-12"
+ "watch": "The FDA decision on z-rostudirsen, z-basivarsen data in DM1 and cash runway.",
+ "updated": "2026-12",
+ "opportunities": [
+  "The FDA accepted the z-rostudirsen application and granted priority review",
+  "If approved, the company plans to launch in early 2027",
+  "The same platform is being applied to other Duchenne exons and other muscle diseases"
+ ]
 }

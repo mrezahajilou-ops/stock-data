@@ -1,37 +1,48 @@
 {
  "t": "CARG",
- "what": "CarGurus runs an online car marketplace in the US, Canada and the UK, where shoppers compare used and new cars from dealers using price ratings, and dealers pay for listings and tools. Its CarOffer business provides digital wholesale trading for dealers.",
- "customers": "Car dealers paying subscriptions, and car shoppers and sellers using the site for free.",
+ "what": "CarGurus runs the most visited car shopping website in the US, where consumers search new and used car listings from dealers. Dealers pay subscription fees for listings and tools; it also operates in Canada and the UK.",
+ "customers": "Car dealers that pay monthly subscriptions, and consumers searching for cars for free.",
  "money": [
   [
-   "Marketplace",
-   "the largest part",
-   "Dealer subscriptions and advertising"
+   "US marketplace",
+   "about 90% of revenue",
+   "$232.5 million in the third quarter of 2026"
   ],
   [
-   "Digital wholesale (CarOffer)",
-   "smaller",
-   "Dealer-to-dealer transactions"
+   "International marketplace",
+   "small",
+   "Canada and the UK"
   ],
   [
    "Revenue",
-   "$907 million",
-   "Year 2025, up from $798 million in 2024; net income $156 million"
+   "$258.4 million",
+   "Third quarter of 2026, up 12%"
   ]
  ],
- "moat": "The most visited car shopping site in the US, which draws dealers to pay for listings.",
+ "moat": "The largest audience of car shoppers, deal ratings that consumers trust, and data on millions of listings.",
  "rivals": [
   "Cars.com|CARS",
-  "Carvana|CVNA",
   "CarMax|KMX",
-  "Autotrader"
+  "Carvana|CVNA"
  ],
  "risks": [
-  "Dealer budgets fall when car sales slow",
-  "Competition from other marketplaces and Google",
-  "CarOffer has been unprofitable",
-  "Search traffic changes"
+  "Dealers cutting marketing budgets when margins are under pressure",
+  "Slowing revenue growth: guided to about 8% in the fourth quarter",
+  "Competition from Google and other platforms",
+  "Lower site traffic"
  ],
- "watch": "Paying dealers, revenue per dealer, traffic share and CarOffer losses.",
- "updated": "2026-12"
+ "opportunities": [
+  "AI-based dealer tools such as StockVantage",
+  "Higher revenue per dealer",
+  "Large buybacks"
+ ],
+ "watch": "Paying dealers, revenue per dealer, margins and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "CarGurus is profitable but growth is slowing. Third-quarter revenue rose 12% to $258.4 million, adjusted EBITDA rose 9% to $89.7 million, a 35% margin, and non-GAAP EPS was $0.70. US paying dealers rose 3% and revenue per dealer rose 7%.",
+  "Management guided fourth-quarter revenue growth of about 8%, as car dealers remain cautious with spending. After shutting down its CarOffer wholesale business, the company has no debt and is buying back large amounts of stock.",
+  "At about $34 a share and a market value near $3.0 billion, the stock trades at about 17 times trailing earnings, about 11 times analysts’ forward estimates and about 9 times trailing free cash flow."
+ ],
+ "bull": "New AI products and pricing lift revenue per dealer.",
+ "bear": "Dealer budgets stay tight and growth keeps slowing."
 }

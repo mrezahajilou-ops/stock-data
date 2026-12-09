@@ -1,37 +1,48 @@
 {
  "t": "GNW",
- "what": "Genworth Financial owns a majority of Enact, a US mortgage insurer, and runs a large legacy long-term care insurance book. Through CareScout it is building aging-care services and began selling a new long-term care insurance product in 2025.",
- "customers": "Mortgage lenders and borrowers through Enact, and long-term care and life insurance policyholders.",
+ "what": "Genworth Financial owns about 81% of Enact, a large US mortgage insurer, runs a closed block of long-term care insurance and life and annuity policies, and is building CareScout, a business that connects older people with care providers.",
+ "customers": "Mortgage lenders using Enact’s insurance, existing long-term care and life policyholders, and families looking for home care and senior living through CareScout.",
  "money": [
   [
-   "Enact",
-   "the most profit",
-   "Private mortgage insurance"
+   "Enact (81% owned)",
+   "the main profit source",
+   "Adjusted operating income $132 million in the third quarter of 2026"
   ],
   [
-   "Long-term care insurance",
-   "the largest part of revenue",
-   "Premiums and investment income on existing policies"
+   "Closed Block (long-term care, life, annuities)",
+   "losses",
+   "Adjusted operating loss of $146 million in the quarter"
   ],
   [
-   "Revenue",
-   "$7.30 billion",
-   "Year 2025; net income $223 million"
+   "CareScout",
+   "small and growing",
+   "Services revenue $7 million in the quarter"
   ]
  ],
- "moat": "Ownership of Enact, a profitable mortgage insurer, and long experience in long-term care insurance.",
+ "moat": "Ownership of a strong mortgage insurer and a huge base of long-term care policyholders.",
  "rivals": [
-  "Enact|ACT",
-  "MGIC|MTG",
-  "Radian|RDN",
-  "Essent|ESNT"
+  "Enact Holdings|ACT",
+  "Unum Group|UNM",
+  "CNO Financial|CNO"
  ],
  "risks": [
-  "Long-term care claims can exceed expectations",
-  "Need regulators to approve premium increases",
-  "Lawsuits over policy changes",
-  "Its value depends on Enact's dividends"
+  "Long-term care claims running higher than expected",
+  "Need for regulator-approved premium increases",
+  "Complex accounting",
+  "Low returns on the closed block"
  ],
- "watch": "Enact dividends, long-term care rate increases, CareScout growth and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Steady cash dividends from Enact",
+  "Share buybacks: more than $1 billion since inception",
+  "CareScout growth"
+ ],
+ "watch": "Enact dividends, long-term care results, buybacks and CareScout.",
+ "updated": "2026-12",
+ "view": [
+  "Genworth’s story is about using Enact’s cash to buy back shares while managing its long-term care block. In the third quarter, Enact returned $122 million to Genworth and earned $132 million of adjusted operating income, while the closed block lost $146 million, mainly because long-term care policyholders lived longer and used more benefits than expected.",
+  "The company bought back $80 million of shares in the quarter, has repurchased about $1 billion since starting, and approved a new $500 million program. CareScout keeps expanding its network of care providers.",
+  "At about $7.50 a share and a market value near $2.8 billion, the stock trades well below the value of its Enact stake of about $4.2 billion. The trailing P/E of about 75 reflects closed block losses; analysts’ forward estimates imply about 6.5 times earnings."
+ ],
+ "bull": "Enact cash and buybacks lift value per share as the closed block stabilizes.",
+ "bear": "Long-term care losses keep rising and consume capital."
 }

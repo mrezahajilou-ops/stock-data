@@ -1,41 +1,48 @@
 {
  "t": "MGRC",
- "what": "McGrath RentCorp is a business-to-business rental company based in Livermore, California. It rents relocatable modular buildings (Mobile Modular), portable storage containers and electronic test equipment (TRS-RenTelco), and owns Enviroplex, which makes classroom buildings for California schools.",
- "customers": "Schools, construction companies, healthcare providers, governments and technology and telecom companies.",
+ "what": "McGrath RentCorp rents and sells modular buildings (Mobile Modular), portable storage containers and electronic test equipment (TRS-RenTelco) to schools, businesses, construction sites and technology companies in North America.",
+ "customers": "Schools needing extra classrooms, construction and industrial companies, government agencies, and technology, aerospace and defense companies renting test equipment.",
  "money": [
   [
-   "Modular buildings",
-   "the largest part",
-   "Rental and sales of modular classrooms and offices"
+   "Mobile Modular",
+   "the largest division",
+   "Rental revenue $86.9 million in the third quarter of 2026, up 4%"
   ],
   [
-   "Portable storage",
-   "smaller",
-   "Storage container rentals"
+   "TRS-RenTelco",
+   "fast growing",
+   "Revenue up 23%; utilization at a 20-year high"
   ],
   [
-   "Electronic test equipment",
-   "smaller",
-   "Test equipment rentals"
-  ],
-  [
-   "Revenue",
-   "$944 million",
-   "Year 2025; net income $156 million"
+   "Portable Storage",
+   "small",
+   "Rental revenue down 3% on soft demand"
   ]
  ],
- "moat": "A large fleet and long relationships with California school districts, where modular classrooms are common.",
+ "moat": "A long track record in classroom rentals in California and Texas, and specialized test equipment for high-tech customers.",
  "rivals": [
-  "WillScot|WSC",
+  "WillScot Holdings|WSC",
   "United Rentals|URI",
   "Herc Holdings|HRI"
  ],
  "risks": [
-  "School funding and construction cycles",
-  "Competition from larger rental companies",
-  "Equipment rental demand in technology cycles",
-  "A failed merger with WillScot in 2024 left it independent"
+  "Delays in modular sales projects",
+  "Weak demand for portable storage",
+  "School budget pressures",
+  "Higher capital spending on rental equipment"
  ],
- "watch": "Modular rental growth, utilization, school bond funding and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "AI, data center and defense demand for test equipment",
+  "Large commercial modular projects",
+  "Regional expansion"
+ ],
+ "watch": "Rental revenue, utilization, adjusted EBITDA and capital spending.",
+ "updated": "2026-12",
+ "view": [
+  "McGrath had a solid third quarter. Revenue rose 7% to $274.6 million, net income rose 15% to $48.8 million and EPS rose to $2.00, led by TRS-RenTelco, where rental revenue jumped 26% on demand from AI infrastructure, data center and defense customers. Adjusted EBITDA rose 10% to $106.5 million.",
+  "Management lowered 2026 revenue guidance to $945 million to $960 million because modular sales projects are taking longer to complete, while raising rental equipment spending to support demand. The company pays a quarterly dividend of $0.495 a share.",
+  "At about $126 a share and a market value near $3.1 billion, the stock trades at about 19 times trailing earnings, with a dividend yield of about 1.6%. McGrath has raised its dividend for more than 30 years."
+ ],
+ "bull": "Test equipment and modular demand keep rental revenue growing.",
+ "bear": "Modular delays and weak storage demand slow growth."
 }

@@ -1,32 +1,48 @@
 {
  "t": "XNCR",
- "what": "Xencor is a clinical-stage biotech company that engineers antibodies with its XmAb technology. It develops drugs for cancer and autoimmune diseases and earns royalties from partners, including on Ultomiris (Alexion) and Monjuvi.",
- "customers": "No products of its own on the market; partners such as Alexion pay royalties and milestones.",
+ "what": "Xencor is a clinical-stage biotech that engineers antibodies, especially bispecific antibodies that direct T cells against cancer cells, and antibodies for autoimmune diseases. Its technology is also licensed to partners such as Alexion, Amgen and Astellas.",
+ "customers": "Partners licensing its antibody technology, and in the future patients with kidney cancer and autoimmune diseases such as ulcerative colitis and rheumatoid arthritis.",
  "money": [
   [
    "Royalties and milestones",
-   "nearly all",
-   "Royalties from partnered drugs"
+   "nearly all revenue",
+   "$116.5 million in the third quarter of 2026, mostly one-time"
   ],
   [
-   "Revenue",
-   "$126 million",
-   "Year 2025; net loss $92 million"
+   "XmAb819",
+   "lead cancer drug",
+   "For clear cell kidney cancer; registrational study planned by end of 2027"
+  ],
+  [
+   "Autoimmune pipeline",
+   "growing",
+   "XmAb942, XmAb412 and plamotamab"
   ]
  ],
- "moat": "A widely used antibody engineering platform with many partnered products.",
+ "moat": "A proven antibody engineering platform used in several approved and late-stage partner drugs.",
  "rivals": [
-  "Genmab|GMAB",
+  "Amgen|AMGN",
   "Zymeworks|ZYME",
-  "Merus",
-  "Regeneron|REGN"
+  "MacroGenics|MGNX"
  ],
  "risks": [
-  "Its own drugs are still in early and mid-stage trials",
-  "Losses until a product succeeds",
-  "Royalty income can change",
-  "Competition in autoimmune and cancer drugs"
+  "Clinical trial failures",
+  "Ongoing losses outside one-time payments",
+  "Competition in bispecifics and TL1A drugs",
+  "Dependence on partners for revenue"
  ],
- "watch": "Trial results for its lead autoimmune programs, royalty income and cash runway.",
- "updated": "2026-12"
+ "opportunities": [
+  "XmAb819 accelerated approval discussions with the FDA in 2027",
+  "XmAb942 ulcerative colitis data in 2027",
+  "Cash runway into 2029"
+ ],
+ "watch": "Trial results, partner milestones and cash runway.",
+ "updated": "2026-12",
+ "view": [
+  "Xencor reported its first profit in years in the third quarter, but it came from one-time payments. Revenue was $116.5 million and net income $39.4 million, helped by a $52.5 million settlement payment from Alexion and a $25 million Astellas milestone; another $52.5 million from Alexion is due in 2027.",
+  "Research spending rose 55% to $84 million as it runs seven clinical trials. The company plans to discuss a possible accelerated approval path for XmAb819 in kidney cancer with the FDA in 2027 and expects ulcerative colitis data for XmAb942 in the second half of 2027.",
+  "At about $37 a share and a market value near $2.8 billion, the stock is valued mainly on its pipeline. Ratios such as P/E are not meaningful because the recent profit came from one-time payments."
+ ],
+ "bull": "Pipeline drugs succeed and partners add milestone income.",
+ "bear": "Trials fail and losses continue."
 }

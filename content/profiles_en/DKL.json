@@ -1,37 +1,48 @@
 {
  "t": "DKL",
- "what": "Delek Logistics Partners is a midstream partnership controlled by Delek US. It gathers and processes crude oil and natural gas, runs pipelines, storage and terminals for crude and refined products, and handles produced water, mainly in the Permian Basin and around Delek's refineries.",
- "customers": "Delek US refineries and third-party oil and gas producers.",
+ "what": "Delek Logistics Partners owns pipelines, gathering systems, processing plants, water handling and storage terminals, mainly in the Permian Basin, and serves Delek US refineries and third-party producers. It pays a large, steadily rising distribution.",
+ "customers": "Delek US Holdings, its main sponsor, and third-party oil and gas producers in the Permian Basin.",
  "money": [
   [
    "Gathering and processing",
-   "large",
-   "Crude, gas and water services in the Permian"
+   "the largest segment",
+   "Adjusted EBITDA $88.4 million in the third quarter of 2026"
   ],
   [
-   "Pipelines, storage and terminals",
-   "large",
-   "Fees from Delek refineries and others"
+   "Wholesale, storage and pipelines",
+   "the rest",
+   "Services for Delek US refineries"
   ],
   [
-   "Revenue",
-   "$1.01 billion",
-   "Year 2025; net income $176 million"
+   "Adjusted EBITDA",
+   "$142.9 million",
+   "Third quarter of 2026; 2026 guidance $530–560 million"
   ]
  ],
- "moat": "Long contracts with minimum volumes from Delek, and Permian assets.",
+ "moat": "Integrated midstream assets in the Delaware and Midland basins and long-term contracts with its sponsor.",
  "rivals": [
-  "MPLX|MPLX",
+  "Western Midstream Partners|WES",
   "Plains All American|PAA",
-  "Enterprise Products|EPD",
-  "Hess Midstream|HESM"
+  "Enterprise Products Partners|EPD"
  ],
  "risks": [
+  "High debt",
   "Dependence on Delek US",
   "Permian drilling activity",
-  "High distribution relative to cash flow",
-  "Debt"
+  "Distribution coverage of only about 1.1 times"
  ],
- "watch": "Third-party volumes, distribution coverage, debt and new Permian projects.",
- "updated": "2026-12"
+ "opportunities": [
+  "Third-party growth in the Permian",
+  "55 straight quarterly distribution increases",
+  "Water and gas processing expansion"
+ ],
+ "watch": "Adjusted EBITDA, distribution coverage, debt and volumes.",
+ "updated": "2026-12",
+ "view": [
+  "Delek Logistics is a steady income vehicle. Third-quarter adjusted EBITDA was $142.9 million, flat from a year earlier, and it raised 2026 guidance to $530 million to $560 million. Net income was $47.4 million, or $0.85 per unit.",
+  "It raised its distribution for the 55th straight quarter, to $1.14 per unit, but distribution coverage tightened to about 1.1 times. It issued new units in the third quarter to strengthen its balance sheet.",
+  "At about $51 per unit and a market value near $3.0 billion, the units yield about 9% and trade at about 15 times EV/EBITDA. Investors mostly own it for the distribution."
+ ],
+ "bull": "Permian growth lifts EBITDA and supports rising distributions.",
+ "bear": "Lower volumes and high debt pressure the payout."
 }

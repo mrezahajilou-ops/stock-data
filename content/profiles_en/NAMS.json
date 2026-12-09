@@ -1,32 +1,49 @@
 {
  "t": "NAMS",
- "what": "NewAmsterdam Pharma is a late-stage biotech developing obicetrapib, a once-daily oral CETP inhibitor pill that lowers LDL (\"bad\") cholesterol, alone and in a fixed-dose combination with ezetimibe, for patients whose cholesterol is not controlled by existing treatments.",
- "customers": "No approved products yet; partners Menarini (Europe) and others would sell in some regions.",
+ "what": "NewAmsterdam Pharma is a Dutch biotech developing obicetrapib, a once-daily oral pill that lowers LDL cholesterol, for patients at high cardiovascular risk. It is also testing it in Alzheimer’s disease and diabetes.",
+ "customers": "Patients with high LDL cholesterol who are not reaching targets on statins, through partners such as Menarini in Europe and its own planned US launch.",
  "money": [
   [
-   "Revenue",
-   "$23 million",
-   "Year 2025, from partnership payments"
+   "Obicetrapib",
+   "the main product",
+   "Approved in the EU in September 2026 as Ubeslo and Evlarco"
   ],
   [
-   "Net loss",
-   "$204 million",
-   "Year 2025"
+   "Revenue",
+   "small",
+   "Partner payments; product sales just starting"
+  ],
+  [
+   "PREVAIL trial",
+   "the key catalyst",
+   "Interim analysis planned for the fourth quarter of 2026, results expected in the first quarter of 2027"
   ]
  ],
- "moat": "Phase 3 data for a cholesterol pill with a different mechanism, and patents on obicetrapib.",
+ "moat": "A potentially best-in-class oral cholesterol drug with strong LDL lowering and good tolerability.",
  "rivals": [
-  "Merck (oral PCSK9 drug)|MRK",
-  "Amgen (Repatha)|AMGN",
-  "Novartis (Leqvio)|NVS",
-  "AstraZeneca|AZN"
+  "Merck|MRK",
+  "Amgen|AMGN",
+  "Esperion Therapeutics|ESPR",
+  "Novartis|NVS"
  ],
  "risks": [
-  "Its value depends on approval and on the PREVAIL heart outcomes trial",
-  "Earlier CETP inhibitors from other companies failed",
-  "Strong competition in cholesterol drugs",
-  "Launching alone would be costly"
+  "The PREVAIL outcomes trial could disappoint",
+  "Earlier drugs in its class (CETP inhibitors) failed",
+  "Competition from injectable PCSK9 drugs and Merck’s oral drug",
+  "Heavy losses until US approval"
  ],
- "watch": "Regulatory filings, PREVAIL outcomes trial results, partnerships and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "PREVAIL interim results in early 2027",
+  "European launch with Menarini",
+  "Alzheimer’s and diabetes studies"
+ ],
+ "watch": "PREVAIL results, European sales, FDA plans and cash.",
+ "updated": "2026-12",
+ "view": [
+  "NewAmsterdam has reached an important milestone. In September 2026, the European Commission approved obicetrapib alone and in combination with ezetimibe, the drug’s first approval anywhere. Earlier trials showed large LDL reductions and an exploratory 21% reduction in major cardiovascular events.",
+  "The key event is PREVAIL, a large outcomes trial; the company plans an interim analysis in the fourth quarter of 2026 with results expected in the first quarter of 2027. Positive results would support a US filing and broad use.",
+  "At about $23 a share and a market value near $2.8 billion, the company has large cash reserves and little revenue, so its value depends mostly on PREVAIL. Ratios such as P/E and P/S are not meaningful at this stage."
+ ],
+ "bull": "PREVAIL succeeds and obicetrapib becomes a major cholesterol drug.",
+ "bear": "PREVAIL disappoints and the drug’s commercial potential shrinks."
 }

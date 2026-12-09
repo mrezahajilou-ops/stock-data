@@ -1,31 +1,48 @@
 {
  "t": "ZLAB",
- "what": "Zai Lab is a biopharmaceutical company with operations in Greater China and the US. It licenses and sells medicines in China, such as Zejula, Vyvgart and Optune, and develops its own drugs, including a DLL3-targeting antibody-drug conjugate for small cell lung cancer.",
- "customers": "Hospitals and doctors in mainland China, Hong Kong, Macau and Taiwan, paid partly by China's national insurance.",
+ "what": "Zai Lab is a biopharmaceutical company based in Shanghai and Cambridge, Massachusetts. It sells licensed drugs in China, such as Zejula, Vyvgart, Nuzyra and KarXT, and develops its own global drugs, led by zoci, an antibody-drug conjugate for small cell lung cancer.",
+ "customers": "Patients and hospitals in China, Hong Kong, Macau and Taiwan, plus global patients for its own pipeline drugs in the future.",
  "money": [
   [
-   "Product sales",
-   "nearly all",
-   "Licensed medicines sold in China"
+   "China product sales",
+   "nearly all revenue",
+   "$107.6 million in the third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$460 million",
-   "Year 2025, up from $399 million in 2024; net loss $176 million"
+   "Vyvgart and newer launches",
+   "growing",
+   "Including KarXT, launched in June 2026"
+  ],
+  [
+   "Zejula",
+   "declining",
+   "Down 24% as generics take share"
   ]
  ],
- "moat": "Partnerships with global drug makers to bring medicines to China, and a commercial team there.",
+ "moat": "Licensing partnerships with global drug companies and commercial reach in China, plus its own global pipeline.",
  "rivals": [
-  "BeiGene (BeOne)",
+  "BeOne Medicines|ONC",
   "Hutchmed|HCM",
-  "AstraZeneca|AZN"
+  "Legend Biotech|LEGN"
  ],
  "risks": [
-  "China's drug pricing and insurance listing decisions",
-  "US-China tensions",
-  "Losses continue",
-  "Depends on partners' products"
+  "Continued losses: net loss $46.1 million in the quarter",
+  "Price cuts and generics in China",
+  "Clinical trial risk for zoci",
+  "US-China tensions"
  ],
- "watch": "Product sales growth, the path to profit, new launches and pipeline data.",
- "updated": "2026-12"
+ "opportunities": [
+  "Zoci registrational data and a possible US filing in 2027",
+  "New product launches in China",
+  "Return to revenue growth targeted for 2027"
+ ],
+ "watch": "Revenue growth, zoci trial results and cash.",
+ "updated": "2026-12",
+ "view": [
+  "Zai Lab is at a turning point between its China business and its own global pipeline. Third-quarter revenue fell 7% to $108.2 million because Zejula faces generic competition and Vyvgart’s price was reset, and the net loss widened to $46.1 million.",
+  "Investor focus is on zoci, which showed strong early data in first-line small cell lung cancer. Management expects registrational readouts and a possible first US filing in 2027 and targets a return to meaningful revenue growth next year.",
+  "At about $25 per ADS and a market value near $3.1 billion, the stock trades at about 7 times sales. P/E is not meaningful because of losses; the valuation rests heavily on the pipeline."
+ ],
+ "bull": "Zoci succeeds and China sales return to growth.",
+ "bear": "Trials disappoint and losses continue."
 }

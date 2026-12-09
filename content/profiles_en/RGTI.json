@@ -1,32 +1,49 @@
 {
  "t": "RGTI",
- "what": "Rigetti Computing builds superconducting quantum computers and the chips inside them, and offers access to its systems over the cloud and through sales of on-premises systems.",
- "customers": "Government research agencies, national labs, universities and companies exploring quantum computing.",
+ "what": "Rigetti Computing builds superconducting quantum computers, including the chips, control electronics and software. It sells on-premises systems from 9 to 108 qubits to national laboratories and research centers and offers access to its machines through the cloud.",
+ "customers": "Government research programs, national laboratories, quantum computing centers and a small number of companies, often through multi-year development contracts.",
  "money": [
   [
-   "Research contracts and system sales",
-   "all",
-   "Government contracts, quantum system sales and cloud access"
+   "System sales",
+   "lumpy",
+   "Revenue depends on when customers accept delivered systems"
+  ],
+  [
+   "Development contracts and cloud access",
+   "the rest",
+   "Research contracts with government agencies and cloud use of its machines"
   ],
   [
    "Revenue",
-   "$7 million",
-   "Year 2025; net loss $216 million"
+   "$1.4 million",
+   "Third quarter of 2026, against $1.95 million a year earlier; $10.9 million in the first nine months"
   ]
  ],
- "moat": "Its own chip fabrication facility and years of work on superconducting qubits.",
+ "moat": "In-house chip fabrication and a chiplet design that links small 9-qubit chips into larger systems, reaching 99.5% median two-qubit gate fidelity on its 108-qubit system.",
  "rivals": [
   "IonQ|IONQ",
   "D-Wave Quantum|QBTS",
-  "IBM|IBM",
-  "Quantum Computing Inc|QUBT"
+  "Quantum Computing Inc.|QUBT",
+  "IBM|IBM"
  ],
  "risks": [
-  "Quantum computers are not yet useful for most commercial problems",
-  "Very small revenue compared with its market value",
-  "Large tech companies spend far more on quantum research",
-  "Depends on government research funding"
+  "Revenue is tiny and unpredictable: the 2026 target of about $20 million depends on one customer, C-DAC, accepting a system in the fourth quarter",
+  "Heavy losses: the operating loss was $33.2 million in the third quarter",
+  "Much larger competitors such as IBM and Google are developing the same superconducting technology",
+  "Useful commercial quantum advantage may take many years, and the company will likely need more capital over time"
  ],
- "watch": "Qubit count and error rates, new system sales, government contracts and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "A roadmap to about 1,000 qubits with 99.9% fidelity within about three years",
+  "US government support, including an award under which the Department of Commerce took a minority equity stake",
+  "About $497 million of cash and investments and no debt"
+ ],
+ "watch": "Customer acceptance of the C-DAC system, fidelity gains on new chips, cash burn and new government contracts.",
+ "updated": "2026-12",
+ "view": [
+  "Rigetti is an early-stage technology company with very little revenue. Third-quarter sales were $1.4 million, below a year earlier, because system revenue arrives only when customers accept delivered machines; the full-year target of about $20 million rests on a single acceptance in the fourth quarter.",
+  "Reported net losses look smaller than the real cash burn. The third-quarter GAAP net loss was only $3.1 million because a $25.3 million non-cash gain on warrant liabilities offset an operating loss of $33.2 million. The company has about $497 million of cash and investments, enough to fund several years of research at the current pace.",
+  "At about $11 a share and a market value near $3.8 billion, the stock trades at more than 250 times trailing revenue. The price reflects hopes for quantum computing as a whole rather than Rigetti’s current business; it depends on technical milestones and on Rigetti keeping pace with far larger rivals."
+ ],
+ "bull": "Its chiplet design scales on schedule, fidelity reaches commercially useful levels and government and enterprise orders grow into a real business.",
+ "bear": "Technical progress lags larger rivals, revenue stays small and repeated share sales dilute holders before the technology pays off."
 }

@@ -1,37 +1,49 @@
 {
  "t": "QBTS",
- "what": "D-Wave Quantum builds quantum computers. It was the first company to sell commercial annealing quantum computers, which are designed for optimization problems, and it is also developing gate-model quantum computers. Customers mostly use its systems through its Leap cloud service.",
- "customers": "Companies, research institutions and government agencies trying quantum computing for logistics, scheduling, materials and other problems.",
+ "what": "D-Wave Quantum builds quantum computers. It is best known for quantum annealing machines used for optimization problems, and since buying Quantum Circuits in January 2026 it also develops gate-model quantum computers. It sells cloud access to its systems, professional services and complete systems.",
+ "customers": "Companies using quantum annealing for scheduling, logistics and other optimization problems, research institutions and government agencies; more than 100 customers paid it revenue in the third quarter of 2026.",
  "money": [
   [
-   "Quantum computing services",
-   "the largest part",
-   "Cloud access and professional services"
+   "Cloud access (QCaaS)",
+   "the largest recurring part",
+   "$2.2 million in the third quarter of 2026"
   ],
   [
-   "System sales",
+   "Professional services",
    "growing",
-   "On-premises quantum computers"
+   "$2.0 million in the third quarter"
   ],
   [
    "Revenue",
-   "$25 million",
-   "Year 2025; net loss $355 million"
+   "$4.5 million",
+   "Third quarter of 2026, up 21%; $10.4 million in the first nine months, down 52%"
   ]
  ],
- "moat": "More than 25 years of quantum work and patents, and the only commercial annealing systems on the market.",
+ "moat": "More than two decades of work on annealing, the only commercial annealing systems at its scale, and a growing set of production optimization projects with enterprise customers.",
  "rivals": [
   "IonQ|IONQ",
   "Rigetti Computing|RGTI",
-  "IBM|IBM",
-  "Quantum Computing Inc|QUBT"
+  "Quantum Computing Inc.|QUBT",
+  "IBM|IBM"
  ],
  "risks": [
-  "Revenue is tiny compared with its market value",
-  "Quantum computers are still mostly experimental",
-  "Losses are large and growing",
-  "Large tech companies are investing heavily in rival approaches"
+  "Revenue is small and swings with system sales: nine-month revenue fell 52% because 2025 included a large system sale",
+  "Heavy losses: the net loss was $48.2 million in the third quarter",
+  "Many experts doubt annealing will match gate-model machines for general problems",
+  "Further share sales may be needed over time"
  ],
- "watch": "Bookings and system sales, gate-model progress, cash and share issuance.",
- "updated": "2026-12"
+ "opportunities": [
+  "Remaining performance obligations of $38.3 million, up from $2.9 million a year earlier",
+  "A system sale to Florida Atlantic University worth about $20 million, mostly expected in the fourth quarter of 2026",
+  "Access to up to $100 million under a CHIPS Act agreement, and about $503 million of cash and investments"
+ ],
+ "watch": "Bookings and backlog, recognition of the Florida Atlantic University system sale, progress on gate-model hardware and cash burn.",
+ "updated": "2026-12",
+ "view": [
+  "D-Wave remains a very small business by revenue. Third-quarter revenue grew 21% to $4.5 million, but nine-month revenue fell by half because 2025 included a large one-off system sale, and the company lost $48.2 million in the quarter.",
+  "The forward indicators are stronger than current revenue. Bookings for the first nine months reached $37.4 million and remaining performance obligations $38.3 million, much of it tied to a system for Florida Atlantic University. The company spent $252.8 million in cash on Quantum Circuits in January and ended September with about $503 million of cash and investments.",
+  "At about $10 a share and a market value near $3.7 billion, D-Wave trades at more than 250 times trailing revenue. Like the other quantum stocks, its price reflects expectations for the industry decades out, and it can move sharply on technical news rather than on financial results."
+ ],
+ "bull": "Annealing finds a steady commercial market in optimization while the gate-model program reaches useful scale, turning bookings into fast revenue growth.",
+ "bear": "Revenue stays tiny, gate-model rivals outpace it and continued losses require new capital at lower prices."
 }

@@ -1,37 +1,49 @@
 {
  "t": "TDS",
- "what": "Telephone and Data Systems is a US telecom holding company. Through TDS Telecom it provides fiber and cable broadband, TV and phone service with about 1.1 million connections, and it owns about 82% of Array Digital Infrastructure, which leases space on cell towers and holds wireless spectrum licenses and stakes in wireless operators.",
- "customers": "Households and businesses, mostly in smaller US towns and suburbs, and wireless carriers that rent tower space.",
+ "what": "Telephone and Data Systems is a holding company that sold its UScellular wireless business to T-Mobile in 2025. It now owns TDS Telecom, which provides fiber, cable and traditional telephone broadband in mostly smaller US communities, and a majority stake in Array Digital Infrastructure, which leases space on its towers.",
+ "customers": "Households and businesses buying internet, TV and phone service from TDS Telecom, and wireless carriers renting space on Array’s towers.",
  "money": [
   [
    "TDS Telecom",
    "the largest part",
-   "Broadband, TV and voice service"
+   "$247.3 million of revenue in the third quarter of 2026, down 3%; residential fiber revenue grew 14%"
   ],
   [
-   "Array (towers and spectrum)",
-   "smaller",
-   "Tower rent from wireless carriers and income from wireless stakes"
+   "Array towers",
+   "smaller but growing",
+   "$53.9 million of revenue in the third quarter, with site rental revenue up 14%"
   ],
   [
    "Revenue",
-   "$1.23 billion",
-   "Year 2025; net loss $6 million"
+   "$306.7 million",
+   "Third quarter of 2026 from continuing operations; net income attributable to TDS $29.6 million"
   ]
  ],
- "moat": "Local fiber and cable networks in areas with few competitors, and long-term tower leases.",
+ "moat": "Local wireline networks with little competition in many rural markets, a growing fiber footprint, and towers with long leases.",
  "rivals": [
-  "Charter Communications|CHTR",
+  "Lumen Technologies|LUMN",
   "Cable One|CABO",
-  "Lumen|LUMN",
-  "Shenandoah Telecommunications|SHEN"
+  "American Tower|AMT",
+  "SBA Communications|SBAC"
  ],
  "risks": [
-  "Heavy spending to build fiber before it pays back",
-  "Broadband competition from cable and fixed-wireless services",
-  "Tower income depends on a few wireless carriers",
-  "Debt and a complex structure after selling its wireless business"
+  "Legacy copper telephone and cable revenue keeps shrinking",
+  "Building fiber is expensive: TDS Telecom expects capital spending of about $750 million in 2026 on revenue of $990 million to $1.01 billion",
+  "Recent profits include large one-off gains from selling wireless spectrum, which will not recur",
+  "Array’s tower revenue includes interim payments from T-Mobile that are declining"
  ],
- "watch": "Fiber homes passed and new subscribers, tower leasing growth at Array, and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Fiber growth: about 76,000 new fiber addresses in the third quarter and 17,000 residential fiber net additions",
+  "Remaining spectrum sales can bring in more cash",
+  "Large buybacks: nearly 15 million shares repurchased in 2026, with a new $250 million authorization"
+ ],
+ "watch": "Fiber net additions, the decline in legacy revenue, TDS Telecom’s capital spending and the pace of buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "TDS is a very different company after selling UScellular. What remains is a regional wireline business in the middle of a costly copper-to-fiber upgrade and a tower company, plus cash from asset sales that it is returning through buybacks. Third-quarter revenue from continuing operations was $306.7 million, almost flat year on year.",
+  "Reported earnings overstate the underlying business. Net income over the last twelve months of about $545 million was driven mainly by gains on spectrum sales, while TDS Telecom’s adjusted EBITDA fell to $65.9 million in the third quarter from $80.5 million a year earlier and the company lowered its 2026 telecom guidance. Free cash flow is negative because fiber construction costs more than the business earns today.",
+  "At about $35 a share and a market value near $3.8 billion, the stock trades at about 8 times trailing earnings, a figure inflated by one-off gains. The real question is whether the fiber build pays off: management expects telecom revenue to start growing again as fiber gains outweigh legacy declines."
+ ],
+ "bull": "Fiber growth turns telecom revenue upward, spending peaks and the towers and spectrum keep producing cash for buybacks.",
+ "bear": "Legacy declines and high construction spending keep cash flow negative for longer, while the one-off gains that flatter today’s earnings run out."
 }

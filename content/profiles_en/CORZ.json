@@ -1,37 +1,49 @@
 {
  "t": "CORZ",
- "what": "Core Scientific builds and runs large data centers for power-hungry computing. It leases high-density space to AI and high-performance computing customers and mines bitcoin for its own account. At the end of 2025 it owned or leased ten data centers in seven US states with about 1.4 gigawatts of power capacity.",
- "customers": "AI cloud companies such as CoreWeave that lease capacity for years, and the bitcoin network for its mining.",
+ "what": "Core Scientific builds and runs large data centers in the United States. It started as one of the biggest bitcoin miners, filed for Chapter 11 bankruptcy in December 2022 and emerged in January 2024, and has since turned most of its sites into high-density colocation space that it rents to AI computing companies, chiefly CoreWeave.",
+ "customers": "A small number of large AI computing customers, above all CoreWeave, which rents power, cooling and floor space under long contracts; AMD has also signed on. A shrinking share still comes from its own bitcoin mining and from hosting other miners’ machines.",
  "money": [
   [
-   "Colocation for AI and HPC",
-   "growing",
-   "Long-term leases of powered data center space"
+   "High-density colocation",
+   "most of revenue",
+   "$215.4 million in the third quarter of 2026, 92.5% of the quarter’s revenue, from 485 MW being billed"
   ],
   [
-   "Bitcoin mining",
-   "shrinking",
-   "Bitcoin earned by its own mining machines"
+   "Bitcoin mining and hosting",
+   "small and winding down",
+   "$17.5 million in the third quarter; hosted mining is due to end by the end of 2026"
   ],
   [
    "Revenue",
-   "$319 million",
-   "Year 2025, down from $511 million in 2024 as mining was reduced; net loss $289 million"
+   "$592 million",
+   "Last twelve months to September 2026, against $319 million in 2025"
   ]
  ],
- "moat": "Secured power and sites that are hard to find, now being converted into AI data centers under long contracts.",
+ "moat": "Large sites that already have power connections, which take years to obtain, and long colocation contracts that the company says cover about 1.12 GW and more than $24 billion of revenue over their life.",
  "rivals": [
   "IREN|IREN",
   "Cipher Mining|CIFR",
-  "Applied Digital|APLD",
-  "TeraWulf|WULF"
+  "TeraWulf|WULF",
+  "Applied Digital|APLD"
  ],
  "risks": [
-  "Depends heavily on one large AI customer",
-  "Converting sites costs a lot and can run late",
-  "Bitcoin revenue moves with the bitcoin price",
-  "Results include large swings from warrants and other items"
+  "Customer concentration: so far almost all colocation revenue comes from CoreWeave, itself a heavily indebted company",
+  "Building out the contracted capacity needs very large spending (capital spending was $985 million in the third quarter alone) and the balance sheet carries about $4.4 billion of debt against negative shareholders’ equity",
+  "Cash receipts trail revenue because CoreWeave-funded build-out costs are repaid as credits against hosting fees",
+  "Reported profit swings by hundreds of millions of dollars from non-cash revaluations of warrants and other instruments, so GAAP net income says little about the business"
  ],
- "watch": "Progress converting sites for AI customers, new lease signings, the bitcoin price and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Contracted megawatts still to be delivered should lift revenue as they start billing",
+  "Demand for powered data-center space for AI has outrun supply",
+  "Winding down mining removes exposure to the bitcoin price"
+ ],
+ "watch": "Megawatts billed each quarter, progress on the second customer’s campuses, capital spending and how the build-out is financed.",
+ "updated": "2026-12",
+ "view": [
+  "Core Scientific is a business in transition. A year ago it was mostly a bitcoin miner; in the third quarter of 2026 more than nine-tenths of its $232.9 million of revenue came from renting data-center capacity to AI customers, and adjusted EBITDA reached $133.6 million. Billing capacity has grown from 120 MW at the end of 2025 to 485 MW.",
+  "The GAAP figures are hard to read. Net income was a $1.18 billion profit in the third quarter after a loss of about $1.16 billion in the second, almost entirely from non-cash remeasurement of warrants and contingent value rights, and the company still shows negative shareholders’ equity of about $1.1 billion. The economics depend on contracted rent and on the cost of building the capacity, not on those swings.",
+  "At about $11 a share and a market value near $3.6 billion, plus roughly $4.4 billion of debt against $0.8 billion of cash, investors are valuing the contracted revenue stream rather than current earnings. The case rests on delivering the remaining megawatts on time and on the creditworthiness of a very concentrated customer base."
+ ],
+ "bull": "The contracted capacity comes online on schedule, revenue rises toward the run rate the contracts imply and the second customer diversifies the business away from CoreWeave.",
+ "bear": "Construction delays or a weaker CoreWeave slow cash collection while the debt-financed build-out continues, leaving little room for error."
 }

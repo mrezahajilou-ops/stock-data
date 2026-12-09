@@ -1,37 +1,48 @@
 {
  "t": "NATL",
- "what": "NCR Atleos runs and services ATMs. It makes ATM and interactive teller machines, provides software and maintenance for banks' ATM fleets, operates ATMs on behalf of banks and retailers, and runs the Allpoint surcharge-free ATM network.",
- "customers": "Banks and credit unions, retailers and convenience stores that host ATMs, and consumers using the Allpoint network.",
+ "what": "NCR Atleos runs one of the world’s largest ATM businesses. It makes and services ATMs for banks, runs ATMs for banks as an outsourced service (ATM as a Service), operates the Allpoint surcharge-free ATM network in retail stores and offers related software. It was spun off from NCR in 2023, and in February 2026 Brink’s agreed to buy it.",
+ "customers": "Banks and credit unions that buy, outsource or service ATMs, retailers that host Allpoint machines, and card issuers and fintech companies that pay for their customers to use the network.",
  "money": [
   [
    "Self-service banking",
    "the largest part",
-   "ATM hardware, software and maintenance for banks"
+   "$731 million of revenue in the third quarter of 2026: ATM hardware, software, service and ATM as a Service"
   ],
   [
    "Network",
    "large",
-   "Allpoint network fees and ATMs it owns in stores"
+   "$322 million: the Allpoint network and ATM transaction fees"
   ],
   [
    "Revenue",
-   "$4.35 billion",
-   "Year 2025; net income $162 million"
+   "$1.10 billion",
+   "Third quarter of 2026, down 2%; 71% from recurring revenue"
   ]
  ],
- "moat": "A large installed base of ATMs to service and the Allpoint network, which has the most surcharge-free ATMs.",
+ "moat": "The largest installed base of ATMs to service, the biggest surcharge-free ATM network in the United States, and long service contracts with banks.",
  "rivals": [
   "Diebold Nixdorf|DBD",
-  "Hyosung",
-  "Euronet|EEFT",
-  "Fiserv|FISV"
+  "Brink’s|BCO",
+  "Euronet Worldwide|EEFT"
  ],
  "risks": [
-  "Cash use is falling in many countries",
-  "Banks delay replacing ATMs when budgets are tight",
-  "High debt since its 2023 spin-off",
-  "Fraud and cybersecurity attacks on ATMs"
+  "Cash use is slowly declining in many countries",
+  "Hardware sales are lumpy: product revenue fell 11% in the third quarter",
+  "High debt of about $2.7 billion",
+  "Pending takeover by Brink’s: the deal still needs regulatory and shareholder approvals"
  ],
- "watch": "Recurring revenue share, ATM-as-a-service contracts, debt reduction and free cash flow.",
- "updated": "2026-12"
+ "opportunities": [
+  "Growth in ATM as a Service, where banks pay recurring fees",
+  "Cost synergies the combined company expects from the Brink’s deal",
+  "Recurring revenue gives steady cash flow"
+ ],
+ "watch": "Progress toward closing the Brink’s deal, recurring revenue growth and the price of Brink’s shares.",
+ "updated": "2026-12",
+ "view": [
+  "NCR Atleos is now mostly a merger-arbitrage situation. In February 2026 Brink’s agreed to buy the company for $30 in cash plus 0.1574 Brink’s shares per Atleos share, a deal valued at about $6.6 billion including debt and expected to close in the first quarter of 2027.",
+  "The underlying business is steady. Third-quarter revenue fell 2% to $1.10 billion as hardware sales dropped, but self-service banking adjusted EBITDA rose 7% on growth in ATM as a Service and software, and 71% of revenue was recurring. Adjusted EPS was $1.24.",
+  "At about $50 a share and a market value near $3.7 billion, the stock trades close to the deal value, which moves with Brink’s share price. The return from here depends mainly on the deal closing on its terms; if it failed, the price would fall back to what investors would pay for a stand-alone, debt-heavy ATM business."
+ ],
+ "bull": "The Brink’s deal closes on schedule and the combined company delivers its synergies, rewarding holders through the shares they receive.",
+ "bear": "Regulators or shareholders block the deal, or Brink’s shares fall, leaving holders with less than they expected."
 }

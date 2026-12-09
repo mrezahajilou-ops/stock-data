@@ -1,37 +1,48 @@
 {
  "t": "GEF",
- "what": "Greif is a global industrial packaging company operating in more than 35 countries. It makes steel, fibre and plastic drums, intermediate bulk containers, jerrycans and closures, reconditions used containers, and produces recycled paperboard and paper-based tubes and cores.",
- "customers": "Chemical, food, pharmaceutical, oil and lubricant companies and other industrial users that ship liquids and bulk goods.",
+ "what": "Greif makes industrial packaging: steel, plastic and fiber drums, intermediate bulk containers, jerrycans and closures that chemical, food and pharmaceutical companies use to ship liquids and powders. In 2025 it sold its containerboard business and its timberlands to focus on these products.",
+ "customers": "Chemical, petroleum, agricultural, food and pharmaceutical manufacturers around the world that fill and ship products in industrial containers.",
  "money": [
   [
-   "Rigid industrial packaging",
+   "Polymer and metal containers",
    "the largest part",
-   "Drums, bulk containers and small plastic containers"
+   "Plastic and steel drums, intermediate bulk containers and small containers"
   ],
   [
-   "Paper packaging",
-   "large",
-   "Recycled paperboard, tubes and cores"
+   "Fiber products",
+   "smaller",
+   "Fiber drums, paperboard and tubes"
   ],
   [
-   "Revenue",
+   "Net sales",
    "$4.38 billion",
-   "Fiscal year to September 2026; net income $258 million"
+   "Fiscal year to September 2026; net income from continuing operations $261.5 million"
   ]
  ],
- "moat": "A global plant network close to customers and a broad product range that few rivals match.",
+ "moat": "A global network of plants close to customers, which matters because empty containers are bulky and costly to ship, and long relationships with large chemical producers.",
  "rivals": [
-  "Mauser Packaging",
-  "Sonoco|SON",
-  "Schütz",
-  "Ball|BALL"
+  "Sonoco Products|SON",
+  "Crown Holdings|CCK",
+  "Amcor|AMCR"
  ],
  "risks": [
-  "Volumes follow industrial and chemical production, which has been weak",
-  "Steel, resin and recovered paper prices",
-  "Many plants in Europe and emerging markets expose it to currency moves",
-  "Restructuring as it reshapes its portfolio"
+  "Demand follows industrial production and chemical volumes, which have been weak; management says it has not seen a broad recovery",
+  "Steel and resin costs can squeeze margins",
+  "Profit depends on cost cuts as much as on volumes",
+  "Two share classes (GEF and GEF.B) with different voting and dividend rights"
  ],
- "watch": "Industrial volumes, price versus cost, portfolio changes and debt reduction.",
- "updated": "2026-12"
+ "opportunities": [
+  "Cost savings: $105 million of run-rate savings achieved by the end of fiscal 2026, with a target of $150 million by the end of fiscal 2027",
+  "A much stronger balance sheet after the asset sales",
+  "Buybacks: $225 million of shares repurchased in fiscal 2026"
+ ],
+ "watch": "Industrial volumes, delivery of the cost-saving program, adjusted EBITDA and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Greif has reshaped itself. The $1.8 billion sale of its containerboard business to Packaging Corporation of America in 2025 and the later sale of its timberlands for $462 million cut debt sharply and left a pure industrial packaging company. Fiscal 2026 net sales were $4.38 billion, slightly higher than the year before.",
+  "Earnings improved despite weak demand. Net income from continuing operations was $261.5 million, or $4.54 per diluted Class A share, and adjusted EPS was $4.04, helped by cost savings rather than volume growth. Adjusted free cash flow was $279.3 million, and the company spent $225 million on buybacks during the year.",
+  "At about $66 per Class A share and a market value near $3.6 billion, the stock trades at roughly 14 times trailing earnings and 0.8 times sales, with a dividend yield of about 3.5%. Further gains depend on cost savings continuing to come through and on an eventual recovery in industrial demand, which management has not yet seen."
+ ],
+ "bull": "Cost savings and a recovery in chemical volumes lift margins, while buybacks and a lower debt load magnify earnings per share.",
+ "bear": "Industrial demand stays weak for years and cost cuts run out, leaving earnings flat."
 }

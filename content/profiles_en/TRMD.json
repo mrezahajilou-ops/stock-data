@@ -1,32 +1,44 @@
 {
  "t": "TRMD",
- "what": "TORM is a product tanker company founded in Denmark in 1889. It operates a fleet of 93 owned or chartered ships that carry refined oil products such as gasoline, diesel and jet fuel around the world.",
- "customers": "Oil majors, refiners and commodity traders that need refined products shipped.",
+ "what": "TORM is one of the largest owners of product tankers, the ships that carry refined fuels such as diesel, gasoline and jet fuel. Its fleet of about 95 vessels covers the LR2, LR1 and MR sizes. It is incorporated in the UK and listed in Copenhagen and on Nasdaq in New York.",
+ "customers": "Oil companies, refiners and commodity traders that hire its ships, mostly in the spot market at daily rates set by supply and demand.",
  "money": [
   [
-   "Tanker freight",
+   "Product tanker freight",
    "nearly all",
-   "Charter and voyage income from product tankers"
+   "Time-charter-equivalent earnings of $353 million in the third quarter of 2026 against $236 million a year earlier"
   ],
   [
    "Revenue",
-   "$1.34 billion",
-   "Year 2025, down from $1.56 billion in 2024; net income $285 million"
+   "$499 million",
+   "Third quarter of 2026, up 45%; net profit $199 million against $78 million"
   ]
  ],
- "moat": "One of the largest product tanker fleets and an in-house platform that runs commercial and technical management.",
+ "moat": "A large, modern and mostly scrubber-fitted fleet run on one in-house platform, which keeps costs low per ship and lets TORM move vessels between sizes and routes quickly.",
  "rivals": [
   "Scorpio Tankers|STNG",
-  "International Seaways|INSW",
   "Ardmore Shipping|ASC",
-  "Hafnia"
+  "International Seaways|INSW",
+  "Hafnia|HAFN"
  ],
  "risks": [
-  "Freight rates swing with oil trade and refinery shifts",
-  "New ships ordered across the industry can push rates down",
-  "Sanctions and conflicts change shipping routes",
-  "Fuel and environmental rules raise costs"
+  "Freight rates are extremely volatile: net profit fell from $613 million in 2024 to $285 million in 2025 before surging again",
+  "Today’s high rates owe much to disruptions in oil trade from the conflict in the Middle East involving the US and Iran, which may not last",
+  "Newbuilding orders across the industry can add supply and push rates down",
+  "Dividends move with profits and can fall sharply"
  ],
- "watch": "Product tanker rates, fleet supply, dividends and ship purchases or sales.",
- "updated": "2026-12"
+ "opportunities": [
+  "Refinery closures in Europe and the US West Coast lengthen fuel shipping routes",
+  "An aging global product tanker fleet limits effective supply",
+  "Strong cash flow allows fleet renewal while paying out most profits"
+ ],
+ "watch": "Daily rates earned by its LR2 and MR ships, new tanker orders across the industry and the size of each quarterly dividend.",
+ "updated": "2026-12",
+ "view": [
+  "TORM is a pure bet on the product tanker market, and that market has been exceptionally strong in 2026. Net profit for the first nine months reached $660 million against $199 million a year earlier, and the second quarter was the best in the company’s history, with $338 million of net profit.",
+  "The company pays out most of what it earns: the dividend policy distributes about three-quarters of net profit excluding one-off items, and the second-quarter dividend was $2.40 per share. That makes the income stream large but unpredictable, because it rises and falls with freight rates.",
+  "At about $38 a share and a market value near $3.9 billion, TORM trades at roughly 5 times trailing earnings, a level typical for shipping companies near the top of a cycle. The low multiple reflects the market’s view that today’s rates, helped by disrupted trade routes, will not last; history in shipping shows such peaks can end quickly."
+ ],
+ "bull": "Disrupted trade routes, refinery closures and limited new ships keep rates high for longer, and TORM keeps paying large dividends.",
+ "bear": "Trade flows normalize, new ships arrive and rates fall back toward 2025 levels, cutting profits and dividends sharply."
 }

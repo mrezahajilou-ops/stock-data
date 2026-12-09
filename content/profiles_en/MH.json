@@ -1,37 +1,48 @@
 {
  "t": "MH",
- "what": "McGraw Hill is an education company that provides learning materials, digital platforms and assessments for K-12 schools, colleges and professional learners, including digital products such as ALEKS and Connect.",
- "customers": "School districts, college students and instructors, and professionals.",
+ "what": "McGraw Hill is an education company that provides digital and print learning materials, courseware and AI-powered tools for K-12 schools, colleges and professional learning.",
+ "customers": "K-12 school districts, colleges and universities, students and professionals worldwide.",
  "money": [
   [
    "K-12",
-   "large",
-   "Curriculum, digital tools and assessments"
+   "about half of revenue",
+   "$324.6 million in the quarter to September 2026, down 9.6%"
   ],
   [
-   "Higher education",
-   "large",
-   "Digital courseware and textbooks"
+   "Higher Education",
+   "about a third",
+   "$213.5 million, up 0.2%"
   ],
   [
-   "Revenue",
-   "$2.10 billion",
-   "Fiscal year to March 2026; net income $35 million"
+   "Recurring revenue",
+   "71% of the total",
+   "First half of fiscal 2027"
   ]
  ],
- "moat": "Widely adopted curriculum and digital platforms built over more than a century.",
+ "moat": "A leading position in US education content, large digital platforms and long relationships with schools.",
  "rivals": [
   "Pearson|PSO",
-  "Chegg|CHGG",
-  "Stride|LRN",
-  "Cengage"
+  "Scholastic|SCHL",
+  "Stride|LRN"
  ],
  "risks": [
-  "School adoption cycles and budgets",
-  "AI could reduce demand for traditional materials",
-  "High debt from its private equity ownership",
-  "Competition from free resources"
+  "School adoption cycles and state budgets",
+  "High debt: net leverage 3.2 times",
+  "Competition from free and AI-based tools",
+  "Higher education enrollment"
  ],
- "watch": "Digital revenue growth, adoption wins, margins and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Digital and recurring revenue growth",
+  "AI learning tools",
+  "Upcoming English language arts adoption cycle"
+ ],
+ "watch": "Revenue, recurring revenue, adjusted EBITDA and debt.",
+ "updated": "2026-12",
+ "view": [
+  "McGraw Hill’s revenue fell in its largest quarter. In the fiscal second quarter to September 2026, revenue fell 5.5% to $632.2 million as K-12 math sales were weaker, while digital revenue grew 2.6%. Adjusted EBITDA was $250.6 million, a 39.6% margin, and net income $86.4 million.",
+  "Management reaffirmed its fiscal 2027 guidance for revenue of $2.115 billion to $2.175 billion and expects growth to pick up in fiscal 2028. It has reduced gross debt by about $700 million since its IPO.",
+  "At about $13 a share and a market value near $2.6 billion, the stock trades at about 8 times analysts’ forward adjusted estimates. The trailing GAAP P/E of about 37 reflects high interest and amortization costs."
+ ],
+ "bull": "Digital growth and debt reduction lift earnings.",
+ "bear": "School spending weakens and debt stays high."
 }

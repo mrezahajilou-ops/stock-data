@@ -1,37 +1,48 @@
 {
  "t": "PTON",
- "what": "Peloton sells connected fitness equipment such as bikes, treadmills and rowers, plus subscriptions to live and on-demand classes through its app, with about 5.5 million members as of June 2026.",
- "customers": "Consumers in the US, UK, Canada, Germany, Australia and Austria, plus hotels and gyms.",
+ "what": "Peloton sells connected exercise bikes, treadmills and rowers, and subscriptions to live and on-demand fitness classes. It is moving toward a broader wellness platform and is selling to gyms and businesses.",
+ "customers": "Home fitness users, gyms, hotels and businesses.",
  "money": [
   [
    "Subscriptions",
-   "the largest part",
-   "Monthly all-access and app memberships"
+   "about 73% of revenue",
+   "$410.7 million in the quarter to September 2026, up 3%"
   ],
   [
    "Connected fitness products",
-   "smaller",
-   "Equipment sales and rentals"
+   "about 27%",
+   "$148.5 million, down 3%"
   ],
   [
-   "Revenue",
-   "$2.45 billion",
-   "Fiscal year to June 2026; net income $63 million"
+   "Paid subscriptions",
+   "2.475 million",
+   "Down 9% from a year earlier"
   ]
  ],
- "moat": "A strong brand, instructors and a large library of content tied to its hardware.",
+ "moat": "A strong brand, a large library of classes and a loyal subscriber base.",
  "rivals": [
-  "Apple (Fitness+)|AAPL",
-  "Nike|NKE",
-  "Lululemon|LULU",
-  "iFIT"
+  "Garmin|GRMN",
+  "Planet Fitness|PLNT",
+  "Apple|AAPL"
  ],
  "risks": [
-  "Members are cancelling faster than new ones join",
-  "Hardware sales have fallen sharply",
-  "Product recalls in the past",
-  "Debt"
+  "Falling subscriber numbers",
+  "Weak hardware demand",
+  "Debt and negative equity",
+  "Competition from cheaper apps and gyms"
  ],
- "watch": "Subscriber churn, free cash flow, new products and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher subscription prices",
+  "Strong free cash flow and debt reduction",
+  "Commercial and wellness expansion"
+ ],
+ "watch": "Subscribers, churn, free cash flow and revenue guidance.",
+ "updated": "2026-12",
+ "view": [
+  "Peloton is now profitable and generating cash even as subscribers decline. In its fiscal first quarter to September 2026, revenue rose 2% to $559 million, net income rose to $96 million and free cash flow more than doubled to $143 million. Gross margin was 61.3%.",
+  "Paid subscriptions fell 9% to 2.475 million, but price increases lifted subscription revenue. The company cut gross debt by nearly $500 million in calendar 2026 and expects fiscal 2027 free cash flow of at least $350 million.",
+  "At about $5.50 a share and a market value near $2.5 billion, the stock trades at about 18 times trailing earnings, about 20 times analysts’ forward estimates and about 5 times trailing free cash flow."
+ ],
+ "bull": "Cash flow keeps rising and churn falls.",
+ "bear": "Subscriber losses accelerate."
 }

@@ -1,32 +1,48 @@
 {
  "t": "SDRL",
- "what": "Seadrill is an offshore drilling contractor that owns and operates drillships and semi-submersible rigs for shallow to ultra-deep water, in both mild and harsh environments, and rents them out with crews on a day-rate basis.",
- "customers": "Oil majors such as Petrobras and Shell, national oil companies and independent oil producers.",
+ "what": "Seadrill owns and operates offshore drilling rigs, mainly drillships and semi-submersibles for deepwater oil and gas drilling, working for oil companies in Brazil, the US Gulf, West Africa and Asia.",
+ "customers": "Oil companies such as Petrobras and other offshore producers.",
  "money": [
   [
    "Contract drilling",
-   "nearly all",
-   "Day rates for its rigs"
+   "most of revenue",
+   "$428 million total operating revenue in the third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$1.44 billion",
-   "Year 2025; net loss $77 million"
+   "Backlog",
+   "about $3.3 billion",
+   "As of November 2026"
+  ],
+  [
+   "Average dayrate",
+   "$376,000",
+   "Up from $360,000 in the second quarter"
   ]
  ],
- "moat": "A modern fleet of high-specification drillships that few rivals can match.",
+ "moat": "A modern deepwater fleet and a large backlog of long-term contracts.",
  "rivals": [
   "Transocean|RIG",
   "Valaris|VAL",
-  "Noble|NE",
-  "Diamond Offshore"
+  "Noble Corporation|NE"
  ],
  "risks": [
-  "Offshore drilling demand follows oil prices",
-  "Gaps between contracts leave rigs idle",
-  "Dependence on a few customers such as Petrobras",
-  "Maintenance costs"
+  "Oil price and offshore spending cycles",
+  "Rig idle time between contracts",
+  "Legal provisions",
+  "Repricing of older contracts"
  ],
- "watch": "Contract backlog, day rates, rig utilization and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Over 85% of 2027 drillship days contracted",
+  "Rising dayrates",
+  "Buybacks"
+ ],
+ "watch": "Backlog, dayrates, utilization and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Seadrill had strong cash flow but a GAAP loss in the third quarter. Revenue was $428 million, adjusted EBITDA $121 million and free cash flow $179 million, while a legal provision and other non-operating charges led to a net loss of $30 million.",
+  "The company added about $800 million of new contracts, bringing backlog to about $3.3 billion, and more than 85% of its available drillship days in 2027 are contracted. It raised its 2026 adjusted EBITDA guidance to $440 million to $460 million.",
+  "At about $42 a share and a market value near $2.6 billion, the stock trades at about 7 times EV/EBITDA. Analysts expect much higher earnings in 2027 as new contracts start."
+ ],
+ "bull": "Rising dayrates and full utilization lift earnings.",
+ "bear": "Offshore spending slows and rigs sit idle."
 }

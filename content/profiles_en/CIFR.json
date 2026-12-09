@@ -1,37 +1,48 @@
 {
  "t": "CIFR",
- "what": "Cipher Digital (formerly Cipher Mining) develops and runs large data centers for power-intensive computing. Having started as a bitcoin miner, it is converting and building sites in Texas to host AI and high-performance computing customers under long-term leases while still mining bitcoin.",
- "customers": "AI cloud and technology companies leasing data center capacity, and the bitcoin network for its mining.",
+ "what": "Cipher Digital, formerly Cipher Mining, is turning from bitcoin mining into developing and leasing large data centers for AI and high-performance computing in Texas.",
+ "customers": "AI companies and hyperscale cloud providers renting data center capacity, plus bitcoin mining revenue.",
  "money": [
   [
    "Bitcoin mining",
-   "most current revenue",
-   "Bitcoin earned by its own machines"
+   "most of current revenue",
+   "$20.8 million in the third quarter of 2026, down 71%"
   ],
   [
-   "Data center leasing",
-   "growing",
-   "Long-term leases for AI and HPC capacity"
+   "HPC leasing",
+   "new",
+   "$5.9 million, first rent at Black Pearl"
   ],
   [
-   "Revenue",
-   "$224 million",
-   "Year 2025, up from $151 million in 2024; net loss $822 million"
+   "Contracted lease revenue",
+   "about $16.6 billion",
+   "Across three campuses"
   ]
  ],
- "moat": "Secured power connections and land in Texas, which are scarce for new AI data centers.",
+ "moat": "Access to large amounts of power in Texas and long-term leases with AI tenants.",
  "rivals": [
   "IREN|IREN",
   "TeraWulf|WULF",
-  "Core Scientific|CORZ",
   "Applied Digital|APLD"
  ],
  "risks": [
-  "Building AI data centers needs large funding and can be delayed",
-  "Depends on a few large customers",
-  "Bitcoin revenue moves with its price",
-  "Large losses from write-downs and other items"
+  "Construction and financing risk",
+  "High debt: about $5.6 billion",
+  "Dependence on a few tenants",
+  "Large losses so far"
  ],
- "watch": "Lease signings and delivery of AI capacity, financing, bitcoin price and losses.",
- "updated": "2026-12"
+ "opportunities": [
+  "Long leases with AI labs and hyperscalers",
+  "More capacity coming online",
+  "Power for further expansion"
+ ],
+ "watch": "Data center delivery, lease revenue, debt and losses.",
+ "updated": "2026-12",
+ "view": [
+  "Cipher is in the middle of a big transition. Third-quarter revenue fell 63% to $26.7 million as bitcoin mining declined, while the first data center lease revenue of $5.9 million arrived. Net income was $31.6 million only because of a $127 million non-cash gain on warrants; the operating loss was $71.9 million.",
+  "It extended its Barber Lake lease with a leading AI lab to 20 years, raising contracted revenue there to about $9.1 billion, and raised $850 million of convertible notes.",
+  "At about $6.60 a share and a market value near $3.0 billion, with about $5.6 billion of debt, the company has losses and its value depends on building and filling its data centers on schedule."
+ ],
+ "bull": "Data centers come online and lease income grows quickly.",
+ "bear": "Delays or financing problems hurt the build-out."
 }

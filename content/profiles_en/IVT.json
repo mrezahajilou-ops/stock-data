@@ -1,32 +1,48 @@
 {
  "t": "IVT",
- "what": "InvenTrust Properties is a real estate investment trust that owns grocery-anchored shopping centers in Sun Belt markets such as Texas, Florida, Georgia, the Carolinas and Arizona.",
- "customers": "Grocers such as Publix, Kroger and H-E-B and other retail and service tenants.",
+ "what": "InvenTrust Properties is a real estate investment trust that owns grocery-anchored shopping centers in the US Sun Belt, such as in Texas, Florida, Georgia and the Carolinas.",
+ "customers": "Retail tenants such as grocery stores, restaurants and service businesses.",
  "money": [
   [
    "Rental income",
-   "nearly all",
-   "Rent from shopping centers"
+   "nearly all revenue",
+   "$87.1 million total revenue in the third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$299 million",
-   "Year 2025; net income $111 million, including gains on property sales"
+   "Leased occupancy",
+   "96.4%",
+   "September 2026"
+  ],
+  [
+   "Core FFO per share",
+   "$0.50",
+   "Third quarter of 2026, up 6.4%"
   ]
  ],
- "moat": "A focus on grocery-anchored centers in fast-growing Sun Belt markets.",
+ "moat": "Well-located grocery-anchored centers in fast-growing Sun Belt markets.",
  "rivals": [
+  "Kite Realty Group|KRG",
   "Regency Centers|REG",
-  "Phillips Edison|PECO",
-  "Kite Realty|KRG",
-  "Brixmor|BRX"
+  "Phillips Edison & Company|PECO"
  ],
  "risks": [
-  "Retail tenant health",
-  "Higher interest rates",
-  "Acquisitions must be priced well",
-  "Sun Belt market competition"
+  "Tenant bankruptcies",
+  "Interest rates and funding costs",
+  "Acquisition competition",
+  "Retail demand"
  ],
- "watch": "Occupancy, rent growth, acquisitions and funds from operations.",
- "updated": "2026-12"
+ "opportunities": [
+  "Rent increases on new leases",
+  "Sun Belt population growth",
+  "Acquisitions"
+ ],
+ "watch": "Core FFO, occupancy, leasing spreads and acquisitions.",
+ "updated": "2026-12",
+ "view": [
+  "InvenTrust is growing steadily. Third-quarter core FFO rose 6.4% to $0.50 a share, revenue rose 17% to $87.1 million and same-property net operating income rose 3.1%. New leases were signed at rents 41.7% above previous ones.",
+  "Management raised the low end of its 2026 guidance to core FFO of $1.94 to $1.96 a share. It has no debt maturing in 2026 and only $26 million in 2027, and occupancy stood at 96.4%.",
+  "At about $31 a share and a market value near $2.4 billion, the stock trades at about 16 times its 2026 core FFO guidance, with a dividend yield of about 3.2%. GAAP P/E is not a useful measure for this REIT because of depreciation and property sale gains."
+ ],
+ "bull": "Rent growth and acquisitions lift FFO.",
+ "bear": "Tenant problems or higher rates slow growth."
 }

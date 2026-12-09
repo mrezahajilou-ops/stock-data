@@ -1,37 +1,48 @@
 {
  "t": "ALGT",
- "what": "Allegiant Travel runs Allegiant Air, a low-cost airline that flies nonstop from smaller US cities to leisure destinations such as Las Vegas, Orlando and Phoenix, and sells hotels, cars and other travel extras. It owns the Sunseeker Resort in Florida.",
- "customers": "Leisure travelers from small and mid-sized US cities.",
+ "what": "Allegiant Travel runs Allegiant Air, a low-cost airline flying leisure travelers from small US cities to vacation spots, and since May 2026 owns Sun Country Airlines, which adds scheduled, charter and cargo flying for Amazon.",
+ "customers": "Leisure travelers, charter customers and Amazon for cargo.",
  "money": [
   [
-   "Scheduled service and fees",
-   "the largest part",
-   "Tickets and fees for bags, seats and extras"
+   "Passenger revenue",
+   "most of revenue",
+   "Scheduled leisure flights"
   ],
   [
-   "Other",
-   "smaller",
-   "Co-branded credit card, travel packages and resort"
+   "Charter and cargo",
+   "from Sun Country",
+   "Including 737 freighters flown for Amazon"
   ],
   [
    "Revenue",
-   "$2.61 billion",
-   "Year 2025; net loss $45 million"
+   "$961.6 million",
+   "Third quarter of 2026, up 71% including Sun Country"
   ]
  ],
- "moat": "Routes where it is often the only nonstop airline, and a low-cost business model.",
+ "moat": "Low costs, little competition on many small-city routes and ancillary revenue such as its co-brand credit card.",
  "rivals": [
-  "Frontier|ULCC",
-  "JetBlue|JBLU",
-  "Sun Country",
-  "Spirit"
+  "Frontier Group|ULCC",
+  "Southwest Airlines|LUV",
+  "JetBlue Airways|JBLU"
  ],
  "risks": [
   "Fuel prices",
-  "Pilot costs and labor contracts",
-  "Boeing 737 MAX deliveries",
-  "Losses at the Sunseeker Resort"
+  "Integration of Sun Country",
+  "Higher debt",
+  "Pilot and labor costs"
  ],
- "watch": "Unit revenue, fuel costs, aircraft deliveries and the Sunseeker Resort's results.",
- "updated": "2026-12"
+ "opportunities": [
+  "More than $140 million of yearly merger synergies by 2029",
+  "Higher fares",
+  "Boeing 737 MAX fleet"
+ ],
+ "watch": "Unit revenue, fuel costs, adjusted EPS and integration.",
+ "updated": "2026-12",
+ "view": [
+  "Allegiant’s third quarter was close to break-even on an adjusted basis. Revenue rose 71% to $961.6 million with Sun Country included, and 19% on a pro forma basis despite 5.7% less capacity. Adjusted loss per share was $0.03 and GAAP loss per share $0.56, including integration costs.",
+  "Management kept its 2026 adjusted EPS outlook above $6 and expects more than $140 million of yearly synergies from Sun Country by 2029. Net debt rose to about $2.1 billion after a pilot bonus and the acquisition.",
+  "At about $83 a share and a market value near $2.3 billion, the stock trades at about 8.5 times analysts’ forward estimates. The trailing P/E of about 32 includes merger and other one-time costs."
+ ],
+ "bull": "Synergies and higher fares lift earnings.",
+ "bear": "Fuel costs rise and integration disappoints."
 }

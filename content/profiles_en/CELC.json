@@ -1,32 +1,37 @@
 {
  "t": "CELC",
- "what": "Celcuity is a clinical-stage biotech company developing gedatolisib, a drug that blocks the PI3K and mTOR pathways, for advanced HR-positive, HER2-negative breast cancer.",
- "customers": "No approved products yet. If approved, cancer doctors treating women with advanced breast cancer.",
+ "what": "Celcuity is an oncology company whose first drug, Revtorpyk (gedatolisib), blocks the PI3K and mTOR pathways. The FDA approved it in July 2026 for advanced HR-positive, HER2-negative breast cancer without a PIK3CA mutation, in combination with fulvestrant, with or without palbociclib.",
+ "customers": "Cancer doctors treating patients with advanced breast cancer, paid by insurers and Medicare.",
  "money": [
   [
-   "Revenue",
-   "none",
-   "Clinical-stage company"
+   "Revtorpyk",
+   "first approved product",
+   "Advanced breast cancer without a PIK3CA mutation; being launched in the US"
   ],
   [
-   "Net loss",
-   "$177 million",
-   "Year 2025"
+   "New indication under review",
+   "next step",
+   "Application for patients with a PIK3CA mutation, with an FDA decision date of June 25, 2027"
   ]
  ],
- "moat": "Late-stage trial data for gedatolisib and patents on the drug; no product on the market.",
+ "moat": "The only approved inhibitor that blocks all class I PI3K forms and both mTOR complexes, backed by Phase 3 VIKTORIA-1 data and patents.",
  "rivals": [
   "Pfizer|PFE",
   "AstraZeneca|AZN",
-  "Novartis",
-  "Eli Lilly"
+  "Novartis|NVS",
+  "Eli Lilly|LLY"
  ],
  "risks": [
-  "Its value depends on FDA approval of one drug",
+  "Its value depends on one newly launched drug",
   "Breast cancer treatment is crowded with large companies",
   "Launching a drug alone is costly and may require more funding",
   "Side effects could limit use"
  ],
- "watch": "FDA review of gedatolisib, further Phase 3 results and launch preparations.",
- "updated": "2026-12"
+ "watch": "Early Revtorpyk sales, the FDA decision on the second indication and cash runway.",
+ "updated": "2026-12",
+ "opportunities": [
+  "In VIKTORIA-1 the triple combination cut the risk of progression or death by 76% against fulvestrant alone",
+  "The FDA is already reviewing an expansion to patients with a PIK3CA mutation",
+  "Other trials are studying the drug earlier in treatment"
+ ]
 }

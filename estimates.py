@@ -47,9 +47,13 @@ def raw(x):
 TS_TYPES = ['TotalRevenue', 'NetIncomeCommonStockholders', 'NetIncome', 'OperatingCashFlow', 'CapitalExpenditure',
             'FreeCashFlow', 'CashDividendsPaid', 'DilutedAverageShares',
             # margins: without these a TTM taken from Yahoo (a quarter the SEC feed lacks) had no gross / operating margin
-            'GrossProfit', 'OperatingIncome', 'ResearchAndDevelopment', 'EBITDA']
+            'GrossProfit', 'OperatingIncome', 'ResearchAndDevelopment', 'EBITDA',
+            # Dec 2026: Yahoo stopped returning TotalRevenue, EBITDA and DilutedAverageShares (empty series); the same
+            # figures still come as OperatingRevenue and NormalizedEBITDA, mapped back to the old names below
+            'OperatingRevenue', 'NormalizedEBITDA']
+TS_ALIAS = {'TotalRevenue': 'OperatingRevenue', 'EBITDA': 'NormalizedEBITDA'}
 TS_BAL = ['CashCashEquivalentsAndShortTermInvestments', 'TotalDebt', 'StockholdersEquity', 'TotalAssets']
-TS_QFLOW = ['TotalRevenue', 'NetIncomeCommonStockholders']   # quarterly table for foreign filers (no quarterly XBRL at SEC)
+TS_QFLOW = ['TotalRevenue', 'NetIncomeCommonStockholders', 'OperatingRevenue']   # quarterly table for foreign filers (no quarterly XBRL at SEC)
 
 
 def series(t):
@@ -72,6 +76,11 @@ def series(t):
                 pts.sort(key=lambda p: p.get('asOfDate') or '')
                 keep = 6 if ty.startswith('annual') else 8 if ty in ('quarterly' + x for x in TS_QFLOW) else 1
                 out[ty] = [[p.get('asOfDate'), p['reportedValue'].get('raw'), p.get('currencyCode')] for p in pts[-keep:]]
+            for old, new in TS_ALIAS.items():
+                for pre in ('trailing', 'annual', 'quarterly'):
+                    if not out.get(pre + old) and out.get(pre + new):
+                        out[pre + old] = out[pre + new]
+                    out.pop(pre + new, None)
             return out or None
         except urllib.error.HTTPError as e:
             if e.code == 429:

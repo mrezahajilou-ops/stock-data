@@ -1518,7 +1518,27 @@ def _prev_yahoo_shares(t, fy_end):
     for a in prev.get("annual") or []:
         if a.get("fy_end") == fy_end and a.get("src") == "yahoo" and a.get("shares_diluted"):
             return a["shares_diluted"]
-    return None
+    return _snap_shares(t, fy_end)
+
+
+_SNAP = {}
+
+
+def _snap_shares(t, key):
+    """Diluted share count saved on 7 Dec 2026 (data/yahoo_shares_snapshot.json) for a Yahoo-filled year (key = fiscal
+    year end) or trailing period (key = "ttm:" + period end). Yahoo stopped publishing DilutedAverageShares in Dec 2026;
+    without this the latest year's and the trailing EPS of foreign filers went blank. Same period only, never carried."""
+    if "m" not in _SNAP:
+        _SNAP["m"] = {}
+        for base in (os.getcwd(), os.path.dirname(os.path.dirname(os.path.abspath(__file__))), os.path.dirname(os.path.abspath(__file__))):
+            f = os.path.join(base, "data", "yahoo_shares_snapshot.json")
+            if os.path.exists(f):
+                try:
+                    _SNAP["m"] = json.load(open(f)).get("shares") or {}
+                except Exception:
+                    pass
+                break
+    return (_SNAP["m"].get(t) or {}).get(key)
 
 
 def fill_from_yahoo(rec, e):
@@ -1581,6 +1601,12 @@ def fill_from_yahoo(rec, e):
               "gross_profit": row.get("gross_profit"), "rnd": row.get("rnd"), "sbc": None, "buybacks": None, "interest_exp": None,
               "pretax_income": None, "tax": None, "shares_diluted": row.get("shares_diluted"), "fcf": row.get("fcf"),
               "ebitda": row.get("ebitda"), "src": "yahoo"}
+        if not yt.get("shares_diluted"):
+            _sh = _snap_shares(rec.get("ticker"), "ttm:" + end)
+            if _sh:
+                yt["shares_diluted"] = _sh
+                if yt.get("net_income") is not None:
+                    yt["eps"] = yt["net_income"] / _sh
         for _k in ("gross_profit", "op_income"):   # a margin outside -100%..100% (gross) / -300%..100% (operating) is a feed error
             _m = safe_div(yt.get(_k), yt["revenue"])
             if _m is not None and not (-1.0 if _k == "gross_profit" else -3.0) <= _m <= 1.0:

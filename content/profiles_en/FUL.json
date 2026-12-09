@@ -1,42 +1,48 @@
 {
  "t": "FUL",
- "what": "H.B. Fuller is one of the world's largest makers of adhesives, sealants and specialty chemicals, used in packaging, hygiene products, electronics, cars, solar panels, construction and woodworking, with sales in 34 countries.",
- "customers": "Manufacturers of packaging, diapers, electronics, vehicles and building products.",
+ "what": "H.B. Fuller is one of the world’s largest adhesives makers, supplying glues, sealants and coatings for packaging, hygiene products, electronics, cars, construction and other industries.",
+ "customers": "Manufacturers of packaging, diapers and hygiene products, electronics, vehicles, building materials and durable goods.",
  "money": [
   [
-   "Hygiene, health and consumable adhesives",
-   "large",
-   "Packaging, hygiene and paper adhesives"
+   "Hygiene, Health and Consumable Adhesives",
+   "a large segment",
+   "Packaging and hygiene products"
   ],
   [
-   "Engineering adhesives",
-   "large",
-   "Electronics, auto, aerospace and solar"
+   "Engineering Adhesives",
+   "a large segment",
+   "Electronics, automotive and industrial uses"
   ],
   [
-   "Building adhesive solutions",
-   "smaller",
+   "Building Adhesive Solutions",
+   "the smallest",
    "Construction and roofing"
-  ],
-  [
-   "Revenue",
-   "$3.47 billion",
-   "Fiscal year to November 2025; net income $152 million"
   ]
  ],
- "moat": "Custom adhesives designed into customers' production processes, which are costly to change.",
+ "moat": "Adhesives formulated into customers’ products, a global footprint and broad technical know-how.",
  "rivals": [
-  "Henkel",
-  "3M|MMM",
-  "Avery Dennison|AVY",
-  "RPM International|RPM"
+  "Henkel|HENKY",
+  "RPM International|RPM",
+  "Avery Dennison|AVY"
  ],
  "risks": [
-  "Industrial demand slowdowns",
   "Raw material costs",
-  "Currency moves",
-  "Acquisition integration"
+  "Industrial and construction demand cycles",
+  "Debt from acquisitions",
+  "Currency swings"
  ],
- "watch": "Organic volume, margins, acquisitions and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher margins from pricing and restructuring",
+  "Acquisitions in higher-margin niches",
+  "Lower share count"
+ ],
+ "watch": "Organic sales, adjusted EBITDA margin, EPS and debt.",
+ "updated": "2026-12",
+ "view": [
+  "H.B. Fuller is growing profits faster than sales. In its fiscal third quarter to August 2026, net revenue rose 5.2% to $938 million, adjusted gross margin rose to 33.5% and adjusted EPS rose 21% to $1.52. Reported EPS was $1.44.",
+  "Margins have improved through pricing, raw material cost actions, restructuring and portfolio changes such as the sale of its flooring business. The company reports its fiscal fourth quarter, which ends in late November, in January.",
+  "At about $48 a share and a market value near $2.6 billion, the stock trades at about 10 times analysts’ forward estimates and about 13 times trailing earnings, with a dividend yield of about 2%. Debt is around $2.1 billion."
+ ],
+ "bull": "Margin gains continue and debt falls.",
+ "bear": "Industrial demand weakens and costs rise."
 }

@@ -1,37 +1,48 @@
 {
  "t": "TLX",
- "what": "Telix Pharmaceuticals is an Australian radiopharmaceutical company. It sells imaging agents used in PET scans, such as Illuccix and Gozellix for prostate cancer, and is developing targeted radiation therapies for prostate, kidney and brain cancer.",
- "customers": "Hospitals, imaging centers and radiopharmacies in the US, Australia and other markets.",
+ "what": "Telix Pharmaceuticals is an Australian radiopharmaceutical company. It sells Illuccix and Gozellix, imaging agents used in PET scans to detect prostate cancer, runs radiopharmacies and manufacturing, and develops radioactive cancer drugs.",
+ "customers": "Hospitals, imaging centers and nuclear medicine physicians, mainly in the US, plus patients with prostate, kidney and brain cancers.",
  "money": [
   [
-   "Precision medicine (imaging)",
-   "the largest part",
-   "Prostate cancer PET imaging agents"
+   "Precision Medicine (Illuccix, Gozellix)",
+   "about 80% of revenue",
+   "$201 million in the third quarter of 2026, up 30%"
   ],
   [
-   "Manufacturing and other",
-   "smaller",
-   "Radiopharmaceutical production services"
+   "Manufacturing and radiopharmacies",
+   "about 20%",
+   "Third-party revenue fell 6%"
   ],
   [
-   "Revenue",
-   "$804 million",
-   "Year 2025, up from $517 million in 2024; net loss $7 million"
+   "Group revenue",
+   "$245 million",
+   "Third quarter of 2026, up 19%"
   ]
  ],
- "moat": "Approved imaging products and a network for making and distributing short-lived radioactive drugs.",
+ "moat": "Two approved prostate cancer imaging agents in the US and its own radiopharmacy and isotope supply network.",
  "rivals": [
-  "Lantheus|LNTH",
+  "Lantheus Holdings|LNTH",
   "Novartis|NVS",
-  "Bracco",
-  "GE HealthCare|GEHC"
+  "Perspective Therapeutics|CATX"
  ],
  "risks": [
-  "Competition in prostate cancer imaging",
-  "FDA decisions on its kidney and brain cancer products",
-  "Supply of radioactive isotopes",
-  "Board and leadership changes"
+  "Competition in PSMA imaging, especially from Lantheus",
+  "Regulatory setbacks: earlier FDA rejections for Zircaix and Pixclara",
+  "High R&D spending",
+  "Integration of the ITM merger"
  ],
- "watch": "Imaging sales, FDA decisions, therapy trial results and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Pixclara launch in the US for brain tumors",
+  "Therapy pipeline in prostate and kidney cancer",
+  "2026 revenue expected near the top of its $950–970 million guidance"
+ ],
+ "watch": "Imaging sales, FDA decisions, therapy trial results and R&D spending.",
+ "updated": "2026-12",
+ "view": [
+  "Telix has a growing imaging business but its stock has fallen sharply. Third-quarter revenue rose 19% to $245 million, with prostate imaging revenue up 30% to $201 million, and the company expects 2026 revenue near the top of its $950 million to $970 million range. It began selling Pixclara for brain tumor imaging in the US in October.",
+  "The company is spending heavily on its therapy pipeline, raised R&D guidance to $240 million to $260 million and is merging with ITM, a German radiopharmaceutical company. Profits are small relative to revenue.",
+  "At about $8.60 per ADS and a market value near $2.9 billion, the stock trades at about 3 times sales. The share price has fallen after earlier FDA rejections and concerns about competition; the GAAP P/E of about 86 reflects thin profits."
+ ],
+ "bull": "Imaging keeps growing and therapy drugs succeed, building a larger cancer business.",
+ "bear": "Competition erodes imaging sales and pipeline setbacks continue."
 }

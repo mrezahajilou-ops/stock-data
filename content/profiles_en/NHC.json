@@ -1,37 +1,48 @@
 {
  "t": "NHC",
- "what": "National HealthCare Corporation operates skilled nursing facilities, assisted and independent living communities, home health and hospice agencies and behavioral health hospitals, mainly in the Southeast.",
- "customers": "Elderly and post-hospital patients and residents, paid mostly by Medicare, Medicaid, insurers and private payers.",
+ "what": "National HealthCare Corporation is the oldest publicly traded US senior care company. It operates skilled nursing facilities, assisted and independent living communities, home health, hospice and behavioral health services, mainly in the Southeast.",
+ "customers": "Seniors and patients needing nursing and rehabilitation care, paid mostly by Medicare, Medicaid, managed care plans and private payers.",
  "money": [
   [
-   "Inpatient services",
-   "the largest part",
-   "Skilled nursing and assisted living"
+   "Inpatient services (nursing homes)",
+   "about 87% of revenue",
+   "$356 million in the third quarter of 2026, up 7%"
   ],
   [
-   "Homecare, hospice and behavioral health",
+   "Homecare and hospice",
    "smaller",
-   "Home health, hospice and psychiatric care"
+   "Services in patients’ homes"
   ],
   [
-   "Revenue",
-   "$1.52 billion",
-   "Year 2025, up from $1.31 billion in 2024; net income $120 million"
+   "Net operating revenue",
+   "$408.0 million",
+   "Third quarter of 2026, up 6.6%"
   ]
  ],
- "moat": "A long-established regional network of nursing and senior care facilities.",
+ "moat": "Decades of operations in its markets, a strong quality reputation and ownership of most of its real estate after buying it from NHI.",
  "rivals": [
   "Ensign Group|ENSG",
-  "Brookdale Senior Living|BKD",
-  "Addus HomeCare|ADUS",
-  "Aveanna|AVAH"
+  "PACS Group|PACS",
+  "Brookdale Senior Living|BKD"
  ],
  "risks": [
-  "Medicare and Medicaid payment changes",
-  "Nurse and caregiver shortages and wage costs",
-  "Federal staffing rules for nursing homes",
-  "Lawsuits over patient care"
+  "Dependence on Medicare and Medicaid payment rates",
+  "Staffing shortages and wage costs",
+  "New debt after buying its facilities’ real estate",
+  "Investment portfolio swings affect GAAP earnings"
  ],
- "watch": "Occupancy, payer rates, labor costs and acquisitions.",
- "updated": "2026-12"
+ "opportunities": [
+  "Lower rent costs after buying 35 properties from NHI",
+  "Acquisitions of new facilities",
+  "Aging population"
+ ],
+ "watch": "Occupancy, payment rates, adjusted earnings and debt.",
+ "updated": "2026-12",
+ "view": [
+  "National HealthCare is growing through acquisitions. Third-quarter revenue rose 6.6% to $408.0 million and adjusted net income rose 13.8% to $28.2 million, or $1.76 a share, after it bought five nursing facilities in June and the real estate of 35 facilities it already leased from NHI in July. GAAP net income fell to $13.6 million because of unrealized losses on its stock investments.",
+  "Owning the real estate removes about $40 million a year of rent, but added about $500 million of debt to a company that previously had none. NHC now operates 80 skilled nursing facilities with about 10,300 beds.",
+  "At about $194 a share and a market value near $3.0 billion, the stock trades at about 27 times trailing GAAP earnings, which are distorted by investment gains and losses. The company pays a dividend of about 1.4%."
+ ],
+ "bull": "Acquisitions and lower rent lift earnings while occupancy rises.",
+ "bear": "Medicaid cuts or staffing costs squeeze margins while debt rises."
 }

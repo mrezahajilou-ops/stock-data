@@ -1,37 +1,49 @@
 {
  "t": "TNK",
- "what": "Teekay Tankers owns and operates mid-sized crude and product tankers, mainly Suezmax and Aframax ships, and provides marine services in Australia and ship-to-ship transfer support.",
- "customers": "Oil companies and traders chartering ships, and Australian government and energy customers.",
+ "what": "Teekay Tankers owns and operates mid-sized crude oil and product tankers, mainly Suezmax and Aframax/LR2 ships, which it trades largely on the spot market. It also manages vessels for the Australian government. It is controlled by Teekay Corporation.",
+ "customers": "Oil companies, refiners and commodity traders chartering tankers, plus the Australian government for ship management.",
  "money": [
   [
-   "Tanker charters",
-   "nearly all",
-   "Spot and time charters for Suezmax and Aframax tankers"
+   "Suezmax tankers",
+   "about half of the fleet",
+   "Spot rates averaged $106,400 a day in the third quarter of 2026"
   ],
   [
-   "Marine services",
-   "smaller",
-   "Australian services and ship-to-ship transfers"
+   "Aframax and LR2 tankers",
+   "the rest",
+   "Spot rates averaged $67,600 a day"
   ],
   [
    "Revenue",
-   "$952 million",
-   "Year 2025, down from $1.23 billion in 2024; net income $351 million"
+   "$369.2 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "A large mid-size tanker fleet and in-house commercial management, with no net debt.",
+ "moat": "A large mid-size tanker fleet with very low cash breakeven costs and a debt-free balance sheet.",
  "rivals": [
+  "Frontline|FRO",
   "International Seaways|INSW",
   "DHT Holdings|DHT",
-  "Scorpio Tankers|STNG",
-  "Frontline|FRO"
+  "Okeanis Eco Tankers|ECO"
  ],
  "risks": [
-  "Tanker rates swing with oil trade",
-  "Ageing ships need replacement",
-  "Sanctions and shadow fleet affect markets",
-  "Results depend heavily on spot rates"
+  "Tanker rates are extremely volatile",
+  "Current rates are lifted by geopolitical disruption",
+  "An aging fleet needs renewal",
+  "Heavy spot exposure"
  ],
- "watch": "Spot rates, fleet renewal, cash balance and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record fourth-quarter rates: Suezmax bookings at about $272,000 a day",
+  "A possible special dividend in February 2027",
+  "Large cash balance"
+ ],
+ "watch": "Spot rates, booked rates for the next quarter, fleet renewal and dividends.",
+ "updated": "2026-12",
+ "view": [
+  "Teekay Tankers is earning very high profits from a strong tanker market. Third-quarter net income was $195.2 million and adjusted EPS $5.04, more than double a year earlier, including a $22.9 million gain on vessel sales. The company pays a fixed $0.25 quarterly dividend.",
+  "Fourth-quarter bookings are far higher: Suezmax rates around $272,000 a day and Aframax/LR2 around $208,000, against a cash breakeven of about $7,000 a day. Management expects record results for the fourth quarter and the full year and will consider a special dividend in February.",
+  "At about $95 a share and a market value near $3.3 billion, the stock trades at about 5 times trailing earnings and under 4 times analysts’ estimates for this year. Analysts expect next year’s earnings to be less than half of this year’s as rates normalize."
+ ],
+ "bull": "High rates last longer and the company returns large amounts of cash.",
+ "bear": "Rates fall back quickly, shrinking profits."
 }

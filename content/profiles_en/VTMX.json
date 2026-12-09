@@ -1,32 +1,48 @@
 {
  "t": "VTMX",
- "what": "Vesta is a Mexican real estate company that develops, owns and leases industrial buildings and parks across 16 Mexican states, serving manufacturers and logistics companies that benefit from nearshoring to supply the US.",
- "customers": "Multinational manufacturers in automotive, electronics, medical devices and logistics.",
+ "what": "Vesta is a Mexican industrial real estate company that develops, owns and leases modern warehouses and factory buildings in central and northern Mexico, mainly for manufacturers and logistics companies serving North American trade.",
+ "customers": "Global manufacturers and logistics companies such as BMW, DSV and Mercado Libre, in sectors from automotive and electronics to e-commerce.",
  "money": [
   [
-   "Rental income",
-   "nearly all",
-   "Rent from industrial buildings, mostly in US dollars"
+   "Industrial rental revenue",
+   "nearly all revenue",
+   "$77.5 million excluding energy in the third quarter of 2026, up 10.8%"
   ],
   [
-   "Revenue",
-   "$283 million",
-   "Year 2025; net income $242 million, including property revaluations"
+   "Occupancy",
+   "93.9%",
+   "Up 2.2 points from the previous quarter"
+  ],
+  [
+   "Vesta FFO",
+   "$47.1 million",
+   "Third quarter of 2026, down 0.7%"
   ]
  ],
- "moat": "Land banks and parks in key manufacturing regions near the US border and central Mexico.",
+ "moat": "Well-located land and buildings in Mexico’s key industrial corridors, and relationships with multinational tenants.",
  "rivals": [
   "Prologis|PLD",
-  "FIBRA Macquarie",
-  "Fibra Uno",
-  "Terreno Realty|TRNO"
+  "EastGroup Properties|EGP",
+  "STAG Industrial|STAG"
  ],
  "risks": [
-  "US trade policy and tariffs on Mexico",
-  "Slower nearshoring investment",
-  "Currency moves",
-  "Development must be leased"
+  "US-Mexico trade policy and tariffs",
+  "Peso exchange rate swings",
+  "Higher taxes and interest costs reduce FFO per share",
+  "Share dilution from equity offerings"
  ],
- "watch": "Occupancy, leasing spreads, new developments and US-Mexico trade rules.",
- "updated": "2026-12"
+ "opportunities": [
+  "Nearshoring: companies moving production closer to the US",
+  "Record new leasing",
+  "Development pipeline under its Route 2030 plan"
+ ],
+ "watch": "Occupancy, leasing spreads, FFO per share and trade policy.",
+ "updated": "2026-12",
+ "view": [
+  "Vesta is benefiting from renewed demand for Mexican factory space. Third-quarter leasing reached a record 2.3 million square feet, including 1.6 million of new leases with tenants such as BMW, DSV and Mercado Libre, and occupancy rose to 93.9%. Rental revenue rose 10.8% and management raised its 2026 guidance.",
+  "Per-share cash earnings fell, though: after-tax FFO per share dropped 26% because of higher taxes, interest costs and more shares after this year’s equity offering. Reported net income swings with property revaluations.",
+  "At about $35 per ADS and a market value near $3.1 billion, the stock trades at about 18 times analysts’ forward estimates with a dividend yield of about 2.3%. The trailing P/E of about 7 is distorted by revaluation gains, and results depend heavily on US-Mexico trade relations."
+ ],
+ "bull": "Nearshoring demand fills buildings and new developments lift FFO.",
+ "bear": "Trade tensions slow investment in Mexico and leasing weakens."
 }

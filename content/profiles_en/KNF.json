@@ -1,36 +1,49 @@
 {
  "t": "KNF",
- "what": "Knife River is a US construction materials company spun off from MDU Resources. It owns 1.3 billion tons of aggregate reserves and sells crushed stone, sand and gravel, ready-mix concrete and asphalt, and does paving and heavy-civil contracting, mainly in the central and western US.",
- "customers": "State highway departments, cities, contractors and private developers.",
+ "what": "Knife River is a vertically integrated construction materials and contracting company. It mines and sells aggregates (crushed stone, sand and gravel), makes ready-mix concrete and asphalt, and paves roads, mainly in the western and central US. It was spun off from MDU Resources in 2023.",
+ "customers": "State transportation departments and other public agencies, which fund most road work, plus private developers and contractors.",
  "money": [
   [
-   "Aggregates and materials",
-   "the largest part",
-   "Crushed stone, sand, gravel, ready-mix and asphalt"
+   "Aggregates",
+   "the largest gross-profit contributor",
+   "Volumes up 10% and gross margin a record 29.6% in the third quarter of 2026"
+  ],
+  [
+   "Ready-mix and asphalt",
+   "large",
+   "Concrete and paving materials"
   ],
   [
    "Contracting services",
-   "large",
-   "Paving and heavy-civil construction"
-  ],
-  [
-   "Revenue",
-   "$3.15 billion",
-   "Year 2025; net income $157 million"
+   "about a third of revenue",
+   "Road paving and construction; margins under pressure"
   ]
  ],
- "moat": "Owned quarries close to customers, since aggregates are too heavy to ship far.",
+ "moat": "Large reserves of aggregates in markets with few competing quarries, which are hard to permit and expensive to transport.",
  "rivals": [
   "Vulcan Materials|VMC",
-  "Martin Marietta|MLM",
-  "Eagle Materials|EXP"
+  "Martin Marietta Materials|MLM",
+  "Granite Construction|GVA",
+  "Arcosa|ACA"
  ],
  "risks": [
-  "Depends on public highway funding",
-  "Weather limits the construction season",
-  "Integration of acquisitions",
-  "Energy and labor costs"
+  "Project delays and weaker demand",
+  "Higher fuel costs",
+  "Competition in contracting services",
+  "Debt after acquisitions: net leverage 2.9 times"
  ],
- "watch": "Aggregate pricing, highway funding, margins and acquisitions.",
- "updated": "2026-12"
+ "opportunities": [
+  "Federal and state highway funding",
+  "Aggregate price increases",
+  "Cost and growth initiatives under its Sharper EDGE program"
+ ],
+ "watch": "Aggregate volumes and prices, contracting margins, EBITDA guidance and debt.",
+ "updated": "2026-12",
+ "view": [
+  "Knife River’s aggregates business is strong, but contracting has weakened. Third-quarter revenue rose 6% to $1.28 billion and aggregate gross margin reached a record 29.6%, but adjusted EBITDA was flat at $271.7 million and net income fell 4% to $137.9 million as paving margins fell.",
+  "Management cut 2026 adjusted EBITDA guidance to $475 million to $505 million from $520 million to $560 million, citing project delays, fuel costs and competition. Net leverage was 2.9 times EBITDA, above its 2.5 times target.",
+  "At about $53 a share and a market value near $3.0 billion, the stock trades at about 23 times trailing earnings and about 9 times EV/EBITDA. Aggregates producers usually trade at higher multiples than contractors, and Knife River sits in between."
+ ],
+ "bull": "Aggregate pricing stays strong and road funding supports demand.",
+ "bear": "Contracting stays weak and debt limits flexibility."
 }

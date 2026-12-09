@@ -1,37 +1,48 @@
 {
  "t": "UNFI",
- "what": "United Natural Foods is a leading grocery wholesaler in the United States and Canada. It distributes natural, organic, specialty and conventional groceries, fresh foods and household products to supermarkets and independent stores, and is Whole Foods Market's main distributor.",
- "customers": "Supermarket chains, independent grocers, natural food stores and Whole Foods Market.",
+ "what": "United Natural Foods is the largest US grocery wholesaler. It distributes natural, organic, specialty and conventional groceries to tens of thousands of stores, including Whole Foods Market, and runs a small retail chain.",
+ "customers": "Independent and regional supermarkets, natural food stores, Whole Foods Market, chains, e-commerce grocers and foodservice customers.",
  "money": [
   [
-   "Wholesale",
-   "nearly all",
-   "Distribution of groceries and other products"
+   "Natural",
+   "the fastest-growing segment",
+   "Distribution to natural and specialty stores"
   ],
   [
-   "Retail",
-   "small",
-   "Grocery stores it owns, which it has been selling"
+   "Conventional",
+   "large",
+   "Distribution to traditional supermarkets"
   ],
   [
-   "Revenue",
-   "$31.15 billion",
-   "Fiscal year to August 2026; net income $84 million"
+   "Net sales",
+   "$7.8 billion",
+   "Fiscal first quarter 2027, down 0.8%"
   ]
  ],
- "moat": "Scale in natural and organic distribution and a long contract with Whole Foods.",
+ "moat": "Scale in distribution through a national warehouse network and a long-term contract to supply Whole Foods.",
  "rivals": [
-  "Sysco|SYY",
   "Performance Food Group|PFGC",
-  "C&S Wholesale Grocers",
-  "SpartanNash"
+  "US Foods|USFD",
+  "Sysco|SYY"
  ],
  "risks": [
-  "Very thin profit margins",
-  "Depends heavily on Whole Foods as a customer",
-  "High debt",
-  "A 2025 cyberattack disrupted its operations"
+  "Very thin margins: adjusted EBITDA about 2.3% of sales",
+  "Dependence on Whole Foods",
+  "Loss of grocery customers",
+  "Debt, although reduced"
  ],
- "watch": "Adjusted EBITDA, free cash flow, debt reduction and customer retention.",
- "updated": "2026-12"
+ "opportunities": [
+  "Cost savings from network optimization",
+  "Debt reduction and buybacks",
+  "Growth in natural and organic products"
+ ],
+ "watch": "Sales trends, adjusted EBITDA, free cash flow and leverage.",
+ "updated": "2026-12",
+ "view": [
+  "United Natural Foods is improving profitability rather than growing sales. In the quarter to October 2026, net sales fell 0.8% to $7.8 billion because of planned exits from unprofitable business, while adjusted EBITDA rose 7.8% to $180 million and adjusted EPS rose 45% to $0.81. Net income was $52 million.",
+  "The company has cut its leverage significantly over the past year, produced record free cash flow of $323 million in fiscal 2026 and authorized a $200 million buyback.",
+  "At about $55 a share and a market value near $3.3 billion, the stock trades at about 14 times analysts’ forward estimates but only about 0.1 times sales, typical of a low-margin distributor. The trailing P/E of about 36 reflects weak earnings in earlier quarters."
+ ],
+ "bull": "Cost savings lift margins and cash flow keeps reducing debt.",
+ "bear": "Customer losses and cost inflation squeeze already thin margins."
 }

@@ -1,32 +1,48 @@
 {
  "t": "BTE",
- "what": "Baytex Energy is a Canadian oil and gas producer with heavy oil and light oil operations in Western Canada, including the Peavine and Clearwater heavy oil areas, and other oil and gas assets.",
- "customers": "Oil refiners and marketers in North America.",
+ "what": "Baytex Energy is a Canadian oil producer focused on heavy oil in Alberta and Saskatchewan and light oil in the Pembina Duvernay. It sold its US Eagle Ford assets in December 2025 for about US$2.14 billion.",
+ "customers": "Refiners and marketers buying crude oil, natural gas liquids and natural gas.",
  "money": [
   [
-   "Oil and gas sales",
-   "nearly all",
-   "Crude oil, NGLs and natural gas"
+   "Heavy oil",
+   "the largest part",
+   "Alberta and Saskatchewan"
   ],
   [
-   "Revenue",
-   "$1.08 billion",
-   "Year 2025; net loss $441 million, including write-downs"
+   "Pembina Duvernay",
+   "growing",
+   "Light oil, record production in 2026"
+  ],
+  [
+   "Production",
+   "71,606 boe per day",
+   "Third quarter of 2026, 89% oil and liquids"
   ]
  ],
- "moat": "Low-cost heavy oil plays in Canada with a large drilling inventory.",
+ "moat": "Large Canadian drilling inventory and a net cash balance sheet after the Eagle Ford sale.",
  "rivals": [
-  "Cenovus|CVE",
-  "Canadian Natural|CNQ",
-  "Obsidian Energy|OBE",
-  "Whitecap Resources"
+  "Canadian Natural Resources|CNQ",
+  "Cenovus Energy|CVE",
+  "Obsidian Energy|OBE"
  ],
  "risks": [
-  "Oil prices and Canadian heavy oil discounts",
-  "Pipeline access out of Western Canada",
-  "Debt",
-  "Changes in its asset base after sales"
+  "Oil price swings",
+  "Wide discount for Canadian heavy oil",
+  "Smaller scale after the asset sale",
+  "Pipeline and regulatory risks in Canada"
  ],
- "watch": "Production, oil prices, debt reduction and shareholder returns.",
- "updated": "2026-12"
+ "opportunities": [
+  "Net cash of about CA$522 million",
+  "Large buybacks",
+  "Production growth plan through 2029"
+ ],
+ "watch": "Production, oil prices, free cash flow and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Baytex is now a smaller, Canada-focused producer with no net debt. After selling its US Eagle Ford business, it produced 71,606 barrels of oil equivalent a day in the third quarter, up 5% from a year earlier, and ended with net cash of about CA$522 million.",
+  "It bought back about 24 million shares in the quarter and announced an accelerated three-year growth plan. Free cash flow was about CA$139 million in the quarter.",
+  "At about $4 a share and a market value near $2.7 billion, the stock trades at about 8 times analysts’ forward estimates. Trailing 12-month results still show a loss, so the trailing P/E is not meaningful, while the third quarter itself was profitable."
+ ],
+ "bull": "Oil prices hold and Canadian growth delivers.",
+ "bear": "Oil prices fall or heavy oil discounts widen."
 }

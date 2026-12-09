@@ -1,35 +1,46 @@
 {
  "t": "CXW",
- "what": "CoreCivic owns and operates private prisons, detention centers and residential reentry centers in the US, and leases facilities to government agencies.",
- "customers": "Federal agencies such as Immigration and Customs Enforcement (ICE) and the US Marshals, and state and local governments.",
+ "what": "CoreCivic owns and operates prisons, detention centers and residential reentry facilities, and leases properties to government agencies. Its main customers are US Immigration and Customs Enforcement (ICE), the US Marshals Service and state governments.",
+ "customers": "Federal agencies such as ICE and the US Marshals Service, plus state and local governments.",
  "money": [
   [
-   "Safety (correctional and detention)",
-   "nearly all",
-   "Payments per bed or person held"
+   "Safety and community facilities",
+   "most of revenue",
+   "Prisons, detention and reentry centers"
   ],
   [
-   "Properties and community",
-   "smaller",
-   "Leased facilities and reentry centers"
+   "Federal customers",
+   "about 53% of revenue",
+   "ICE and the US Marshals Service"
   ],
   [
    "Revenue",
-   "$2.21 billion",
-   "Year 2025, up from $1.96 billion in 2024; net income $117 million"
+   "$744.1 million",
+   "Third quarter of 2026, up 28%"
   ]
  ],
- "moat": "Large, available facilities that would be costly and slow for governments to build themselves.",
+ "moat": "A large portfolio of secure facilities that would be costly and slow for governments to replace.",
  "rivals": [
-  "GEO Group|GEO",
-  "Management & Training Corporation"
+  "The GEO Group|GEO"
  ],
  "risks": [
-  "Depends on federal immigration policy and contracts",
-  "Political opposition to private prisons",
-  "Lawsuits and scrutiny over conditions",
-  "Contracts can be cancelled"
+  "Changes in government immigration and detention policy",
+  "Contract changes after facility sales",
+  "Political and reputational risks",
+  "Customer concentration"
  ],
- "watch": "ICE detention demand, new contracts, occupancy and debt reduction.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher occupancy",
+  "Debt repayment and buybacks",
+  "Healthcare services acquisition"
+ ],
+ "watch": "Occupancy, government contracts, normalized FFO and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "CoreCivic’s third quarter was transformed by facility sales. It sold four detention facilities to the federal government for $2.2 billion, booking a $1.77 billion gain, which lifted net income to $1.34 billion, or $14.49 a share. Adjusted EPS was $0.49 and occupancy rose to 84%.",
+  "The company used the proceeds to repay more than $700 million of debt and start a $500 million accelerated share repurchase. Revenue rose 28% to $744.1 million, helped by higher occupancy and a pharmacy business acquired in April.",
+  "At about $31 a share and a market value near $2.7 billion, the stock trades at about 14 times analysts’ forward estimates. The trailing P/E of about 2 is meaningless because it includes the one-time gain from the facility sales."
+ ],
+ "bull": "Higher occupancy and buybacks lift per-share earnings.",
+ "bear": "Policy changes reduce demand for detention."
 }

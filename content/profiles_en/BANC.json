@@ -1,37 +1,48 @@
 {
  "t": "BANC",
- "what": "Banc of California is the holding company for Banc of California, one of the largest banks based in California, which merged with PacWest Bancorp in 2023. It serves businesses, real estate investors and consumers across California and other western states.",
- "customers": "Businesses, real estate borrowers, venture-backed companies and consumers.",
+ "what": "Banc of California is one of the largest banks based in California, serving businesses, real estate investors and private clients. It merged with PacWest in 2023.",
+ "customers": "Commercial businesses, real estate investors, entertainment and venture-backed companies, and affluent clients in California.",
  "money": [
   [
    "Net interest income",
-   "nearly all",
-   "Commercial, real estate and other loans"
+   "most of revenue",
+   "$272.4 million in the third quarter of 2026"
   ],
   [
-   "Fees",
-   "smaller",
-   "Deposit and banking fees"
+   "Net interest margin",
+   "3.34%",
+   "Up 21 basis points from the second quarter"
   ],
   [
-   "Revenue",
-   "$1.12 billion",
-   "Year 2025, up from $1.00 billion in 2024; net income $229 million"
+   "Diluted EPS",
+   "$0.46",
+   "Third quarter of 2026, up 21%"
   ]
  ],
- "moat": "Scale among California-based banks after the PacWest merger.",
+ "moat": "A large California business banking franchise with low-cost commercial deposits.",
  "rivals": [
   "East West Bancorp|EWBC",
-  "Western Alliance|WAL",
-  "CVB Financial|CVBF",
-  "City National"
+  "Cathay General Bancorp|CATY",
+  "Western Alliance Bancorporation|WAL"
  ],
  "risks": [
-  "Commercial real estate loans",
-  "Deposit costs",
-  "Credit quality",
-  "Interest rate changes"
+  "Commercial real estate exposure",
+  "Falling tangible book value after the repositioning",
+  "Deposit competition",
+  "California economy"
  ],
- "watch": "Net interest margin, deposit mix, credit quality and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher margins after selling low-yielding assets",
+  "Cost control",
+  "Payments and private banking growth"
+ ],
+ "watch": "Margin, earnings per share, credit and tangible book value.",
+ "updated": "2026-12",
+ "view": [
+  "Banc of California returned to strong profits after a costly second quarter. Third-quarter diluted EPS was $0.46, up 21% from a year earlier, and net interest income rose 9% from the second quarter to $272.4 million as the margin widened to 3.34%.",
+  "In the second quarter it sold low-yielding securities and loans, taking $256.7 million of securities losses and a $161.8 million credit provision, which is why its trailing 12-month results show a loss.",
+  "At about $15.50 a share and a market value near $2.4 billion, the stock trades at about 8 times analysts’ forward estimates, with a dividend yield of about 3%. Tangible book value per share fell to $16.09."
+ ],
+ "bull": "The repositioning lifts profits and returns.",
+ "bear": "Credit problems or deposit costs hurt results."
 }

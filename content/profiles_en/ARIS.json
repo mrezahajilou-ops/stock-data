@@ -1,32 +1,48 @@
 {
  "t": "ARIS",
- "what": "Aris Mining is a gold producer focused on the Americas. It runs the Segovia and Marmato operations in Colombia and is developing the Soto Norte project in Colombia and the Toroparu project in Guyana.",
- "customers": "Refiners and gold buyers.",
+ "what": "Aris Mining is a gold miner with two operating mines in Colombia, Segovia and Marmato, and development projects including Soto Norte in Colombia and Toroparu in Guyana.",
+ "customers": "Gold refiners and buyers in global gold markets.",
  "money": [
   [
-   "Gold sales",
-   "nearly all",
-   "Gold from Segovia and Marmato"
+   "Segovia",
+   "most of production",
+   "63.4 thousand ounces in the third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$928 million",
-   "Year 2025, up from $511 million in 2024; net income $78 million"
+   "Marmato",
+   "smaller, expanding",
+   "New plant starting in late 2026"
+  ],
+  [
+   "Gold revenue",
+   "$287 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "High-grade underground mines at Segovia and a pipeline of large projects.",
+ "moat": "High-grade underground gold mines and a pipeline of growth projects.",
  "rivals": [
   "B2Gold|BTG",
   "Equinox Gold|EQX",
-  "Coeur Mining|CDE",
-  "Hecla Mining|HL"
+  "IAMGOLD|IAG"
  ],
  "risks": [
-  "Security and permitting risks in Colombia",
-  "Results depend on the gold price",
-  "Large projects need funding and permits",
-  "Informal miners on its concessions"
+  "Gold price swings",
+  "Operating and security risks in Colombia",
+  "Rising mining costs",
+  "Project execution"
  ],
- "watch": "Production growth, Marmato expansion, Soto Norte permits and the gold price.",
- "updated": "2026-12"
+ "opportunities": [
+  "Marmato expansion",
+  "Target of about 500,000 ounces a year",
+  "High gold prices"
+ ],
+ "watch": "Gold production, costs, gold prices and project milestones.",
+ "updated": "2026-12",
+ "view": [
+  "Aris Mining is benefiting from very high gold prices. Third-quarter gold production was 69.3 thousand ounces, slightly down from the second quarter because of a planned plant shutdown, but year-to-date production rose 16% and adjusted EBITDA reached $535 million for nine months.",
+  "It sold gold at an average of about $4,205 an ounce in the quarter. The Marmato expansion plant is expected to pour first gold in the fourth quarter, and the company aims for about 500,000 ounces a year once its expansions ramp up.",
+  "At about $15 a share and a market value near $3.0 billion, the stock trades at about 6 times analysts’ forward estimates and about 10 times trailing earnings, typical for a mid-sized miner in Latin America."
+ ],
+ "bull": "Expansions lift production while gold prices stay high.",
+ "bear": "Gold prices fall or projects are delayed."
 }

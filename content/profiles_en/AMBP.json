@@ -1,36 +1,48 @@
 {
  "t": "AMBP",
- "what": "Ardagh Metal Packaging makes aluminum beverage cans and ends, holding the No. 2 or No. 3 position in Europe, the US and Brazil.",
- "customers": "Beer, soft drink, energy drink, sparkling water and other beverage companies.",
+ "what": "Ardagh Metal Packaging makes aluminium beverage cans for drinks companies in Europe and the Americas, including North America and Brazil. It is controlled by the Ardagh Group.",
+ "customers": "Beer, soft drink, energy drink, sparkling water and other beverage brands.",
  "money": [
   [
-   "Europe",
-   "large",
-   "Beverage cans in Europe"
+   "Americas",
+   "about 60% of revenue",
+   "North America and Brazil"
   ],
   [
-   "Americas",
-   "large",
-   "Beverage cans in the US and Brazil"
+   "Europe",
+   "about 40%",
+   "Shipments up 6% in the third quarter of 2026"
   ],
   [
    "Revenue",
-   "$5.50 billion",
-   "Year 2025, up from $4.91 billion in 2024; net income $11 million"
+   "$1.69 billion",
+   "Third quarter of 2026, up 19%"
   ]
  ],
- "moat": "Large can plants close to big beverage customers, with long supply contracts.",
+ "moat": "Large, efficient can plants near major customers and long-term supply contracts.",
  "rivals": [
   "Ball|BALL",
   "Crown Holdings|CCK",
-  "Silgan|SLGN"
+  "Silgan Holdings|SLGN"
  ],
  "risks": [
-  "Very high debt at the company and its parent",
-  "Aluminum costs (mostly passed through)",
-  "Beverage volume trends",
-  "Brazil and European demand"
+  "High debt and negative shareholder equity",
+  "Contract price resets in the Americas",
+  "Aluminium cost swings, mostly passed through",
+  "Control by the Ardagh Group"
  ],
- "watch": "Shipments, EBITDA growth, debt and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Cans gaining share from plastic and glass",
+  "New can lines in the UK and Spain",
+  "High dividend"
+ ],
+ "watch": "Shipments, adjusted EBITDA, leverage and the dividend.",
+ "updated": "2026-12",
+ "view": [
+  "Ardagh Metal Packaging had a solid third quarter. Revenue rose 19% to $1.69 billion, largely from higher aluminium costs passed to customers, while shipments rose 2% and adjusted EBITDA rose 2% to $213 million, above its guidance. Europe grew strongly while the Americas declined slightly.",
+  "Management raised 2026 adjusted EBITDA guidance to $785 million to $795 million and is adding two new can lines in existing European plants. It kept its quarterly dividend of 10 cents a share.",
+  "At about $4.45 a share and a market value near $2.7 billion, the stock trades at about 9 times EV/EBITDA, with a dividend yield of about 9%. The company carries about $4.3 billion of debt and has negative book equity, so the high yield comes with high leverage."
+ ],
+ "bull": "Can demand grows and leverage falls.",
+ "bear": "Debt and price resets squeeze cash for dividends."
 }

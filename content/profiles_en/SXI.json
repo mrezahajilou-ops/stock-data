@@ -1,36 +1,48 @@
 {
  "t": "SXI",
- "what": "Standex International is a diversified industrial manufacturer with four segments: electronics (sensors, magnetics and relays), aerospace and defense components, scientific refrigeration for labs and pharmacies, and engraving and hydraulics.",
- "customers": "Industrial, automotive, grid, aerospace, defense and healthcare customers.",
+ "what": "Standex International is a diversified industrial manufacturer. Its largest business makes electronic components such as sensors, relays, magnetics and power transformers, and it also makes engraving and texturing products, engineered parts and scientific equipment.",
+ "customers": "Makers of electrical grid equipment, cars, aircraft, industrial machinery, medical devices and laboratories.",
  "money": [
   [
    "Electronics",
-   "the largest part",
-   "Sensors, magnetics and relays"
+   "about 60% of sales",
+   "$140.5 million in the quarter to September 2026, up 27%"
   ],
   [
-   "Engraving, scientific, A&D and hydraulics",
-   "large",
-   "Other engineered products"
+   "Engraving, Engineering Technologies and other",
+   "about 31%",
+   "Mold texturing and specialty engineered parts"
   ],
   [
-   "Revenue",
-   "$892 million",
-   "Fiscal year to June 2026, up from $790 million; net income $105 million"
+   "Scientific",
+   "about 9%",
+   "Laboratory refrigeration and equipment"
   ]
  ],
- "moat": "Custom-engineered parts with high switching costs in niche markets.",
+ "moat": "Custom-engineered components qualified into customers’ products and exposure to fast-growing markets such as power grids.",
  "rivals": [
   "Amphenol|APH",
-  "Littelfuse|LFUS",
-  "TE Connectivity|TEL"
+  "TE Connectivity|TEL",
+  "Littelfuse|LFUS"
  ],
  "risks": [
-  "Industrial cycles",
+  "Industrial demand cycles",
   "Integration of acquisitions",
-  "Customer concentration in some units",
-  "Currency moves"
+  "Customer and end-market concentration in electronics",
+  "Currency swings"
  ],
- "watch": "Electronics growth in grid and power, margins and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Grid and electrification demand",
+  "Record order backlog",
+  "Target of more than $1.1 billion sales by fiscal 2028"
+ ],
+ "watch": "Orders, organic growth, adjusted operating margin and EPS.",
+ "updated": "2026-12",
+ "view": [
+  "Standex is growing faster after reshaping its portfolio toward electronics. In its fiscal first quarter to September 2026, sales rose 7% to a record $232.6 million, adjusted EPS rose 21% to $2.41 and GAAP EPS was $1.98. Electronics sales rose 27%, with organic growth of about 30%.",
+  "Orders reached a record of about $273 million, a book-to-bill ratio of 1.17, and management raised its fiscal 2027 outlook. The board also approved a new $100 million share buyback program.",
+  "At about $219 a share and a market value near $2.6 billion, the stock trades at about 19 times analysts’ forward estimates and about 23 times trailing GAAP earnings, with a small dividend yield of under 1%."
+ ],
+ "bull": "Electronics growth and margin gains continue.",
+ "bear": "Industrial demand weakens and orders slow."
 }

@@ -1,42 +1,48 @@
 {
  "t": "NMRK",
- "what": "Newmark Group is a commercial real estate services firm. It arranges property sales and financing (including government-agency multifamily loans), represents landlords and tenants in leasing, services and manages commercial mortgages, and provides property and facilities management and valuation.",
- "customers": "Institutional investors, property owners, lenders and companies that rent space.",
+ "what": "Newmark Group is a commercial real estate services firm that advises on property leasing, sales and financing, and manages and services properties and loans for investors and corporations.",
+ "customers": "Property owners, investors, lenders and corporate occupiers of office, industrial, data center and other properties.",
  "money": [
   [
-   "Capital markets",
-   "large",
-   "Investment sales and debt placement"
+   "Leasing",
+   "about a third of revenue",
+   "$308.7 million in the third quarter of 2026, up 27%"
   ],
   [
-   "Leasing",
-   "large",
-   "Commissions for landlord and tenant work"
+   "Capital markets",
+   "investment sales and financing",
+   "Down 4.4% in the quarter"
   ],
   [
    "Management and servicing",
-   "large",
-   "Property management, loan servicing and valuation"
-  ],
-  [
-   "Revenue",
-   "$3.29 billion",
-   "Year 2025, up from $2.74 billion in 2024; net income $126 million"
+   "recurring revenue",
+   "Up 18.3%"
   ]
  ],
- "moat": "A large team of top brokers and a growing loan-servicing portfolio that provides steady fees.",
+ "moat": "Strong positions in leasing and capital markets and a growing recurring services business.",
  "rivals": [
-  "CBRE|CBRE",
+  "CBRE Group|CBRE",
   "Jones Lang LaSalle|JLL",
-  "Cushman & Wakefield|CWK",
-  "Marcus & Millichap|MMI"
+  "Cushman & Wakefield|CWK"
  ],
  "risks": [
-  "Deal volumes drop when interest rates rise",
-  "Office leasing weakness",
-  "Retaining top brokers",
-  "Related-party ties with Cantor Fitzgerald"
+  "Commercial real estate deal cycles",
+  "Interest rate volatility",
+  "Leadership change as CEO Barry Gosin steps down",
+  "Debt"
  ],
- "watch": "Capital markets volume, leasing revenue, margins and servicing portfolio growth.",
- "updated": "2026-12"
+ "opportunities": [
+  "Data center and AI-related leasing",
+  "Recurring management and servicing revenue",
+  "Buybacks"
+ ],
+ "watch": "Revenue, adjusted EPS, deal activity and guidance.",
+ "updated": "2026-12",
+ "view": [
+  "Newmark reported record third-quarter revenue but cut its outlook. Revenue rose 12.7% to $973.2 million and adjusted EPS rose 14% to $0.48, while GAAP EPS was $0.27. Leasing had its best third quarter ever, but capital markets revenue fell.",
+  "Management lowered 2026 guidance to adjusted EPS of $1.80 to $1.90, citing uncertain timing of deals, and said 2027 earnings could be roughly flat. CEO Barry Gosin plans to step down at year-end. The company bought back $59.4 million of shares in the quarter.",
+  "At about $11 a share and a market value near $2.6 billion, the stock trades at about 6 times analysts’ forward adjusted estimates and about 13 times trailing GAAP earnings, with a dividend yield of about 2%."
+ ],
+ "bull": "Leasing strength and recurring revenue keep earnings growing.",
+ "bear": "Deal activity weakens further."
 }

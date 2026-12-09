@@ -1,36 +1,48 @@
 {
  "t": "IMAX",
- "what": "IMAX is a Canadian entertainment technology company. It provides large-format theater systems, remasters films and other content into the IMAX format, and earns a share of box office from IMAX screens worldwide; it owns about 72% of IMAX China.",
- "customers": "Movie theater chains, film studios and streaming companies, and event content producers.",
+ "what": "IMAX licenses its large-format theater systems and film technology to cinema operators worldwide and earns a share of box office from films shown in IMAX. It also makes cameras and works with studios on films shot for IMAX.",
+ "customers": "Cinema chains, film studios and streaming companies, and moviegoers who pay premium prices.",
  "money": [
   [
-   "Content solutions",
-   "large",
-   "Box office share from films shown in IMAX"
+   "Content Solutions",
+   "about half of revenue",
+   "Box office share from IMAX releases"
   ],
   [
-   "Technology products and services",
-   "large",
-   "Theater systems sales, leases and maintenance"
+   "Technology Products and Services",
+   "about half",
+   "$77.3 million in the third quarter of 2026, up 28%"
   ],
   [
    "Revenue",
-   "$410 million",
-   "Year 2025, up from $352 million in 2024; net income $35 million"
+   "$174.6 million",
+   "Third quarter of 2026, up 64%"
   ]
  ],
- "moat": "A premium brand with filmmakers and audiences and a global network of more than 1,700 screens.",
+ "moat": "A premium brand, proprietary technology and close ties with leading filmmakers.",
  "rivals": [
-  "Dolby Cinema|DLB",
-  "Cinemark (XD)|CNK",
-  "AMC Entertainment|AMC"
+  "Cinemark Holdings|CNK",
+  "AMC Entertainment|AMC",
+  "Dolby Laboratories|DLB"
  ],
  "risks": [
-  "Depends on blockbuster film releases",
-  "China box office swings",
-  "Theater industry finances",
-  "Streaming changes film windows"
+  "Dependence on a few blockbuster films",
+  "Box office cycles",
+  "China market risk",
+  "Theater closures"
  ],
- "watch": "Box office in IMAX, new screen signings, China and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record box office in 2026",
+  "More films shot with IMAX cameras",
+  "Network expansion"
+ ],
+ "watch": "Box office, system installations, adjusted EBITDA and the film slate.",
+ "updated": "2026-12",
+ "view": [
+  "IMAX had the best quarter in its history. Its network took in a record $712 million of global box office in the third quarter, up 94%, led by Christopher Nolan’s The Odyssey with $538 million in IMAX alone. Revenue rose 64% to $174.6 million, adjusted EBITDA rose 133% to $120.9 million and adjusted EPS was $2.21.",
+  "Management raised its 2026 adjusted EBITDA margin guidance to about 50% and expects full-year box office well above $1.4 billion. It installed 32 systems in the quarter.",
+  "At about $49 a share and a market value near $2.7 billion, the stock trades at about 21 times trailing earnings but about 24 times analysts’ forward estimates, because analysts expect lower earnings in 2027 after a record film year."
+ ],
+ "bull": "A strong film slate keeps box office high.",
+ "bear": "Fewer hits cause box office to fall back."
 }

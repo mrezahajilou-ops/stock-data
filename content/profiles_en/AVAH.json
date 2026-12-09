@@ -1,42 +1,48 @@
 {
  "t": "AVAH",
- "what": "Aveanna Healthcare provides home care in the US: private-duty nursing for medically fragile children and adults, home health and hospice for seniors, and medical solutions such as enteral nutrition supplies.",
- "customers": "Patients and families, paid mostly by Medicaid, Medicaid managed care plans and Medicare.",
+ "what": "Aveanna Healthcare provides home-based care, mainly private duty nursing for medically fragile children and adults, plus home health, hospice and medical supply services.",
+ "customers": "Patients with complex medical needs, paid mostly by state Medicaid programs and managed care plans.",
  "money": [
   [
-   "Private duty services",
-   "the largest part",
-   "Home nursing for medically complex children and adults"
+   "Private Duty Services",
+   "the largest segment",
+   "Nursing care at home, mostly for children"
   ],
   [
-   "Home health and hospice",
-   "smaller",
-   "Medicare home health and hospice"
-  ],
-  [
-   "Medical solutions",
-   "smaller",
-   "Enteral nutrition and supplies"
+   "Home Health and Hospice",
+   "growing",
+   "Care for older adults"
   ],
   [
    "Revenue",
-   "$2.43 billion",
-   "Year 2025, up from $2.03 billion in 2024; net income $225 million"
+   "$695.5 million",
+   "Third quarter of 2026, up 11.8%"
   ]
  ],
- "moat": "The largest provider of pediatric home nursing in the US, with relationships with state Medicaid programs.",
+ "moat": "One of the largest US providers of pediatric home nursing, with partnerships with preferred payers.",
  "rivals": [
   "Addus HomeCare|ADUS",
-  "Amedisys",
-  "Option Care Health|OPCH",
-  "Enhabit"
+  "BrightSpring Health Services|BTSG",
+  "Enhabit|EHAB"
  ],
  "risks": [
-  "Depends on Medicaid rates set by states",
-  "Nurse shortages and wage costs",
-  "High debt",
-  "Medicaid funding cuts"
+  "Dependence on Medicaid reimbursement rates",
+  "Nurse wages and shortages",
+  "High debt: about $1.5 billion",
+  "Regulatory and legal matters"
  ],
- "watch": "Medicaid rate increases, caregiver hiring, margins and debt reduction.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher state reimbursement rates",
+  "Growing demand for home-based care",
+  "Falling leverage"
+ ],
+ "watch": "Revenue, adjusted EBITDA, reimbursement rates and debt.",
+ "updated": "2026-12",
+ "view": [
+  "Aveanna is growing profits quickly. Third-quarter revenue rose 11.8% to $695.5 million, net income rose to $45.5 million from $14.1 million and adjusted EBITDA rose 25% to a record $100.1 million. Management raised 2026 guidance for the third straight quarter.",
+  "Revenue growth has slowed each quarter this year, while margins have improved thanks to better reimbursement rates from states and payers. Year-to-date free cash flow was $141.2 million, helping reduce leverage.",
+  "At about $12 a share and a market value near $2.7 billion, the stock trades at about 14 times analysts’ forward estimates. The trailing P/E of about 9 is lower, which suggests that trailing GAAP profit includes items analysts do not expect to repeat."
+ ],
+ "bull": "Better rates and growth keep lifting profits.",
+ "bear": "Medicaid cuts or labor costs squeeze margins."
 }

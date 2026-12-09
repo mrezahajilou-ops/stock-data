@@ -1,37 +1,48 @@
 {
  "t": "IPGP",
- "what": "IPG Photonics makes fiber lasers and laser systems used to cut, weld, mark and process materials, plus lasers for medical, scientific, defense and other uses. It produces most key components itself.",
- "customers": "Machine tool builders and manufacturers in automotive, battery, electronics and general industry, worldwide.",
+ "what": "IPG Photonics makes high-power fiber lasers and laser systems used for cutting, welding, 3D printing, semiconductor processing, medical and defense applications.",
+ "customers": "Industrial manufacturers, machine builders, chipmakers, medical device makers and defense contractors.",
  "money": [
   [
-   "Materials processing",
-   "the largest part",
-   "High-power lasers for cutting and welding"
+   "Industrial Solutions",
+   "83% of revenue",
+   "Cutting, welding and additive manufacturing"
   ],
   [
-   "Other applications",
-   "smaller",
-   "Medical, micro-processing, defense and science"
+   "Advanced Solutions",
+   "17%",
+   "Semiconductor, medical and defense, up 33%"
   ],
   [
    "Revenue",
-   "$1.00 billion",
-   "Year 2025; net income $31 million, after a 2024 loss"
+   "$287.5 million",
+   "Third quarter of 2026, up 15%"
   ]
  ],
- "moat": "Vertical integration that gives cost and performance advantages in high-power fiber lasers.",
+ "moat": "Leading fiber laser technology, in-house component production and a strong net cash balance sheet.",
  "rivals": [
   "Coherent|COHR",
-  "Trumpf",
-  "Raycus",
-  "nLIGHT|LASR"
+  "nLight|LASR",
+  "MKS Inc.|MKSI"
  ],
  "risks": [
-  "Chinese competitors have cut prices sharply",
-  "Industrial demand is cyclical",
-  "Exposure to China",
-  "Currency moves"
+  "Industrial demand cycles",
+  "Competition from Chinese laser makers",
+  "Trade restrictions",
+  "Low margins compared with the past"
  ],
- "watch": "Orders, gross margin, growth in new applications and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Welding and battery manufacturing",
+  "Defense and medical growth",
+  "Lumibird Medical acquisition"
+ ],
+ "watch": "Revenue growth, gross margin, guidance and acquisitions.",
+ "updated": "2026-12",
+ "view": [
+  "IPG Photonics is growing again. Third-quarter revenue rose 15% to $287.5 million, its fourth straight quarter of double-digit growth, and adjusted EPS rose to $0.61 from $0.35. Net income was $20 million and the gross margin improved to 40.7%.",
+  "North American sales rose 33%, led by welding and defense. The company has $926 million of cash and short-term investments and no debt, and expects to close its purchase of Lumibird Medical in the fourth quarter.",
+  "At about $64 a share and a market value near $2.7 billion, the stock trades at about 31 times analysts’ forward estimates. The trailing P/E of about 68 reflects impairment and litigation costs earlier in the year."
+ ],
+ "bull": "Growth continues and margins recover.",
+ "bear": "Industrial demand slows and Chinese competition intensifies."
 }

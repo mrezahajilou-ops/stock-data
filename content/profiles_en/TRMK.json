@@ -1,37 +1,48 @@
 {
  "t": "TRMK",
- "what": "Trustmark is a bank holding company based in Jackson, Mississippi. Trustmark National Bank serves customers in Mississippi, Alabama, Florida, Tennessee and Texas, with mortgage banking, wealth management and insurance businesses.",
- "customers": "Consumers, businesses and public entities in the Southeast and Texas.",
+ "what": "Trustmark is a regional bank based in Jackson, Mississippi, with branches in Mississippi, Alabama, Florida, Tennessee and Texas, plus wealth management and insurance services.",
+ "customers": "Consumers, businesses and public entities in the southern US.",
  "money": [
   [
    "Net interest income",
-   "the largest part",
-   "Commercial, real estate and consumer loans"
+   "about 82% of revenue",
+   "$170.6 million in the third quarter of 2026"
   ],
   [
-   "Fees",
-   "large",
-   "Mortgage banking, wealth management and service fees"
+   "Fee income",
+   "the rest",
+   "Wealth management, mortgage and service charges"
   ],
   [
-   "Revenue",
-   "$800 million",
-   "Year 2025; net income $224 million"
+   "Loans",
+   "$13.9 billion",
+   "Up 2.4% from a year earlier"
   ]
  ],
- "moat": "A long-established franchise and leading deposit share in Mississippi.",
+ "moat": "A long-standing franchise in Mississippi with excellent credit quality.",
  "rivals": [
-  "Renasant|RNST",
   "Hancock Whitney|HWC",
-  "Cadence Bank",
-  "Regions|RF"
+  "Renasant|RNST",
+  "Cadence Bank|CADE"
  ],
  "risks": [
-  "Slow-growing home markets",
-  "Commercial real estate loans",
-  "Interest rate changes",
-  "Mortgage banking swings"
+  "Slow loan growth",
+  "Rising deposit costs",
+  "Regional economy",
+  "Interest rate changes"
  ],
- "watch": "Loan growth, margins, credit quality and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher margin after a securities restructuring",
+  "Strong credit quality",
+  "Buybacks"
+ ],
+ "watch": "Margin, loan growth, deposits and credit.",
+ "updated": "2026-12",
+ "view": [
+  "Trustmark reported net income of $58.1 million, or $1.00 a share, in the third quarter, up from $0.94 a year earlier. Two one-off items cancelled each other out: a $61.5 million gain from selling and leasing back 34 branches and a $61.5 million loss from selling low-yielding securities.",
+  "The bank reinvested about $629 million from securities yielding 1.4% into new ones yielding about 5%, and expects its net interest margin to rise to about 4% in the fourth quarter from 3.84%. Credit quality is excellent, with net charge-offs of only 0.03% of loans.",
+  "At about $41 a share and a market value near $2.4 billion, the stock trades at about 10 times trailing earnings and about 10 times analysts’ forward estimates, with a dividend yield of about 2.4%."
+ ],
+ "bull": "The higher margin lifts earnings in 2027.",
+ "bear": "Loans shrink and deposit costs rise."
 }

@@ -1,42 +1,48 @@
 {
  "t": "EEFT",
- "what": "Euronet Worldwide runs payment networks: one of the largest independent ATM networks in Europe and other regions, epay prepaid and payments processing, and money transfer through Ria, Xe and IME.",
- "customers": "Banks, retailers, mobile operators, travelers and migrants sending money home.",
+ "what": "Euronet Worldwide runs ATM networks and payment processing, sells prepaid mobile and digital content through retailers, and provides cross-border money transfers through Ria and Xe.",
+ "customers": "Banks, retailers, consumers sending money abroad, and businesses making international payments.",
  "money": [
   [
-   "Money transfer",
-   "the largest part",
-   "Ria, Xe and IME remittances"
+   "Cross-Border Payments (Ria, Xe)",
+   "the largest segment",
+   "Digital transactions up 34% in the third quarter of 2026"
   ],
   [
-   "Electronic funds transfer",
-   "large",
-   "ATMs, card processing and merchant services"
+   "Payments Infrastructure",
+   "ATMs and processing",
+   "Formerly EFT Processing"
   ],
   [
    "epay",
-   "smaller",
-   "Prepaid and digital payments"
-  ],
-  [
-   "Revenue",
-   "$4.24 billion",
-   "Year 2025; net income $310 million"
+   "prepaid and digital content",
+   "Solid quarter"
   ]
  ],
- "moat": "A large international ATM and money transfer network that is hard to replicate.",
+ "moat": "A global payments network across many countries and channels.",
  "rivals": [
   "Western Union|WU",
-  "Intermex|IMXI",
-  "Remitly|RELY",
-  "NCR Atleos|NATL"
+  "Remitly Global|RELY",
+  "PayPal|PYPL"
  ],
  "risks": [
-  "Remittance taxes and immigration policy",
-  "Cash use is falling",
-  "Tourism trends affect ATM revenue",
-  "Currency moves"
+  "US immigration policy reducing money transfers",
+  "ATM fee regulation in Europe",
+  "Currency swings",
+  "Competition from digital rivals"
  ],
- "watch": "Money transfer volumes, ATM transactions in Europe, margins and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Digital money transfer growth",
+  "Buybacks",
+  "Card-based payments growth"
+ ],
+ "watch": "Revenue, adjusted EPS, money transfer volumes and guidance.",
+ "updated": "2026-12",
+ "view": [
+  "Euronet’s growth has slowed. Third-quarter revenue rose 1% to $1.16 billion and adjusted EPS fell 2% to $3.55, below expectations, as US immigration policy and economic pressures hurt the Cross-Border Payments segment. Digital transactions in that segment still rose 34%.",
+  "Management said results were below its expectations and its historical performance, and expects 2027 growth toward the lower end of its 10% to 15% framework. It continued to buy back shares.",
+  "At about $67 a share and a market value near $2.5 billion, the stock trades at about 7 times analysts’ forward adjusted estimates and about 11 times trailing GAAP earnings, a low multiple that reflects the slowdown."
+ ],
+ "bull": "Digital growth and buybacks restore earnings growth.",
+ "bear": "Money transfer volumes keep falling."
 }

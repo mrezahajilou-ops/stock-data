@@ -1,31 +1,48 @@
 {
  "t": "RCUS",
- "what": "Arcus Biosciences is a biotech developing cancer and inflammation drugs, with partner Gilead. Its late-stage programs include domvanalimab with zimberelimab (immunotherapy) for gastric cancer and casdatifan (a HIF-2 alpha inhibitor) for kidney cancer.",
- "customers": "No approved products; Gilead and other partners share development and commercial rights.",
+ "what": "Arcus Biosciences is a clinical-stage biotech company developing cancer and immunology drugs. Its lead drug is casdatifan, a HIF-2 alpha inhibitor for kidney cancer, and it works with Gilead Sciences on several programs.",
+ "customers": "Future patients with kidney cancer and other cancers; today its revenue comes from partners’ collaboration and milestone payments.",
  "money": [
   [
-   "Collaboration revenue",
-   "nearly all",
-   "Payments from Gilead and others"
+   "Casdatifan",
+   "the lead program",
+   "Phase 3 trials in kidney cancer"
   ],
   [
-   "Revenue",
-   "$247 million",
-   "Year 2025; net loss $353 million"
+   "Collaboration revenue",
+   "small and uneven",
+   "$9 million in the third quarter of 2026"
+  ],
+  [
+   "Cash",
+   "$694 million",
+   "September 2026, plus $288 million raised in October"
   ]
  ],
- "moat": "Its partnership with Gilead and in-house small-molecule discovery.",
+ "moat": "A promising kidney cancer drug with data across several lines of treatment and a strong partner.",
  "rivals": [
-  "Merck (Welireg)|MRK",
-  "Bristol Myers Squibb|BMY",
-  "Roche"
+  "Merck & Co.|MRK",
+  "Exelixis|EXEL",
+  "Bristol-Myers Squibb|BMY"
  ],
  "risks": [
-  "Its value depends on Phase 3 results",
-  "TIGIT immunotherapies have disappointed elsewhere",
+  "Clinical trial results",
+  "Competition from Merck’s approved HIF-2 alpha drug",
   "Large losses",
-  "Reliance on Gilead"
+  "Dilution from share sales"
  ],
- "watch": "Phase 3 readouts for casdatifan and the gastric cancer program, Gilead decisions and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "Casdatifan approval across lines of kidney cancer treatment",
+  "Phase 3 PEAK-1 results expected in 2028",
+  "Immunology pipeline"
+ ],
+ "watch": "Trial results, cash runway and regulatory milestones.",
+ "updated": "2026-12",
+ "view": [
+  "Arcus is now built around casdatifan. In October 2026 it reported data across first-line, second-line and late-line kidney cancer, including a median overall survival of 35 months in 121 late-line patients treated with casdatifan alone. These are single-arm results, not randomized comparisons.",
+  "The third-quarter net loss narrowed to $128 million, and revenue fell 65% to $9 million. With $694 million of cash at quarter-end plus $288 million raised in October, management expects to fund operations into 2029.",
+  "At about $18 a share and a market value near $2.6 billion, the company has no meaningful profits, so its value depends almost entirely on casdatifan’s trial results and eventual sales."
+ ],
+ "bull": "Casdatifan succeeds in Phase 3 and becomes a standard treatment.",
+ "bear": "Trials disappoint or competition limits sales."
 }

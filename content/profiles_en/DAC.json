@@ -1,36 +1,48 @@
 {
  "t": "DAC",
- "what": "Danaos owns containerships that it charters to large liner companies, plus a growing fleet of Capesize dry bulk carriers. As of February 2026 it owned 75 containerships, with 27 more under construction, and 11 Capesize ships.",
- "customers": "Container shipping lines such as MSC, Maersk, CMA CGM and others, on multi-year charters.",
+ "what": "Danaos is one of the world’s largest independent owners of container ships, which it charters to major shipping lines on multi-year contracts. It also owns a growing fleet of dry bulk carriers.",
+ "customers": "Major container shipping lines, and charterers of dry bulk ships.",
  "money": [
   [
-   "Containership charters",
-   "nearly all",
-   "Long-term time charters"
+   "Container ships",
+   "most of revenue",
+   "$247.8 million in the third quarter of 2026"
   ],
   [
    "Dry bulk",
-   "small",
-   "Capesize charters"
+   "growing",
+   "Adjusted EBITDA $22.4 million in the quarter"
   ],
   [
-   "Revenue",
-   "$1.04 billion",
-   "Year 2025; net income $495 million"
+   "Contracted backlog",
+   "about $5.0 billion",
+   "Record level"
   ]
  ],
- "moat": "Long charters with large liner companies that lock in revenue for years.",
+ "moat": "Long-term charters with large shipping lines that lock in revenue for years.",
  "rivals": [
   "Global Ship Lease|GSL",
-  "Costamare|CMRE",
-  "Seaspan"
+  "ZIM Integrated Shipping|ZIM",
+  "Costamare|CMRE"
  ],
  "risks": [
-  "Charter rates fall when there are too many ships",
-  "Liner company financial health",
-  "Large newbuilding commitments",
-  "Trade disruptions"
+  "Container charter rates once contracts end",
+  "More ships returning to the Suez route as Red Sea traffic resumes",
+  "Ship orders and debt",
+  "Dry bulk volatility"
  ],
- "watch": "Contracted revenue backlog, newbuilding deliveries, charter renewals and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record contracted backlog",
+  "Strong Capesize dry bulk rates",
+  "Dividends and special dividends"
+ ],
+ "watch": "Backlog, charter rates, earnings and dividends.",
+ "updated": "2026-12",
+ "view": [
+  "Danaos had a strong third quarter. Revenue rose 9% to $284.3 million and adjusted EPS was $8.32, helped by new container ships and much higher dry bulk rates. Dry bulk adjusted EBITDA rose to $22.4 million from $9.1 million.",
+  "The contracted revenue backlog reached a record of about $5.0 billion. Management said Red Sea traffic could return to normal in early 2027, which would free up ships. The company paid a regular $1.00 quarterly dividend plus a special dividend.",
+  "At about $153 a share and a market value near $2.8 billion, the stock trades at about 5 times trailing earnings and about 6 times analysts’ forward estimates, typical of ship owners whose earnings depend on the shipping cycle."
+ ],
+ "bull": "Long-term charters keep cash flowing as the market stays firm.",
+ "bear": "Charter rates fall as ships return to the Suez route."
 }

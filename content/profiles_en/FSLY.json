@@ -1,36 +1,48 @@
 {
  "t": "FSLY",
- "what": "Fastly runs an edge cloud platform: a global network of servers that delivers websites, apps and video quickly, protects them against attacks with security tools such as web application firewalls and bot management, and lets developers run code at the edge.",
- "customers": "Media, ecommerce, technology and financial companies with large websites and apps.",
+ "what": "Fastly runs an edge cloud platform that speeds up and secures websites, apps and APIs through a global network, offering content delivery, security and edge computing services.",
+ "customers": "Media, e-commerce, technology and AI companies that need fast, secure delivery of content and applications.",
  "money": [
   [
-   "Network services",
-   "the largest part",
-   "Content delivery priced by usage"
+   "Network Services",
+   "about 73% of revenue",
+   "$138.0 million in the third quarter of 2026, up 16%"
   ],
   [
    "Security",
-   "growing",
-   "Web application and bot protection"
+   "about 24%",
+   "$44.7 million, up 32%"
   ],
   [
    "Revenue",
-   "$624 million",
-   "Year 2025, up from $544 million in 2024; net loss $122 million"
+   "$190.2 million",
+   "Third quarter of 2026, up 20%"
   ]
  ],
- "moat": "A programmable network that developers like, and long relationships with large media and tech customers.",
+ "moat": "A programmable, high-performance network favored by developers and large media customers.",
  "rivals": [
   "Cloudflare|NET",
-  "Akamai|AKAM",
-  "Amazon CloudFront|AMZN"
+  "Akamai Technologies|AKAM",
+  "Amazon.com|AMZN"
  ],
  "risks": [
-  "Large customers make up a big share of revenue",
-  "Price competition in content delivery",
-  "Still not profitable",
-  "Outages can damage trust"
+  "Customer concentration: top 10 customers are 39% of revenue",
+  "Price competition",
+  "GAAP losses",
+  "Sales leadership change"
  ],
- "watch": "Revenue growth, customer concentration, security product growth and the path to profit.",
- "updated": "2026-12"
+ "opportunities": [
+  "Security growth",
+  "AI-related traffic",
+  "Rising free cash flow"
+ ],
+ "watch": "Revenue growth, net retention, margins and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Fastly has returned to steady 20% growth. Third-quarter revenue rose 20% to a record $190.2 million, security revenue grew 32%, non-GAAP operating income more than doubled to $31.2 million and free cash flow was $25.2 million. The GAAP net loss narrowed to $11.3 million.",
+  "Net revenue retention rose to 119%, the highest since 2022, and management expects 2026 revenue of $744 million to $748 million. Growth is concentrated in its largest customers, whose revenue rose 46%.",
+  "At about $21 a share and a market value near $3.3 billion, the stock trades at about 30 times analysts’ forward estimates and about 4.6 times sales. It still reports GAAP losses."
+ ],
+ "bull": "Security and AI traffic keep growth and margins rising.",
+ "bear": "Large customers cut spending or prices fall."
 }

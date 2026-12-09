@@ -1,36 +1,48 @@
 {
  "t": "LCII",
- "what": "LCI Industries, through Lippert, makes components for recreational vehicles, boats, trailers, manufactured homes and other markets, such as chassis, axles, slide-out systems, windows, furniture, appliances and electronics, and sells aftermarket parts.",
- "customers": "RV and boat makers such as Thor and Winnebago, and RV owners and dealers through the aftermarket.",
+ "what": "LCI Industries, known as Lippert, makes components for recreational vehicles, boats, buses, trailers and manufactured homes, including chassis, windows, doors, furniture and slide-out systems, and sells replacement parts in the aftermarket. It is merging with Patrick Industries.",
+ "customers": "RV, marine and trailer manufacturers, and RV owners buying replacement parts.",
  "money": [
   [
-   "Original equipment",
+   "RV OEM",
    "the largest part",
-   "Components for RV, marine and other makers"
+   "Down 17% in the third quarter of 2026"
+  ],
+  [
+   "Adjacent industries",
+   "about 35% of sales",
+   "$342.4 million, up 7%"
   ],
   [
    "Aftermarket",
-   "smaller",
-   "Replacement parts and accessories"
-  ],
-  [
-   "Revenue",
-   "$4.12 billion",
-   "Year 2025, up from $3.74 billion in 2024; net income $188 million"
+   "growing",
+   "Up 6%"
   ]
  ],
- "moat": "A broad product line and close relationships with the largest RV makers.",
+ "moat": "Leading market share in RV components, scale and engineering capabilities.",
  "rivals": [
   "Patrick Industries|PATK",
-  "Dometic",
-  "Dexter"
+  "Fox Factory|FOXF",
+  "Dorman Products|DORM"
  ],
  "risks": [
-  "RV production is cyclical",
-  "Customer concentration",
-  "Steel and aluminum costs",
-  "Tariffs"
+  "RV demand cycles",
+  "Merger integration with Patrick",
+  "Tariffs and material costs",
+  "Customer concentration among RV makers"
  ],
- "watch": "RV wholesale shipments, content per unit, aftermarket growth and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "About $150 million of expected merger cost savings",
+  "Growth in marine and transportation",
+  "Aftermarket growth"
+ ],
+ "watch": "RV shipments, sales by market, margins and the merger.",
+ "updated": "2026-12",
+ "view": [
+  "LCI’s profits rose despite falling RV sales. Third-quarter net sales fell 4% to $992.5 million as RV OEM sales dropped 17%, but adjusted EPS rose 12% to $2.21 thanks to cost cuts. GAAP EPS fell to $2.05 from $2.55 because of merger costs and a one-off benefit a year earlier.",
+  "Shareholders approved the all-stock merger with Patrick Industries, which management expects to produce about $150 million of yearly cost savings within three years. October sales fell 10%.",
+  "At about $103 a share and a market value near $2.5 billion, the stock trades at about 13 times trailing and forward earnings, with a dividend yield of about 4.5%. Net debt is about 1.4 times adjusted EBITDA."
+ ],
+ "bull": "The merger delivers savings and RV demand recovers.",
+ "bear": "RV demand stays weak and integration disappoints."
 }

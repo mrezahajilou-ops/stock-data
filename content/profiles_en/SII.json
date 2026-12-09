@@ -1,32 +1,48 @@
 {
  "t": "SII",
- "what": "Sprott is a Canadian asset manager specializing in precious metals and critical materials. It runs physical trusts that hold gold, silver, platinum, palladium and uranium, plus ETFs and managed funds investing in mining companies.",
- "customers": "Individual and institutional investors buying its trusts, ETFs and funds.",
+ "what": "Sprott is a Toronto-based asset manager specializing in precious metals and critical materials. It runs large physical trusts that hold gold, silver and uranium, plus ETFs, managed equity funds and private lending strategies.",
+ "customers": "Investors who want exposure to gold, silver, uranium, copper and other critical materials.",
  "money": [
   [
-   "Management fees",
-   "nearly all",
-   "Fees on assets in physical trusts and funds"
+   "Exchange listed products",
+   "most of assets",
+   "Physical Gold, Silver and Uranium Trusts and ETFs"
   ],
   [
-   "Revenue",
-   "$285 million",
-   "Year 2025, up from $179 million in 2024; net income $67 million"
+   "Assets under management",
+   "$57.3 billion",
+   "September 2026"
+  ],
+  [
+   "Management fees",
+   "$70.8 million",
+   "Third quarter of 2026, up 40%"
   ]
  ],
- "moat": "A leading brand in physical precious metals and uranium trusts.",
+ "moat": "A specialist brand in precious metals and uranium with large physical trusts.",
  "rivals": [
-  "BlackRock (iShares)|BLK",
-  "VanEck",
-  "Franklin Resources|BEN",
-  "Wheaton Precious Metals|WPM"
+  "WisdomTree|WT",
+  "State Street|STT",
+  "Invesco|IVZ"
  ],
  "risks": [
-  "Fees rise and fall with metal and uranium prices",
-  "Investor interest in commodities can fade",
-  "Competition from ETFs",
-  "Key-person dependence"
+  "Precious metals and uranium price swings",
+  "Fund outflows",
+  "Lumpy performance fees",
+  "Concentration in a few themes"
  ],
- "watch": "Assets under management, inflows to physical trusts and metal prices.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher average assets lift fees",
+  "Critical materials products",
+  "Dividend increases"
+ ],
+ "watch": "Assets under management, flows, fees and metal prices.",
+ "updated": "2026-12",
+ "view": [
+  "Sprott’s fees are up strongly from a year ago. Average assets under management rose 39% to $58.8 billion in the third quarter, and management fees rose 40% to $70.8 million. Assets ended the quarter at $57.3 billion, up 3% from June.",
+  "Precious metals funds had net redemptions in the quarter, mainly from silver, while critical materials funds attracted money. The board raised the quarterly dividend by 25%.",
+  "At about $105 a share and a market value near $2.7 billion, the stock trades at about 24 times trailing and forward earnings. Its results move closely with gold, silver and uranium prices."
+ ],
+ "bull": "Metal prices stay high and inflows return.",
+ "bear": "Metal prices fall and outflows continue."
 }

@@ -1,36 +1,48 @@
 {
  "t": "PLUS",
- "what": "ePlus is an IT solutions provider that resells and integrates technology from partners such as Cisco, Dell, Arista, CrowdStrike and AWS, and provides professional and managed services for data centers, networking, security, cloud and AI.",
- "customers": "Mid-sized and large companies, healthcare, education and government organizations in the US.",
+ "what": "ePlus is a US technology solutions provider that sells and installs networking, data center, cloud and security products from vendors such as Cisco, and provides professional and managed IT services.",
+ "customers": "Mid-sized and large companies, governments, schools and healthcare organizations.",
  "money": [
   [
-   "Products",
-   "the largest part",
-   "Hardware and software resale"
+   "Product sales",
+   "about 82% of net sales",
+   "$547.1 million in the quarter to September 2026"
   ],
   [
-   "Professional and managed services",
-   "smaller",
-   "Implementation and ongoing support"
+   "Services",
+   "about 18%",
+   "$120.8 million, down 2.4%"
   ],
   [
-   "Revenue",
-   "$2.44 billion",
-   "Fiscal year to March 2026, up from $2.00 billion; net income $133 million"
+   "Gross billings",
+   "$1.07 billion",
+   "Record quarter"
   ]
  ],
- "moat": "Technical certifications with major vendors and long customer relationships.",
+ "moat": "Deep technical certifications with major vendors and long customer relationships.",
  "rivals": [
   "CDW|CDW",
   "Insight Enterprises|NSIT",
-  "Connection|CNXN"
+  "PC Connection|CNXN"
  ],
  "risks": [
   "IT spending cycles",
-  "Low margins on product resale",
-  "Vendor rebate programs can change",
-  "Competition"
+  "Dependence on vendor partners",
+  "Rising inventory",
+  "Competition from larger resellers"
  ],
- "watch": "Product and services growth, AI infrastructure demand and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "AI data center infrastructure demand",
+  "Security and cloud growth",
+  "Large backlog of open orders"
+ ],
+ "watch": "Net sales, gross margin, open orders and guidance.",
+ "updated": "2026-12",
+ "view": [
+  "ePlus is benefiting from companies’ AI and data center investments. In its fiscal second quarter to September 2026, net sales rose 9.7% to $667.9 million, gross profit rose 11.2% and adjusted EPS rose 19% to $1.82. Data center and cloud product sales grew 39%.",
+  "Open orders are up nearly $750 million from a year ago and inventory rose to support large projects, and management raised its fiscal 2027 guidance to upper-single-digit growth in sales and gross profit.",
+  "At about $101 a share and a market value near $2.6 billion, the stock trades at about 17 times analysts’ forward estimates and about 21 times trailing earnings. It has no debt."
+ ],
+ "bull": "AI infrastructure demand keeps growth strong.",
+ "bear": "IT budgets tighten and orders slow."
 }

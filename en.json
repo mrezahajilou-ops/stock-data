@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "nvda-10q-filed-dec9",
+   "t": "2026-12-09T21:44:00Z",
+   "text": "$NVDA files its delayed 10-Q, meeting the extended SEC deadline; it says the material weaknesses did not result in a misstatement of previously issued financial statements or of its October-quarter results.",
+   "src": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582"
+  },
+  {
+   "id": "nvda-10q-probes-cnbc-dec9",
+   "t": "2026-12-09T21:42:00Z",
+   "text": "$NVDA 10-Q discloses that the SEC, DOJ, Commerce Department and multiple states are investigating matters related to Megaspeed and others.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "id": "avgo-guide-ah-dec9",
+   "t": "2026-12-09T21:20:00Z",
+   "text": "$AVGO +3% after hours: Q4 revenue $35.44B vs. $34.88B expected, adj. EPS $3.91 vs. $3.81; AI chip sales +245% to $22.3B; Q1 revenue guide $38.7B (+100%) vs. $37.2B est. (LSEG).",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+  },
+  {
    "id": "adbe-q4-dec9",
    "t": "2026-12-09T21:13:00Z",
    "text": "$ADBE -6.5%+ after hours (after -5.66% in the session) despite a Q4 beat: EPS $6.38 vs. $6.33 expected, record revenue $6.87B vs. $6.83B (+11% YoY); FY27 outlook disappointed.",
@@ -2556,5 +2577,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-09T21:30:42Z"
+ "updated": "2026-12-09T22:35:33Z"
 }

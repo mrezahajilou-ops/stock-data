@@ -1,32 +1,48 @@
 {
  "t": "BEAM",
- "what": "Beam Therapeutics develops base-editing medicines, which change single letters of DNA without cutting both strands. Its lead programs include BEAM-101 for sickle cell disease and BEAM-302 for alpha-1 antitrypsin deficiency.",
- "customers": "No approved products yet; future patients with genetic diseases treated by specialists.",
+ "what": "Beam Therapeutics develops base editing medicines, a form of gene editing that changes single letters of DNA. Its programs target sickle cell disease, alpha-1 antitrypsin deficiency and other genetic diseases.",
+ "customers": "Future patients with genetic diseases; its revenue today comes from collaborations.",
  "money": [
   [
-   "Collaboration revenue",
-   "all",
-   "Payments from partners"
+   "Risto-cel",
+   "nearest to market",
+   "Sickle cell disease, possible US filing around year-end 2026"
   ],
   [
-   "Revenue",
-   "$140 million",
-   "Year 2025; net loss $80 million"
+   "BEAM-302",
+   "lead in vivo program",
+   "Alpha-1 antitrypsin deficiency"
+  ],
+  [
+   "Cash",
+   "$1.04 billion",
+   "September 2026, runway into mid-2029"
   ]
  ],
- "moat": "A leading position and patents in base editing, a newer form of gene editing.",
+ "moat": "A leading base editing platform with clinical proof of concept in several diseases.",
  "rivals": [
   "CRISPR Therapeutics|CRSP",
-  "Intellia|NTLA",
-  "Prime Medicine|PRME",
-  "Vertex|VRTX"
+  "Intellia Therapeutics|NTLA",
+  "Vertex Pharmaceuticals|VRTX"
  ],
  "risks": [
-  "Gene editing is new, with safety unknowns",
-  "Sickle cell competitors are already approved",
-  "Large spending before any revenue",
-  "Manufacturing is complex"
+  "Clinical and safety risks of gene editing",
+  "Regulatory approval risk",
+  "Large losses",
+  "Competition in sickle cell disease"
  ],
- "watch": "Clinical data for BEAM-101 and BEAM-302, regulatory plans and cash runway.",
- "updated": "2026-12"
+ "opportunities": [
+  "First approval for risto-cel",
+  "BEAM-302 accelerated approval path",
+  "Long cash runway"
+ ],
+ "watch": "Regulatory filings, trial data and cash burn.",
+ "updated": "2026-12",
+ "view": [
+  "Beam is moving toward its first approval. It plans to file for US approval of risto-cel for sickle cell disease as early as the end of 2026, and updated data for BEAM-302 showed lasting increases in functional AAT protein. Dosing in BEAM-302’s pivotal group should finish in the first half of 2027.",
+  "The third-quarter net loss widened to $134.4 million. Beam ended the quarter with $1.04 billion of cash and investments, which it expects to fund operations into mid-2029.",
+  "At about $27 a share and a market value near $2.8 billion, the company has large losses, so its value depends on clinical and regulatory success. It has cash and investments of about $1.0 billion."
+ ],
+ "bull": "Approvals turn the platform into commercial products.",
+ "bear": "Safety or regulatory setbacks delay approvals."
 }

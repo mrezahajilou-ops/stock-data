@@ -1,37 +1,48 @@
 {
  "t": "PRCH",
- "what": "Porch Group is a homeowners insurance company. Its Porch Insurance reciprocal exchange writes home insurance using data from home inspections and software, and it also provides software and services to home inspectors, movers and other home services companies.",
- "customers": "Homeowners, especially in Texas and other southern states, and home services businesses.",
+ "what": "Porch Group is a homeowners insurance company. It manages the Porch Reciprocal Exchange, a policyholder-owned insurer, for fees, and also sells software and services to home inspectors and movers. It has agreed to buy Allied Trust.",
+ "customers": "Homeowners buying insurance through independent agents, and home inspectors and moving companies using its software.",
  "money": [
   [
-   "Insurance services",
-   "the largest part",
-   "Fees and commissions from the reciprocal exchange"
+   "Insurance Services",
+   "about 73% of Porch-owned revenue",
+   "$102.8 million in the third quarter of 2026, up 39%"
   ],
   [
-   "Software and services",
-   "smaller",
-   "Software for inspectors and home services"
+   "Software & Data",
+   "about 16%",
+   "$22.3 million"
   ],
   [
-   "Revenue",
-   "$482 million",
-   "Year 2025, up from $438 million in 2024; net loss $3 million"
+   "Consumer Services",
+   "about 13%",
+   "$18.3 million"
   ]
  ],
- "moat": "Data from home inspections that helps price home insurance more precisely.",
+ "moat": "Proprietary property data from home inspections and a fee-based insurance model.",
  "rivals": [
-  "HCI Group|HCI",
-  "Allstate|ALL",
   "Lemonade|LMND",
-  "Root|ROOT"
+  "Hippo Holdings|HIPO",
+  "Universal Insurance Holdings|UVE"
  ],
  "risks": [
-  "Weather losses at the reciprocal exchange",
-  "Reinsurance costs",
-  "Debt",
-  "Recent move to a new business model"
+  "Weather and catastrophe losses at the reciprocal",
+  "Falling premium per policy in a soft market",
+  "Integration of Allied Trust",
+  "Small equity base"
  ],
- "watch": "Premium growth, loss ratios at the reciprocal, profitability and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Rapid policy growth",
+  "Allied Trust acquisition",
+  "Higher profits from fee income"
+ ],
+ "watch": "Policies written, premiums, adjusted EBITDA and the acquisition.",
+ "updated": "2026-12",
+ "view": [
+  "Porch is growing its insurance business quickly. Third-quarter revenue from Porch-owned segments rose 22% to $140.8 million, insurance services revenue rose 39% and adjusted EBITDA excluding the reciprocal more than doubled to $44.5 million. Net income attributable to Porch was $12.2 million.",
+  "Policies written by the reciprocal rose 42%, but premium per policy fell 17% as the insurance market softened. Management raised its 2026 outlook and expects the Allied Trust deal to lift 2027 results.",
+  "At about $23 a share and a market value near $2.6 billion, the stock trades at about 23 times trailing free cash flow. Its GAAP P/E is very high because profits are only just starting."
+ ],
+ "bull": "Insurance growth and the acquisition lift profits.",
+ "bear": "Catastrophe losses or a softer market cut growth."
 }

@@ -1,37 +1,48 @@
 {
  "t": "PHIN",
- "what": "Phinia, spun off from BorgWarner in 2023, makes fuel systems for gasoline, diesel and alternative fuels (including hydrogen) for cars, trucks and off-road equipment, and sells aftermarket parts such as starters, alternators and fuel parts under brands such as Delphi.",
- "customers": "Carmakers, truck and engine makers, and auto parts distributors.",
+ "what": "PHINIA makes fuel systems, starters, alternators and other engine components for cars, trucks and off-road vehicles, and sells replacement parts to the aftermarket. It was spun off from BorgWarner in 2023.",
+ "customers": "Car, truck and equipment makers, and aftermarket parts distributors.",
  "money": [
   [
-   "Fuel systems",
-   "large",
-   "Fuel injection systems for engines"
+   "Power Systems",
+   "about 62% of sales",
+   "$561 million in the third quarter of 2026"
   ],
   [
-   "Aftermarket",
-   "large",
-   "Replacement parts sold to the independent aftermarket"
+   "Aftermarket Solutions",
+   "about 38%",
+   "$351 million, up 4.2%"
   ],
   [
-   "Revenue",
-   "$3.48 billion",
-   "Year 2025; net income $130 million"
+   "Net sales",
+   "$912 million",
+   "Third quarter of 2026, up 0.4%"
   ]
  ],
- "moat": "Engineering expertise in fuel injection and a strong aftermarket brand.",
+ "moat": "Engineering know-how in fuel systems and a strong aftermarket business.",
  "rivals": [
   "BorgWarner|BWA",
-  "Dana|DAN",
-  "Aptiv|APTV",
-  "Bosch"
+  "Standard Motor Products|SMP",
+  "Dorman Products|DORM"
  ],
  "risks": [
-  "Electric vehicles reduce demand for fuel systems over time",
+  "Shift to electric vehicles reducing fuel system demand",
+  "Tariffs",
   "Auto production cycles",
-  "Customer pricing pressure",
-  "Tariffs"
+  "Currency swings"
  ],
- "watch": "Aftermarket growth, fuel systems demand, margins and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Aftermarket growth",
+  "Alternative fuels such as natural gas and hydrogen",
+  "Buybacks"
+ ],
+ "watch": "Sales, adjusted EBITDA margin, aftermarket growth and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "PHINIA delivered steady results in the third quarter. Net sales rose 0.4% to $912 million, adjusted EBITDA was $135 million, a 14.8% margin, and adjusted EPS rose 15% to $1.83. Net earnings were $67 million.",
+  "Management raised its 2026 outlook to net sales of $3.625 billion to $3.675 billion and adjusted EBITDA of $500 million to $520 million. The company has returned large amounts of cash through buybacks since its spin-off.",
+  "At about $69 a share and a market value near $2.5 billion, the stock trades at about 11 times analysts’ forward estimates and about 14 times trailing earnings, with a dividend yield of about 1.7%."
+ ],
+ "bull": "The aftermarket and new fuels offset the shift to EVs.",
+ "bear": "Electric vehicles reduce demand faster than expected."
 }

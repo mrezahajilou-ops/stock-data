@@ -1,37 +1,48 @@
 {
  "t": "ATRO",
- "what": "Astronics makes technology for the aerospace and defense industries: aircraft electrical power systems such as in-seat power, cabin and exterior lighting, avionics, aircraft structures and certification services, plus automated test systems.",
+ "what": "Astronics makes products for aircraft, including in-flight power and connectivity systems, cabin lighting, seat motion systems and electrical power, and builds automated test systems for the military and industry.",
  "customers": "Aircraft makers, airlines, seat makers and the US military.",
  "money": [
   [
    "Aerospace",
-   "nearly all",
-   "Power, lighting, avionics and structures for aircraft"
+   "about 90% of sales",
+   "$245.5 million in the third quarter of 2026, up 27%"
   ],
   [
-   "Test systems",
-   "small",
-   "Automated test equipment"
+   "Test Systems",
+   "about 10%",
+   "$26.2 million, up 40% on an Army program"
   ],
   [
-   "Revenue",
-   "$862 million",
-   "Year 2025, up from $795 million in 2024; net income $29 million"
+   "Backlog",
+   "$780 million",
+   "83% expected to ship within 12 months"
   ]
  ],
- "moat": "A leading position in in-seat power and lighting, designed into aircraft programs for years.",
+ "moat": "Specialized, certified products on many aircraft platforms and long customer relationships.",
  "rivals": [
-  "HEICO|HEI",
-  "TransDigm|TDG",
-  "Curtiss-Wright|CW",
-  "Safran"
+  "Safran|SAFRY",
+  "Honeywell International|HON",
+  "Collins Aerospace (RTX)|RTX"
  ],
  "risks": [
-  "Aircraft production rates at Boeing and Airbus",
-  "Airline cabin upgrade spending",
-  "Legal disputes over patents",
-  "Supply chain constraints"
+  "Aircraft build rate delays",
+  "Customer concentration",
+  "Supply chain problems",
+  "Legal claims"
  ],
- "watch": "Aerospace orders and backlog, margins and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Rising aircraft production",
+  "Premium cabin upgrades",
+  "Army radio test program"
+ ],
+ "watch": "Sales growth, margins, bookings and backlog.",
+ "updated": "2026-12",
+ "view": [
+  "Astronics posted record results. Third-quarter sales rose 28.5% to $271.7 million and operating income doubled to a record $54.0 million. Net income was $52.2 million, or $1.08 a share, and adjusted EPS was $0.81.",
+  "Aerospace sales rose 27% to a record $245.5 million, with strong demand for in-flight power and connectivity, and its aerospace backlog reached a record $670 million. Management kept its 2026 sales guidance of $1.02 billion to $1.04 billion.",
+  "At about $64 a share and a market value near $2.8 billion, the stock trades at about 21 times analysts’ forward estimates and about 22 times trailing earnings, which include some one-time gains."
+ ],
+ "bull": "Aircraft production growth keeps sales and margins rising.",
+ "bear": "Aircraft production delays slow growth."
 }

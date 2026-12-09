@@ -1,37 +1,48 @@
 {
  "t": "TALO",
- "what": "Talos Energy is an offshore oil and gas producer focused on the US Gulf of America (Gulf of Mexico), with interests in Mexico, exploring for and producing oil and natural gas from deepwater and shelf fields.",
- "customers": "Oil refiners and marketers along the Gulf Coast.",
+ "what": "Talos Energy is an offshore oil and gas producer focused on the US Gulf of Mexico, with exploration interests offshore Mexico. It bought deepwater assets from Shell in September 2026.",
+ "customers": "Refiners and marketers buying oil and natural gas.",
  "money": [
   [
    "Oil",
-   "the largest part",
-   "Crude oil from offshore fields"
+   "about 75% of production",
+   "68.5 thousand barrels a day in the third quarter of 2026"
   ],
   [
-   "Gas and NGLs",
-   "smaller",
-   "Natural gas and liquids"
+   "Total production",
+   "91.5 thousand boe/d",
+   "Above guidance"
   ],
   [
-   "Revenue",
-   "$1.78 billion",
-   "Year 2025; net loss $494 million, including write-downs"
+   "Adjusted EBITDA",
+   "$406 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "Offshore infrastructure and technical expertise in subsea tie-backs.",
+ "moat": "Deepwater expertise and infrastructure in the Gulf of Mexico.",
  "rivals": [
   "Murphy Oil|MUR",
   "W&T Offshore|WTI",
-  "Kosmos Energy|KOS",
-  "APA|APA"
+  "Kosmos Energy|KOS"
  ],
  "risks": [
-  "Oil prices",
-  "Hurricanes in the Gulf",
-  "Offshore operational and decommissioning costs",
-  "Exploration wells can fail"
+  "Oil price swings",
+  "Hurricanes",
+  "Offshore project risks",
+  "Decommissioning costs"
  ],
- "watch": "Production, exploration results, free cash flow and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "New projects such as Monument and Brutus",
+  "Shell asset acquisition",
+  "Buybacks"
+ ],
+ "watch": "Production, free cash flow, projects and oil prices.",
+ "updated": "2026-12",
+ "view": [
+  "Talos had a strong operating quarter. Third-quarter production of 91.5 thousand barrels of oil equivalent a day beat guidance, revenue rose 32% to $596 million and adjusted EBITDA was about $406 million. Adjusted free cash flow was $186 million.",
+  "GAAP results showed a net loss of $81.2 million because of a $120.6 million derivative loss, a loss on debt repayment and non-cash taxes. The company closed a $420 million purchase of deepwater assets from Shell and bought back $23.6 million of shares.",
+  "At about $15 a share and a market value near $2.5 billion, the stock trades at about 7 times analysts’ forward estimates and about 4 times EV/EBITDA. Trailing GAAP results show a loss."
+ ],
+ "bull": "New projects lift production and cash flow.",
+ "bear": "Oil prices fall or projects are delayed."
 }

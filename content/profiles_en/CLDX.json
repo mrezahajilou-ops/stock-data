@@ -1,32 +1,48 @@
 {
  "t": "CLDX",
- "what": "Celldex Therapeutics is a clinical-stage biotech developing antibodies for mast cell–driven diseases. Its lead drug, barzolvolimab, blocks the KIT receptor and is in Phase 3 trials for chronic spontaneous urticaria (hives) and in other allergic and inflammatory diseases.",
- "customers": "No approved products yet; future dermatologists and allergists.",
+ "what": "Celldex Therapeutics is a biotech company developing antibody drugs for allergic and inflammatory diseases. Its lead drug, barzolvolimab, blocks KIT on mast cells and is being developed for chronic urticaria (hives).",
+ "customers": "Future patients with chronic hives and other mast cell diseases; it has no product sales yet.",
  "money": [
   [
-   "Revenue",
-   "$2 million",
-   "Year 2025, from contracts"
+   "Barzolvolimab",
+   "the lead program",
+   "Positive Phase 3 results in chronic spontaneous urticaria"
   ],
   [
-   "Net loss",
-   "$259 million",
-   "Year 2025"
+   "Pipeline",
+   "earlier stage",
+   "CDX-622 and other programs"
+  ],
+  [
+   "Cash",
+   "about $650 million",
+   "September 2026"
   ]
  ],
- "moat": "A leading position in KIT-targeting antibodies with strong mid-stage data.",
+ "moat": "A first-in-class mechanism that targets mast cells directly, with strong clinical data.",
  "rivals": [
-  "Novartis (Xolair)|NVS",
-  "Sanofi (Dupixent)|SNY",
-  "Jasper Therapeutics",
-  "Allakos"
+  "Novartis|NVS",
+  "Sanofi|SNY",
+  "Regeneron Pharmaceuticals|REGN"
  ],
  "risks": [
-  "Its value depends on Phase 3 results",
-  "Safety side effects such as hair color changes",
-  "Large losses",
-  "Competition"
+  "Regulatory approval risk",
+  "Commercial launch costs",
+  "Competition from established allergy drugs",
+  "Ongoing losses"
  ],
- "watch": "Phase 3 urticaria results, other indications and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "FDA filing planned for 2027",
+  "More indications such as cold urticaria",
+  "Large chronic hives market"
+ ],
+ "watch": "FDA filing, trial results and cash.",
+ "updated": "2026-12",
+ "view": [
+  "Celldex reported strong Phase 3 results for barzolvolimab in September 2026. Two Phase 3 trials in chronic spontaneous urticaria met their main goals, and the company plans to file for FDA approval in 2027. A Phase 2 trial in prurigo nodularis failed and was stopped.",
+  "The company lost $75.6 million in the third quarter as it prepares for a possible launch. Phase 3 trials in cold urticaria and symptomatic dermographism are enrolling, with updates expected in 2027.",
+  "At about $28 a share and a market value near $2.2 billion, the company has no revenue, so its value depends on approval and sales of barzolvolimab. It holds about $650 million of cash."
+ ],
+ "bull": "Barzolvolimab is approved and becomes a leading hives treatment.",
+ "bear": "Approval is delayed or sales disappoint."
 }

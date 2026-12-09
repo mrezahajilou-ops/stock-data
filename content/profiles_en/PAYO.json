@@ -1,37 +1,48 @@
 {
  "t": "PAYO",
- "what": "Payoneer runs a financial platform that helps small and mid-sized businesses, especially in emerging markets, get paid by marketplaces and clients worldwide, hold multiple currencies, pay suppliers and access working capital.",
- "customers": "Millions of online sellers, freelancers and small businesses, plus marketplaces such as Amazon that use it to pay sellers.",
+ "what": "Payoneer provides cross-border payment services, helping small businesses, online marketplace sellers and freelancers get paid, pay suppliers and manage money in many currencies. It has agreed to combine with Nuvei.",
+ "customers": "Small and mid-sized businesses selling across borders, online marketplaces and enterprise clients.",
  "money": [
   [
-   "Transaction fees",
-   "the largest part",
-   "Fees on payments received and sent"
+   "Marketplace sellers",
+   "the largest customer group",
+   "$115 million revenue in the third quarter of 2026, down 5%"
   ],
   [
-   "Interest income",
-   "large",
-   "Interest on customer balances"
+   "B2B businesses",
+   "fastest growing",
+   "B2B volume up 59%"
   ],
   [
    "Revenue",
-   "$1.05 billion",
-   "Year 2025, up from $978 million in 2024; net income $73 million"
+   "$276.9 million",
+   "Third quarter of 2026, up 2%"
   ]
  ],
- "moat": "Licenses and banking connections in many countries and a large base of cross-border sellers.",
+ "moat": "A global license and payments network serving millions of small businesses in many countries.",
  "rivals": [
   "PayPal|PYPL",
-  "Wise",
-  "Airwallex",
-  "Western Union|WU"
+  "Adyen|ADYEY",
+  "Remitly Global|RELY"
  ],
  "risks": [
-  "Lower interest rates reduce income on balances",
-  "Competition on fees",
-  "Regulation in many countries",
-  "Customer concentration in marketplaces"
+  "Falling interest income on customer balances",
+  "Lower take rates",
+  "Customer concentration in China",
+  "Merger completion risk"
  ],
- "watch": "Volume growth, take rate, interest income and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "B2B and larger customer growth",
+  "Combination with Nuvei",
+  "Higher revenue per customer"
+ ],
+ "watch": "Volume, take rate, revenue and the Nuvei deal.",
+ "updated": "2026-12",
+ "view": [
+  "Payoneer’s revenue growth has slowed. Third-quarter revenue rose 2% to $276.9 million as interest income on customer balances fell, while revenue excluding interest income rose 5%. Volume rose 13% to $25.3 billion, led by a 59% jump in B2B volume.",
+  "Net income was $14.9 million and adjusted EBITDA $68.3 million. Shareholders approved the merger agreement with Nuvei in September 2026, and revenue per customer rose 18% to $555.",
+  "At about $7.20 a share and a market value near $2.5 billion, the stock trades at about 15 times analysts’ forward estimates and about 12 times trailing free cash flow. Its price now largely reflects the pending Nuvei transaction."
+ ],
+ "bull": "The Nuvei deal closes as planned.",
+ "bear": "The deal falters and growth stays slow."
 }

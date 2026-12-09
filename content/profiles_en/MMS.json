@@ -1,42 +1,48 @@
 {
  "t": "MMS",
- "what": "Maximus runs services for government programs. It operates call centers, eligibility and enrollment, appeals, assessments and IT modernization for Medicaid, Medicare, health insurance marketplaces, employment programs and other services in the US, UK and Australia.",
- "customers": "US federal agencies, states and the governments of the UK, Australia and other countries.",
+ "what": "Maximus runs government programs for US federal agencies, states and foreign governments: Medicaid and health program enrollment, contact centers, medical disability exams for veterans, and IT and digital services. It bought defense IT company Agile Defense in November 2026.",
+ "customers": "US federal agencies such as the Department of Veterans Affairs and the Centers for Medicare & Medicaid Services, state governments, and governments in the UK, Australia and Canada.",
  "money": [
   [
-   "US federal services",
-   "the largest part",
-   "Medicare contact centers, appeals, IT and health programs"
+   "U.S. Federal Services",
+   "the largest segment",
+   "Operating margin rose to 19.8% in the fiscal fourth quarter"
   ],
   [
-   "US services",
-   "large",
-   "State Medicaid and other program services"
-  ],
-  [
-   "Outside the US",
-   "smaller",
-   "Employment and health services abroad"
+   "U.S. Services",
+   "state programs",
+   "$432.3 million in the fourth quarter, up 0.7%"
   ],
   [
    "Revenue",
    "$5.23 billion",
-   "Fiscal year to September 2026; net income $393 million"
+   "Fiscal year to September 2026; adjusted EPS $8.24, up 12%"
   ]
  ],
- "moat": "Long-term government contracts and the scale and experience to run large programs.",
+ "moat": "Long-term government contracts, specialized know-how in running large public programs and security clearances that are hard to obtain.",
  "rivals": [
-  "Conduent|CNDT",
-  "SAIC|SAIC",
   "Booz Allen Hamilton|BAH",
-  "TTEC|TTEC"
+  "CACI International|CACI",
+  "Conduent|CNDT"
  ],
  "risks": [
-  "Contracts can be cut or not renewed by governments",
-  "Changes to Medicaid and federal spending",
-  "Bid protests delay new contracts",
-  "Errors in large programs bring scrutiny"
+  "Dependence on government budgets and contract renewals",
+  "Fiscal 2026 included about $1.05 per share of one-time VA incentives that will not recur",
+  "Integration of Agile Defense",
+  "Political changes to Medicaid and federal spending"
  ],
- "watch": "Contract wins and renewals, Medicaid policy, margins and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Medicaid eligibility work driven by new federal rules",
+  "Defense IT through Agile Defense",
+  "Strong free cash flow, guided at $700 million to $800 million for fiscal 2027"
+ ],
+ "watch": "Contract awards, margins, fiscal 2027 guidance and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Maximus had a strong fiscal 2026 but expects lower earnings next year. Adjusted EPS rose 12% to $8.24 on revenue of $5.23 billion, helped by about $1.05 a share of one-time incentives from its VA medical exam contracts. Fiscal 2027 guidance of $7.50 to $8.00 excludes those incentives; management says the midpoint implies about 8% underlying growth.",
+  "The company completed its purchase of Agile Defense in November to expand into defense IT, and guides fiscal 2027 revenue to $5.45 billion to $5.65 billion. Free cash flow is guided at $700 million to $800 million, helped by collections that were delayed past year-end.",
+  "At about $65 a share and a market value near $3.4 billion, the stock trades at about 9 times trailing earnings and about 8 times analysts’ forward estimates, with a dividend yield of about 2%. Low multiples are common among government contractors facing budget uncertainty."
+ ],
+ "bull": "Medicaid and defense work grow and strong cash flow funds buybacks, lifting EPS.",
+ "bear": "Budget cuts or contract losses reduce revenue while the one-time incentives disappear."
 }

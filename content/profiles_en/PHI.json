@@ -1,36 +1,47 @@
 {
  "t": "PHI",
- "what": "PLDT is one of the largest telecom companies in the Philippines. Through Smart Communications it provides mobile service, and through PLDT it offers fiber broadband, fixed lines, data centers and digital services, serving 67.8 million users at the end of 2025.",
- "customers": "Consumers, businesses and government in the Philippines.",
+ "what": "PLDT is the Philippines’ largest integrated telecommunications company. It runs Smart, the leading mobile network, PLDT Home fiber broadband, enterprise and data center services, and holds a stake in Maya, a digital bank and payments app.",
+ "customers": "Tens of millions of Filipino mobile and broadband users, businesses and government agencies.",
  "money": [
   [
-   "Wireless",
-   "large",
-   "Mobile voice and data through Smart"
+   "Wireless (Smart)",
+   "about 43% of service revenue",
+   "₱63.5 billion in the first nine months of 2026, up 1%"
   ],
   [
-   "Fixed line",
-   "large",
-   "Fiber broadband, enterprise and data center services"
+   "Fixed line and enterprise",
+   "the rest",
+   "Fiber broadband, enterprise and data centers"
   ],
   [
-   "Revenue",
-   "$3.41 billion",
-   "Year 2025; net income $446 million"
+   "Gross service revenue",
+   "₱161.2 billion",
+   "First nine months of 2026, up 2%; EBITDA margin 52%"
   ]
  ],
- "moat": "The country's largest fiber network and a leading mobile position.",
+ "moat": "The largest fiber and mobile network in the Philippines and dominant positions in enterprise services.",
  "rivals": [
-  "Globe Telecom",
-  "DITO Telecommunity",
+  "Globe Telecom|GTMEY",
   "Telkom Indonesia|TLK"
  ],
  "risks": [
-  "Competition from Globe and DITO",
-  "Heavy capital spending",
-  "Peso moves against the dollar",
-  "Debt levels"
+  "Slow revenue growth in a tough market",
+  "Core income fell 4% because of higher depreciation",
+  "Peso and interest rate risk on debt",
+  "Competition from Globe and new entrants"
  ],
- "watch": "Fiber subscriber growth, mobile revenue, capital spending and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Lower capital spending boosting free cash flow",
+  "Maya’s growth: deposits up 68%",
+  "Data center demand"
+ ],
+ "watch": "Service revenue growth, capital spending, dividends and Maya.",
+ "updated": "2026-12",
+ "view": [
+  "PLDT is a mature telecom company focused on cash rather than growth. Service revenue grew 2% to ₱161.2 billion in the first nine months of 2026 and EBITDA rose 1%, but core income fell 4% to ₱24.4 billion and net income fell 8% because of higher depreciation. Management expects full-year telco core income to be lower than last year.",
+  "The company cut capital spending by 15%, which supports positive free cash flow and dividends. Maya, its digital bank, is a growing contributor, with deposits up 68%.",
+  "At about $14 per ADS and a market value near $3.1 billion, the stock trades at about 7.5 times trailing earnings with a dividend yield of about 10%. The high yield reflects low growth, debt and currency risk for dollar-based investors."
+ ],
+ "bull": "Lower spending lifts free cash flow, supporting high dividends while Maya adds value.",
+ "bear": "Competition and higher costs keep earnings falling, putting pressure on the dividend."
 }

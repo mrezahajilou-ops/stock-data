@@ -1,42 +1,48 @@
 {
  "t": "ABM",
- "what": "ABM Industries provides facility services in the US and the UK: cleaning, engineering and maintenance, parking, mechanical and electrical work, and energy and electric-vehicle charging infrastructure for buildings.",
- "customers": "Owners and occupants of offices, airports, schools, hospitals, factories, data centers and stadiums.",
+ "what": "ABM Industries provides facility services in the US and UK: janitorial, engineering, parking, maintenance and technical services such as EV charging and energy upgrades, for offices, airports, manufacturing plants, schools and hospitals.",
+ "customers": "Office owners, airports, manufacturers, distribution centers, universities, hospitals and government buildings.",
  "money": [
   [
    "Business & Industry",
-   "the largest part",
-   "Janitorial and maintenance in offices and commercial buildings"
+   "the largest segment",
+   "Cleaning and maintenance for offices and commercial buildings"
   ],
   [
-   "Aviation, education, manufacturing and distribution",
+   "Aviation, Manufacturing & Distribution, Education",
    "large",
-   "Services at airports, campuses and industrial sites"
+   "Airport, plant and campus services"
   ],
   [
-   "Technical solutions",
-   "smaller",
-   "Energy, electrical and EV charging projects"
-  ],
-  [
-   "Revenue",
-   "$8.75 billion",
-   "Year 2025; net income $162 million"
+   "Technical Solutions",
+   "fastest growing",
+   "Energy, EV charging and infrastructure projects"
   ]
  ],
- "moat": "Scale and long-standing contracts with large property owners.",
+ "moat": "Scale and long contracts with large property owners, and a broad range of services that customers can buy from one provider.",
  "rivals": [
   "Cintas|CTAS",
   "Aramark|ARMK",
-  "ISS",
-  "Sodexo"
+  "Vestis|VSTS"
  ],
  "risks": [
-  "Office vacancies reduce demand for building services",
-  "Labor costs and wage rules",
-  "Thin margins",
-  "Contract losses when clients rebid work"
+  "Thin margins in a labor-intensive business",
+  "Office occupancy remains below pre-pandemic levels",
+  "Wage inflation",
+  "Insurance and claims costs"
  ],
- "watch": "Organic growth, margins, office occupancy and technical solutions growth.",
- "updated": "2026-12"
+ "opportunities": [
+  "Technical Solutions and data center work",
+  "Cost savings from restructuring",
+  "Record new bookings and acquisitions such as WGNSTAR"
+ ],
+ "watch": "Organic growth, margins, bookings and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "ABM is growing slowly but improving its profitability. In its fiscal third quarter to July 2026, revenue rose 4.2% to a record $2.3 billion, net income rose 19% to $49.7 million and adjusted EPS rose to $1.04. Free cash flow was $128.4 million in the quarter, and management raised its full-year outlook.",
+  "Growth comes from technical services, aviation and manufacturing, while its traditional office cleaning business depends on how much workers return to offices. Restructuring savings have helped margins.",
+  "At about $55 a share and a market value near $3.2 billion, the stock trades at about 20 times trailing earnings and about 13 times analysts’ forward estimates, with a dividend yield of about 2.1%. Its fiscal fourth-quarter results are due in December."
+ ],
+ "bull": "Technical services and cost savings lift margins and earnings steadily.",
+ "bear": "Labor costs and weak office demand squeeze already thin margins."
 }

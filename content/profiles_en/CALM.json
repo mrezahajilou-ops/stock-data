@@ -1,37 +1,48 @@
 {
  "t": "CALM",
- "what": "Cal-Maine Foods is the largest egg producer in the United States. It produces, grades, packages and sells shell eggs, including cage-free, organic and specialty eggs such as Eggland's Best and Land O'Lakes under license, and has expanded into prepared foods.",
- "customers": "Supermarkets, club stores, food distributors and egg product makers across the US.",
+ "what": "Cal-Maine Foods is the largest egg producer in the United States. It sells conventional and specialty eggs (cage-free, organic, free-range, pasture-raised) to grocery chains, food service and manufacturers, and is building a prepared foods business making egg-based products.",
+ "customers": "Supermarkets such as Walmart and Kroger, club stores, food service distributors and egg-product manufacturers.",
  "money": [
   [
-   "Conventional eggs",
-   "large",
-   "Regular shell eggs priced with the market"
+   "Conventional shell eggs",
+   "about 37% of sales",
+   "$201.7 million in the quarter to August 2026, down 59.5% as prices fell"
   ],
   [
-   "Specialty eggs",
-   "large",
-   "Cage-free, organic, pasture-raised and branded eggs"
+   "Specialty shell eggs",
+   "the largest segment",
+   "Cage-free and other premium eggs; more stable prices"
   ],
   [
-   "Revenue",
-   "$2.91 billion",
-   "Fiscal year to May 2026, down from $4.26 billion as egg prices fell; net income $317 million"
+   "Prepared foods",
+   "growing",
+   "$63.0 million in the quarter; capacity to rise more than 60%"
   ]
  ],
- "moat": "The largest flock and distribution network in the US egg industry, and a strong balance sheet.",
+ "moat": "Scale, a vertically integrated supply chain from feed mills to packing, and long relationships with major grocers.",
  "rivals": [
   "Vital Farms|VITL",
-  "Rose Acre Farms",
-  "Hillandale Farms",
-  "Post Holdings (Michael Foods)|POST"
+  "Post Holdings|POST",
+  "Tyson Foods|TSN"
  ],
  "risks": [
   "Egg prices swing widely with bird flu and supply",
-  "Bird flu outbreaks can force flocks to be destroyed",
-  "Feed costs for corn and soybean meal",
-  "Price-gouging investigations"
+  "Oversupplied egg market after flocks were rebuilt",
+  "Feed costs",
+  "Avian flu outbreaks"
  ],
- "watch": "Egg prices, bird flu cases, cage-free conversions and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "A recovery in egg prices as supply rebalances",
+  "Growth in specialty eggs and prepared foods",
+  "Strong balance sheet with no debt"
+ ],
+ "watch": "Wholesale egg prices, flock size, specialty and prepared foods growth.",
+ "updated": "2026-12",
+ "view": [
+  "Cal-Maine is at a low point in the egg price cycle. In the quarter to August 2026, net sales fell 41.5% to $539.6 million and the company reported a net loss of $58.6 million, as conventional egg prices fell about 59% after the industry rebuilt flocks lost to bird flu. A year earlier, the same quarter earned $199.3 million.",
+  "The company is using its strong balance sheet to grow specialty eggs and prepared foods, which now account for more than half of sales and should make earnings less volatile over time. Management noted early signs of supply tightening, such as fewer chicks hatched.",
+  "At about $67 a share and a market value near $3.1 billion, the stock trades at about 1.2 times sales. The trailing P/E of about 55 reflects depressed earnings; in strong years like fiscal 2025, Cal-Maine earned more than $1.2 billion. Its dividend varies with profits."
+ ],
+ "bull": "Egg prices recover and prepared foods add steady profits, lifting earnings strongly.",
+ "bear": "Egg oversupply lasts longer and losses continue while investments weigh on returns."
 }

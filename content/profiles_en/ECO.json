@@ -1,32 +1,49 @@
 {
  "t": "ECO",
- "what": "Okeanis Eco Tankers is a Greek-run tanker company that owns a modern fleet of very large crude carriers (VLCCs) and Suezmax tankers, fitted with scrubbers that reduce emissions.",
- "customers": "Oil majors, refiners and traders chartering ships for crude oil.",
+ "what": "Okeanis Eco Tankers is a Greek-run shipping company that owns modern, fuel-efficient crude oil tankers: eight very large crude carriers (VLCCs) and ten Suezmax tankers, all fitted with exhaust scrubbers. It mostly rents its ships on the spot market and pays out most of its profit as dividends.",
+ "customers": "Oil majors, national oil companies and commodity traders that charter tankers to move crude oil around the world.",
  "money": [
   [
-   "Tanker charters",
-   "all",
-   "Spot and time charters"
+   "VLCC tankers",
+   "about half of the fleet",
+   "Spot rates averaged about $269,300 a day in the third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$392 million",
-   "Year 2025; net income $123 million"
+   "Suezmax tankers",
+   "the rest",
+   "Spot rates averaged about $166,600 a day"
+  ],
+  [
+   "Dividend",
+   "$7.00 a share",
+   "For the third quarter, about 91% of net income"
   ]
  ],
- "moat": "One of the youngest, most fuel-efficient tanker fleets, which earns higher rates.",
+ "moat": "A young, efficient fleet that earns above-average rates, and a policy of paying out nearly all profit.",
  "rivals": [
-  "DHT Holdings|DHT",
   "Frontline|FRO",
+  "DHT Holdings|DHT",
   "International Seaways|INSW",
   "Teekay Tankers|TNK"
  ],
  "risks": [
-  "Tanker rates swing widely",
-  "New ship orders across the industry",
-  "Sanctions and conflict affect routes",
-  "High dividend depends on rates"
+  "Tanker rates are extremely volatile",
+  "Current rates are lifted by Middle East disruption and could fall quickly",
+  "Heavy spot exposure means dividends swing widely",
+  "New ship deliveries could add supply"
  ],
- "watch": "VLCC and Suezmax rates, dividends and fleet changes.",
- "updated": "2026-12"
+ "opportunities": [
+  "Very high current tanker rates",
+  "Large dividends at a 90% payout",
+  "Low leverage compared with vessel values"
+ ],
+ "watch": "Spot tanker rates, booked rates for coming quarters and dividends.",
+ "updated": "2026-12",
+ "view": [
+  "Okeanis is earning record profits from an extreme tanker market. Third-quarter adjusted EPS was $7.67, and time-charter revenue was $338.3 million as VLCC rates averaged about $269,000 a day, many times last year’s level, because disruption in the Middle East lengthened voyages and tightened ship supply. The company declared a record $7.00 dividend.",
+  "The fleet is fully spot-exposed, so profits and dividends move with daily rates. Management said rates had corrected from October peaks, although fourth-quarter bookings so far were higher still.",
+  "At about $87 a share and a market value near $3.4 billion, the stock trades at about 5 times trailing earnings with a trailing dividend yield near 19%. Those numbers reflect peak conditions; analysts’ estimates for next year are less than half of this year’s, as rates are expected to normalize."
+ ],
+ "bull": "Tanker rates stay high for longer and the company keeps paying very large dividends.",
+ "bear": "Rates fall back quickly as disruption eases, cutting profits and dividends sharply."
 }

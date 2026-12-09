@@ -1,37 +1,48 @@
 {
  "t": "PFSI",
- "what": "PennyMac Financial Services is one of the largest US mortgage companies. It originates home loans through its own consumer channel, brokers and correspondent lenders, services millions of loans, and manages the PennyMac Mortgage Investment Trust.",
- "customers": "US homebuyers and homeowners refinancing, and mortgage investors.",
+ "what": "PennyMac Financial Services is one of the largest US mortgage companies. It originates home loans through correspondent, broker and direct channels and services hundreds of billions of dollars of mortgages, collecting payments for a fee.",
+ "customers": "Homebuyers and homeowners refinancing, mortgage brokers and correspondent lenders, and investors such as Fannie Mae, Freddie Mac and Ginnie Mae.",
  "money": [
   [
-   "Production",
-   "large",
-   "Gains on originating and selling mortgages"
-  ],
-  [
    "Servicing",
-   "large",
-   "Fees for collecting payments on loans"
+   "the largest profit source",
+   "Pretax income $99 million in the third quarter of 2026; owned portfolio $496 billion"
   ],
   [
-   "Revenue",
-   "$2.05 billion",
-   "Year 2025, up from $1.59 billion in 2024; net income $501 million"
+   "Production (originations)",
+   "cyclical",
+   "Pretax loss of $7 million as volumes fell"
+  ],
+  [
+   "Net revenue",
+   "$469 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "Large scale in servicing and correspondent lending, which keeps unit costs low.",
+ "moat": "Scale in correspondent lending and servicing, low-cost technology, and a servicing book that gains value when rates rise.",
  "rivals": [
   "Rocket Companies|RKT",
-  "UWM Holdings|UWMC",
-  "Mr. Cooper",
-  "Wells Fargo|WFC"
+  "loanDepot|LDI",
+  "UWM Holdings|UWMC"
  ],
  "risks": [
-  "Mortgage volumes depend on interest rates",
-  "Servicing values swing when rates change",
-  "Funding depends on credit markets",
-  "Government rules for mortgage lending"
+  "Higher mortgage rates cut origination volumes and margins",
+  "Swings in the value of mortgage servicing rights",
+  "Heavy debt to fund loans and servicing assets",
+  "Housing market weakness"
  ],
- "watch": "Origination volume, servicing portfolio size, hedge results and return on equity.",
- "updated": "2026-12"
+ "opportunities": [
+  "The acquisition of Cenlar’s subservicing business in early 2027",
+  "Cost cuts and automation",
+  "A refinancing boom if rates fall"
+ ],
+ "watch": "Origination volumes, servicing profits, book value and return on equity.",
+ "updated": "2026-12",
+ "view": [
+  "PennyMac’s earnings have fallen as mortgage rates rose. Third-quarter net income was $29 million, or $0.54 a share, down from $182 million a year earlier, and adjusted EPS was $1.05. Origination volumes fell 30% from the second quarter and the production segment lost $7 million before tax, while servicing earned $99 million.",
+  "This is the company’s natural hedge: when rates rise, fewer people refinance, so servicing earns more for longer. Management is cutting costs, selling some low-rate servicing rights for about $490 million and buying Cenlar’s subservicing business.",
+  "At about $60 a share and a market value near $3.1 billion, the stock trades at about 0.7 times its book value of $83.85 per share and about 10 times analysts’ forward estimates. Annualized adjusted return on equity was only 5% in the quarter, which explains the discount to book."
+ ],
+ "bull": "Rates fall, origination volumes recover and servicing scale lifts returns.",
+ "bear": "Rates stay high and production losses continue, keeping returns low."
 }

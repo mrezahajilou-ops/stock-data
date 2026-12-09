@@ -1,31 +1,47 @@
 {
  "t": "WBI",
- "what": "WaterBridge Infrastructure handles produced water for oil and gas producers in the Permian Basin's Delaware Basin. It owns pipelines, disposal wells and recycling facilities that collect, move, treat and dispose of the large volumes of salty water that come up with oil and gas.",
- "customers": "Oil and gas producers operating in the Delaware Basin of Texas and New Mexico.",
+ "what": "WaterBridge Infrastructure handles produced water, the salty water that comes up with oil and gas, in the Delaware Basin of Texas and New Mexico. It owns about 2,500 miles of pipelines and nearly 200 facilities that transport, recycle and dispose of this water under long-term contracts.",
+ "customers": "Oil and gas producers in the Permian’s Delaware Basin, which pay fees per barrel of water handled.",
  "money": [
   [
    "Produced water handling",
-   "nearly all",
-   "Fees per barrel under long-term contracts"
+   "nearly all revenue",
+   "2.8 million barrels per day in the third quarter of 2026, up 9%"
   ],
   [
    "Revenue",
-   "$526 million",
-   "Year 2025, up from $316 million in 2024"
+   "$240.2 million",
+   "Third quarter of 2026, up 17%"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$124.2 million",
+   "Third quarter of 2026; 2026 guidance raised"
   ]
  ],
- "moat": "A large pipeline and disposal network with long-term contracts and acreage dedications.",
+ "moat": "A large pipeline network and disposal capacity in the busiest US oil basin, under long-term fixed-fee contracts with acreage dedications.",
  "rivals": [
-  "Aris Water Solutions",
-  "Western Midstream",
-  "NGL Energy Partners"
+  "Aris Water Solutions|ARIS",
+  "Select Water Solutions|WTTR"
  ],
  "risks": [
-  "Volumes depend on drilling activity in the Permian",
-  "Texas and New Mexico rules on water disposal and earthquakes",
-  "Customer concentration",
-  "Large spending to expand its network"
+  "Depends on drilling activity in the Delaware Basin",
+  "Regulation of disposal wells and earthquakes",
+  "High debt",
+  "Delays in its Speedway pipeline expansion"
  ],
- "watch": "Water volumes, new contracts, recycling growth and leverage.",
- "updated": "2026-12"
+ "opportunities": [
+  "Water volumes growing faster than oil as wells age",
+  "Higher fees on new contracts",
+  "Supplying cooling water to data centers"
+ ],
+ "watch": "Water volumes, fees per barrel, capital spending and debt.",
+ "updated": "2026-12",
+ "view": [
+  "WaterBridge is growing with the Permian’s water problem. Third-quarter produced water volumes hit a record 2.8 million barrels a day, up 9%, and revenue rose 17% to $240.2 million because newer contracts carry higher fees. Management raised its 2026 volume and EBITDA guidance for the third time and lowered capital spending.",
+  "The company went public in 2025 and is still building out its network, so GAAP profits are thin: third-quarter EPS was $0.10. It is also exploring supplying cooling water to data centers.",
+  "At about $28 a share and a market value near $3.5 billion, the stock trades at about 29 times analysts’ forward estimates and about 15 times EV/EBITDA, with a small dividend. The valuation reflects steady, contracted growth but also leverage and dependence on one basin."
+ ],
+ "bull": "Permian water volumes keep rising and new projects add fees, lifting cash flow quickly.",
+ "bear": "Drilling slows or disposal rules tighten, limiting growth while debt stays high."
 }

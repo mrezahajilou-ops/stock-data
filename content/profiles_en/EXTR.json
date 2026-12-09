@@ -1,37 +1,49 @@
 {
  "t": "EXTR",
- "what": "Extreme Networks sells networking equipment and software for businesses: Wi-Fi access points, switches, routers and cloud software to manage and secure networks, including AI-based management tools.",
- "customers": "Companies, schools, hospitals, governments, sports venues and service providers, mostly through resellers.",
+ "what": "Extreme Networks makes enterprise networking equipment: Wi-Fi access points, switches and routers, along with cloud management software and AI tools, sold mainly to companies, schools, hospitals, stadiums and governments.",
+ "customers": "Mid-sized and large enterprises, universities, hospitals, government agencies, sports venues and manufacturers, mostly through channel partners.",
  "money": [
   [
-   "Products",
-   "the largest part",
-   "Switches, Wi-Fi equipment and routers"
+   "Product",
+   "about 64% of revenue",
+   "$218.3 million in the September 2026 quarter, up 12%"
   ],
   [
-   "Subscriptions and support",
-   "large",
-   "Cloud management software and maintenance contracts"
+   "Subscription and support",
+   "about 36%",
+   "$122.8 million, up 6%"
   ],
   [
-   "Revenue",
-   "$1.28 billion",
-   "Fiscal year to June 2026; net income $42 million"
+   "SaaS ARR",
+   "$264.7 million",
+   "Up 22% year over year"
   ]
  ],
- "moat": "A large installed base and a single cloud platform for wired and wireless networks, which creates recurring revenue.",
+ "moat": "A loyal customer base in education, healthcare and venues, and a cloud platform that manages wired and wireless networks together.",
  "rivals": [
-  "Cisco|CSCO",
-  "Hewlett Packard Enterprise (Aruba and Juniper)|HPE",
+  "Cisco Systems|CSCO",
+  "Hewlett Packard Enterprise|HPE",
   "Arista Networks|ANET",
-  "Netgear|NTGR"
+  "Ubiquiti|UI"
  ],
  "risks": [
-  "Much larger competitors, especially after HPE bought Juniper",
-  "Customers delay network upgrades when budgets are tight",
-  "Supply chain costs for chips and components",
-  "Thin profits"
+  "Much larger rivals with more resources",
+  "Low GAAP margins: trailing P/E above 70",
+  "Shift to subscriptions slows recurring revenue in the short term",
+  "Component supply and costs"
  ],
- "watch": "Subscription revenue growth, product orders, gross margin and market share in campus networking.",
- "updated": "2026-12"
+ "opportunities": [
+  "Wi-Fi 7 upgrade cycle",
+  "Platform ONE and AI tools driving subscriptions",
+  "Share gains after the HPE–Juniper merger"
+ ],
+ "watch": "Revenue growth, SaaS ARR, margins and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Extreme Networks has returned to steady growth. Revenue in the quarter to September 2026 rose 10% to $341.1 million, its seventh straight quarter of double-digit growth, and non-GAAP EPS rose 50% to $0.33. SaaS annual recurring revenue grew 22% to $264.7 million as customers adopted its Platform ONE software.",
+  "Management raised fiscal 2027 guidance to $1.402 billion to $1.412 billion of revenue and non-GAAP EPS of $1.35 to $1.39. GAAP profits are much lower because of stock compensation and amortization: GAAP EPS guidance is $0.77 to $0.83.",
+  "At about $31 a share and a market value near $4.0 billion, the stock trades at about 22 times the midpoint of non-GAAP guidance and about 26 times trailing free cash flow. The trailing GAAP P/E of about 78 overstates the multiple on adjusted earnings."
+ ],
+ "bull": "Wi-Fi 7 upgrades and subscriptions keep growth near 10% and margins expand.",
+ "bear": "Larger rivals compete harder and growth slows, leaving the stock expensive on GAAP earnings."
 }

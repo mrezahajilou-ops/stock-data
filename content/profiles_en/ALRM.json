@@ -1,37 +1,48 @@
 {
  "t": "ALRM",
- "what": "Alarm.com runs a cloud platform for connected homes and businesses: security, video surveillance with analytics, smart locks and access control, energy management and water leak detection, sold through professional security dealers.",
- "customers": "Security dealers and service providers that sell its services to homeowners, apartment owners and businesses, which pay monthly.",
+ "what": "Alarm.com provides the cloud platform behind many smart home and business security systems: security, video, access control, energy management and automation, sold through thousands of security dealers and service providers.",
+ "customers": "About 9 to 10 million homes and businesses, reached through service provider partners such as security installers, which pay monthly fees per subscriber.",
  "money": [
   [
    "SaaS and license",
-   "the largest part",
-   "Monthly platform fees per connected property"
+   "about 68% of revenue",
+   "$191.2 million in the third quarter of 2026, up 9%"
   ],
   [
-   "Hardware",
-   "smaller",
-   "Cameras, hubs and sensors sold to dealers"
+   "Hardware and other",
+   "about 32%",
+   "Cameras, sensors and devices sold to partners"
   ],
   [
    "Revenue",
-   "$1.01 billion",
-   "Year 2025; net income $133 million"
+   "$279.4 million",
+   "Third quarter of 2026, up 9%; net income $34.3 million"
   ]
  ],
- "moat": "A network of thousands of dealers and millions of subscribers on its platform, which is hard for dealers to switch away from.",
+ "moat": "A large network of service provider partners, recurring per-subscriber fees and a broad platform that partners build their businesses on.",
  "rivals": [
   "ADT|ADT",
-  "Arlo|ARLO",
-  "Amazon (Ring)|AMZN",
-  "Google (Nest)|GOOGL"
+  "Resideo Technologies|REZI",
+  "Motorola Solutions|MSI"
  ],
  "risks": [
-  "Competition from do-it-yourself security products",
-  "Depends on a few large dealers",
-  "Hardware tariffs and supply chains",
-  "Growth in new areas such as commercial and energy is still small"
+  "SaaS growth is slowing: guided at about 8% in the fourth quarter",
+  "SaaS gross margin under pressure",
+  "Competition from consumer smart home brands",
+  "Dependence on partners’ sales efforts"
  ],
- "watch": "SaaS revenue growth, subscriber additions, commercial growth and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Commercial security and video growth",
+  "Access control after buying CellGate",
+  "Energy management and demand response"
+ ],
+ "watch": "SaaS revenue growth, partner subscriber additions and margins.",
+ "updated": "2026-12",
+ "view": [
+  "Alarm.com is a steady, profitable software company whose growth is slowing. Third-quarter SaaS and license revenue rose 9% to $191.2 million, down from about 11% growth earlier in the year, and management guided the fourth quarter to about 8%. Net income was $34.3 million and adjusted EBITDA $66.2 million.",
+  "Management raised full-year guidance for the fourth time and keeps adding products, such as CellGate’s gate and access control systems. The company has net cash and strong free cash flow.",
+  "At about $68 a share and a market value near $3.3 billion, the stock trades at about 30 times trailing earnings and about 23 times analysts’ forward estimates. That premium reflects recurring revenue and profitability, but slowing growth limits room for expansion."
+ ],
+ "bull": "Commercial and video products re-accelerate growth while margins hold.",
+ "bear": "SaaS growth keeps slowing toward mid-single digits and the multiple contracts."
 }

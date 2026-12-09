@@ -1,42 +1,48 @@
 {
  "t": "BHC",
- "what": "Bausch Health is a Canadian-based pharmaceutical company with about 1,000 products. Its largest businesses are Salix, which sells gastrointestinal drugs such as Xifaxan in the US, and its majority stake in Bausch + Lomb, the eye health company; it also sells dermatology, neurology and international products.",
- "customers": "Wholesalers, pharmacies, hospitals and eye care professionals, paid by insurers and governments.",
+ "what": "Bausch Health is a Canadian drug company that sells gastrointestinal medicines through Salix (led by Xifaxan), dermatology and neurology drugs, generic and international products, and Solta Medical aesthetic devices. It also owns about 88% of eye-care company Bausch + Lomb.",
+ "customers": "Patients treated by gastroenterologists, dermatologists and eye doctors in the US, Canada, Europe, Latin America and China, through pharmacies, hospitals and clinics.",
  "money": [
   [
-   "Salix",
-   "large",
-   "Xifaxan and other GI drugs"
+   "Salix (Xifaxan and others)",
+   "the largest profit source",
+   "Revenue $831 million in the third quarter of 2026, up 16%"
   ],
   [
-   "Bausch + Lomb",
-   "the largest part",
+   "Bausch + Lomb (88% owned)",
+   "about half of group revenue",
    "Contact lenses, eye drugs and surgical products"
   ],
   [
-   "International, Solta and diversified",
-   "smaller",
-   "Aesthetics devices, dermatology and other medicines"
-  ],
-  [
-   "Revenue",
-   "$10.27 billion",
-   "Year 2025; net income $157 million"
+   "Solta Medical and International",
+   "growing",
+   "Solta revenue $165 million, up 18%"
   ]
  ],
- "moat": "Patent and legal protection for Xifaxan until generic entry, and the global eye care brand Bausch + Lomb.",
+ "moat": "Xifaxan’s patent position and established brands in gastroenterology, dermatology and eye care.",
  "rivals": [
-  "AbbVie|ABBV",
-  "Takeda|TAK",
-  "Teva|TEVA",
+  "Ironwood Pharmaceuticals|IRWD",
+  "Teva Pharmaceutical|TEVA",
   "Viatris|VTRS"
  ],
  "risks": [
-  "Very high debt",
-  "Xifaxan faces generic competition later this decade",
-  "Complex structure with a partly owned listed subsidiary",
-  "Litigation and past legal settlements"
+  "About $20 billion of debt and negative shareholders’ equity",
+  "Medicare’s negotiated price for Xifaxan takes effect on 1 January 2027",
+  "Xifaxan patent litigation is unresolved",
+  "Debt maturities in 2027 and 2028 need refinancing"
  ],
- "watch": "Xifaxan sales and generic timing, debt refinancing and the future of the Bausch + Lomb stake.",
- "updated": "2026-12"
+ "opportunities": [
+  "Strong cash flow paying down debt: net debt cut by more than $1 billion this year",
+  "Growth at Solta in aesthetics",
+  "A possible separation of Bausch + Lomb"
+ ],
+ "watch": "Xifaxan sales, debt reduction, refinancing and the 2027 Medicare price.",
+ "updated": "2026-12",
+ "view": [
+  "Bausch Health is a debt story. Third-quarter revenue rose 10% to $2.94 billion and Salix revenue rose 16%, led by Xifaxan, and management raised full-year guidance for the second time. Operating cash flow doubled to $813 million and net debt fell by $521 million in the quarter.",
+  "The challenge is Xifaxan’s future. Medicare’s negotiated price takes effect in January 2027, and the company expects a large accrual in the fourth quarter that will cut reported growth. Xifaxan’s patent case also remains unresolved, and the company still carries more than $20 billion of debt with negative equity.",
+  "At about $8.80 a share and a market value near $3.3 billion, the stock trades at about 2 times analysts’ forward earnings and under 2 times trailing free cash flow, but its enterprise value is about $21 billion, mostly debt. Small changes in Xifaxan’s outlook make big differences to the value left for shareholders."
+ ],
+ "bull": "Cash flow keeps cutting debt and refinancing succeeds, shifting more value to shareholders.",
+ "bear": "Xifaxan revenue falls after the Medicare price and refinancing becomes difficult."
 }

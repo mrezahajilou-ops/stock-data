@@ -1,42 +1,49 @@
 {
  "t": "FOUR",
- "what": "Shift4 Payments processes card payments and provides integrated point-of-sale software, mainly for restaurants, hotels, stadiums, casinos and retailers. In 2025 it bought Global Blue, a leader in tax-free shopping and currency conversion for international travelers.",
- "customers": "Merchants in hospitality, food service, sports and entertainment and retail, in the US and a growing number of countries.",
+ "what": "Shift4 Payments processes card payments and provides point-of-sale software for restaurants, hotels, stadiums, casinos and other businesses, and since buying Global Blue in 2025 runs tax-free shopping refunds for tourists in Europe and Asia.",
+ "customers": "Restaurants, hotels, sports venues, theme parks, casinos, retailers and international shoppers using tax-free refund services.",
  "money": [
   [
-   "Payments",
-   "the largest part",
-   "Fees on card transactions it processes"
+   "Payments-based revenue",
+   "most of revenue",
+   "$402 million after network fees in the third quarter of 2026, up 18%"
   ],
   [
-   "Software and subscriptions",
-   "smaller",
-   "Point-of-sale and venue management software"
+   "Tax-Free Shopping",
+   "about 21% of net revenue",
+   "$139 million, up 7%; hurt by travel disruptions"
   ],
   [
-   "Tax-free shopping",
-   "new",
-   "Global Blue fees on tourist purchases"
-  ],
-  [
-   "Revenue",
-   "$4.18 billion",
-   "Year 2025, up from $3.33 billion in 2024; net income $119 million"
+   "Subscription and other",
+   "the rest",
+   "$107 million, down 10%"
   ]
  ],
- "moat": "Software integrations with complex venues and a large distribution network of resellers.",
+ "moat": "Integrated software and payments in complex industries like hospitality and stadiums, where switching providers is hard.",
  "rivals": [
-  "Fiserv (Clover)|FISV",
-  "Toast|TOST",
+  "Fiserv|FI",
   "Global Payments|GPN",
-  "Adyen"
+  "Toast|TOST",
+  "Adyen|ADYEY"
  ],
  "risks": [
-  "Debt from acquisitions",
-  "Integration of Global Blue",
-  "Price competition for payment processing",
-  "Leadership change after its founder stepped back from CEO"
+  "High debt after acquisitions",
+  "Travel disruptions hurt the Global Blue business",
+  "Slowing growth: 2027 framework of mid-to-high single-digit organic growth",
+  "Competition in restaurant and retail payments"
  ],
- "watch": "Payment volume growth, international expansion, margins and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "International expansion: worldwide payments revenue up 31%",
+  "Large venues and enterprise customers",
+  "Strong free cash flow"
+ ],
+ "watch": "Payment volume, net revenue growth, margins and debt.",
+ "updated": "2026-12",
+ "view": [
+  "Shift4 is growing more slowly than investors had hoped. Third-quarter gross revenue less network fees rose 10% to $648 million, or 9% organically, with payments up 18% and international payments up 31%, while subscription revenue fell 10% and tax-free shopping was hurt by travel disruptions. Adjusted EBITDA rose 6% to $310 million.",
+  "Net income was $40 million in the quarter, held down by interest on the debt from the Global Blue acquisition. Management’s early framework for 2027 is mid-to-high single-digit organic growth, well below the company’s past pace.",
+  "At about $42 a share and a market value near $3.1 billion, the stock trades at about 8 times analysts’ forward estimates and about 5 times trailing free cash flow. The trailing GAAP P/E of about 50 is distorted by interest and amortization. The low multiples reflect slowing growth and high debt."
+ ],
+ "bull": "International growth and strong cash flow reduce debt and revive growth.",
+ "bear": "Growth keeps slowing and debt limits flexibility, keeping the valuation low."
 }

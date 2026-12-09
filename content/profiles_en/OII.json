@@ -1,42 +1,48 @@
 {
  "t": "OII",
- "what": "Oceaneering International provides engineered services and robotics, mostly for offshore energy. It runs one of the largest fleets of work-class remotely operated vehicles (ROVs) that work underwater, makes subsea products such as umbilicals, and provides inspection, survey, defense and mobile robotics services.",
- "customers": "Offshore oil and gas companies, offshore wind developers, the US Navy and other defense agencies, and companies using mobile robots in factories and warehouses.",
+ "what": "Oceaneering International provides engineered services and equipment for offshore energy, defense and aerospace. It operates one of the world’s largest fleets of remotely operated vehicles (ROVs) for subsea work, makes subsea equipment, manages offshore projects and builds robotics and technology for the US Navy and NASA.",
+ "customers": "Offshore oil and gas producers, drilling contractors, the US Department of Defense and NASA, and industrial customers using its mobile robots.",
  "money": [
   [
-   "Subsea robotics",
-   "the largest part",
-   "ROV services, tooling and survey"
+   "Subsea Robotics",
+   "the largest profit source",
+   "ROV services; revenue $233 million and a 39% EBITDA margin in the third quarter of 2026"
   ],
   [
-   "Manufactured products and offshore projects",
+   "Offshore Projects and Manufactured Products",
    "large",
-   "Umbilicals, subsea hardware and installation work"
+   "Installation, intervention and subsea hardware"
   ],
   [
-   "Aerospace and defense",
-   "smaller",
-   "Services and products for defense and space"
-  ],
-  [
-   "Revenue",
-   "$2.78 billion",
-   "Year 2025; net income $354 million"
+   "Aerospace and Defense Technologies",
+   "growing",
+   "Navy, space and defense work"
   ]
  ],
- "moat": "A large ROV fleet and decades of subsea engineering experience.",
+ "moat": "A large ROV fleet with skilled pilots, long relationships with major offshore operators and specialized defense know-how.",
  "rivals": [
-  "Subsea7",
   "TechnipFMC|FTI",
-  "Helix Energy Solutions",
-  "Kraken Robotics"
+  "Helix Energy Solutions|HLX",
+  "Subsea7|SUBCY"
  ],
  "risks": [
-  "Offshore oil and gas spending moves with oil prices",
-  "Project cost overruns",
-  "Defense budgets and contract timing",
-  "Competition from cheaper ROV providers"
+  "Offshore spending follows oil prices and project cycles",
+  "Book-to-bill of 0.77 over the last year",
+  "Lower activity in the US Gulf",
+  "Project execution risk"
  ],
- "watch": "ROV utilization and pricing, offshore project backlog and defense contract growth.",
- "updated": "2026-12"
+ "opportunities": [
+  "Deepwater activity in Brazil, Guyana, West Africa and Norway",
+  "Defense and aerospace contracts",
+  "2027 EBITDA guidance of $430 million to $480 million"
+ ],
+ "watch": "ROV utilization and pricing, backlog, offshore spending and defense awards.",
+ "updated": "2026-12",
+ "view": [
+  "Oceaneering’s core business is improving. Third-quarter revenue rose 6% to $785 million and adjusted EBITDA rose 7% to $119 million, the highest since 2015, as ROV pricing rose and subsea robotics reached a 39% EBITDA margin. Net income fell to $52.6 million because of a $19 million loss on refinancing debt.",
+  "Free cash flow was strong at $142 million in the quarter, cash reached $735 million, and management guided 2027 EBITDA to $430 million to $480 million, implying high-single-digit growth. The weak spot is new orders: book-to-bill over the last year was 0.77.",
+  "At about $35 a share and a market value near $3.5 billion, the stock trades at about 10.5 times trailing earnings, which include a tax benefit in 2025, and about 18 times analysts’ forward estimates. Results depend on deepwater spending, which follows oil prices."
+ ],
+ "bull": "Deepwater spending stays strong and defense work grows, lifting EBITDA and cash flow.",
+ "bear": "Offshore projects are delayed and new orders stay weak, holding back growth."
 }

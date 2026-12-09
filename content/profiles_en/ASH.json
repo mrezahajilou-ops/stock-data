@@ -1,42 +1,48 @@
 {
  "t": "ASH",
- "what": "Ashland is a specialty chemicals company. Its additives and ingredients are used in medicines (tablet binders, coatings and other excipients), personal care products, paints and coatings, and construction materials.",
- "customers": "Pharmaceutical, personal care, coatings and construction materials companies worldwide.",
+ "what": "Ashland makes specialty additives and ingredients used in pharmaceuticals, personal care products, coatings and construction. Its products, such as cellulose ethers and polymers, help tablets dissolve, shampoos thicken and paints spread evenly.",
+ "customers": "Pharmaceutical companies, personal care and cosmetics makers, paint and coatings manufacturers and construction product companies.",
  "money": [
   [
-   "Life sciences",
-   "the largest part",
-   "Pharmaceutical excipients and nutrition ingredients"
+   "Life Sciences",
+   "about 36% of sales",
+   "Pharmaceutical and nutrition ingredients; record 35.6% EBITDA margin in the fiscal fourth quarter"
   ],
   [
-   "Personal care",
-   "large",
-   "Ingredients for skin, hair and oral care"
+   "Personal Care",
+   "about 25%",
+   "Ingredients for skin and hair care; sales up 8%"
   ],
   [
-   "Specialty additives",
-   "large",
-   "Additives for paints, coatings and construction"
-  ],
-  [
-   "Revenue",
-   "$1.86 billion",
-   "Fiscal year to September 2026; net income $4 million"
+   "Specialty Additives and Intermediates",
+   "the rest",
+   "Coatings and construction additives, and chemical intermediates"
   ]
  ],
- "moat": "Ingredients that are qualified into drug and product formulas, which customers rarely change.",
+ "moat": "Specialized ingredients approved in customers’ formulations, which are costly to change, especially in pharmaceuticals.",
  "rivals": [
-  "International Flavors & Fragrances|IFF",
-  "Sensient|SXT",
-  "Croda",
-  "Dow|DOW"
+  "Dow|DOW",
+  "Croda International|COIHY",
+  "International Flavors & Fragrances|IFF"
  ],
  "risks": [
-  "Weak demand in coatings and construction",
-  "Portfolio changes and plant closures",
-  "Currency moves",
+  "Problems at its Hopewell, Virginia plant hurt Specialty Additives",
+  "Weak energy and resources demand",
+  "GAAP losses from restructuring charges",
   "Raw material costs"
  ],
- "watch": "Organic sales growth, portfolio optimization, margins and cash flow.",
- "updated": "2026-12"
+ "opportunities": [
+  "Pharmaceutical volume growth for six straight quarters",
+  "Personal Care growth accelerating",
+  "Fiscal 2027 adjusted EBITDA guidance of $405 million to $435 million"
+ ],
+ "watch": "Segment margins, the Hopewell recovery and fiscal 2027 guidance.",
+ "updated": "2026-12",
+ "view": [
+  "Ashland’s fiscal 2026 ended with mixed results. Fourth-quarter sales rose 4% to $498 million and adjusted EPS rose to $1.12, but the company reported a GAAP loss of $17 million, or $0.36 a share, because of restructuring and environmental charges. Specialty Additives earnings fell sharply because of weak energy markets and poor productivity at its Hopewell plant.",
+  "Life Sciences and Personal Care performed well, with record margins in Life Sciences. Ongoing free cash flow nearly doubled to $232 million for the year. Management guides fiscal 2027 adjusted EBITDA of $405 million to $435 million, up from $385 million, assuming the Hopewell problems are behind it.",
+  "At about $72 a share and a market value near $3.3 billion, the stock trades at about 18 times analysts’ forward estimates with a dividend yield of about 2.3%. The trailing GAAP P/E above 100 reflects one-off charges rather than the business’s earning power."
+ ],
+ "bull": "Hopewell recovers and pharma and personal care keep growing, lifting earnings toward guidance.",
+ "bear": "Specialty Additives stays weak and charges continue, keeping GAAP results poor."
 }

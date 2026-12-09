@@ -1,42 +1,48 @@
 {
  "t": "HWKN",
- "what": "Hawkins is a US chemical company that formulates, blends and distributes water treatment chemicals, food and health ingredients and industrial chemicals, with a network of facilities mostly in the Midwest and expanding nationally.",
- "customers": "City water and wastewater plants, food and dietary supplement makers, and industrial companies.",
+ "what": "Hawkins distributes, blends and manufactures chemicals and specialty ingredients for water treatment, food and health sciences and industrial customers, mainly in the Midwest and expanding across the South and Texas through acquisitions.",
+ "customers": "Municipal water and wastewater plants, food and dairy producers, pharmaceutical and nutrition companies, and industrial manufacturers.",
  "money": [
   [
-   "Water treatment",
-   "large",
-   "Chemicals for municipal water and wastewater"
+   "Water Treatment",
+   "about 56% of sales",
+   "$175.0 million in the second fiscal quarter of 2027, up 16%"
   ],
   [
-   "Industrial solutions",
-   "large",
-   "Bulk and specialty chemicals"
+   "Industrial Solutions",
+   "about 20%",
+   "Bulk and specialty chemicals for industry; up 10%"
   ],
   [
-   "Food and health sciences",
-   "smaller",
-   "Ingredients and nutrients"
-  ],
-  [
-   "Revenue",
-   "$1.08 billion",
-   "Fiscal year to March 2026; net income $82 million"
+   "Food & Health Sciences",
+   "about 24%",
+   "$76.7 million, up 5%"
   ]
  ],
- "moat": "Local delivery networks and service for water utilities, which value reliable supply.",
+ "moat": "Local distribution networks and blending facilities close to customers, and decades-long relationships with municipalities.",
  "rivals": [
-  "Univar Solutions",
-  "Olin|OLN",
-  "Balchem|BCPC",
-  "Brenntag"
+  "Ecolab|ECL",
+  "Brenntag|BNTGY",
+  "Olin|OLN"
  ],
  "risks": [
-  "Chemical prices can swing",
-  "Growth depends on acquisitions",
-  "Industrial demand slows in downturns",
-  "Safety and environmental rules"
+  "A high valuation relative to earnings",
+  "Raw material cost swings",
+  "Integration of frequent acquisitions",
+  "Agricultural product sales have weakened"
  ],
- "watch": "Water treatment growth, acquisitions, margins and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Water treatment growth from aging US infrastructure",
+  "New regions such as Florida and Dallas-Fort Worth",
+  "Low debt: leverage of 1.22 times EBITDA"
+ ],
+ "watch": "Water Treatment growth, margins, acquisitions and leverage.",
+ "updated": "2026-12",
+ "view": [
+  "Hawkins is a steady grower in water treatment chemicals. Revenue in the quarter to September 2026 rose 12% to a record $313.8 million, with organic growth of 11% and Water Treatment up 16%, and EPS rose 23% to $1.34. Adjusted EBITDA reached a record $59.1 million.",
+  "The company keeps expanding through small acquisitions, adding Dave Symonds & Associates in Florida and Eagle Labs in Texas, while reducing debt to 1.22 times EBITDA and buying back stock.",
+  "At about $154 a share and a market value near $3.2 billion, the stock trades at about 37 times trailing earnings. That is a high multiple for a chemical distributor, reflecting investors’ view of water treatment as a steady, defensive growth business."
+ ],
+ "bull": "Water treatment keeps growing at double digits and acquisitions extend its reach.",
+ "bear": "Growth slows and the premium valuation contracts."
 }

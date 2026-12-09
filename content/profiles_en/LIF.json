@@ -1,37 +1,48 @@
 {
  "t": "LIF",
- "what": "Life360 runs a family safety app used by tens of millions of people. It shares family members' locations, sends driving and crash alerts, offers digital safety features and works with Tile trackers and Jiobit devices to locate pets, items and children.",
- "customers": "Families around the world, mostly in the US, who use the free app or pay for premium memberships; it also earns advertising and data partnership revenue.",
+ "what": "Life360 runs a family safety and location-sharing app used by more than 100 million people each month. Families share their locations, get driving reports and crash alerts, and can pay for premium memberships; it also sells Tile trackers and advertising.",
+ "customers": "Families and individuals, mainly in the US and increasingly abroad, who pay monthly or annual subscriptions, plus advertisers.",
  "money": [
   [
    "Subscriptions",
-   "the largest part",
-   "Monthly and annual premium memberships"
+   "about 75% of revenue",
+   "Paying Circles up 26% to 3.4 million"
   ],
   [
-   "Hardware and other",
-   "smaller",
-   "Tile trackers, Jiobit devices and advertising"
+   "Advertising and other",
+   "growing",
+   "Ads in the app"
   ],
   [
    "Revenue",
-   "$489 million",
-   "Year 2025, up from $371 million in 2024; net income $151 million, helped by a tax benefit"
+   "$174.1 million",
+   "Third quarter of 2026, up 40%"
   ]
  ],
- "moat": "A large network of family circles, which makes the app more useful the more family members join.",
+ "moat": "A large network of families: once a family uses the app together, switching is hard, and new users come through word of mouth.",
  "rivals": [
-  "Apple (Find My)|AAPL",
-  "Google (Find Hub)|GOOGL",
-  "Samsung",
+  "Apple|AAPL",
+  "Alphabet|GOOGL",
   "Garmin|GRMN"
  ],
  "risks": [
-  "Apple and Google offer free location sharing built into phones",
-  "Privacy concerns over location data",
-  "Hardware is low margin",
-  "Converting free users to paying members"
+  "Competition from free location features built into iPhone and Android",
+  "Privacy and data regulation",
+  "Advertising could annoy users",
+  "Stock-based compensation"
  ],
- "watch": "Monthly active users, paying circles, average revenue per user and advertising growth.",
- "updated": "2026-12"
+ "opportunities": [
+  "Price increases in the US",
+  "International growth: more than 50 million international users",
+  "Advertising revenue"
+ ],
+ "watch": "Monthly active users, Paying Circles, revenue per paying family and adjusted EBITDA.",
+ "updated": "2026-12",
+ "view": [
+  "Life360 is growing quickly and has become profitable. Third-quarter revenue rose 40% to $174.1 million, monthly active users rose 17% to 107.7 million, and paying family groups rose 26% to 3.4 million. Adjusted EBITDA rose 41% to $34.6 million, a 20% margin.",
+  "The company is adding advertising and raising prices in the US, which lifted revenue per paying circle. GAAP net income in the last twelve months includes a tax benefit recorded in 2025, so its operating profit is still small.",
+  "At about $39 a share and a market value near $3.2 billion, the stock trades at about 5 times sales and about 22 times analysts’ forward estimates. The trailing P/E of about 21 is flattered by the tax benefit; the valuation rests on continued subscriber and revenue growth."
+ ],
+ "bull": "Paying users and advertising keep growing quickly and margins expand.",
+ "bear": "Growth slows as Apple and Google improve free features, and the valuation contracts."
 }

@@ -56,7 +56,7 @@ async def shots(urls, out):
                 u, click = u.split('~click=', 1)
                 click = unquote(click)
             try:
-                await pg.goto(u, wait_until="networkidle", timeout=60000)
+                await pg.goto(u, wait_until="load", timeout=45000)   # not "networkidle": pages that poll live prices never go idle
             except Exception as e:
                 print("goto", u, e)
             await pg.wait_for_timeout(3500)
@@ -89,7 +89,7 @@ async def shots(urls, out):
                 ctx2 = await b.new_context(viewport={"width": 1920, "height": 1080}, device_scale_factor=2)
                 pg2 = await ctx2.new_page()
                 try:
-                    await pg2.goto(u, wait_until="networkidle", timeout=60000)
+                    await pg2.goto(u, wait_until="load", timeout=45000)
                 except Exception as e:
                     print("goto2", u, e)
                 await pg2.wait_for_timeout(2500)

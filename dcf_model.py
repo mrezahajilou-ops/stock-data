@@ -176,6 +176,8 @@ def block(rec, mk, est, fx, peer=None, today=None):
     last = a[-1]
     t = rec.get("ttm") or {}
     ts = est.get("ts") or {}
+    if rec.get("yahoo_rev_mismatch"):   # Yahoo's stand-in revenue line disagrees with the filings (build.fill_from_yahoo)
+        ts = {k: v for k, v in ts.items() if not k.endswith("TotalRevenue")}
     # ---- annual history (SEC), extended with newer Yahoo annual reports when SEC lags (foreign 20-F filers)
     ind = ((mk.get("industry") or "") + " ").lower()
     # REITs: buildings bought are growth, not upkeep; their cash earnings (~FFO) = operating cash flow

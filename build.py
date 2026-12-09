@@ -1578,8 +1578,30 @@ def fill_from_yahoo(rec, e):
     last = rec["annual"][-1]
     rev0 = last.get("revenue") or 0
     today = dt.date.today().isoformat()
+    # Dec 2026: Yahoo's TotalRevenue series is gone and OperatingRevenue stands in for it (estimates.py). For some
+    # companies that is a different line (AB InBev: gross of excise taxes, +39%; AerCap: leasing revenue only, -13%).
+    # Check it against the years the filings already give, converted at the same average rates: off by more than
+    # 5% -> Yahoo's revenue is not used at all (no added year, no Yahoo TTM, no Yahoo quarterly table).
+    cal = []
+    for d, v, cur in ts.get("annualTotalRevenue") or []:
+        row = next((a for a in rec["annual"] if a.get("src") != "yahoo" and a.get("revenue") and a.get("fy_end")
+                    and abs(days(a["fy_end"], d)) <= 20), None)
+        if not row or not v or not d:
+            continue
+        if (cur or "USD").upper() == "USD":
+            rate = 1.0
+        else:
+            rate, _ = fx_avg((cur or "").upper(), (dt.date.fromisoformat(d) - dt.timedelta(days=364)).isoformat(), d)
+        if rate:
+            cal.append(v / rate / row["revenue"])
+    if cal:
+        cal.sort()
+        c = cal[len(cal) // 2]
+        if not 0.95 < c < 1.05:
+            rec["yahoo_rev_mismatch"] = round(c, 3)
+    rev_ok = "yahoo_rev_mismatch" not in rec
     # (2) missing fiscal years
-    ann = ts.get("annualTotalRevenue") or []
+    ann = (ts.get("annualTotalRevenue") or []) if rev_ok else []
     added = 0
     for i, (d, v, cur) in enumerate(ann):
         if not d or d <= last["fy_end"] or d > today or days(last["fy_end"], d) < 300:
@@ -1621,7 +1643,7 @@ def fill_from_yahoo(rec, e):
     #     from the XBRL feed), and fill single missing fields when both cover the same period
     end, row = _yrow(ts, "trailing", -1, FX_LATEST)
     t = rec.get("ttm")
-    if end and row.get("revenue") and row["revenue"] > 0 and end <= today:
+    if rev_ok and end and row.get("revenue") and row["revenue"] > 0 and end <= today:
         yt = {"end": end, "revenue": row.get("revenue"), "net_income": row.get("net_income"), "cfo": row.get("cfo"),
               "capex": row.get("capex"), "op_income": row.get("op_income"), "da": None, "dividends": row.get("dividends"),
               "eps": row.get("eps_diluted"), "dps": safe_div(row.get("dividends"), row.get("shares_diluted")),
@@ -1655,7 +1677,7 @@ def fill_from_yahoo(rec, e):
             if t.get("fcf") is None and t.get("cfo") is not None and t.get("capex") is not None:
                 t["fcf"] = t["cfo"] - t["capex"]
     # quarterly table (revenue, net income) when SEC has no quarterly XBRL (foreign 20-F filers report quarters only as 6-K press releases)
-    if not rec.get("quarterly"):
+    if rev_ok and not rec.get("quarterly"):
         qr = {d: (v, cur) for d, v, cur in (ts.get("quarterlyTotalRevenue") or []) if d and v}
         qn = {d: (v, cur) for d, v, cur in (ts.get("quarterlyNetIncomeCommonStockholders") or []) if d and v is not None}
         rows = []

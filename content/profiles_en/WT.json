@@ -1,32 +1,48 @@
 {
  "t": "WT",
- "what": "WisdomTree is an asset manager known for exchange-traded products (ETPs). It offers ETFs in US and international equities, fixed income, commodities including gold, and currency-hedged strategies, plus model portfolios, private market products and digital asset funds.",
- "customers": "Financial advisers, individual investors and institutions in the US and Europe.",
+ "what": "WisdomTree is a global asset manager known for exchange-traded funds (ETFs) and products, including dividend-weighted equity funds, fixed income, gold and commodity products in Europe, and tokenized funds on blockchain.",
+ "customers": "Financial advisers, institutions and individual investors in the US and Europe, plus users of its digital WisdomTree Prime platform.",
  "money": [
   [
    "Advisory fees",
-   "nearly all",
-   "Fees on assets in its ETPs"
+   "most of revenue",
+   "Average fee 0.36% on assets"
+  ],
+  [
+   "Assets under management",
+   "$171.0 billion",
+   "Record, up 25% year over year"
   ],
   [
    "Revenue",
-   "$494 million",
-   "Year 2025, up from $428 million in 2024; net income $109 million"
+   "$179.4 million",
+   "Third quarter of 2026, up 43%"
   ]
  ],
- "moat": "Specialized ETFs such as dividend and gold products, and an early position in tokenized funds.",
+ "moat": "A large range of specialist ETFs, strong European commodity products and early work in tokenized assets.",
  "rivals": [
   "Invesco|IVZ",
-  "Franklin Resources|BEN",
-  "BlackRock|BLK",
-  "Vanguard"
+  "State Street|STT",
+  "Franklin Resources|BEN"
  ],
  "risks": [
-  "Fees fall if markets drop or investors leave",
-  "Fierce fee competition in ETFs",
-  "Concentration in a few large funds",
-  "Digital asset products are still small"
+  "Fee pressure in the ETF industry",
+  "Dependence on market levels and gold prices",
+  "Competition from very large ETF providers",
+  "Debt from convertible notes"
  ],
- "watch": "Net inflows, assets under management, average fee rate and digital asset growth.",
- "updated": "2026-12"
+ "opportunities": [
+  "Strong inflows: $13.6 billion this year",
+  "Rising margins",
+  "Private-market and tokenized products"
+ ],
+ "watch": "Net inflows, AUM, fee rate and operating margin.",
+ "updated": "2026-12",
+ "view": [
+  "WisdomTree is growing strongly. Third-quarter revenue rose 43% to $179.4 million, assets under management reached a record $171.0 billion, and the company has attracted $13.6 billion of net inflows this year, a 13% annualized organic growth rate. Net income was $49.2 million, or $0.32 a share.",
+  "Operating margins rose sharply, by 6.8 points so far this year, as revenue grew faster than costs. Higher gold prices and acquisitions also helped revenue, and the company keeps buying back shares while paying a small $0.03 quarterly dividend.",
+  "At about $21 a share and a market value near $3.1 billion, the stock trades at about 17 times analysts’ forward estimates. The trailing P/E of about 28 includes a loss in an earlier quarter."
+ ],
+ "bull": "Inflows and higher margins keep earnings rising.",
+ "bear": "Markets fall or flows reverse, cutting fee revenue."
 }

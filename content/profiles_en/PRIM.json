@@ -1,37 +1,49 @@
 {
  "t": "PRIM",
- "what": "Primoris Services is an infrastructure contractor in the United States and Canada. It builds and maintains utility power lines, gas pipelines and communications networks, and builds solar farms, battery storage, power plants and industrial facilities.",
- "customers": "Electric and gas utilities, solar and energy developers, pipeline companies and industrial owners.",
+ "what": "Primoris Services is a specialty contractor that builds and maintains infrastructure for utilities, energy companies and industry: power lines, substations, gas pipelines, solar farms, power plants and data center electrical work.",
+ "customers": "Electric and gas utilities, renewable energy developers, data center owners, pipeline companies and industrial customers.",
  "money": [
   [
-   "Energy",
-   "the largest part",
-   "Solar farms, power generation, pipelines and industrial projects"
-  ],
-  [
    "Utilities",
-   "large",
-   "Power delivery, gas and communications network work"
+   "about 40% of revenue",
+   "Power delivery and gas services under master service agreements"
   ],
   [
-   "Revenue",
-   "$7.58 billion",
-   "Year 2025, up from $6.37 billion in 2024; net income $275 million"
+   "Energy",
+   "about 60%",
+   "Renewables, power generation and industrial projects"
+  ],
+  [
+   "Backlog",
+   "$14.1 billion",
+   "Record, September 2026"
   ]
  ],
- "moat": "Long-term master service agreements with utilities and a large skilled workforce, which are hard to build quickly.",
+ "moat": "Long-term master service agreements with utilities and a large, skilled workforce.",
  "rivals": [
   "Quanta Services|PWR",
   "MasTec|MTZ",
   "MYR Group|MYRG",
-  "Dycom|DY"
+  "EMCOR Group|EME"
  ],
  "risks": [
-  "Solar projects depend on federal tax credits and policy",
-  "Fixed-price projects can lose money",
-  "Shortage of skilled labor",
-  "Large customers can delay projects"
+  "Losses on a group of solar projects hurt 2026 results",
+  "Project execution risk",
+  "Renewable energy policy changes",
+  "Labor availability"
  ],
- "watch": "Backlog, solar project margins, utility spending and cash flow.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record backlog",
+  "Power and data center demand",
+  "A $250 million buyback"
+ ],
+ "watch": "Backlog, margins, project execution and guidance.",
+ "updated": "2026-12",
+ "view": [
+  "Primoris had a difficult 2026 but its backlog is at a record. Third-quarter revenue fell 10% to $2.0 billion and adjusted EPS fell to $1.20 from $1.88, mainly because of cost overruns on six solar projects. Backlog reached a record $14.1 billion, helped by the PayneCrest Electric acquisition.",
+  "Management cut 2026 guidance to adjusted EPS of $2.10 to $2.25 and expects energy margins to return to normal in 2027 once the last problem solar project is completed. It announced a $250 million buyback.",
+  "At about $65 a share and a market value near $3.4 billion, the stock trades at about 37 times trailing earnings, which are depressed by the solar losses, and about 16 times analysts’ forward estimates for a recovery year."
+ ],
+ "bull": "Margins recover and the record backlog turns into profits.",
+ "bear": "More project problems keep earnings low."
 }

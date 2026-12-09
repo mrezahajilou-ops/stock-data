@@ -1,37 +1,48 @@
 {
  "t": "LOPE",
- "what": "Grand Canyon Education is an education services company. Its main partner is Grand Canyon University, a non-profit university in Phoenix with large online and campus programs, and it provides marketing, enrollment, technology, curriculum and other services to GCU and other universities in exchange for a share of their tuition revenue.",
- "customers": "Grand Canyon University and other university partners, whose students are largely working adults studying online.",
+ "what": "Grand Canyon Education provides education services to universities, mainly Grand Canyon University in Phoenix, handling marketing, enrollment, technology, curriculum and other support in exchange for a share of tuition.",
+ "customers": "Grand Canyon University and about 20 other university partners, serving online students, campus students and hybrid nursing and healthcare programs.",
  "money": [
   [
-   "Services to Grand Canyon University",
-   "the largest part",
-   "A share of GCU's tuition and fee revenue"
+   "Grand Canyon University services",
+   "most of revenue",
+   "GCU enrollment up 5.1% to 139,170"
   ],
   [
-   "Other university partners",
-   "smaller",
-   "Services to other universities"
+   "Online students",
+   "the largest group",
+   "Enrollment up 7.1%"
   ],
   [
-   "Revenue",
-   "$1.11 billion",
-   "Year 2025; net income $216 million"
+   "Service revenue",
+   "$267.3 million",
+   "Third quarter of 2026, up 2.4%"
   ]
  ],
- "moat": "Long-term contracts and a proven system for enrolling and supporting large numbers of online students.",
+ "moat": "A long-term services agreement with GCU and expertise in online and hybrid education.",
  "rivals": [
+  "Adtalem Global Education|ATGE",
   "Strategic Education|STRA",
-  "Perdoceo|PRDO",
-  "American Public Education|APEI",
-  "Stride|LRN"
+  "Perdoceo Education|PRDO"
  ],
  "risks": [
-  "Depends heavily on one university partner",
-  "Department of Education rules on online programs and student aid",
-  "Lawsuits and investigations over marketing",
-  "Enrollment trends"
+  "Dependence on one main partner",
+  "Regulation of higher education",
+  "Flat new enrollment at the ground campus",
+  "Changes to its services agreement with GCU"
  ],
- "watch": "Online enrollment growth, hybrid nursing programs, regulation and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Hybrid nursing and healthcare programs",
+  "Strong online retention",
+  "Large buybacks"
+ ],
+ "watch": "Enrollment, revenue per student, margins and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Grand Canyon Education is growing steadily. Third-quarter service revenue rose 2.4% to $267.3 million, held back by a later fall semester start that moved $7.5 million into the fourth quarter, while enrollment rose 5.2%. Net income was $43.0 million.",
+  "New student enrollment was flat both online and at the campus, so management lowered its revenue outlook. Hybrid campus enrollment grew 14.1%, and the company has bought back $306 million of shares this year.",
+  "At about $112 a share and a market value near $2.9 billion, the stock trades at about 12 times trailing earnings and about 9 times analysts’ forward estimates. The low multiple reflects regulatory risk and dependence on one university."
+ ],
+ "bull": "Enrollment grows and buybacks lift EPS.",
+ "bear": "New enrollment stalls and regulation tightens."
 }

@@ -1,32 +1,49 @@
 {
  "t": "LMND",
- "what": "Lemonade is a digital insurance company that sells renters, homeowners, pet, car and life insurance through its app and website, using AI chatbots to sign up customers and handle claims. It operates insurance carriers in the US and Europe.",
- "customers": "Mostly younger consumers in the US and Europe buying insurance online.",
+ "what": "Lemonade is a digital insurance company that sells renters, homeowners, pet, car and life insurance through an app, using AI to handle quotes and many claims. It operates in the US and parts of Europe.",
+ "customers": "Mostly younger consumers who buy insurance online, many starting with renters or pet insurance and adding more policies over time.",
  "money": [
   [
-   "Insurance premiums",
-   "nearly all",
-   "Renters, homeowners, pet, car and life policies"
+   "Pet insurance",
+   "the largest line",
+   "Fastest-growing by premium"
   ],
   [
-   "Revenue",
-   "$738 million",
-   "Year 2025, up from $526 million in 2024; net loss $166 million"
+   "Renters, homeowners and car",
+   "the rest",
+   "Car in-force premium up 63%"
+  ],
+  [
+   "In-force premium",
+   "$1.55 billion",
+   "Up 34% in the third quarter of 2026"
   ]
  ],
- "moat": "An app-based model with low costs per customer and a brand popular with younger buyers.",
+ "moat": "Technology that lowers operating costs and a brand popular with younger customers.",
  "rivals": [
   "Root|ROOT",
   "Progressive|PGR",
   "Allstate|ALL",
-  "Hippo"
+  "Trupanion|TRUP"
  ],
  "risks": [
-  "Still loss-making",
-  "Loss ratios can rise with catastrophes",
-  "Car insurance growth needs large investment",
-  "Reinsurance costs and availability"
+  "Continued losses: net loss $43.7 million in the quarter",
+  "Loss ratios rising in pet and Europe",
+  "Catastrophe exposure in homeowners insurance",
+  "Heavy spending on growth"
  ],
- "watch": "In-force premium growth, loss ratio, car insurance growth and the path to profit.",
- "updated": "2026-12"
+ "opportunities": [
+  "First positive adjusted EBITDA expected in the fourth quarter of 2026",
+  "Car insurance growth",
+  "Less reinsurance means keeping more premium"
+ ],
+ "watch": "In-force premium, loss ratio, adjusted EBITDA and cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Lemonade is growing quickly but still losing money. In-force premium rose 34% to $1.55 billion, its 12th straight quarter of accelerating growth, customers rose 23% to 3.5 million, and revenue rose 73% to $336 million as it kept more premium instead of passing it to reinsurers. The net loss was $43.7 million.",
+  "Management expects its first positive adjusted EBITDA in the fourth quarter of 2026, guiding to $5 million to $9 million, and its first full profitable year on that measure in 2027. Its gross loss ratio rose to 65% because of pet costs and European storms.",
+  "At about $38 a share and a market value near $3.0 billion, the stock trades at about 2.7 times trailing revenue and about 1.9 times in-force premium. P/E is not meaningful because of losses."
+ ],
+ "bull": "Growth continues and profitability arrives as planned.",
+ "bear": "Loss ratios rise and profits keep slipping away."
 }

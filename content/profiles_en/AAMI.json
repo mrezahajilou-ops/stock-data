@@ -1,37 +1,49 @@
 {
  "t": "AAMI",
- "what": "Acadian Asset Management (formerly BrightSphere) is a holding company for Acadian, a systematic investment manager that uses quantitative models to run global equity and other strategies, with about $178 billion of assets under management at the end of 2025.",
- "customers": "Pension funds, sovereign wealth funds, endowments and other institutions around the world.",
+ "what": "Acadian Asset Management is a systematic, quantitative investment firm that manages global equity and alternative strategies for institutions. It was formerly BrightSphere Investment Group.",
+ "customers": "Pension funds, sovereign wealth funds, endowments and other institutions worldwide.",
  "money": [
   [
    "Management fees",
-   "the largest part",
-   "Fees on assets under management"
+   "nearly all revenue",
+   "Record recurring fees"
   ],
   [
-   "Performance fees",
-   "variable",
-   "Fees when strategies beat their benchmarks"
+   "Assets under management",
+   "$239.6 billion",
+   "Record, up 44%"
   ],
   [
-   "Revenue",
-   "$564 million",
-   "Year 2025; net income $80 million"
+   "ENI per share",
+   "$1.36",
+   "Third quarter of 2026, up 79%"
   ]
  ],
- "moat": "Decades of quantitative research and a long performance record with large institutions.",
+ "moat": "Decades of quantitative research and a technology-driven investment process that scales efficiently.",
  "rivals": [
-  "AQR",
-  "Dimensional",
+  "Invesco|IVZ",
   "Victory Capital|VCTR",
-  "Artisan Partners|APAM"
+  "AllianceBernstein|AB",
+  "Franklin Resources|BEN"
  ],
  "risks": [
-  "Fees fall if markets drop or clients leave",
-  "Underperformance can lead to outflows",
-  "Pressure on fees from index funds",
-  "Depends on institutional investors"
+  "Quant strategy performance can lag for long periods",
+  "Client concentration among large institutions",
+  "Fee pressure",
+  "Market declines reduce AUM"
  ],
- "watch": "Net client flows, assets under management, performance fees and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Eleven straight quarters of net inflows",
+  "Record operating margin of 42.6%",
+  "New distribution channels"
+ ],
+ "watch": "Net flows, investment performance, AUM and margins.",
+ "updated": "2026-12",
+ "view": [
+  "Acadian is enjoying strong growth. Assets under management rose 44% to a record $239.6 billion, helped by 11 straight quarters of net inflows, including $2.6 billion in the third quarter. Economic net income per share, its main profit measure, rose 79% to $1.36, and its ENI operating margin reached a record 42.6%.",
+  "Growth is slowing from the very high pace of early 2026: AUM growth eased to 44% from 61% in the first quarter, and third-quarter inflows were smaller than earlier in the year. GAAP EPS was $1.00, and the company declared a $0.10 dividend.",
+  "At about $90 a share and a market value near $3.2 billion, the stock trades at about 14 times analysts’ forward estimates. The trailing GAAP P/E of about 26 is higher because of costs excluded from ENI."
+ ],
+ "bull": "Strong investment results keep attracting assets and margins stay high.",
+ "bear": "Performance weakens and clients withdraw money."
 }

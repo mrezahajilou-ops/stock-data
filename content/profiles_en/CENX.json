@@ -1,32 +1,48 @@
 {
  "t": "CENX",
- "what": "Century Aluminum produces primary aluminum at smelters in the United States (Kentucky and South Carolina) and Iceland, with capacity of about 770,000 tonnes a year, and owns a stake in a bauxite and alumina operation in Jamaica.",
- "customers": "Manufacturers of aluminum products, such as rolling mills, wire makers and auto parts companies.",
+ "what": "Century Aluminum is the largest US producer of primary aluminum. It operates smelters in Kentucky, South Carolina and Iceland and owns most of the Jamalco alumina refinery in Jamaica.",
+ "customers": "Manufacturers of cars, packaging, construction products and aerospace parts that buy aluminum and billet.",
  "money": [
   [
    "Primary aluminum",
-   "all",
-   "Standard and value-added aluminum products"
+   "nearly all revenue",
+   "$896.9 million in the third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$2.53 billion",
-   "Year 2025, up from $2.22 billion in 2024; net income $42 million"
+   "Shipments",
+   "173,483 tonnes",
+   "Third quarter, up from 130,632 after the Iceland restart"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$331.6 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "One of the few US primary aluminum producers, helped by US tariffs on imported aluminum.",
+ "moat": "One of the few US aluminum producers, benefiting from tariffs on imports.",
  "rivals": [
   "Alcoa|AA",
   "Kaiser Aluminum|KALU",
-  "Rio Tinto",
-  "Aluminum Corp of China|ACH"
+  "Constellium|CSTM"
  ],
  "risks": [
-  "Aluminum prices are set on world markets",
-  "Electricity is its largest cost",
-  "Changes to US tariffs",
-  "Restarting or building smelters is costly"
+  "Aluminum price swings",
+  "Electricity costs",
+  "Dependence on tariffs and the US Midwest premium",
+  "Plant outages"
  ],
- "watch": "Aluminum prices and US premiums, power contracts, smelter restarts and new smelter plans.",
- "updated": "2026-12"
+ "opportunities": [
+  "Restart of capacity",
+  "A possible new US smelter with government support",
+  "High US aluminum premiums"
+ ],
+ "watch": "Aluminum prices, premiums, power costs and output.",
+ "updated": "2026-12",
+ "view": [
+  "Century Aluminum is earning record profits because of tariffs and high prices. Third-quarter net sales rose to $961.2 million and net income was $302.6 million, or $2.89 a share, as its Iceland smelter returned to near full production. Adjusted EPS was $2.58 and adjusted EBITDA $331.6 million.",
+  "Management guided fourth-quarter adjusted EBITDA to $275 million to $300 million, lower than the third quarter, mainly due to power costs. It is studying restarts and a new US smelter backed by government funding.",
+  "At about $30 a share and a market value near $2.9 billion, the stock trades at about 3.5 times trailing earnings. Profits depend heavily on aluminum prices and trade policy, which can change quickly."
+ ],
+ "bull": "High premiums and new capacity keep cash flow strong.",
+ "bear": "Prices or tariffs fall and profits shrink."
 }

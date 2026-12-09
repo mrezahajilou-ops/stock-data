@@ -1,37 +1,48 @@
 {
  "t": "ARLP",
- "what": "Alliance Resource Partners is a coal producer and mineral royalty owner. It mines thermal coal in the Illinois Basin and Northern Appalachia, sells it mainly to US utilities, and owns oil and gas mineral interests in the Permian and other basins.",
- "customers": "US electric utilities, industrial users and export buyers.",
+ "what": "Alliance Resource Partners is a major US coal producer, mining thermal coal in the Illinois Basin and Appalachia for power plants. It also owns oil and gas mineral royalties and is structured as a partnership that pays large cash distributions.",
+ "customers": "Electric utilities in the eastern US, industrial users and export customers, plus oil and gas producers paying royalties.",
  "money": [
   [
-   "Coal",
-   "nearly all",
-   "Thermal coal sales under contracts"
+   "Coal sales",
+   "about 84% of revenue",
+   "$504.2 million in the third quarter of 2026; 9.35 million tons sold"
   ],
   [
    "Oil and gas royalties",
-   "smaller",
-   "Royalty income from mineral interests"
+   "about 10%",
+   "$59.8 million, up 86% after acquisitions"
   ],
   [
-   "Revenue",
-   "$2.20 billion",
-   "Year 2025; net income $311 million"
+   "Distribution",
+   "$0.60 per unit",
+   "Quarterly; coverage 1.76 times"
   ]
  ],
- "moat": "Low-cost underground mines and long contracts with utilities.",
+ "moat": "Low-cost underground mines, long-term contracts with utilities and a growing royalty portfolio.",
  "rivals": [
-  "Peabody|BTU",
+  "Peabody Energy|BTU",
   "Core Natural Resources|CNR",
-  "Alpha Metallurgical|AMR",
   "Warrior Met Coal|HCC"
  ],
  "risks": [
-  "Coal power plants keep closing",
-  "Coal prices and export demand",
-  "Mine safety and environmental rules",
-  "Distribution can be cut"
+  "Long-term decline of coal power",
+  "Lower coal prices in Appalachia",
+  "Environmental regulation",
+  "Mine accidents or geology problems"
  ],
- "watch": "Coal contract coverage, prices, oil and gas royalties and distributions.",
- "updated": "2026-12"
+ "opportunities": [
+  "Power demand from data centers keeping coal plants running longer",
+  "Oil and gas royalty growth",
+  "Contracted sales for 2027: 31.7 million tons committed"
+ ],
+ "watch": "Coal volumes, price per ton, cost per ton, royalties and distribution coverage.",
+ "updated": "2026-12",
+ "view": [
+  "Alliance Resource had a strong third quarter. Revenue rose 5.5% to $603 million and net income rose 47% to $139.6 million, as coal sales volumes rose 7.4%, costs per ton fell 13% and oil and gas royalty revenue reached a record. Distributable cash flow was $136.8 million, covering the $0.60 quarterly distribution 1.76 times.",
+  "Coal prices were mixed: Illinois Basin prices held steady while Appalachian prices fell about 25%. The company has already committed and priced 31.7 million tons for 2027, giving it visibility.",
+  "At about $22 per unit and a market value near $2.9 billion, the units trade at about 9 times trailing earnings and about 7 times analysts’ forward estimates, with a distribution yield of about 11%. The high yield reflects the long-term uncertainty around coal."
+ ],
+ "bull": "Power demand keeps coal plants running and royalties grow, supporting the distribution.",
+ "bear": "Coal demand falls faster and prices weaken, pressuring payouts."
 }

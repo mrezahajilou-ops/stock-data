@@ -1,32 +1,49 @@
 {
  "t": "NMIH",
- "what": "NMI Holdings provides private mortgage insurance through National Mortgage Insurance, protecting lenders against losses when borrowers who put down less than 20% default.",
- "customers": "Mortgage lenders and banks, whose borrowers pay the premiums.",
+ "what": "NMI Holdings, through National MI, provides private mortgage insurance in the US. It protects lenders against losses when homebuyers with small down payments, usually under 20%, default on their loans.",
+ "customers": "Mortgage lenders and banks, and indirectly homebuyers who pay the insurance as part of their monthly payment.",
  "money": [
   [
-   "Mortgage insurance premiums",
-   "nearly all",
-   "Monthly premiums on insured loans"
+   "Premiums earned",
+   "most of revenue",
+   "Total revenue $187.5 million in the third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$706 million",
-   "Year 2025; net income $389 million"
+   "Primary insurance in force",
+   "$229.7 billion",
+   "Record, up 5%"
+  ],
+  [
+   "Net income",
+   "$93.5 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "High credit quality insured portfolio and low costs, in an industry with only six players.",
+ "moat": "A high-quality insured portfolio, strong capital and relationships with many lenders.",
  "rivals": [
-  "Essent|ESNT",
-  "Radian|RDN",
-  "MGIC|MTG",
-  "Enact|ACT"
+  "Essent Group|ESNT",
+  "Radian Group|RDN",
+  "MGIC Investment|MTG",
+  "Enact Holdings|ACT"
  ],
  "risks": [
-  "Home prices falling and defaults rising",
-  "Changes at Fannie Mae and Freddie Mac",
-  "Lower mortgage volumes",
-  "Reinsurance costs"
+  "Rising claims as loans age",
+  "A weaker housing market",
+  "Price competition among mortgage insurers",
+  "Changes at Fannie Mae and Freddie Mac"
  ],
- "watch": "Insurance in force, default rate, book value and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Steady growth in insurance in force",
+  "Higher investment income",
+  "Share buybacks"
+ ],
+ "watch": "Insurance in force, loss ratio, return on equity and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "NMI Holdings remains very profitable, though claims are rising. Third-quarter net income was $93.5 million, or $1.23 a share, and insurance in force reached a record $229.7 billion. Claims expenses more than doubled from the previous quarter to $29.1 million as its book ages, lowering annualized return on equity to 13.9%.",
+  "Net investment income rose 20% from a year earlier to $32.2 million as its investment portfolio grew, and the company keeps buying back shares at roughly its recent pace while still growing insurance in force.",
+  "At about $38 a share and a market value near $2.8 billion, the stock trades at about 7.4 times trailing earnings and about 7 times analysts’ forward estimates. Low multiples are typical for mortgage insurers because results depend on the housing cycle."
+ ],
+ "bull": "Credit stays healthy and steady growth lifts earnings.",
+ "bear": "Home prices fall and claims rise sharply."
 }

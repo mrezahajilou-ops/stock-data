@@ -1,31 +1,36 @@
 {
  "t": "SLS",
- "what": "SELLAS Life Sciences is a late-stage biotech company developing cancer treatments. Its lead candidate, galinpepimut-S (GPS), is a peptide immunotherapy targeting the WT1 protein, licensed from Memorial Sloan Kettering and tested in a Phase 3 trial in acute myeloid leukemia; its second candidate, SLS009, is a CDK9 inhibitor.",
+ "what": "SELLAS Life Sciences is a late-stage biotech company developing cancer treatments. Its lead candidate, galinpepimut-S (GPS), is a peptide immunotherapy targeting the WT1 protein, licensed from Memorial Sloan Kettering; in November 2026 its Phase 3 REGAL trial in acute myeloid leukemia met its primary endpoint of overall survival. Its second candidate, SLS009, is a CDK9 inhibitor.",
  "customers": "No approved products. If approved, cancer doctors treating acute myeloid leukemia and other blood cancers.",
  "money": [
   [
-   "Revenue",
-   "none",
-   "Clinical-stage company"
+   "Galinpepimut-S (GPS)",
+   "lead program",
+   "Therapeutic vaccine as maintenance treatment in acute myeloid leukemia; positive Phase 3 REGAL result"
   ],
   [
-   "Net loss",
-   "$27 million",
-   "Year 2025"
+   "SLS009",
+   "second program",
+   "CDK9 inhibitor in Phase 2 trials in acute myeloid leukemia"
   ]
  ],
- "moat": "Licensed patents on GPS and data from its trials; the company has no products on the market.",
+ "moat": "Licensed patents on GPS and data from a Phase 3 trial that showed a survival benefit; the company has no products on the market.",
  "rivals": [
   "AbbVie|ABBV",
   "Bristol Myers Squibb|BMY",
   "Syndax"
  ],
  "risks": [
-  "Its value depends mostly on the Phase 3 result for GPS",
+  "A positive Phase 3 result does not guarantee approval: full data still have to be presented and reviewed by regulators",
   "Small company that may need to sell more shares",
-  "Acute myeloid leukemia trials often fail",
-  "Even if successful, it would need partners or money to launch"
+  "REGAL was an open-label trial of modest size, which regulators will examine",
+  "Even if approved, it would need partners or money to launch"
  ],
- "watch": "The final analysis of the Phase 3 REGAL trial, cash runway and any partnership.",
- "updated": "2026-12"
+ "watch": "Full REGAL data, regulatory steps for GPS, cash runway and any partnership.",
+ "updated": "2026-12",
+ "opportunities": [
+  "In REGAL, GPS extended median overall survival to 24.0 months against 14.7 months with best available treatment",
+  "Patients in second remission who cannot have a transplant have few maintenance options",
+  "SLS009 gives it a second program in acute myeloid leukemia"
+ ]
 }

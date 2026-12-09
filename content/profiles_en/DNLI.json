@@ -1,32 +1,37 @@
 {
  "t": "DNLI",
- "what": "Denali Therapeutics develops medicines for brain diseases. Its TransportVehicle technology carries antibodies and enzymes across the blood-brain barrier, and its lead program, tividenofusp alfa, is being developed for Hunter syndrome (MPS II); it also works on Parkinson's, ALS and other neurological diseases.",
- "customers": "No approved products yet. If approved, doctors treating rare genetic diseases and neurological disorders.",
+ "what": "Denali Therapeutics develops medicines for brain diseases. Its TransportVehicle technology carries antibodies and enzymes across the blood-brain barrier. Its first product, Avlayah (tividenofusp alfa), received accelerated FDA approval in March 2026 for the neurologic manifestations of Hunter syndrome (MPS II); it also works on Parkinson's, ALS and other neurological diseases.",
+ "customers": "Doctors and hospitals treating children with Hunter syndrome, paid by insurers and health systems, and in future patients with other rare genetic and neurological diseases.",
  "money": [
   [
-   "Revenue",
-   "none",
-   "No product sales"
+   "Avlayah",
+   "first approved product",
+   "Weekly enzyme replacement therapy for Hunter syndrome, now being launched"
   ],
   [
-   "Net loss",
-   "$513 million",
-   "Year 2025, funded by investors and partners"
+   "Pipeline",
+   "the rest of the value",
+   "Programs in Parkinson's, ALS and other diseases, several with partners"
   ]
  ],
- "moat": "A platform for getting large-molecule drugs into the brain that could be used across many diseases, protected by patents.",
+ "moat": "A platform for getting large-molecule drugs into the brain that could be used across many diseases, protected by patents and now backed by a first approved product.",
  "rivals": [
   "Biogen|BIIB",
   "AbbVie|ABBV",
-  "Takeda",
+  "Takeda|TAK",
   "Prothena|PRTA"
  ],
  "risks": [
-  "Its value depends on FDA approval of its first product",
-  "Losses are large and growing",
-  "Partners can end collaborations",
-  "Clinical failures in neurology are common"
+  "Avlayah's approval is accelerated: keeping it depends on a confirmatory trial showing clinical benefit",
+  "Hunter syndrome is very rare, with few patients",
+  "Losses are large",
+  "Partners can end collaborations, and clinical failures in neurology are common"
  ],
- "watch": "The FDA decision for Hunter syndrome, Parkinson's trial data and cash runway.",
- "updated": "2026-12"
+ "watch": "Early Avlayah sales, the confirmatory COMPASS study, Parkinson's trial data and cash runway.",
+ "updated": "2026-12",
+ "opportunities": [
+  "Avlayah is the first treatment approved for the neurologic complications of Hunter syndrome",
+  "The approval came with a priority review voucher, which it can use or sell",
+  "The same technology can be applied to other brain diseases"
+ ]
 }

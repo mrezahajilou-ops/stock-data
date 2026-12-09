@@ -1,37 +1,48 @@
 {
  "t": "CUBI",
- "what": "Customers Bancorp is a bank holding company based in Malvern, Pennsylvania. Customers Bank serves businesses nationwide with commercial lending, banking-as-a-service and digital payments, including real-time payments for digital asset firms through its cubix platform.",
- "customers": "Businesses, real estate borrowers, fintech and digital asset companies, and consumers.",
+ "what": "Customers Bancorp is a Pennsylvania-based bank that focuses on commercial lending, specialty banking for businesses and its cubiX real-time payments platform. It uses AI heavily in its operations.",
+ "customers": "Businesses, commercial real estate owners, fund managers, digital asset firms and consumers across the US.",
  "money": [
   [
    "Net interest income",
-   "nearly all",
-   "Commercial and other loans"
+   "most of revenue",
+   "$208 million in the third quarter of 2026"
   ],
   [
-   "Fees",
-   "smaller",
-   "Payments and banking services"
+   "Loans",
+   "$18.5 billion",
+   "Up 13.5% from a year earlier"
   ],
   [
-   "Revenue",
-   "$818 million",
-   "Year 2025, up from $715 million in 2024; net income $224 million"
+   "Deposits",
+   "$22.6 billion",
+   "Record, 31.9% non-interest bearing"
   ]
  ],
- "moat": "A digital-first commercial bank with specialty verticals and a payments network.",
+ "moat": "Specialized commercial banking teams and a payments platform that attracts low-cost business deposits.",
  "rivals": [
-  "Western Alliance|WAL",
-  "M&T Bank|MTB",
-  "PNC|PNC",
-  "Axos Financial|AX"
+  "Western Alliance Bancorporation|WAL",
+  "Axos Financial|AX",
+  "Pathward Financial|CASH"
  ],
  "risks": [
-  "Deposits from digital asset clients can be volatile",
+  "Concentration in certain deposit verticals",
+  "Credit risk in fast loan growth",
   "Regulatory scrutiny",
-  "Commercial loan credit",
   "Interest rate changes"
  ],
- "watch": "Deposit growth, margins, credit quality and the regulatory outlook.",
- "updated": "2026-12"
+ "opportunities": [
+  "Strong loan and deposit growth",
+  "AI efficiency gains",
+  "cubiX payments growth"
+ ],
+ "watch": "Loan and deposit growth, margin and credit quality.",
+ "updated": "2026-12",
+ "view": [
+  "Customers Bancorp is growing quickly. Third-quarter net income available to common shareholders was $78.4 million, or $2.25 a share, and net interest income rose 7.6% from the second quarter to $208 million. Loans rose 13.5% and deposits 10.6% from a year earlier.",
+  "Credit quality remains good, with non-performing assets at 0.29% of total assets. The bank updated its 2026 net interest income guidance to $805 million to $810 million.",
+  "At about $73 a share and a market value near $2.4 billion, the stock trades at about 9 times trailing earnings and about 8 times analysts’ forward estimates, below many fast-growing banks."
+ ],
+ "bull": "Growth continues and efficiency gains lift returns.",
+ "bear": "Credit problems or deposit outflows hurt results."
 }

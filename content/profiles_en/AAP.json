@@ -1,36 +1,48 @@
 {
  "t": "AAP",
- "what": "Advance Auto Parts sells replacement parts, batteries, accessories and maintenance items for cars and trucks. It operated 4,305 stores in North America as of January 2026, plus independently owned Carquest stores, after selling Worldpac in 2024 and closing hundreds of stores.",
- "customers": "Professional repair shops and do-it-yourself car owners.",
+ "what": "Advance Auto Parts is one of the largest US auto parts retailers, selling batteries, brakes, filters and other parts to professional repair shops and do-it-yourself drivers through its stores and online. It is in the middle of a multi-year turnaround after selling its Worldpac business.",
+ "customers": "Professional mechanics and repair shops, and do-it-yourself car owners in North America.",
  "money": [
   [
-   "Professional",
-   "the largest part",
-   "Parts delivered to repair shops"
+   "Professional customers",
+   "about half of sales",
+   "Grew at a low-single-digit rate in the third quarter of 2026"
   ],
   [
-   "Do-it-yourself",
-   "large",
-   "Retail sales in stores"
+   "Do-it-yourself customers",
+   "the rest",
+   "Declined at a low-single-digit rate"
   ],
   [
-   "Revenue",
-   "$8.60 billion",
-   "Year 2025, down from $9.09 billion in 2024; net income $44 million"
+   "Net sales",
+   "$2.01 billion",
+   "Third quarter of 2026, down 1.2%"
   ]
  ],
- "moat": "A large store network and the Carquest brand, though its performance has lagged rivals.",
+ "moat": "A large national store and parts distribution network, though weaker than its main rivals in recent years.",
  "rivals": [
   "AutoZone|AZO",
-  "O'Reilly Automotive|ORLY",
-  "Genuine Parts (NAPA)|GPC"
+  "O’Reilly Automotive|ORLY",
+  "Genuine Parts|GPC"
  ],
  "risks": [
-  "Turnaround may take longer than planned",
-  "Competitors have better supply chains",
-  "Tariffs on imported parts",
-  "Debt"
+  "Turnaround execution",
+  "Strong competition from AutoZone and O’Reilly",
+  "Thin margins",
+  "High debt"
  ],
- "watch": "Comparable sales, margin recovery, store closures and free cash flow.",
- "updated": "2026-12"
+ "opportunities": [
+  "Margin recovery from the turnaround",
+  "Older cars on US roads need more repairs",
+  "Rising free cash flow"
+ ],
+ "watch": "Comparable sales, operating margin and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Advance Auto Parts is still working to catch up with its stronger rivals. Third-quarter net sales fell 1.2% to $2.01 billion and comparable sales declined 1.2%, but trends improved during the quarter and turned positive in the final four weeks. Adjusted EPS was $0.79 and the adjusted operating margin was 4.5%.",
+  "Management raised its 2026 free cash flow guidance to about $150 million, an improvement of more than $400 million from 2025, as cost cuts and store and supply chain changes take hold. Professional sales grew while do-it-yourself sales declined.",
+  "At about $41 a share and a market value near $2.5 billion, the stock trades at about 14 times analysts’ forward estimates and about 0.3 times sales, with a dividend yield of about 2.3%. Margins remain far below those of AutoZone and O’Reilly."
+ ],
+ "bull": "The turnaround lifts margins toward industry levels.",
+ "bear": "Sales stay weak and rivals keep taking share."
 }

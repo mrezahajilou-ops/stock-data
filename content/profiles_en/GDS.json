@@ -1,32 +1,48 @@
 {
  "t": "GDS",
- "what": "GDS Holdings develops and runs high-performance data centers in China, mainly around Shanghai, Beijing and Shenzhen and in new hubs, and owns a minority stake in DayOne, its former international business in Southeast Asia.",
- "customers": "Chinese cloud and internet companies, banks and large enterprises.",
+ "what": "GDS Holdings builds and operates large data centers in China, renting space, power and cooling to cloud providers, internet companies and banks. Its international business, DayOne, is now a separate company in which it keeps a stake.",
+ "customers": "Large Chinese cloud and internet companies, financial institutions and AI customers that need data center capacity.",
  "money": [
   [
    "Data center services",
-   "nearly all",
-   "Long-term colocation and managed services"
+   "nearly all revenue",
+   "Colocation and managed services"
   ],
   [
-   "Revenue",
-   "$1.63 billion",
-   "Year 2025, up from $1.41 billion in 2024; net income $136 million"
+   "Net revenue",
+   "RMB3.18 billion",
+   "Third quarter of 2026, up 10.1%"
+  ],
+  [
+   "Adjusted EBITDA",
+   "RMB1.38 billion",
+   "Third quarter of 2026, margin 43.4%"
   ]
  ],
- "moat": "Large-scale data centers in power-constrained Chinese cities, with long contracts.",
+ "moat": "One of the largest data center platforms in China, located near major cities where land and power are scarce.",
  "rivals": [
   "VNET Group|VNET",
   "Equinix|EQIX",
-  "Digital Realty|DLR",
-  "China Telecom"
+  "Digital Realty|DLR"
  ],
  "risks": [
-  "High debt",
-  "Depends on a few large cloud customers",
-  "US chip export controls limit AI demand in China",
-  "China's economic and regulatory policies"
+  "High debt and heavy capital spending",
+  "Customer concentration",
+  "Chinese regulation and US-China tension",
+  "Rising utility costs"
  ],
- "watch": "New capacity and utilization, AI demand, debt and DayOne's value.",
- "updated": "2026-12"
+ "opportunities": [
+  "AI demand for data center capacity",
+  "Asset sales and REIT listings to recycle capital",
+  "Value of its DayOne stake"
+ ],
+ "watch": "Revenue, adjusted EBITDA, new bookings and capital spending.",
+ "updated": "2026-12",
+ "view": [
+  "GDS keeps growing revenue while margins come under pressure. Third-quarter net revenue rose 10.1% to RMB3.18 billion and adjusted EBITDA rose 2.8% to RMB1.38 billion, but higher utility costs cut the gross margin. Net income was only RMB28.5 million, compared with RMB728.6 million a year earlier.",
+  "Management kept its 2026 revenue and adjusted EBITDA guidance and cut planned capital spending to about RMB8.5 billion from RMB10 billion. It reported strong AI-related bookings during the year.",
+  "At about $13 a share and a market value near $2.6 billion, the stock trades at about 9 times EV/EBITDA. The low trailing P/E of about 7 is misleading because it includes an unusually large profit in the first quarter of 2026; recent quarters show very thin profits."
+ ],
+ "bull": "AI demand fills new capacity and cash flow improves.",
+ "bear": "Debt, competition and Chinese risks weigh on returns."
 }

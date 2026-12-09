@@ -1,36 +1,48 @@
 {
  "t": "PATK",
- "what": "Patrick Industries makes and distributes components for recreational vehicles, boats, powersports vehicles and manufactured housing, such as cabinets, furniture, countertops, electronics, fiberglass and aluminum parts, with about 191 plants and 50 warehouses.",
- "customers": "RV, boat and manufactured home makers such as Thor, Winnebago, Forest River and Brunswick.",
+ "what": "Patrick Industries makes and distributes components such as furniture, flooring, cabinets, audio systems and cab enclosures for RVs, boats, powersports vehicles and manufactured homes. It has agreed to merge with LCI Industries (Lippert) in an all-stock deal.",
+ "customers": "Manufacturers of RVs, boats, powersports vehicles and manufactured housing, plus aftermarket customers.",
  "money": [
   [
-   "Manufacturing",
-   "the largest part",
-   "Components made in its own plants"
+   "RV",
+   "about 37% of sales",
+   "$362 million in the third quarter of 2026, down 15%"
   ],
   [
-   "Distribution",
-   "smaller",
-   "Building products and materials"
+   "Marine and powersports",
+   "growing",
+   "Powersports up 30%, marine up 14%"
   ],
   [
-   "Revenue",
-   "$3.95 billion",
-   "Year 2025, up from $3.72 billion in 2024; net income $135 million"
+   "Housing",
+   "the rest",
+   "Up 4%"
   ]
  ],
- "moat": "A broad product line and plants located near customers' factories in Indiana and elsewhere.",
+ "moat": "Broad product range, scale as a supplier to many manufacturers and a long record of acquisitions.",
  "rivals": [
   "LCI Industries|LCII",
-  "Masco|MAS",
-  "Fortune Brands|FBIN"
+  "UFP Industries|UFPI",
+  "Fox Factory|FOXF"
  ],
  "risks": [
-  "RV and boat demand is cyclical",
-  "Customer concentration",
-  "Material costs",
-  "Acquisitions must be integrated"
+  "RV and boat demand cycles",
+  "Merger integration with LCI",
+  "Debt: net leverage 2.9 times",
+  "Customer concentration among RV makers"
  ],
- "watch": "RV and marine production, content per unit, margins and acquisitions.",
- "updated": "2026-12"
+ "opportunities": [
+  "Merger savings with LCI",
+  "Powersports growth",
+  "Recovery in RV shipments"
+ ],
+ "watch": "Sales by market, margins and the LCI merger.",
+ "updated": "2026-12",
+ "view": [
+  "Patrick’s diversification is offsetting a weak RV market. Third-quarter net sales were flat at $975 million as powersports rose 30% and marine 14%, offsetting a 15% decline in RV sales. GAAP EPS fell to $0.64 because of merger and restructuring costs, while adjusted EPS was $1.03.",
+  "Shareholders of both Patrick and LCI approved their all-stock merger in November 2026, with closing expected in the first half of 2027. Patrick holders will own about 52% of the combined company.",
+  "At about $84 a share and a market value near $2.7 billion, the stock trades at about 19 times analysts’ forward estimates, with a dividend yield of about 2.5%. GAAP earnings include merger costs."
+ ],
+ "bull": "The merger creates savings and the RV market recovers.",
+ "bear": "RV and boat demand stays weak and integration disappoints."
 }

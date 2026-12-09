@@ -1,42 +1,48 @@
 {
  "t": "CSTM",
- "what": "Constellium is a global maker of specialty aluminum products. It produces rolled and extruded aluminum for aircraft and space, defense, beverage cans and packaging, car bodies and crash structures, and commercial vehicles, with plants in Europe and North America.",
- "customers": "Aircraft makers such as Airbus and Boeing, can makers, carmakers and industrial companies.",
+ "what": "Constellium makes rolled and extruded aluminium products for aircraft, beverage cans, cars and industry. It has plants in the US and Europe and uses a large share of recycled aluminium.",
+ "customers": "Aircraft makers such as Airbus and Boeing, can makers, carmakers and industrial customers.",
  "money": [
   [
-   "Packaging and automotive rolled products",
-   "the largest part",
-   "Can sheet and auto body sheet"
+   "Packaging & Automotive Rolled Products",
+   "the largest segment",
+   "Segment EBITDA $162 million in the third quarter of 2026"
   ],
   [
-   "Aerospace and transportation",
-   "large",
-   "Aerospace plates and sheets"
+   "Aerospace & Transportation",
+   "high margin",
+   "Segment EBITDA $102 million"
   ],
   [
-   "Automotive structures and industry",
-   "large",
-   "Extrusions and crash parts"
-  ],
-  [
-   "Revenue",
-   "$8.45 billion",
-   "Year 2025, up from $7.34 billion in 2024; net income $273 million"
+   "Automotive Structures & Industry",
+   "the smallest",
+   "Segment EBITDA $21 million"
   ]
  ],
- "moat": "Qualified, high-spec products for aerospace and automotive that take years to approve.",
+ "moat": "Specialized, qualified aerospace and automotive products with high switching costs and recycling capabilities.",
  "rivals": [
-  "Novelis",
+  "Alcoa|AA",
   "Kaiser Aluminum|KALU",
-  "Howmet Aerospace|HWM",
-  "Alcoa|AA"
+  "Century Aluminum|CENX"
  ],
  "risks": [
-  "Aluminum price and scrap costs",
-  "Automotive production slowdowns",
+  "Aluminium price swings and metal price lag",
+  "Weak European auto demand",
   "Energy costs in Europe",
-  "US tariffs and trade rules"
+  "Debt"
  ],
- "watch": "Shipments by market, margins, aerospace demand and free cash flow.",
- "updated": "2026-12"
+ "opportunities": [
+  "Aerospace recovery",
+  "US aluminium tariffs supporting local producers",
+  "Buybacks and free cash flow above $300 million"
+ ],
+ "watch": "Shipments, adjusted EBITDA, free cash flow and guidance.",
+ "updated": "2026-12",
+ "view": [
+  "Constellium is having a record year. Third-quarter revenue rose 22% to $2.64 billion, net income rose to $119 million and adjusted EBITDA rose 17% to $276 million. Management raised its 2026 adjusted EBITDA guidance to $1.03 billion to $1.06 billion and expects free cash flow above $300 million.",
+  "Results were helped by aerospace demand, better pricing and recycling. Nine-month EBITDA also included a $222 million non-cash gain from metal price lag, which boosts reported profits when aluminium prices rise.",
+  "At about $20 a share and a market value near $2.8 billion, the stock trades at about 5 times trailing earnings and about 9 times analysts’ forward estimates. The gap reflects the one-off metal price gains in 2026."
+ ],
+ "bull": "Aerospace and packaging keep earnings strong.",
+ "bear": "Aluminium prices fall and metal lag reverses."
 }

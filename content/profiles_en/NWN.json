@@ -1,37 +1,50 @@
 {
  "t": "NWN",
- "what": "Northwest Natural Holding owns NW Natural, a natural gas utility serving about 800,000 customers in Oregon and southwest Washington, plus water utilities in the Pacific Northwest and Texas and a gas storage business.",
- "customers": "Homes and businesses in its service areas.",
+ "what": "NW Natural Holdings owns Northwest Natural Gas, a gas utility more than 167 years old that serves about 800,000 customers in Oregon and southwest Washington; SiEnergy, a fast-growing Texas gas distributor it bought in 2025; and a group of small water and wastewater utilities. It also runs gas storage in Oregon and invests in renewable natural gas.",
+ "customers": "Households and businesses in the Portland area, the Willamette Valley, the Oregon coast and southwest Washington; new housing developments around Houston, Dallas and Austin served by SiEnergy; and water customers in the Pacific Northwest, Texas and Arizona.",
  "money": [
   [
-   "Gas utility",
-   "the largest part",
-   "Regulated natural gas distribution"
+   "NW Natural gas utility",
+   "most of earnings",
+   "Regulated rates in Oregon and Washington; new Washington rates took effect on August 1, 2026"
+  ],
+  [
+   "SiEnergy (Texas)",
+   "customers up about 13% in a year",
+   "Rate base of $343 million in its 2026 rate settlement, up $177 million since 2023"
   ],
   [
    "Water and other",
-   "smaller",
-   "Water utilities and storage"
-  ],
-  [
-   "Revenue",
-   "$1.29 billion",
-   "Year 2025, up from $1.15 billion in 2024; net income $113 million"
+   "a small share",
+   "Water and wastewater utilities, gas storage and renewable natural gas"
   ]
  ],
- "moat": "A regulated gas utility monopoly in its territory.",
+ "moat": "Regulated monopolies: each utility is the only gas or water supplier in its territory and earns a return, set by regulators, on the money it invests. Earnings are predictable, and the dividend has been raised every year for about seven decades. The limits are political and financial: Oregon’s climate policy discourages new gas connections, and heavy capital spending is paid for with debt and new shares.",
  "rivals": [
-  "Southwest Gas|SWX",
-  "Spire|SR",
-  "New Jersey Resources|NJR",
-  "Atmos Energy|ATO"
+  "Avista|AVA",
+  "Portland General Electric|POR",
+  "Atmos Energy|ATO",
+  "ONE Gas|OGS",
+  "Southwest Gas|SWX"
  ],
  "risks": [
-  "Oregon and Washington climate policies that limit gas use",
-  "Regulators set its returns",
-  "Weather",
-  "Higher interest rates"
+  "Climate policy in Oregon and Washington that favors electric heating over gas",
+  "Capital spending well above operating cash flow: free cash flow was about minus $290 million over the last twelve months",
+  "Debt of about $2.9 billion and a rising share count",
+  "Slower growth in Texas: SiEnergy’s customer growth has eased from 18% in 2025 to about 13% as higher mortgage rates slowed home building"
  ],
- "watch": "Rate cases, climate policy, water acquisitions and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Rate base growth of 6% to 8% a year through 2030, reaffirmed in November 2026",
+  "SiEnergy’s backlog of nearly 265,000 future home lots",
+  "Favorable rate decisions in Washington and Oregon in 2026 and a settlement in SiEnergy’s first Texas rate case under NW Natural"
+ ],
+ "watch": "Rate case outcomes, customer growth in Texas, capital spending and how it is financed, and Oregon’s climate rules.",
+ "updated": "2026-12",
+ "view": [
+  "Like every gas utility, NW Natural loses money in summer and earns its profit in the heating season. The third quarter of 2026 showed a net loss of $29.8 million, or $0.71 a share, against $0.73 a year earlier, and earnings for the first nine months rose 6.6% to $1.62 a share. Management raised its 2026 earnings guidance to $3.10 to $3.20 a share, from the upper half of $2.95 to $3.15, citing results so far, cost control, customer growth and rate decisions, and reaffirmed rate base growth of 6% to 8% a year through 2030.",
+  "Regulation went the company’s way in 2026. Washington approved a multi-year rate settlement with new rates from August 1, Oregon approved a settlement on a new rate mechanism in October, and SiEnergy settled its first Texas rate case since NW Natural bought it, with a rate base of $343 million and an $8.6 million increase in annual revenue that still needs the commission’s approval. Texas is the growth business, with nearly 265,000 home lots in its backlog, but its customer growth has slowed from 18% in 2025 to about 13%. Growth is paid for with outside money: capital spending exceeds operating cash flow, debt is about $2.9 billion and the share count rose 2.3% in a year.",
+  "Priced near $51.40 in early December 2026, the shares yield about 3.9% and trade at 17 times trailing earnings of $3.00 a share and about 16 times both the midpoint of this year’s guidance and the $3.28 a share analysts expect for 2027. The market value is $2.2 billion, or $5.0 billion including debt, about 10 times EBITDA. Those are ordinary multiples for a small gas utility; the price moves mostly with interest rates and with the outcome of rate cases. The seven analysts in our data have an average target of about $56."
+ ],
+ "bull": "Rate cases keep supporting rate base growth of 6% to 8% a year and home building in Texas picks up.",
+ "bear": "Oregon restricts gas further, growth in Texas keeps slowing and new shares dilute earnings growth."
 }

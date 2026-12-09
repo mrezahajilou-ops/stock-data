@@ -1,37 +1,50 @@
 {
  "t": "BULL",
- "what": "Webull runs a mobile-first investing platform that lets customers trade US stocks, ETFs, options, futures and crypto, with operations in the US and many other countries.",
- "customers": "Retail investors, often younger and active traders.",
+ "what": "Webull is an online brokerage built around a mobile trading app. Customers trade US stocks, options, futures and digital assets with no commission on most trades, and the company earns money from payments for routing orders, interest on customer cash and margin loans, and fees. It is based in St. Petersburg, Florida, operates brokerages in more than a dozen markets in Asia, Europe and Latin America, and became a public company in April 2025 by merging with a blank-check company.",
+ "customers": "Self-directed retail investors, many of them active options traders: 29 million registered users and $32.4 billion of customer assets at the end of September 2026.",
  "money": [
   [
-   "Trading revenue",
-   "the largest part",
-   "Payment for order flow and commissions"
+   "Trading-related revenue",
+   "$164.7 million",
+   "Third quarter of 2026, up 53%; about three quarters of total revenue of $218.7 million"
   ],
   [
-   "Interest income",
-   "large",
-   "Interest on margin loans and cash"
+   "Interest-related revenue",
+   "about $43 million",
+   "Flat from a year earlier: more margin lending, less income from lending out customers’ shares"
   ],
   [
-   "Revenue",
-   "$571 million",
-   "Year 2025, up from $390 million in 2024; net income $25 million"
+   "Customer assets",
+   "$32.4 billion",
+   "Up 53% in a year, of which about $3 billion came with the purchase of Thailand’s Pi Securities"
   ]
  ],
- "moat": "An easy-to-use app with a large international customer base.",
+ "moat": "A well-known app with charts and tools that appeal to active traders, and licenses in many countries, which few US retail brokers have. Its customers are smaller than those of the large brokers, however: assets per registered user are low, and revenue depends heavily on how much customers trade, options above all.",
  "rivals": [
-  "Robinhood|HOOD",
-  "Charles Schwab|SCHW",
+  "Robinhood Markets|HOOD",
   "Interactive Brokers|IBKR",
-  "Futu|FUTU"
+  "Futu Holdings|FUTU",
+  "Charles Schwab|SCHW",
+  "eToro|ETOR"
  ],
  "risks": [
-  "Trading activity falls in quiet markets",
-  "Regulation of order flow payments",
-  "Competition",
-  "International regulatory risk"
+  "Dependence on trading activity: about three quarters of revenue is tied to trading, which falls when markets are quiet",
+  "Rules on payment for order flow and on options trading by retail investors could change",
+  "New money slowed: net deposits were $0.9 billion in the third quarter of 2026, down 57% from a year earlier",
+  "Regulatory and political scrutiny of its origins and operations in China"
  ],
- "watch": "Funded accounts, customer assets, trading volume and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "International growth: customer assets in the Asia-Pacific region passed $5 billion in 2026",
+  "More trading after the June 2026 change to the pattern day trader rule",
+  "Operating leverage: adjusted operating profit nearly doubled to $70.0 million in the third quarter of 2026"
+ ],
+ "watch": "Customer assets and net deposits, daily trades, adjusted operating margin and any change to the rules on order-flow payments.",
+ "updated": "2026-12",
+ "view": [
+  "Webull’s third quarter of 2026 set records for revenue and customer assets. Revenue rose 39% to $218.7 million, with trading-related revenue up 53% to $164.7 million; management pointed to trading that stayed high after a June change to the pattern day trader rule. Customer assets rose 53% to $32.4 billion, helped by about $3 billion from the purchase of Pi Securities in Thailand. On the company’s adjusted basis operating profit was $70.0 million, a 32% margin, against $36.7 million a year earlier.",
+  "Reported profit tells a more modest story. Income before taxes was $43.2 million against $38.9 million, and net income attributable to ordinary shareholders fell to $31.2 million from $36.9 million, or $0.06 a share. The adjusted net income of $57.7 million leaves out share-based pay and other items the company treats as one-time. Net deposits, the new money that customers bring in, slowed to $0.9 billion, 57% less than a year earlier, and interest-related revenue was flat as income from lending out customers’ shares fell.",
+  "Near $3.70 a share in early December 2026 the company is valued at about $2.0 billion. Its balance sheet shows about $1.2 billion of cash against $0.1 billion of debt, and equity of about $1.2 billion puts the price at 1.7 times book value. The trailing P/E of about 53 rests on thin GAAP earnings of $0.07 a share; on analysts’ estimates for the next twelve months the multiple is about 11. Only four analysts in our data cover the stock, and their average target of $10 is far above the price; with so few estimates, that figure should be read with caution."
+ ],
+ "bull": "Trading stays active, the international brokerages add assets and costs grow more slowly than revenue.",
+ "bear": "Trading volumes fall back, order-flow rules tighten and marketing spending erases the margin gains."
 }

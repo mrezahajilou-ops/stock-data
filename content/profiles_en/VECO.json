@@ -1,37 +1,50 @@
 {
  "t": "VECO",
- "what": "Veeco Instruments makes semiconductor process equipment, including laser annealing, ion beam deposition and etch, MOCVD, wet processing, advanced packaging lithography and molecular beam epitaxy systems, used to make chips, compound semiconductors and data storage devices. In 2025 it agreed to merge with Axcelis Technologies.",
- "customers": "Chipmakers, compound semiconductor and LED makers, hard disk makers and research labs.",
+ "what": "Veeco makes equipment used in chip manufacturing: laser annealing systems that heat wafers for a fraction of a second, ion beam systems used to make the mask blanks for EUV lithography, wet-processing and lithography tools for advanced chip packaging, and MOCVD systems that deposit the compound-semiconductor layers used in power and optical chips. It is based in Plainview, New York, and has agreed to merge with Axcelis Technologies.",
+ "customers": "Leading logic and memory chipmakers, foundries, packaging houses, makers of compound-semiconductor devices and hard-drive manufacturers, mostly in Asia and the United States.",
  "money": [
   [
-   "Semiconductor",
-   "the largest part",
-   "Laser annealing, ion beam and wet processing"
-  ],
-  [
-   "Compound semiconductor and data storage",
-   "smaller",
-   "MOCVD, MBE and ion beam systems"
-  ],
-  [
    "Revenue",
-   "$664 million",
-   "Year 2025; net income $35 million"
+   "$209.4 million",
+   "Third quarter of 2026, up 26% from a year earlier; $726 million over the last twelve months"
+  ],
+  [
+   "Systems for optical and power chips",
+   "about $40 million",
+   "Third quarter of 2026, nearly four times a year earlier, as tools from more than $450 million of orders announced in 2026 began to ship"
+  ],
+  [
+   "2026 outlook",
+   "adjusted EPS of $1.32 to $1.52",
+   "Cut for the second quarter running, from $1.36 to $1.61, as the cost of adding capacity ran ahead of plan"
   ]
  ],
- "moat": "Specialized tools in niche process steps with long qualification cycles.",
+ "moat": "Specialized tools with few direct competitors: Veeco is a leading supplier of laser annealing to advanced logic fabs and of ion beam deposition for EUV mask blanks. Once a tool is designed into a chipmaker’s process it is rarely replaced. The company is small beside the industry’s giants, and its orders arrive unevenly.",
  "rivals": [
   "Applied Materials|AMAT",
   "Lam Research|LRCX",
-  "Axcelis Technologies|ACLS",
-  "Aixtron"
+  "Aixtron|AIXXF",
+  "Onto Innovation|ONTO",
+  "Tokyo Electron|TOELY"
  ],
  "risks": [
-  "Chip equipment demand is cyclical",
-  "China sales and export controls",
-  "Merger completion and integration",
-  "Customer concentration"
+  "The merger with Axcelis still needs approval from China’s market regulator; the expected closing has slipped to the first quarter of 2027",
+  "Export controls and China: sales there swing from quarter to quarter and were a quarter of revenue in the second quarter of 2026",
+  "The cost of adding capacity and a larger share of lower-margin packaging tools have forced two cuts to the 2026 profit outlook",
+  "Dependence on a small number of large chipmakers and on AI-related spending"
  ],
- "watch": "Orders, AI-related advanced packaging demand, the Axcelis merger and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "More than $450 million of orders announced in 2026 for systems used in optical and power chips",
+  "Laser annealing at new chip generations, including a nanosecond annealing tool that has won its first production order",
+  "Scale from the Axcelis merger, which would add ion implantation to Veeco’s annealing and deposition tools"
+ ],
+ "watch": "Chinese regulatory approval of the merger, fourth-quarter revenue against guidance centered on $245 million, gross margin and new orders.",
+ "updated": "2026-12",
+ "view": [
+  "Veeco’s revenue is growing again after several flat years. In the third quarter of 2026 it rose 26% from a year earlier to $209.4 million, and net income was $13.6 million against $10.6 million. The growth came largely from systems for optical and power chips, where sales nearly quadrupled to about $40 million as the first tools from more than $450 million of orders announced during the year were shipped. For the fourth quarter, management’s guidance centers on revenue of about $245 million.",
+  "Profit has not kept pace with sales. Building capacity for the new orders and selling more lower-margin packaging tools cost more than planned, and management cut its 2026 adjusted-earnings outlook for the second quarter in a row, to $1.32 to $1.52 a share. The larger question is the merger. In September 2025 Veeco agreed to an all-stock combination in which each Veeco share becomes 0.3575 Axcelis shares. Axcelis shareholders approved it in February 2026, but China’s market regulator has not yet cleared it, and in November 2026 the companies moved the expected closing to the end of the first quarter of 2027. A termination fee of $77.5 million would apply to Veeco in certain cases.",
+  "In early December 2026 the shares traded near $39, which values Veeco at about $2.4 billion, 3.3 times trailing revenue. The trailing P/E of about 97 reflects thin GAAP earnings of $0.40 a share; on analysts’ estimates for the next twelve months the multiple is about 15. Because the exchange ratio is fixed, the shares largely follow Axcelis: at Axcelis’s price near $104 the terms are worth about $37 for each Veeco share. The balance sheet carries about $480 million of cash against $260 million of debt. The three analysts in our data have an average target near $59."
+ ],
+ "bull": "The merger closes, the new orders ship on schedule and margins recover as the added capacity fills.",
+ "bear": "China blocks or further delays the merger while costs stay high and chipmakers trim spending."
 }

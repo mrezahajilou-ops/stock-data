@@ -1,37 +1,50 @@
 {
  "t": "PLGO",
- "what": "Pelagos Insurance Capital (formerly Fidelis Insurance Holdings) is a Bermuda-based specialty insurer and reinsurer that allocates capital to specialty insurance and reinsurance, with underwriting carried out by its partner, the Fidelis Partnership.",
- "customers": "Businesses and insurers buying specialty insurance and reinsurance through brokers.",
+ "what": "Pelagos Insurance Capital is a Bermuda-based specialty insurer and reinsurer that was called Fidelis Insurance Group until May 2026. It supplies the capital and decides how much risk to take, while most of its policies are underwritten on its behalf by The Fidelis Partnership, a separate, privately owned underwriting firm that was split off from it in 2023. It covers large and unusual risks such as property, marine, aviation, energy, political violence and credit, and writes property reinsurance.",
+ "customers": "Large companies, shipowners, airlines, energy producers, banks and other insurers, reached through brokers in the London, Bermuda and Dublin markets.",
  "money": [
   [
-   "Insurance",
-   "large",
-   "Specialty lines such as aviation, marine, energy and property"
+   "Gross premiums written",
+   "$4.0 billion",
+   "First nine months of 2026, up 6.4%; $839.8 million in the third quarter, up 5.3%"
   ],
   [
-   "Reinsurance",
-   "large",
-   "Property and specialty reinsurance"
+   "Combined ratio",
+   "91.5%",
+   "Third quarter of 2026, against 79.0% a year earlier; 92.4% for the nine months, against 99.5%"
   ],
   [
-   "Revenue",
-   "$2.50 billion",
-   "Year 2025; net income $226 million"
+   "Capital returned",
+   "$400.5 million",
+   "First nine months of 2026: $362.5 million of share repurchases at an average of $20.47 and $38.0 million of dividends"
   ]
  ],
- "moat": "A partnership model that gives access to an experienced underwriting team.",
+ "moat": "A large capital base, A-level financial strength ratings and a long-term agreement that gives it first access to the business written by The Fidelis Partnership, one of the better-known underwriting teams in the London market. The model keeps its own costs low and lets it move capital between lines as prices change. The weakness is dependence on a partner it does not control; in 2026 it began placing capital with other underwriting partners as well.",
  "rivals": [
-  "Hamilton Insurance|HG",
+  "Arch Capital|ACGL",
   "RenaissanceRe|RNR",
-  "Everest Group|EG",
-  "SiriusPoint|SPNT"
+  "Axis Capital|AXS",
+  "Hamilton Insurance Group|HG",
+  "Everest Group|EG"
  ],
  "risks": [
-  "Catastrophe and large loss events",
-  "Fees paid to its underwriting partner",
-  "Softening prices",
-  "Reserve development"
+  "Large losses from catastrophes and conflicts: catastrophe and large losses were $115.9 million in the third quarter of 2026, double the year before",
+  "Dependence on The Fidelis Partnership, which underwrites most of its business and is paid fees and commissions for doing so",
+  "Softening prices in property insurance and reinsurance as more capital enters the market",
+  "Investment losses when markets fall: $27.4 million in the third quarter of 2026"
  ],
- "watch": "Combined ratio, catastrophe losses, book value per share and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "New underwriting partners: more than $400 million of premium was bound outside The Fidelis Partnership in the first nine months of 2026",
+  "Share repurchases below book value: $362.5 million in nine months at an average price of $20.47",
+  "Net investment income of about $45 million a quarter"
+ ],
+ "watch": "The combined ratio, catastrophe and large losses, premium written outside The Fidelis Partnership, book value per share and the pace of buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Pelagos reported a third quarter of 2026 that was profitable despite heavy claims. Gross premiums written rose 5.3% to $839.8 million and net premiums earned rose 30.6% to $783.7 million. Catastrophe and large losses doubled to $115.9 million, much of it from the conflicts in the Black Sea and the Middle East, and the combined ratio rose to 91.5% from 79.0% a year earlier. Net income was $61.7 million, or $0.74 a diluted share; on the company’s operating basis it was $83.3 million, or $1.00 a share, an annualized return on equity of 15.3%.",
+  "The nine-month figures are steadier than the quarter. The combined ratio was 92.4%, against 99.5% in the same period of 2025, when the California wildfires pushed catastrophe and large losses to $465.0 million; this year they were $350.0 million, and the operating return on equity was 11.8%. The gap between net and operating income in the quarter comes mainly from $27.4 million of investment losses, which the operating figure leaves out. The company has also been shrinking its share count: $362.5 million of repurchases in nine months at an average of $20.47, below book value, which raises book value per share for the holders who remain.",
+  "Early December 2026 found the shares near $27.40, about 7.5 times trailing earnings and almost exactly book value; the market value is about $2.2 billion and the dividend yield about 3.2%. An insurer that earns double-digit returns on equity often trades above book, so the price reflects doubt: about results that swing with large losses, about softening prices in property lines, and about a structure in which another firm does most of the underwriting. The nine analysts in our data have an average target of about $27.70, close to the price."
+ ],
+ "bull": "Losses stay within budget, new partners add profitable premium and buybacks near book value lift book value per share.",
+ "bear": "A large catastrophe or a run of conflict-related claims wipes out a year of profit while prices keep softening."
 }

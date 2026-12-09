@@ -1,31 +1,50 @@
 {
  "t": "SAM",
- "what": "The Boston Beer Company makes alcoholic beverages: Samuel Adams beer, Twisted Tea, Truly hard seltzer, Angry Orchard cider, Dogfish Head and Sun Cruiser vodka iced tea, among others, sold through distributors in the US.",
- "customers": "Beer distributors and the retailers, bars and restaurants they supply.",
+ "what": "Boston Beer makes Twisted Tea hard iced tea, Truly hard seltzer, Samuel Adams beer, Angry Orchard cider, Dogfish Head and the vodka-based Sun Cruiser, and produces Hard Mountain Dew under an agreement with PepsiCo. It sells through beer wholesalers across the United States. Founder Jim Koch, who returned as chief executive in 2025, controls the board through a separate class of shares.",
+ "customers": "Independent beer wholesalers, which sell to shops, bars and restaurants; the drinkers are mostly buyers of flavored alcoholic drinks, not of traditional beer.",
  "money": [
   [
-   "Beverages",
-   "all",
-   "Beer, hard tea, seltzer and cider"
+   "Net revenue",
+   "$520.1 million",
+   "Third quarter of 2026, down 3.2%; depletions (wholesalers’ sales to retailers) fell 5%"
   ],
   [
-   "Revenue",
-   "$1.97 billion",
-   "Year 2025, down from $2.01 billion in 2024; net income $108 million"
+   "Gross margin",
+   "51.7%",
+   "Third quarter of 2026, up 0.9 points from a year earlier after several years of supply-chain work"
+  ],
+  [
+   "Litigation charge",
+   "$216.0 million before tax",
+   "Booked in the first quarter of 2026 after a jury verdict for the can supplier Ardagh, which Boston Beer is contesting"
   ]
  ],
- "moat": "Strong brands, especially Twisted Tea, and a founder-controlled long-term focus.",
+ "moat": "Strong brands in the “beyond beer” part of the market, led by Twisted Tea, the largest hard tea, and a record of creating new drinks. The company has no debt and produces steady cash. Tastes in this category shift quickly, though: Truly has lost much of its volume since the seltzer boom, and total shipments have fallen for several years.",
  "rivals": [
   "Constellation Brands|STZ",
   "Molson Coors|TAP",
-  "Anheuser-Busch InBev|BUD"
+  "Anheuser-Busch InBev|BUD",
+  "Mark Anthony Brands|private",
+  "Diageo|DEO"
  ],
  "risks": [
-  "Hard seltzer decline",
-  "Younger consumers drinking less alcohol",
-  "Aluminum can costs",
-  "Distributor relationships"
+  "Falling volumes: depletions are down about 5% in 2026, and Twisted Tea and Truly were both lower in the first quarter",
+  "Damages and interest of about $212 million in the Ardagh can-supply case, unless reduced after trial or on appeal",
+  "Changing drinking habits, including lower alcohol consumption and competition from spirits-based canned drinks",
+  "Tariffs and the cost of aluminum and other inputs"
  ],
- "watch": "Depletions, Twisted Tea and new brand trends, margins and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Gross margin above 51% in the latest quarter, against about 42% for 2023",
+  "Newer brands such as Sun Cruiser, which grew in early 2026 while older ones declined",
+  "Buybacks: the share count has fallen from about 12.3 million to under 11 million in two years"
+ ],
+ "watch": "Depletions by brand, gross margin, the outcome of post-trial motions and the appeal in the Ardagh case, and the pace of buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Boston Beer is earning more on each barrel while selling fewer of them. In the third quarter of 2026 depletions fell 5% and shipments 4.9%, and net revenue fell 3.2% to $520.1 million, yet gross margin rose to 51.7% and diluted earnings were $4.21 a share, against $4.25 a year earlier. Management raised the low end of its 2026 adjusted-earnings guidance, to $9.00 to $10.50 a share, while lowering its volume outlook to a decline in the mid-single digits. The company ended the quarter with $308.1 million of cash and no debt.",
+  "The trailing figures are dominated by one event. In April 2026 a jury found for Ardagh, a can supplier that had sued over minimum purchase volumes for 2021 to 2025, and Boston Beer booked $216.0 million before tax in the first quarter for damages, interest and legal fees, $15.52 a share. That is why the last twelve months show a net loss of $73 million while free cash flow was $185 million. The company denies that it breached the contract and is pursuing post-trial motions and an appeal; damages and interest, if they stand, equal about two thirds of the cash on hand. The adjusted earnings guidance leaves the charge out.",
+  "At roughly $217 in early December 2026, Boston Beer is valued at $2.2 billion, about 1.2 times revenue and 12 times trailing free cash flow. There is no trailing P/E because of the litigation charge; the shares trade at about 22 times the midpoint of this year’s adjusted guidance and about 21 times the $10.27 a share analysts expect for 2027. The 13 analysts in our data have an average target near $200, below the price. The valuation treats the company as a cash-rich owner of brands; what it has not shown for several years is volume growth."
+ ],
+ "bull": "Margins keep rising, newer brands offset the decline of Twisted Tea and Truly, and the Ardagh award is reduced.",
+ "bear": "Volumes keep falling across the main brands and the full Ardagh award has to be paid out of cash."
 }

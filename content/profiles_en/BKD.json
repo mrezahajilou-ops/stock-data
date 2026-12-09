@@ -1,32 +1,50 @@
 {
  "t": "BKD",
- "what": "Brookdale Senior Living is the largest operator of senior living communities in the US, running independent living, assisted living, memory care and continuing care retirement communities it owns, leases or manages.",
- "customers": "Seniors and their families, mostly paying privately.",
+ "what": "Brookdale is the largest operator of senior living communities in the United States, with several hundred communities offering independent living, assisted living and memory care. It owns part of its portfolio, leases part from healthcare landlords and manages a small number of communities for others. The company is based in Brentwood, Tennessee.",
+ "customers": "Older adults, typically in their eighties, and their families; most residents pay privately, not through Medicare or Medicaid.",
  "money": [
   [
    "Resident fees",
-   "nearly all",
-   "Monthly fees for housing, care and services"
+   "$707.3 million",
+   "Third quarter of 2026, down 8.7% because communities were sold or leases ended; revenue per available unit rose 7.5%"
   ],
   [
-   "Revenue",
-   "$3.19 billion",
-   "Year 2025; net loss $263 million"
+   "Occupancy",
+   "83.1%",
+   "Weighted average for the third quarter of 2026, up 1.3 points from a year earlier"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$124.3 million",
+   "Third quarter of 2026, up 12.0%; guidance for 2026 was cut to $495 million to $502 million"
   ]
  ],
- "moat": "The largest senior living network in the US.",
+ "moat": "Scale, a national brand and communities in most large US markets, at a time when the number of Americans over 80 is rising and little new senior housing is being built. Its handicap is the balance sheet: about $5.5 billion of debt and lease obligations, shareholders’ equity that is slightly negative and years of net losses.",
  "rivals": [
   "Welltower|WELL",
   "Ventas|VTR",
-  "Ensign Group|ENSG",
-  "National HealthCare|NHC"
+  "Sonida Senior Living|SNDA",
+  "National HealthCare|NHC",
+  "Atria Senior Living|private"
  ],
  "risks": [
-  "High debt and lease payments",
-  "Occupancy recovery",
-  "Labor costs",
-  "Leadership changes"
+  "Debt and lease obligations of about $5.5 billion against adjusted EBITDA of about $500 million a year",
+  "Occupancy grew more slowly than planned in the summer of 2026, which forced a cut to the year’s guidance",
+  "Rising wages for caregivers and nurses",
+  "Net losses in every recent year; shareholders’ equity is negative"
  ],
- "watch": "Occupancy, rate growth, lease restructuring and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Room to fill: 186 communities are above 90% occupancy and 69 are below 70%",
+  "Buying communities it now leases: 17 were acquired in the third quarter of 2026 and 30 more are under contract, which reduces lease payments",
+  "Little new supply and a growing population over 80"
+ ],
+ "watch": "Monthly occupancy, revenue per available unit, wage costs, adjusted EBITDA against guidance and debt maturities.",
+ "updated": "2026-12",
+ "view": [
+  "Brookdale’s third quarter of 2026 showed progress with a shortfall. Revenue per available unit rose 7.5%, average occupancy rose 1.3 points from a year earlier to 83.1%, adjusted EBITDA rose 12.0% to $124.3 million and the net loss narrowed to $13.9 million from $114.7 million. But occupancy grew more slowly than management had planned over the summer, and the company cut its 2026 guidance: adjusted EBITDA of $495 million to $502 million, down from $502 million to $516 million, and growth in revenue per available unit of 7.4% to 7.9%, down from 8.0% to 9.0%.",
+  "Total resident fees fell 8.7% to $707.3 million, which is by design: the company has been selling weaker communities and ending leases, and cash lease payments fell 23.7%. It bought 17 communities it had been leasing and agreed to buy 30 more, paid for with cash and with mortgage debt secured only by the properties, and says it has no mortgage maturities before 2028. The company counts 186 communities above 90% occupancy and 69 below 70%, which shows how much of the portfolio still has room to fill. Nick Stengle has been chief executive since 2025.",
+  "Because debt is so much larger than the equity, the useful measure is enterprise value. In early December 2026 the shares traded near $9.70, a market value of $2.3 billion; adding debt and lease obligations and subtracting cash gives roughly $7.4 billion, about 15 times this year’s adjusted EBITDA guidance. There is no meaningful P/E: the last twelve months show a net loss of $37 million, and analysts expect earnings close to zero in 2027. The six analysts in our data have an average target near $15.80. With this much leverage, small changes in occupancy move the value of the equity a great deal."
+ ],
+ "bull": "Occupancy climbs toward the high 80s, rates keep rising faster than wages and owned buildings replace leases.",
+ "bear": "Occupancy stalls again, labor costs rise and heavy debt leaves little room for error."
 }

@@ -1,37 +1,50 @@
 {
  "t": "CTRI",
- "what": "Centuri Holdings provides utility infrastructure services in North America, building and maintaining natural gas distribution pipes, electric power lines and other energy infrastructure for utilities. It was spun off from Southwest Gas.",
- "customers": "Gas and electric utilities in the US and Canada.",
+ "what": "Centuri builds and maintains the networks of gas and electric utilities. Its crews replace gas distribution pipe, install and repair power lines and substations, and restore service after storms, mostly under multi-year service agreements. It works across the United States and Canada and is based in Phoenix. It was part of Southwest Gas until its stock-market listing in 2024; Southwest Gas sold its last shares in 2025.",
+ "customers": "Regulated gas and electric utilities in North America; most revenue comes under master service agreements that are renewed every few years.",
  "money": [
   [
-   "Gas utility services",
-   "the largest part",
-   "Pipe replacement and new gas lines"
-  ],
-  [
-   "Electric and other services",
-   "large",
-   "Power line work and storm response"
-  ],
-  [
    "Revenue",
-   "$2.98 billion",
-   "Year 2025, up from $2.64 billion in 2024; net income $22 million"
+   "$1.19 billion",
+   "Third quarter of 2026, a record and up 40%; guidance for 2026 is $3.8 billion to $3.9 billion"
+  ],
+  [
+   "Backlog",
+   "about $6.2 billion",
+   "Up 5% from a year earlier; bookings were about $2.9 billion in the first nine months of 2026"
+  ],
+  [
+   "Gross margin",
+   "9.5%",
+   "Third quarter of 2026; management’s early view of 2027 is 8.5% to 9%"
   ]
  ],
- "moat": "Long-term master service agreements with utilities.",
+ "moat": "Long relationships with utilities, trained union and non-union crews and safety records that take years to build. Utilities’ spending on pipe replacement and grid upgrades is steady and approved by regulators. The work is labor-intensive and competitive, so margins are thin, and results depend on weather, crew productivity and the timing of storm work.",
  "rivals": [
   "Quanta Services|PWR",
   "MasTec|MTZ",
+  "Primoris Services|PRIM",
   "MYR Group|MYRG",
-  "Primoris|PRIM"
+  "Dycom Industries|DY"
  ],
  "risks": [
-  "Utility spending timing",
-  "Storm work is unpredictable",
-  "Debt",
-  "Thin margins"
+  "Thin margins: gross margin is under 10%, and net income over the last twelve months was $54 million on $3.7 billion of revenue",
+  "Debt of about $1.0 billion and negative free cash flow over the last twelve months as the company added crews and equipment",
+  "Seasons and weather: the first quarter is usually the weakest, and storm work cannot be planned",
+  "Dependence on a limited number of large utility customers"
  ],
- "watch": "Backlog, margins, utility spending and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "A list of projects being bid worth $19 billion, up 46% from a year earlier",
+  "Rising utility spending on electric grids and gas pipe replacement",
+  "Management’s early target of more than $4.4 billion of revenue in 2027, of which over $3.7 billion is already covered by contracts"
+ ],
+ "watch": "Bookings and backlog, gross margin by segment, cash flow and debt, and how much of 2027 revenue is under contract.",
+ "updated": "2026-12",
+ "view": [
+  "Centuri’s third quarter of 2026 was its largest. Revenue rose 40% to a record $1.19 billion, gross profit rose 45% to $113.4 million, operating income rose to $61.0 million from $36.3 million and diluted earnings were $0.27 a share against $0.02. Management said the crews hired in the first half of the year had become productive; gross margin in the US gas business rose to 8.2% from 4.2% in the second quarter. The company raised its 2026 revenue guidance to $3.8 billion to $3.9 billion and gave an early 2027 target of more than $4.4 billion.",
+  "The qualifications concern margin and cash. Even in a record quarter the gross margin was 9.5%, and the 2027 outlook assumes 8.5% to 9%. Net income for the last twelve months was $54 million, and free cash flow was negative as the company spent on people and equipment ahead of the work; debt is about $1.0 billion against equity of $0.9 billion. Bookings of about $2.9 billion in nine months roughly matched revenue, so the $6.2 billion backlog is only 5% larger than a year ago, although the list of projects being bid is much longer.",
+  "The market value in early December 2026 is about $2.0 billion at a price near $19.60, or about $3.0 billion including debt. That is roughly 34 times trailing GAAP earnings, about 18.5 times the $1.06 a share analysts expect for 2027 and about 10 times the midpoint of this year’s adjusted EBITDA guidance. The seven analysts in our data have an average target of $28. The stock had fallen close to its 52-week low before the third-quarter report."
+ ],
+ "bull": "Margins hold near 9%, the bidding list turns into backlog and cash flow turns positive as hiring slows.",
+ "bear": "Productivity slips again, margins fall back and debt rises to pay for growth."
 }

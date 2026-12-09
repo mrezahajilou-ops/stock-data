@@ -1,36 +1,49 @@
 {
  "t": "GCT",
- "what": "GigaCloud Technology runs a B2B ecommerce marketplace for large parcel goods such as furniture, home appliances and fitness equipment. Its GigaCloud Marketplace connects mostly Asian manufacturers with resellers in the US, Europe and Japan, and it handles warehousing and delivery.",
- "customers": "Online resellers and retailers and the manufacturers selling on its platform.",
+ "what": "GigaCloud Technology runs a wholesale marketplace for furniture and other bulky goods. Manufacturers, mainly in Asia, list products that are already stored in GigaCloud’s warehouses in the United States, Europe and Japan, and retailers and online sellers buy them a piece or a pallet at a time, with GigaCloud handling storage and delivery. GigaCloud also sells its own products on the marketplace and elsewhere, including through Noble House, a furniture distributor it bought in 2023. It is based in El Monte, California.",
+ "customers": "Nearly 14,000 active buyers, mostly small and mid-sized retailers and online sellers in the United States and Europe, and more than 1,500 third-party sellers, mostly manufacturers in Asia.",
  "money": [
   [
-   "Product sales",
-   "the largest part",
-   "Goods it sells itself through the marketplace"
+   "Product revenue",
+   "about two thirds of revenue",
+   "GigaCloud’s own goods sold on its marketplace, through Noble House and on other websites"
   ],
   [
-   "Services",
-   "large",
-   "Marketplace, logistics and warehousing fees"
+   "Service revenue",
+   "about one third",
+   "Commissions, warehousing and delivery fees paid by third-party sellers and buyers; service gross margin rose above 15% in the third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$1.29 billion",
-   "Year 2025, up from $1.16 billion in 2024; net income $137 million"
+   "Marketplace volume",
+   "$1.85 billion",
+   "Goods sold over the twelve months to September 2026, up 24%; third-party sellers accounted for 55.9%"
   ]
  ],
- "moat": "A logistics network built for bulky items, which are hard and costly to ship.",
+ "moat": "A network of large warehouses near ports and a delivery system built for bulky goods, which lets a small retailer sell a sofa without ever holding stock. More sellers attract more buyers and the reverse. The business still depends on furniture demand, ocean freight rates and tariffs, and its margins are those of a distributor: gross margin was 24.9% in the latest quarter.",
  "rivals": [
   "Wayfair|W",
   "Amazon|AMZN",
-  "Walmart Marketplace|WMT"
+  "Alibaba|BABA",
+  "Faire|private"
  ],
  "risks": [
-  "US tariffs on goods from Asia",
-  "Furniture demand",
-  "Warehouse and shipping costs",
-  "Customer concentration"
+  "Tariffs on goods made in China and elsewhere in Asia, where most sellers manufacture",
+  "Weak US furniture demand: US product sales grew only about 5% in the third quarter of 2026 excluding acquisitions",
+  "Swings in ocean freight rates, which move service margins in both directions",
+  "Control by the founder through shares with extra votes"
  ],
- "watch": "Marketplace volume, tariff impact, margins and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Europe: marketplace volume there rose 65% in the third quarter of 2026, and Europe supplied 45% of product revenue",
+  "Third-party sellers, whose volume rose 30.6% to $1.03 billion over twelve months",
+  "About $418 million of cash and investments, no debt and a $120 million buyback program"
+ ],
+ "watch": "Marketplace volume and the third-party share, growth in Europe, gross margin on products and services, tariffs and freight rates.",
+ "updated": "2026-12",
+ "view": [
+  "GigaCloud keeps growing through a weak furniture market. Third-quarter 2026 revenue rose 27.3% to $423.6 million, well above the company’s own guidance of $375 million to $400 million; gross profit rose 36.8% to $105.3 million and net income rose 36.0% to $50.6 million, or $1.41 a diluted share. Goods sold on the marketplace over twelve months reached $1.85 billion, up 24%, with more than half coming from third-party sellers. For the fourth quarter management expects revenue of $425 million to $450 million.",
+  "The growth is uneven beneath the total. Europe is the engine: marketplace volume there rose 65% and Europe supplied 45% of product revenue, while in the United States product sales excluding acquisitions grew only about 5%. Part of the margin gain came from services, where freight costs moved in the company’s favor and the gross margin rose above 15%; that can reverse when shipping rates change. The purchase of the furniture distributor New Classic also added to revenue. The company holds about $418 million of cash and investments, has no debt and bought back $17.7 million of shares in the quarter.",
+  "Valuation in early December 2026: at about $70 a share the company is worth $2.5 billion, about 15 times trailing earnings, 12 times analysts’ estimates for the next twelve months and 1.6 times revenue. Those are modest multiples for a business growing more than 20% a year, and they reflect the risks buyers see: tariffs on Asian-made furniture, dependence on freight rates and a short record as a public company. Only three analysts in our data cover the stock; their average target is about $74."
+ ],
+ "bull": "Europe and third-party sellers keep growing, service margins hold and buybacks add to earnings per share.",
+ "bear": "Tariffs or a jump in freight costs squeeze margins while US furniture demand stays weak."
 }

@@ -1,36 +1,49 @@
 {
  "t": "NTB",
- "what": "The Bank of N.T. Butterfield & Son is a bank and wealth manager headquartered in Hamilton, Bermuda, with operations in Bermuda, the Cayman Islands, the Channel Islands and the UK, offering retail, private and corporate banking, trust, custody and wealth services.",
- "customers": "Individuals, businesses, wealthy families and international companies and funds.",
+ "what": "Butterfield is a bank and wealth manager based in Bermuda, founded in 1858. It takes deposits and lends in Bermuda and the Cayman Islands, where it is one of the leading banks, and provides banking, trust and custody services in the Channel Islands, the Bahamas, Switzerland, Singapore and the United Kingdom. In May 2026 it agreed to buy control of CIBC Caribbean for $1.8 billion, a deal that would roughly double its size.",
+ "customers": "Residents and businesses in Bermuda, Cayman and the Channel Islands, international companies such as insurers and funds based there, and wealthy families that use its trust and private banking services.",
  "money": [
   [
    "Net interest income",
-   "the largest part",
-   "Loans and investments funded by deposits"
+   "$97.2 million",
+   "Third quarter of 2026, up $4.4 million from a year earlier; net interest margin 2.76%"
   ],
   [
-   "Fees",
-   "large",
-   "Trust, wealth, custody and foreign exchange"
+   "Fee income",
+   "$64.8 million",
+   "Banking, foreign exchange, trust, asset management and custody fees, about 40% of revenue"
   ],
   [
-   "Revenue",
-   "$607 million",
-   "Year 2025; net income $232 million"
+   "Returns to shareholders",
+   "$0.50 quarterly dividend",
+   "A yield of about 3.8%; buybacks, $147 million in 2025, are on hold because of the acquisition"
   ]
  ],
- "moat": "A leading position in Bermuda and Cayman banking and trust services.",
+ "moat": "Leading positions in small, wealthy markets with few banks, where deposits cost little: the cost of deposits was 1.27% in the third quarter of 2026. Cheap deposits, a large fee business and very low income taxes produce a return on tangible equity of about 25%. Growth is limited by the size of its home markets, which is why the bank buys businesses.",
  "rivals": [
-  "HSBC",
-  "Royal Bank of Canada",
-  "First Citizens|FCNCA"
+  "HSBC|HSBC",
+  "Royal Bank of Canada|RY",
+  "Bank of Nova Scotia|BNS",
+  "Canadian Imperial Bank of Commerce|CM"
  ],
  "risks": [
-  "Interest rate changes",
-  "Small economies in Bermuda and Cayman",
-  "Regulation and tax changes",
-  "Deposit concentration"
+  "The CIBC Caribbean purchase is large for Butterfield: $1.09 billion of cash, $700 million of new subordinated debt and new shares that would leave CIBC with about 22% of the combined bank",
+  "Integration across 10 Caribbean countries with different regulators, and credit quality in those economies",
+  "Sensitivity to interest rates, which drive the income earned on its deposits",
+  "Rising non-accrual loans and unrealized losses on securities"
  ],
- "watch": "Net interest margin, fee income, capital returns and acquisitions.",
- "updated": "2026-12"
+ "opportunities": [
+  "CIBC Caribbean adds 42 branches and about 2,700 employees, bought at about 1.06 times tangible book value and 8.6 times its 2025 adjusted earnings",
+  "A combined bank with about $29 billion of assets and more scope for wealth-management fees",
+  "Lower deposit costs: 1.27% in the third quarter of 2026, against 1.47% a year earlier"
+ ],
+ "watch": "Regulatory approvals and closing of the CIBC Caribbean purchase, capital ratios after the deal, net interest margin, non-accrual loans and when buybacks resume.",
+ "updated": "2026-12",
+ "view": [
+  "Butterfield’s third quarter of 2026 was steady. Net income was $61.0 million, or $1.50 a diluted share, against $61.1 million and $1.46 a year earlier; the gain per share came from a smaller share count. On the bank’s core basis, which leaves out $3.2 million of deal costs, earnings were $64.2 million, or $1.58 a share, and the return on tangible common equity was 25.0%. Net interest income rose to $97.2 million, the margin edged up to 2.76% and fee income rose to $64.8 million. The quarterly dividend is $0.50 a share.",
+  "The bank that reports a year from now will be a different one. On May 28, 2026 Butterfield agreed to buy CIBC’s 91.7% stake in CIBC Caribbean, a bank with 42 branches in 10 Caribbean countries, and to bid for the rest. The price for the whole company is $1.794 billion, 61% in cash and 39% in new Butterfield shares valued at $55.66 each; the bank has lined up $700 million of subordinated debt, and CIBC would own about 22% of the combined bank, which would have about $29 billion of assets. Closing is expected in the first half of 2027. Deal costs took $16.9 million from second-quarter earnings, tangible book value per share has slipped to $25.32 and buybacks have stopped.",
+  "On early-December 2026 prices, about $52.75 a share, Butterfield is valued at $2.1 billion: 9.2 times trailing earnings, about 8 times analysts’ estimates for the next twelve months and 1.8 times book value, with a dividend yield of 3.8%. The shares trade below the $55.66 at which the new shares for CIBC were priced. A low earnings multiple next to a 25% return on tangible equity is unusual, and it reflects the questions around the acquisition: how far the purchase dilutes returns, how the Caribbean loan book performs and how long integration takes. The three analysts in our data have an average target of $66."
+ ],
+ "bull": "The acquisition closes on the stated terms, costs come out as planned and the larger bank keeps its returns high.",
+ "bear": "Integration across ten countries proves costly, credit losses rise in the Caribbean and the new shares and debt dilute returns."
 }

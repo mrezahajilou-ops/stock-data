@@ -1,32 +1,50 @@
 {
  "t": "ASAN",
- "what": "Asana sells cloud work management software that helps teams plan and track projects, goals and workflows, with AI agents that do work alongside people. It has more than 180,000 paying customers.",
- "customers": "Teams at businesses of all sizes, from startups to large enterprises.",
+ "what": "Asana sells work-management software: a web and mobile application in which teams plan projects, assign tasks, set goals and track progress, with AI features that can draft plans and carry out routine steps. It is sold by subscription, from free and low-cost plans for small teams to enterprise contracts. The company is based in San Francisco; co-founder Dustin Moskovitz handed the chief executive role to Dan Rogers in 2025.",
+ "customers": "Companies of every size, from small teams paying by credit card to large enterprises; 941 customers spend $100,000 or more a year.",
  "money": [
   [
-   "Subscriptions",
-   "nearly all",
-   "Seat-based and enterprise plans"
+   "Subscription revenue",
+   "$219.3 million",
+   "Quarter to October 31, 2026, up 9%; guidance for the fiscal year to January 2027 is $862 million to $864 million"
   ],
   [
-   "Revenue",
-   "$791 million",
-   "Fiscal year to January 2026, up from $724 million; net loss $189 million"
+   "Large customers",
+   "941 spending $100,000 or more a year",
+   "Up 20% from a year earlier"
+  ],
+  [
+   "Free cash flow",
+   "$122 million",
+   "Over the last twelve months, against a GAAP net loss of $119 million"
   ]
  ],
- "moat": "A widely used product with strong collaboration features and enterprise customers.",
+ "moat": "A product that teams often adopt on their own and then spread inside a company, a large base of paying organizations and gross margins near 89%. The market is crowded, though: similar tools come from specialist rivals and from the large software suites, and customers can switch. Revenue growth has slowed from 19% in fiscal 2024 to 9%.",
  "rivals": [
   "monday.com|MNDY",
   "Atlassian|TEAM",
-  "Smartsheet",
-  "Microsoft|MSFT"
+  "Microsoft|MSFT",
+  "Smartsheet|private",
+  "ClickUp|private"
  ],
  "risks": [
-  "Still loss-making",
-  "Slow growth",
-  "Competition",
-  "AI could change how work software is priced"
+  "Slowing growth: revenue rose 9% in the latest quarter and guidance implies about 8% in the next",
+  "GAAP losses: a net loss of $33.2 million in the quarter, largely because of stock-based pay",
+  "Competition from larger software suites and from AI tools that can organize work without a separate product",
+  "Thin equity: shareholders’ equity is under $100 million after years of losses and share buybacks"
  ],
- "watch": "Revenue growth, net retention, AI adoption and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Larger customers: those spending $100,000 or more a year grew 20%",
+  "AI products sold on top of user subscriptions, which management says are adding to growth",
+  "Rising margins: the adjusted operating margin reached 10% and full-year guidance was raised to about 10.5%"
+ ],
+ "watch": "Revenue growth and billings, net retention, the number of large customers, operating margin and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Asana’s results for the quarter to October 31, 2026 showed slow growth and better margins. Revenue rose 9% to $219.3 million, above the top of the company’s guidance, and customers spending $100,000 or more a year rose 20% to 941. The GAAP operating loss narrowed to $31.6 million, 14% of revenue, from $70.0 million a year earlier, and on the company’s adjusted basis operating income was $22.9 million, a 10% margin. Management raised its outlook for the fiscal year to revenue of $862 million to $864 million and adjusted operating income of $90 million to $92 million.",
+  "Two things qualify the picture. The company still loses money under GAAP, $33.2 million in the quarter, and the adjusted profit leaves out stock-based pay, a real cost to shareholders that buybacks only partly offset. And growth keeps slowing: guidance implies about 8% in the fourth quarter, billings fell short of analysts’ expectations, and net retention among core customers is about 99%, which means existing customers as a group are not spending more than a year ago. The company also named chief executive Dan Rogers chair of the board.",
+  "With the shares near $9.20 in early December 2026, the company is valued at about $2.1 billion, roughly 2.5 times trailing revenue and 17 times trailing free cash flow of $122 million. There is no trailing P/E because of the GAAP loss; on analysts’ adjusted estimates the shares trade at about 21 times forward earnings. Cash and debt are roughly equal, at about $250 million each. The 13 analysts in our data have an average target near $11. The price describes a business that grows slowly and still has to show that AI adds to its revenue."
+ ],
+ "bull": "AI products and large customers lift growth back above 10% while margins keep rising.",
+ "bear": "Growth keeps slowing as software suites and AI tools absorb simple work management, and stock-based pay keeps GAAP results in the red."
 }

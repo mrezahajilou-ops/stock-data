@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "treasury-yields-post-fed-dec9",
+   "t": "2026-12-09T19:45:00Z",
+   "text": "Treasury yields fall after the Fed hike: 10-year down nearly 7 bp to 4.939%, its lowest in over a week; 2-year down more than 3 bp to 4.792%; 30-year about 6 bp lower at 5.309%.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html"
+  },
+  {
+   "id": "warsh-presser-dec9",
+   "t": "2026-12-09T19:35:00Z",
+   "text": "Warsh: \"Today's policy action will help support a timely return of inflation to the committee's 2% goal.\" He called inflation among \"the most regressive and unfair burdens\" for Americans.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html"
+  },
+  {
    "id": "stocks-fall-post-fed-dec9",
    "t": "2026-12-09T19:25:00Z",
    "text": "Stocks fall after the Fed hikes and forecasts two more increases in 2027: S&P 500 -0.9%, Nasdaq -0.9%, Dow -470 pts (-0.9%); bank ETFs $KBE and $KRE hit session lows.",
@@ -2514,5 +2528,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-09T19:35:41Z"
+ "updated": "2026-12-09T20:00:34Z"
 }

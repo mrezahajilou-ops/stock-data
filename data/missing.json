@@ -61,7 +61,7 @@
 },
 {
 "t": "BSP",
-"mcap": 29494535871,
+"mcap": 30874810871,
 "why": "no usable annual data",
 "cik": 2004711
 },
@@ -130,6 +130,12 @@
 "mcap": 12051228579,
 "why": "no usable annual data",
 "cik": 2100805
+},
+{
+"t": "SMDS",
+"mcap": 10988999723,
+"why": "no companyfacts file",
+"cik": 2145470
 },
 {
 "t": "MOG.B",

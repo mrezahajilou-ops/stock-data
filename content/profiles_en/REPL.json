@@ -1,20 +1,20 @@
 {
  "t": "REPL",
- "what": "Replimune is a biotech developing oncolytic immunotherapies, engineered viruses that kill tumor cells and stimulate the immune system. Its lead candidate, RP1 (vusolimogene oderparepvec), is being developed with nivolumab for advanced melanoma.",
- "customers": "No approved products yet; future cancer centers treating melanoma and other cancers.",
+ "what": "Replimune is a biotech company that makes oncolytic immunotherapies, engineered viruses that kill tumor cells and stimulate the immune system. Its first product, Tudriqev (vusolimogene oderparepvec, formerly RP1), received accelerated FDA approval on 6 August 2026 for use with nivolumab in adults with advanced melanoma that progressed after anti-PD-1 treatment.",
+ "customers": "Cancer centers and hospitals in the United States that treat advanced melanoma; Tudriqev is injected directly into tumors.",
  "money": [
   [
-   "Revenue",
-   "none",
-   "No product sales"
+   "Tudriqev",
+   "first product",
+   "Approved in August 2026; sales are just starting"
   ],
   [
    "Net loss",
    "$314 million",
-   "Fiscal year to March 2026"
+   "Fiscal year to March 2026, before the launch"
   ]
  ],
- "moat": "Leading expertise in oncolytic viruses and its own manufacturing.",
+ "moat": "The first approved product from its own oncolytic virus platform, expertise in this type of therapy and its own manufacturing.",
  "rivals": [
   "Iovance|IOVA",
   "Bristol Myers Squibb|BMY",
@@ -22,11 +22,16 @@
   "Amgen (Imlygic)|AMGN"
  ],
  "risks": [
-  "The FDA rejected its first application for RP1 in 2025 and approval is uncertain",
-  "Large losses",
-  "Need for more funding",
+  "The approval is accelerated: it can be withdrawn if the confirmatory IGNYTE-3 trial does not verify the benefit",
+  "A first commercial launch, after the FDA rejected the application twice before approving it",
+  "Large losses and a need for funding",
   "Competition in melanoma"
  ],
- "watch": "FDA decision on RP1, confirmatory trial progress and cash runway.",
+ "opportunities": [
+  "US launch of Tudriqev in advanced melanoma",
+  "The IGNYTE-3 confirmatory trial, which could turn accelerated approval into full approval",
+  "Other skin cancers and its second candidate, RP2"
+ ],
+ "watch": "First Tudriqev sales, progress of the IGNYTE-3 confirmatory trial and cash runway.",
  "updated": "2026-12"
 }

@@ -140,19 +140,20 @@ def facts(t, sd=None, today=None):
     freq = years.get(full[-1], {}).get('n') if full else None
     return dict(t=t, first=pays[0][0], n=len(pays), pays=reg, years=years, full=full, streak=streak, since=since, capped=capped,
                 raised10=raised10, of10=max(len(last10) - 1, 0), paid_years=paid,
-                last=(last_d, last_a), next_ex=nxt_ex if (nxt_ex and nxt_ex >= today - dt.timedelta(days=45)) else None,
-                next_pay=nxt_pay if (nxt_pay and nxt_pay >= today - dt.timedelta(days=45)) else None, freq=freq,
+                last=(last_d, last_a), next_ex=nxt_ex if (nxt_ex and nxt_ex >= today) else None,
+                next_pay=nxt_pay if (nxt_pay and nxt_pay >= today) else None, freq=freq,
                 currency=x.get('currency') or 'USD', splits=x.get('splits') or [])
 
 
 # ---------------------------------------------------------------- words per site language
 T = {
- 'en': dict(h='Every dividend payment since {first}', streak='Years of dividend increases', streak_v='{n} in a row (since {y})', streak_0='no unbroken run',
+ 'en': dict(h='Every dividend payment since {first}', streak='Years of dividend increases', streak_v='{n} in a row (since {y})', streak_cap='at least {n} in a row (we check back to 1995)', streak_0='no unbroken run',
             paid='Years paying without a break', nex='Next ex-dividend date', npay='Next payment date', last='Latest payment', unk='not announced yet',
             yh='Dividend per share by year', y='Year', tot='Total per share', chg='Change', n='Payments', ph='Last 12 payments', exd='Ex-dividend date', amt='Amount',
             all='All {n} payments since {first}', part='{y} (so far)', spec='incl. special {a}',
             note='Per-share amounts adjusted for stock splits ({sp}); ex-dividend dates as recorded by the exchange. "Years of increases" is our count of complete calendar years in which the regular dividend rate at year end was higher than a year earlier; special dividends are left out. Companies count their own streaks in slightly different ways.',
             q1='How many years in a row has {nm} raised its dividend?', a1='By our count {n} complete years in a row, since {y}: the regular dividend at the end of each year was higher than a year earlier.',
+            a1cap='At least {n} complete years in a row: our reliable records go back to 1995 and the run continues before that. The company may count more years in its own announcements.',
             a1z='{nm} has not raised its regular dividend in each of the last complete years, so there is no unbroken run of increases right now.',
             q2='When is {nm}’s next ex-dividend date?', a2='{d}. You must own the shares before that date to receive the next dividend{p}.', a2p=', which is paid on {d}',
             a2u='The next ex-dividend date has not been announced yet. The latest payment was {a} per share, ex-dividend on {d}.',
@@ -190,7 +191,13 @@ def block(f, nm, lang='en'):
     cur = f['currency']
     m = lambda v: _money(v, cur, lang)
     D = lambda d: _date(d, lang)
-    kv = [(w['streak'], w['streak_v'].format(n=f['streak'], y=f['since']) if f['streak'] else w['streak_0']),
+    if f['streak'] and f.get('capped'):
+        sv = w.get('streak_cap', T['en']['streak_cap']).format(n=f['streak'])
+    elif f['streak']:
+        sv = w['streak_v'].format(n=f['streak'], y=f['since'])
+    else:
+        sv = w['streak_0']
+    kv = [(w['streak'], sv),
           (w['paid'], str(f['paid_years'])),
           (w['nex'], D(f['next_ex']) if f['next_ex'] else w['unk']),
           (w['npay'], D(f['next_pay']) if f['next_pay'] else w['unk']),
@@ -223,7 +230,13 @@ def block(f, nm, lang='en'):
     html = ('<section class="card"><h2>%s</h2><div class="kv">%s</div><h3>%s</h3>%s<h3>%s</h3>%s<p class="note">%s</p></section>'
             % (w['h'].format(first=f['first'].year), ''.join('<div><small>%s</small><b>%s</b></div>' % x for x in kv),
                w['yh'], ytab, w['ph'], ptab, w['note'].format(sp=sp)))
-    qa = [(w['q1'].format(nm=nm), w['a1'].format(n=f['streak'], y=f['since']) if f['streak'] else w['a1z'].format(nm=nm))]
+    if f['streak'] and f.get('capped'):
+        a1 = w.get('a1cap', T['en']['a1cap']).format(n=f['streak'])
+    elif f['streak']:
+        a1 = w['a1'].format(n=f['streak'], y=f['since'])
+    else:
+        a1 = w['a1z'].format(nm=nm)
+    qa = [(w['q1'].format(nm=nm), a1)]
     if f['next_ex']:
         qa.append((w['q2'].format(nm=nm), w['a2'].format(d=D(f['next_ex']), p=w['a2p'].format(d=D(f['next_pay'])) if f['next_pay'] else '')))
     else:

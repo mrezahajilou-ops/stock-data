@@ -34,6 +34,12 @@ for d in SITES:
     urls = [x for x in body.split() if x.startswith('/')] if st == 200 else []
     gs, _, gj = get('https://%s/seo-guard.json' % d)
     print('AUDIT %s seo-index %s (%d urls) guard %s %s' % (d, st, len(urls), gs, gj[:160].replace('\n', ' ') if gs == 200 else ''))
+    try:
+        _g = json.loads(gj) if gs == 200 else {}
+        if _g.get('gone_sample') or _g.get('noindex_sample'):
+            print('AUDIT %s gone: %s | noindex: %s' % (d, ' '.join(_g.get('gone_sample') or []), ' '.join(_g.get('noindex_sample') or [])))
+    except Exception:
+        pass
     if not urls:
         st, _, sm = get('https://%s/sitemap.xml' % d)
         locs = re.findall(r'<loc>([^<]+)</loc>', sm)

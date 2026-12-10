@@ -135,7 +135,9 @@ def main():
     with open(os.path.join(pub, 'seo-index.txt'), 'w', encoding='utf-8') as fh:
         fh.write('\n'.join(sorted(indexable)) + '\n')
     json.dump({'indexable': len(indexable), 'noindex': len(noindex), 'live_indexable': len(old) if old else None,
-               'lost_noindex': len(lost_noidx), 'lost_gone': len(lost_gone), 'protected': len(prot), 'peak': new_peak},
+               'lost_noindex': len(lost_noidx), 'lost_gone': len(lost_gone), 'protected': len(prot), 'peak': new_peak,
+               # 10 Dec 2026: which pages left the index in this build, so the daily audit can name them
+               'gone_sample': sorted(lost_gone)[:80], 'noindex_sample': sorted(lost_noidx)[:40]},
               open(os.path.join(pub, 'seo-guard.json'), 'w'))
     print('seo guard: %d indexable, %d noindex; vs live %s: %d -> noindex, %d gone; protect list %d' % (
         len(indexable), len(noindex), len(old) if old else '-', len(lost_noidx), len(lost_gone), len(prot)))

@@ -40,7 +40,7 @@ def one(t):
     sym = urllib.parse.quote(t.replace('.', '-'))
     for host in ('query2', 'query1'):
         try:
-            j = json.loads(get('https://%s.finance.yahoo.com/v8/finance/chart/%s?range=max&interval=1mo&events=div%%2Csplit' % (host, sym)))
+            j = json.loads(get('https://%s.finance.yahoo.com/v8/finance/chart/%s?period1=0&period2=%d&interval=1d&events=div%%2Csplit' % (host, sym, int(time.time()) + 86400)))
             break
         except Exception as e:
             err = e

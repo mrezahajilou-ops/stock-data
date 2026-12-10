@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "cat-nscale-dec10",
+   "t": "2026-12-10T15:15:00Z",
+   "text": "$CAT falls more than 6.5% after Nscale paused work on its West Virginia data center campus; Caterpillar had partnered with Nscale to supply natural gas power to the site. Neocloud stocks also decline.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html"
+  },
+  {
    "id": "us-open-dec10",
    "t": "2026-12-10T14:45:00Z",
    "text": "Wall Street mixed after the open: Dow -1%, S&P 500 -0.1%, Nasdaq +0.3% as investors weigh the November CPI and $NVDA's delayed 10-Q.",
@@ -27,6 +34,13 @@
    "text": "US initial jobless claims rise 12,000 to 193,000 in the week ended Dec 5, vs. 191,000 forecast in a Reuters poll; claims remain near levels last seen in 1969.",
    "src": "Reuters via Yahoo Finance",
    "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-increase-134318633.html"
+  },
+  {
+   "id": "vnda-bausch-bid-dec10",
+   "t": "2026-12-10T13:00:00Z",
+   "text": "$VNDA +40.4% premarket after Bausch Health disclosed a non-binding proposal to buy Vanda Pharmaceuticals for $7.00 per share in cash.",
+   "src": "Stock Titan (Bausch Health release)",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
   },
   {
    "id": "cien-q4-dec10",
@@ -2696,5 +2710,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-10T15:30:51Z"
+ "updated": "2026-12-10T16:01:06Z"
 }

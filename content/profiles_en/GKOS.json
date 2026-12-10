@@ -1,1 +1,36 @@
-{"t": "GKOS", "what": "Glaukos makes tiny implants and drug delivery devices for eye disease: stents the width of a hair that drain fluid to lower pressure in glaucoma, and a corneal treatment for keratoconus called iLink.", "customers": "Ophthalmologists and surgical centres treating glaucoma and corneal disease, reimbursed by insurers and Medicare.", "money": [["Glaucoma", "the larger part", "iStent implants and the iDose drug-eluting implant"], ["Corneal Health", "the rest", "iLink cross-linking treatment for keratoconus"]], "moat": "Surgeons trained on a specific implant and the reimbursement codes that go with it; a competing device needs its own trials, its own approval and its own billing code.", "rivals": ["Alcon|ALC", "AbbVie|ABBV", "Sight Sciences|SGHT", "Johnson & Johnson|JNJ"], "risks": ["Still loses money: $170M of net loss on $690M of revenue", "20 times sales for a company with no profit, so the price assumes the launch keeps compounding", "Medicare reimbursement decisions can change the economics of a procedure overnight"], "opportunities": ["Revenue grew from $294M to $507M in four years and is running at $690M over the last twelve months", "iDose is the first drug-eluting glaucoma implant approved in the United States, a category it created", "Free cash flow turned positive at $36M, the first sign the business can fund itself"], "watch": "iDose uptake and whether its reimbursement holds at the current level.", "updated": "2026-11"}
+{
+ "t": "GKOS",
+ "what": "Glaukos makes tiny implants and eye-disease treatments: stents the width of a hair that drain fluid to lower pressure in glaucoma, the iDose TR implant that releases glaucoma medicine inside the eye for months, and Epioxa, an FDA-approved drug treatment for the corneal disease keratoconus that replaced its earlier Photrexa product in 2026.",
+ "customers": "Ophthalmologists and surgical centres treating glaucoma and corneal disease, reimbursed by insurers and Medicare.",
+ "money": [
+  [
+   "Glaucoma",
+   "the larger part",
+   "iStent implants and the iDose TR drug-releasing implant"
+  ],
+  [
+   "Corneal Health",
+   "the rest",
+   "Epioxa (launched March 2026) and the earlier Photrexa cross-linking treatment for keratoconus"
+  ]
+ ],
+ "moat": "Surgeons trained on a specific implant and the reimbursement codes that go with it; a competing device needs its own trials, its own approval and its own billing code.",
+ "rivals": [
+  "Alcon|ALC",
+  "AbbVie|ABBV",
+  "Sight Sciences|SGHT",
+  "Johnson & Johnson|JNJ"
+ ],
+ "risks": [
+  "Still loses money even as sales grow quickly",
+  "A price far above sales for a company with no profit, so the valuation assumes the iDose TR and Epioxa launches keep compounding",
+  "Medicare reimbursement decisions, such as the local coverage rules being drafted for iDose, can change the economics of a procedure"
+ ],
+ "opportunities": [
+  "Net sales rose 32% to $507.4 million in 2025, and the company raised its 2026 sales guidance to $620–635 million in April",
+  "iDose TR is the first drug-releasing glaucoma implant approved in the United States, a category it created",
+  "Epioxa has had its own Medicare billing code (J2789) since July 1, 2026, which simplifies reimbursement"
+ ],
+ "watch": "iDose TR and Epioxa uptake, and the final Medicare coverage rules for iDose.",
+ "updated": "2026-12"
+}

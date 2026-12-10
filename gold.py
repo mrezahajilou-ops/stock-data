@@ -524,6 +524,20 @@ def main():
     live = safe('live spot', spot_live, out['spot'])
     if live:
         out['sp'], out['sh'] = live
+    else:
+        # 10 Dec 2026: gold-api.com answers 404 on and off (4 of 6 runs this morning), and each failed run published
+        # the page without its spot cards. Keep the last published spot while it is under 3 hours old (the cards show
+        # its time, and the page itself polls the source every minute); a longer outage still drops it so the
+        # watchdog reports it.
+        try:
+            pj = prev_json()
+            t = ((pj.get('sp') or {}).get('gold') or {}).get('t')
+            age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(t.replace('Z', '+00:00'))).total_seconds()
+            if 0 <= age < 3 * 3600:
+                out['sp'], out['sh'] = pj['sp'], pj.get('sh') or {}
+                LOG.append('live spot kept from the last run (%d min old)' % (age // 60))
+        except Exception as e:
+            LOG.append('live spot fallback skipped %s' % repr(e)[:80])
 
     # daily last ~2 years with moving averages
     out['d'] = {}

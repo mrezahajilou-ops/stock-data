@@ -1,17 +1,12 @@
 {
  "t": "AAUC",
- "what": "Allied Gold is a gold producer focused on Africa, with mines in Mali (Sadiola) and Côte d'Ivoire (Bonikro and Agbaou) and the Kurmuk project in Ethiopia.",
+ "what": "Allied Gold is a gold producer focused on Africa, with mines in Mali (Sadiola) and Côte d'Ivoire (Bonikro and Agbaou) and the Kurmuk project in Ethiopia. In January 2026 it agreed to be bought by China's Zijin Gold, but the deal was called off in July 2026 after Chinese regulatory approval did not arrive in time; Zijin kept a minority stake.",
  "customers": "Gold refiners and buyers on international markets.",
  "money": [
   [
    "Gold sales",
    "all",
    "Gold from its African mines"
-  ],
-  [
-   "Revenue",
-   "$1.33 billion",
-   "Year 2025, up from $730 million in 2024; net loss $52 million"
   ]
  ],
  "moat": "A portfolio of producing mines and a large development project in a growing region.",
@@ -25,8 +20,14 @@
   "Political and security risks in Mali, Côte d'Ivoire and Ethiopia",
   "Governments can change mining codes and taxes",
   "Its results depend on the gold price",
-  "Mine expansions can run over budget"
+  "Mine expansions can run over budget",
+  "The shares fell sharply when the sale to Zijin was called off"
  ],
  "watch": "Gold production and costs, Kurmuk progress, the gold price and politics in Mali.",
- "updated": "2026-12"
+ "updated": "2026-12",
+ "opportunities": [
+  "The start-up of Kurmuk in Ethiopia adds a large new mine",
+  "Revenue grew strongly in 2025 on the gold price and higher output",
+  "Zijin remains a minority shareholder after the failed deal"
+ ]
 }

@@ -1,1 +1,36 @@
-{"t": "IONQ", "what": "IonQ builds quantum computers using trapped ions: individual charged atoms held in place by electric fields and manipulated with lasers. It sells access to them through cloud providers and sells systems outright.", "customers": "Research institutions, government laboratories, and companies experimenting with quantum algorithms.", "money": [["Cloud access and services", "the larger part", "quantum computing time sold through Amazon, Microsoft and Google clouds"], ["Systems and contracts", "the rest", "hardware sold to governments and research centres"]], "moat": "Trapped-ion qubits hold their state far longer than the superconducting kind, which is a genuine technical advantage, and IonQ has more operating systems in the field than other trapped-ion firms.", "rivals": ["IBM|IBM", "Rigetti Computing|RGTI", "D-Wave Quantum|QBTS", "Google|GOOGL"], "risks": ["$688M of negative free cash flow: this company consumes cash, it does not generate it", "28 times sales on $380M of revenue, most of which is research contracts rather than commercial use", "No one yet knows which quantum technology will win, or when quantum computers will be commercially useful"], "opportunities": ["$2.4B of cash against $30M of debt, which funds years of development", "Revenue grew from $2M to $130M in four years and is $380M over the last twelve months", "Analysts see about 139% upside, though with enormous disagreement, and governments keep funding quantum programmes"], "watch": "Bookings and the technical roadmap milestones on qubit count and fidelity.", "updated": "2026-11"}
+{
+ "t": "IONQ",
+ "what": "IonQ builds quantum computers using trapped ions: individual charged atoms held in place by electric fields and manipulated with lasers. It sells access through cloud providers, sells systems outright, and since July 2026 owns the US chip foundry SkyWater Technology.",
+ "customers": "Research institutions, government laboratories, and companies experimenting with quantum algorithms.",
+ "money": [
+  [
+   "Quantum systems, cloud access and services",
+   "the larger part",
+   "quantum computers, cloud computing time, networking and security products"
+  ],
+  [
+   "Foundry (SkyWater)",
+   "a new part since August 2026",
+   "chip manufacturing for IonQ and other customers"
+  ]
+ ],
+ "moat": "Trapped-ion qubits hold their state far longer than the superconducting kind, which is a genuine technical advantage, and IonQ has more operating systems in the field than other trapped-ion firms.",
+ "rivals": [
+  "IBM|IBM",
+  "Rigetti Computing|RGTI",
+  "D-Wave Quantum|QBTS",
+  "Google|GOOGL"
+ ],
+ "risks": [
+  "Spends heavily: adjusted EBITDA was guided to a loss of $310–330 million for 2026 before the SkyWater deal",
+  "A high price relative to sales, and much revenue still comes from research and government contracts",
+  "No one yet knows which quantum technology will win, or when quantum computers will be commercially useful"
+ ],
+ "opportunities": [
+  "Revenue was $130.0 million in 2025, up 202%, and IonQ expects $450–460 million in 2026 including five months of SkyWater",
+  "About $3.0 billion of cash and investments at the end of June 2026",
+  "Owning a foundry gives it control over its chip supply and a business selling to other quantum firms"
+ ],
+ "watch": "Organic revenue growth, the SkyWater integration and technical milestones on qubit count and fidelity.",
+ "updated": "2026-12"
+}

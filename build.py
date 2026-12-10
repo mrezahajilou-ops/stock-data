@@ -1844,6 +1844,21 @@ def fill_from_yahoo(rec, e):
     t = rec.get("ttm")
     if not rev_ok and row.get("net_income") is not None:
         row["revenue"] = None   # stand-in revenue disagrees: trailing profit, cash flow and EPS only
+        # 10 Dec 2026: the quote summary's trailing revenue is the old TotalRevenue figure (Novartis $57.36bn, the number
+        # the page had until 7 Dec). Use it as the trailing revenue when it covers the same twelve months as this row,
+        # which is checked through net income: the summary's trailing net income must equal the series' within 1%.
+        # (Banks that have just reported a newer quarter in the summary, or summaries in another currency, fail the
+        # check and keep the trailing revenue blank.)
+        _eref = (e or {}).get("ref") or {}
+        _nis = ts.get("trailingNetIncomeCommonStockholders") or []
+        _ni_raw = _nis[-1][1] if _nis and _nis[-1] else None
+        _cur = ((_tr[-1][2] if _tr and _tr[-1] else None) or "USD").upper()
+        _rate = 1.0 if _cur == "USD" else FX_LATEST.get(_cur)
+        _rni = _eref.get("ni")
+        if (_rate and isinstance(_ref, (int, float)) and _ref > 0 and isinstance(_rni, (int, float)) and _ni_raw
+                and abs(_rni / _ni_raw - 1) < 0.01):
+            row["revenue"] = _ref / _rate
+            rec["ttm_rev_from_summary"] = True
     if end and end <= today and ((row.get("revenue") and row["revenue"] > 0) or (not rev_ok and row.get("net_income") is not None)):
         yt = {"end": end, "revenue": row.get("revenue"), "net_income": row.get("net_income"), "cfo": row.get("cfo"),
               "capex": row.get("capex"), "op_income": row.get("op_income"), "da": None, "dividends": row.get("dividends"),

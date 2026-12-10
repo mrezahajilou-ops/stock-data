@@ -1,11 +1,25 @@
 {
  "items": [
   {
+   "id": "huang-house-intel-dec10",
+   "t": "2026-12-10T11:20:00Z",
+   "text": "$NVDA CEO Jensen Huang returns to Capitol Hill today for a closed-door, classified House Intelligence Committee hearing; each member gets five minutes of questions and no transcript or readout is planned.",
+   "src": "ABC News",
+   "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
+  },
+  {
    "id": "adbe-premarket-dec10",
    "t": "2026-12-10T10:30:00Z",
    "text": "$ADBE -5.6% pre-open at $196.52 on a weak FY27 revenue outlook; Bernstein SocGen downgrades to Market Perform and cuts its target to $215 from $373.",
    "src": "Investing.com",
    "url": "https://investing.com/news/stock-market-news/why-is-adobe-stock-sliding-today-93CH-5078513"
+  },
+  {
+   "id": "nvda-premarket-flat-dec10",
+   "t": "2026-12-10T09:46:00Z",
+   "text": "$NVDA hovers around flat premarket after its 10-Q warned of potential \"material\" fines tied to certain Taiwan deliveries and breaches of some US export controls.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580"
   },
   {
    "id": "europe-open-dec10",
@@ -2619,5 +2633,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-10T11:01:19Z"
+ "updated": "2026-12-10T11:30:53Z"
 }

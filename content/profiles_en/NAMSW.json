@@ -1,7 +1,7 @@
 {
  "t": "NAMSW",
- "what": "NewAmsterdam Pharma is a late-stage biotech developing obicetrapib, a once-daily oral CETP inhibitor pill that lowers LDL (\"bad\") cholesterol, alone and in a fixed-dose combination with ezetimibe, for patients whose cholesterol is not controlled by existing treatments.",
- "customers": "No approved products yet; partners Menarini (Europe) and others would sell in some regions.",
+ "what": "NAMSW is a listed warrant, not a share: it gives the right to buy NewAmsterdam Pharma shares (NAMS) at a fixed price until it expires. NewAmsterdam Pharma develops obicetrapib, a once-daily oral CETP inhibitor pill that lowers LDL (bad) cholesterol, alone and combined with ezetimibe. The European Commission approved both in September 2026 as Ubeslo and Evlarco, sold in Europe by its partner Menarini; an interim analysis of the PREVAIL heart outcomes trial is due with results in the first quarter of 2027.",
+ "customers": "Patients whose cholesterol is not controlled by existing treatments; in Europe its partner Menarini sells the drugs.",
  "money": [
   [
    "Revenue",
@@ -22,11 +22,16 @@
   "AstraZeneca|AZN"
  ],
  "risks": [
-  "Its value depends on approval and on the PREVAIL heart outcomes trial",
-  "Earlier CETP inhibitors from other companies failed",
+  "A warrant can expire worthless if the share price stays below its exercise price",
+  "Its value depends on the PREVAIL outcomes trial and on US approval",
   "Strong competition in cholesterol drugs",
-  "Launching alone would be costly"
+  "Earlier CETP inhibitors from other companies failed"
  ],
- "watch": "Regulatory filings, PREVAIL outcomes trial results, partnerships and cash.",
- "updated": "2026-12"
+ "watch": "PREVAIL results, a US filing, European sales by Menarini and cash.",
+ "updated": "2026-12",
+ "opportunities": [
+  "First approval in Europe in September 2026, with Menarini as partner",
+  "PREVAIL interim results expected in the first quarter of 2027",
+  "About $643 million of cash at the end of September 2026"
+ ]
 }

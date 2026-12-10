@@ -1,20 +1,15 @@
 {
  "t": "VERA",
- "what": "Vera Therapeutics is a biotech company developing atacicept, a weekly self-injected drug that blocks the proteins BAFF and APRIL, for IgA nephropathy and other kidney and autoimmune diseases.",
- "customers": "If approved, kidney specialists (nephrologists) treating patients with IgA nephropathy.",
+ "what": "Vera Therapeutics is a biotech company whose drug atacicept, sold as Trutakna, a weekly self-injected medicine that blocks the proteins BAFF and APRIL, received FDA accelerated approval on July 7, 2026 for adults with IgA nephropathy at risk of disease progression. It is also studying atacicept in other kidney and autoimmune diseases.",
+ "customers": "Kidney specialists (nephrologists) treating adults with IgA nephropathy, paid mainly by insurers.",
  "money": [
   [
-   "Revenue",
-   "none",
-   "No product sales yet"
-  ],
-  [
-   "Net loss",
-   "$300 million",
-   "Year 2025"
+   "Trutakna sales",
+   "new",
+   "Launched in the US after its July 2026 approval"
   ]
  ],
- "moat": "Strong Phase 3 data in IgA nephropathy and patents on atacicept.",
+ "moat": "The first approved drug that blocks both BAFF and APRIL in IgA nephropathy, with strong Phase 3 data and patents.",
  "rivals": [
   "Otsuka (sibeprenlimab)",
   "Novartis|NVS",
@@ -22,11 +17,16 @@
   "Travere|TVTX"
  ],
  "risks": [
-  "Its value depends on regulatory approval and a successful launch",
-  "Competing drugs are coming to the same market",
-  "Losses until sales begin",
+  "Full approval depends on two-year kidney-function results from the ORIGIN 3 trial",
+  "Competing drugs from Novartis and Otsuka in the same market",
+  "Losses until sales grow",
   "Insurance coverage for a new drug"
  ],
- "watch": "Regulatory status, launch plans, competitor approvals and cash.",
- "updated": "2026-12"
+ "watch": "Trutakna sales and prescriptions, insurance coverage, the confirmatory ORIGIN 3 data, competitors and cash.",
+ "updated": "2026-12",
+ "opportunities": [
+  "The US launch of Trutakna, its first product",
+  "Possible use in wider IgA nephropathy groups and other kidney diseases",
+  "Approvals outside the United States"
+ ]
 }

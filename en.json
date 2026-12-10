@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "cpi-nov-dec10",
+   "t": "2026-12-10T13:30:00Z",
+   "text": "US November CPI: -0.1% m/m, +3.7% y/y; core CPI (ex food and energy) +0.2% m/m, +2.9% y/y.",
+   "src": "BLS",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+  },
+  {
    "id": "cien-q4-dec10",
    "t": "2026-12-10T12:15:00Z",
    "text": "$CIEN -6.5% premarket: Q4 adjusted EPS $1.89 missed the $2.08 consensus on a larger inventory charge, while revenue of $1.80B (+33% YoY) beat the $1.76B estimate.",
@@ -2647,5 +2654,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-10T12:30:51Z"
+ "updated": "2026-12-10T13:33:09Z"
 }

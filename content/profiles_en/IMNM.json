@@ -1,31 +1,50 @@
 {
  "t": "IMNM",
- "what": "Immunome develops targeted cancer therapies. Its most advanced drug, varegacestat, is a gamma secretase inhibitor for desmoid tumors, and it is developing antibody-drug conjugates (ADCs) for solid tumors.",
- "customers": "No approved products yet; future oncologists.",
+ "what": "Immunome is a cancer-drug developer with no approved products yet. Its most advanced medicine, varegacestat, is a once-daily pill for desmoid tumors, rare growths in connective tissue that are not classed as cancer but can cause severe pain and disability. The FDA accepted its application in July 2026 and set a decision date of April 28, 2027. Behind it the company is developing antibody-drug conjugates and other targeted therapies in early trials.",
+ "customers": "None yet. If varegacestat is approved, it would be prescribed by sarcoma specialists and oncologists for adults whose desmoid tumors are progressing.",
  "money": [
   [
-   "Revenue",
-   "$7 million",
-   "Year 2025, from collaborations"
+   "Product revenue",
+   "none",
+   "No approved products; the company had almost no revenue over the last twelve months"
   ],
   [
    "Net loss",
-   "$212 million",
-   "Year 2025"
+   "$283 million",
+   "Twelve months to September 2026; $85.8 million in the third quarter"
+  ],
+  [
+   "Cash",
+   "about $460 million",
+   "At September 30, 2026, with no debt"
   ]
  ],
- "moat": "In-house ADC discovery and manufacturing capabilities.",
+ "moat": "Strong late-stage data for its lead drug and a management team, led by former Seagen chief executive Clay Siegall, with a record in antibody-drug conjugates. In the Phase 3 RINGSIDE trial varegacestat cut the risk of disease progression or death by 84% against placebo and 56% of patients responded. The disease is rare, however, and an approved competitor is already on the market.",
  "rivals": [
-  "SpringWorks (Merck KGaA)",
-  "Daiichi Sankyo",
-  "AstraZeneca|AZN"
+  "Merck KGaA|MKKGY",
+  "Pfizer|PFE",
+  "AbbVie|ABBV",
+  "Daiichi Sankyo|DSNKY",
+  "Zymeworks|ZYME"
  ],
  "risks": [
-  "Its value depends on trial results and approval",
-  "Competition in desmoid tumors from an approved drug",
-  "Large losses",
-  "Early-stage ADC programs"
+  "The FDA decision on varegacestat is due April 28, 2027; a delay or rejection would remove the company’s only near-term product",
+  "A competing pill for desmoid tumors, nirogacestat, is already approved, so varegacestat would be second to market",
+  "Losses are growing as the company prepares to launch and funds early trials",
+  "Further share sales are likely before the company is profitable; the share count has more than quadrupled since 2023"
  ],
- "watch": "Regulatory filing for varegacestat, ADC trial data and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "Approval and launch of varegacestat in 2027, with a European filing planned by the end of 2026",
+  "Once-daily dosing and the trial results as points of difference from the existing treatment",
+  "Early-stage antibody-drug conjugates that could broaden the company beyond one product"
+ ],
+ "watch": "The FDA decision in April 2027, the European filing, launch spending, cash against quarterly losses and first data from the early pipeline.",
+ "updated": "2026-12",
+ "view": [
+  "Immunome’s value rests on one decision. Varegacestat, its once-daily pill for progressing desmoid tumors, met its main goal in the Phase 3 RINGSIDE trial, reducing the risk of progression or death by 84% against placebo, with 56% of patients responding. The company submitted its application in April 2026, the FDA accepted it in July, and the agency’s target date for a decision is April 28, 2027. A European application is planned by the end of 2026.",
+  "The finances are those of a company preparing its first launch. There is no product revenue; the net loss was $85.8 million in the third quarter of 2026 and $283 million over twelve months, and free cash flow was a negative $239 million. Cash was about $460 million at the end of September with no debt, which covers under two years at the current rate of spending. The share count rose from about 20 million in 2023 to about 87 million in 2025 as the company raised money.",
+  "Early December 2026 found the shares near $18.70, a market value of about $2.2 billion, or about $1.7 billion after subtracting cash. Earnings multiples do not apply. That figure is the market’s estimate of what varegacestat and the earlier programmes are worth, in a rare disease where another drug of the same class is already sold. The fifteen analysts in our data have an average target of about $35."
+ ],
+ "bull": "The FDA approves varegacestat on time, doctors adopt it alongside or ahead of the existing drug and the early pipeline produces a second product.",
+ "bear": "The approval is delayed or the launch is slow against an established competitor, and the company has to raise more money at a lower price."
 }

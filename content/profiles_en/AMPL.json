@@ -1,32 +1,51 @@
 {
  "t": "AMPL",
- "what": "Amplitude sells digital analytics software that helps companies understand how people use their apps and websites, with tools for product analytics, experimentation, session replay and AI-driven insights.",
- "customers": "Software, media, retail, financial services and other companies with digital products.",
+ "what": "Amplitude sells software that shows companies how people use their websites and apps: which features they click, where they drop out and what brings them back. Product, marketing and data teams use it to decide what to build and to test changes. The platform has grown from analytics into session replay, feature experimentation and AI tools, and in 2026 the company added Statsig, an experimentation product, which now contributes to its recurring revenue.",
+ "customers": "Digital product teams at companies of all sizes; growth is coming from large enterprises, with 855 customers paying more than $100,000 a year at the end of September 2026.",
  "money": [
   [
-   "Subscriptions",
-   "nearly all",
-   "Annual software subscriptions"
+   "Annual recurring revenue",
+   "$431 million",
+   "End of the third quarter of 2026, up 24%; includes Statsig"
   ],
   [
    "Revenue",
-   "$343 million",
-   "Year 2025, up from $299 million in 2024; net loss $89 million"
+   "$110.6 million",
+   "Third quarter of 2026, up 25%"
+  ],
+  [
+   "Remaining performance obligations",
+   "$497 million",
+   "Contracted revenue not yet recognised, up 27%"
   ]
  ],
- "moat": "A product built for analyzing user behavior, with a large customer base and free tier.",
+ "moat": "Once a company has instrumented its product with Amplitude and years of behavioural data sit in the platform, switching is disruptive, and customers that use several products are harder to dislodge: multi-product customers account for 81% of recurring revenue. The limits are real, though. Net revenue retention is 104%, low for enterprise software, and free tools and much larger vendors compete for the same budgets.",
  "rivals": [
-  "Mixpanel",
   "Adobe|ADBE",
-  "Pendo",
-  "Dynatrace|DT"
+  "Alphabet|GOOGL",
+  "Braze|BRZE",
+  "Dynatrace|DT",
+  "HubSpot|HUBS",
+  "Mixpanel|private"
  ],
  "risks": [
-  "Still not profitable",
-  "Competition from larger software suites",
-  "Customers cut software spending",
-  "AI could change analytics tools"
+  "Losses under GAAP continue: a net loss of $24.5 million in the third quarter of 2026, with stock-based compensation of about $29 million a quarter",
+  "Gross margin is falling as hosting and AI inference costs rise: 69.6% on the company’s adjusted basis against 75.9% a year earlier",
+  "Net revenue retention of 104% means existing customers expand slowly",
+  "Competition from free analytics tools and from large marketing-software suites"
  ],
- "watch": "Annual recurring revenue growth, large customers, net retention and the path to profit.",
- "updated": "2026-12"
+ "opportunities": [
+  "Growth has accelerated for three quarters, from 17% to 25%",
+  "Large customers: those paying over $100,000 a year rose 31% to 855",
+  "New pricing and AI products, which the company says most new contracts now use"
+ ],
+ "watch": "Net new recurring revenue excluding Statsig, net revenue retention, gross margin, free cash flow and the gap between adjusted and GAAP operating results.",
+ "updated": "2026-12",
+ "view": [
+  "Amplitude’s third quarter of 2026 was its fastest growth in several years. Revenue rose 25% to $110.6 million and annual recurring revenue 24% to $431 million, helped by Statsig, which added $6 million of the $21 million of net new recurring revenue in the quarter. Contracted revenue not yet recognised rose 27% to $497 million. On the company’s adjusted basis operating income was $5.7 million, its highest margin so far, and free cash flow was $5.8 million.",
+  "The GAAP figures are less flattering. The operating loss was $24.6 million and the net loss $24.5 million, or $0.19 a share, and most of the difference from the adjusted result is stock-based compensation of $28.8 million. The cost of serving customers is also rising: adjusted gross margin fell to 69.6% from 75.9% a year earlier as hosting and AI inference costs grew faster than revenue. For the full year the company expects revenue of $415.8 million to $418.2 million and adjusted operating income of $8.9 million to $10.9 million.",
+  "Early December 2026 found the shares near $19, a market value of about $2.4 billion, or roughly 6 times trailing revenue of $396 million. There is no trailing P/E because the company loses money under GAAP, and the multiple of free cash flow is above 70. The valuation therefore assumes that the faster growth of 2026 continues and that margins widen; the points to check are how much of the growth is organic and whether gross margin stops falling."
+ ],
+ "bull": "Growth stays above 20%, large customers keep consolidating tools on the platform and adjusted profit starts to cover stock-based pay.",
+ "bear": "Growth slows once Statsig is in the base, AI costs keep eroding gross margin and GAAP losses persist."
 }

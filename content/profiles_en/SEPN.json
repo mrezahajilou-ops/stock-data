@@ -1,32 +1,50 @@
 {
  "t": "SEPN",
- "what": "Septerna is a biotech company that discovers oral small-molecule drugs targeting G protein-coupled receptors (GPCRs), using its Native Complex platform, and works with Novo Nordisk on drugs for obesity and metabolic diseases.",
- "customers": "No approved products; Novo Nordisk pays for collaboration work.",
+ "what": "Septerna is a drug developer working on pills that act on G protein-coupled receptors, a large family of cell-surface proteins that many existing medicines target. Its technology lets it study these receptors outside the cell and screen for small molecules against them. Its own programmes include an oral treatment for hypoparathyroidism and a drug for mast cell-driven diseases, both in early trials, and since July 2025 it has worked with Novo Nordisk on pills for obesity and diabetes.",
+ "customers": "No patients yet; its revenue comes from Novo Nordisk, which pays for research and milestones under their collaboration.",
  "money": [
   [
    "Collaboration revenue",
-   "all",
-   "Payments from partners"
+   "$18.9 million",
+   "Third quarter of 2026, all from Novo Nordisk; down 12% after a $13.2 million accounting adjustment"
   ],
   [
-   "Revenue",
-   "$46 million",
-   "Year 2025; net loss $49 million"
+   "Research and development",
+   "$37 million",
+   "Third quarter of 2026, up 51% from a year earlier"
+  ],
+  [
+   "Cash and investments",
+   "$565 million",
+   "At September 30, 2026"
   ]
  ],
- "moat": "A discovery platform for hard-to-drug GPCR targets.",
+ "moat": "A platform for finding oral drugs against receptors that have been hard to target with pills, endorsed by Novo Nordisk’s $195 million upfront payment in 2025. None of its drugs has yet shown it works in patients, and its first hypoparathyroidism candidate was stopped in 2025 after safety signals in healthy volunteers, so the platform’s value is still unproven in the clinic.",
  "rivals": [
   "Structure Therapeutics|GPCR",
-  "Eli Lilly|LLY",
-  "Novo Nordisk|NVO",
-  "Viking Therapeutics|VKTX"
+  "MBX Biosciences|MBX",
+  "Ascendis Pharma|ASND",
+  "Incyte|INCY",
+  "Celldex Therapeutics|CLDX"
  ],
  "risks": [
-  "Programs are at early stages",
-  "Depends on partner decisions",
-  "Funding needs",
-  "Competition in obesity drugs"
+  "Every programme is in early testing; first-in-human data for the hypoparathyroidism pill SEP-479 are expected in the first quarter of 2027",
+  "An earlier candidate for the same disease was halted in 2025, a reminder that early safety problems can end a programme",
+  "Revenue depends entirely on one partner and falls as the upfront payment is used up",
+  "Losses are widening: $26.6 million in the third quarter of 2026 as research spending rose 51%"
  ],
- "watch": "New clinical programs, partnership milestones and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "An oral alternative to injected hormone replacement in hypoparathyroidism, if SEP-479 proves safe and effective",
+  "Milestones and royalties from Novo Nordisk’s obesity and diabetes programmes",
+  "SEP-631 for mast cell diseases, which had positive Phase 1 results in March 2026"
+ ],
+ "watch": "Phase 1 data for SEP-479, the next study of SEP-631, milestones from Novo Nordisk and cash against a rising research budget.",
+ "updated": "2026-12",
+ "view": [
+  "Septerna is at the stage where results are measured in trial data and cash, and the third quarter of 2026 had little of the first and plenty of the second. Revenue from the Novo Nordisk collaboration was $18.9 million, down 12% because a change to the contract required a one-time $13.2 million reduction of revenue already recognised; it included $5.2 million of research milestones. Research spending rose 51% to $37 million and the net loss was $26.6 million. Cash and investments were $565 million.",
+  "The pipeline is early. SEP-479, a pill meant to replace injected parathyroid hormone, is in a Phase 1 trial with data expected in the first quarter of 2027; it follows an earlier candidate the company stopped in 2025. SEP-631, for diseases driven by mast cells, reported positive Phase 1 results in March 2026, and the company is weighing small studies in patients. A programme for Graves’ disease is approaching the choice of a candidate. About $247.5 million of the Novo Nordisk contract value remains to be recognised over nearly four years.",
+  "Early December 2026 found the shares near $49, a market value of about $2.3 billion, or about $1.8 billion after cash. Sales and earnings multiples mean little for a company whose revenue is a partner’s research payments. The price is a judgment that the platform will produce at least one valuable drug, and the first real test of that is the SEP-479 data due in early 2027. The ten analysts in our data have an average target of about $61."
+ ],
+ "bull": "SEP-479 shows clean early data, Novo Nordisk advances a partnered obesity pill and the platform yields a steady flow of candidates.",
+ "bear": "Another safety problem appears in early trials, as happened in 2025, and the company is left with partner revenue that runs down."
 }

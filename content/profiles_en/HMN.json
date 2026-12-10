@@ -1,42 +1,51 @@
 {
  "t": "HMN",
- "what": "Horace Mann Educators is an insurance company focused on teachers and other educators. Founded by two Illinois teachers in 1945, it sells auto and home insurance, life insurance, retirement annuities and supplemental and group benefits to educators and school districts.",
- "customers": "K-12 teachers, school employees and school districts across the US.",
+ "what": "Horace Mann sells insurance and retirement products to teachers and other school employees in the United States. Its agents, many of them former educators, offer car and home insurance, life insurance, retirement annuities held in school-sponsored plans, and supplemental and group benefits such as accident, disability and cancer cover sold through school districts. It was founded by teachers in 1945 and is based in Springfield, Illinois.",
+ "customers": "Public school teachers, administrators and support staff and their families, reached through agents assigned to schools and through school district payroll plans.",
  "money": [
   [
+   "Total revenue",
+   "$439.2 million",
+   "Third quarter of 2026, up 0.2%; $1,312 million for the first nine months, up 3.6%"
+  ],
+  [
    "Property and casualty",
-   "large",
-   "Auto and home insurance"
+   "combined ratio 83.6%",
+   "Third quarter of 2026: car and home insurance paid out and spent 83.6 cents per dollar of premium, nearly four points better than a year earlier"
   ],
   [
-   "Life and retirement",
-   "large",
-   "Life insurance and annuities"
-  ],
-  [
-   "Supplemental and group benefits",
-   "smaller",
-   "Cancer, accident and group benefits"
-  ],
-  [
-   "Revenue",
-   "$1.70 billion",
-   "Year 2025, up from $1.60 billion in 2024; net income $162 million"
+   "Core earnings",
+   "$85.1 million",
+   "Third quarter of 2026, a record, or $2.06 a share; net income was $58.5 million after investment losses"
   ]
  ],
- "moat": "A long-trusted brand and agents dedicated to the education community.",
+ "moat": "A focus on one occupation that the company has served for eighty years. Its agents work inside schools, premiums and retirement contributions are often taken straight from pay, and educators are steady customers with secure jobs who tend to stay for decades and buy several products. The niche also limits growth, and in car and home insurance the company competes with far larger national insurers on price.",
  "rivals": [
+  "Allstate|ALL",
+  "Kemper|KMPR",
+  "Mercury General|MCY",
   "Aflac|AFL",
-  "Globe Life|GL",
-  "Unum|UNM",
-  "Allstate|ALL"
+  "Unum Group|UNM",
+  "Globe Life|GL"
  ],
  "risks": [
-  "Weather and catastrophe losses in auto and home insurance",
-  "Interest rates affect annuity results",
-  "Competition from larger insurers",
-  "Slow growth"
+  "Storms and other catastrophes can swing property results from one quarter to the next; the latest quarter benefited from mild weather",
+  "Investment losses: net investment losses after tax were $20.6 million in the third quarter of 2026",
+  "Car insurance claims costs, which rise with repair and medical prices and usually worsen in the fourth quarter",
+  "Slow growth in the number of educators and competition from national insurers"
  ],
- "watch": "Property and casualty margins, sales to educators, book value and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Core earnings guidance for 2026 raised to $5.75 to $5.95 a share",
+  "Net investment income up 17% from a year earlier",
+  "Growth in supplemental and group benefits, including acquisitions due to close in early 2027"
+ ],
+ "watch": "The property and casualty combined ratio, catastrophe losses, net investment income, growth in benefits sales and book value per share.",
+ "updated": "2026-12",
+ "view": [
+  "Horace Mann’s third quarter of 2026 looked very different on its two measures of profit. Net income was $58.5 million, or $1.41 a share, almost unchanged from a year earlier. Core earnings, which leave out investment gains and losses and some other items, were a record $85.1 million, or $2.06 a share, up 50%. The difference is mainly $20.6 million of after-tax investment losses in the quarter. Both figures are real; the first is what shareholders earned, the second is closer to what the insurance operations produced.",
+  "The operations had a good quarter. The property and casualty combined ratio improved by nearly four points to 83.6%, helped by earlier rate increases and by lower catastrophe losses and favourable weather, which management was careful to separate from lasting improvement. Net investment income rose 17% and life and retirement earnings doubled. The company raised its full-year core earnings guidance to $5.75 to $5.95 a share and reported a core return on equity of 14.2% over twelve months. Book value was $35.11 a share.",
+  "Early December 2026 found the shares near $51, a market value of about $2.1 billion, about 12 times trailing net earnings of $4.29 a share and under 9 times the midpoint of core guidance, with a dividend yield of about 2.8% and a price of about 1.45 times book value. Those are ordinary multiples for a mid-sized insurer. What they leave open is how much of this year’s underwriting margin came from benign weather and how much will remain when a normal storm season returns."
+ ],
+ "bull": "Underwriting margins hold near current levels, investment income keeps rising and benefits sold through school districts add growth.",
+ "bear": "A heavy storm season or rising car claims costs push the combined ratio back up and investment losses recur."
 }

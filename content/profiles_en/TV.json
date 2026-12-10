@@ -1,36 +1,50 @@
 {
  "t": "TV",
- "what": "Grupo Televisa is a Mexican media and telecom company. It runs izzi, one of Mexico's largest cable and broadband providers, the Sky satellite TV service, and holds a large stake in TelevisaUnivision, the Spanish-language media company.",
- "customers": "Households and businesses in Mexico, and advertisers through TelevisaUnivision.",
+ "what": "Grupo Televisa is one of Mexico’s largest cable and satellite companies. Its izzi cable network sells broadband, pay TV, phone and mobile service to homes and businesses, and Sky sells satellite television; the two were combined into one telecom operation in 2025. It no longer makes television programmes itself: that business was merged into TelevisaUnivision, the Spanish-language media group in which Televisa is the largest shareholder. Its US-listed shares are depositary receipts, and it reports in Mexican pesos.",
+ "customers": "Mexican households and businesses buying internet, television and phone service; its cable network passes more than 20 million homes.",
  "money": [
   [
-   "Cable (izzi)",
-   "the largest part",
-   "Broadband, pay TV and phone service"
+   "Residential cable services",
+   "about 75% of revenue",
+   "Broadband, pay TV and phone through izzi; roughly flat in the third quarter of 2026"
   ],
   [
-   "Sky",
-   "smaller",
-   "Satellite pay TV"
+   "Sky satellite TV",
+   "shrinking",
+   "Revenue down 20.5% in the third quarter of 2026 after 250,600 net disconnections"
   ],
   [
-   "Revenue",
-   "$2.98 billion",
-   "Year 2025; net loss $464 million"
+   "TelevisaUnivision",
+   "equity stake",
+   "Not consolidated; its revenue was $1.4 billion in the third quarter of 2026, up 9%"
   ]
  ],
- "moat": "Large broadband and cable networks in Mexico and the TelevisaUnivision content stake.",
+ "moat": "A cable and fibre network passing more than 20 million Mexican homes, which is expensive to duplicate, and the ability to bundle internet, television and mobile service. Combining izzi and Sky has cut costs and lifted the operating segment margin to about 43%. The advantage is being tested by fibre competitors and by customers dropping satellite television for streaming.",
  "rivals": [
-  "América Movil|AMX",
-  "Charter|CHTR",
-  "Fox|FOX"
+  "America Movil|AMX",
+  "Megacable|MHSDF",
+  "Liberty Latin America|LILA",
+  "Millicom|TIGO"
  ],
  "risks": [
-  "Satellite TV subscribers are falling",
-  "Competition in broadband",
-  "TelevisaUnivision losses",
-  "Peso moves"
+  "Sky keeps losing customers: 250,600 disconnections in the third quarter of 2026 and revenue down by a fifth",
+  "Losses in each of the last three full years and a dividend suspended for 2026",
+  "Competition from America Movil’s fibre network and from other cable operators for broadband customers",
+  "The peso: revenue is in pesos while a large part of debt is in dollars",
+  "The planned purchase of AT&T’s Mexican wireless business adds debt and integration risk"
  ],
- "watch": "Broadband subscribers, Sky decline, TelevisaUnivision results and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "The agreement, with partner Fintech, to buy AT&T Mexico for $2 billion, expected to close in the first quarter of 2027, which would add a mobile network to bundle with cable",
+  "Cost savings from merging izzi and Sky, already visible in margins",
+  "The stake in TelevisaUnivision, whose streaming service ViX is growing"
+ ],
+ "watch": "Broadband net additions, Sky disconnections, the operating segment margin, net debt to EBITDA after the AT&T Mexico purchase and the value of the TelevisaUnivision stake.",
+ "updated": "2026-12",
+ "view": [
+  "Televisa returned to profit in the third quarter of 2026, with net income attributable to shareholders of 882.7 million pesos against a loss of 1,932.5 million a year earlier. Revenue still fell about 3%: residential cable services were flat, broadband added about 9,000 customers, and Sky lost 250,600 revenue-generating units, taking its revenue down 20.5%. The operating segment margin widened to about 43% after the integration of the cable and satellite businesses. Press reports noted that a one-off tax benefit helped the quarter’s profit.",
+  "The larger news was strategic. Televisa and Fintech agreed to buy AT&T’s wireless business in Mexico for $2 billion through a 50/50 partnership, with closing expected in the first quarter of 2027; the company expects net debt to rise to 1.9 times EBITDA from 1.6 times. Owning a mobile network would let it sell fixed and mobile service together, as its largest competitor does. The longer record is weak: revenue has fallen for three years, the company reported net losses in 2023, 2024 and 2025, and it suspended its dividend for 2026.",
+  "Early December 2026 found the US-listed shares near $1.95, a market value of about $1.0 billion, about a fifth of book value and under 3 times EBITDA once net debt of about $2.3 billion is included. Multiples that low reflect falling revenue, a history of losses and doubt about the value of its assets, including the TelevisaUnivision stake. They also mean a small change in what the cable business or that stake is judged to be worth moves the share price a great deal."
+ ],
+ "bull": "Cable margins hold, the AT&T Mexico purchase makes bundles more competitive and the TelevisaUnivision stake proves to be worth more than the market assumes.",
+ "bear": "Sky’s decline continues, broadband growth stays near zero and the wireless purchase adds debt to a business whose revenue is still shrinking."
 }

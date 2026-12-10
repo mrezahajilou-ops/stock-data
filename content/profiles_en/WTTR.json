@@ -1,42 +1,50 @@
 {
  "t": "WTTR",
- "what": "Select Water Solutions provides water management for the oil and gas industry: sourcing, transferring, recycling and disposing of water used and produced in drilling and completions, plus oilfield chemicals and water infrastructure.",
- "customers": "Oil and gas producers, mainly in the Permian Basin and other US shale basins.",
+ "what": "Select Water Solutions manages water for oil and gas producers. Wells in shale fields need large volumes of water for hydraulic fracturing and produce even more salty water alongside the oil. Select moves, stores, treats, recycles and disposes of that water. Its fastest-growing business owns pipelines, recycling plants and disposal wells under long-term contracts, chiefly in the Permian Basin; it also runs water transfer and trucking services and sells the chemicals used in completions.",
+ "customers": "Oil and gas producers in US shale basins, above all the Permian, which contract for water gathering, recycling and disposal over many years or buy services well by well.",
  "money": [
   [
-   "Water services",
-   "the largest part",
-   "Water transfer and services during completions"
+   "Water Infrastructure",
+   "$110 million",
+   "Record third-quarter 2026 revenue, up 40%; gross margin before depreciation 57.2%"
   ],
   [
-   "Water infrastructure",
-   "large",
-   "Pipelines, recycling and disposal"
+   "Total revenue",
+   "$412 million",
+   "Third quarter of 2026, up 28% from a year earlier"
   ],
   [
-   "Chemical technologies",
-   "smaller",
-   "Oilfield chemicals"
-  ],
-  [
-   "Revenue",
-   "$1.41 billion",
-   "Year 2025; net income $21 million"
+   "Water Services and Chemical Technologies",
+   "the remainder",
+   "Water transfer, hauling and completion chemicals, tied more closely to drilling activity"
   ]
  ],
- "moat": "A large network of water pipelines and recycling facilities under long contracts.",
+ "moat": "Pipelines, recycling plants and disposal wells in the ground, tied to producers by long-term contracts and acreage dedications. Once a network is built in an area, the next barrel of water is cheaper to move through it than through a new one, and the company says offering recycling and disposal together has raised its win rate. The services and chemicals businesses have no such protection and move with the rig count.",
  "rivals": [
-  "Aris Water",
-  "WaterBridge|WBI",
-  "Liberty Energy|LBRT",
-  "ProFrac|ACDC"
+  "TETRA Technologies|TTI",
+  "LandBridge|LB",
+  "Texas Pacific Land|TPL",
+  "Atlas Energy Solutions|AESI",
+  "Liberty Energy|LBRT"
  ],
  "risks": [
-  "Drilling and completion activity",
-  "Water disposal regulation",
-  "Customer concentration",
-  "Capital spending needs"
+  "Demand depends on drilling and completion activity, which falls when oil prices drop",
+  "Heavy investment: capital spending of $89.5 million in the third quarter of 2026 left free cash flow slightly negative",
+  "Concentration in the Permian Basin and in a limited number of large producers",
+  "Limits on disposal wells where regulators respond to earthquakes linked to water injection"
  ],
- "watch": "Infrastructure growth, recycling volumes, margins and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "The Pilot Water Solutions acquisition, closed after the third quarter, which expands its network in the Delaware Basin",
+  "Water Infrastructure revenue guided to $150 million to $160 million in the fourth quarter of 2026",
+  "A growing share of profit from contracted infrastructure, which earns far higher margins than services"
+ ],
+ "watch": "Water Infrastructure revenue and margin, produced-water volumes, capital spending against operating cash flow, debt after the Pilot purchase and the rig count in the Permian.",
+ "updated": "2026-12",
+ "view": [
+  "Select’s third quarter of 2026 showed how far the mix has shifted toward owned infrastructure. Revenue rose 28% to $412 million and net income to about $23 million from about $2 million a year earlier. Adjusted EBITDA rose 57% to a record $93.5 million. The Water Infrastructure segment produced record revenue of $110 million, up 40%, as produced-water volumes handled rose more than 30% to 1.7 million barrels a day, and its gross margin before depreciation was 57.2%, against 31.4% for the company as a whole.",
+  "The growth is being bought with capital. Purchases of property and equipment were $89.5 million in the quarter and free cash flow was slightly negative; free cash flow was also negative in 2025. During the quarter the company sold a majority interest in its Peak Rentals business, and after the quarter it closed the purchase of Pilot Water Solutions, a water midstream network in the Delaware Basin. Management guides to Water Infrastructure revenue of $150 million to $160 million in the fourth quarter, up 35% to 45% from the third.",
+  "Early December 2026 found the shares near $16.70, a market value of about $2.4 billion, about 40 times trailing earnings of $0.42 a share and about 11.5 times EBITDA on an enterprise basis. The earnings multiple is high because depreciation on a growing asset base absorbs much of the profit; the EBITDA multiple is closer to those of midstream companies. Whether that comparison holds depends on the contracted infrastructure business continuing to grow as a share of the whole."
+ ],
+ "bull": "Infrastructure volumes keep growing, Pilot is integrated smoothly and free cash flow turns positive as the build-out matures.",
+ "bear": "Oil prices fall, Permian activity slows and the company is left with new debt and assets that fill more slowly than planned."
 }

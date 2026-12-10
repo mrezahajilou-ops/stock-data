@@ -1,42 +1,51 @@
 {
  "t": "MAN",
- "what": "ManpowerGroup is one of the world's largest staffing companies. Through brands such as Manpower, Experis (IT) and Talent Solutions (including RPO and career transition), it places temporary and permanent workers through about 2,100 offices in more than 70 countries.",
- "customers": "Companies of all sizes worldwide, especially in Europe and North America.",
+ "what": "ManpowerGroup is one of the world’s largest staffing companies. Its Manpower brand places temporary and contract workers in factories, warehouses and offices; Experis supplies IT and engineering professionals; and Talent Solutions runs outsourced recruitment, managed staffing programmes and career-transition services for large employers. Most of its revenue comes from Europe, with France its largest single market, and it works through company-owned and franchised offices in about 70 countries.",
+ "customers": "Employers of every size that need temporary, contract or permanent staff, from manufacturers and logistics firms to banks and technology companies, plus the workers it places with them.",
  "money": [
   [
-   "Manpower",
-   "the largest part",
-   "Temporary and permanent staffing"
-  ],
-  [
-   "Experis",
-   "large",
-   "IT professional staffing"
-  ],
-  [
-   "Talent Solutions",
-   "smaller",
-   "Recruitment outsourcing and career transition"
-  ],
-  [
    "Revenue",
-   "$17.96 billion",
-   "Year 2025; net loss $13 million"
+   "$4.84 billion",
+   "Third quarter of 2026, up 4.4% as reported and about 6% organically in constant currency"
+  ],
+  [
+   "Americas",
+   "26% of revenue",
+   "Third quarter of 2026; revenue up 13% as reported, led by the Manpower brand in the United States"
+  ],
+  [
+   "Net earnings",
+   "$34.1 million",
+   "Third quarter of 2026, or $0.71 a share, against $18.0 million; $1.01 a share before restructuring and other items"
   ]
  ],
- "moat": "Global scale and long relationships with large multinational clients.",
+ "moat": "Scale, a brand employers have known for decades and a network of offices that lets it serve multinational clients in many countries under one contract. Staffing itself is a low-margin business with few barriers to entry: gross margin is about 17% and operating margin under 2%, so the advantage shows mainly in winning large accounts and in spreading technology and back-office costs across a very large revenue base.",
  "rivals": [
   "Robert Half|RHI",
-  "Kelly Services|KELYA",
   "Korn Ferry|KFY",
-  "Adecco"
+  "Kelly Services|KELYA",
+  "TrueBlue|TBI",
+  "Adecco Group|AHEXY",
+  "Randstad|RANJY"
  ],
  "risks": [
-  "Staffing demand falls in slowdowns",
-  "Weak European economy",
-  "Thin margins",
-  "AI changing hiring"
+  "Demand for temporary staff falls quickly when employers turn cautious; revenue shrank organically for eleven straight quarters before growth returned in late 2025",
+  "Very thin margins: the company lost $13 million in 2025 after restructuring charges and free cash flow was negative",
+  "Heavy exposure to Europe, where labour rules and weak industrial activity have held back hiring",
+  "A change of chief executive announced with the October 2026 results, when the shares fell about 16% in a day"
  ],
- "watch": "Revenue trends in Europe and the US, gross margin and costs.",
- "updated": "2026-12"
+ "opportunities": [
+  "A cost programme the company says is on track to save $200 million a year by 2028",
+  "Recovery in the United States, where Manpower-brand revenue has been growing and gaining share",
+  "Higher-margin work in Experis and Talent Solutions if professional hiring improves"
+ ],
+ "watch": "Organic constant-currency revenue growth by region, gross margin, restructuring charges, progress on the $200 million savings target and fourth-quarter earnings against the $1.03 to $1.13 guidance.",
+ "updated": "2026-12",
+ "view": [
+  "ManpowerGroup’s third quarter of 2026 showed a business growing again but still earning very little on each dollar of sales. Revenue rose 4.4% to $4.84 billion, about 6% organically in constant currency, with the Americas up 13% and the Manpower brand in the United States gaining share. Net earnings were $34.1 million, or $0.71 a share, against $18.0 million a year earlier; restructuring and other items took $0.30 a share off the result, and before them earnings were $1.01 a share. Operating profit rose about 24% to $82.3 million, which is an operating margin of 1.7%.",
+  "The market’s reaction was harsh: the shares fell about 16% on the day, with earnings below what analysts expected and the company announcing that president Becky Frankiewicz will succeed Jonas Prising as chief executive. The longer record explains the caution. Revenue was $18.9 billion in 2023 and $18.0 billion in 2025, the company reported a net loss of $13 million in 2025, and free cash flow that year was negative. Management calls 2026 an inflection point and guides to fourth-quarter earnings of $1.03 to $1.13 a share.",
+  "Early December 2026 found the shares near $46, which values the company at about $2.1 billion, or roughly 0.11 times sales and about 18 times trailing earnings of $2.53 a share. The dividend yield is about 3.2%, and debt of about $1.5 billion compares with $233 million of cash. The price is low against sales because so little of that revenue reaches the bottom line; what the valuation turns on is whether the savings programme and the return of growth lift margins, or whether another slowdown in hiring arrives first."
+ ],
+ "bull": "Hiring keeps recovering, the savings programme lifts margins and earnings move toward the level analysts expect for 2027.",
+ "bear": "Employers cut temporary staff again, restructuring charges continue and the new chief executive inherits another year of thin profit."
 }

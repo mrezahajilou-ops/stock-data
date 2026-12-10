@@ -1,32 +1,51 @@
 {
  "t": "GLOB",
- "what": "Globant is an IT services company founded in Argentina in 2003 that provides software development, digital transformation, AI and design services through teams in Latin America, North America, Europe and India.",
- "customers": "Large companies such as Google, Disney, EA and others in media, finance, technology and consumer industries.",
+ "what": "Globant is a software and IT services company founded in Argentina and based in Luxembourg. Its engineers, most of them in Latin America, design and build digital products for large companies: apps, e-commerce and streaming platforms, data systems and, increasingly, AI projects. It is trying to move from billing by the hour to selling subscriptions to AI-assisted delivery teams it calls AI Pods.",
+ "customers": "Large companies in media, banking, consumer goods, travel and healthcare, mostly in North America, which accounts for more than half of revenue; its largest customer provides about 10% of revenue.",
  "money": [
   [
-   "Technology services",
-   "all",
-   "Software engineering, AI and digital consulting"
+   "Revenue",
+   "$611.1 million",
+   "Third quarter of 2026, down 1.0% from a year earlier"
   ],
   [
-   "Revenue",
-   "$2.46 billion",
-   "Year 2025; net income $103 million"
+   "North America",
+   "$331.3 million",
+   "Third quarter of 2026, flat from a year earlier; Latin America $133.1 million, up 8.3%"
+  ],
+  [
+   "AI Pods",
+   "$106.6 million",
+   "Annualised run rate in the third quarter of 2026, which the company says more than doubled from the second quarter"
   ]
  ],
- "moat": "A large pool of engineers in Latin America and strong client relationships.",
+ "moat": "A large pool of engineers in Latin America working in North American time zones at lower cost than US staff, and long relationships with big clients: its fifty largest accounts grew 5.7% in the latest quarter while the total shrank. IT services is a crowded business, though, and clients can cut or move projects quickly, as the fall in revenue outside its core regions showed.",
  "rivals": [
   "EPAM Systems|EPAM",
   "Accenture|ACN",
+  "Cognizant|CTSH",
   "Endava|DAVA",
-  "Cognizant|CTSH"
+  "Grid Dynamics|GDYN",
+  "Infosys|INFY"
  ],
  "risks": [
-  "Clients cutting IT spending",
-  "Customer concentration",
-  "AI may reduce demand for traditional development work",
-  "Currency moves in Latin America"
+  "Revenue has stopped growing: $2.42 billion in 2024, $2.46 billion in 2025 and guidance of about $2.43 billion for 2026",
+  "AI coding tools reduce the hours needed for the work it has traditionally billed by the hour",
+  "Profit under IFRS has fallen sharply: operating margin 4.4% in the third quarter of 2026 against 9.1% a year earlier",
+  "Reliance on a few very large clients and on revenue from regions hit by conflict; new-markets revenue fell 34% in the quarter"
  ],
- "watch": "Revenue growth, large client spending, margins and AI services.",
- "updated": "2026-12"
+ "opportunities": [
+  "Subscription-style AI Pods, if clients adopt outcome-based contracts at scale",
+  "A share repurchase programme raised to $250 million through December 2027",
+  "Record revenue per employee, up 9.7% in a year, as the workforce shrinks"
+ ],
+ "watch": "Revenue growth excluding new markets, the AI Pods run rate, the gap between adjusted and IFRS margins, headcount and the pace of buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Globant’s third quarter of 2026 was flat at best. Revenue was $611.1 million, down 1.0% from a year earlier and in the middle of guidance; excluding its new-markets region, where the conflict in the Middle East cut revenue by 34%, it grew 1.5%. Diluted earnings under IFRS fell to $0.32 a share from $0.73 and the operating margin to 4.4% from 9.1%. On the company’s adjusted basis, which leaves out share-based pay, restructuring and acquisition items, earnings were $1.48 a share against $1.53 and the operating margin 14.1%.",
+  "The company is reshaping itself around AI. It reports an annualised run rate of $106.6 million for AI Pods and record revenue per employee of $99,800, up 9.7%, which also means it is doing the same work with fewer people. Guidance for the fourth quarter is revenue of $596 million to $604 million, a decline of 1.4% to 2.7%, and for the year about $2.43 billion with adjusted earnings of $5.77 to $5.87 a share. Management extended debt maturities to 2031 and doubled its buyback authorisation to $250 million.",
+  "Early December 2026 found the shares near $45, a market value of about $1.9 billion: roughly 0.8 times sales, slightly below book value, about 20 times trailing IFRS earnings of $2.29 a share and under 8 times the adjusted earnings analysts expect. The distance between those two earnings multiples is the distance between IFRS and adjusted profit, and it has widened this year. A valuation below book for a services company that grew quickly for a decade shows how much doubt there is about demand for outsourced software work."
+ ],
+ "bull": "AI Pods grow into a large recurring business, core clients keep expanding and buybacks at a low price lift earnings per share.",
+ "bear": "AI tools shrink the market for outsourced engineering hours, revenue keeps slipping and IFRS profit stays far below the adjusted figure."
 }

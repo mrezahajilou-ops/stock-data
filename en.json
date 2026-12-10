@@ -1,11 +1,25 @@
 {
  "items": [
   {
+   "id": "futures-post-cpi-dec10",
+   "t": "2026-12-10T13:45:00Z",
+   "text": "US futures stay lower after the in-line November CPI; oil rises with Brent +0.98% to $90.58 and WTI +1.05% to $82.87.",
+   "src": "TipRanks",
+   "url": "https://www.tipranks.com/news/stock-futures-under-pressure-as-investors-digest-november-cpi-data"
+  },
+  {
    "id": "cpi-nov-dec10",
    "t": "2026-12-10T13:30:00Z",
    "text": "US November CPI: -0.1% m/m, +3.7% y/y; core CPI (ex food and energy) +0.2% m/m, +2.9% y/y.",
    "src": "BLS",
    "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+  },
+  {
+   "id": "jobless-claims-dec10",
+   "t": "2026-12-10T13:30:00Z",
+   "text": "US initial jobless claims rise 12,000 to 193,000 in the week ended Dec 5, vs. 191,000 forecast in a Reuters poll; claims remain near levels last seen in 1969.",
+   "src": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-increase-134318633.html"
   },
   {
    "id": "cien-q4-dec10",
@@ -27,6 +41,13 @@
    "text": "$NVDA CEO Jensen Huang returns to Capitol Hill today for a closed-door, classified House Intelligence Committee hearing; each member gets five minutes of questions and no transcript or readout is planned.",
    "src": "ABC News",
    "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
+  },
+  {
+   "id": "trump-fed-yips-dec10",
+   "t": "2026-12-10T11:00:00Z",
+   "text": "Trump attacks the Fed after the hike on Truth Social: \"They've got the Inflation 'yips,' and don't realize that SUCCESS does not cause Inflation, STUPIDITY does.\"",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html"
   },
   {
    "id": "adbe-premarket-dec10",
@@ -2654,5 +2675,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-10T13:33:09Z"
+ "updated": "2026-12-10T14:00:44Z"
 }

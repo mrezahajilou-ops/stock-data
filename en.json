@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "id": "adbe-premarket-dec10",
+   "t": "2026-12-10T10:30:00Z",
+   "text": "$ADBE -5.6% pre-open at $196.52 on a weak FY27 revenue outlook; Bernstein SocGen downgrades to Market Perform and cuts its target to $215 from $373.",
+   "src": "Investing.com",
+   "url": "https://investing.com/news/stock-market-news/why-is-adobe-stock-sliding-today-93CH-5078513"
+  },
+  {
+   "id": "europe-open-dec10",
+   "t": "2026-12-10T08:10:00Z",
+   "text": "European shares open lower after the Fed's hawkish signals: STOXX 600 -0.5%, with the regional tech index down 1.2%.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+  },
+  {
+   "id": "us-futures-dec10",
+   "t": "2026-12-10T08:10:00Z",
+   "text": "US futures slide before November CPI, led by tech after $NVDA's 10-Q disclosures: Nasdaq 100 futures -1.1%, S&P 500 -0.7%, Dow -340 pts (-0.7%) at 03:10 ET.",
+   "src": "Investing.com via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-fall-nvidia-095731878.html"
+  },
+  {
+   "id": "asia-close-dec10",
+   "t": "2026-12-10T06:40:00Z",
+   "text": "Asia close: Kospi +1.71% to 5,351.10 after gaining more than 3% in the morning; Nikkei 225 +0.77% to 59,813.82, briefly back above 60,000. Chip and tech stocks rebounded.",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/more/262343259-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+  },
+  {
    "id": "asia-open-dec10",
    "t": "2026-12-10T00:15:00Z",
    "text": "Asia opens higher after the Fed: Kospi +3.47% with Samsung Electronics and SK Hynix up about 4.5% each; Nikkei 225 +1.54%, helped by a 9.5% jump in SoftBank Group; ASX 200 +0.46%.",
@@ -2591,5 +2619,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-10T00:30:38Z"
+ "updated": "2026-12-10T11:01:19Z"
 }

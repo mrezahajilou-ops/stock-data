@@ -1,1 +1,41 @@
-{"t": "BBIO", "what": "BridgeBio is a biotech that develops drugs for genetic diseases. Its first big product, acoramidis, treats a heart condition called ATTR cardiomyopathy, and it runs a pipeline of other genetic-disease programmes.", "customers": "Cardiologists and specialist centres prescribing to patients with inherited and rare conditions, paid for by insurers and national health systems.", "money": [["Attruby (acoramidis)", "almost all of it", "the approved heart drug, launched in 2025"], ["Licence and milestone income", "the rest", "payments from partners on other programmes"]], "moat": "Patents and clinical data on drugs for diseases with few or no alternatives, in a field where a rival needs years of trials to arrive.", "rivals": ["Pfizer|PFE", "Alnylam Pharmaceuticals|ALNY", "Ionis Pharmaceuticals|IONS", "AstraZeneca|AZN"], "risks": ["Still loses money: about $592M of net loss on $945M of revenue", "Almost all revenue comes from one drug, so a competing launch or a payer decision hits everything at once", "$2.0B of debt against $588M of cash means more financing will be needed if sales disappoint"], "opportunities": ["Analysts see roughly 37% upside, with 20 of them covering the stock", "Revenue went from $222M to $502M in a year and is running at $945M over the last twelve months: the launch is working", "The same gene-targeted platform has several more programmes behind the first drug"], "watch": "Quarterly Attruby prescriptions and how they compare with Pfizer's competing drug.", "updated": "2026-11"}
+{
+ "t": "BBIO",
+ "what": "BridgeBio is a biotech that develops drugs for genetic diseases. Its first big product, Attruby (acoramidis), treats a heart condition called ATTR cardiomyopathy; in November 2026 the FDA approved its second drug, Welgemda, the first treatment for a form of limb-girdle muscular dystrophy, and two more drugs await decisions in 2027.",
+ "customers": "Cardiologists and specialist centres prescribing to patients with inherited and rare conditions, paid for by insurers and national health systems.",
+ "money": [
+  [
+   "Attruby (acoramidis)",
+   "most of it",
+   "the heart drug launched in 2025; US sales of $253 million in the third quarter of 2026"
+  ],
+  [
+   "Royalties and milestones",
+   "the rest",
+   "payments from Bayer, which sells the drug as Beyonttra in Europe and Japan, and from other partners"
+  ],
+  [
+   "Welgemda",
+   "newly approved",
+   "for limb-girdle muscular dystrophy type 2I/R9, approved on November 23, 2026"
+  ]
+ ],
+ "moat": "Patents and clinical data on drugs for diseases with few or no alternatives, in a field where a rival needs years of trials to arrive.",
+ "rivals": [
+  "Pfizer|PFE",
+  "Alnylam Pharmaceuticals|ALNY",
+  "Ionis Pharmaceuticals|IONS",
+  "AstraZeneca|AZN"
+ ],
+ "risks": [
+  "Still loses money: about $592 million of net loss over the twelve months to September 2026",
+  "Most revenue comes from one drug, so a competing launch or a payer decision hits everything at once",
+  "About $2.6 billion of debt; cash of $1.5 billion at the end of September 2026 after a preferred-stock raise"
+ ],
+ "opportunities": [
+  "Attruby’s US sales grew about 134% from a year earlier in the third quarter of 2026",
+  "Welgemda is the first approved treatment for any form of limb-girdle muscular dystrophy",
+  "Infigratinib for achondroplasia (FDA decision due February 4, 2027) and encaleret for ADH1 (May 8, 2027)"
+ ],
+ "watch": "Quarterly Attruby sales against Pfizer's competing drug, the Welgemda launch, and the FDA decisions on infigratinib and encaleret in 2027.",
+ "updated": "2026-12"
+}

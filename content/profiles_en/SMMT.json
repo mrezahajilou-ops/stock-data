@@ -1,22 +1,22 @@
 {
  "t": "SMMT",
- "what": "Summit Therapeutics is a biotech developing ivonescimab, an antibody that blocks both PD-1 and VEGF, licensed from China’s Akeso for the US, Europe and other markets, initially for lung cancer.",
+ "what": "Summit Therapeutics is a biotech developing ivonescimab, an antibody that blocks both PD-1 and VEGF, licensed from China’s Akeso for the United States, Europe, Japan and other markets. It is testing the drug in lung cancer first and in colorectal, bladder, kidney and head and neck cancers.",
  "customers": "Future cancer patients and oncologists; today it is funded by investors.",
  "money": [
   [
    "Ivonescimab in lung cancer",
-   "lead program",
-   "Late-stage trials in non-small cell lung cancer"
+   "lead programme",
+   "Phase 3 trials HARMONi-3 and HARMONi-7 in first-line metastatic non-small cell lung cancer"
   ],
   [
    "Other solid tumours",
-   "future programs",
-   "Possible expansion into additional cancers"
+   "further trials",
+   "Phase 3 in colorectal cancer and Phase 2/3 in bladder cancer, plus partner-run studies"
   ],
   [
    "Revenue",
    "none",
-   "No approved products in its territories"
+   "No approved product; the FDA turned down its first application in November 2026"
   ]
  ],
  "moat": "Rights in major markets to a bispecific antibody that has beaten Merck’s Keytruda in a head-to-head trial run by Akeso in China.",
@@ -27,23 +27,23 @@
   "BioNTech|BNTX"
  ],
  "risks": [
-  "No revenue: the value depends on Western trial results and approval",
-  "Net loss of about $1.08 billion in 2025",
-  "Much of the early data comes from Chinese trials, and regulators want global data",
-  "Faces large competitors developing similar PD-1/VEGF drugs"
+  "No revenue: the value depends on trial results and a future approval",
+  "In November 2026 the FDA rejected the first application, for patients with EGFR-mutated lung cancer, because the HARMONi trial did not show a statistically significant gain in overall survival",
+  "Net loss of about $833 million over the twelve months to September 2026, funded by share sales",
+  "Large rivals are developing similar PD-1/VEGF drugs"
  ],
  "opportunities": [
   "Lung cancer immunotherapy is one of the largest drug markets in the world",
-  "Positive head-to-head data against the market leader",
-  "Major pharmaceutical companies have paid heavily for similar assets"
+  "Two Phase 3 lung cancer trials in untreated patients, a larger market than the setting the FDA rejected",
+  "Partnerships with AstraZeneca, GSK, Revolution Medicines and others test ivonescimab in combination with their drugs"
  ],
- "watch": "Global phase 3 readouts and the US regulatory decision for ivonescimab in lung cancer.",
- "updated": "2026-11",
+ "watch": "Results of HARMONi-3 and HARMONi-7, any plan to refile in EGFR-mutated lung cancer, and cash against quarterly losses of about $200 million.",
+ "updated": "2026-12",
  "view": [
-  "Summit is a one-drug company with a very big drug. Ivonescimab, licensed from Akeso, combines the effect of Keytruda-like immunotherapy with anti-VEGF action in one molecule, and it beat Keytruda in a Chinese trial in lung cancer. If that translates to global trials, it could challenge the best-selling cancer drug in the world.",
-  "The company has no revenue and lost about $1.08 billion in 2025. At $10.63 its market value is about $8.5 billion, well below the peaks reached when the first data were published, as investors weigh how well Chinese results will hold up in Western trials and how fast competitors are moving.",
-  "There is no earnings multiple to apply. The stock will rise or fall with global phase 3 results and the decision of US regulators, and large pharmaceutical companies are racing to develop similar drugs."
+  "Summit is a one-drug company with a very big drug. Ivonescimab, licensed from Akeso, combines Keytruda-like immunotherapy with anti-VEGF action in one molecule, and it beat Keytruda in a Chinese trial in lung cancer. The question has always been whether those results carry over to global trials and to the standards of Western regulators.",
+  "The first answer was negative. On November 14, 2026 the FDA issued a complete response letter for ivonescimab with chemotherapy in patients with EGFR-mutated lung cancer whose disease progressed after targeted therapy. The HARMONi trial met its goal on progression-free survival, but the agency said that without a statistically significant improvement in overall survival the benefit did not outweigh the risks. Summit did not give a timeline for refiling and is pressing ahead with Phase 3 trials in untreated lung cancer, where HARMONi-3 and HARMONi-7 are running, and in colorectal cancer.",
+  "Early December 2026 found the shares near $25.70, a market value of about $20.6 billion, with no revenue and a net loss of about $833 million over twelve months; cash was about $630 million at the end of September. That value rests on the drug succeeding in larger first-line trials and on the interest large drugmakers have shown in the PD-1/VEGF class. After the FDA decision, the overall survival results of those trials are what the price turns on."
  ],
- "bull": "Global trials confirm the benefit, regulators approve ivonescimab and it takes a share of the lung cancer market.",
- "bear": "Western trials fail to repeat the Chinese results, or competitors reach the market first."
+ "bull": "HARMONi-3 or HARMONi-7 shows a clear survival benefit, ivonescimab is approved in first-line lung cancer and takes share from Keytruda.",
+ "bear": "Global trials again fall short on overall survival, rivals reach the market first and Summit has to keep selling shares to fund its losses."
 }

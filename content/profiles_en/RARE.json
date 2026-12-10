@@ -1,6 +1,6 @@
 {
  "t": "RARE",
- "what": "Ultragenyx Pharmaceutical develops and sells treatments for rare and ultra-rare genetic diseases, including Crysvita for XLH, Mepsevii, Dojolvi and Evkeeza, and is developing gene therapies and other drugs such as setrusumab for osteogenesis imperfecta.",
+ "what": "Ultragenyx Pharmaceutical develops and sells treatments for rare and ultra-rare genetic diseases. Its products include Crysvita for XLH, Mepsevii, Dojolvi, Evkeeza and the gene therapy Fayuvi (UX111), approved in September 2026. Its antibody setrusumab failed its main goal in two Phase 3 trials in osteogenesis imperfecta in December 2025.",
  "customers": "Specialists and patients with rare genetic diseases worldwide.",
  "money": [
   [
@@ -10,13 +10,8 @@
   ],
   [
    "Other products",
-   "smaller",
-   "Dojolvi, Mepsevii and Evkeeza"
-  ],
-  [
-   "Revenue",
-   "$673 million",
-   "Year 2025, up from $560 million in 2024; net loss $575 million"
+   "smaller, growing",
+   "Dojolvi, Mepsevii, Evkeeza and the new gene therapy Fayuvi"
   ]
  ],
  "moat": "Expertise in rare disease development and a global commercial network for small patient groups.",
@@ -28,10 +23,15 @@
  ],
  "risks": [
   "Large losses",
-  "Gene therapy approvals and manufacturing",
-  "Trial results for setrusumab",
+  "Gene therapy launches and manufacturing",
+  "The setrusumab failure removed a large expected product",
   "Pricing for rare disease drugs"
  ],
- "watch": "Product sales, FDA decisions, trial results and cash.",
- "updated": "2026-12"
+ "watch": "Product sales, the Fayuvi launch, the Angelman syndrome trial and cash.",
+ "updated": "2026-12",
+ "opportunities": [
+  "The launch of Fayuvi, its first gene therapy, approved in September 2026",
+  "A Phase 3 program in Angelman syndrome",
+  "Cost cuts announced after the setrusumab results"
+ ]
 }

@@ -1,0 +1,83 @@
+name: Dividend history (every payment since the first)
+
+on:
+  schedule:
+    - cron: '23 8 * * 6'     # weekly, Saturday
+  workflow_dispatch:
+    inputs:
+      tickers:
+        description: 'Comma-separated tickers, or ALL'
+        required: false
+        default: 'ALL'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dividends
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - name: Skip extra shards for a short ticker list
+        id: s
+        run: |
+          T="${{ inputs.tickers || 'ALL' }}"
+          if [ "$T" != "ALL" ] && [ "${{ matrix.shard }}" != "0" ]; then echo "skip=1" >> $GITHUB_OUTPUT; fi
+      - uses: actions/checkout@v4
+        if: steps.s.outputs.skip != '1'
+        with:
+          sparse-checkout: |
+            dividends.py
+            estimates.py
+            data/stocks
+      - uses: actions/setup-python@v5
+        if: steps.s.outputs.skip != '1'
+        with:
+          python-version: '3.12'
+      - name: Fetch
+        if: steps.s.outputs.skip != '1'
+        env:
+          SHARD: ${{ matrix.shard }}
+          SHARDS: '8'
+          MAX_SEC: '4800'
+        run: python dividends.py "${{ inputs.tickers || 'ALL' }}" | tail -30
+      - uses: actions/upload-artifact@v4
+        if: steps.s.outputs.skip != '1'
+        with:
+          name: dv-${{ matrix.shard }}
+          path: dividends/
+          retention-days: 1
+
+  publish:
+    needs: fetch
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Current files
+        run: |
+          git clone -q --depth 1 --branch dividends "https://github.com/${{ github.repository }}.git" dv || mkdir -p dv
+          rm -rf dv/.git
+      - uses: actions/download-artifact@v4
+        with:
+          path: new
+          pattern: dv-*
+          merge-multiple: true
+      - name: Publish to branch "dividends" (new files over the old ones; one commit, no history)
+        run: |
+          cp -f new/*.json dv/ 2>/dev/null || true
+          cd dv
+          echo "files: $(ls | wc -l)"
+          git init -q -b dividends
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add -A
+          git commit -qm "dividends $(date -u +%FT%H:%MZ)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" dividends:dividends

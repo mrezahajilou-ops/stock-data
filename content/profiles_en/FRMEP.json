@@ -1,6 +1,6 @@
 {
  "t": "FRMEP",
- "what": "First Merchants is a financial holding company based in Muncie, Indiana. First Merchants Bank, opened in 1893, has 111 banking locations in Indiana, Ohio, Michigan and Illinois and a private wealth business.",
+ "what": "FRMEP is not common stock: these are depositary shares, each a 1/100th interest in First Merchants Corporation's 7.50% Non-Cumulative Perpetual Preferred Stock, Series A, which pay a fixed quarterly dividend and rank ahead of the common stock (FRME). First Merchants is a financial holding company based in Muncie, Indiana; First Merchants Bank, opened in 1893, has banking locations in Indiana, Ohio, Michigan and Illinois and a private wealth business.",
  "customers": "Consumers, businesses, farmers and wealth clients in the Midwest.",
  "money": [
   [
@@ -26,11 +26,16 @@
   "Fifth Third|FITB"
  ],
  "risks": [
-  "Commercial real estate loans",
-  "Interest rate changes",
-  "Agricultural lending",
-  "Acquisition integration"
+  "Dividends are non-cumulative: a skipped payment is not made up later",
+  "The bank can redeem the preferred shares",
+  "Price falls when interest rates rise",
+  "Credit quality at the bank"
  ],
- "watch": "Loan growth, margins, credit quality and capital returns.",
- "updated": "2026-12"
+ "watch": "Dividend payments, the bank's capital ratios and credit quality, and any redemption notice.",
+ "updated": "2026-12",
+ "opportunities": [
+  "A fixed 7.50% dividend on the $25 liquidation preference, paid every quarter",
+  "Ranks ahead of the common stock",
+  "A profitable, well-established Midwest bank behind it"
+ ]
 }

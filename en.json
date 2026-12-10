@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "selloff-dow-1200-dec10",
+   "t": "2026-12-10T16:55:00Z",
+   "text": "SELL-OFF: Dow down 1,201 points (-2.4%), S&P 500 and Nasdaq both -2.1% as fears around the AI buildout and sticky inflation rattle Wall Street.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+  },
+  {
    "id": "cat-nscale-dec10",
    "t": "2026-12-10T15:15:00Z",
    "text": "$CAT falls more than 6.5% after Nscale paused work on its West Virginia data center campus; Caterpillar had partnered with Nscale to supply natural gas power to the site. Neocloud stocks also decline.",
@@ -62,6 +69,13 @@
    "text": "$AVGO raised its fiscal 2027 AI revenue outlook to $125B from $115B (+118% YoY); Mizuho reiterates Outperform with a $475 target.",
    "src": "Investing.com",
    "url": "https://in.investing.com/news/stock-market-news/broadcom-stock-price-target-held-at-475-by-mizuho-on-ai-momentum-93CH-5750887"
+  },
+  {
+   "id": "ant-initiations-dec10",
+   "t": "2026-12-10T11:30:00Z",
+   "text": "$ANT: Evercore ISI initiates at Outperform with a $160 target and Rosenblatt at Buy with $145 — about 35% and 22% above Wednesday's close.",
+   "src": "TipRanks",
+   "url": "https://www.tipranks.com/news/anthropic-stock-gets-2-new-buy-ratings-after-a-43-ipo-rally-where-does-ant-stock-go-from-here"
   },
   {
    "id": "huang-house-intel-dec10",
@@ -2724,5 +2738,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-10T16:30:53Z"
+ "updated": "2026-12-10T17:00:58Z"
 }

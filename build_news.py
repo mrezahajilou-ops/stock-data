@@ -1488,6 +1488,45 @@ def broadcom_q4_2026_article():
                 links=[('/pages/stocks/avgo', 'تحلیل سهام برودکام'), ('/pages/stocks/nvda', 'تحلیل سهام انویدیا'), ('/blogs/news/tesla-spacex-merger-talks-ended', 'پایان مذاکره‌ی ادغام تسلا و اسپیس‌ایکس')])
 
 
+def us_cpi_nov_2026_article():
+    """US CPI November 2026 (Farsi, fixed facts from the BLS release, Dec 10 2026)."""
+    head = [('تغییر ماهانه', '۰٫۱- درصد', '۰٫۱- درصد', '۰٫۴+ درصد'), ('تغییر سالانه', '۳٫۷ درصد', '۳٫۷ درصد', 'منتشر نشد'),
+            ('تورم هسته‌ای ماهانه', '۰٫۲+ درصد', '۰٫۲+ درصد', '۰٫۳+ درصد'), ('تورم هسته‌ای سالانه', '۲٫۹ درصد', '۲٫۹ درصد', 'منتشر نشد')]
+    comp = [('بنزین', '۸٫۶- درصد', '۲۲٫۲+ درصد'), ('کل انرژی', '۴٫۶- درصد', '۱۳٫۹+ درصد'), ('مواد غذایی', '۰٫۵+ درصد', '۳٫۴+ درصد'),
+            ('مسکن', '۰٫۴+ درصد', '۳٫۷+ درصد'), ('بیمه‌ی خودرو', '۰٫۸+ درصد', '—'), ('خودروی نو', '۰٫۲+ درصد', '۰٫۸+ درصد'),
+            ('خودروی کارکرده', '۱٫۶- درصد', '۴٫۹- درصد'), ('بلیت هواپیما', 'بدون تغییر', '۲۹٫۷+ درصد'), ('درمان', 'بدون تغییر', '۱٫۶+ درصد'), ('پوشاک', '۰٫۱- درصد', '۳٫۸+ درصد')]
+    trend = [('ژانویه', '۲٫۴', '۲٫۵'), ('فوریه', '۲٫۴', '۲٫۵'), ('مارس', '۳٫۳', '۲٫۶'), ('آوریل', '۳٫۸', '۲٫۸'), ('مه', '۴٫۲', '۲٫۹'), ('ژوئن', '۳٫۵', '۲٫۶'),
+             ('ژوئیه', '۳٫۴', '۲٫۵'), ('اوت', '۳٫۴', '۲٫۴'), ('سپتامبر', '۳٫۷', '۲٫۶'), ('اکتبر', 'منتشر نشد', 'منتشر نشد'), ('نوامبر', '۳٫۷', '۲٫۹')]
+    t1 = '<div class="tw"><table><thead><tr><th>شاخص</th><th>نوامبر</th><th>انتظار</th><th>اکتبر</th></tr></thead><tbody>' + ''.join('<tr><td>%s</td><td><b>%s</b></td><td>%s</td><td>%s</td></tr>' % r for r in head) + '</tbody></table></div>'
+    t2 = '<div class="tw"><table><thead><tr><th>گروه</th><th>ماهانه</th><th>سالانه</th></tr></thead><tbody>' + ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>' % r for r in comp) + '</tbody></table></div>'
+    t3 = '<div class="tw"><table><thead><tr><th>ماه (۲۰۲۶)</th><th>تورم سالانه (درصد)</th><th>تورم هسته‌ای سالانه (درصد)</th></tr></thead><tbody>' + ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>' % r for r in trend) + '</tbody></table></div>'
+    body = ('<p class="upd">۱۹ آذر ۱۴۰۵ (۱۰ دسامبر ۲۰۲۶)</p>'
+            '<p><strong>قیمت‌های مصرف‌کننده در آمریکا در نوامبر ۲۰۲۶ کمی پایین آمد؛ درست همان‌طور که اقتصاددان‌ها انتظار داشتند.</strong> اداره‌ی آمار کار آمریکا پنجشنبه ۱۰ دسامبر، ساعت ۵ عصر به وقت تهران، اعلام کرد شاخص قیمت مصرف‌کننده نسبت به اکتبر ۰٫۱ درصد کم شد و نسبت به یک سال پیش ۳٫۷ درصد بالاتر است؛ همان رقم سپتامبر. تورم هسته‌ای که غذا و انرژی را کنار می‌گذارد، ماهانه ۰٫۲ درصد و سالانه ۲٫۹ درصد بود. هر چهار عدد دقیقاً برابر پیش‌بینی‌ها بود.</p>'
+            '<h2>عددها در برابر انتظار</h2>' + t1 +
+            '<p>اداره‌ی آمار برای اکتبر نرخ سالانه منتشر نکرد، چون داده‌های مقایسه‌ای اکتبر ۲۰۲۵ به خاطر تعطیلی دولت در پاییز پارسال ناقص است.</p>'
+            '<h2>چرا قیمت‌ها پایین آمد و چه چیزی گران‌تر شد؟</h2>'
+            '<p>تقریباً همه‌ی این کاهش از بنزین آمد که نسبت به اکتبر ۸٫۶ درصد ارزان‌تر شد. به گفته‌ی انجمن خودروی آمریکا، میانگین قیمت هر گالن در نوامبر ۳٫۸۲ دلار بود، در حالی که در اکتبر از ۴ دلار گذشته بود. کل انرژی ۴٫۶ درصد ارزان‌تر شد. ولی بیشتر چیزهای دیگر گران‌تر شدند: مسکن، غذا، بیمه‌ی خودرو و خودروی نو.</p>' + t2 +
+            '<p>فاصله‌ی عدد ماهانه و سالانه در انرژی چشمگیر است: بنزین با وجود ارزانی نوامبر هنوز ۲۲٫۲ درصد گران‌تر از یک سال پیش است و بلیت هواپیما ۲۹٫۷ درصد.</p>'
+            '<h2>تورم ماه به ماه در ۲۰۲۶</h2>' + t3 +
+            '<p>تورم هسته‌ای از ۲٫۴ درصد در اوت به ۲٫۹ درصد در نوامبر رسیده است. طبق محاسبه‌ی سایت کامپانی کرونیکل، سرعت سالانه‌شده‌ی آن در سه ماه اخیر ۳٫۶ درصد بوده، در برابر ۲٫۰ درصد در اوت. دستمزد واقعی هر ساعت، یعنی بعد از کم کردن تورم، ۰٫۷ درصد کمتر از یک سال پیش است.</p>'
+            '<h2>این عددها برای فدرال رزرو و بازار سهام چه معنایی دارد؟</h2>'
+            '<p>این گزارش یک روز بعد از آن آمد که فدرال رزرو نرخ بهره را ربع درصد بالا برد و به ۴ تا ۴٫۲۵ درصد رساند؛ پیش‌بینی اعضای آن دو افزایش دیگر در ۲۰۲۷ را نشان می‌دهد (<a href="/blogs/news/fed-december-2026-rate-hike-stocks">جزئیات تصمیم فدرال رزرو</a>). پیش از انتشار گزارش، بازار آتی احتمال افزایش دوباره در ژانویه را حدود ۷۶ درصد می‌دانست. قراردادهای آتی شاخص اس‌اندپی ۵۰۰ پیش از گزارش حدود ۰٫۷ درصد منفی بودند و بازده اوراق ۱۰ ساله‌ی خزانه‌داری حدود ۴٫۹۴ درصد بود؛ این‌ها عددهای پیش از بازگشایی بازار است. در همین روز سهم <a href="/pages/stocks/avgo">برودکام</a> بعد از <a href="/blogs/news/broadcom-q4-2026-earnings-ai-chips">گزارش مالی قوی</a> بالا رفت و <a href="/pages/stocks/adbe">ادوبی</a> به خاطر پیش‌بینی ضعیف درآمد ۲۰۲۷ پایین آمد.</p>'
+            '<p><em>این مطلب فقط برای اطلاع‌رسانی است و توصیه‌ی سرمایه‌گذاری نیست.</em></p>')
+    return dict(handle='us-cpi-inflation-november-2026', date='2026-12-10T14:20:00Z', tags=['تورم آمریکا', 'فدرال رزرو', 'بورس آمریکا', 'خبر'],
+                title='تورم آمریکا در نوامبر ۲۰۲۶: ۳٫۷ درصد سالانه؛ بنزین قیمت‌ها را پایین آورد و تورم هسته‌ای به ۲٫۹ درصد رسید',
+                seo_title='تورم آمریکا نوامبر ۲۰۲۶ | شاخص قیمت مصرف‌کننده ۳٫۷ درصد',
+                seo_desc='شاخص قیمت مصرف‌کننده‌ی آمریکا در نوامبر ۲۰۲۶ ماهانه ۰٫۱ درصد کم شد و سالانه ۳٫۷ درصد بود. بنزین ۸٫۶ درصد ارزان شد و تورم هسته‌ای به ۲٫۹ درصد رسید. همه‌ی عددها و روند ۲۰۲۶.',
+                body=body,
+                src=[('اداره‌ی آمار کار آمریکا: شاخص قیمت مصرف‌کننده‌ی نوامبر ۲۰۲۶', 'https://www.bls.gov/news.release/cpi.nr0.htm'),
+                     ('یاهو فایننس: گزارش تورم نوامبر', 'https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-prices-are-still-broadly-rising-133802019.html'),
+                     ('کامپانی کرونیکل: سرعت سه ماهه‌ی تورم هسته‌ای', 'https://thecompanychronicle.com/story/november-cpi-core-3-month-pace-3-6-percent-gasoline-december-10-2026'),
+                     ('استاک آنالیسیس: روند تورم ۲۰۲۶', 'https://stockanalysis.com/news/cpi-inflation-november-2026/')],
+                qa=[('تورم آمریکا در نوامبر ۲۰۲۶ چقدر بود؟', 'قیمت‌ها نسبت به یک سال پیش ۳٫۷ درصد بالاتر و نسبت به اکتبر ۰٫۱ درصد پایین‌تر بودند. تورم هسته‌ای سالانه ۲٫۹ درصد و ماهانه ۰٫۲ درصد بود.'),
+                    ('چرا قیمت‌ها در نوامبر پایین آمد؟', 'بیشتر به خاطر بنزین که ۸٫۶ درصد ارزان‌تر از اکتبر شد. بدون غذا و انرژی قیمت‌ها همچنان بالا رفتند، مثلاً مسکن ۰٫۴ درصد و بیمه‌ی خودرو ۰٫۸ درصد.'),
+                    ('گزارش بعدی تورم آمریکا کی منتشر می‌شود؟', 'عددهای دسامبر ۲۰۲۶ را اداره‌ی آمار کار در ژانویه‌ی ۲۰۲۷ منتشر می‌کند.')],
+                links=[('/blogs/news/fed-december-2026-rate-hike-stocks', 'تصمیم فدرال رزرو در دسامبر'), ('/blogs/news/broadcom-q4-2026-earnings-ai-chips', 'گزارش مالی برودکام'), ('/pages/stocks/nvda', 'تحلیل سهام انویدیا')])
+
+
 def tesla_spacex_merger_article():
     """Tesla and SpaceX end merger talks (Farsi, fixed facts, Dec 8 2026)."""
     body = '''<p class="upd">۱۷ آذر ۱۴۰۵ (۸ دسامبر ۲۰۲۶)</p>
@@ -1553,7 +1592,7 @@ def h23_trading_article():
 
 def main():
     arts = []
-    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article()) if x]:
+    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article()) if x]:
         src = ''
         if a['src']:
             src = '<h2>منابع</h2><ul>' + ''.join('<li><a href="%s" rel="noopener nofollow" target="_blank">%s</a></li>' % (u, t) for t, u in a['src']) + '</ul>'

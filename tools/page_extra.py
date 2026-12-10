@@ -52,6 +52,24 @@ def apply(url, doc, cdir, seg=None):
         return doc
     if x.get('until') and str(datetime.date.today()) > x['until']:
         return doc
+    return insert(doc, x, url)
+
+
+def has(url, cdir, seg=None):
+    """True when a hand-written file exists for this page (generated sections then stay out)."""
+    m = _load(cdir)
+    if url in m:
+        return True
+    if seg:
+        try:
+            return ('/' + '/'.join(seg(p) for p in url.strip('/').split('/')) + '/') in m
+        except Exception:
+            return False
+    return False
+
+
+def insert(doc, x, url=''):
+    """Insert x = {html, qa, faq_h} just before the page's FAQ block (shared with generated sections, scen2030.py)."""
     add, qa = x.get('html', ''), [tuple(q) for q in x.get('qa', [])]
     # the FAQ block: the last card/panel whose heading is directly followed by <details> (saqr: panel + details.faq)
     faq = None

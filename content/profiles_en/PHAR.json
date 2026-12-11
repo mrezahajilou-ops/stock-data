@@ -1,6 +1,6 @@
 {
  "t": "PHAR",
- "what": "Pharming Group is a Dutch biotech that develops and sells therapies for rare and ultra-rare diseases. It markets RUCONEST, a recombinant C1 esterase inhibitor for acute attacks of hereditary angioedema, and Joenja (leniolisib), the first approved treatment for APDS, a rare primary immunodeficiency, and is expanding Joenja to children and new indications.",
+ "what": "Pharming Group is a Dutch biotech that develops and sells therapies for rare and ultra-rare diseases. It markets RUCONEST, a recombinant C1 esterase inhibitor for acute attacks of hereditary angioedema, and Joenja (leniolisib), the first approved treatment for APDS, a rare primary immunodeficiency. Joenja was approved in Japan for patients aged 4 and older in March 2026 and by the FDA for children aged 4 to 11 weighing at least 27 kg in September 2026, with a separate US filing for lower-weight children submitted in July 2026.",
  "customers": "Specialists treating rare immune diseases; paid by insurers.",
  "money": [
   [
@@ -23,7 +23,7 @@
  "rivals": [
   "Takeda|TAK",
   "CSL",
-  "KalVista"
+  "KalVista|KALV"
  ],
  "risks": [
   "Competition for RUCONEST from new HAE drugs",
@@ -31,6 +31,6 @@
   "Pipeline and label-expansion risk",
   "Currency swings"
  ],
- "watch": "Watch Joenja patient growth and pediatric approvals.",
+ "watch": "Watch Joenja patient growth, the lower-weight pediatric filing and RUCONEST sales.",
  "updated": "2026-12"
 }

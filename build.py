@@ -2104,7 +2104,15 @@ def reconcile_per_share(rec, mk, ref):
         elif ours is not None and agree(ours, e2, 0.30):
             pass   # share count moved inside the year (merger, buyback): the per-quarter sum is the right figure (Rocket)
         else:
-            if yeps and 0.5 < yeps / e2 < 2.0 and not t.get("rolled_from"):
+            # 11 Dec 2026: Yahoo's trailing EPS can still be the previous four quarters (BP: $2.06 = the year to June
+            # against $3.42 for the year to September, a P/E of 21 instead of 13). It is not a witness then.
+            _stale = False
+            _qn = [x for x in ((((EST.get(rec.get("ticker")) or {}).get("ts") or {}).get("quarterlyNetIncomeCommonStockholders")) or [])
+                   if x and x[0] and x[1] is not None]
+            if yeps and len(_qn) >= 5 and all((x[2] or "USD").upper() == "USD" for x in _qn[-5:]) and _qn[-1][0] == t.get("end"):
+                _prev = sum(x[1] for x in _qn[-5:-1]) / sh
+                _stale = agree(_prev, yeps, 0.05) and not agree(e2, yeps, 0.05)
+            if yeps and 0.5 < yeps / e2 < 2.0 and not t.get("rolled_from") and not _stale:
                 e2 = yeps   # the independent trailing diluted EPS handles dual-class / Up-C structures better than NI / shares
                 # (not after a roll-forward: Yahoo's trailing EPS lags a fresh quarter by days - NVDA 2026-11-18)
             t["eps"] = e2
@@ -2733,6 +2741,16 @@ def finish(recs, market):
             ratio = implied / base if base else None
             if ratio and not (1 / 50 < ratio < 50):
                 ratio = None
+            # 11 Dec 2026: the ratio also carries the buybacks or new shares since the last fiscal year (TD: 1,728M
+            # weighted shares in FY2025 against 1,624M implied today gave 0.94 instead of 1, and every year's EPS came
+            # out 6% too high - FY2025 $9.03 against the reported $8.25). Depositary ratios are simple numbers: when the
+            # computed one is within 8% of one, use that number.
+            if ratio:
+                _std = [n for n in range(1, 21)] + [25, 30, 40, 50, 2.5, 1.5]
+                _std = _std + [1.0 / n for n in _std if n != 1]
+                _c = min(_std, key=lambda s: abs(math.log(ratio / s)))
+                if abs(math.log(ratio / _c)) < math.log(1.08):
+                    ratio = _c
             for row in r["annual"]:
                 own = row.get("shares_diluted")
                 row["shares_diluted"] = own * ratio if (own and ratio) else (implied if row is last else None)

@@ -1,6 +1,6 @@
 {
- "ok": 86,
- "diff": 13,
+ "ok": 88,
+ "diff": 11,
  "missing": 3,
  "rows": [
   {
@@ -412,9 +412,9 @@
    "ticker": "SE",
    "fy": 2025,
    "metric": "eps_diluted",
-   "ours": 2.5766,
+   "ours": 2.4727,
    "ref": 2.52,
-   "diff": 0.022,
+   "diff": 0.0188,
    "status": "OK"
   },
   {
@@ -457,10 +457,10 @@
    "ticker": "SE",
    "fy": 2024,
    "metric": "eps_diluted",
-   "ours": 0.7656,
+   "ours": 0.7348,
    "ref": 0.74,
-   "diff": 0.0334,
-   "status": "DIFF"
+   "diff": 0.007,
+   "status": "OK"
   },
   {
    "ticker": "SE",
@@ -502,10 +502,10 @@
    "ticker": "SE",
    "fy": 2023,
    "metric": "eps_diluted",
-   "ours": 0.2642,
+   "ours": 0.2536,
    "ref": 0.25,
-   "diff": 0.0537,
-   "status": "DIFF"
+   "diff": 0.0142,
+   "status": "OK"
   },
   {
    "ticker": "SE",

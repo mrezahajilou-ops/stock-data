@@ -44,6 +44,14 @@ def half(x):
     return round(x * 2) / 2
 
 
+def safe_rate(tax, pretax):
+    """Effective tax rate, or None when missing or outside 0-50% (build.py uses the same bounds)."""
+    if tax is None or not pretax:
+        return None
+    r = tax / pretax
+    return r if 0 <= r <= 0.5 else None
+
+
 # ---------------------------------------------------------------- model
 def project(b, N, g1, g2, pm, fm, shg):
     """Yearly path. b = base block. Rates as fractions. Returns list of dicts per year 1..N."""
@@ -317,11 +325,66 @@ def block(rec, mk, est, fx, peer=None, today=None):
     H_why = {"g": [None if g_ttm is not None else "no_quarterly"] + [None if cagr("rev", n) is not None else why("rev", n) for n in (1, 5, 10)],
              "pm": [None, why_avg(nm, 1), why_avg(nm, 5), why_avg(nm, 10)],
              "fm": [None, why_avg(fmr, 1), why_avg(fmr, 5), why_avg(fmr, 10)]}
+    # 11 Dec 2026: the 12-month ROIC and share-count cells were empty for every company (TSMC page: "a lot of numbers
+    # missing"), and foreign filers never showed a share-count change at all.
+    # ROIC, last 12 months: same formula as the yearly rows (build.py: operating profit after tax / (equity + debt)),
+    # on the trailing operating profit and the latest balance sheet. Tax rate: the trailing one, else the last
+    # reported year's effective rate, else 21% (as build.py).
+    roic_t = None
+    t_op, t_end = t.get("op_income"), t.get("end")
+    if t_op is None and t_end:   # trailing period from an earnings release (no operating line yet): Yahoo's, same period
+        od, ov = _ts_last(ts, "trailingOperatingIncome", fx)
+        if od and ov is not None and abs(days(od, t_end)) <= 10:
+            t_op = ov
+    b_eq, b_debt = bs.get("equity"), bs.get("debt")
+    if t_end and last.get("roic") is not None and abs(days(last["fy_end"], t_end)) <= 10:
+        roic_t = last["roic"]    # the trailing 12 months are the last fiscal year: its own ROIC
+    elif any(r.get("roic") is not None for r in a[-3:]) and t_op is not None and (not t.get("revenue") or -3 <= t_op / t["revenue"] <= 1) and b_eq and b_eq > 0 \
+            and t_end and bs_end and abs(days(bs_end, t_end)) <= 100:
+        tr = safe_rate(t.get("tax"), t.get("pretax_income"))
+        if tr is None:
+            for r in reversed(a):
+                if r.get("tax") is not None and r.get("pretax"):
+                    tr = safe_rate(r["tax"], r["pretax"])
+                    break
+        inv = b_eq + (b_debt or 0)
+        roic_t = t_op * (1 - (0.21 if tr is None else tr)) / inv if inv > 0 else None
+
+    # share counts of foreign filers are depositary-share equivalents: a ratio change shows up as a jump, so a change
+    # is only shown when no year in the window moved more than 15%
+    def sh_ok(n):
+        if not (rec.get("foreign") or rec.get("per_share_basis") == "market"):
+            return True
+        w = hist[-1 - n:] if len(hist) > n else []
+        return bool(w) and all(x.get("sh") and y.get("sh") and 0.85 < y["sh"] / x["sh"] < 1.15 for x, y in zip(w[:-1], w[1:]))
+
+    # share count, last 12 months: latest diluted count against the count one year earlier (same quarter at SEC, or
+    # the previous annual report when the trailing period is a fiscal year)
+    sh_t = None
+    t_sh = t.get("shares_diluted")
+    qsec = [(d_, (v_ or {}).get("sh")) for d_, v_ in (rec.get("q_sec") or {}).items()]
+    if not t_sh and t_end:
+        t_sh = next((v_ for d_, v_ in qsec if v_ and abs(days(d_, t_end)) <= 10), None)
+    if t_sh and t_end:
+        prev = list(qsec)
+        if len(hist) >= 2 and abs(days(hist[-1]["end"], t_end)) <= 10:
+            prev.append((hist[-2]["end"], hist[-2].get("sh")))
+        prev = [(d_, v_) for d_, v_ in prev if v_ and 340 <= days(d_, t_end) <= 390]
+        if prev:
+            r_ = t_sh / prev[0][1]
+            # a change above 25% is only believed when the split-adjusted yearly counts moved the same way by 10%+
+            # (otherwise it is a split or a depositary-ratio change the quarterly counts are not adjusted for)
+            c1 = cagr("sh", 1)
+            if 0.8 < r_ < 1.25 or (0.5 < r_ < 2 and c1 is not None and abs(c1) > 0.1 and (c1 > 0) == (r_ > 1)):
+                sh_t = r_ - 1
+    if sh_t is not None and (rec.get("foreign") or rec.get("per_share_basis") == "market") and not 0.85 < 1 + sh_t < 1.15:
+        sh_t = None
+    H_why["sh"] = [None if sh_t is not None else "no_quarterly"] + [None if (cagr("sh", n) is not None or not sh_ok(n)) else why("sh", n) for n in (1, 5, 10)]
     H = {"g": [g_ttm, cagr("rev", 1), cagr("rev", 5), cagr("rev", 10)],
          "pm": [pm_t, avg(nm, 1), avg(nm, 5), avg(nm, 10)],
          "fm": [fm_t, avg(fmr, 1), avg(fmr, 5), avg(fmr, 10)],
-         "roic": [None, avg(lambda r: r.get("roic"), 1), avg(lambda r: r.get("roic"), 5), avg(lambda r: r.get("roic"), 10)],
-         "sh": [None] + [None if rec.get("foreign") or rec.get("per_share_basis") == "market" else cagr("sh", n) for n in (1, 5, 10)]}
+         "roic": [roic_t, avg(lambda r: r.get("roic"), 1), avg(lambda r: r.get("roic"), 5), avg(lambda r: r.get("roic"), 10)],
+         "sh": [sh_t] + [cagr("sh", n) if sh_ok(n) else None for n in (1, 5, 10)]}
     if any(x for v in H_why.values() for x in v):
         H["why"] = H_why
 
@@ -473,7 +536,8 @@ def block(rec, mk, est, fx, peer=None, today=None):
     m_pe, m_pf = clamp(m_pe, 6, 32), clamp(m_pf, 6, 32)
     country = COUNTRY_OVERRIDE.get(rec["ticker"]) or mk.get("country") or ""
     crp = CRP.get(country, 0.0)
-    ret = half(9 + crp)   # ~ what the market prices in: 10y Treasury ~4.3% + equity risk premium ~4.5%
+    # 11 Dec 2026: no longer rounded to 0.5 - the page states "9% + country risk 0.7%" and showed 9.5
+    ret = round(9 + crp, 1)   # ~ what the market prices in: 10y Treasury ~4.3% + equity risk premium ~4.5%
 
     P = lambda x: half(x * 100)
     g1m, g2m = P(g1), P(g2)
@@ -507,6 +571,10 @@ def block(rec, mk, est, fx, peer=None, today=None):
         flags.append("rev_drop")
     if base["src"] == "annual" and days(base["end"], tiso) > 200:
         flags.append("stale")
+    # today's multiples next to the exit-multiple inputs (12-month column only; the model uses each one only in its mode)
+    fcf_b = base.get("fcf")
+    H["pe"] = [mcap / ni_b if (ni_b and ni_b > 0 and mode != "cash") else None, None, None, None]
+    H["pf"] = [mcap / fcf_b if (fcf_b and fcf_b > 0 and mode != "earn") else None, None, None, None]
     R = lambda x: None if x is None else round(x, 4)
     blk = {"base": {k: (round(v, 0) if isinstance(v, float) and k not in ("end", "src") else v) for k, v in base.items()},
            "cash": round(cash), "debt": round(debt), "bs_end": bs_end, "sh": round(sh), "price": price,

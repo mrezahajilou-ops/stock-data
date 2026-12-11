@@ -398,8 +398,8 @@ var ROWS=[
  ['g2','رشد بلندمدت (سال آخر)','بعد از سال ۲، رشد هر سال ۲۵٪ به این عدد نزدیک‌تر میشه',null],
  ['pm','حاشیه سود خالص هدف','تا سال ۵ از حاشیه‌ی امروز به این عدد می‌رسه','pm'],
  ['fm','حاشیه جریان نقد آزاد هدف','FCF ÷ درآمد','fm'],
- ['pe','P/E خروج','ضریب سود در سال آخر',null],
- ['pf','P/FCF خروج','ضریب جریان نقد آزاد در سال آخر',null],
+ ['pe','P/E خروج','ضریب سود در سال آخر','pe'],
+ ['pf','P/FCF خروج','ضریب جریان نقد آزاد در سال آخر','pf'],
  ['sh','تغییر سالانه‌ی تعداد سهام','منفی = بازخرید سهام','sh'],
  ['ret','بازده مورد انتظار (نرخ تنزیل)','چقدر سود سالانه می‌خوای؟',null],
  ['tg','رشد دائمی (DCF کلاسیک)','رشد جریان نقد بعد از سال آخر، برای همیشه',null]];
@@ -418,6 +418,8 @@ function render(s){
   if(!s){$('rzd-main').innerHTML='<div class="card empty">برای این نماد هنوز داده‌ای نداریم.</div>';return}
   if(!s.b){$('rzd-main').innerHTML='<div class="card empty">داده‌ی DCF این نماد آماده نیست (درآمد یا قیمت معتبر نداره).</div>';return}
   var B=s.b, bb=B.base, H=B.hist, d=B.d; cur=s;
+  /* today's P/E and P/FCF at the live price (the build's figures are at the build-time price) */
+  if(H&&s.price>0&&B.sh>0){var mc=s.price*B.sh;H=Object.assign({},H,{pe:[bb.ni>0&&B.mode!=='cash'?mc/bb.ni:null,null,null,null],pf:[bb.fcf>0&&B.mode!=='earn'?mc/bb.fcf:null,null,null,null]})}
   var saved=null; try{saved=JSON.parse(localStorage.getItem('rzd3_m_'+s.t)||'null')}catch(e){}
   var mk=s.mk||{};
   var html='<div class="card"><div class="head"><div><div class="co"><bdi dir="ltr">'+esc(niceName(s.n))+'</bdi><small>'+esc(s.t)+'</small></div>'+
@@ -437,12 +439,14 @@ function render(s){
         '<tr><th class="hh">12 ماه اخیر</th><th class="hh">1 ساله</th><th class="hh">5 ساله</th><th class="hh">10 ساله</th><th>بدبینانه</th><th>متوسط</th><th>خوش‌بینانه</th></tr></thead><tbody>';
   ROWS.forEach(function(R){
     var k=R[0], hk=R[3], hv=hk?H[hk]:null;
-    var hm=hv?'<div class="hm">گذشته — ۱۲ماه <bdi dir="ltr">'+pct(hv[0])+'</bdi> · ۱ساله <bdi dir="ltr">'+pct(hv[1])+'</bdi> · ۵ساله <bdi dir="ltr">'+pct(hv[2])+'</bdi></div>':'';
+    var mx=hk==='pe'||hk==='pf', hf=function(v){return mx?(v==null||!isFinite(v)?'':'⁦'+v.toFixed(1)+'×⁩'):pct(v)};
+    if(mx&&hv&&hv[0]==null) hv=null;
+    var hm=hv?'<div class="hm">گذشته — ۱۲ماه <bdi dir="ltr">'+hf(hv[0])+'</bdi>'+(mx?'':' · ۱ساله <bdi dir="ltr">'+pct(hv[1])+'</bdi> · ۵ساله <bdi dir="ltr">'+pct(hv[2])+'</bdi>')+'</div>':'';
     var note=R[2]; if(k==='g1'&&B.an&&B.an.g!=null) note='تحلیلگرها: '+spct(B.an.g)+' · گذشته‌ی ۵ ساله: '+pct(H.g[2]);
     if(k==='ret'&&B.crp) note='۹٪ + ریسک کشور '+B.crp+'٪';
     if(k==='pm'&&B.an&&B.an.nm!=null) note='تحلیلگرها: '+pct(B.an.nm)+' · تا سال ۵ به این عدد می‌رسه';
     html+='<tr><td class="n">'+R[1]+'<span>'+note+'</span>'+hm+'</td>';
-    if(hv) hv.forEach(function(v,i){html+='<td class="h'+(i==3?' sep':'')+'">'+pct(v)+'</td>'});
+    if(hv) hv.forEach(function(v,i){html+='<td class="h'+(i==3?' sep':'')+'">'+hf(v)+'</td>'});
     else html+='<td class="h"></td><td class="h"></td><td class="h"></td><td class="h sep"></td>';
     d[k].forEach(function(v,i){var sv=saved&&saved[k]&&saved[k][i]!=null?saved[k][i]:v;html+='<td><input data-k="'+k+'" data-i="'+i+'" value="'+sv+'" inputmode="decimal"></td>'});
     html+='</tr>';

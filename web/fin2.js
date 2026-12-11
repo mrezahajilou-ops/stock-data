@@ -309,6 +309,13 @@
             P.TotalRevenue = w.reduce(function (s, x) { return s + x[1]; }, 0);
             P.NetIncome = w.every(function (x) { return !nn(x[2]); }) ? w.reduce(function (s, x) { return s + x[2]; }, 0) : null;
             P._sh = match(KQ, w[3][0]).DilutedAverageShares;
+            // Dec 2026: Yahoo's oldest quarter often has no share count any more; use the count tagged in that 10-Q,
+            // else the fiscal year's diluted count when that quarter closes the year
+            if (!P._sh) {
+              var qs0 = ((c.d && c.d.q_sec) || {}), e3 = w[3][0];
+              for (var qe in qs0) if (qs0[qe] && qs0[qe].sh > 0 && Math.abs(days(dd(qe), dd(e3))) <= 10) { P._sh = qs0[qe].sh; break; }
+              if (!P._sh) for (var ai = 0; ai < A.length; ai++) if (A[ai].shares_diluted > 0 && Math.abs(days(dd(A[ai].fy_end), dd(e3))) <= 10) { P._sh = A[ai].shares_diluted; break; }
+            }
             if (!nn(P.NetIncome) && P._sh && Tt._sh && Tt.NetIncome && Tt.DilutedEPS) P.DilutedEPS = P.NetIncome / P._sh * (Tt.DilutedEPS / (Tt.NetIncome / Tt._sh));
           }
         }
@@ -319,6 +326,8 @@
     // quarter a year earlier, marked * and explained under the table
     var qstar = false;
     function lqy(j, prof) {
+      // no quarterly table (the two sources disagree on revenue): the quarterly net income kept on its own (profit only)
+      var q = (c.q.length || j !== 2 || !c.d) ? c.q : (c.d.quarterly_ni || []).map(function (x) { return [x[0], null, x[1]]; });
       var L = q[q.length - 1], Y = null;
       if (!L || !Tt.end || Math.abs(days(dd(Tt.end), dd(L[0]))) > 20) return kqy(j === 1 ? 'TotalRevenue' : 'NetIncome', prof);
       for (var i = q.length - 2; i >= 0; i--) { var dy = days(dd(L[0]), dd(q[i][0])); if (dy > 340 && dy < 390) { Y = q[i]; break; } }

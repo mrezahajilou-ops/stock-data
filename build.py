@@ -1909,6 +1909,20 @@ def fill_from_yahoo(rec, e):
         if rows:
             rec["quarterly"] = rows[-8:]
             rec["quarterly_src"] = "yahoo"
+    # 11 Dec 2026: when the stand-in revenue disagrees (no quarterly table), keep the quarterly net income on its own key
+    # so the financials widget can still compare the latest quarter's profit with the same quarter a year earlier.
+    # Separate key on purpose: rec["quarterly"] consumers expect a revenue in every row.
+    rec.pop("quarterly_ni", None)
+    if not rev_ok and not rec.get("quarterly"):
+        qn_rows = []
+        for d, v, cur in (ts.get("quarterlyNetIncomeCommonStockholders") or []):
+            if not d or v is None or d > today:
+                continue
+            rate = 1.0 if (cur or "USD").upper() == "USD" else FX_LATEST.get((cur or "").upper())
+            if rate:
+                qn_rows.append([d, v / rate])
+        if qn_rows:
+            rec["quarterly_ni"] = sorted(qn_rows)[-8:]
     # EBITDA: Yahoo's trailing figure when the filings give none (IFRS filers without an operating-income tag, D&A only yearly)
     t = rec.get("ttm")
     ref = (e or {}).get("ref") or {}

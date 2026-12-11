@@ -281,7 +281,7 @@ TITLE = {
  'es': '{nm} ({t}): historial de dividendos, {n} años, {y}',
  'de': '{nm} ({t}) Dividenden-Historie: {n} Jahre, {y} Rendite',
  'pt': '{nm} ({t}): histórico de dividendos, {n} anos, DY {y}',
- 'it': '{nm} ({t}): storico dividendi, {n} anni, rendimento {y}',
+ 'it': '{nm} ({t}): dividendi da {n} anni, rendimento {y}',
  'fr': '{nm} ({t}) : historique des dividendes, {n} ans, {y}',
  'tr': '{nm} ({t}) temettü geçmişi: {n} yıl, {y} verim',
  'id': 'Riwayat dividen {nm} ({t}): {n} tahun, yield {y}',

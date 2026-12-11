@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "us-open-dec11",
+   "t": "2026-12-11T14:31:00Z",
+   "text": "US open: Nasdaq starts Friday in the green while the Dow sheds 60 points (0.1%); week to date Dow -3.2%, S&P 500 -3.4%, Nasdaq -3.5%",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+  },
+  {
    "id": "us-futures-up-dec11",
    "t": "2026-12-11T12:55:00Z",
    "text": "US stock futures tick higher after Thursday's rout: Dow futures +87 points (0.2%), S&P 500 futures +0.2%, Nasdaq-100 futures +0.4%",
@@ -2920,5 +2927,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-11T14:00:54Z"
+ "updated": "2026-12-11T14:35:45Z"
 }

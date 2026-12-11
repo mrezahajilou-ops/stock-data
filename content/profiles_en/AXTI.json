@@ -1,37 +1,50 @@
 {
  "t": "AXTI",
- "what": "AXT makes compound semiconductor substrates (wafers) such as indium phosphide, gallium arsenide and germanium, used in optical communications, wireless devices, LEDs, lasers and solar cells, with manufacturing in China.",
- "customers": "Makers of optical transceivers, wireless chips, lasers and solar cells worldwide.",
+ "what": "AXT makes compound semiconductor wafers, the thin discs that some chips are built on when silicon will not do. Its indium phosphide wafers go into the lasers and photodetectors of optical transceivers in data centres, and its gallium arsenide and germanium wafers into wireless devices, sensors and solar cells. Manufacturing is in China, through its subsidiary Tongmei and joint ventures that also supply raw materials.",
+ "customers": "Makers of optical components and lasers, wireless chip companies and solar-cell producers, many of them in China, Japan, Taiwan, Europe and the United States.",
  "money": [
   [
-   "Substrates",
-   "the largest part",
-   "Indium phosphide, gallium arsenide and germanium wafers"
+   "Indium phosphide",
+   "$54.3 million",
+   "Third quarter of 2026, up from $13.1 million a year earlier"
   ],
   [
-   "Raw materials",
-   "smaller",
-   "Materials made by its subsidiaries"
+   "Gallium arsenide",
+   "$9.1 million",
+   "Third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$88 million",
-   "Year 2025, down from $99 million in 2024; net loss $21 million"
+   "Raw materials and other",
+   "$9.7 million",
+   "Third quarter of 2026, from its joint ventures"
   ]
  ],
- "moat": "Specialized crystal-growing technology and integrated raw material supply.",
+ "moat": "One of very few suppliers of large-diameter indium phosphide wafers, with processes that are hard to copy and customers who qualify a wafer source for years. Demand has outrun capacity, so customers are on allocation. The protection is narrower than it looks: production in China exposes the company to export permits and trade tensions it does not control.",
  "rivals": [
-  "Sumitomo Electric",
-  "Freiberger",
   "Coherent|COHR",
-  "Wolfspeed|WOLF"
+  "Lumentum|LITE",
+  "Wolfspeed|WOLF",
+  "Sumitomo Electric|SMTOY",
+  "Freiberger Compound Materials|private"
  ],
  "risks": [
-  "China export licenses for gallium, germanium and indium phosphide",
-  "Most production is in China",
-  "Small, lossmaking company",
-  "Demand swings"
+  "Production is in China, and shipments of some products need export permits",
+  "Demand is concentrated in one fast-moving end market: optical connections for AI data centres",
+  "Losses in 2023 to 2025 show how quickly results swing when demand turns",
+  "Capacity must keep expanding to meet a backlog of more than $500 million"
  ],
- "watch": "Export license approvals, indium phosphide demand from AI data centers and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Revenue in the third quarter of 2026 rose 162% to a record $73.4 million and gross margin reached 56.0%",
+  "Fourth-quarter revenue of about $90 million is guided, with GAAP EPS of $0.56 to $0.58",
+  "Indium phosphide capacity has more than doubled in 2026, and customers remain on allocation"
+ ],
+ "watch": "Indium phosphide revenue and capacity, export permits, gross margin and the size of the backlog.",
+ "updated": "2026-12",
+ "view": [
+  "AXT’s third quarter of 2026 reflected an extraordinary jump in demand for indium phosphide. Revenue rose 162% from a year earlier and 54% from the second quarter to a record $73.4 million, with indium phosphide at $54.3 million against $13.1 million a year before. The GAAP gross margin rose to 56.0% from 22.3%, operating income was $28.4 million and net income $25.7 million, or $0.39 a share, against a loss of $1.9 million a year earlier.",
+  "Management says demand from AI data centres for 800G and 1.6T optical transceivers has outrun supply, with a backlog of more than $500 million and customers on allocation. It guided fourth-quarter revenue to about $90 million, counting only orders with export permits in hand or needing none, and GAAP EPS of $0.56 to $0.58. Over the first nine months revenue rose 127% to $147.9 million and net income was $35.2 million.",
+  "Early December 2026 found the shares near $33, a market value of about $2.1 billion, or about 73 times trailing earnings of $0.45 a share and about 12.6 times trailing sales of $171 million. Cash of about $513 million against little debt puts the enterprise value near $1.7 billion. Trailing figures understate the run rate: annualising the guided fourth quarter would give about $360 million of revenue. The valuation therefore depends on whether that pace holds and on export permits continuing to flow."
+ ],
+ "bull": "Optical demand keeps growing, capacity additions turn the backlog into revenue and margins stay above 50%.",
+ "bear": "Export permits tighten, data-centre spending pauses or new suppliers erode pricing."
 }

@@ -1,36 +1,50 @@
 {
  "t": "EFSC",
- "what": "Enterprise Financial Services is the holding company for Enterprise Bank & Trust, based in Clayton, Missouri, serving businesses and individuals in Missouri, Kansas, Arizona, California, Florida, Nevada and New Mexico, with specialty deposit businesses.",
- "customers": "Privately held businesses, their owners, professionals and specialty deposit clients.",
+ "what": "Enterprise Financial Services is the holding company of Enterprise Bank & Trust, a commercial bank based in the St. Louis area with branches in several states, including Missouri, Kansas and Arizona. It lends mainly to privately owned businesses and their owners and also gathers deposits through national specialty businesses.",
+ "customers": "Privately owned businesses, professionals and real-estate investors, plus specialty deposit clients served nationally.",
  "money": [
   [
    "Net interest income",
-   "the largest part",
-   "Commercial and real estate loans"
+   "$174.6 million",
+   "Third quarter of 2026, up $5.9 million from the second quarter"
   ],
   [
-   "Fees",
-   "smaller",
-   "Wealth management, deposit and card fees"
+   "Loans",
+   "$12.3 billion",
+   "End of September 2026, up $452 million in the quarter"
   ],
   [
-   "Revenue",
-   "$740 million",
-   "Year 2025, up from $638 million in 2024; net income $201 million"
+   "Deposits",
+   "$15.1 billion",
+   "End of September 2026, up $624 million in the quarter"
   ]
  ],
- "moat": "Relationship banking for business owners and low-cost specialty deposits.",
+ "moat": "Long relationships with business owners in its markets and specialty deposit niches that bring in low-cost funding from across the country. That funding supports a net interest margin of 4.30%, high for a bank of its size. Like any lender, it has no protection from credit losses when borrowers run into trouble.",
  "rivals": [
   "Commerce Bancshares|CBSH",
   "UMB Financial|UMBF",
-  "Western Alliance|WAL"
+  "Wintrust Financial|WTFC",
+  "First Busey|BUSE",
+  "Old National|ONB"
  ],
  "risks": [
-  "Commercial real estate loans",
-  "Interest rate changes",
-  "Deposit concentration",
-  "Acquisition integration"
+  "Credit costs rose: a provision of $18.1 million in the third quarter of 2026 and $39.6 million over nine months, including charge-offs on specific loans",
+  "Tangible book value per share fell to $39.45 from $42.30 in the second quarter, and tangible common equity to 8.13% of tangible assets",
+  "Earnings in 2025 were helped by tax credit income that fell sharply in 2026",
+  "Commercial real estate and business loans are exposed to a slowing economy"
  ],
- "watch": "Loan growth, deposit costs, credit quality and capital returns.",
- "updated": "2026-12"
+ "opportunities": [
+  "Strong growth in loans and deposits in the third quarter of 2026",
+  "A net interest margin of 4.30% and pre-provision net revenue that rose to $74.6 million from $65.6 million a year earlier",
+  "Twelve branches bought in Arizona and Kansas in late 2025 add deposits to grow from"
+ ],
+ "watch": "The provision for credit losses and non-performing assets, the net interest margin, deposit growth and tangible book value per share.",
+ "updated": "2026-12",
+ "view": [
+  "Enterprise Financial’s third quarter of 2026 combined a strong banking engine with higher credit costs. Net interest income rose to $174.6 million and the net interest margin held at 4.30%, while loans grew $452 million and deposits $624 million in the quarter. Pre-provision net revenue reached $74.6 million, up from $65.6 million a year earlier. The provision for credit losses of $18.1 million, which included charge-offs on specific loans, absorbed much of that gain.",
+  "Net income was $42.4 million, or $1.14 a share, against $1.19 a year earlier, and analysts had expected more. Comparisons with 2025 are also distorted by tax credits: noninterest income fell $41.9 million over nine months, mainly because tax credit income dropped, and the prior-year third quarter included $32.1 million of insurance proceeds offset by an equal tax charge on a recaptured solar credit. Management has said results should improve once non-performing assets are resolved.",
+  "Early December 2026 found the shares near $55, a market value of about $1.9 billion, or about 11 times trailing earnings of $4.98 a share and about 1.4 times tangible book value of $39.45 a share. The dividend yields about 2.4%. For a bank earning a 4.3% margin the multiple is modest, which reflects the credit costs of 2026; the valuation will follow whether charge-offs fall back toward the levels of earlier years."
+ ],
+ "bull": "Credit costs normalise, loan growth continues and earnings return to the $1.30 a quarter level of earlier years.",
+ "bear": "More problem loans surface, provisions stay high and tangible book value keeps slipping."
 }

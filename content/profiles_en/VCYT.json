@@ -1,32 +1,49 @@
 {
  "t": "VCYT",
- "what": "Veracyte is a cancer diagnostics company. Its genomic tests, such as Decipher for prostate cancer and Afirma for thyroid nodules, help doctors decide on diagnosis and treatment, and it is developing tests for other cancers and minimal residual disease.",
- "customers": "Urologists, endocrinologists and other doctors ordering tests, paid by Medicare and insurers.",
+ "what": "Veracyte runs genomic tests that help doctors decide how to treat cancer. Decipher Prostate measures how aggressive a prostate cancer is, guiding decisions on surgery, radiation or monitoring; Afirma tells whether a thyroid nodule with uncertain biopsy results is benign, which can spare patients surgery. It also sells the Prosigna breast cancer test as a kit that laboratories run themselves.",
+ "customers": "Urologists, radiation oncologists, endocrinologists and their patients, paid mostly by Medicare and private insurers.",
  "money": [
   [
-   "Testing services",
-   "nearly all",
-   "Decipher and Afirma tests"
+   "Decipher Prostate",
+   "$92.3 million",
+   "Third quarter of 2026, up 12% on about 29,900 tests"
   ],
   [
-   "Revenue",
-   "$517 million",
-   "Year 2025, up from $446 million in 2024; net income $66 million"
+   "Afirma",
+   "$51.5 million",
+   "Third quarter of 2026, up 19% on about 19,100 tests"
+  ],
+  [
+   "Product and other revenue",
+   "$5.3 million",
+   "Third quarter of 2026, mostly Prosigna kits"
   ]
  ],
- "moat": "Large clinical evidence and Medicare coverage for its main tests.",
+ "moat": "Large clinical datasets and evidence in guidelines, which drive reimbursement and doctors’ habits; a test with Medicare coverage and years of outcome data is hard for a newcomer to displace. Competition is rising in prostate testing, though, and the company itself changed its view on that in 2026.",
  "rivals": [
   "Natera|NTRA",
-  "Guardant Health|GH",
   "Myriad Genetics|MYGN",
-  "Exact Sciences"
+  "Guardant Health|GH",
+  "MDxHealth|MDXH"
  ],
  "risks": [
-  "Reimbursement rates can change",
-  "Competition in genomic testing",
-  "New tests need evidence and coverage",
-  "Lab regulation"
+  "Decipher volumes came in about 1,000 tests below management’s plan for a second quarter in a row",
+  "Management now expects 12,000 to 15,000 additional Decipher tests a year, against about 20,000 it cited earlier",
+  "Its preliminary 2027 view calls for slower revenue growth and an adjusted EBITDA margin of about 22%",
+  "Reimbursement depends on Medicare coverage decisions"
  ],
- "watch": "Test volume growth, reimbursement, new test launches and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Afirma revenue growth guidance for 2026 raised to about 16% after a 19% quarter",
+  "GAAP net income of $31.5 million and operating cash flow of $40.3 million in the third quarter",
+  "A new $100 million share buyback"
+ ],
+ "watch": "Decipher test volumes, Afirma growth, Medicare coverage changes and the adjusted EBITDA margin.",
+ "updated": "2026-12",
+ "view": [
+  "Veracyte’s third quarter of 2026 was solid on the numbers and weaker in its outlook. Revenue rose 15% to $151.8 million, with Decipher Prostate up 12% to $92.3 million and Afirma up 19% to $51.5 million. The GAAP gross margin was 71%, net income $31.5 million and adjusted EBITDA $41.2 million, a 27.2% margin, while operating expenses rose to $90.5 million from $68.3 million as the company invested in launches.",
+  "The concern was Decipher. Volume grew 12% to about 29,900 tests but fell roughly 1,000 short of management’s plan for a second straight quarter, and the company cut its expected annual increase in Decipher tests to 12,000 to 15,000 from about 20,000. Afirma offset part of that, and its 2026 growth outlook rose to about 16%. Management narrowed 2026 revenue guidance to $590 million to $593 million, sketched a 2027 margin of about 22% and announced a $100 million buyback.",
+  "Early December 2026 found the shares near $29.50, a market value of about $2.4 billion, or about 19 times trailing earnings of $1.54 a share and about 4.1 times sales of $582 million; trailing free cash flow of $162 million gives a multiple of about 15. That is a much lower valuation than the company carried when Decipher was growing above 20%, and it now rests on whether test growth settles at the reset level or keeps slowing."
+ ],
+ "bull": "Decipher growth stabilises, Afirma keeps gaining share and cash generation funds buybacks and new tests.",
+ "bear": "Prostate competition intensifies, volumes slow again and margins compress as launches cost more."
 }

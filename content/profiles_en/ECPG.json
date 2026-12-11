@@ -1,31 +1,49 @@
 {
  "t": "ECPG",
- "what": "Encore Capital Group buys portfolios of defaulted consumer debt at a discount from banks and other lenders and works with consumers to repay, through Midland Credit Management in the US and Cabot Credit Management in Europe.",
- "customers": "Banks and lenders selling defaulted debt, and consumers repaying it.",
+ "what": "Encore Capital buys portfolios of defaulted consumer debt, mainly credit card balances, from banks and other lenders at a fraction of face value and then collects on them over many years through payment plans, call centres, digital channels and, where needed, the courts. It operates as Midland Credit Management in the United States and as Cabot in Europe.",
+ "customers": "Banks and card issuers selling charged-off accounts, and the consumers whose debts it buys and works with on repayment.",
  "money": [
   [
-   "Collections on purchased portfolios",
-   "nearly all",
-   "Payments from consumers on debts it owns"
+   "Collections",
+   "$754 million",
+   "Third quarter of 2026, a record, up 14%; $589 million in the US"
   ],
   [
-   "Revenue",
-   "$1.77 billion",
-   "Year 2025, up from $1.32 billion in 2024; net income $257 million"
+   "Portfolio purchases",
+   "$390 million",
+   "Third quarter of 2026, including $310 million in the US"
+  ],
+  [
+   "Estimated remaining collections",
+   "$10.45 billion",
+   "End of September 2026, up 10%"
   ]
  ],
- "moat": "Data and analytics from decades of collections, and scale in buying portfolios.",
+ "moat": "Scale, decades of data on how defaulted accounts actually pay, and the compliance systems that large banks require of debt buyers. That combination lets it price portfolios accurately and keeps it on the short list of buyers the biggest sellers use. The business is regulated closely, and pricing tightens when competitors return to the market.",
  "rivals": [
   "PRA Group|PRAA",
-  "Enova|ENVA",
-  "OneMain|OMF"
+  "Credit Acceptance|CACC",
+  "Jefferson Capital|JCAP",
+  "Intrum|private"
  ],
  "risks": [
-  "Regulation of debt collection",
-  "Consumer ability to pay",
-  "Portfolio purchase prices",
-  "Debt"
+  "Part of the earnings surge comes from raising expected collections on older portfolios, which is an estimate rather than cash",
+  "Legal collection costs rose 25% to $100 million in the third quarter of 2026 as large recent portfolios aged",
+  "Heavy borrowing: debt is far larger than the market value of the shares",
+  "Consumer protection rules and court practices can change how and how much it collects"
  ],
- "watch": "Portfolio purchases, collections, leverage and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record collections and strong supply of US portfolios as card charge-offs stay high",
+  "2026 earnings guidance raised three times, to $15.50 to $16.00 a share",
+  "Leverage fell to 2.3 times from 2.5 times a year earlier, and the company has bought back $73 million of shares this year"
+ ],
+ "watch": "Collections against forecasts, US purchase prices, recovery revisions, leverage and the cash efficiency margin.",
+ "updated": "2026-12",
+ "view": [
+  "Encore’s third quarter of 2026 was one of its strongest in years. Collections rose 14% to a record $754 million, led by a 17% gain at Midland in the US to $589 million, while Cabot in Europe grew 2% to $164 million. Revenue rose 18% to $544.5 million and net income 66% to $124.0 million, or $5.57 a share against $3.17. Portfolio purchases were $390 million, $310 million of them in the US, where management says supply remains plentiful.",
+  "The quality of the earnings needs a closer look. Revenue includes changes in what Encore expects to collect in future, and it raised its curves on 2023 to 2025 US portfolios that have paid better than modelled. That lifts reported profit before the cash arrives. Legal collection costs also rose 25% to $100 million. Even so, management raised 2026 guidance for the third time, to EPS of $15.50 to $16.00, purchases of $1.50 to $1.55 billion and collections of $2.90 to $2.95 billion, and leverage fell to 2.3 times.",
+  "Early December 2026 found the shares near $101, a market value of about $2.1 billion, or about 6.5 times trailing earnings of $15.58 a share and about 2 times book value. Including debt, the enterprise value is about $6.0 billion. Debt buyers usually trade at low earnings multiples because their profits depend on estimates of future collections and on borrowed money; what moves this one is whether collections keep beating the curves that the higher earnings now assume."
+ ],
+ "bull": "Supply of charged-off card debt stays high, collections keep beating forecasts and leverage keeps falling.",
+ "bear": "Competition pushes up portfolio prices, collections fall short of the raised curves and recovery revisions turn negative."
 }

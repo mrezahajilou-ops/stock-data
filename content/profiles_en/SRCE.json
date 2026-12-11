@@ -1,36 +1,49 @@
 {
  "t": "SRCE",
- "what": "1st Source Corporation is a bank holding company based in South Bend, Indiana. 1st Source Bank provides commercial and consumer banking, trust and wealth services and insurance in Indiana and Michigan, plus nationwide specialty financing for aircraft, trucks and construction equipment.",
- "customers": "Businesses, consumers and specialty finance borrowers.",
+ "what": "1st Source Corporation owns 1st Source Bank, based in South Bend, Indiana. It serves customers in Indiana, Michigan and Florida with commercial and consumer banking and wealth management, and runs a national specialty finance business that lends against aircraft, trucks, construction equipment and rental vehicles, which makes it more than a typical regional bank.",
+ "customers": "Businesses and households in its Indiana, Michigan and Florida markets, plus specialty finance borrowers across the United States.",
  "money": [
   [
+   "Net income",
+   "$49.54 million",
+   "Third quarter of 2026, a record, up 17%"
+  ],
+  [
    "Net interest income",
-   "the largest part",
-   "Commercial, specialty and consumer loans"
+   "$95.59 million",
+   "Third quarter of 2026, up 8%; net interest margin about 4.3%"
   ],
   [
-   "Fees",
-   "smaller",
-   "Trust, wealth and service fees"
-  ],
-  [
-   "Revenue",
-   "$434 million",
-   "Year 2025, up from $387 million in 2024; net income $158 million"
+   "Noninterest income",
+   "$24.7 million",
+   "Third quarter of 2026, up 13%"
   ]
  ],
- "moat": "Niche national lending in aircraft and transportation, plus a stable local deposit base.",
+ "moat": "Deep local deposit relationships built since 1863 and decades of experience lending against specialised equipment, where knowing the collateral and its resale market matters. Its efficiency ratio of about 46% shows a lean operation for its size.",
  "rivals": [
-  "First Merchants|FRME",
   "Old National|ONB",
-  "Fifth Third|FITB"
+  "First Merchants|FRME",
+  "Horizon Bancorp|HBNC",
+  "Lakeland Financial|LKFN"
  ],
  "risks": [
-  "Credit quality in specialty finance",
-  "Interest rate changes",
-  "Competition",
-  "Economic slowdown in transportation"
+  "Specialty finance is exposed to trucking and aviation downturns, where collateral values can fall quickly",
+  "Results in the third quarter of 2026 included $3.82 million of losses on securities sales, which could recur if the bank repositions further",
+  "Concentration in a few regional economies for the community bank",
+  "Falling interest rates would narrow its margin"
  ],
- "watch": "Loan growth, credit quality, margins and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record quarterly earnings with diluted EPS of $2.03, up 18.7%",
+  "Non-performing assets fell 19% in the quarter to $59.44 million",
+  "A return on average assets of 2.12%, high for any bank"
+ ],
+ "watch": "Net interest margin, credit quality in specialty finance, non-performing assets and the efficiency ratio.",
+ "updated": "2026-12",
+ "view": [
+  "1st Source’s third quarter of 2026 was a record. Net income rose 17% to $49.54 million and diluted EPS 18.7% to $2.03, even after $3.82 million of pre-tax losses on selling about $68 million of securities and a $1.0 million charitable contribution. Net interest income rose 8% to $95.59 million with a margin of about 4.3%, noninterest income rose 13% to $24.7 million and the efficiency ratio was 45.9%.",
+  "Credit improved too: non-performing assets fell 19% from the previous quarter to $59.44 million, mainly because of fewer nonaccrual loans and leases. Return on average assets was 2.12% in the quarter and return on equity 14.01% over nine months, strong figures for a bank that also carries national specialty finance exposure. Over nine months net income rose to $137.04 million, or $5.62 a share, from $117.14 million.",
+  "Early December 2026 found the shares near $82, a market value of about $2.0 billion, or about 11 times trailing earnings of $7.28 a share and about 1.6 times tangible book value of $51.31 a share. The dividend yields about 2.2%. That is a modest multiple for a bank earning more than 2% on its assets; the main question for the valuation is whether specialty finance credit stays as clean as it has been."
+ ],
+ "bull": "Margins hold, specialty finance credit stays clean and earnings keep compounding with a lean cost base.",
+ "bear": "A downturn in trucking or aviation lifts losses in specialty finance and rate cuts narrow the margin."
 }

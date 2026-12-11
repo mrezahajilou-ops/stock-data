@@ -1,36 +1,50 @@
 {
  "t": "CALX",
- "what": "Calix provides a platform of broadband equipment, cloud software and managed services that helps internet service providers, especially smaller and regional ones, deliver and market broadband, Wi-Fi, security and smart-home services to subscribers.",
- "customers": "Broadband service providers such as regional telcos, cooperatives, municipal networks and cable companies.",
+ "what": "Calix sells broadband equipment and cloud software to internet service providers, mostly smaller regional and rural ones in the United States. The equipment includes fibre access systems and the Wi-Fi gateways installed in subscribers’ homes; the software lets providers manage their networks, market to subscribers and offer managed Wi-Fi, security and support services, increasingly through its AI-based Calix One platform.",
+ "customers": "Regional and rural broadband providers, many of them building out fibre networks.",
  "money": [
   [
-   "Systems",
-   "the largest part",
-   "Broadband access and home Wi-Fi equipment"
-  ],
-  [
-   "Cloud and managed services",
-   "growing",
-   "Software subscriptions"
-  ],
-  [
    "Revenue",
-   "$1.00 billion",
-   "Year 2025, up from $832 million in 2024; net income $18 million"
+   "$301.7 million",
+   "Third quarter of 2026, up 14%"
+  ],
+  [
+   "Appliances",
+   "$249.8 million",
+   "Third quarter of 2026, up 13%"
+  ],
+  [
+   "Software and services",
+   "$51.9 million",
+   "Third quarter of 2026, up 19%, with record margins"
   ]
  ],
- "moat": "An integrated platform that smaller providers depend on to compete with large carriers.",
+ "moat": "Its platform becomes the operating system for a small provider’s network and subscriber services, and changing it means retraining staff and migrating customers. Larger operators buy from bigger equipment vendors, so the company’s strength is concentrated in a segment that values a single integrated platform.",
  "rivals": [
   "Adtran|ADTN",
   "Nokia|NOK",
-  "Ciena|CIEN"
+  "Ciena|CIEN",
+  "Cisco|CSCO",
+  "Harmonic|HLIT"
  ],
  "risks": [
-  "Broadband provider spending depends on government subsidies such as BEAD",
-  "Customer concentration",
-  "Competition",
-  "Inventory cycles"
+  "Revenue growth has slowed from 32% in late 2025 to 14% in the third quarter of 2026",
+  "Rising memory chip costs are pressuring appliance margins, partly offset by surcharges",
+  "Net income fell to $10.2 million in the third quarter from $15.7 million a year earlier",
+  "Smaller providers can delay network spending when financing costs rise"
  ],
- "watch": "Revenue growth, cloud adoption, BEAD funding and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Calix One contracts signed in the third quarter more than doubled from the previous quarter",
+  "Fourth-quarter guidance of $311 million to $317 million implies about 19% revenue growth for 2026",
+  "No debt and about $155 million of cash and investments"
+ ],
+ "watch": "Software and services revenue and margin, appliance gross margin as memory costs rise, revenue growth and operating expenses.",
+ "updated": "2026-12",
+ "view": [
+  "Calix’s third quarter of 2026 brought record revenue but slower growth. Revenue rose 14% to $301.7 million, only 3% above the second quarter, after growth of 32% at the end of 2025 and 21% in the second quarter. Software and services revenue rose 19% to a record $51.9 million with record margins, while appliances grew 13% to $249.8 million as rising memory costs squeezed their margin. Non-GAAP EPS was $0.44, but GAAP net income fell to $10.2 million from $15.7 million.",
+  "Management points to its AI-based Calix One platform, with contracts signed in the quarter more than doubling from the second quarter. It guided fourth-quarter revenue to $311 million to $317 million, which would give full-year growth of about 19% and non-GAAP EPS of $1.76, up 30%. Gross margin guidance of 52.25% to 54.75% assumes surcharges keep recovering higher memory costs, and the company aims to grow operating costs at half the rate of revenue.",
+  "Early December 2026 found the shares near $32, a market value of about $2.0 billion, or about 1.7 times trailing revenue of $1.15 billion and about 46 times trailing GAAP earnings of $0.69 a share; on the company’s non-GAAP 2026 estimate the multiple is about 18. With no debt and about $155 million of cash, the valuation depends on whether software revenue keeps outgrowing equipment and lifts margins as growth slows."
+ ],
+ "bull": "Calix One adoption accelerates software revenue, margins recover as memory costs ease and growth settles near 15%.",
+ "bear": "Growth keeps slowing, memory costs erode appliance margins and customers delay network projects."
 }

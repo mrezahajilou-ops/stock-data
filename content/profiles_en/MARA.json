@@ -1,32 +1,51 @@
 {
  "t": "MARA",
- "what": "MARA Holdings is one of the largest bitcoin miners in the world. It runs mining machines at its own and hosted data centers, holds a large bitcoin treasury, and is expanding into energy assets and AI/high-performance computing infrastructure.",
- "customers": "The bitcoin network, which pays block rewards and transaction fees.",
+ "what": "MARA Holdings is one of the largest publicly listed bitcoin miners and holders. It runs data centres full of specialised computers that compete to validate bitcoin transactions in return for newly created coins, keeps much of the bitcoin it mines or buys, and is now shifting toward owning power generation and leasing data-centre capacity to artificial-intelligence and high-performance computing customers.",
+ "customers": "The bitcoin network itself, which pays miners in new coins and fees, and increasingly hosting and computing customers for its data centres and power.",
  "money": [
   [
-   "Bitcoin mining",
-   "nearly all",
-   "Block rewards and fees"
+   "Revenue",
+   "$164.2 million",
+   "Third quarter of 2026, down 35% as the average price of bitcoin mined fell 37%"
   ],
   [
-   "Revenue",
-   "$907 million",
-   "Year 2025, up from $656 million in 2024; net loss $1.31 billion, mainly from the fall in the value of its bitcoin holdings"
+   "Net income",
+   "$634 million",
+   "Third quarter of 2026, including an $885.3 million non-cash gain on the value of its bitcoin"
+  ],
+  [
+   "Energised capacity",
+   "1.9 GW",
+   "Across 19 data centres at the end of the third quarter"
   ]
  ],
- "moat": "Scale in mining capacity and owned power sites.",
+ "moat": "Scale in power: access to cheap electricity and the sites to use it is the scarce input for both mining and AI data centres. Mining itself offers no lasting advantage, since every miner earns the same reward per unit of computing power and the network’s difficulty rises as more machines join.",
  "rivals": [
   "Riot Platforms|RIOT",
   "CleanSpark|CLSK",
-  "Cipher Digital|CIFR",
-  "Hut 8|HUT"
+  "Core Scientific|CORZ",
+  "Hut 8|HUT",
+  "IREN|IREN",
+  "Cipher Mining|CIFR"
  ],
  "risks": [
-  "Results swing with the bitcoin price",
-  "Mining difficulty keeps rising",
-  "Halving events cut rewards",
-  "Debt and share issuance"
+  "Results move with the price of bitcoin: the company lost $2.9 billion over the last twelve months as the coin fell",
+  "Mining revenue falls when bitcoin’s price drops or network difficulty rises",
+  "Debt of about $3.1 billion at the end of September 2026",
+  "The move into AI data centres requires large investment and long-term tenants it has not yet fully signed"
  ],
- "watch": "Bitcoin price, hashrate, cost per bitcoin and AI infrastructure plans.",
- "updated": "2026-12"
+ "opportunities": [
+  "Combined cash and bitcoin of $3.8 billion at the end of the third quarter",
+  "After the quarter it sold 13,597 bitcoin for about $1.1 billion and repaid all $750 million of its bitcoin-backed loans",
+  "The Long Ridge power plant acquisition, approved by FERC, with about 70% of output under long-term contracts"
+ ],
+ "watch": "The bitcoin price, cost per coin mined, progress on AI and computing leases, the Long Ridge closing and debt levels.",
+ "updated": "2026-12",
+ "view": [
+  "MARA’s third quarter of 2026 showed how far its reported results depend on the bitcoin price. Revenue fell 35% to $164.2 million because the average price of bitcoin mined dropped 37%, even though output rose to 24.4 coins a day from 23.3. Net income was $634 million, or $1.28 a share, but that included an $885.3 million non-cash gain on the value of its holdings; adjusted EBITDA of $857.7 million includes the same gain.",
+  "The longer record runs the other way. Over the last twelve months the company lost $2.9 billion, after write-downs of its bitcoin in the quarters when the price fell. After September it sold 13,597 bitcoin for about $1.1 billion and used $750 million to repay its bitcoin-backed loans, and it is turning toward power and data-centre leasing, with 1.9 gigawatts energised and the Long Ridge power plant due to be acquired by year end.",
+  "Early December 2026 found the shares near $5.10 after a further slide in bitcoin, a market value of about $2.0 billion, or about 0.84 times book value of $2.35 billion and about 2.7 times trailing revenue. Including debt of about $3.1 billion at the end of September, before the loan repayment, the enterprise value was about $4.1 billion. With a trailing loss there is no P/E; the shares behave largely as a leveraged position in bitcoin plus an option on the data-centre strategy."
+ ],
+ "bull": "Bitcoin recovers, AI tenants sign long-term leases and Long Ridge adds steady contracted income.",
+ "bear": "Bitcoin keeps falling, mining revenue shrinks further and debt weighs on a company with fewer coins left to sell."
 }

@@ -1,36 +1,31 @@
 {
  "t": "CCNEP",
- "what": "CNB Financial, incorporated in Pennsylvania in 1983, owns CNB Bank, which operates under several divisions including ERIEBANK, FCBank, BankOnBuffalo, Ridge View Bank and the online bank BankOnDuo, serving Pennsylvania, Ohio, New York, Virginia and nearby states. In 2025 it acquired ESSA Bancorp in eastern Pennsylvania.",
- "customers": "Businesses, households and wealth clients in its regional markets.",
+ "what": "This security is a preferred share, not CNB Financial's common stock: each depositary share represents a 1/40th interest in a share of CNB Financial's 7.125% Series A Fixed-Rate Non-Cumulative Perpetual Preferred Stock, with a $25 liquidation preference per depositary share. CNB Financial, incorporated in Pennsylvania in 1983, owns CNB Bank, which operates divisions including ERIEBANK, FCBank, BankOnBuffalo, Ridge View Bank and the online bank BankOnDuo across Pennsylvania, Ohio, New York, Virginia and nearby states, and acquired ESSA Bancorp in 2025.",
+ "customers": "Income investors who hold the preferred shares; the bank itself serves businesses, households and wealth clients in its regional markets.",
  "money": [
   [
-   "Net interest income",
-   "most",
-   "Interest on loans and securities"
+   "Preferred dividend",
+   "fixed 7.125%",
+   "Paid quarterly when declared; about $1.78 a year per $25 depositary share"
   ],
   [
-   "Fees",
-   "smaller",
-   "Wealth, card and deposit fees"
-  ],
-  [
-   "Revenue",
+   "Issuer revenue",
    "$282 million",
-   "2025; net income $66 million"
+   "CNB Financial 2025 revenue; net income $66 million"
   ]
  ],
- "moat": "A division model that keeps local brands while sharing back-office scale.",
+ "moat": "Ranks ahead of the common stock for dividends and in liquidation, backed by a profitable regional bank.",
  "rivals": [
+  "CNB Financial common stock|CCNE",
   "S&T Bancorp|STBA",
-  "F.N.B. Corp|FNB",
-  "Northwest Bancshares|NWBI"
+  "F.N.B. Corp|FNB"
  ],
  "risks": [
-  "ESSA integration",
-  "Commercial credit",
-  "Interest-rate changes",
-  "Deposit competition"
+  "Dividends are non-cumulative: skipped payments are never made up",
+  "Ranks below deposits and all debt",
+  "The bank can redeem it at $25, capping price gains",
+  "Its price falls when long-term interest rates rise"
  ],
- "watch": "Watch merger savings, margins and loan quality.",
+ "watch": "Watch CNB Financial's capital ratios, earnings coverage of the preferred dividend and any redemption notice.",
  "updated": "2026-12"
 }

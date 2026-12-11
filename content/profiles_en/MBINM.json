@@ -1,6 +1,6 @@
 {
  "t": "MBINM",
- "what": "Merchants Bancorp is a bank holding company based in Carmel, Indiana. Its main businesses are multi-family and healthcare facility mortgage lending and servicing (including government-agency loans and low-income housing tax credit syndication), mortgage warehouse lending to mortgage companies, and community banking.",
+ "what": "MBINM is not Merchants Bancorp's common stock (MBIN): it is a listed depositary share, each representing 1/40th of a share of Merchants Bancorp's 8.25% Fixed-Rate Reset Series D Non-Cumulative Perpetual Preferred Stock. Merchants Bancorp is a bank holding company based in Carmel, Indiana. Its main businesses are multi-family and healthcare facility mortgage lending and servicing (including government-agency loans and low-income housing tax credit syndication), mortgage warehouse lending to mortgage companies, and community banking.",
  "customers": "Apartment developers, mortgage companies, healthcare facility owners and local customers.",
  "money": [
   [
@@ -31,11 +31,16 @@
   "Walker & Dunlop|WD"
  ],
  "risks": [
-  "Multi-family credit quality",
-  "Mortgage market volumes",
-  "Deposit costs",
-  "Concentration in specialized lending"
+  "Dividends are non-cumulative: a skipped dividend is never paid",
+  "Ranks behind deposits and debt if the bank fails",
+  "Prices fall when interest rates rise; the rate resets later",
+  "Merchants Bancorp can redeem the preferred shares"
  ],
- "watch": "Loan growth, credit quality, fee income and capital.",
- "updated": "2026-12"
+ "watch": "Merchants Bancorp's capital ratios, multi-family credit quality and any redemption notice.",
+ "updated": "2026-12",
+ "opportunities": [
+  "An 8.25% dividend until its reset date",
+  "Ranks ahead of Merchants Bancorp's common stock",
+  "A profitable bank with strong fee income behind the dividends"
+ ]
 }

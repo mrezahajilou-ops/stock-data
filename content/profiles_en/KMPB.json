@@ -1,6 +1,6 @@
 {
  "t": "KMPB",
- "what": "Kemper is an insurance company that sells specialty auto insurance, mainly non-standard auto coverage through independent agents, and life and health insurance through career agents.",
+ "what": "KMPB is a listed debt security, not a share: Kemper Corporation's 5.875% Fixed-Rate Reset Junior Subordinated Debentures due 2062, which pay interest that resets periodically and rank behind Kemper's senior debt but ahead of its common stock (KMPR). Kemper is an insurance company that sells specialty auto insurance, mainly non-standard auto coverage through independent agents, and life and health insurance through career agents.",
  "customers": "Drivers who may not qualify for standard insurance, and individuals buying life insurance.",
  "money": [
   [
@@ -27,11 +27,16 @@
   "Horace Mann|HMN"
  ],
  "risks": [
-  "Auto claim costs and repair inflation",
-  "Regulators limiting rate increases",
-  "Catastrophe losses",
-  "Leadership changes"
+  "Kemper can defer interest payments under the debenture terms",
+  "Junior subordinated: paid after senior debt if Kemper fails",
+  "Prices fall when interest rates rise; the rate resets later",
+  "Kemper can redeem the debentures"
  ],
- "watch": "Combined ratio, policy growth, reserve development and buybacks.",
- "updated": "2026-12"
+ "watch": "Kemper's capital, combined ratio, interest coverage and any redemption or deferral notice.",
+ "updated": "2026-12",
+ "opportunities": [
+  "A 5.875% fixed rate until its first reset date",
+  "Ranks ahead of Kemper's common stock",
+  "An established insurer behind the payments"
+ ]
 }

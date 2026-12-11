@@ -1,6 +1,6 @@
 {
  "t": "DRTS",
- "what": "Alpha Tau Medical is an Israeli company developing Alpha DaRT, a radiation therapy that places small seeds releasing short-range alpha particles directly inside solid tumors. It has FDA Breakthrough Device Designation for some skin and oral cancers and is testing the therapy in other tumor types.",
+ "what": "Alpha Tau Medical is an Israeli company developing Alpha DaRT, a radiation therapy that places small seeds releasing short-range alpha particles directly inside solid tumors. It has completed enrollment in its US pivotal ReSTART trial in recurrent cutaneous squamous cell carcinoma and has begun a modular pre-market approval application to the FDA, and is testing the therapy in pancreatic, prostate and brain cancers. It holds FDA Breakthrough Device Designation for recurrent glioblastoma and recurrent oral cavity cancer.",
  "customers": "No meaningful sales yet; future customers would be cancer centers.",
  "money": [
   [
@@ -25,6 +25,11 @@
   "Need for funding",
   "Adoption by radiation oncologists"
  ],
- "watch": "Watch US pivotal trial results and FDA decisions.",
- "updated": "2026-12"
+ "watch": "ReSTART trial results and progress of the FDA application.",
+ "updated": "2026-12",
+ "opportunities": [
+  "FDA approval in recurrent skin squamous cell carcinoma",
+  "Results in pancreatic cancer and other internal tumors",
+  "Use alongside chemotherapy and immunotherapy"
+ ]
 }

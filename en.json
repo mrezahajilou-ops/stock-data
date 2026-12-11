@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "nasdaq-rebound-midmorning-dec11",
+   "t": "2026-12-11T15:55:00Z",
+   "text": "Nasdaq +0.8%, S&P 500 +0.5%, Dow +201 points (0.4%) as tech recovers from the AI-funding sell-off; $MU up almost 5%, $META +3%, $AMZN +1%",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+  },
+  {
    "id": "us-morning-waver-dec11",
    "t": "2026-12-11T15:27:00Z",
    "text": "Stocks waver in morning trade: Dow -0.1%, S&P 500 +0.3%, Nasdaq +0.2% as falling oil prices offset AI-financing and Fed worries",
@@ -13,6 +20,13 @@
    "text": "Fed's Goolsbee says he supported this week's rate hike; inflation is \"at best stalled out, maybe going wrong way\"",
    "src": "Reuters via FXStreet",
    "url": "https://www.fxstreet.com/news/feds-goolsbee-inflation-at-best-stalled-out-maybe-going-wrong-way-202612111459"
+  },
+  {
+   "id": "sfix-q1-beat-dec11",
+   "t": "2026-12-11T14:45:00Z",
+   "text": "$SFIX Stitch Fix jumps 18% after beating fiscal Q1 estimates and guiding Q2 sales above forecasts",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html"
   },
   {
    "id": "us-open-dec11",
@@ -2941,5 +2955,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-11T15:31:01Z"
+ "updated": "2026-12-11T16:01:03Z"
 }

@@ -1,7 +1,7 @@
 {
  "t": "QUIT",
- "what": "Achieve Life Sciences is a late-stage specialty pharma company focused only on nicotine dependence. Its drug candidate is cytisinicline, a plant-based treatment to help people quit smoking and potentially vaping. As of its latest annual report, cytisinicline was not yet approved by the FDA.",
- "customers": "No approved products as of its last annual report; future smokers and vapers trying to quit, through doctors.",
+ "what": "Achieve Life Sciences is a late-stage specialty pharma company focused only on nicotine dependence. Its drug candidate is cytisinicline, a plant-based treatment to help people quit smoking and potentially vaping. In June 2026 the FDA issued a Complete Response Letter that cited problems at a former third-party manufacturer and unfinished labeling, but no deficiencies in efficacy or safety; Achieve planned to resubmit in the fourth quarter of 2026, which could allow approval in the first half of 2027.",
+ "customers": "No approved products yet; future smokers and vapers trying to quit, through doctors.",
  "money": [
   [
    "Product sales",
@@ -20,13 +20,16 @@
   ]
  ],
  "moat": "A smoking-cessation drug with a long history of use in Europe and late-stage US trial data.",
- "rivals": [],
+ "rivals": [
+  "Pfizer (Chantix)|PFE",
+  "GSK (Zyban)|GSK"
+ ],
  "risks": [
-  "FDA approval decision",
+  "Timing and outcome of the FDA resubmission",
   "Launch costs and uptake",
   "Debt and need for financing",
-  "Reliance on plant-sourced supply"
+  "Reliance on plant-sourced supply and new manufacturers"
  ],
- "watch": "Watch the FDA decision, launch plans and vaping trial results.",
+ "watch": "Watch the NDA resubmission, the new FDA decision date and launch preparations.",
  "updated": "2026-12"
 }

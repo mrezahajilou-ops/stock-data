@@ -273,3 +273,34 @@ def apply(url, doc, lang, sd, seg=None, name_of=None):
     except Exception as ex:
         print('divhist failed on', url, ex)
         return doc
+
+
+# ---------------------------------------------------------------- dividend tab title (Dec 2026, branch seo-1215)
+TITLE = {
+ 'en': '{nm} ({t}) Dividend History: {n} Years, {y} Yield',
+ 'es': '{nm} ({t}): historial de dividendos, {n} años, {y}',
+ 'de': '{nm} ({t}) Dividenden-Historie: {n} Jahre, {y} Rendite',
+ 'pt': '{nm} ({t}): histórico de dividendos, {n} anos, DY {y}',
+ 'it': '{nm} ({t}): storico dividendi, {n} anni, rendimento {y}',
+ 'fr': '{nm} ({t}) : historique des dividendes, {n} ans, {y}',
+ 'tr': '{nm} ({t}) temettü geçmişi: {n} yıl, {y} verim',
+ 'id': 'Riwayat dividen {nm} ({t}): {n} tahun, yield {y}',
+ 'vi': 'Lịch sử cổ tức {nm} ({t}): {n} năm, tỷ suất {y}',
+ 'ja': '{nm}（{t}）配当履歴：{n}年連続、利回り{y}',
+ 'ko': '{nm}({t}) 배당 내역: {n}년 연속, 수익률 {y}',
+}
+
+
+def title(t, nm, lang, yld, max_len=62):
+    """'<Name> (<T>) Dividend History: <years paid in a row> Years, <yield> Yield' in the site language, or None when the
+    facts are missing or the title would be longer than max_len (the caller then keeps its current title).
+    yld is the yield already formatted by the site (e.g. '2.8%', '2,8 %')."""
+    try:
+        load(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        f = facts(t)
+        if not f or not f.get('paid_years') or not yld or yld in ('—', '-', 'n/a'):
+            return None
+        s = TITLE.get(lang, TITLE['en']).format(nm=nm, t=t, n=f['paid_years'], y=yld)
+        return s if len(s) <= max_len else None
+    except Exception:
+        return None

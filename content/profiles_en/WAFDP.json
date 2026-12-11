@@ -1,6 +1,6 @@
 {
  "t": "WAFDP",
- "what": "WaFd (formerly Washington Federal) is a bank holding company based in Seattle. WaFd Bank, founded in 1917, provides lending, deposits and insurance in nine western states, including Washington, Oregon, Idaho, Utah, Nevada, Arizona, New Mexico and Texas, and expanded in California by acquiring Luther Burbank in 2024.",
+ "what": "WAFDP is not WaFd's common stock (WAFD): it is a listed depositary share, each representing 1/40th of a share of WaFd's 4.875% Non-Cumulative Perpetual Preferred Stock, Series A, with a $25 liquidation preference. WaFd (formerly Washington Federal) is a bank holding company based in Seattle. WaFd Bank, founded in 1917, provides lending, deposits and insurance in nine western states, including Washington, Oregon, Idaho, Utah, Nevada, Arizona, New Mexico and Texas, and expanded in California by acquiring Luther Burbank in 2024.",
  "customers": "Consumers, businesses and commercial real estate owners and developers in the western US.",
  "money": [
   [
@@ -27,11 +27,16 @@
   "U.S. Bancorp|USB"
  ],
  "risks": [
-  "Interest rate changes affect margins on fixed-rate mortgages",
-  "Commercial real estate loans",
-  "Deposit competition",
-  "Shift toward commercial banking takes time"
+  "Dividends are non-cumulative: a skipped dividend is never paid",
+  "Ranks behind deposits and debt if the bank fails",
+  "A fixed 4.875% rate makes the price fall when interest rates rise",
+  "WaFd can redeem the preferred shares"
  ],
- "watch": "Net interest margin, commercial loan growth, credit quality and buybacks.",
- "updated": "2026-12"
+ "watch": "WaFd's capital ratios, credit quality and any redemption notice.",
+ "updated": "2026-12",
+ "opportunities": [
+  "A fixed 4.875% dividend",
+  "Ranks ahead of WaFd's common stock",
+  "A conservatively run bank behind the dividends"
+ ]
 }

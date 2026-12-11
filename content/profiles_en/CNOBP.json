@@ -1,6 +1,6 @@
 {
  "t": "CNOBP",
- "what": "ConnectOne Bancorp is the holding company of ConnectOne Bank, a commercial bank based in Englewood Cliffs, New Jersey, serving the New York metro area. In June 2025 it acquired The First of Long Island Corporation, adding branches on Long Island.",
+ "what": "CNOBP is not ConnectOne's common stock (CNOB): it is a listed depositary share, each representing 1/40th of a share of ConnectOne's 5.25% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series A, with a $25 liquidation preference. ConnectOne Bancorp is the holding company of ConnectOne Bank, a commercial bank based in Englewood Cliffs, New Jersey, serving the New York metro area. In June 2025 it acquired The First of Long Island Corporation, adding branches on Long Island.",
  "customers": "Businesses, real estate investors and households in New Jersey, New York and Long Island.",
  "money": [
   [
@@ -26,11 +26,16 @@
   "Dime Community|DCOM"
  ],
  "risks": [
-  "Commercial real estate concentration",
-  "Interest-rate changes",
-  "Integration of First of Long Island",
-  "Deposit competition"
+  "Dividends are non-cumulative: a skipped dividend is never paid",
+  "Ranks behind deposits and debt if the bank fails",
+  "Prices fall when interest rates rise; the rate resets later",
+  "ConnectOne can redeem the preferred shares"
  ],
- "watch": "Watch merger savings and credit quality.",
- "updated": "2026-12"
+ "watch": "ConnectOne's capital ratios, credit quality and any redemption notice.",
+ "updated": "2026-12",
+ "opportunities": [
+  "A 5.25% dividend until its reset date",
+  "Ranks ahead of ConnectOne's common stock",
+  "A larger, more diversified bank after the First of Long Island merger"
+ ]
 }

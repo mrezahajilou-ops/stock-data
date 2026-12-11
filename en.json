@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "us-futures-up-dec11",
+   "t": "2026-12-11T12:55:00Z",
+   "text": "US stock futures tick higher after Thursday's rout: Dow futures +87 points (0.2%), S&P 500 futures +0.2%, Nasdaq-100 futures +0.4%",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+  },
+  {
    "id": "trump-fed-killing-market-dec11",
    "t": "2026-12-11T12:20:00Z",
    "text": "Trump on Truth Social: \"THE FED IS KILLING THE MARKET!!!\" — blames the rate hike as global stocks slide and oil plunges to multi-month lows",
@@ -48,6 +55,13 @@
    "text": "Europe's STOXX 600 slides about 2% to 634.46, a two-week low, led by energy and banks; on track to lose over 3% this week",
    "src": "Reuters",
    "url": "https://kfgo.com/2026/12/11/european-shares-head-for-weekly-loss-as-hawkish-fed-outlook-ai-concerns-weigh/"
+  },
+  {
+   "id": "oil-lowest-since-aug-dec11",
+   "t": "2026-12-11T08:52:00Z",
+   "text": "Oil hits lowest since August: Brent -4.6% to $86.06, WTI -4.8% to $77.98 as political developments in Washington and Israel ease Middle East supply fears",
+   "src": "Yahoo Finance",
+   "url": "https://uk.finance.yahoo.com/news/brent-wti-fall-lowest-levels-100356637.html"
   },
   {
    "id": "asia-close-dec11",
@@ -2885,5 +2899,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-11T12:30:49Z"
+ "updated": "2026-12-11T13:01:07Z"
 }

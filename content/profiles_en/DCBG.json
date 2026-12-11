@@ -1,6 +1,6 @@
 {
  "t": "DCBG",
- "what": "Dime Community Bancshares is the holding company of Dime Community Bank, founded in 1910 and based in Hauppauge, New York. It operates branches on Long Island and in New York City, focusing on business lending, commercial real estate and deposits from businesses and local households.",
+ "what": "DCBG is not Dime's common stock (DCOM): it is a listed debt security, Dime Commercial Bancshares' fixed-to-floating rate subordinated notes due 2034, which moved to the New York Stock Exchange under this ticker in April 2026. Dime Commercial Bancshares, formerly Dime Community Bancshares, is the holding company of Dime Commercial Bank (renamed from Dime Community Bank in 2026), founded in 1910 and based in Hauppauge, New York. It operates branches on Long Island and in New York City, focusing on business lending, commercial real estate and deposits from businesses and local households.",
  "customers": "Small and mid-sized businesses, real estate investors and households in the New York metro area.",
  "money": [
   [
@@ -26,11 +26,16 @@
   "Flushing Financial"
  ],
  "risks": [
-  "Exposure to New York rent-regulated multifamily loans",
-  "Interest-rate changes squeezing margins",
-  "Competition for deposits",
-  "Commercial real estate credit"
+  "Subordinated: paid after deposits and senior debt if the bank fails",
+  "Interest becomes floating later, so income moves with short-term rates",
+  "Dime can redeem the notes",
+  "The bank's exposure to New York rent-regulated multifamily loans"
  ],
- "watch": "Watch deposit growth, net interest margin and multifamily loan credit.",
- "updated": "2026-12"
+ "watch": "Dime's capital ratios, credit quality and any redemption notice.",
+ "updated": "2026-12",
+ "opportunities": [
+  "A fixed rate until the switch to floating",
+  "Ranks ahead of Dime's preferred and common stock",
+  "A growing business-banking franchise behind the payments"
+ ]
 }

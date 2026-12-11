@@ -1,6 +1,6 @@
 {
  "t": "MGTX",
- "what": "MeiraGTx is a clinical-stage genetic medicines company that makes its own viral vectors and uses targeted local delivery of small gene-therapy doses. Its late-stage programs target radiation-induced dry mouth (xerostomia), Parkinson's disease and AIPL1-associated retinal dystrophy, and it has partnered retinal programs such as bota-vec.",
+ "what": "MeiraGTx is a clinical-stage genetic medicines company that makes its own viral vectors and uses targeted local delivery of small gene-therapy doses. In May 2026 it bought back all rights to bota-vec for X-linked retinitis pigmentosa from Johnson & Johnson; it planned to file for EU approval in December 2026 and a full US BLA in the first quarter of 2027. Its AAV2-hAQP1 for radiation-induced dry mouth (xerostomia) has FDA Breakthrough designation, with pivotal Phase 2 data due mid-2027; it develops AAV-GAD for Parkinson's disease with Hologen AI, and licensed its AIPL1 retinal program to Eli Lilly.",
  "customers": "No approved products; revenue comes from partners and service agreements.",
  "money": [
   [
@@ -16,16 +16,16 @@
  ],
  "moat": "In-house vector manufacturing and a riboswitch technology for controlling gene expression.",
  "rivals": [
-  "REGENXBIO",
+  "REGENXBIO|RGNX",
   "uniQure|QURE",
   "AbbVie|ABBV"
  ],
  "risks": [
+  "Regulatory review of bota-vec",
   "Clinical trial results",
-  "Need for funding",
-  "Manufacturing scale-up",
-  "Regulatory approvals"
+  "Cash burn ahead of a first launch",
+  "Manufacturing scale-up"
  ],
- "watch": "Watch approval filings for AIPL1 retinal dystrophy and Parkinson's trial progress.",
+ "watch": "Watch the bota-vec EU and US filings, AQUAx2 data in mid-2027 and cash runway.",
  "updated": "2026-12"
 }

@@ -1,6 +1,6 @@
 {
  "t": "UZD",
- "what": "Array Digital Infrastructure (formerly US Cellular) leases space on its cell towers to wireless carriers after selling its wireless operations to T-Mobile in 2025. It owned 4,450 towers in 19 states at the end of 2025 and holds stakes in wireless operators and spectrum licenses. TDS owns most of it.",
+ "what": "UZD is a listed note, not a share: Array Digital Infrastructure's 6.250% Senior Notes due 2069, which pay fixed interest and rank ahead of the company's shares. Array Digital Infrastructure (formerly US Cellular) leases space on its cell towers to wireless carriers after selling its wireless operations to T-Mobile in 2025. It owned 4,450 towers in 19 states at the end of 2025 and holds stakes in wireless operators and spectrum licenses. TDS owns most of it.",
  "customers": "Wireless carriers such as T-Mobile, Verizon and AT&T renting tower space.",
  "money": [
   [
@@ -21,11 +21,11 @@
   "Crown Castle|CCI"
  ],
  "risks": [
-  "Depends on a few large carriers",
-  "Spectrum sales and timing",
-  "Tower growth depends on carrier spending",
+  "Long maturity (2069): prices fall when interest rates rise",
+  "The company can redeem the notes early",
+  "Depends on a few large carriers for tower rent",
   "Controlled by TDS"
  ],
- "watch": "Tower tenant additions, spectrum sales, distributions to shareholders and costs.",
+ "watch": "Interest coverage, debt levels, tower tenant additions and spectrum sales.",
  "updated": "2026-12"
 }

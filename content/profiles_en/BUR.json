@@ -1,6 +1,6 @@
 {
  "t": "BUR",
- "what": "Burford Capital is a global finance firm for the legal industry. Its main business is funding large commercial lawsuits and arbitrations, paying legal fees in return for a share of any award or settlement, and buying stakes in claims. It manages a $7.5 billion legal finance portfolio and also earns asset management income from private funds. Its largest single asset is its interest in claims over Argentina's 2012 nationalization of YPF.",
+ "what": "Burford Capital is a global finance firm for the legal industry. Its main business is funding large commercial lawsuits and arbitrations, paying legal fees in return for a share of any award or settlement, and buying stakes in claims. It manages a $7.5 billion legal finance portfolio and also earns asset management income from private funds. Its largest case, the claims over Argentina's 2012 nationalization of YPF, suffered a major setback: on 27 March 2026 the US Second Circuit overturned the $16.1 billion judgment against Argentina, and in June 2026 it refused a rehearing by the full court.",
  "customers": "Companies and large law firms pursuing major commercial claims, usually needing at least $5 million.",
  "money": [
   [
@@ -24,11 +24,11 @@
   "Omni Bridgeway"
  ],
  "risks": [
-  "Losing or delays in big cases",
-  "Difficulty collecting from Argentina",
+  "The YPF reversal and possible write-downs of that asset",
+  "Losing or delays in other big cases",
   "Fair-value estimates moving earnings sharply",
   "New rules on litigation funding"
  ],
- "watch": "Watch YPF case developments, new commitments and realized cash.",
+ "watch": "Watch any further YPF appeals, new commitments and realized cash from the rest of the portfolio.",
  "updated": "2026-12"
 }

@@ -1,11 +1,25 @@
 {
  "items": [
   {
+   "id": "europe-worst-3wk-dec11",
+   "t": "2026-12-11T16:35:00Z",
+   "text": "Europe's Stoxx 600 sinks 1.6%, its biggest drop in three weeks, led by banks and energy on AI funding-crunch fears; index down almost 3% this week",
+   "src": "Bloomberg",
+   "url": "https://bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears"
+  },
+  {
    "id": "nasdaq-rebound-midmorning-dec11",
    "t": "2026-12-11T15:55:00Z",
    "text": "Nasdaq +0.8%, S&P 500 +0.5%, Dow +201 points (0.4%) as tech recovers from the AI-funding sell-off; $MU up almost 5%, $META +3%, $AMZN +1%",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+  },
+  {
+   "id": "airlines-oil-drop-dec11",
+   "t": "2026-12-11T15:30:00Z",
+   "text": "Airlines rally as oil slides: $UAL +5%, $AAL +5%, $JBLU +5%, $LUV +4%, $DAL +4% after the House backs a resolution to halt US-Israeli military action against Iran without congressional approval",
+   "src": "Investing.com via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/airline-stocks-rise-oil-prices-125524544.html"
   },
   {
    "id": "us-morning-waver-dec11",
@@ -2955,5 +2969,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-11T16:01:03Z"
+ "updated": "2026-12-11T16:30:44Z"
 }

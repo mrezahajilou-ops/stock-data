@@ -1,147 +1,141 @@
 [
 {
 "t": "SPCX",
-"mcap": 1874458413117,
+"mcap": 1890076636382,
 "why": "no usable annual data",
 "cik": 1181412
 },
 {
 "t": "ANT",
-"mcap": 1568510556048,
+"mcap": 1534271682553,
 "why": "no usable annual data",
 "cik": 2130357
 },
 {
 "t": "SKHY",
-"mcap": 976461110350,
+"mcap": 907947753350,
 "why": "no usable annual data",
 "cik": 2120882
 },
 {
 "t": "IBN",
-"mcap": 134216310125,
+"mcap": 132569484234,
 "why": "no companyfacts file",
 "cik": 1103838
 },
 {
 "t": "CNI",
-"mcap": 75064449000,
+"mcap": 72977493000,
 "why": "no usable annual data",
 "cik": 16868
 },
 {
 "t": "BN",
-"mcap": 74317574521,
+"mcap": 71678143675,
 "why": "no usable annual data",
 "cik": 2161815
 },
 {
 "t": "HONA",
-"mcap": 54367789556,
+"mcap": 51860067733,
 "why": "no usable annual data",
 "cik": 2089271
 },
 {
 "t": "VYLR",
-"mcap": 47124939978,
+"mcap": 46003870888,
 "why": "no usable annual data",
 "cik": 2128626
 },
 {
 "t": "BIP",
-"mcap": 37173033149,
+"mcap": 37671946887,
 "why": "no usable annual data",
 "cik": 2155396
 },
 {
 "t": "OXY.WS",
-"mcap": 31956636050,
+"mcap": 30816756041,
 "why": "not in SEC ticker map",
 "cik": null
 },
 {
 "t": "BSP",
-"mcap": 30227799295,
+"mcap": 28748396419,
 "why": "no usable annual data",
 "cik": 2004711
 },
 {
 "t": "CBRS",
-"mcap": 25768076718,
+"mcap": 24407257880,
 "why": "no usable annual data",
 "cik": 2021728
 },
 {
 "t": "ARXS",
-"mcap": 22836874237,
+"mcap": 22470760636,
 "why": "no usable annual data",
 "cik": 2093536
 },
 {
 "t": "CIB",
-"mcap": 19077399982,
+"mcap": 18692539561,
 "why": "no usable annual data",
 "cik": 2058897
 },
 {
 "t": "LEN.B",
-"mcap": 18299286384,
+"mcap": 17495183576,
+"why": "not in SEC ticker map",
+"cik": null
+},
+{
+"t": "SKYD.WS",
+"mcap": 15082224880,
 "why": "not in SEC ticker map",
 "cik": null
 },
 {
 "t": "MAIR",
-"mcap": 15351894721,
+"mcap": 14771684276,
 "why": "no usable annual data",
 "cik": 2098430
 },
 {
-"t": "SKYD.WS",
-"mcap": 14830013762,
-"why": "not in SEC ticker map",
-"cik": null
-},
-{
 "t": "QNT",
-"mcap": 14605263252,
+"mcap": 13746039429,
 "why": "no usable annual data",
 "cik": 2110105
 },
 {
-"t": "PS",
-"mcap": 13672000000,
-"why": "no usable annual data",
-"cik": 2026053
-},
-{
 "t": "MKC.V",
-"mcap": 13052317876,
+"mcap": 12979670467,
 "why": "not in SEC ticker map",
 "cik": null
 },
 {
+"t": "PS",
+"mcap": 12592000000,
+"why": "no usable annual data",
+"cik": 2026053
+},
+{
 "t": "CET",
-"mcap": 12822495096,
+"mcap": 12585310400,
 "why": "no companyfacts file",
 "cik": 18748
 },
 {
-"t": "JAN",
-"mcap": 11892906181,
-"why": "no usable annual data",
-"cik": 2100805
-},
-{
 "t": "SMDS",
-"mcap": 11577059707,
+"mcap": 12188879692,
 "why": "no companyfacts file",
 "cik": 2145470
 },
 {
-"t": "INIO",
-"mcap": 10972500000,
+"t": "JAN",
+"mcap": 11719262260,
 "why": "no usable annual data",
-"cik": 2109150
+"cik": 2100805
 },
 {
 "t": "MOG.B",
@@ -150,22 +144,34 @@
 "cik": null
 },
 {
+"t": "INIO",
+"mcap": 9687000000,
+"why": "no usable annual data",
+"cik": 2109150
+},
+{
 "t": "UHAL.B",
-"mcap": 9513751614,
+"mcap": 9240211855,
 "why": "not in SEC ticker map",
 "cik": null
 },
 {
 "t": "PAYP",
-"mcap": 9161746617,
+"mcap": 8951832245,
 "why": "no usable annual data",
 "cik": 2080845
 },
 {
 "t": "EMP",
-"mcap": 8624779534,
+"mcap": 8663005704,
 "why": "no usable annual data",
 "cik": 66901
+},
+{
+"t": "EAI",
+"mcap": 8653449161,
+"why": "no usable annual data",
+"cik": 7323
 },
 {
 "t": "ENJ",
@@ -174,14 +180,8 @@
 "cik": 71508
 },
 {
-"t": "EAI",
-"mcap": 8620001263,
-"why": "no usable annual data",
-"cik": 7323
-},
-{
 "t": "CIG.C",
-"mcap": 8330647096,
+"mcap": 8270263498,
 "why": "not in SEC ticker map",
 "cik": null
 },
@@ -193,7 +193,7 @@
 },
 {
 "t": "MBGL",
-"mcap": 7252996593,
+"mcap": 7037590266,
 "why": "no usable annual data",
 "cik": 2090312
 },
@@ -270,12 +270,6 @@
 "cik": 1657677
 },
 {
-"t": "GEF.B",
-"mcap": 4232018769,
-"why": "not in SEC ticker map",
-"cik": null
-},
-{
 "t": "OXLCN",
 "mcap": 4208064000,
 "why": "no usable annual data",
@@ -300,34 +294,28 @@
 "cik": 71508
 },
 {
+"t": "GEF.B",
+"mcap": 4038153267,
+"why": "not in SEC ticker map",
+"cik": null
+},
+{
 "t": "ELC",
-"mcap": 3827614059,
+"mcap": 3853202565,
 "why": "no usable annual data",
 "cik": 1348952
 },
 {
-"t": "FRVO",
-"mcap": 3785117518,
-"why": "no usable annual data",
-"cik": 1853868
-},
-{
-"t": "AYA",
-"mcap": 3503947053,
-"why": "no companyfacts file",
-"cik": 1826836
-},
-{
 "t": "MSGR",
-"mcap": 3464214556,
+"mcap": 3509075929,
 "why": "no usable annual data",
 "cik": 2132873
 },
 {
-"t": "PDI",
-"mcap": 3425138100,
+"t": "FRVO",
+"mcap": 3484196250,
 "why": "no usable annual data",
-"cik": 1510599
+"cik": 1853868
 },
 {
 "t": "NE.WS",
@@ -336,165 +324,159 @@
 "cik": null
 },
 {
+"t": "PDI",
+"mcap": 3357072900,
+"why": "no usable annual data",
+"cik": 1510599
+},
+{
+"t": "AYA",
+"mcap": 3240069559,
+"why": "no companyfacts file",
+"cik": 1826836
+},
+{
+"t": "VGNT",
+"mcap": 3100162234,
+"why": "no usable annual data",
+"cik": 2078008
+},
+{
 "t": "VVVV",
-"mcap": 3240905522,
+"mcap": 3089444284,
 "why": "no usable annual data",
 "cik": 1907709
 },
 {
 "t": "XE",
-"mcap": 3202934830,
+"mcap": 3064824768,
 "why": "no usable annual data",
 "cik": 2088896
 },
 {
-"t": "VGNT",
-"mcap": 3184467377,
-"why": "no usable annual data",
-"cik": 2078008
-},
-{
 "t": "VCRE",
-"mcap": 3074259475,
+"mcap": 3009508589,
 "why": "no usable annual data",
 "cik": 2124403
 },
 {
-"t": "EROK",
-"mcap": 2990755022,
-"why": "no usable annual data",
-"cik": 2104882
-},
-{
 "t": "CII",
-"mcap": 2984175169,
+"mcap": 2930620679,
 "why": "no usable annual data",
 "cik": 1278895
 },
 {
+"t": "EROK",
+"mcap": 2893430540,
+"why": "no usable annual data",
+"cik": 2104882
+},
+{
 "t": "CSQ",
-"mcap": 2942598760,
+"mcap": 2850443939,
 "why": "no usable annual data",
 "cik": 1275214
 },
 {
-"t": "LCLN",
-"mcap": 2883515390,
-"why": "no usable annual data",
-"cik": 1925283
-},
-{
-"t": "CLBK",
-"mcap": 2834296820,
-"why": "no usable annual data",
-"cik": 2115119
-},
-{
 "t": "NAN",
-"mcap": 2820606414,
+"mcap": 2805490624,
 "why": "no usable annual data",
 "cik": 1074769
 },
 {
-"t": "CSQR",
-"mcap": 2716133939,
+"t": "CLBK",
+"mcap": 2795212366,
 "why": "no usable annual data",
-"cik": 2105398
+"cik": 2115119
 },
 {
-"t": "IOND",
-"mcap": 2647124975,
+"t": "LCLN",
+"mcap": 2743337292,
 "why": "no usable annual data",
-"cik": 2007691
-},
-{
-"t": "BOBS",
-"mcap": 2612179190,
-"why": "no usable annual data",
-"cik": 2085187
-},
-{
-"t": "AGLT",
-"mcap": 2610707397,
-"why": "no usable annual data",
-"cik": 2074973
+"cik": 1925283
 },
 {
 "t": "BRVE",
-"mcap": 2593658359,
+"mcap": 2512775042,
 "why": "no usable annual data",
 "cik": 2131524
 },
 {
 "t": "GDV",
-"mcap": 2570371994,
+"mcap": 2506338165,
 "why": "no companyfacts file",
 "cik": 1260729
 },
 {
+"t": "BOBS",
+"mcap": 2499061042,
+"why": "no usable annual data",
+"cik": 2085187
+},
+{
+"t": "CSQR",
+"mcap": 2479846950,
+"why": "no usable annual data",
+"cik": 2105398
+},
+{
+"t": "IOND",
+"mcap": 2456791155,
+"why": "no usable annual data",
+"cik": 2007691
+},
+{
+"t": "AGLT",
+"mcap": 2454924445,
+"why": "no usable annual data",
+"cik": 2074973
+},
+{
 "t": "ACCV",
-"mcap": 2496375000,
+"mcap": 2430000000,
 "why": "no usable annual data",
 "cik": 2141406
 },
 {
 "t": "TOWN",
-"mcap": 2488487955,
+"mcap": 2425809398,
 "why": "not in SEC ticker map",
 "cik": null
 },
 {
 "t": "AERO",
-"mcap": 2431480311,
+"mcap": 2392815908,
 "why": "no usable annual data",
 "cik": 1561861
 },
 {
-"t": "BGR",
-"mcap": 2290050816,
-"why": "no companyfacts file",
-"cik": 1306550
-},
-{
 "t": "LYCA",
-"mcap": 2239481800,
+"mcap": 2337578143,
 "why": "no usable annual data",
 "cik": 1806540
 },
 {
-"t": "PURR",
-"mcap": 2181443638,
+"t": "BGR",
+"mcap": 2248697027,
+"why": "no companyfacts file",
+"cik": 1306550
+},
+{
+"t": "AVEX",
+"mcap": 2213386269,
 "why": "no usable annual data",
-"cik": 2078856
+"cik": 2096300
 },
 {
 "t": "XXI",
-"mcap": 2134292045,
+"mcap": 2061180592,
 "why": "no usable annual data",
 "cik": 2070457
 },
 {
 "t": "TRAX",
-"mcap": 2084508069,
+"mcap": 2006354773,
 "why": "no usable annual data",
 "cik": 2091349
-},
-{
-"t": "MFP",
-"mcap": 2082846568,
-"why": "no usable annual data",
-"cik": 2088281
-},
-{
-"t": "AVEX",
-"mcap": 2080912692,
-"why": "no usable annual data",
-"cik": 2096300
-},
-{
-"t": "COAG",
-"mcap": 2010350756,
-"why": "no usable annual data",
-"cik": 2114044
 }
 ]

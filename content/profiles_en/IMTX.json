@@ -1,6 +1,6 @@
 {
  "t": "IMTX",
- "what": "Immatics is a German-American biotech developing T-cell receptor (TCR) therapies for solid tumors. Its lead cell therapy, anzutresgene autoleucel (IMA203), targets PRAME, a protein found in many cancers, and is in late-stage trials in melanoma, alongside bispecific TCR molecules.",
+ "what": "Immatics is a German-American biotech developing T-cell receptor (TCR) therapies for solid tumors. Its lead cell therapy, anzutresgene autoleucel (anzu-cel, IMA203), targets PRAME, a protein found in many cancers; randomizations in its Phase 3 SUPRAME melanoma trial were on track to complete by the end of 2026, with topline final PFS data expected in the first half of 2027 and a BLA filing later in 2027. It also develops PRAME bispecific TCR molecules such as IMA402.",
  "customers": "No approved products; revenue comes from collaborations.",
  "money": [
   [
@@ -16,16 +16,16 @@
  ],
  "moat": "Proprietary discovery of cancer targets presented on cells, plus advanced PRAME programs.",
  "rivals": [
-  "Adaptimmune",
   "Iovance Biotherapeutics|IOVA",
-  "Autolus|AUTL"
+  "Autolus|AUTL",
+  "Immunocore|IMCR"
  ],
  "risks": [
-  "Phase 3 results",
+  "SUPRAME Phase 3 results and slower-than-modeled PFS events",
   "Manufacturing cost of cell therapies",
   "Need for funding",
   "Competition"
  ],
- "watch": "Watch Phase 3 melanoma data and filing plans.",
+ "watch": "Watch SUPRAME topline data in 1H 2027 and the BLA filing.",
  "updated": "2026-12"
 }

@@ -331,7 +331,8 @@ def block(rec, mk, est, fx, peer=None, today=None):
     # on the trailing operating profit and the latest balance sheet. Tax rate: the trailing one, else the last
     # reported year's effective rate, else 21% (as build.py).
     roic_t = None
-    t_op, t_end = t.get("op_income"), t.get("end")
+    # when the 10-K is the latest report the build passes no trailing row: the base period is then the fiscal year
+    t_op, t_end = t.get("op_income"), t.get("end") or base.get("end")
     if t_op is None and t_end:   # trailing period from an earnings release (no operating line yet): Yahoo's, same period
         od, ov = _ts_last(ts, "trailingOperatingIncome", fx)
         if od and ov is not None and abs(days(od, t_end)) <= 10:
@@ -362,6 +363,8 @@ def block(rec, mk, est, fx, peer=None, today=None):
     # the previous annual report when the trailing period is a fiscal year)
     sh_t = None
     t_sh = t.get("shares_diluted")
+    if not t_sh and hist and t_end and abs(days(hist[-1]["end"], t_end)) <= 10:
+        t_sh = hist[-1].get("sh")
     qsec = [(d_, (v_ or {}).get("sh")) for d_, v_ in (rec.get("q_sec") or {}).items()]
     if not t_sh and t_end:
         t_sh = next((v_ for d_, v_ in qsec if v_ and abs(days(d_, t_end)) <= 10), None)

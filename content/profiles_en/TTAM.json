@@ -1,37 +1,50 @@
 {
  "t": "TTAM",
- "what": "Titan America makes cement, ready-mix concrete, aggregates, concrete blocks and fly ash materials in Florida, the New York metro area, Virginia and the Carolinas. It is majority owned by Titan Cement of Greece.",
- "customers": "Contractors, builders and public infrastructure projects.",
+ "what": "Titan America produces cement, ready-mixed concrete, aggregates, concrete blocks and fly ash along the US East Coast, with operations in Florida and the Mid-Atlantic region. It is the US business of Titan Cement Group, which listed it in New York in 2025 and remains the majority owner. In 2026 it added Keystone Cement in Pennsylvania.",
+ "customers": "Homebuilders, commercial contractors, infrastructure and road builders, concrete producers and building-material dealers in Florida, Virginia, New Jersey, New York and neighbouring states.",
  "money": [
   [
-   "Florida",
-   "large",
-   "Cement, ready-mix and aggregates"
-  ],
-  [
-   "Mid-Atlantic",
-   "large",
-   "Cement imports, ready-mix and fly ash"
-  ],
-  [
    "Revenue",
-   "$1.66 billion",
-   "Year 2025; net income $185 million"
+   "$461.6 million",
+   "Third quarter of 2026, up 5.7%, including about $30 million from Keystone"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$95.0 million",
+   "Down 18.6% on higher energy costs, weather and a plant outage"
+  ],
+  [
+   "Florida",
+   "$249 million",
+   "External revenue, down from $263 million"
   ]
  ],
- "moat": "Cement plants and import terminals in fast-growing coastal markets.",
+ "moat": "Cement plants and import terminals that are expensive and slow to build, in growing East Coast markets, plus a vertically integrated chain from cement to concrete and blocks. Cement is a heavy product that travels short distances, so local capacity is a durable advantage.",
  "rivals": [
-  "CRH|CRH",
   "Vulcan Materials|VMC",
-  "Eagle Materials|EXP",
-  "Heidelberg Materials"
+  "Martin Marietta Materials|MLM",
+  "CRH|CRH",
+  "Knife River|KNF",
+  "Heidelberg Materials|HDELY"
  ],
  "risks": [
-  "Housing and construction cycles",
-  "Energy costs",
-  "Florida market concentration",
-  "Imports affect prices"
+  "Third-quarter net income fell to $39.8 million from $57.4 million, and full-year EBITDA margin is expected to fall 2.5 to 3 points",
+  "Florida, its largest market, is weakening",
+  "Energy costs and plant reliability affect margins directly, as the Roanoke outage showed",
+  "Construction demand depends on interest rates and housing starts"
  ],
- "watch": "Cement prices and volumes, Florida construction and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "The Keystone Cement acquisition adds capacity in the Mid-Atlantic, and integration is on schedule",
+  "Nine-month operating cash flow rose to $220.3 million",
+  "Infrastructure spending supports long-term demand for cement and aggregates"
+ ],
+ "watch": "Florida demand, energy costs, the Keystone integration and margin recovery.",
+ "updated": "2026-12",
+ "view": [
+  "Titan America’s third quarter of 2026 combined higher revenue with lower profits. Revenue rose 5.7% to $461.6 million, of which about $30 million came from the newly acquired Keystone Cement operations. Weaker markets, higher energy costs, bad weather and an unplanned maintenance outage at the Roanoke cement plant cut gross profit 18.9% to $103.5 million and operating income 29.9% to $60.7 million. Net income fell to $39.8 million, or $0.22 a share, from $57.4 million.",
+  "Florida, the biggest region, was weaker: external revenue fell to $249 million from $263 million and its adjusted EBITDA to $61 million from $81 million. Group adjusted EBITDA fell 18.6% to $95.0 million. Over nine months net income was $116.1 million against $141.9 million, operating cash flow rose to $220.3 million, and free cash flow fell to $67.4 million after $153 million of capital spending. Management now expects mid-single-digit revenue growth for 2026 and an adjusted EBITDA margin 2.5 to 3 points lower than in 2025.",
+  "Early December 2026 found the shares near $10.29, a market value of about $1.9 billion, or about 12 times trailing earnings of $0.86 a share and about 1.1 times trailing revenue of $1.74 billion. The dividend yields about 1.6%. Debt of about $580 million against cash of $70 million brings the enterprise value to about $2.4 billion, roughly 6.8 times trailing EBITDA, a lower multiple than the larger US aggregates producers command."
+ ],
+ "bull": "East Coast construction recovers, Keystone adds earnings and margins rebound as energy costs ease.",
+ "bear": "Florida keeps weakening, costs stay high and margins keep falling."
 }

@@ -1,41 +1,50 @@
 {
  "t": "DAO",
- "what": "Youdao, controlled by NetEase, is a Chinese education technology company. It offers the Youdao Dictionary app, online courses, AI-powered learning devices such as dictionary pens, and an online advertising business.",
- "customers": "Students, parents and adult learners in China, and advertisers.",
+ "what": "Youdao is a Chinese education and internet company controlled by NetEase. It runs online learning services and courses, sells AI-powered learning devices such as dictionary pens, and operates an online marketing business that places advertising for clients across NetEase and third-party apps. It is listed in New York through American depositary shares.",
+ "customers": "Students and parents in China who buy courses and learning devices, and advertisers, including game and app companies, that use its marketing services.",
  "money": [
   [
-   "Learning services",
-   "the largest part",
-   "Online courses and learning content"
+   "Revenue",
+   "US$213.1 million",
+   "Third quarter of 2026, RMB1.43 billion, down 12.3%"
   ],
   [
    "Online marketing",
-   "large",
-   "Advertising services"
+   "US$100.6 million",
+   "Down 8.8%; learning services fell 5.2% to US$90.9 million"
   ],
   [
    "Smart devices",
-   "smaller",
-   "Dictionary pens and other devices"
-  ],
-  [
-   "Revenue",
-   "$845 million",
-   "Year 2025, up from $771 million in 2024; net income $15 million"
+   "US$21.7 million",
+   "Down 40.9% on weaker demand for learning devices"
   ]
  ],
- "moat": "A widely used dictionary app and AI language technology from NetEase.",
+ "moat": "The Youdao dictionary and translation brand, a large user base in Chinese education, and NetEase as parent, supplier of advertising traffic and lender. China’s education market is crowded and tightly regulated, and much of the advertising business depends on traffic it does not own.",
  "rivals": [
-  "New Oriental|EDU",
+  "Gaotu Techedu|GOTU",
   "TAL Education|TAL",
-  "Gaotu|GOTU"
+  "New Oriental Education|EDU",
+  "Baidu|BIDU",
+  "iFlytek|private"
  ],
  "risks": [
-  "Chinese education regulation",
-  "Competition",
-  "Consumer spending in China",
-  "Advertising market"
+  "Revenue fell 12.3% in the third quarter of 2026, with every segment lower",
+  "Shareholders’ equity is negative, at about minus $270 million, and the company relies on loans from NetEase",
+  "Smart-device sales fell 40.9% as demand weakened and memory costs rose",
+  "Chinese education rules and the advertising market can change quickly"
  ],
- "watch": "Profitability, AI products and advertising growth.",
- "updated": "2026-12"
+ "opportunities": [
+  "Operating profit for the ninth consecutive quarter, up 19.2% to RMB33.7 million",
+  "Gross margin improved to 43.6% from 42.2%, helped by higher-margin AI products",
+  "Management expects learning services and online marketing to return to growth"
+ ],
+ "watch": "Revenue trend in learning services and online marketing, smart-device demand, operating margin and NetEase’s financing.",
+ "updated": "2026-12",
+ "view": [
+  "Youdao’s third quarter of 2026 showed costs falling faster than revenue. Net revenue fell 12.3% to RMB1.43 billion (US$213.1 million): online marketing slipped 8.8% to RMB674.3 million, learning services 5.2% to RMB609.4 million, and smart devices 40.9% to RMB145.2 million. Gross margin still rose to 43.6% from 42.2%, as online marketing’s margin improved to 29.6% from 25.4%, while device margins fell on higher component costs.",
+  "Operating expenses fell to RMB589.0 million from RMB659.6 million, mainly on lower marketing and research payroll, so operating income rose 19.2% to RMB33.7 million, the ninth profitable quarter in a row. Net income attributable to ordinary shareholders was RMB33.4 million against RMB0.1 million a year earlier. The balance sheet is thin: cash and short-term investments totalled RMB599.8 million at the end of September, and shareholders’ equity remains negative after years of losses, with NetEase providing credit lines.",
+  "Early December 2026 found the ADSs near $17.17, a market value of about $2.1 billion, or about 2.4 times trailing revenue of $869 million and about 71 times trailing earnings of $0.24 per ADS. The high P/E reflects how small profits still are after years of losses. Debt of about $237 million against cash of about $89 million brings the enterprise value to about $2.2 billion."
+ ],
+ "bull": "AI products lift learning and advertising back to growth, margins keep rising and profits become meaningful.",
+ "bear": "Revenue keeps shrinking, the device business deteriorates and the company stays dependent on NetEase."
 }

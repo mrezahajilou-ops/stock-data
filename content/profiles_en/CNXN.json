@@ -1,41 +1,50 @@
 {
  "t": "CNXN",
- "what": "PC Connection (Connection) is a US IT solutions provider that sells computers, data center equipment, software, networking and peripherals, and provides design, deployment and support services.",
- "customers": "Businesses, government agencies, schools and enterprise customers.",
+ "what": "PC Connection, which trades as Connection, is an IT solutions provider. It sells and installs laptops, desktops, servers, storage, networking equipment and software from manufacturers such as Dell, HP, Microsoft and Cisco, and adds services such as configuration, deployment and lifecycle management, for businesses, large enterprises and public-sector bodies in the United States.",
+ "customers": "Small and mid-sized businesses, large enterprises in healthcare, manufacturing and other industries, and federal, state and local government and education customers.",
  "money": [
   [
-   "Business solutions",
-   "large",
-   "Small and mid-sized businesses"
-  ],
-  [
-   "Enterprise solutions",
-   "large",
-   "Large corporations"
-  ],
-  [
-   "Public sector",
-   "smaller",
-   "Government and education"
-  ],
-  [
    "Revenue",
-   "$2.87 billion",
-   "Year 2025; net income $84 million"
+   "$874.3 million",
+   "Third quarter of 2026, a record, up 23.3%"
+  ],
+  [
+   "Server and storage",
+   "up 45.1%",
+   "Networking rose 43.3% and notebooks and desktops 26.6%"
+  ],
+  [
+   "Gross profit",
+   "$161.9 million",
+   "A record, up 16.7%; gross billings were $1.3 billion"
   ]
  ],
- "moat": "Account management relationships and partnerships with major tech vendors.",
+ "moat": "Long relationships with customers and manufacturers, technical staff who configure and support equipment, and a debt-free balance sheet. Reselling is a low-margin business with many competitors, so the advantage lies in service and execution rather than in the products themselves.",
  "rivals": [
   "CDW|CDW",
   "Insight Enterprises|NSIT",
-  "ePlus|PLUS"
+  "ePlus|PLUS",
+  "TD Synnex|SNX",
+  "ScanSource|SCSC"
  ],
  "risks": [
-  "IT spending cycles",
-  "Low margins on hardware",
-  "Vendor programs can change",
-  "Competition"
+  "Margins are thin: operating margin was 4.7% in the third quarter",
+  "Gross margin fell in Business Solutions to 23.8% from 26.5% on customer mix",
+  "Fast hardware growth tied up cash in receivables and inventory, and trailing free cash flow was negative",
+  "IT spending is cyclical and public-sector orders can swing sharply"
  ],
- "watch": "Sales trends, AI and PC refresh demand, margins and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record sales and gross profit, with server and storage up 45.1% on AI infrastructure demand",
+  "Enterprise Solutions entered the fourth quarter with a record backlog",
+  "Cash and investments of about $340 million and no debt"
+ ],
+ "watch": "Server and networking demand, gross margin, working capital and public-sector orders.",
+ "updated": "2026-12",
+ "view": [
+  "Connection’s third quarter of 2026 brought its strongest growth in years. Net sales rose 23.3% to a record $874.3 million, with server and storage up 45.1%, networking up 43.3%, notebooks and desktops up 26.6% and software up 23.2%. Enterprise Solutions sales rose 27.4% to $407.5 million, Business Solutions 27.8% to $328.2 million and Public Sector 4.6% to $138.6 million. Gross profit reached a record $161.9 million and net income rose 27.2% to $31.5 million, or $1.24 a diluted share.",
+  "Growth came with a lower margin mix. Gross margin fell as hardware outgrew higher-margin software and services, and Business Solutions’ margin dropped to 23.8% from 26.5%. Operating margin was 4.7%, below the second quarter’s 5.0%. Rapid hardware growth also absorbed cash: receivables and inventory rose, and trailing free cash flow turned slightly negative. Over nine months net sales rose 12.9% to $2.45 billion and net income to $81.8 million, or $3.23 a share.",
+  "Early December 2026 found the shares near $81.95, a market value of about $2.1 billion, or about 20 times trailing earnings of $4.05 a share and about 0.7 times trailing sales of $3.15 billion. The company has no debt and about $343 million of cash and investments, which brings the enterprise value to about $1.7 billion. The dividend yields about 1%."
+ ],
+ "bull": "AI infrastructure keeps lifting hardware demand while margins and cash flow recover.",
+ "bear": "The hardware surge fades, margins stay squeezed and working capital keeps absorbing cash."
 }

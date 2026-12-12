@@ -1,37 +1,49 @@
 {
  "t": "PBI",
- "what": "Pitney Bowes provides mailing and shipping technology: postage meters and mailing equipment, software and financing, and Presort Services, which sorts large volumes of business mail for postage discounts. It has largely exited its loss-making ecommerce logistics business.",
- "customers": "Small and large businesses, government agencies and mailers.",
+ "what": "Pitney Bowes is best known for its postage meters and mailing equipment. Today it has two main businesses: SendTech, which leases and services mailing and shipping equipment and software to businesses, and Presort, which sorts business mail in bulk to earn postal discounts. After exiting its loss-making Global Ecommerce business, it is focused on these two and on its equipment-financing bank.",
+ "customers": "Small businesses, large enterprises and government offices that send mail and parcels, and companies that hand over their outgoing mail for presorting.",
  "money": [
   [
-   "SendTech solutions",
-   "large",
-   "Mailing equipment, software, supplies and financing"
-  ],
-  [
-   "Presort services",
-   "large",
-   "Business mail sorting"
-  ],
-  [
    "Revenue",
-   "$1.89 billion",
-   "Year 2025, down from $2.03 billion in 2024; net income $145 million"
+   "$456 million",
+   "Third quarter of 2026, down 1%"
+  ],
+  [
+   "SendTech",
+   "$305 million",
+   "Down 2% as the installed base of mailing machines shrinks"
+  ],
+  [
+   "Adjusted free cash flow",
+   "$147 million",
+   "Third quarter of 2026, against $60 million a year earlier"
   ]
  ],
- "moat": "A large installed base of mailing machines and a leading presort network.",
+ "moat": "A large installed base of meters with service contracts and financing that customers rarely switch, and the largest presort network in the United States, which gained volume when a competitor exited. Both businesses depend on mail, a market that shrinks every year.",
  "rivals": [
-  "Quadient",
-  "Stamps.com",
-  "UPS|UPS",
-  "FedEx|FDX"
+  "Quadient|QDTFF",
+  "FedEx|FDX",
+  "United Parcel Service|UPS",
+  "Stamps.com (Auctane)|private"
  ],
  "risks": [
-  "Mail volumes are declining",
-  "Debt",
-  "Postal rule changes",
-  "Turnaround execution"
+  "Mail volumes keep falling, shrinking the SendTech installed base",
+  "Debt of about $2.0 billion and negative shareholders’ equity of about $840 million",
+  "Earnings-per-share growth is boosted by buybacks: diluted shares fell from 170.4 million to 140.7 million in a year",
+  "Management has flagged headwinds for 2027"
  ],
- "watch": "Free cash flow, debt reduction, buybacks and revenue trends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Adjusted free cash flow more than doubled in the third quarter to $147 million",
+  "Debt fell by $148 million in the quarter, including notes bought back below par",
+  "2026 revenue guidance raised to $1.83-1.86 billion and free-cash-flow guidance to $380-420 million"
+ ],
+ "watch": "Presort volumes, the decline rate of SendTech revenue, free cash flow and the pace of debt reduction and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "Pitney Bowes’ third quarter of 2026 combined flat sales with sharply higher cash generation. Revenue slipped 1% to $456 million, with SendTech down 2% to $305 million as the installed base of mailing machines shrinks, while Presort benefited from volumes taken over after a competitor’s exit. GAAP net income was $53 million, almost unchanged, but GAAP EPS rose to $0.37 from $0.30 and adjusted EPS to $0.42 from $0.31.",
+  "That per-share growth owes much to buybacks: the diluted share count fell from 170.4 million to 140.7 million in a year, including $17 million of repurchases in the quarter. Cash from operations rose 126% to $151 million and adjusted free cash flow reached $147 million against $60 million. Debt fell by $148 million, including $46 million of notes bought back below face value. Management raised its 2026 revenue range to $1.83-1.86 billion and its free-cash-flow range to $380-420 million, while narrowing adjusted EPS to $1.58-1.67.",
+  "Early December 2026 found the shares near $14.58, a market value of about $2.0 billion, or about 11.2 times trailing earnings of $1.30 a share and about 3.9 times trailing free cash flow of about $505 million. The dividend yields about 2.7%. Debt of about $2.0 billion against $281 million of cash brings the enterprise value to about $3.7 billion, and shareholders’ equity is negative, so the low cash-flow multiple has to be weighed against that debt and a shrinking mail market."
+ ],
+ "bull": "Presort gains and cost cuts offset the mail decline, and cash flow keeps paying down debt and buying back shares.",
+ "bear": "Mail declines faster, 2027 headwinds bite and debt limits flexibility."
 }

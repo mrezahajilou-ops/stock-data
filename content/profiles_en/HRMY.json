@@ -1,32 +1,50 @@
 {
  "t": "HRMY",
- "what": "Harmony Biosciences sells Wakix (pitolisant) for excessive daytime sleepiness and cataplexy in narcolepsy, and develops other drugs for rare neurological diseases, including sleep disorders and rare epilepsies.",
- "customers": "Sleep specialists and neurologists, with drugs paid by insurers.",
+ "what": "Harmony Biosciences sells WAKIX (pitolisant), a once-daily pill for excessive daytime sleepiness and cataplexy in adults and children with narcolepsy. WAKIX is not a controlled substance, unlike most narcolepsy drugs. The company is developing new versions of pitolisant and other medicines for sleep and neurological disorders.",
+ "customers": "Sleep specialists and neurologists who prescribe WAKIX, patients with narcolepsy, and the insurers and pharmacy benefit managers that pay for it.",
  "money": [
   [
-   "Wakix",
-   "nearly all",
-   "Narcolepsy treatment"
+   "WAKIX revenue",
+   "$268.9 million",
+   "Third quarter of 2026, up 12%"
   ],
   [
-   "Revenue",
-   "$868 million",
-   "Year 2025, up from $715 million in 2024; net income $159 million"
+   "Patients",
+   "about 9,350",
+   "Average patients on WAKIX, up 400 from the prior quarter"
+  ],
+  [
+   "2026 guidance",
+   "$1.0-1.04 billion",
+   "WAKIX net revenue for the full year, reaffirmed"
   ]
  ],
- "moat": "A non-scheduled narcolepsy drug with patent protection and a dedicated sales force.",
+ "moat": "WAKIX is the only non-scheduled treatment of its kind for narcolepsy, which makes it easier to prescribe than controlled drugs. The advantage depends on patents: the company expects exclusivity until March 2030 while it litigates with generic makers.",
  "rivals": [
   "Jazz Pharmaceuticals|JAZZ",
-  "Avadel",
+  "Supernus Pharmaceuticals|SUPN",
   "Axsome Therapeutics|AXSM",
-  "Takeda|TAK"
+  "Takeda|TAK",
+  "Alkermes|ALKS"
  ],
  "risks": [
-  "Depends almost entirely on one drug",
-  "Generic challenges to Wakix patents",
-  "New narcolepsy drugs coming",
-  "Pipeline trial results"
+  "Almost all revenue comes from one drug, WAKIX",
+  "Generic competition is the main long-term threat, and patent cases are still active",
+  "Third-quarter EPS fell to $0.81 from $0.87 on higher research spending, a $25 million milestone charge and new royalty costs",
+  "Orexin agonists in development at other companies could change narcolepsy treatment"
  ],
- "watch": "Wakix sales, patent litigation, pipeline results and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "WAKIX added 400 net patients in the quarter and is on track for more than $1 billion of revenue in 2026",
+  "A new gastro-resistant form of pitolisant has an FDA decision date of 1 April 2027",
+  "Cash of about $770 million funds the pipeline, including orexin agonist BP-205"
+ ],
+ "watch": "WAKIX patient growth, the April 2027 FDA decision on pitolisant GR, patent litigation and BP-205 data in early 2027.",
+ "updated": "2026-12",
+ "view": [
+  "Harmony’s third quarter of 2026 showed WAKIX still growing while costs rose faster. Net revenue rose 12% to $268.9 million, driven by about 400 net new patients, bringing the average patient count to about 9,350. Cost of product sold rose 35% to $80.7 million, or 30% of revenue, partly on new royalty payments, and sales and marketing rose 18% to $34.7 million. Net income fell to $48.2 million, or $0.81 a share, from $50.9 million, also reflecting a $25 million milestone charge.",
+  "The company reaffirmed its 2026 WAKIX revenue guidance of $1.0-1.04 billion, the first year above $1 billion if achieved. Its next products extend the pitolisant franchise: a gastro-resistant tablet under FDA review with a decision date of 1 April 2027, and a high-dose version in Phase 3 with results expected in 2027. It also reported early safety data for BP-205, an orexin-2 agonist, with Phase 1b results due in the first quarter of 2027. Harmony says its patent strategy supports WAKIX exclusivity to March 2030.",
+  "Early December 2026 found the shares near $34.41, a market value of about $2.0 billion, or about 11.4 times trailing earnings of $3.03 a share and about 2 times trailing revenue of $989 million. Cash of about $771 million against debt of about $155 million brings the enterprise value to about $1.4 billion, roughly 5 times trailing EBITDA. A multiple that low for a profitable drug company reflects the dependence on one product and the approach of generic competition."
+ ],
+ "bull": "WAKIX keeps adding patients, the new formulations extend the franchise beyond 2030 and BP-205 succeeds.",
+ "bear": "Generics arrive earlier than expected and the pipeline fails to replace WAKIX."
 }

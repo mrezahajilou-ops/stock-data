@@ -1,42 +1,50 @@
 {
  "t": "CTOS",
- "what": "Custom Truck One Source rents and sells specialty trucks and equipment used by utilities, telecom, rail and infrastructure contractors, such as bucket trucks, digger derricks and cranes, and provides parts, service and customization.",
- "customers": "Electric utilities, telecom companies, rail operators and infrastructure contractors.",
+ "what": "Custom Truck One Source rents and sells specialised trucks and heavy equipment, mainly for electric utilities, telecom and rail: bucket trucks, digger derricks, cranes and similar vehicles. It also builds and upfits these trucks in its own plants and sells parts and service. It was formed in 2021 when Nesco Holdings combined with Custom Truck One Source.",
+ "customers": "Electric utilities and the contractors that build and maintain transmission and distribution lines, telecom and rail companies, and other infrastructure contractors.",
  "money": [
   [
-   "Equipment sales",
-   "the largest part",
-   "New and used specialty trucks"
-  ],
-  [
-   "Rentals",
-   "large",
-   "Specialty equipment rentals"
-  ],
-  [
-   "Parts and services",
-   "smaller",
-   "Aftermarket parts and repairs"
-  ],
-  [
    "Revenue",
-   "$1.94 billion",
-   "Year 2025, up from $1.80 billion in 2024; net loss $31 million"
+   "$495.2 million",
+   "Third quarter of 2026, up 2.7%; rental revenue up 20.1%"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$110.9 million",
+   "Up 15.6%, a margin of 22.4%"
+  ],
+  [
+   "Rental segment",
+   "$223.4 million",
+   "Specialty equipment rental revenue, up 17.6%"
   ]
  ],
- "moat": "One of the largest specialty utility equipment fleets and in-house manufacturing.",
+ "moat": "A large rental fleet built for utility work, combined with in-house manufacturing and service, so customers can rent, buy and maintain specialised trucks from one supplier. Utility contractors need equipment that meets strict specifications, which favours a supplier of this size.",
  "rivals": [
   "United Rentals|URI",
   "Herc Holdings|HRI",
-  "Alta Equipment|ALTG",
-  "Titan Machinery|TITN"
+  "Terex|TEX",
+  "Oshkosh|OSK",
+  "Altec|private"
  ],
  "risks": [
-  "High debt",
-  "Utility spending cycles",
-  "Interest costs on fleet financing",
-  "Truck chassis supply"
+  "Debt of about $1.76 billion, and net debt barely changed over the year at $1.65 billion",
+  "GAAP profit is small: net income of $2.3 million in the third quarter",
+  "Full-year cash flow guidance was cut to slightly positive as the company spends more on its rental fleet",
+  "Third-party truck sales fell, and more than $20 million of deliveries slipped into the fourth quarter"
  ],
- "watch": "Rental utilization, equipment sales, margins and debt reduction.",
- "updated": "2026-12"
+ "opportunities": [
+  "Rental revenue rose 20.1% with record equipment on rent and 81.5% fleet utilisation",
+  "Full-year adjusted EBITDA guidance raised for the third time in 2026, to $447.5-460 million",
+  "Demand from grid upgrades, data centres and electrification supports utility spending"
+ ],
+ "watch": "Rental utilisation, adjusted EBITDA, net debt, cash flow after fleet spending and third-party truck deliveries.",
+ "updated": "2026-12",
+ "view": [
+  "Custom Truck One Source’s third quarter of 2026 showed a strong rental business behind a weak headline. Revenue rose only 2.7% to $495.2 million because a hailstorm and a vendor recall pushed more than $20 million of truck deliveries into the fourth quarter. Rental revenue rose 20.1%, with record average equipment on rent and fleet utilisation of 81.5%, and the specialty rental segment’s revenue rose 17.6% to $223.4 million. Gross profit rose 12.4% to $113.3 million.",
+  "Adjusted EBITDA rose 15.6% to $110.9 million, a margin of 22.4%, and net income was $2.3 million against a loss of $5.8 million a year earlier. Management raised its full-year adjusted EBITDA guidance for the third time this year, to $447.5-460 million, and kept revenue guidance of $2.10-2.20 billion, but cut its cash-flow outlook to slightly positive as it adds more rental fleet. Net debt was $1.651 billion, almost unchanged from a year earlier.",
+  "Early December 2026 found the shares near $9.42, a market value of about $2.1 billion, or about 1 times trailing revenue of $2.05 billion. The P/E of about 72 is high because GAAP profit is small after depreciation and interest. Including debt of about $1.76 billion, the enterprise value is about $3.9 billion, or roughly 8.8 times trailing EBITDA, so the valuation rests on the rental business and on debt falling as EBITDA grows."
+ ],
+ "bull": "Utility spending keeps the rental fleet busy, EBITDA grows and the company starts to pay down debt.",
+ "bear": "Fleet spending keeps cash flow thin, debt stays high and utility demand softens."
 }

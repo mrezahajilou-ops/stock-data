@@ -1,32 +1,50 @@
 {
  "t": "KRP",
- "what": "Kimbell Royalty Partners owns mineral and royalty interests in oil and gas wells across most major US basins, receiving a share of production revenue without paying drilling costs.",
- "customers": "Oil and gas operators that drill on its acreage.",
+ "what": "Kimbell Royalty Partners owns oil and natural gas mineral and royalty interests in more than 137,000 gross wells across 28 states. It does not drill or operate wells: it receives a share of revenue from wells that other companies drill on its acreage, and pays out most of its cash flow to unitholders as distributions.",
+ "customers": "Unitholders seeking income from oil and gas production; the cash comes from oil, gas and NGL sold by the operators on its acreage, such as large exploration and production companies.",
  "money": [
   [
-   "Royalty income",
-   "nearly all",
-   "Oil, gas and NGL royalties"
+   "Production",
+   "27,565 Boe per day",
+   "Third quarter of 2026, a record"
   ],
   [
-   "Revenue",
-   "$334 million",
-   "Year 2025, up from $309 million in 2024; net income $100 million"
+   "Oil, gas and NGL revenue",
+   "$96.9 million",
+   "Third quarter of 2026; total revenue was $86.3 million after a $13.1 million hedging loss"
+  ],
+  [
+   "Distribution",
+   "$0.45 per unit",
+   "Third quarter of 2026, 75% of cash available for distribution"
   ]
  ],
- "moat": "A diversified royalty base across thousands of wells and many operators.",
+ "moat": "A large, diversified royalty base across most US basins, with no drilling costs, so it benefits from activity on its acreage without spending capital on wells. Royalty owners still depend on commodity prices and on operators choosing to drill.",
  "rivals": [
   "Black Stone Minerals|BSM",
-  "Texas Pacific Land|TPL",
   "Viper Energy|VNOM",
-  "Dorchester Minerals|DMLP"
+  "Sitio Royalties|private",
+  "Dorchester Minerals|DMLP",
+  "Texas Pacific Land|TPL"
  ],
  "risks": [
-  "Oil and gas prices",
-  "Drilling activity",
-  "Acquisitions funded with units and debt",
-  "Distribution changes"
+  "Distributions move with oil and gas prices and change every quarter",
+  "Revenue depends on operators’ drilling decisions, which the company does not control",
+  "Debt of about $536 million on its revolving credit facility",
+  "Growth relies on acquisitions, which issue units or add debt"
  ],
- "watch": "Production, acquisitions, distributions and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record production, and run-rate output of 28,910 Boe per day after the August acquisition",
+  "Acquisitions of $367 million closed since June 2026",
+  "The credit facility was raised to $750 million, and half of the remaining preferred units are being redeemed"
+ ],
+ "watch": "Production, oil and gas prices, the size of the quarterly distribution and acquisition pace.",
+ "updated": "2026-12",
+ "view": [
+  "Kimbell’s third quarter of 2026 brought record production after a string of acquisitions. Daily output averaged 27,565 barrels of oil equivalent, including 41 days from a $221.2 million drop-down acquisition that closed on 21 August, and run-rate production after the deal was 28,910 Boe per day. Oil, gas and NGL revenue was $96.9 million, but total revenue was $86.3 million after a $13.1 million loss on derivatives, and net income was $17.3 million, or $0.12 per common unit.",
+  "Cash available for distribution to common units rose to $57.4 million from $43.5 million. The partnership declared a distribution of $0.45 per unit, 75% of that cash, and used the rest to repay about $18.8 million of debt. Debt under the credit facility was about $535.8 million, or about 1.5 times trailing adjusted EBITDA, the facility was increased to $750 million, and Kimbell gave notice to redeem half of its remaining preferred units. Acquisitions closed since June total $367 million.",
+  "Early December 2026 found the units near $13.40, a market value of about $2.0 billion. Trailing distributions yield about 12.9%; the latest quarterly $0.45, annualised, would be about 13.4% at that price, though the payout changes every quarter. On a trailing basis the units trade at about 17 times earnings and about 9.4 times EBITDA on an enterprise value of about $2.5 billion. A yield that high reflects that the payout falls with oil and gas prices."
+ ],
+ "bull": "Activity on its acreage stays high, acquisitions add production and distributions grow.",
+ "bear": "Oil and gas prices fall, operators drill less and distributions shrink."
 }

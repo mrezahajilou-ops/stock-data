@@ -1,0 +1,929 @@
+{
+"t": "RY",
+"cik": 1000275,
+"name": "ROYAL BANK OF CANADA",
+"tags": {
+"dei:EntityCommonStockSharesOutstanding|shares": [
+null,
+"2025-10-31",
+1400635338,
+"40-F",
+"2025-12-03",
+8
+],
+"ifrs-full:AdjustedWeightedAverageShares|shares": [
+"2024-11-01",
+"2025-10-31",
+1411589000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:AdjustmentsForDecreaseIncreaseInReverseRepurchaseAgreementsAndCashCollateralOnSecuritiesBorrowed|CAD": [
+"2024-11-01",
+"2025-10-31",
+41120000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:AdjustmentsForDepreciationExpense|CAD": [
+"2024-11-01",
+"2025-10-31",
+1286000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:AdjustmentsForGainLossOnDisposalsPropertyPlantAndEquipment|CAD": [
+"2016-11-01",
+"2017-10-31",
+1000000,
+"40-F",
+"2018-11-28",
+1
+],
+"ifrs-full:AdjustmentsForIncreaseDecreaseInDerivativeFinancialLiabilities|CAD": [
+"2024-11-01",
+"2025-10-31",
+20190000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:AdjustmentsForIncreaseDecreaseInInsuranceReinsuranceAndInvestmentContractLiabilities|CAD": [
+"2024-11-01",
+"2025-10-31",
+2096000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:AdjustmentsForIncreaseDecreaseInRepurchaseAgreementsAndCashCollateralOnSecuritiesLent|CAD": [
+"2024-11-01",
+"2025-10-31",
+-15805000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:AssociatedLiabilitiesThatEntityContinuesToRecognise|CAD": [
+null,
+"2025-10-31",
+317416000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:AuthorisedCapitalCommitmentsButNotContractedFor|CAD": [
+null,
+"2021-10-31",
+125468000000,
+"40-F",
+"2021-12-01",
+2
+],
+"ifrs-full:BankAcceptanceLiabilities|CAD": [
+null,
+"2024-10-31",
+35000000,
+"40-F",
+"2024-12-04",
+14
+],
+"ifrs-full:CashAndCashEquivalents|CAD": [
+null,
+"2025-10-31",
+37024000000,
+"40-F",
+"2025-12-03",
+24
+],
+"ifrs-full:CashCollateralPledgedSubjectToEnforceableMasterNettingArrangementOrSimilarAgreementNotSetOffAgainstFinancialLiabilities|CAD": [
+null,
+"2025-10-31",
+19000000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:CashCollateralReceivedSubjectToEnforceableMasterNettingArrangementOrSimilarAgreementNotSetOffAgainstFinancialAssets|CAD": [
+null,
+"2025-10-31",
+16000000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:CashFlowsFromUsedInDecreaseIncreaseInShorttermDepositsAndInvestments|CAD": [
+"2024-11-01",
+"2025-10-31",
+15656000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:CashFlowsFromUsedInFinancingActivities|CAD": [
+"2024-11-01",
+"2025-10-31",
+-6711000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:CashFlowsFromUsedInInvestingActivities|CAD": [
+"2024-11-01",
+"2025-10-31",
+-68569000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:CashFlowsFromUsedInOperatingActivities|CAD": [
+"2024-11-01",
+"2025-10-31",
+55220000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:ContractualCommitmentsForAcquisitionOfPropertyPlantAndEquipment|CAD": [
+null,
+"2025-10-31",
+160000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:CurrentAccruedExpensesAndOtherCurrentLiabilities|CAD": [
+null,
+"2025-10-31",
+1663000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:DatedSubordinatedLiabilities|CAD": [
+null,
+"2025-10-31",
+13971000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:DeferredTaxLiabilities|CAD": [
+null,
+"2025-10-31",
+484000000,
+"40-F",
+"2025-12-03",
+23
+],
+"ifrs-full:DeferredTaxRelatingToItemsChargedOrCreditedDirectlyToEquity|CAD": [
+"2024-11-01",
+"2025-10-31",
+-174000000,
+"40-F",
+"2025-12-03",
+14
+],
+"ifrs-full:DepreciationAndAmortisationExpense|CAD": [
+"2024-11-01",
+"2025-10-31",
+3045000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:DerivativeFinancialLiabilities|CAD": [
+null,
+"2025-10-31",
+183953000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:DilutiveEffectOfConvertibleInstrumentsOnNumberOfOrdinaryShares|shares": [
+"2019-11-01",
+"2020-10-31",
+3046000,
+"40-F",
+"2021-12-01",
+7
+],
+"ifrs-full:DilutiveEffectOfShareOptionsOnNumberOfOrdinaryShares|shares": [
+"2024-11-01",
+"2025-10-31",
+2517000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:DividendPayables|CAD": [
+null,
+"2025-10-31",
+2306000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:DividendsPaidClassifiedAsFinancingActivities|CAD": [
+"2021-11-01",
+"2022-10-31",
+6960000000,
+"40-F",
+"2022-11-30",
+10
+],
+"ifrs-full:DividendsPaidOrdinaryShares|CAD": [
+"2024-11-01",
+"2025-10-31",
+8502000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:DividendsPaidOtherShares|CAD": [
+"2024-11-01",
+"2025-10-31",
+546000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:DividendsPaidToNoncontrollingInterestsClassifiedAsFinancingActivities|CAD": [
+"2024-11-01",
+"2025-10-31",
+39000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:DividendsReceivedClassifiedAsOperatingActivities|CAD": [
+"2024-11-01",
+"2025-10-31",
+3982000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:EffectOfExchangeRateChangesOnCashAndCashEquivalents|CAD": [
+"2024-11-01",
+"2025-10-31",
+361000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:Equity|CAD": [
+null,
+"2025-10-31",
+139151000000,
+"40-F",
+"2025-12-03",
+22
+],
+"ifrs-full:EquityAndLiabilities|CAD": [
+null,
+"2025-10-31",
+2325006000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:EquityAttributableToOwnersOfParent|CAD": [
+null,
+"2025-10-31",
+139092000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:ExpectedDividendAsPercentageShareOptionsGranted|pure": [
+"2024-11-01",
+"2025-10-31",
+0.0385,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:ExpenseRelatingToVariableLeasePaymentsNotIncludedInMeasurementOfLeaseLiabilities|CAD": [
+"2024-11-01",
+"2025-10-31",
+726000000,
+"40-F",
+"2025-12-03",
+11
+],
+"ifrs-full:FairValueOfAssociatedFinancialLiabilities|CAD": [
+null,
+"2025-10-31",
+317791000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:FairValueOfTransferredFinancialAssetsAssociatedFinancialLiabilitiesThatAreNotDerecognisedInTheirEntirety|CAD": [
+null,
+"2025-10-31",
+-138000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:FinancialAssetsPledgedAsCollateralForLiabilitiesOrContingentLiabilities|CAD": [
+null,
+"2025-10-31",
+808264000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:FinancialInstrumentsSubjectToEnforceableMasterNettingArrangementOrSimilarAgreementNotSetOffAgainstFinancialLiabilities|CAD": [
+null,
+"2025-10-31",
+127859000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:FinancialLiabilities|CAD": [
+null,
+"2025-10-31",
+477736000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:GainsLossesOnCashFlowHedgesNetOfTax|CAD": [
+"2024-11-01",
+"2025-10-31",
+780000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:GainsLossesRecognisedInOtherComprehensiveIncomeFairValueMeasurementLiabilities|CAD": [
+"2019-11-01",
+"2020-10-31",
+-3000000,
+"40-F",
+"2020-12-02",
+1
+],
+"ifrs-full:GainsLossesRecognisedInProfitOrLossOnFinancialLiabilitiesAtFairValueThroughProfitOrLossDesignatedUponInitialRecognitionOrSubsequently|CAD": [
+"2024-11-01",
+"2025-10-31",
+2555000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:GrossFinancialAssetsSetOffAgainstFinancialLiabilitiesSubjectToOffsettingEnforceableMasterNettingArrangementsOrSimilarAgreements|CAD": [
+null,
+"2025-10-31",
+160577000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:GrossFinancialLiabilitiesSetOffAgainstFinancialAssetsSubjectToOffsettingEnforceableMasterNettingArrangementsOrSimilarAgreements|CAD": [
+null,
+"2025-10-31",
+160577000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:GrossFinancialLiabilitiesSubjectToOffsettingEnforceableMasterNettingArrangementsOrSimilarAgreements|CAD": [
+null,
+"2025-10-31",
+621404000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome|CAD": [
+"2024-11-01",
+"2025-10-31",
+287000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:IncomeTaxRelatingToInvestmentsInEquityInstrumentsOfOtherComprehensiveIncome|CAD": [
+"2024-11-01",
+"2025-10-31",
+39000000,
+"40-F",
+"2025-12-03",
+15
+],
+"ifrs-full:IncreaseDecreaseInCashAndCashEquivalents|CAD": [
+"2024-11-01",
+"2025-10-31",
+-19699000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:IncreaseDecreaseInInsuranceLiabilitiesNetOfReinsurance|CAD": [
+"2022-11-01",
+"2023-10-31",
+-135000000,
+"40-F",
+"2023-11-30",
+6
+],
+"ifrs-full:IncreaseDecreaseThroughTransfersAndOtherChangesEquity|CAD": [
+"2024-11-01",
+"2025-10-31",
+-40000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:InterestExpenseOnLeaseLiabilities|CAD": [
+"2021-11-01",
+"2022-10-31",
+112000000,
+"40-F",
+"2022-11-30",
+5
+],
+"ifrs-full:InterestExpenseOnOtherFinancialLiabilities|CAD": [
+"2024-11-01",
+"2025-10-31",
+25371000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:InterestIncomeOnReverseRepurchaseAgreementsAndCashCollateralOnSecuritiesBorrowed|CAD": [
+"2024-11-01",
+"2025-10-31",
+22367000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:IssueOfEquity|CAD": [
+"2024-11-01",
+"2025-10-31",
+5022000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:LeaseLiabilities|CAD": [
+null,
+"2025-10-31",
+4586000000,
+"40-F",
+"2025-12-03",
+12
+],
+"ifrs-full:Liabilities|CAD": [
+null,
+"2025-10-31",
+2185855000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:LiabilitiesArisingFromInsuranceContracts|CAD": [
+null,
+"2023-10-31",
+11966000000,
+"40-F",
+"2023-11-30",
+12
+],
+"ifrs-full:LiabilitiesFromSharebasedPaymentTransactions2011|CAD": [
+null,
+"2025-10-31",
+5193000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:NetFinancialLiabilitiesSubjectToOffsettingEnforceableMasterNettingArrangementsOrSimilarAgreements|CAD": [
+null,
+"2025-10-31",
+21836000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:NetFinancialLiabilitiesSubjectToOffsettingEnforceableMasterNettingArrangementsOrSimilarAgreementsInStatementOfFinancialPosition|CAD": [
+null,
+"2025-10-31",
+460827000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:NoncurrentDerivativeFinancialLiabilities|CAD": [
+null,
+"2021-10-31",
+4855000000,
+"40-F",
+"2021-12-01",
+2
+],
+"ifrs-full:OtherAdjustmentsToReconcileProfitLoss|CAD": [
+"2024-11-01",
+"2025-10-31",
+-13078000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:OtherComprehensiveIncomeNetOfTaxCashFlowHedges|CAD": [
+"2024-11-01",
+"2025-10-31",
+111000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments|CAD": [
+"2024-11-01",
+"2025-10-31",
+109000000,
+"40-F",
+"2025-12-03",
+15
+],
+"ifrs-full:OtherLiabilities|CAD": [
+null,
+"2025-10-31",
+108591000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:OtherRevenue|CAD": [
+"2024-11-01",
+"2025-10-31",
+1872000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities|CAD": [
+"2024-11-01",
+"2025-10-31",
+788000000,
+"40-F",
+"2025-12-03",
+11
+],
+"ifrs-full:PaymentsOfOtherEquityInstruments|CAD": [
+"2024-11-01",
+"2025-10-31",
+2350000000,
+"40-F",
+"2025-12-03",
+10
+],
+"ifrs-full:ProceedsFromIssueOfOrdinaryShares|CAD": [
+"2024-11-01",
+"2025-10-31",
+72000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:ProceedsFromIssueOfPreferenceShares|CAD": [
+"2024-11-01",
+"2025-10-31",
+4945000000,
+"40-F",
+"2025-12-03",
+11
+],
+"ifrs-full:ProceedsFromSaleOrIssueOfTreasuryShares|CAD": [
+"2024-11-01",
+"2025-10-31",
+10699000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:ProfitLoss|CAD": [
+"2024-11-01",
+"2025-10-31",
+20369000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:ProfitLossAttributableToNoncontrollingInterests|CAD": [
+"2024-11-01",
+"2025-10-31",
+7000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:ProfitLossAttributableToOrdinaryEquityHoldersOfParentEntity|CAD": [
+"2024-11-01",
+"2025-10-31",
+19868000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:ProfitLossAttributableToOrdinaryEquityHoldersOfParentEntityIncludingDilutiveEffects|CAD": [
+"2020-11-01",
+"2021-10-31",
+15781000000,
+"40-F",
+"2021-12-01",
+8
+],
+"ifrs-full:ProfitLossAttributableToOwnersOfParent|CAD": [
+"2024-11-01",
+"2025-10-31",
+20362000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:ProfitLossBeforeTax|CAD": [
+"2024-11-01",
+"2025-10-31",
+25651000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:PropertyPlantAndEquipment|CAD": [
+null,
+"2025-10-31",
+6819000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:PurchaseOfTreasuryShares|CAD": [
+"2021-11-01",
+"2022-10-31",
+5701000000,
+"40-F",
+"2022-11-30",
+10
+],
+"ifrs-full:ReclassificationAdjustmentsOnCashFlowHedgesNetOfTax|CAD": [
+"2024-11-01",
+"2025-10-31",
+669000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:RepaymentsOfSubordinatedLiabilities|CAD": [
+"2024-11-01",
+"2025-10-31",
+2750000000,
+"40-F",
+"2025-12-03",
+14
+],
+"ifrs-full:RepurchaseAgreementsAndCashCollateralOnSecuritiesLent|CAD": [
+null,
+"2025-10-31",
+289516000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:Revenue|CAD": [
+"2024-11-01",
+"2025-10-31",
+66605000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:RevenueFromDividends|CAD": [
+"2024-11-01",
+"2025-10-31",
+3803000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:RevenueFromInterest|CAD": [
+"2024-11-01",
+"2025-10-31",
+103825000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:ReverseRepurchaseAgreementsAndCashCollateralOnSecuritiesBorrowed|CAD": [
+null,
+"2025-10-31",
+309683000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:SaleOrIssueOfTreasuryShares|CAD": [
+"2021-11-01",
+"2022-10-31",
+5474000000,
+"40-F",
+"2022-11-30",
+10
+],
+"ifrs-full:ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod|CAD": [
+"2024-11-01",
+"2025-10-31",
+73000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:ShorttermDepositsNotClassifiedAsCashEquivalents|CAD": [
+null,
+"2025-10-31",
+50364000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:SubordinatedLiabilities|CAD": [
+null,
+"2025-10-31",
+13961000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:TaxEffectOfRevenuesExemptFromTaxation2011|CAD": [
+"2024-11-01",
+"2025-10-31",
+34000000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:TaxRateEffectOfRevenuesExemptFromTaxation|pure": [
+"2024-11-01",
+"2025-10-31",
+0.001,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:WeightedAverageShares|shares": [
+"2024-11-01",
+"2025-10-31",
+1409072000,
+"40-F",
+"2025-12-03",
+16
+],
+"ifrs-full:CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities|CAD": [
+"2023-11-01",
+"2024-10-31",
+12716000000,
+"40-F",
+"2025-12-03",
+4
+],
+"ifrs-full:ShorttermBorrowings|CAD": [
+null,
+"2025-10-31",
+2804000000,
+"40-F",
+"2025-12-03",
+5
+],
+"ifrs-full:InsuranceContractsThatAreLiabilities|CAD": [
+null,
+"2025-10-31",
+24327000000,
+"40-F",
+"2025-12-03",
+6
+],
+"ifrs-full:InsuranceRevenue|CAD": [
+"2024-11-01",
+"2025-10-31",
+5382000000,
+"40-F",
+"2025-12-03",
+4
+],
+"ifrs-full:BestEstimateAtAcquisitionDateOfContractualCashFlowsNotExpectedToBeCollectedForAcquiredReceivables|CAD": [
+null,
+"2024-03-28",
+575000000,
+"40-F",
+"2025-12-03",
+2
+],
+"ifrs-full:IncreaseDecreaseThroughCashFlowsInsuranceContractsLiabilityAsset|CAD": [
+"2024-11-01",
+"2025-10-31",
+-1763000000,
+"40-F",
+"2025-12-03",
+4
+],
+"ifrs-full:IncreaseDecreaseThroughIncurredClaimsPaidAndOtherInsuranceServiceExpensesPaidForInsuranceContractsIssuedExcludingInsuranceAcquisitionCashFlowsInsuranceContractsLiabilityAsset|CAD": [
+"2024-11-01",
+"2025-10-31",
+4650000000,
+"40-F",
+"2025-12-03",
+4
+],
+"ifrs-full:IncreaseDecreaseThroughInsuranceAcquisitionCashFlowsInsuranceContractsLiabilityAsset|CAD": [
+"2024-11-01",
+"2025-10-31",
+498000000,
+"40-F",
+"2025-12-03",
+4
+],
+"ifrs-full:IncreaseDecreaseThroughInsuranceRevenueInsuranceContractsLiabilityAsset|CAD": [
+"2024-11-01",
+"2025-10-31",
+5382000000,
+"40-F",
+"2025-12-03",
+4
+],
+"ifrs-full:InsuranceRevenueAllocationOfPortionOfPremiumsThatRelateToRecoveryOfInsuranceAcquisitionCashFlows|CAD": [
+"2024-11-01",
+"2025-10-31",
+98000000,
+"40-F",
+"2025-12-03",
+4
+],
+"ifrs-full:InsuranceRevenueChangeInRiskAdjustmentForNonfinancialRisk|CAD": [
+"2024-11-01",
+"2025-10-31",
+214000000,
+"40-F",
+"2025-12-03",
+4
+],
+"ifrs-full:InsuranceRevenueContractualServiceMarginRecognisedInProfitOrLossBecauseOfTransferOfServices|CAD": [
+"2024-11-01",
+"2025-10-31",
+324000000,
+"40-F",
+"2025-12-03",
+4
+],
+"ifrs-full:InsuranceRevenueInsuranceServiceExpensesIncurredDuringPeriodMeasuredAtAmountsExpectedAtBeginningOfPeriod|CAD": [
+"2024-11-01",
+"2025-10-31",
+3131000000,
+"40-F",
+"2025-12-03",
+4
+]
+},
+"dei_forms": [
+[
+"40-F",
+2018
+],
+[
+"40-F",
+2019
+],
+[
+"40-F",
+2020
+],
+[
+"40-F",
+2021
+],
+[
+"40-F",
+2022
+],
+[
+"40-F",
+2023
+],
+[
+"40-F",
+2024
+],
+[
+"40-F",
+2025
+]
+]
+}

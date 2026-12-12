@@ -1,6 +1,6 @@
 {
  "t": "BRBS",
- "what": "Blue Ridge Bankshares, headquartered in Richmond, Virginia, owns Blue Ridge Bank, which provides commercial and consumer banking. It previously had fintech partnerships offering banking-as-a-service but has wound much of that business down.",
+ "what": "Blue Ridge Bankshares, headquartered in Richmond, Virginia, owns Blue Ridge Bank, which provides commercial and consumer banking. It previously had fintech partnerships offering banking-as-a-service but has wound much of that business down. In August 2026 it agreed to be acquired by HomeTrust Bancshares in an all-stock deal valued at about $448 million, under which each Blue Ridge share is to receive 0.086 HomeTrust shares; the deal needs shareholder and regulatory approvals and is expected to close in the first quarter of 2027.",
  "customers": "Businesses and households in Virginia and nearby markets.",
  "money": [
   [
@@ -21,15 +21,15 @@
  ],
  "moat": "A recapitalized community bank in growing Virginia markets.",
  "rivals": [
-  "Atlantic Union|AUB",
-  "Primis|FRST"
+  "HomeTrust Bancshares (acquirer)|HTB",
+  "Atlantic Union|AUB"
  ],
  "risks": [
+  "Completion of the HomeTrust merger",
+  "The value received depends on the HomeTrust share price",
   "Regulatory history",
-  "Credit losses",
-  "Interest-rate changes",
-  "Execution of turnaround"
+  "Credit losses"
  ],
- "watch": "Watch profitability and credit quality.",
+ "watch": "Watch shareholder and regulatory approvals for the HomeTrust merger.",
  "updated": "2026-12"
 }

@@ -1,1 +1,41 @@
-{"t": "BAX", "what": "Baxter makes hospital basics: intravenous fluids and the pumps that deliver them, dialysis equipment and solutions, surgical sealants and hospital beds.", "customers": "Hospitals and dialysis clinics worldwide, plus patients on home dialysis.", "money": [["Medical Products and Therapies", "the largest part", "IV solutions, infusion pumps and surgical products"], ["Healthcare Systems and Technologies", "a large part", "hospital beds, monitoring and connected care"], ["Pharmaceuticals", "the rest", "injectable drugs and anaesthesia"]], "moat": "Intravenous solutions are a low-price, high-volume product very few companies make, and hospitals cannot run without them: Baxter is one of a handful of suppliers in the United States.", "rivals": ["Becton Dickinson|BDX", "Fresenius|FMS", "B. Braun", "ICU Medical|ICUI"], "risks": ["A reported net loss of $723M, after write-downs and the separation of the kidney care business", "$9.8B of debt against $2.0B of cash", "Hurricane damage to its North Carolina IV fluid plant in 2024 caused a national shortage and lost sales"], "opportunities": ["$1.1B of free cash flow against a $13.1B market value, under 12 times cash flow", "Revenue has recovered from $10.1B to $11.2B", "Spinning off kidney care leaves a simpler company focused on hospital products"], "watch": "Infusion pump sales and the recovery in IV solutions supply.", "updated": "2026-11"}
+{
+ "t": "BAX",
+ "what": "Baxter makes hospital basics: intravenous fluids and the pumps that deliver them, surgical sealants and products, injectable drugs and hospital beds. It sold its kidney care business, which is now reported as discontinued.",
+ "customers": "Hospitals and dialysis clinics worldwide, plus patients on home dialysis.",
+ "money": [
+  [
+   "Medical Products and Therapies",
+   "the largest part",
+   "IV solutions, infusion pumps and surgical products"
+  ],
+  [
+   "Healthcare Systems and Technologies",
+   "a large part",
+   "hospital beds, monitoring and connected care"
+  ],
+  [
+   "Pharmaceuticals",
+   "the rest",
+   "injectable drugs and anaesthesia"
+  ]
+ ],
+ "moat": "Intravenous solutions are a low-price, high-volume product very few companies make, and hospitals cannot run without them: Baxter is one of a handful of suppliers in the United States.",
+ "rivals": [
+  "Becton Dickinson|BDX",
+  "Fresenius|FMS",
+  "B. Braun",
+  "ICU Medical|ICUI"
+ ],
+ "risks": [
+  "Adjusted EPS fell 16% to $0.58 in the third quarter of 2026 because of a higher tax rate",
+  "Debt remains large even after a $600 million tender offer that retired $864 million of debt in the quarter",
+  "Injectables sales declined, and IV supply was disrupted in 2024 when hurricane damage hit its North Carolina plant"
+ ],
+ "opportunities": [
+  "Third-quarter 2026 sales rose 5% to $2.98 billion, with growth in every segment, and GAAP EPS was $0.57 against a loss a year earlier",
+  "Free cash flow was $448 million in the quarter and $705 million year to date",
+  "Full-year 2026 guidance was raised: reported sales growth of 4–5% and adjusted EPS of $2.05–2.15"
+ ],
+ "watch": "Infusion pump and IV solutions growth, and the pace of debt reduction.",
+ "updated": "2026-12"
+}

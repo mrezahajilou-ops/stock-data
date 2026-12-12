@@ -1,1 +1,31 @@
-{"t": "SITM", "what": "SiTime replaces quartz crystals with silicon. Nearly every electronic device needs a timing reference, and SiTime makes silicon chips that do that job more accurately and more robustly than the quartz pieces they replace.", "customers": "Makers of data centre equipment, phones, cars, aerospace systems and industrial electronics.", "money": [["Timing products", "all of it", "silicon oscillators, resonators and clock chips"]], "moat": "A silicon timing technology nobody else has commercialised at scale, protected by patents and by the difficulty of matching quartz accuracy in silicon.", "rivals": ["Seiko Epson", "Murata", "Nihon Dempa Kogyo", "Renesas|RNECY"], "risks": ["405 times earnings and 18 times sales: the price assumes years of flawless execution", "Revenue collapsed from $284M to $144M in 2023 when customers cut inventory, so it is far from stable", "Only $17M of cash, which is thin for a company at this valuation"], "opportunities": ["Revenue recovered from $144M to $327M in two years and is running at $683M over the last twelve months", "Analysts see about 76% upside, with 12 covering the stock", "AI data centres need far more precise timing than earlier equipment, which is the market it was built for"], "watch": "Revenue growth from data centre customers and the gross margin.", "updated": "2026-11"}
+{
+ "t": "SITM",
+ "what": "SiTime replaces quartz crystals with silicon. Nearly every electronic device needs a timing reference, and SiTime makes silicon chips that do that job more accurately and more robustly than quartz; in July 2026 it added Renesas's timing business (TPD), which sells clock chips mainly for communications and data centres.",
+ "customers": "Makers of data centre equipment, phones, cars, aerospace systems and industrial electronics.",
+ "money": [
+  [
+   "Timing products",
+   "all of it",
+   "silicon oscillators, resonators and clock chips"
+  ]
+ ],
+ "moat": "A silicon timing technology nobody else has commercialised at scale, protected by patents and by the difficulty of matching quartz accuracy in silicon.",
+ "rivals": [
+  "Seiko Epson",
+  "Murata",
+  "Nihon Dempa Kogyo",
+  "Renesas|RNECY"
+ ],
+ "risks": [
+  "GAAP net income was only $4.4 million in the third quarter of 2026 because of acquisition-related costs, even though non-GAAP earnings were $4.01 a share",
+  "Revenue collapsed from $284M to $144M in 2023 when customers cut inventory, so demand can swing sharply",
+  "Management said wafer supply constraints could persist through 2027"
+ ],
+ "opportunities": [
+  "Third-quarter 2026 revenue rose 257% to $298.7 million, with the core business up 202% and TPD contributing $86.3 million",
+  "The non-GAAP operating margin rose to 43.4% from 18.5%, and SiTime ended the quarter with an annualised revenue run rate above $1 billion",
+  "Fourth-quarter 2026 guidance is revenue of $331–341 million; a three-for-one stock split took effect on 7 December 2026"
+ ],
+ "watch": "Data centre demand, wafer supply and the integration of the TPD business.",
+ "updated": "2026-12"
+}

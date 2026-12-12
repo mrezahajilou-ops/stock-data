@@ -2097,6 +2097,21 @@ def reconcile_per_share(rec, mk, ref):
             if abs(a - b) <= 0.02:
                 return True
             return (a > 0) == (b > 0) and abs(a / b - 1) <= tol if b else False
+        # 11 Dec 2026: Yahoo's trailing EPS can still be the previous four quarters (BP: $2.06 = the year to June
+        # against $3.42 for the year to September, a P/E of 21 instead of 13). It is not a witness then.
+        # 12 Dec 2026: tested first - when our own TTM block came from Yahoo, "ours" IS that stale figure and the
+        # agreement test below let it through (BP stayed at 2.17).
+        _stale = False
+        _qn = [x for x in ((((EST.get(rec.get("ticker")) or {}).get("ts") or {}).get("quarterlyNetIncomeCommonStockholders")) or [])
+               if x and x[0] and x[1] is not None]
+        if yeps and len(_qn) >= 5 and all((x[2] or "USD").upper() == "USD" for x in _qn[-5:]) and _qn[-1][0] == t.get("end"):
+            _prev = sum(x[1] for x in _qn[-5:-1]) / sh
+            _stale = agree(_prev, yeps, 0.05) and not agree(e2, yeps, 0.05)
+        if _stale:
+            rec["_yeps_stale"] = True   # read (and removed) by score(): the same stale EPS must not set the P/E either
+            yeps = None
+            if ours is not None and not agree(ours, e2, 0.05):
+                ours = None
         # the sum of the four reported quarterly EPS is authoritative (it is what the company printed); it is replaced
         # only when it is not confirmed: Yahoo's trailing EPS agrees with NI / shares instead (a split inside the window
         # mixes share bases - Amphenol), or it is missing / far from NI / shares without an independent witness
@@ -2113,16 +2128,6 @@ def reconcile_per_share(rec, mk, ref):
         elif ours is not None and agree(ours, e2, 0.30):
             pass   # share count moved inside the year (merger, buyback): the per-quarter sum is the right figure (Rocket)
         else:
-            # 11 Dec 2026: Yahoo's trailing EPS can still be the previous four quarters (BP: $2.06 = the year to June
-            # against $3.42 for the year to September, a P/E of 21 instead of 13). It is not a witness then.
-            _stale = False
-            _qn = [x for x in ((((EST.get(rec.get("ticker")) or {}).get("ts") or {}).get("quarterlyNetIncomeCommonStockholders")) or [])
-                   if x and x[0] and x[1] is not None]
-            if yeps and len(_qn) >= 5 and all((x[2] or "USD").upper() == "USD" for x in _qn[-5:]) and _qn[-1][0] == t.get("end"):
-                _prev = sum(x[1] for x in _qn[-5:-1]) / sh
-                _stale = agree(_prev, yeps, 0.05) and not agree(e2, yeps, 0.05)
-            if _stale:
-                rec["_yeps_stale"] = True   # read (and removed) by score(): the same stale EPS must not set the P/E either
             if yeps and 0.5 < yeps / e2 < 2.0 and not t.get("rolled_from") and not _stale:
                 e2 = yeps   # the independent trailing diluted EPS handles dual-class / Up-C structures better than NI / shares
                 # (not after a roll-forward: Yahoo's trailing EPS lags a fresh quarter by days - NVDA 2026-11-18)

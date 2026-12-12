@@ -2112,6 +2112,8 @@ def reconcile_per_share(rec, mk, ref):
             if yeps and len(_qn) >= 5 and all((x[2] or "USD").upper() == "USD" for x in _qn[-5:]) and _qn[-1][0] == t.get("end"):
                 _prev = sum(x[1] for x in _qn[-5:-1]) / sh
                 _stale = agree(_prev, yeps, 0.05) and not agree(e2, yeps, 0.05)
+            if _stale:
+                rec["_yeps_stale"] = True   # read (and removed) by score(): the same stale EPS must not set the P/E either
             if yeps and 0.5 < yeps / e2 < 2.0 and not t.get("rolled_from") and not _stale:
                 e2 = yeps   # the independent trailing diluted EPS handles dual-class / Up-C structures better than NI / shares
                 # (not after a roll-forward: Yahoo's trailing EPS lags a fresh quarter by days - NVDA 2026-11-18)
@@ -2421,8 +2423,12 @@ def score(rec, mk, sector_pe):
         if isinstance(_fe, (int, float)) and _fs and abs(_fe * 100 - round(_fe * 100)) < 1e-6 \
                 and float(_fs).is_integer() and filed_eps_stands(_fe):
             fy_eps = _fe
+    # 12 Dec 2026: reconcile_per_share() found Yahoo's trailing EPS to be the previous four quarters (BP: 2.06 = the
+    # year to June, ours 3.42 to September). It kept our EPS, but this branch still priced the P/E on the old figure
+    # (20.4 instead of 12.2) and the consistency step below then rewrote the EPS row to match it.
+    _yeps_stale = bool(rec.pop("_yeps_stale", False))
     if not stale and t.get("eps") and t["eps"] > 0 and price and yeps and yeps > 0 and abs(t["eps"] / yeps - 1) > 0.10 \
-            and not t.get("rolled_from") and not filed_eps_stands(t["eps"]):
+            and not t.get("rolled_from") and not filed_eps_stands(t["eps"]) and not _yeps_stale:
         pe = price / yeps  # our quarterly EPS disagrees with the independent figure (stock split, spin-off restatement)
         if pe_ni and not 0.2 < pe / pe_ni < 5 and rec.get("share_factor") not in (None, 1, 1000, 1e6):
             # the independent EPS can itself be on the wrong share basis right after a split (Sandisk 8:1 gave a

@@ -1,6 +1,6 @@
 {
  "t": "XFOR",
- "what": "X4 Pharmaceuticals focuses on rare blood diseases. Its drug XOLREMDI (mavorixafor) has US accelerated approval for WHIM syndrome in patients 12 and older, and it is testing mavorixafor in chronic neutropenia in the pivotal Phase 3 4WARD trial.",
+ "what": "X4 Pharmaceuticals focuses on rare blood diseases. Its drug XOLREMDI (mavorixafor) has US accelerated approval for WHIM syndrome in patients 12 and older, and it is testing mavorixafor in chronic neutropenia in the pivotal Phase 3 4WARD trial. XOLREMDI was approved in the European Union for WHIM syndrome in 2026, where partner Norgine commercializes it; in September 2026 the FDA agreed to a reduced sample size for 4WARD, which the company expects to reach target enrollment in the fourth quarter of 2026.",
  "customers": "Patients with rare immune and blood disorders.",
  "money": [
   [
@@ -15,7 +15,9 @@
   ]
  ],
  "moat": "The first approved drug for WHIM syndrome.",
- "rivals": [],
+ "rivals": [
+  "Amgen (G-CSF)|AMGN"
+ ],
  "risks": [
   "4WARD trial results",
   "Small market",

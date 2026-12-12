@@ -1,7 +1,7 @@
 {
  "t": "PCTTU",
- "what": "PureCycle Technologies recycles waste polypropylene plastic into near-virgin quality resin using a purification process. It operates its first plant in Ironton, Ohio, and is developing plants in Thailand, Antwerp, Belgium and Augusta, Georgia.",
- "customers": "Consumer goods, packaging and other companies buying recycled polypropylene.",
+ "what": "PCTTU is not PureCycle's common stock (PCT): it is a unit left over from the 2021 SPAC merger with Roth CH Acquisition I, each consisting of one share of common stock and three quarters of one warrant. Each whole warrant lets the holder buy one share at $11.50; after a 2026 amendment approved by warrant holders the warrants expire on 17 March 2027, or earlier if the company redeems them once the shares trade at or above $14.38 under the agreed conditions. PureCycle recycles waste polypropylene plastic into near-virgin quality resin using a purification process; it operates its first plant in Ironton, Ohio, and is developing plants in Thailand, Antwerp, Belgium and Augusta, Georgia.",
+ "customers": "Investors holding the units; the issuer sells recycled polypropylene to consumer goods, packaging and other companies.",
  "money": [
   [
    "Recycled resin",
@@ -14,17 +14,18 @@
    "2025; net loss $183 million"
   ]
  ],
- "moat": "Patented purification technology for polypropylene.",
+ "moat": "Patented purification technology for polypropylene at the issuer; the unit adds a warrant on top of the share.",
  "rivals": [
+  "PureCycle common stock|PCT",
   "LyondellBasell|LYB",
   "Eastman|EMN"
  ],
  "risks": [
+  "The warrant part expires in March 2027 and can be called early",
+  "Thin trading in the units",
   "Ramp-up problems at Ironton",
-  "Heavy capital needs",
-  "Feedstock supply",
-  "Dilution and debt"
+  "Heavy capital needs, dilution and debt"
  ],
- "watch": "Watch Ironton output and financing for new plants.",
+ "watch": "Watch Ironton output, financing for new plants, and the PCT price versus the $11.50 exercise price and $14.38 redemption trigger before March 2027.",
  "updated": "2026-12"
 }

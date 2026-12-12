@@ -1,1 +1,40 @@
-{"t": "WTRG", "what": "Essential Utilities supplies drinking water and wastewater service as Aqua, and natural gas as Peoples, mostly in Pennsylvania and several other states. Rates are set by state regulators. It has agreed to merge with American Water, with closing expected in the first quarter of 2027.", "customers": "Households and businesses in regulated service territories, who have no alternative supplier.", "money": [["Regulated water", "the larger part", "water and wastewater service"], ["Regulated natural gas", "a large part", "gas distribution, mostly in Pennsylvania"], ["Other", "the rest", "non-regulated activities"]], "moat": "A legal monopoly in its service areas with rates set to earn a return on the money it invests, which turns capital spending into guaranteed future revenue.", "rivals": ["American Water Works|AWK", "California Water|CWT", "UGI|UGI"], "risks": ["The merger with American Water still needs final approvals, including commissions in Pennsylvania and Illinois", "Management stopped giving earnings guidance ahead of the merger", "In the Pennsylvania gas rate case a judge recommended about $105 million of the $163.2 million requested; the final order is due in December 2026"], "opportunities": ["Third-quarter 2026 revenue rose 6.6% to $508.3 million and adjusted EPS to $0.38", "Kentucky, Ohio and Virginia regulators have approved the merger", "Approved rate increases reached $70.5 million of new annual revenue over the first nine months of 2026"], "watch": "Final merger approvals and the Pennsylvania gas rate order.", "updated": "2026-12"}
+{
+  "t": "WTRG",
+  "what": "Essential Utilities supplies drinking water and wastewater service as Aqua, and natural gas as Peoples, mostly in Pennsylvania and several other states. Rates are set by state regulators. It has agreed to merge with American Water, with closing expected in the first quarter of 2027.",
+  "customers": "Households and businesses in regulated service territories, who have no alternative supplier.",
+  "money": [
+    [
+      "Regulated water",
+      "the larger part",
+      "water and wastewater service"
+    ],
+    [
+      "Regulated natural gas",
+      "a large part",
+      "gas distribution, mostly in Pennsylvania"
+    ],
+    [
+      "Other",
+      "the rest",
+      "non-regulated activities"
+    ]
+  ],
+  "moat": "A legal monopoly in its service areas with rates set to earn a return on the money it invests, which turns capital spending into guaranteed future revenue.",
+  "rivals": [
+    "American Water Works|AWK",
+    "Watermark Utilities (California Water Service)|CWT",
+    "UGI|UGI"
+  ],
+  "risks": [
+    "The merger with American Water still needs final approvals, including commissions in Pennsylvania and Illinois",
+    "Management stopped giving earnings guidance ahead of the merger",
+    "In the Pennsylvania gas rate case a judge recommended about $105 million of the $163.2 million requested; the final order is due in December 2026"
+  ],
+  "opportunities": [
+    "Third-quarter 2026 revenue rose 6.6% to $508.3 million and adjusted EPS to $0.38",
+    "Kentucky, Ohio and Virginia regulators have approved the merger",
+    "Approved rate increases reached $70.5 million of new annual revenue over the first nine months of 2026"
+  ],
+  "watch": "Final merger approvals and the Pennsylvania gas rate order.",
+  "updated": "2026-12"
+}

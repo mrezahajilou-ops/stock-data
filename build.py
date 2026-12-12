@@ -537,6 +537,15 @@ def revenue_max(per_tag):
     duty while the newest 20-F files net sales only, and the max rule then shows a 30% collapse in revenue that never
     happened. So once the per-year winners are picked, the tag that won the most recent year is carried back over any
     year whose winner came from a tag that company has since stopped filing."""
+    # 12 Dec 2026: under IFRS, "revenue and operating income" is revenue PLUS other operating income, never a total of
+    # which ifrs-full:Revenue is a component. As one of the "largest wins" tags it overstated Shell's 2025 revenue
+    # (273,731M against the 20-F's revenue of 266,886M). It now counts only for periods without an ifrs-full:Revenue.
+    if len(per_tag) == len(REV_TOTAL):
+        i_rev, i_roi = REV_TOTAL.index("ifrs-full:Revenue"), REV_TOTAL.index("ifrs-full:RevenueAndOperatingIncome")
+        rv = [e for e, v in per_tag[i_rev].items() if v is not None]
+        if rv and per_tag[i_roi]:
+            per_tag = list(per_tag)
+            per_tag[i_roi] = {e: v for e, v in per_tag[i_roi].items() if not any(abs(days(x, e)) <= 10 for x in rv)}
     out, who = {}, {}
     for i, d in enumerate(per_tag):
         for e, v in d.items():

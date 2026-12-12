@@ -1,7 +1,7 @@
 {
  "t": "PSNYW",
- "what": "Polestar, based in Gothenburg, Sweden, is a premium electric car brand founded by Volvo Cars and Geely in 2017. It sells the Polestar 2, Polestar 3 SUV and Polestar 4 coupé, and production of the Polestar 5 began in China in January 2026.",
- "customers": "Car buyers in Europe, North America and Asia-Pacific.",
+ "what": "PSNYW is not Polestar's ordinary listed stock (PSNY): it is Polestar's Class C-1 American depositary warrant, a right to buy Class A ADSs at a fixed exercise price that dates from the 2022 merger with Gores Guggenheim (originally $11.50 per ADS, adjusted for the 1-for-30 ADS ratio change of 9 December 2025). It expires around 23 June 2027 and becomes worthless if the ADS price stays below the exercise price. The issuer, based in Gothenburg, Sweden, is a premium electric car brand founded by Volvo Cars and Geely in 2017; it sells the Polestar 2, Polestar 3 SUV and Polestar 4 coupé, and production of the Polestar 5 began in China in January 2026.",
+ "customers": "Traders and investors buying the warrants; the issuer sells cars to buyers in Europe, North America and Asia-Pacific.",
  "money": [
   [
    "Vehicle sales",
@@ -19,18 +19,20 @@
    "2024; net loss $2.05 billion"
   ]
  ],
- "moat": "Design brand and access to Geely and Volvo manufacturing.",
+ "moat": "None for the warrant itself; the issuer has a design brand and access to Geely and Volvo manufacturing.",
  "rivals": [
+  "Polestar Class A ADS|PSNY",
   "Tesla|TSLA",
   "Lucid|LCID",
   "NIO|NIO"
  ],
  "risks": [
-  "Heavy losses and funding needs",
+  "Expires around June 2027 and can expire worthless",
+  "Very volatile, moves much more than the ADS",
+  "Heavy losses and funding needs at the issuer, which can dilute shareholders",
   "Tariffs on China-built cars",
-  "Weak EV demand",
   "Dependence on Geely"
  ],
- "watch": "Watch deliveries, margins and new funding.",
+ "watch": "Watch the PSNY price versus the exercise price, the June 2027 expiry, deliveries and new funding.",
  "updated": "2026-12"
 }

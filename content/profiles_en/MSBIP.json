@@ -1,7 +1,7 @@
 {
  "t": "MSBIP",
- "what": "Midland States Bancorp, headquartered in Effingham, Illinois, owns Midland States Bank, founded in 1881. It operates 53 banking offices across Illinois and the St. Louis area, offers equipment finance, and has a wealth management group with about $4.5 billion of assets under administration. It has stopped consumer lending through outside fintech partners.",
- "customers": "Households, businesses and wealth clients in Illinois and the St. Louis area.",
+ "what": "MSBIP is not Midland States Bancorp's common stock: it is a depositary share, each representing a 1/40th interest in a share of its 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series A, with a $25 liquidation preference. Dividends are paid quarterly only when declared, and missed dividends do not accumulate; from 30 September 2027 the rate resets every five years based on the five-year Treasury rate. The issuer, headquartered in Effingham, Illinois, owns Midland States Bank, founded in 1881, with 53 offices across Illinois and the St. Louis area, equipment finance and a wealth management group with about $4.5 billion of assets under administration.",
+ "customers": "Income investors who buy the preferred shares; the issuing bank serves households, businesses and wealth clients in Illinois and the St. Louis area.",
  "money": [
   [
    "Net interest income",
@@ -19,17 +19,19 @@
    "2025; net loss $124 million"
   ]
  ],
- "moat": "Long-standing community franchise with a sizable wealth business.",
+ "moat": "Ranks ahead of the common stock for dividends and in liquidation, backed by a long-standing community bank.",
  "rivals": [
+  "Midland States Bancorp common|MSBI",
   "First Busey|BUSE",
   "Old Second Bancorp|OSBC"
  ],
  "risks": [
-  "Credit losses in equipment finance and other loans",
-  "Interest-rate changes",
-  "Capital rebuilding after losses",
-  "Slow regional growth"
+  "Dividends are non-cumulative and can be skipped",
+  "Subordinated to deposits and debt",
+  "The issuer can redeem it from 2027",
+  "Rate reset and interest-rate sensitivity",
+  "Credit losses at the issuing bank"
  ],
- "watch": "Watch credit losses, capital ratios and return to profit.",
+ "watch": "Watch dividend declarations, the bank's capital ratios and losses, and any redemption or rate reset in 2027.",
  "updated": "2026-12"
 }

@@ -2771,12 +2771,31 @@ def finish(recs, market):
                 _c = min(_std, key=lambda s: abs(math.log(ratio / s)))
                 if abs(math.log(ratio / _c)) < math.log(1.08):
                     ratio = _c
+            _ord = None
             for row in r["annual"]:
                 own = row.get("shares_diluted")
+                filed_eps = row.get("eps_diluted")   # the filed diluted EPS (per ordinary share, converted to USD)
                 row["shares_diluted"] = own * ratio if (own and ratio) else (implied if row is last else None)
                 sh = row["shares_diluted"]
                 for k, src in PS_SRC:
                     row[k] = r4(safe_div(row.get(src), sh)) if (row.get(src) is not None and sh) else None
+                # 13 Dec 2026: net income attributable to the parent also counts preferred shares, AT1 notes and other
+                # equity instruments, so net income / shares overstated EPS for banks (Royal Bank FY2025: C$14.42 against
+                # the filed C$14.07; BMO C$12.04 against C$11.44). When the filed diluted EPS on the same share basis is up
+                # to 15% lower, it is that deduction: keep the filed figure.
+                if filed_eps and own and ratio and row.get("eps_diluted"):
+                    f_ = (filed_eps / ratio) / row["eps_diluted"]
+                    if 0.85 <= f_ < 0.995:
+                        row["eps_diluted"] = r4(filed_eps / ratio)
+                        if row is last:
+                            _ord = f_
+            # the trailing EPS from net income / shares carries the same preferred-share profit: scale it by the latest
+            # fiscal year's ordinary share of profit (the deduction is a near-fixed amount, so this is the closest estimate)
+            _t = r.get("ttm") or {}
+            if _ord and _t.get("eps_src") == "ni/shares" and isinstance(_t.get("eps"), (int, float)) and _t["eps"] > 0 \
+                    and _t.get("end") and last.get("fy_end") and 0 <= days(last["fy_end"], _t["end"]) <= 370:
+                _t["eps"] = _t["eps"] * _ord
+                _t["eps_src"] = "ni/shares-ordinary"
             r["per_share_basis"] = "market"
             continue
         # US filers: a stock split after the last annual report leaves the annual EPS on the old basis

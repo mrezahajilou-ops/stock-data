@@ -1,42 +1,49 @@
 {
  "t": "HTH",
- "what": "Hilltop Holdings is a Texas-based financial holding company. It owns PlainsCapital Bank, the broker-dealer HilltopSecurities, and PrimeLending, a large mortgage lender.",
- "customers": "Businesses and consumers in Texas, municipalities using public finance services, and homebuyers nationwide.",
+ "what": "Hilltop Holdings is a Dallas-based financial holding company with three businesses: PlainsCapital Bank, a Texas commercial bank; PrimeLending, a national mortgage originator; and HilltopSecurities, a broker-dealer focused on public finance, fixed income and wealth management.",
+ "customers": "Texas businesses and households for banking; home buyers across the US for mortgages; municipalities, institutions and individual investors for securities services.",
  "money": [
   [
-   "Banking",
-   "large",
-   "Loans and deposits"
+   "Income to common stockholders",
+   "$24.9 million",
+   "Third quarter of 2026, $0.44 a diluted share, against $45.8 million a year earlier"
   ],
   [
-   "Broker-dealer",
-   "large",
-   "Public finance, trading and wealth"
+   "PlainsCapital Bank pre-tax income",
+   "$44.1 million",
+   "Third quarter of 2026"
   ],
   [
-   "Mortgage",
-   "smaller",
-   "Home loan origination"
-  ],
-  [
-   "Revenue",
-   "$1.28 billion",
-   "Year 2025, up from $1.19 billion in 2024; net income $166 million"
+   "PrimeLending pre-tax result",
+   "-$10.8 million",
+   "Third quarter of 2026, a loss as mortgage rates rose sharply"
   ]
  ],
- "moat": "A diversified mix of banking, brokerage and mortgage businesses in Texas.",
+ "moat": "A diversified model where the bank’s stable deposits and loans offset the swings of mortgage origination and securities trading, plus a strong position in Texas public finance. The mix also means results swing with interest rates in several directions at once.",
  "rivals": [
-  "Cullen/Frost|CFR",
-  "BOK Financial|BOKF",
+  "Cullen/Frost Bankers|CFR",
   "Prosperity Bancshares|PB",
-  "Raymond James|RJF"
+  "Rocket Companies|RKT",
+  "UWM Holdings|UWMC"
  ],
  "risks": [
-  "Mortgage volumes depend on rates",
-  "Market conditions affect brokerage",
-  "Commercial real estate loans",
-  "Interest rate changes"
+  "Rapid increases in mortgage rates during the quarter pushed PrimeLending to a loss and cut rate-lock volume by 18%",
+  "Interest-rate-sensitive trading businesses at HilltopSecurities suffered from the speed of the move in long-term rates",
+  "The provision for credit losses rose to $10.2 million from a reversal a year earlier",
+  "Rising deposit costs and competition could limit margin gains at the bank"
  ],
- "watch": "Mortgage profitability, brokerage revenue, bank margins and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "PlainsCapital Bank grew loans 7% year over year and widened its net interest margin",
+  "Tangible book value of about $32.20 a share supports a strong capital position",
+  "The company returned $33 million to stockholders in the quarter through dividends and buybacks"
+ ],
+ "watch": "Mortgage rates and PrimeLending’s volumes, loan growth at PlainsCapital Bank and credit costs.",
+ "updated": "2026-12",
+ "view": [
+  "Hilltop’s third quarter of 2026 showed how quickly rising rates can hit a mortgage business. Income attributable to common stockholders fell to $24.9 million, or $0.44 a diluted share, from $45.8 million, or $0.74, a year earlier. PrimeLending swung to a pre-tax loss of $10.8 million as a sharp rise in mortgage rates during the quarter depressed purchase activity and reduced the value of loans in its pipeline, and mortgage origination volume was $2.2 billion against $2.3 billion a year earlier.",
+  "The bank carried the quarter. PlainsCapital Bank earned $44.1 million before tax, a 1.06% return on assets, as held-for-investment loans grew $580 million, or 7%, from a year earlier and the consolidated net interest margin rose to 3.33% from 3.21% in the second quarter; net interest income grew 9% to $122 million. HilltopSecurities earned $7 million before tax on $117 million of net revenue. The provision for credit losses was $10.2 million, against a $2.5 million reversal a year earlier, and Hilltop repurchased 512,075 shares for $20.0 million.",
+  "Early December 2026 found the shares near $32.43, a market value of about $1.8 billion, or about 13.5 times trailing earnings and 15.0 times expected earnings. The stock trades at about 0.9 times book value, close to tangible book of about $32.20 a share, and the dividend yield is about 2.6%."
+ ],
+ "bull": "Mortgage rates settle, PrimeLending returns to profit and the bank keeps growing loans at a wider margin.",
+ "bear": "Rates stay volatile, mortgage losses continue and credit costs rise at the bank."
 }

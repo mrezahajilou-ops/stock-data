@@ -1,32 +1,50 @@
 {
  "t": "CNXC",
- "what": "Concentrix provides customer experience services and technology: customer service centers, digital operations, analytics and AI-driven automation, for more than 2,000 clients. It merged with Webhelp in 2023.",
- "customers": "Large companies in technology, retail, banking, healthcare and telecom.",
+ "what": "Concentrix runs customer service and customer experience operations for large companies: contact centres, digital support, content moderation, analytics and, increasingly, AI tools that automate parts of the work. It merged with Webhelp in 2023 and employs hundreds of thousands of people across more than 70 countries.",
+ "customers": "Large companies in technology and consumer electronics, retail, banking and insurance, telecom, healthcare and travel that outsource customer support and sales operations.",
  "money": [
   [
-   "Customer experience services",
-   "nearly all",
-   "Contact centers and digital operations"
+   "Revenue",
+   "$2,453.7 million",
+   "Fiscal third quarter to 31 August 2026, down 1.2% (0.5% in constant currency)"
   ],
   [
-   "Revenue",
-   "$9.83 billion",
-   "Fiscal year to November 2025; net loss $1.28 billion, mostly from a goodwill write-down"
+   "Non-GAAP operating income",
+   "$309.0 million",
+   "Fiscal third quarter, a 12.6% margin; GAAP operating loss of $910.3 million"
+  ],
+  [
+   "Adjusted free cash flow",
+   "$218 million",
+   "Fiscal third quarter, a record for the period"
   ]
  ],
- "moat": "Global scale and long client relationships.",
+ "moat": "Global scale, long relationships with large clients and the ability to staff operations in many languages and low-cost locations. Generative AI threatens part of that model, because the simplest contacts can be automated, and the company’s answer is to sell its own AI suite to the same clients.",
  "rivals": [
-  "TTEC|TTEC",
   "TaskUs|TASK",
-  "Teleperformance",
-  "Genpact|G"
+  "TTEC Holdings|TTEC",
+  "Genpact|G",
+  "Accenture|ACN",
+  "CGI|GIB"
  ],
  "risks": [
-  "AI could reduce demand for human agents",
-  "Price pressure",
-  "Debt",
-  "Currency moves"
+  "Revenue is declining: the company guided to a 3% to 5% constant-currency decline for the fiscal fourth quarter",
+  "Debt of about $5.3 billion against $0.2 billion of cash, largely from the Webhelp merger",
+  "Large non-cash charges produced a GAAP net loss of $988.1 million in the fiscal third quarter after a $1.52 billion goodwill impairment in the fourth quarter of fiscal 2025",
+  "Generative AI could shrink the volume of human-handled customer contacts that drives most revenue"
  ],
- "watch": "Revenue growth, AI services, margins and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Cash generation remains strong: operating cash flow of $268 million and adjusted free cash flow of $218 million in the fiscal third quarter",
+  "Non-GAAP operating margin edged up to 12.6% from 12.3% despite lower revenue",
+  "The company pays a quarterly dividend of $0.36 a share while reducing debt"
+ ],
+ "watch": "Whether revenue stabilises as AI products replace some traditional volume, and how fast debt falls.",
+ "updated": "2026-12",
+ "view": [
+  "Concentrix’s fiscal third quarter, to 31 August 2026, showed a shrinking top line and heavy accounting charges alongside steady cash generation. Revenue fell 1.2% to $2,453.7 million, or 0.5% in constant currency. The company reported an operating loss of $910.3 million and a net loss of $988.1 million, after a $1.52 billion goodwill impairment had already pushed the fourth quarter of fiscal 2025 deep into the red. Non-GAAP operating income, which excludes those charges, was $309.0 million, a 12.6% margin.",
+  "The cash figures tell a calmer story. Operating cash flow was a record $268 million for a third quarter and adjusted free cash flow was $218 million, and adjusted EBITDA rose 1.1% to $363.0 million. The company paid its $0.36 quarterly dividend in August. For the fiscal fourth quarter it guided to a constant-currency revenue decline of 3% to 5% and GAAP operating income of $174 million to $184 million. Debt stood at about $5.3 billion at the end of August against $0.2 billion of cash.",
+  "Early December 2026 found the shares near $29.73, a market value of about $1.8 billion. There is no trailing P/E because of the GAAP loss; on expected adjusted earnings the shares trade at about 2.6 times. Including debt, enterprise value is about $6.9 billion. The stock trades at about 0.18 times sales, about 3.2 times trailing free cash flow and close to book value, with a dividend yield of about 4.7%."
+ ],
+ "bull": "AI products offset lost volume, revenue stabilises and free cash flow steadily pays down debt.",
+ "bear": "Automation erodes contact volumes faster than new products grow, revenue keeps falling and debt stays heavy."
 }

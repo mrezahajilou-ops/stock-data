@@ -1,37 +1,51 @@
 {
  "t": "BHE",
- "what": "Benchmark Electronics is a contract manufacturer that designs, engineers and builds electronics and precision mechanical products for other companies in semiconductor equipment, medical, aerospace and defense, industrial and computing markets.",
- "customers": "Original equipment makers in the US and Europe.",
+ "what": "Benchmark Electronics is a contract manufacturer and engineering services company. It designs and builds complex electronic and mechanical products for other companies, with large exposure to semiconductor capital equipment, AI and data-centre computing, medical devices, aerospace and defense, and industrial equipment.",
+ "customers": "Makers of chip-making equipment, computing and communications systems, medical technology, defense electronics and industrial machinery who outsource production.",
  "money": [
   [
-   "Semi-cap and industrial",
-   "large",
-   "Precision assemblies and electronics"
-  ],
-  [
-   "Medical, A&D and computing",
-   "large",
-   "Electronics for regulated markets"
-  ],
-  [
    "Revenue",
-   "$2.75 billion",
-   "Year 2025; net income $25 million"
+   "$810.9 million",
+   "Third quarter of 2026, up 19% from a year earlier"
+  ],
+  [
+   "Semiconductor capital equipment",
+   "$241 million",
+   "Third quarter of 2026, up 30%"
+  ],
+  [
+   "Non-GAAP EPS",
+   "$0.84",
+   "Third quarter of 2026, up 35%; GAAP EPS $0.47"
   ]
  ],
- "moat": "Engineering and regulated manufacturing for complex, low-volume products.",
+ "moat": "Engineering depth in complex, low-volume, high-mix products where quality and qualification matter more than lowest cost, plus factories in the US, Mexico, Europe and Southeast Asia. Margins remain thin, as for all contract manufacturers.",
  "rivals": [
+  "Jabil|JBL",
+  "Flex|FLEX",
+  "Celestica|CLS",
   "Plexus|PLXS",
   "Sanmina|SANM",
-  "Jabil|JBL",
-  "Flex|FLEX"
+  "Fabrinet|FN"
  ],
  "risks": [
-  "Customer concentration",
-  "Semiconductor equipment cycles",
-  "Thin margins",
-  "Trade tariffs"
+  "Gross margins of about 10% leave little room for error on pricing or factory utilisation",
+  "Semiconductor capital equipment, its largest sector, is cyclical",
+  "GAAP results trail adjusted figures by a wide margin because of stock-based pay and other items",
+  "Tariffs and supply chains across several countries add cost and complexity"
  ],
- "watch": "Revenue by market, margins, free cash flow and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "AI and data-centre computing revenue rose 50% to $132 million in the third quarter",
+  "A fourth semiconductor equipment factory in Penang, Malaysia, ramped up in the second half",
+  "Management raised its 2026 revenue growth outlook to about 16%"
+ ],
+ "watch": "Semiconductor equipment and AI computing demand, and whether earnings keep growing faster than revenue.",
+ "updated": "2026-12",
+ "view": [
+  "Benchmark reported record third-quarter revenue of $810.9 million for 2026, up 19% from $680.7 million a year earlier. Semiconductor capital equipment, its largest sector, grew 30% to $241 million as its fourth factory in Penang ramped up, AI and data-centre computing rose 50% to $132 million and industrial revenue rose 12.4% to $172 million. Non-GAAP earnings per share rose 35% to $0.84; GAAP diluted earnings per share were $0.47 against $0.39.",
+  "Margins improved modestly. Non-GAAP gross margin was 10.5% and non-GAAP operating margin 5.5%, up 70 basis points from a year earlier, helped by mix and higher volume. Stock-based compensation rose to $9.5 million in the quarter, which keeps GAAP results well below adjusted ones. The company raised its 2026 revenue growth outlook to about 16% and repeated its aim for earnings to grow 1.5 to 2 times as fast as revenue.",
+  "Early December 2026 found the shares near $57.90, a market value of about $2.1 billion, or about 37.6 times trailing GAAP earnings and 17.0 times expected earnings. The stock trades at about 0.7 times sales, 17.8 times trailing free cash flow and 1.8 times book value, with enterprise value about 13.6 times trailing EBITDA and a dividend yield of about 1.2%."
+ ],
+ "bull": "Semiconductor equipment and AI programmes keep ramping and margins edge higher with mix.",
+ "bear": "The chip-equipment cycle turns down, factories run below capacity and thin margins shrink further."
 }

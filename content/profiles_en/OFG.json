@@ -1,35 +1,46 @@
 {
  "t": "OFG",
- "what": "OFG Bancorp is a financial holding company based in San Juan, Puerto Rico. Its Oriental Bank provides consumer and commercial banking, auto loans, mortgages, wealth management and insurance in Puerto Rico and the US Virgin Islands.",
- "customers": "Consumers and businesses in Puerto Rico and the US Virgin Islands.",
+ "what": "OFG Bancorp is the holding company of Oriental Bank, one of the largest banks in Puerto Rico, with a smaller presence in the US Virgin Islands. It lends to businesses and consumers, including a large auto-loan book, takes deposits and offers wealth management and insurance services.",
+ "customers": "Households, small and mid-sized businesses and larger companies in Puerto Rico and the US Virgin Islands, served through branches and a growing set of digital banking tools.",
  "money": [
   [
-   "Net interest income",
-   "the largest part",
-   "Consumer, auto, commercial and mortgage loans"
+   "Diluted EPS",
+   "$1.33",
+   "Third quarter of 2026, up from $1.16 a year earlier"
   ],
   [
-   "Fees",
-   "smaller",
-   "Banking, wealth and insurance"
+   "Core revenues",
+   "$185.7 million",
+   "Third quarter of 2026, up 1.0%"
   ],
   [
-   "Revenue",
-   "$731 million",
-   "Year 2025; net income $205 million"
+   "Net interest margin",
+   "5.23%",
+   "Third quarter of 2026; return on assets 1.86%"
   ]
  ],
- "moat": "A leading digital bank in a concentrated Puerto Rico market.",
+ "moat": "A leading share of a concentrated island banking market, a low-cost deposit base and high-yield consumer lending that give it one of the widest net interest margins among US banks. The flip side is concentration in a single, smaller economy.",
  "rivals": [
   "Popular|BPOP",
   "First BanCorp|FBP"
  ],
  "risks": [
-  "Puerto Rico's economy",
-  "Hurricanes",
-  "Consumer loan losses",
-  "Interest rate changes"
+  "Almost all loans and deposits are tied to the economy of Puerto Rico, which is exposed to hurricanes and federal funding decisions",
+  "Auto and consumer loans carry higher losses than commercial lending in a downturn",
+  "Lower interest rates would compress its unusually high net interest margin"
  ],
- "watch": "Loan growth, credit quality, margins and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Return on average tangible common equity of 17.06% and an efficiency ratio of 51.83% in the third quarter",
+  "Commercial loan growth and stable credit, with net charge-offs of 0.70% of loans",
+  "Steady share buybacks, $13.5 million in the third quarter, and a rising dividend"
+ ],
+ "watch": "Credit quality in the auto book, commercial loan growth and the net interest margin.",
+ "updated": "2026-12",
+ "view": [
+  "OFG reported diluted earnings of $1.33 a share for the third quarter of 2026, up 14.7% from $1.16 a year earlier, with net income available to common shareholders of $56.6 million. Core revenues were $185.7 million, 1.0% higher than a year ago but down from $190.3 million in the second quarter, which had included $4.1 million from commercial loans repaid early. The provision for credit losses fell to $18.1 million from $28.3 million a year earlier and was driven mainly by loan growth.",
+  "Profitability remains high for a bank. The net interest margin was 5.23%, return on average assets 1.86% and return on average tangible common equity 17.06%, with an efficiency ratio of 51.83%. Non-interest expense fell $6.5 million from the second quarter, which had included operational charges. At the end of September total assets were $12.1 billion, loans held for investment $8.45 billion and customer deposits $9.66 billion, and the bank repurchased $13.5 million of shares during the quarter.",
+  "Early December 2026 found the shares near $44.48, a market value of about $1.9 billion, or about 8.5 times trailing earnings and 8.7 times expected earnings. The stock trades at about 1.4 times book value, and the dividend yield is about 3.6%."
+ ],
+ "bull": "Puerto Rico’s economy holds up, commercial lending keeps growing and high returns fund buybacks and dividends.",
+ "bear": "A downturn or hurricane on the island raises auto-loan losses while falling rates squeeze the margin."
 }

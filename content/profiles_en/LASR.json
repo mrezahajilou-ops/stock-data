@@ -1,36 +1,51 @@
 {
  "t": "LASR",
- "what": "nLIGHT makes high-power semiconductor and fiber lasers, high-energy laser systems for defense (directed energy) and lasers for optical sensing and advanced manufacturing.",
- "customers": "Defense contractors and the US government, and industrial and laser system makers.",
+ "what": "nLIGHT makes high-power semiconductor and fiber lasers. Most of its revenue now comes from defense and space, including laser weapon systems and optical sensing, while the rest serves advanced manufacturing such as metal 3D printing. It exited its commodity cutting and welding business in China in 2026.",
+ "customers": "The US Department of Defense and defense prime contractors, space programmes, and makers of industrial and additive-manufacturing equipment.",
  "money": [
   [
-   "Aerospace and defense",
-   "the largest part",
-   "Directed energy and sensing lasers"
-  ],
-  [
-   "Industrial and microfabrication",
-   "smaller",
-   "Lasers for manufacturing"
-  ],
-  [
    "Revenue",
-   "$261 million",
-   "Year 2025, up from $199 million in 2024; net loss $23 million"
+   "$73.8 million",
+   "Third quarter of 2026, up 10.5% from a year earlier"
+  ],
+  [
+   "Defense and space revenue",
+   "$52.5 million",
+   "Third quarter of 2026, up 15%, about 70% of the total"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$11.1 million",
+   "Third quarter of 2026, against $7.1 million a year earlier"
   ]
  ],
- "moat": "US-based vertical integration in laser chips and fiber, valued by defense customers.",
+ "moat": "Vertically integrated laser technology, from semiconductor chips to complete beam systems, and a position on US directed-energy programmes, including a $627 million Joint Laser Weapon System contract. Defense programmes are lumpy and depend on government budgets.",
  "rivals": [
-  "IPG Photonics|IPGP",
   "Coherent|COHR",
+  "IPG Photonics|IPGP",
+  "Lockheed Martin|LMT",
+  "RTX|RTX",
+  "Kratos Defense|KTOS",
   "Lumentum|LITE"
  ],
  "risks": [
-  "Defense contract timing",
-  "Industrial demand weakness",
-  "Chinese competition in industrial lasers",
-  "Still loss-making"
+  "Optical supply-chain bottlenecks kept about $15 million of product revenue from shipping in the third quarter",
+  "The company still reports GAAP net losses, $7.2 million in the third quarter",
+  "Revenue depends heavily on US defense budgets and the timing of programme awards",
+  "Advanced manufacturing revenue was flat and fell 16% from the second quarter"
  ],
- "watch": "Defense revenue growth, directed energy programs, margins and the path to profit.",
- "updated": "2026-12"
+ "opportunities": [
+  "A $627 million Joint Laser Weapon System contract moves directed-energy work from development toward production",
+  "Product gross margins reached records, near 49% on a non-GAAP basis",
+  "Fourth-quarter revenue guidance of $84 million to $90 million is well above the third quarter"
+ ],
+ "watch": "Supply-chain relief and shipment of deferred revenue, defense programme timing and product margins.",
+ "updated": "2026-12",
+ "view": [
+  "nLIGHT’s third quarter of 2026 was shaped by strong defense demand and a supply bottleneck. Revenue rose 10.5% to $73.8 million, above the top of its guidance, with defense and space up 15% to $52.5 million and advanced manufacturing flat at $21.3 million. About $15 million of product revenue could not ship because of constraints in the optical supply chain and was deferred. Adjusted EBITDA rose to $11.1 million from $7.1 million a year earlier.",
+  "GAAP net loss was $7.2 million, or $0.12 a share, similar to a year earlier, while non-GAAP net income was $10.2 million, or $0.16 a share, and non-GAAP product gross margin reached a record of about 49%. The company completed its exit from legacy cutting and welding operations in China during the quarter. For the fourth quarter it guided revenue of $84 million to $90 million, including about $24 million of development revenue, with product gross margin of 40% to 46%.",
+  "Early December 2026 found the shares near $39.40, a market value of about $2.3 billion. There is no trailing P/E because of the GAAP loss; on expected earnings the shares trade at about 47.1 times. The stock trades at about 7.2 times sales, about 105 times trailing free cash flow and 5.2 times book value."
+ ],
+ "bull": "Laser weapon programmes move into production, supply constraints ease and margins rise with volume.",
+ "bear": "Defense awards slip, supply bottlenecks persist and losses continue."
 }

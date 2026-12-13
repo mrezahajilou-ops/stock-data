@@ -1,37 +1,49 @@
 {
  "t": "WAFD",
- "what": "WaFd (formerly Washington Federal) is a bank holding company based in Seattle. WaFd Bank, founded in 1917, provides lending, deposits and insurance in nine western states, including Washington, Oregon, Idaho, Utah, Nevada, Arizona, New Mexico and Texas, and expanded in California by acquiring Luther Burbank in 2024.",
- "customers": "Consumers, businesses and commercial real estate owners and developers in the western US.",
+ "what": "WaFd is the holding company of Washington Federal Bank, a Seattle-based bank with branches across nine western states. Long a mortgage-focused thrift, it has shifted toward commercial lending and transaction deposits, and in September 2026 it agreed to merge with EverBank.",
+ "customers": "Households, businesses and commercial real estate borrowers in Washington, Oregon, Idaho, Utah, Nevada, Arizona, New Mexico, Texas and California.",
  "money": [
   [
-   "Net interest income",
-   "nearly all",
-   "Mortgage, commercial real estate and business loans"
+   "Net income",
+   "$255.9 million",
+   "Fiscal 2026 to 30 September, up 13%"
   ],
   [
-   "Fees",
-   "small",
-   "Deposit and insurance fees"
+   "Diluted EPS",
+   "$3.21",
+   "Fiscal 2026, up 22% from $2.63"
   ],
   [
-   "Revenue",
-   "$815 million",
-   "Fiscal year to September 2026; net income $256 million"
+   "Net interest margin",
+   "2.81%",
+   "Fiscal fourth quarter, unchanged from the third"
   ]
  ],
- "moat": "A long-established franchise with conservative lending and a large base of home loans.",
+ "moat": "A conservative, well-capitalised balance sheet and a long record of low credit losses, with a broad branch network in fast-growing western states. Its margin is lower than most commercial banks because of its legacy fixed-rate mortgage book.",
  "rivals": [
+  "Columbia Banking System|COLB",
   "Banner|BANR",
-  "Columbia Banking|COLB",
-  "Zions|ZION",
-  "U.S. Bancorp|USB"
+  "First Interstate BancSystem|FIBK",
+  "Glacier Bancorp|GBCI"
  ],
  "risks": [
-  "Interest rate changes affect margins on fixed-rate mortgages",
-  "Commercial real estate loans",
-  "Deposit competition",
-  "Shift toward commercial banking takes time"
+  "The merger with EverBank still needs shareholder and regulatory approval and brings integration risk",
+  "A large legacy book of fixed-rate mortgages keeps the net interest margin below many peers",
+  "Net charge-offs rose to $39.2 million in the fiscal fourth quarter, including $36 million on a single loan relationship",
+  "Merger expenses, $6.2 million in the fourth quarter, will continue until the deal closes"
  ],
- "watch": "Net interest margin, commercial loan growth, credit quality and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Non-performing assets and delinquencies both fell 37% from the June quarter after a large problem loan was resolved",
+  "Loan sales and a shift to commercial lending are lifting earnings per share",
+  "The bank paid a quarterly dividend of $0.27 a share"
+ ],
+ "watch": "Progress toward closing the EverBank merger, credit quality and the net interest margin.",
+ "updated": "2026-12",
+ "view": [
+  "WaFd reported fiscal 2026 results, for the year to 30 September, with net income of $255.9 million, up 13%, and diluted earnings per share of $3.21, up 22% from $2.63, helped by fewer shares outstanding. Fourth-quarter net income was $60.0 million, or $0.76 a share, down 9% from the third quarter because of higher credit provisions and $6.2 million of merger-related expenses. Net interest income rose slightly to $182.4 million and the net interest margin held at 2.81%.",
+  "Credit took a one-off hit: net charge-offs were $39.2 million in the quarter, including $36 million to resolve a large classified loan to a private-equity-owned manufacturer, after which non-performing assets and delinquencies both fell 37% from the June quarter end. Loans receivable fell $977 million during the quarter, mainly through loan sales. On 7 September 2026 the company announced a merger with EverBank, which management expects to close in the first calendar quarter of 2027, subject to shareholder and regulatory approvals.",
+  "Early December 2026 found the shares near $24.24, a market value of about $1.8 billion, or about 7.6 times trailing earnings and 7.2 times expected earnings. The stock trades at about 0.6 times book value, and the dividend yield is about 4.4%."
+ ],
+ "bull": "The EverBank merger closes smoothly, credit stays clean and the commercial shift widens the margin.",
+ "bear": "The merger meets regulatory or integration problems, more large loans go bad and the margin stays thin."
 }

@@ -1,37 +1,48 @@
 {
  "t": "BTU",
- "what": "Peabody Energy is a leading coal producer with interests in 16 mines in the US and Australia, producing thermal coal for power plants and metallurgical coal for steelmaking, including the new Centurion mine in Queensland.",
- "customers": "Power plants in the US and Asia and steelmakers in Asia.",
+ "what": "Peabody Energy is the largest US coal producer. It mines thermal coal used by power plants in the Powder River Basin and other US regions, and seaborne thermal and metallurgical coal in Australia for export to Asian utilities and steelmakers, including the new Centurion metallurgical mine in Queensland.",
+ "customers": "US electric utilities, and power generators and steelmakers in Japan, China, India, South Korea and other Asian markets.",
  "money": [
   [
-   "Seaborne coal",
-   "large",
-   "Thermal and metallurgical coal from Australia"
-  ],
-  [
-   "US thermal coal",
-   "large",
-   "Powder River Basin and other mines"
-  ],
-  [
    "Revenue",
-   "$3.86 billion",
-   "Year 2025, down from $4.24 billion in 2024; net loss $53 million"
+   "$1.10 billion",
+   "Third quarter of 2026, up 8.3% from a year earlier"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$97.5 million",
+   "Third quarter of 2026, against $99.5 million a year earlier"
+  ],
+  [
+   "Seaborne thermal adjusted EBITDA",
+   "$65.5 million",
+   "Third quarter of 2026, up 26% from the second quarter"
   ]
  ],
- "moat": "Large, low-cost mines including the biggest US coal mine.",
+ "moat": "Large, low-cost surface mines in the Powder River Basin, long-term supply contracts with US utilities and export-grade Australian mines close to Asian buyers. Demand for thermal coal is in long-term decline in the US, which limits the value of that position.",
  "rivals": [
-  "Core Natural Resources|CNR",
-  "Alpha Metallurgical|AMR",
+  "Alpha Metallurgical Resources|AMR",
   "Warrior Met Coal|HCC",
-  "Alliance Resource|ARLP"
+  "Alliance Resource Partners|ARLP"
  ],
  "risks": [
-  "Coal prices",
-  "Power plant closures",
-  "Mine accidents",
-  "Environmental rules"
+  "Geological faults at the Centurion mine slowed production and pushed its next longwall move to the third quarter of 2027",
+  "The company reported a net loss of $32.8 million in the third quarter and negative free cash flow",
+  "US utilities continue to retire coal plants, shrinking domestic demand over time",
+  "Coal prices in export markets swing widely with Asian demand and supply from other producers"
  ],
- "watch": "Centurion ramp-up, coal prices, costs and capital returns.",
- "updated": "2026-12"
+ "opportunities": [
+  "Higher export prices lifted seaborne thermal margins, and all four segments reported positive adjusted EBITDA",
+  "Seaborne metallurgical coal returned to positive adjusted EBITDA on better pricing",
+  "The company is retiring its 2028 convertible notes and keeps paying a quarterly dividend"
+ ],
+ "watch": "Production at Centurion, seaborne coal prices and free cash flow.",
+ "updated": "2026-12",
+ "view": [
+  "Peabody’s third quarter of 2026 combined better pricing with a mine that is proving harder to run than planned. Revenue rose 8.3% to $1.10 billion and all four segments reported positive adjusted EBITDA, which totalled $97.5 million against $99.5 million a year earlier. The company still reported a net loss attributable to common stockholders of $32.8 million, or $0.27 a share, narrower than the $70.1 million loss a year earlier, and free cash flow was negative at about $61 million.",
+  "Seaborne thermal coal drove the improvement: its adjusted EBITDA rose 26% from the second quarter to $65.5 million as export revenue per ton rose above $100. Seaborne metallurgical coal returned to a positive $5.2 million on better prices, but Centurion shipped only 0.58 million tons while working through faulted ground, costs per ton were elevated, and the company expects fourth-quarter Centurion sales of 0.3 to 0.5 million tons with the next longwall move delayed to the third quarter of 2027. Peabody repurchased $38.9 million of 2028 convertible notes and called the remaining $39.9 million for cash redemption.",
+  "Early December 2026 found the shares near $15.04, a market value of about $1.8 billion. There is no trailing P/E because of the loss; on expected earnings the shares trade at about 23.2 times. The stock trades at about 0.45 times sales and 0.6 times book value, enterprise value is about 7.7 times trailing EBITDA, and the dividend yield is about 2.0%."
+ ],
+ "bull": "Export prices stay firm, Centurion clears its faulted zone and free cash flow turns strongly positive.",
+ "bear": "Geology keeps slowing Centurion, coal prices fall and losses continue."
 }

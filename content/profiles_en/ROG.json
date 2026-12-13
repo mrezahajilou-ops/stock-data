@@ -1,37 +1,49 @@
 {
  "t": "ROG",
- "what": "Rogers Corporation makes engineered materials: circuit materials for radar, 5G and EV electronics, ceramic substrates for power modules, and silicone and polyurethane foams such as PORON for electronics, vehicles and industry.",
- "customers": "Makers of cars, EVs, electronics, telecom equipment and industrial products.",
+ "what": "Rogers makes engineered materials that go inside electronics and vehicles: high-frequency circuit laminates for radar, wireless infrastructure and satellites, ceramic substrates for power modules in electric vehicles, and silicone and polyurethane foams for sealing, cushioning and battery protection.",
+ "customers": "Makers of automotive radar and electric-vehicle power electronics, wireless and satellite equipment, industrial and consumer electronics, and aerospace and defense systems.",
  "money": [
   [
-   "Advanced electronics solutions",
-   "large",
-   "Circuit materials and power substrates"
+   "Net sales",
+   "$236.1 million",
+   "Third quarter of 2026, up 9.3% from a year earlier"
   ],
   [
-   "Elastomeric material solutions",
-   "large",
-   "PORON and silicone foams"
+   "Gross margin",
+   "34.2%",
+   "Third quarter of 2026, up 70 basis points"
   ],
   [
-   "Revenue",
-   "$811 million",
-   "Year 2025; net loss $62 million"
+   "Free cash flow",
+   "$35.4 million",
+   "Third quarter of 2026, against $21.2 million a year earlier"
   ]
  ],
- "moat": "Specialized materials qualified into customers' designs for years.",
+ "moat": "Materials that are designed into a customer’s product and qualified over long programmes, so switching suppliers means requalifying the product. That gives Rogers sticky positions in radar, EV power modules and battery protection, though competition from Asian materials makers has intensified.",
  "rivals": [
-  "Isola",
-  "CTS|CTS",
-  "3M|MMM",
-  "Corning|GLW"
+  "TTM Technologies|TTMI",
+  "Coherent|COHR",
+  "Fabrinet|FN",
+  "Sanmina|SANM"
  ],
  "risks": [
-  "EV and industrial demand slowdowns",
-  "Competition in China",
-  "Plant restructuring costs",
-  "Currency moves"
+  "Sales fell for several years as electric-vehicle and industrial demand slowed; 2025 sales were below 2023",
+  "A large part of revenue depends on the automotive and EV cycle",
+  "Competition from lower-cost Asian laminate and ceramic suppliers pressures prices",
+  "The company guided fourth-quarter sales below the third quarter, at $215 million to $225 million"
  ],
- "watch": "Sales trends, margins, restructuring and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Third-quarter growth spanned all end markets, with design wins in data centres and thermal-runaway protection for batteries",
+  "No debt and $236 million of cash and short-term investments at the end of September",
+  "Margins and adjusted EBITDA expanded faster than sales after cost restructuring"
+ ],
+ "watch": "Whether sales growth continues beyond the third quarter’s rebound and how much the data-centre and battery-protection wins add.",
+ "updated": "2026-12",
+ "view": [
+  "Rogers’ third quarter of 2026 extended a recovery after several weak years. Net sales rose 9.3% to $236.1 million, of which $17.7 million came from higher demand and better pricing and $2.4 million from currency. Gross margin improved 70 basis points to 34.2%, net income rose to $22.6 million from $8.6 million, and diluted earnings per share were $1.26 against $0.48; adjusted earnings per share were $1.39. Adjusted EBITDA rose to $47.7 million.",
+  "Cash flow followed. Operating cash flow was $41.4 million and free cash flow $35.4 million, and the company bought back $9.3 million of stock in the quarter. Cash and short-term investments reached about $236 million with no debt. For the nine months, sales were $653.4 million against $609.3 million, and net income of $40.7 million compares with a loss of $66.4 million a year earlier. Management guided fourth-quarter sales of $215 million to $225 million and adjusted EPS of $0.90 to $1.10.",
+  "Early December 2026 found the shares near $118.74, a market value of about $2.1 billion, or about 47.5 times trailing earnings, a figure inflated by the weak first half of the trailing year, and about 27.3 times expected earnings. The stock trades at about 2.5 times sales, 21.8 times trailing free cash flow and 1.7 times book value, and enterprise value is about 15.5 times trailing EBITDA."
+ ],
+ "bull": "Growth broadens across data-centre, defense and battery-protection markets while margins keep expanding.",
+ "bear": "EV and industrial demand weakens again, pricing pressure returns and the earnings recovery stalls."
 }

@@ -1,37 +1,48 @@
 {
  "t": "CHA",
- "what": "Chagee runs a large chain of premium tea shops, mostly in China, selling freshly made milk teas and tea drinks, with thousands of franchised and company-run teahouses and growing locations in Southeast Asia and the US.",
- "customers": "Young consumers in China and abroad.",
+ "what": "Chagee is a Chinese chain of premium tea-drink shops, best known for freshly made milk teas built on brewed tea leaves. Most of its roughly 7,700 teahouses are run by franchisees in Greater China, and it is expanding abroad, mainly in Southeast Asia, increasingly through stores it owns itself. The company reports in renminbi.",
+ "customers": "Young urban consumers in China and Southeast Asia who order in store, through its own app and mini-program, or through delivery platforms; franchisees who buy supplies, equipment and services from the company.",
  "money": [
   [
-   "Franchised teahouses",
-   "the largest part",
-   "Sales of goods, equipment and fees to franchisees"
-  ],
-  [
-   "Company-operated teahouses",
-   "smaller",
-   "Direct store sales"
-  ],
-  [
    "Revenue",
-   "$1.85 billion",
-   "Year 2025; net income $167 million"
+   "RMB4,013.0 million",
+   "Third quarter of 2026, up 25.1% from a year earlier"
+  ],
+  [
+   "Company-owned teahouses",
+   "27.5% of revenue",
+   "Third quarter of 2026, up from 12.4%, as owned stores rose to 915 from 367"
+  ],
+  [
+   "Overseas GMV",
+   "RMB615.8 million",
+   "Third quarter of 2026, up 105.1%; total GMV RMB8,878.2 million, up 12.0%"
   ]
  ],
- "moat": "A strong brand with a focus on tea quality and a large store network.",
+ "moat": "A strong consumer brand in a crowded category, a tightly standardised menu that lets franchisees run stores with few staff, and a large membership base that orders through its own digital channels. The edge is narrower than it looks: Chinese tea and coffee chains copy products quickly and compete hard on price and delivery subsidies.",
  "rivals": [
-  "Mixue",
-  "Luckin Coffee",
-  "Starbucks|SBUX",
-  "Heytea"
+  "Luckin Coffee|LKNCY",
+  "Yum China|YUMC",
+  "Starbucks|SBUX"
  ],
  "risks": [
-  "Intense price competition in China's tea drink market",
-  "Slower same-store sales",
-  "Food safety issues",
-  "Overseas expansion"
+  "Greater China same-store GMV grew only 2.1% in the third quarter, after years of falling sales per store as competitors and delivery subsidies crowded the market",
+  "The shift to company-owned overseas stores brings rent, staff and opening costs onto Chagee’s own books",
+  "The franchised store count in China fell year over year, from 6,971 to 6,787",
+  "Regulatory and consumer-spending conditions in China can change quickly for consumer brands"
  ],
- "watch": "Store count, sales per store, overseas growth and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Overall same-store GMV turned positive in the third quarter, at 1.9%, for the first time since the third quarter of 2024",
+  "Overseas GMV more than doubled, giving the company a second market less exposed to Chinese price wars",
+  "Net cash of about $1 billion and a special dividend with a three-year shareholder payout policy announced with the third-quarter results"
+ ],
+ "watch": "Whether same-store GMV keeps growing in China and how profitable the owned overseas stores become.",
+ "updated": "2026-12",
+ "view": [
+  "Chagee’s third quarter of 2026 marked a change of direction after a difficult year. Net revenue rose 25.1% to RMB4,013.0 million and operating income rose to RMB605.7 million, while net income was RMB484.9 million, a 12.1% margin. Total GMV grew 12.0% to RMB8,878.2 million, and overall same-store GMV returned to growth at 1.9%, the first positive reading since the third quarter of 2024; management said it would judge the recovery month by month rather than give guidance.",
+  "The mix of the business is shifting. Company-owned teahouses grew to 915 from 367 a year earlier and produced 27.5% of revenue, against 12.4%, mostly because of overseas openings, while the number of franchised stores fell to 6,787 from 6,971. Overseas GMV rose 105.1% to RMB615.8 million, though overseas same-store GMV still fell 2.7%. Owned stores lift reported revenue faster than GMV but carry their own costs, which is why revenue grew twice as fast as GMV in the quarter.",
+  "Early December 2026 found the shares near $13.19, a market value of about $2.5 billion, or about 12.2 times trailing earnings and 7.9 times expected earnings. With about $1.2 billion of cash against $0.24 billion of debt, enterprise value is about $1.5 billion, roughly 5.5 times trailing EBITDA. The shares trade at about 1.2 times sales and 2.1 times book value, and the company announced a special dividend alongside a three-year payout policy."
+ ],
+ "bull": "Same-store sales keep recovering in China, overseas stores mature profitably and the cash pile funds steady payouts.",
+ "bear": "Price competition returns in China, owned overseas stores weigh on margins and same-store sales slip back into decline."
 }

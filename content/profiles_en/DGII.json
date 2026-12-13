@@ -1,37 +1,51 @@
 {
  "t": "DGII",
- "what": "Digi International makes Internet of Things (IoT) connectivity products and solutions: cellular routers, modules and gateways for machines, plus subscription software and services such as SmartSense for monitoring temperature and assets, and Ventus managed networks.",
- "customers": "Equipment makers, retailers, food service, healthcare, utilities and transportation companies.",
+ "what": "Digi International makes the hardware, software and subscription services that connect industrial and commercial equipment to the internet: cellular routers and modules, console servers for data centres, and managed solutions such as temperature monitoring for food service and retail. Recent acquisitions added Jolt, a restaurant operations software maker, and Particle, an IoT platform company.",
+ "customers": "Industrial and utility companies, transportation and smart-city operators, data-centre and network operators, restaurants, retailers and healthcare providers.",
  "money": [
   [
-   "IoT products and services",
-   "the largest part",
-   "Routers, modules and gateways"
-  ],
-  [
-   "IoT solutions",
-   "growing",
-   "Subscription monitoring and managed network services"
-  ],
-  [
    "Revenue",
-   "$535 million",
-   "Fiscal year to September 2026, up from $430 million; net income $54 million"
+   "$535.2 million",
+   "Fiscal 2026 to 30 September, up 24%"
+  ],
+  [
+   "Annualized recurring revenue",
+   "$197 million",
+   "End of fiscal 2026, up 30%"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$148.1 million",
+   "Fiscal 2026, up 37%"
   ]
  ],
- "moat": "Reliable industrial-grade connectivity products and growing recurring revenue.",
+ "moat": "A broad portfolio of industrial-grade connectivity products certified on carrier networks, combined with a growing base of software subscriptions that customers renew each year. Larger rivals sell routers too, so the subscription layer is where Digi aims to differentiate.",
  "rivals": [
-  "Calix|CALX",
+  "Cisco Systems|CSCO",
+  "CalAmp|CAMP",
+  "Itron|ITRI",
   "Lantronix|LTRX",
-  "Sierra Wireless",
-  "Cisco|CSCO"
+  "Silicon Motion|SIMO",
+  "Calix|CALX"
  ],
  "risks": [
-  "Industrial demand cycles",
-  "Integration of acquisitions",
-  "Competition in IoT hardware",
-  "Supply chain costs"
+  "Growth has relied heavily on acquisitions, such as Particle and Jolt, which brings integration risk",
+  "Fiscal 2027 guidance calls for revenue growth slowing to 10% to 15%",
+  "Part of the fourth-quarter product growth came from one-time sales rather than recurring revenue",
+  "Memory and component shortages linked to AI demand can raise costs"
  ],
- "watch": "Annualized recurring revenue, product demand, margins and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Annualized recurring revenue of $197 million is close to the company’s $200 million goal a year early",
+  "Strong cash generation, about $153 million in fiscal 2026, keeps debt low at about $69 million",
+  "The planned Disruptive Technologies acquisition, moved to a subscription model, adds sensor-based recurring revenue"
+ ],
+ "watch": "Recurring revenue growth, especially organic growth, and the integration of the newest acquisitions.",
+ "updated": "2026-12",
+ "view": [
+  "Digi International closed fiscal 2026, the year to 30 September, with record results. Revenue rose 24% to $535.2 million, adjusted EBITDA rose 37% to $148.1 million and net income increased to $53.7 million, or $1.38 a diluted share, from $40.8 million. Fourth-quarter revenue was $143 million, up 25%, with IoT Products and Services up 28% to $105 million and IoT Solutions up 20% to $38 million. Annualized recurring revenue reached $197 million, up 30%, largely because of acquisitions.",
+  "Cash flow was strong: operating cash flow was $42 million in the fourth quarter and about $153 million for the year, helped by deferred-tax benefits. Debt was $69 million against $30 million of cash at year end. Management guided fiscal 2027 revenue growth of 10% to 15%, recurring revenue growth of at least 15% and adjusted EBITDA growth of 12.5% to 17.5%, including the Disruptive Technologies acquisition, and first-quarter revenue of $140 million to $144 million.",
+  "Early December 2026 found the shares near $57.89, a market value of about $2.2 billion, or about 41.9 times trailing earnings and 18.8 times expected earnings. The stock trades at about 4.1 times sales, 14.7 times trailing free cash flow and 3.1 times book value, and enterprise value is about 18 times trailing EBITDA."
+ ],
+ "bull": "Recurring revenue keeps compounding, acquisitions integrate smoothly and margins rise with the subscription mix.",
+ "bear": "Growth slows as acquisitions lap, hardware demand softens and component costs squeeze margins."
 }

@@ -1,32 +1,51 @@
 {
  "t": "CLOV",
- "what": "Clover Health offers Medicare Advantage health plans, mainly preferred provider organization (PPO) plans in New Jersey and other states, and uses its Clover Assistant software to help doctors manage care.",
- "customers": "Seniors enrolled in Medicare Advantage, paid by the federal Medicare program.",
+ "what": "Clover Health runs Medicare Advantage insurance plans, mainly a PPO in New Jersey and nearby states, and uses its own software, Clover Assistant, to give primary-care doctors data and suggestions during patient visits. It also offers that software to other doctors through its Counterpart Health business.",
+ "customers": "People aged 65 and over who choose a private Medicare Advantage plan, the doctors who treat them, and the federal Medicare programme that pays the plans.",
  "money": [
   [
-   "Insurance premiums",
-   "nearly all",
-   "Medicare Advantage premiums"
+   "Revenue",
+   "$759.3 million",
+   "Third quarter of 2026, up 52.9% from a year earlier"
   ],
   [
-   "Revenue",
-   "$1.92 billion",
-   "Year 2025, up from $1.37 billion in 2024; net loss $86 million"
+   "Medicare Advantage members",
+   "158,907",
+   "End of September 2026, up 45%"
+  ],
+  [
+   "Net income",
+   "$6.4 million",
+   "Third quarter of 2026, against a $24.4 million loss a year earlier"
   ]
  ],
- "moat": "Its PPO-focused plans and physician software tool.",
+ "moat": "Its software gives it data on members’ health earlier than many rivals, and its flagship PPO, with about 98% of members, earned a five-star rating for payment year 2028, which brings bonus payments and helps marketing. Its size is still small next to national insurers.",
  "rivals": [
-  "UnitedHealth|UNH",
+  "UnitedHealth Group|UNH",
   "Humana|HUM",
   "Alignment Healthcare|ALHC",
-  "Oscar Health|OSCR"
+  "Oscar Health|OSCR",
+  "Elevance Health|ELV",
+  "Centene|CNC"
  ],
  "risks": [
-  "Medicare Advantage payment rates and star ratings",
-  "Rising medical costs",
-  "Small size compared with rivals",
-  "Losses"
+  "Profit margins are very thin: full-year 2026 guidance calls for GAAP net income of only $25 million to $35 million on about $3 billion of revenue",
+  "Medicare Advantage payment rates and star-rating rules are set by the federal government each year",
+  "Fast membership growth can bring in new members whose medical costs are not yet known",
+  "Medical cost trends for seniors have been rising across the industry"
  ],
- "watch": "Membership growth, medical cost ratio, star ratings and profitability.",
- "updated": "2026-12"
+ "opportunities": [
+  "The five-star rating for the flagship PPO for payment year 2028 supports bonus payments and growth",
+  "Revenue guidance of $2.97 billion to $3.00 billion for 2026 implies about 55% growth",
+  "Management said the 2027 enrollment period was tracking well"
+ ],
+ "watch": "Medical cost ratios as membership grows, 2027 enrollment results and Medicare payment rates.",
+ "updated": "2026-12",
+ "view": [
+  "Clover Health turned profitable in 2026 while growing quickly. Third-quarter revenue rose 52.9% to $759.3 million and Medicare Advantage membership reached 158,907, up 45% from a year earlier. Net income was $6.4 million against a loss of $24.4 million, bringing year-to-date net income to $62 million, and consolidated gross profit rose 77% to $129.8 million. Adjusted EBITDA was $16 million, up $14 million from a year earlier.",
+  "The company raised the low end of its full-year 2026 guidance: average membership of 157,000 to 158,000, revenue of $2.97 billion to $3.00 billion, GAAP net income of $25 million to $35 million and adjusted EBITDA of $75 million to $85 million. Its flagship PPO, with about 98% of members, received a five-star rating for payment year 2028, and its HMO four and a half stars. The fourth quarter is usually the costliest for Medicare plans, which is why full-year profit guidance is below the nine-month figure.",
+  "Early December 2026 found the shares near $3.92, a market value of about $2.1 billion. Trailing earnings are so small that the P/E is about 175.5; on expected earnings it is about 28.0. The stock trades at about 0.8 times sales, about 15.9 times trailing free cash flow and 5.4 times book value."
+ ],
+ "bull": "Membership keeps growing, star-rating bonuses lift revenue and margins widen as the book matures.",
+ "bear": "Medical costs of new members run high, payment rates disappoint and the thin profit turns back into losses."
 }

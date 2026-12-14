@@ -1,32 +1,48 @@
 {
  "t": "VC",
- "what": "Visteon designs and makes cockpit electronics for cars: digital instrument clusters, displays, infotainment systems, cockpit domain controllers, battery management systems and high-voltage power electronics.",
- "customers": "Carmakers such as Ford, GM, Stellantis, Volkswagen, Toyota, Mercedes-Benz, Nissan and many others.",
+ "what": "Visteon designs and makes the electronics of a car’s cockpit: digital instrument clusters, large central and passenger displays, infotainment and cockpit-domain controllers, and battery-management electronics for electric vehicles. It sells to most of the world’s carmakers from plants and engineering centres in 17 countries.",
+ "customers": "Global carmakers, including American, European, Japanese, Chinese and Indian manufacturers, which choose Visteon for a vehicle programme years before production and then buy its products for the life of the model.",
  "money": [
   [
-   "Cockpit electronics",
-   "nearly all",
-   "Clusters, displays, infotainment and controllers"
+   "Net sales",
+   "$970 million",
+   "Third quarter of 2026, up 6% from $917 million, while its customers’ vehicle production fell 5%"
   ],
   [
-   "Revenue",
-   "$3.77 billion",
-   "Year 2025, down from $3.87 billion in 2024; net income $201 million"
+   "Adjusted EBITDA",
+   "$46 million",
+   "Third quarter of 2026, after $77 million of exceptional warranty charges; $123 million without them"
+  ],
+  [
+   "New business wins",
+   "$0.9 billion",
+   "Third quarter of 2026, led by displays"
   ]
  ],
- "moat": "Specialized cockpit electronics with long platform contracts and engineering relationships with carmakers.",
+ "moat": "Long programme cycles create switching costs: once a carmaker designs Visteon’s cockpit electronics into a model, the supplier usually keeps the business for the five to seven years the model is built. Software and display know-how built over many programmes, and a footprint close to Asian carmakers, add to it. The edge is narrow, though, because carmakers squeeze prices and large electronics groups compete for the same cockpit content.",
  "rivals": [
   "Aptiv|APTV",
-  "Lear|LEA",
-  "Bosch",
-  "Continental"
+  "Garmin|GRMN",
+  "Magna International|MGA"
  ],
  "risks": [
-  "Auto production cycles",
-  "Price pressure from carmakers",
-  "Chip supply",
-  "Growing competition from Chinese suppliers"
+  "Warranty costs can swing results sharply: $77 million of exceptional warranty charges cut the third quarter’s gross margin to $47 million from $131 million",
+  "Revenue depends on global vehicle production, which fell 5% at its customers in the third quarter",
+  "Carmakers negotiate price reductions every year, and Chinese suppliers compete hard on cost",
+  "Supply-chain shortages of chips and components have disrupted production before"
  ],
- "watch": "New business wins, margins, auto production and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Sales grew 10 points faster than customers’ vehicle production in the third quarter, helped by 21 product launches with 14 customers",
+  "Larger and more numerous displays per vehicle, and cockpit computers such as the high-performance compute system launched with Chery, raise content per car",
+  "Net cash of $136 million at the end of September and a completed $200 million accelerated share repurchase"
+ ],
+ "watch": "Whether warranty costs return to normal and margins recover, and whether sales keep growing faster than vehicle production.",
+ "updated": "2026-12",
+ "view": [
+  "Visteon’s third quarter of 2026 combined solid sales with weak profit. Net sales rose 6% to $970 million even though vehicle production at its customers fell 5%, a 10-point growth-over-market figure the company attributes to new launches. Net income attributable to Visteon was only $5 million, or $0.19 a share, against a loss of $0.40 a year earlier, because $77 million of exceptional warranty charges pulled adjusted EBITDA down to $46 million; without them it would have been $123 million.",
+  "The company raised its 2026 sales range to $3.80 billion to $3.85 billion while lowering its adjusted EBITDA and free cash flow ranges. Cash from operations was $81 million in the first nine months, against $103 million of capital spending. Visteon booked $0.9 billion of new business in the quarter, mostly displays, and completed a $200 million accelerated share repurchase while paying a quarterly dividend.",
+  "Early December 2026 found the shares near $86.96, a market value of about $2.1 billion, or about 23.7 times trailing earnings, which are depressed by the warranty charges, and 9.5 times expected earnings. With cash roughly equal to debt, enterprise value is also about $2.1 billion, about 6.6 times trailing EBITDA. The shares trade at about 0.56 times sales and 1.5 times book value, with a dividend yield of about 1.7%."
+ ],
+ "bull": "Warranty costs fade, margins return to their earlier level and display wins keep sales growing faster than car production.",
+ "bear": "More warranty charges, falling vehicle production and price pressure from carmakers keep profits low."
 }

@@ -1,37 +1,47 @@
 {
  "t": "NGVT",
- "what": "Ingevity makes specialty chemicals and activated carbon materials. Its activated carbon is used in gasoline vapor emission control in cars and in filtration, and it makes pine chemical products for road paving and industrial uses.",
- "customers": "Automakers and auto parts suppliers, paving contractors and industrial customers.",
+ "what": "Ingevity makes specialty chemicals and materials from pine-based and other raw materials. Its largest business, Performance Materials, makes activated-carbon products that trap fuel vapours in car fuel systems and purify water; Pavement Technologies sells asphalt additives; and Advanced Polymer Technologies, which it plans to sell, makes caprolactone polymers.",
+ "customers": "Carmakers and their fuel-system suppliers, water utilities, road builders and asphalt producers, and industrial manufacturers.",
  "money": [
   [
-   "Performance materials",
-   "the largest part",
-   "Activated carbon for car emissions and filtration"
+   "Net sales",
+   "$305.1 million",
+   "Third quarter of 2026, down 8% after selling Road Markings; up 2% without it"
   ],
   [
-   "Performance chemicals",
-   "large",
-   "Road technologies and industrial specialties"
+   "Adjusted EBITDA",
+   "$108.0 million",
+   "Third quarter of 2026; margin 35.4%, up 2.3 points"
   ],
   [
-   "Revenue",
-   "$1.17 billion",
-   "Year 2025; net loss $167 million, after write-downs"
+   "Adjusted diluted EPS",
+   "$1.63",
+   "Third quarter of 2026, against $1.31"
   ]
  ],
- "moat": "A leading position and patents in automotive carbon canisters.",
+ "moat": "Leading positions in automotive evaporative-emissions carbon, backed by patents, long qualification with carmakers and emissions rules that require the parts. That business earns high margins; the other segments are more exposed to commodity costs and competition.",
  "rivals": [
-  "Cabot|CBT",
-  "Calgon Carbon",
-  "Kraton",
-  "Chemours|CC"
+  "Cabot Corporation|CBT",
+  "Eastman Chemical|EMN"
  ],
  "risks": [
-  "Electric vehicles reduce demand for gasoline emission parts",
-  "Pine chemical costs",
-  "Portfolio restructuring",
-  "Debt"
+  "Performance Materials depends on petrol and hybrid car production; a faster shift to fully electric cars reduces demand for fuel-vapour carbon",
+  "Pavement Technologies faced softer demand and higher asphalt and logistics costs",
+  "Debt of about $1.2 billion against very thin book equity",
+  "Operating cash flow fell $30.5 million from a year earlier in the third quarter"
  ],
- "watch": "Performance materials margins, restructuring and debt reduction.",
- "updated": "2026-12"
+ "opportunities": [
+  "North American hybrid vehicles, which still need fuel-vapour carbon, support Performance Materials",
+  "New municipal water-treatment contracts for PFAS removal",
+  "Proceeds from the planned sale of Advanced Polymer Technologies could reduce debt; buybacks reached about $125 million in the year to date"
+ ],
+ "watch": "Completion of the Advanced Polymer Technologies sale, debt reduction and automotive demand for Performance Materials.",
+ "updated": "2026-12",
+ "view": [
+  "Ingevity’s third quarter of 2026 showed a smaller, higher-margin company. Net sales fell 8% to $305.1 million, mainly because it sold the Road Markings product line on 15 April; without it, sales rose 2% on better pricing and mix. Net income from continuing operations rose to $51.1 million, or $1.46 a share, from $40.8 million, and adjusted earnings per share rose to $1.63 from $1.31, helped by lower interest costs.",
+  "Adjusted EBITDA slipped $2.4 million to $108.0 million, but its margin widened 2.3 points to 35.4%. Performance Materials benefited from resilient North American automotive demand while Pavement Technologies struggled with softer demand and higher input costs. The company narrowed its full-year adjusted EBITDA outlook to $385 million to $395 million and repurchased about $39 million of shares in the quarter at an average of $71.45.",
+  "Early December 2026 found the shares near $54.69, a market value of about $1.8 billion, or about 52 times trailing earnings, which include last year’s losses, and 9.5 times expected earnings. With about $1.2 billion of debt, enterprise value is about $2.9 billion, about 21 times trailing EBITDA. The shares trade at about 1.6 times sales and 15 times free cash flow; the price-to-book ratio of about 29 reflects very small book equity."
+ ],
+ "bull": "The polymer sale closes, debt falls and the carbon business stays strong through the shift to hybrids.",
+ "bear": "Electric cars erode fuel-vapour carbon demand, pavement margins stay weak and debt stays high."
 }

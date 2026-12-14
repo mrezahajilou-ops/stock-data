@@ -1,32 +1,48 @@
 {
  "t": "ZYME",
- "what": "Zymeworks is a biotech company that develops antibody therapies and manages royalties from licensed drugs, especially zanidatamab (Ziihera), a HER2 bispecific antibody partnered with Jazz Pharmaceuticals and BeOne Medicines.",
- "customers": "Partners such as Jazz and BeOne, which pay milestones and royalties.",
+ "what": "Zymeworks develops antibody drugs and manages a portfolio of licensed medicines. Its main asset is Ziihera (zanidatamab), a HER2-targeted bispecific antibody licensed to Jazz Pharmaceuticals and BeOne Medicines, which pays it milestones and royalties. In September 2026 it bought Theravance Biopharma, adding economics on the lung drug YUPELRI and royalties on other products.",
+ "customers": "Partners rather than patients: Jazz and BeOne, which sell Ziihera, Roche in a new collaboration on ZW209, and, through Theravance, the companies that sell YUPELRI and TRELEGY.",
  "money": [
   [
-   "Collaboration and royalties",
-   "all",
-   "Milestones and royalties from partners"
+   "Revenue",
+   "$256.5 million",
+   "Third quarter of 2026, including a $250 million milestone for Ziihera’s US approval in first-line gastroesophageal cancer"
   ],
   [
-   "Revenue",
-   "$106 million",
-   "Year 2025, up from $76 million in 2024; net loss $81 million"
+   "Net income",
+   "$173.7 million",
+   "Third quarter of 2026, diluted EPS $2.28"
+  ],
+  [
+   "2026 revenue guidance",
+   "$337 million to $351 million",
+   "Raised with the third-quarter results"
   ]
  ],
- "moat": "Antibody engineering platforms and royalty rights on zanidatamab.",
+ "moat": "Patents and the clinical lead of zanidatamab, a drug now approved in first-line HER2-positive gastroesophageal cancer, plus royalty streams bought with Theravance. Its income depends on partners’ sales and on patents rather than on its own sales force.",
  "rivals": [
-  "Xencor|XNCR",
-  "Merus",
-  "Genmab|GMAB",
-  "Jazz Pharmaceuticals|JAZZ"
+  "Jazz Pharmaceuticals|JAZZ",
+  "AstraZeneca|AZN",
+  "BeOne Medicines|ONC"
  ],
  "risks": [
-  "Depends on partners' success with zanidatamab",
-  "Early-stage pipeline",
-  "Losses",
-  "Royalty income timing"
+  "Revenue is lumpy: most of 2026 revenue is one $250 million milestone",
+  "Long-term liabilities rose sharply after the Theravance acquisition, and debt service will take part of the royalty cash",
+  "Royalties depend on Jazz’s and BeOne’s sales success against other HER2 drugs",
+  "The company stopped holding quarterly earnings calls, which gives investors less information"
  ],
- "watch": "Zanidatamab trial results and sales, royalties and pipeline progress.",
- "updated": "2026-12"
+ "opportunities": [
+  "Ziihera’s first-line approval in gastroesophageal cancer is a much larger market than its earlier indications",
+  "Up to $190 million of further regulatory milestones for Ziihera in GEA remain possible",
+  "The Theravance deal adds recurring revenue from YUPELRI and royalties"
+ ],
+ "watch": "Ziihera sales in first-line gastric cancer, further milestones, and the Roche collaboration’s clearance.",
+ "updated": "2026-12",
+ "view": [
+  "Zymeworks’ third quarter of 2026 was defined by one large payment. Revenue jumped to $256.5 million from $27.6 million a year earlier because the company recognised a $250 million milestone from Jazz after the US Food and Drug Administration approved Ziihera for first-line treatment of HER2-positive advanced gastroesophageal adenocarcinoma in October. Net income was $173.7 million, or $2.28 a share; without milestones and Theravance, revenue was about $5 million.",
+  "The company is turning into a royalty manager. It completed the purchase of Theravance Biopharma on 23 September, adding about $1.5 million of revenue for one week of ownership, and agreed a collaboration with Roche on ZW209 that awaits antitrust clearance. It raised 2026 guidance to revenue of $337 million to $351 million and adjusted EBITDA of $176 million to $190 million, and repurchased 5.7 million shares for $140.4 million in the first nine months.",
+  "Early December 2026 found the shares near $25.83, a market value of about $1.8 billion, or about 50 times trailing earnings and 49 times expected earnings. With about $0.4 billion of debt against $0.1 billion of cash at the end of September, before the milestone was collected, enterprise value is about $2.1 billion, about 40 times trailing EBITDA. The shares trade at about 6.7 times sales and 6.9 times book value."
+ ],
+ "bull": "Ziihera sells strongly in first-line gastric cancer, milestones keep arriving and the royalty portfolio pays down debt.",
+ "bear": "Ziihera sales disappoint, milestones slip and debt from the Theravance deal weighs on cash flow."
 }

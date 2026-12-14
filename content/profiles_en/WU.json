@@ -1,37 +1,49 @@
 {
  "t": "WU",
- "what": "Western Union is a global money transfer company, focused mainly on sending money from the US to Latin America and the Caribbean, through agent locations, Intermex stores (acquired in 2025), its app and websites. It plans to launch a US dollar stablecoin (USDPT) on the Solana blockchain.",
- "customers": "Migrants and families sending money across borders, and businesses.",
+ "what": "Western Union moves money across borders for consumers, through a network of agent locations in about 200 countries and territories and through its own app and website. It also offers consumer services such as retail foreign exchange, prepaid cards and bill payments.",
+ "customers": "Migrant workers and their families who send and receive remittances, travellers who exchange currency, and consumers who pay bills; agents such as retailers, banks and post offices that host its counters.",
  "money": [
   [
-   "Consumer money transfer",
-   "the largest part",
-   "Fees and currency spreads on transfers"
-  ],
-  [
-   "Consumer services",
-   "smaller",
-   "Bill payments, prepaid and other services"
-  ],
-  [
    "Revenue",
-   "$4.05 billion",
-   "Year 2025, down from $4.21 billion in 2024; net income $500 million"
+   "$1.0 billion",
+   "Third quarter of 2026, down 2%; adjusted revenue down 1%"
+  ],
+  [
+   "Adjusted EPS",
+   "$0.42",
+   "Third quarter of 2026, against $0.47; GAAP EPS $0.25 against $0.43"
+  ],
+  [
+   "Branded digital share",
+   "32% of revenue, 45% of transactions",
+   "Consumer money transfer, third quarter of 2026"
   ]
  ],
- "moat": "The best-known brand in remittances and a huge global agent network.",
+ "moat": "A brand known worldwide and a licensed agent network in almost every country, built over more than a century, which digital rivals still struggle to match for cash pickup in poorer countries. The moat is eroding: app-based providers charge less, and the share of transfers made digitally keeps rising.",
  "rivals": [
-  "Intermex|IMXI",
   "Remitly|RELY",
-  "Euronet (Ria)|EEFT",
-  "Wise"
+  "International Money Express|IMXI",
+  "Euronet Worldwide|EEFT",
+  "PayPal|PYPL"
  ],
  "risks": [
-  "Digital rivals are cheaper",
-  "US remittance tax and immigration policy",
-  "Shrinking retail transfer volumes",
-  "Integration of Intermex"
+  "Retail remittance revenue keeps shrinking as customers move to cheaper digital services",
+  "Intermex is suing in Delaware to force Western Union to complete the terminated acquisition at $16 a share",
+  "Remittance volumes depend on migration policy and employment in the US and Europe",
+  "Debt of about $2.5 billion against a market value of about $1.8 billion"
  ],
- "watch": "Transaction trends, digital growth, Intermex integration and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Consumer money-transfer transactions grew 2% in the third quarter, and branded digital now makes up 45% of transactions",
+  "Cost-cutting started in the second quarter is showing up in margins",
+  "A dividend yield above 15% at the current price, paid from free cash flow"
+ ],
+ "watch": "The outcome of the Intermex lawsuit, digital growth against retail decline, and whether free cash flow keeps covering the dividend.",
+ "updated": "2026-12",
+ "view": [
+  "Western Union’s third quarter of 2026 showed the slow decline of its retail business partly offset by digital growth and cost cuts. Revenue fell 2% to about $1.0 billion and adjusted revenue 1%; consumer money-transfer transactions rose 2% while their revenue fell 2%. GAAP earnings were $0.25 a share against $0.43, and adjusted earnings $0.42 against $0.47. The company raised its full-year adjusted EPS range to $1.28 to $1.38.",
+  "The planned acquisition of International Money Express, agreed in August 2025 for about $500 million, ended in dispute. On 10 November 2026 California’s financial regulator issued final conditions that Western Union called unacceptable, and the company delivered a termination notice the same day. Intermex rejected the termination and on 24 November said it had sued in the Delaware Court of Chancery to make Western Union complete the deal at $16 a share in cash.",
+  "Early December 2026 found the shares near $5.85, a market value of about $1.8 billion, or about 5.6 times trailing earnings and 4.2 times expected earnings. With about $2.5 billion of debt against $1.1 billion of cash, enterprise value is about $3.2 billion, roughly 4.4 times trailing EBITDA. The shares trade at about 0.45 times sales and 4.4 times free cash flow, with a dividend yield of about 15%."
+ ],
+ "bull": "Digital growth outpaces the retail decline, cost cuts lift margins and the Intermex dispute ends without a large cost.",
+ "bear": "Retail revenue keeps falling faster than digital grows, the lawsuit forces an unwanted deal or damages, and the dividend comes under pressure."
 }

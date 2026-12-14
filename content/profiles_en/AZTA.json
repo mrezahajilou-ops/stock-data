@@ -1,37 +1,48 @@
 {
  "t": "AZTA",
- "what": "Azenta provides life sciences sample management: automated ultra-cold storage systems, biological sample storage services and consumables, and genomic sequencing services through GENEWIZ.",
- "customers": "Pharmaceutical, biotech, academic and healthcare organizations.",
+ "what": "Azenta provides life-science services and equipment for storing and analysing biological samples: automated freezers and storage systems, biorepository services, and genomic services such as sequencing and gene synthesis. It sold its B Medical Systems vaccine-cold-chain business in July 2026 and reports in fiscal years ending in September.",
+ "customers": "Pharmaceutical and biotech companies, academic and government research labs and biobanks that store millions of samples and outsource sequencing and gene synthesis.",
  "money": [
   [
-   "Sample management solutions",
-   "large",
-   "Storage systems, services and consumables"
-  ],
-  [
-   "Multiomics (GENEWIZ)",
-   "large",
-   "Gene sequencing and synthesis services"
-  ],
-  [
    "Revenue",
-   "$622 million",
-   "Fiscal year to September 2026; net loss $167 million"
+   "$167.1 million",
+   "Fiscal fourth quarter of 2026, up 5%; 2% organic"
+  ],
+  [
+   "Fiscal 2026 revenue",
+   "$621.7 million",
+   "Up 5%; net loss $167.0 million, including a $149.1 million goodwill impairment"
+  ],
+  [
+   "Fiscal 2027 guidance",
+   "$648 million to $660 million",
+   "Revenue from continuing operations, organic growth of 3% to 5%"
   ]
  ],
- "moat": "A leading position in automated cold storage for biological samples.",
+ "moat": "A large installed base of automated sample stores and long-term storage contracts: once a customer’s samples sit in Azenta’s freezers or biorepositories, moving them is costly and risky. The genomics business faces many competitors and price pressure.",
  "rivals": [
-  "Thermo Fisher|TMO",
-  "Charles River|CRL",
-  "Hamilton Company",
-  "Brooks Life Sciences"
+  "Thermo Fisher Scientific|TMO",
+  "Revvity|RVTY",
+  "Twist Bioscience|TWST"
  ],
  "risks": [
-  "Biotech funding slowdowns",
-  "Competition in genomic services",
-  "Restructuring",
-  "Losses"
+  "Organic growth has been slow, about 2% in fiscal 2026",
+  "Drug-research budgets at biotech companies and academic funding can be cut quickly",
+  "A $149.1 million goodwill impairment in fiscal 2026 showed earlier acquisitions were worth less than paid",
+  "Leadership is in transition, with an interim chief executive"
  ],
- "watch": "Organic growth, margins, restructuring and capital returns.",
- "updated": "2026-12"
+ "opportunities": [
+  "Sample Management Solutions revenue rose 9% in the fourth quarter",
+  "Fiscal 2027 guidance calls for organic growth of 3% to 5% and a wider adjusted EBITDA margin",
+  "About $506 million of cash and securities after selling B Medical, used partly for buybacks of $118.2 million in fiscal 2026"
+ ],
+ "watch": "Organic growth in genomics, margin expansion promised for fiscal 2027 and the choice of a permanent chief executive.",
+ "updated": "2026-12",
+ "view": [
+  "Azenta’s fiscal fourth quarter of 2026, the three months to September, closed the year with modest growth. Revenue from continuing operations rose 5% to $167.1 million, or 2% organically. Sample Management Solutions grew 9% to $94 million, while Multiomics was flat at $73 million. Net income was $6.8 million, or $0.16 a share, against $1.11 a year earlier.",
+  "For the full fiscal year revenue was $621.7 million, up 5%, and the net loss was $167.0 million, mainly because of a $149.1 million non-cash goodwill impairment in the second quarter. The company completed the sale of B Medical Systems on 1 July and collected a $35 million vendor loan in September. For fiscal 2027 it guided to revenue of $648 million to $660 million and an adjusted EBITDA margin about 2 to 2.5 points wider, after a gene-synthesis license from Elegen and a deal with SynPlexity.",
+  "Early December 2026 found the shares near $45.83, a market value of about $1.9 billion. There is no trailing P/E because of the impairment-driven loss; on expected earnings the shares trade at about 74 times. Net of cash, enterprise value is about $1.7 billion. The shares trade at about 3.1 times sales, 70 times trailing free cash flow and 1.4 times book value."
+ ],
+ "bull": "Organic growth accelerates, margins widen as guided and a new chief executive sharpens the strategy.",
+ "bear": "Research budgets stay tight, genomics prices fall and margin gains do not materialise."
 }

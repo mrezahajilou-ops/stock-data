@@ -1,36 +1,48 @@
 {
  "t": "CHCO",
- "what": "City Holding is a financial holding company based in Charleston, West Virginia. City National Bank has 96 branches in West Virginia, Kentucky, Virginia and southeastern Ohio, offering banking and wealth management.",
- "customers": "Consumers and small businesses in Appalachian communities.",
+ "what": "City Holding is the holding company of City National Bank of West Virginia, based in Charleston, with branches in West Virginia, Kentucky, Virginia and Ohio. It makes residential mortgage, commercial and consumer loans and has wealth-management and trust businesses.",
+ "customers": "Households and small businesses in smaller towns and cities of West Virginia, eastern Kentucky, southwestern Virginia and southeastern Ohio.",
  "money": [
   [
-   "Net interest income",
-   "the largest part",
-   "Mortgage, consumer and commercial loans"
+   "Net income",
+   "$34.6 million",
+   "Third quarter of 2026; record diluted EPS of $2.43"
   ],
   [
-   "Fees",
-   "large",
-   "Service charges, card and wealth fees"
+   "Net interest margin",
+   "4.04%",
+   "Third quarter of 2026, up from 3.97% in the second quarter"
   ],
   [
-   "Revenue",
-   "$314 million",
-   "Year 2025; net income $130 million"
+   "Quarterly dividend",
+   "$1.00 a share",
+   "Raised 15%, paid on 30 October 2026"
   ]
  ],
- "moat": "A strong deposit franchise in small communities and very high profitability.",
+ "moat": "A leading deposit share in its home markets, a low-cost base of loyal retail depositors and conservative lending have produced returns on assets around 2%, among the highest of US banks its size. Its markets grow slowly, so the moat protects profits more than it creates growth.",
  "rivals": [
+  "United Bankshares|UBSI",
   "WesBanco|WSBC",
-  "Summit Financial",
-  "Stock Yards Bancorp|SYBT"
+  "Peoples Bancorp|PEBO"
  ],
  "risks": [
-  "Slow-growing region",
-  "Interest rate changes",
-  "Acquisition integration",
-  "Consumer credit"
+  "Slow population and economic growth in its main markets limit loan growth",
+  "Non-interest expenses rose 6.8% in the third quarter",
+  "Unrealised losses on securities lowered the tangible equity ratio to 9.4%",
+  "Competition for deposits from larger banks and online banks"
  ],
- "watch": "Deposit growth, margins and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record earnings per share and a widening margin on higher loan yields",
+  "Very clean credit: nonperforming assets around 0.24% of the total and almost no net charge-offs",
+  "A Common Equity Tier 1 ratio of 15.5% leaves room for dividends and buybacks"
+ ],
+ "watch": "The net interest margin, loan growth and how much capital is returned through dividends and buybacks.",
+ "updated": "2026-12",
+ "view": [
+  "City Holding’s third quarter of 2026 produced record earnings per share. Net income was $34.6 million, or $2.43 a diluted share, against $2.35 in the second quarter. Net interest income rose 3% from the previous quarter to $62.6 million and the net interest margin widened to 4.04% from 3.97%, helped by higher loan yields and larger average loan balances; total loans rose 1.1% to $4.55 billion.",
+  "Fee income rose 4.4% from a year earlier to $21.4 million, led by service charges and wealth-management fees, while non-interest expenses rose 6.8% to $40.9 million on salaries, health insurance and advertising, lifting the efficiency ratio to 48.0%. Credit stayed clean, with a small recovery of credit losses. The board raised the quarterly dividend by 15% to $1.00 a share, and the Common Equity Tier 1 ratio stood at 15.5%.",
+  "Early December 2026 found the shares near $129.39, a market value of about $1.8 billion, or about 14.1 times trailing earnings and 13.6 times expected earnings. The shares trade at about 2.3 times book value and 5.6 times revenue, a premium to most regional banks that reflects its high returns, with a dividend yield of about 3.0%."
+ ],
+ "bull": "The margin keeps widening, credit stays clean and steady capital returns continue.",
+ "bear": "Lower rates narrow the margin, costs keep rising and slow regional growth caps earnings."
 }

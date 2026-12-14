@@ -1,31 +1,48 @@
 {
  "t": "LPG",
- "what": "Dorian LPG owns and operates very large gas carriers (VLGCs) that carry liquefied petroleum gas, with 27 VLGCs as of May 2026, including dual-fuel and ammonia-capable ships, mostly carrying US LPG exports to Asia.",
- "customers": "Energy companies and traders shipping LPG.",
+ "what": "Dorian LPG owns and operates very large gas carriers, ships that carry liquefied petroleum gas (propane and butane) across oceans, mostly from the US and the Middle East to Asia. Its fiscal year ends on 31 March, and many of its ships work in the Helios pool with other owners.",
+ "customers": "Energy traders, oil majors and LPG importers that charter ships on the spot market or for fixed periods, mainly to move US and Middle Eastern LPG to India, China, Japan and other Asian buyers.",
  "money": [
   [
-   "VLGC charters",
-   "all",
-   "Charter income"
+   "Revenue",
+   "$221.3 million",
+   "Fiscal second quarter of 2027 (July to September 2026), up 78.4%"
   ],
   [
-   "Revenue",
-   "$482 million",
-   "Fiscal year to March 2026, up from $353 million; net income $194 million"
+   "TCE rate per available day",
+   "$96,990",
+   "Fiscal second quarter of 2027, up 80.5% from $53,725"
+  ],
+  [
+   "Diluted EPS",
+   "$4.98",
+   "Fiscal second quarter of 2027, against $1.30; includes gains on ship sales"
   ]
  ],
- "moat": "A modern, fuel-efficient fleet and a policy of paying large dividends.",
+ "moat": "A modern, fuel-efficient fleet, including dual-fuel and ammonia-capable ships, and long relationships with charterers. Shipping is a commodity business, though: rates are set by global supply and demand for ships, and any owner can order more vessels.",
  "rivals": [
   "BW LPG|BWLP",
-  "Navigator Holdings",
-  "Avance Gas"
+  "Navigator Holdings|NVGS",
+  "StealthGas|GASS"
  ],
  "risks": [
-  "VLGC rates swing with US exports and Asian demand",
-  "New ships ordered",
-  "Panama Canal constraints",
-  "Trade tensions"
+  "Charter rates are highly volatile and set by global events; the current boom is linked to geopolitical disruption in the Middle East",
+  "A large order book of new gas carriers could push rates down when the ships are delivered",
+  "Panama Canal congestion and costs affect voyage lengths and earnings",
+  "Ship sales shrink the active fleet and the earnings base"
  ],
- "watch": "Charter rates, fleet changes and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record charter rates: the TCE rate per available day nearly doubled from a year earlier",
+  "Ship sales at strong prices, including Captain John NP and Clermont in October for net proceeds of $77.0 million and $90.4 million",
+  "A history of large irregular dividends when rates are high"
+ ],
+ "watch": "VLGC spot rates, the pace of new ship deliveries and how the company uses ship-sale proceeds.",
+ "updated": "2026-12",
+ "view": [
+  "Dorian LPG’s fiscal second quarter of 2027, the three months to September, brought record results. Revenue rose 78.4% to $221.3 million, and the time-charter-equivalent rate per available day rose 80.5% to $96,990, as geopolitical disruption to Middle Eastern supply and longer shipping routes lifted demand for ships. Diluted earnings rose to $4.98 a share from $1.30, helped by gains on vessel sales.",
+  "The company has been selling older ships into the strong market. It sold the Constellation in July for net proceeds of $85.6 million, and in October completed the sales of Captain John NP and Clermont for $77.0 million and $90.4 million. In March it took delivery of the Areion, an ammonia-capable carrier. Selling ships at high prices raises cash and profit now but leaves a smaller fleet to earn future charter income.",
+  "Early December 2026 found the shares near $48.00, a market value of about $2.1 billion, or about 4.3 times trailing earnings and 6.3 times expected earnings for the fiscal year to March 2027. With cash roughly equal to debt, enterprise value is also about $2.1 billion, about 3.7 times trailing EBITDA. The shares trade at about 3.0 times sales, 7.8 times free cash flow and 1.5 times book value, with a dividend yield of about 8%."
+ ],
+ "bull": "Charter rates stay high, ship sales add cash and the company keeps paying large dividends.",
+ "bear": "Rates fall as new ships arrive and geopolitical disruption eases, and earnings drop back to cyclical lows."
 }

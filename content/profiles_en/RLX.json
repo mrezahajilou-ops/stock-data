@@ -1,32 +1,48 @@
 {
  "t": "RLX",
- "what": "RLX Technology is a Chinese e-vapor (e-cigarette) company that designs and sells closed-system and other vaping products in China and, increasingly, international markets.",
- "customers": "Adult smokers buying through distributors and retailers in China and abroad.",
+ "what": "RLX Technology makes and sells e-vapor products under the RELX brand and other brands. Once almost entirely a Chinese business, it now earns most of its revenue abroad, and in July 2026 it began consolidating a newly acquired European distribution business. It reports in renminbi.",
+ "customers": "Adult smokers and vapers in Asia, Europe and other international markets, reached through distributors, retailers and, since July 2026, its own European distribution network; in China, licensed retail outlets.",
  "money": [
   [
-   "E-vapor products",
-   "all",
-   "Devices and pods"
+   "Net revenue",
+   "RMB1,916.6 million (US$285.9 million)",
+   "Third quarter of 2026, up 69.7%"
   ],
   [
-   "Revenue",
-   "$566 million",
-   "Year 2025, up from $377 million in 2024; net income $132 million"
+   "International share",
+   "86.5% of revenue",
+   "Third quarter of 2026"
+  ],
+  [
+   "Gross margin",
+   "23.3%",
+   "Third quarter of 2026, against 31.2%, because of the lower-margin distribution business"
   ]
  ],
- "moat": "Strong brand and research capabilities in China's regulated vapor market.",
+ "moat": "A known brand, product development and a large supply chain in Shenzhen, the global centre of vape manufacturing, now combined with its own distribution in Europe. Regulation shapes the market more than any company does: licensing in China and taxes and flavour rules abroad decide who can sell and at what price.",
  "rivals": [
   "Philip Morris International|PM",
-  "Altria|MO",
   "British American Tobacco|BTI",
-  "Smoore"
+  "Altria|MO"
  ],
  "risks": [
-  "Strict and changing vaping regulations in China and abroad",
-  "Competition from illicit products",
-  "Health concerns",
-  "Currency and trade issues"
+  "E-vapor rules change often: flavour bans, licensing, product registration and new excise duties, such as the UK duty introduced in October 2026",
+  "The consolidated European distribution business carries much lower margins and more working capital",
+  "Operating expenses rose to RMB407.1 million from RMB259.3 million in the third quarter, and adjusted net income fell",
+  "Large tobacco companies compete with far greater resources"
  ],
- "watch": "International sales growth, regulation and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Revenue grew 69.7% in the third quarter, the highest quarterly revenue since the second quarter of 2022",
+  "Control of its own European distribution gives direct access to retailers and customer data",
+  "Total financial assets of about RMB13.5 billion, far above its debt, fund expansion and dividends"
+ ],
+ "watch": "Margins of the European distribution business, regulation in key markets and the use of the large cash balance.",
+ "updated": "2026-12",
+ "view": [
+  "RLX Technology’s third quarter of 2026 was reshaped by an acquisition. Net revenue rose 69.7% to RMB1,916.6 million, about US$285.9 million, mainly because the European entity bought in July 2026 was consolidated; international markets made up 86.5% of revenue. Gross profit rose 26.7% to RMB446.6 million, but the gross margin fell to 23.3% from 31.2% because distribution earns thinner margins than manufacturing and brand sales.",
+  "Profit fell as costs grew. Operating expenses rose to RMB407.1 million from RMB259.3 million, with general and administrative expenses more than doubling, and adjusted net income attributable to the company was RMB227.5 million against RMB286.3 million a year earlier. Management said it is working to lift the European platform’s margins and is managing extra working capital needed after the UK introduced an excise duty on vapes in October.",
+  "Early December 2026 found the American depositary shares near $1.69, a market value of about $2.1 billion, or about 14.8 times trailing earnings and 10.8 times expected earnings. Because cash and investments far exceed debt, enterprise value is only about $0.9 billion, about 13 times trailing EBITDA. The shares trade at about 2.6 times sales and 0.9 times book value, with a dividend yield of about 6%."
+ ],
+ "bull": "The European platform’s margins improve, international sales keep growing and regulation stays manageable.",
+ "bear": "Tighter vape rules, thin distribution margins and rising costs keep profit falling despite higher revenue."
 }

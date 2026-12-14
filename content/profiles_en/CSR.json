@@ -1,36 +1,48 @@
 {
  "t": "CSR",
- "what": "Centerspace is a real estate investment trust that owns apartment communities in Colorado, Minnesota, Montana, Nebraska, North Dakota, South Dakota and Utah. Its June 2026 strategic review ended without a sale: it chose to stay public and sell about $245 million of properties, including a full exit from Bismarck and Rapid City, to cut debt.",
- "customers": "Renters in mid-sized and large Midwestern and Mountain West markets.",
+ "what": "Centerspace is a real estate investment trust that owns apartment communities in the Midwest and Mountain West, including Minneapolis, Denver, Omaha, Salt Lake City and North Dakota. At the end of September 2026 it owned 47 communities with 10,456 homes and had agreed to merge with Independence Realty Trust.",
+ "customers": "Renters of mid-priced apartments in secondary cities, and, for the REIT itself, shareholders who receive most of its taxable income as dividends.",
  "money": [
   [
-   "Rental income",
-   "nearly all",
-   "Apartment rents"
+   "Revenue",
+   "$59.5 million",
+   "Third quarter of 2026, down 16.6% after property sales"
   ],
   [
-   "Revenue",
-   "$274 million",
-   "Year 2025; net income $17 million"
+   "Core FFO per diluted share",
+   "$1.11",
+   "Third quarter of 2026, against $1.19"
+  ],
+  [
+   "Properties sold",
+   "14 communities for $318.8 million",
+   "First nine months of 2026"
   ]
  ],
- "moat": "Operating scale in less competitive Midwest markets.",
+ "moat": "Well-located apartments in steady, less crowded markets where new supply is limited. Apartments are a competitive business, though, and Centerspace is small next to national landlords.",
  "rivals": [
-  "Independence Realty|IRT",
-  "Mid-America Apartment|MAA",
-  "UDR|UDR"
+  "Independence Realty Trust|IRT",
+  "Mid-America Apartment Communities|MAA",
+  "Camden Property Trust|CPT"
  ],
  "risks": [
-  "New apartment supply in Denver and Minneapolis",
-  "Higher interest rates",
-  "Completion of the planned property sales",
-  "Property tax increases"
+  "The merger with Independence Realty Trust is subject to conditions, and the share exchange ties Centerspace holders’ value to IRT’s share price",
+  "Same-store net operating income fell 2.7% in the third quarter as expenses rose 4.2% with flat revenue",
+  "Net debt is about 6.3 times adjusted EBITDA",
+  "Property sales shrink revenue and FFO until the merger closes"
  ],
- "watch": "Occupancy, rent growth, the closing of the property sales, debt and distributions.",
- "updated": "2026-12",
  "opportunities": [
-  "Lower debt after the property sales",
-  "Possible special distributions from the sale proceeds",
-  "A portfolio concentrated in its stronger markets"
- ]
+  "The merger, agreed on 8 September, would give each eligible share 3.8 IRT shares and a stake in a larger apartment REIT",
+  "Property sales at a $150.3 million gain in the third quarter show the private market value of its buildings",
+  "Debt paydown from sale proceeds reduced credit-line borrowing ahead of the merger"
+ ],
+ "watch": "Progress toward closing the IRT merger and IRT’s share price, which sets what Centerspace holders receive.",
+ "updated": "2026-12",
+ "view": [
+  "Centerspace’s third quarter of 2026 was about shrinking and preparing to merge. Revenue fell 16.6% to $59.5 million because it sold 13 communities in the quarter, part of 14 sales worth $318.8 million in the first nine months. Net income jumped to $143.6 million, or $7.28 a diluted share, almost entirely because of a $150.3 million gain on those sales; core FFO, the measure REITs use for recurring earnings, fell to $1.11 a share from $1.19.",
+  "Operations were soft. Same-store revenue was flat from a year earlier while expenses rose 4.2%, so same-store net operating income fell 2.7%. On 8 September the company agreed to merge with Independence Realty Trust, under which each eligible Centerspace share would be converted into 3.8 IRT shares, subject to conditions; IRT has said integration planning is under way. Net debt stood at about 6.3 times adjusted EBITDA, with $366 million of liquidity.",
+  "Early December 2026 found the shares near $55.41, a market value of about $1.9 billion, or about 10.4 times trailing earnings, a figure inflated by sale gains. Including about $0.8 billion of debt, enterprise value is about $2.6 billion, about 10.4 times trailing EBITDA. The shares trade at about 7.4 times sales and 2.4 times book value, with a dividend yield of about 5.5%; under the merger terms their price largely follows IRT’s."
+ ],
+ "bull": "The merger closes on schedule and IRT’s shares hold up, delivering the agreed value to holders.",
+ "bear": "The merger is delayed or IRT’s share price falls, while same-store income keeps slipping."
 }

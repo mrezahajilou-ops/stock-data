@@ -1,37 +1,48 @@
 {
  "t": "FCF",
- "what": "First Commonwealth Financial is a bank holding company based in Indiana, Pennsylvania. First Commonwealth Bank serves western and central Pennsylvania and Ohio with banking, trust, wealth and insurance services.",
- "customers": "Consumers and businesses in Pennsylvania and Ohio.",
+ "what": "First Commonwealth Financial is the holding company of First Commonwealth Bank, a regional bank based in Indiana, Pennsylvania, with a branch network across western and central Pennsylvania and in Ohio. It makes commercial, mortgage and consumer loans and offers wealth management and insurance.",
+ "customers": "Households, small and mid-sized businesses and commercial real estate borrowers in Pennsylvania and Ohio.",
  "money": [
   [
-   "Net interest income",
-   "the largest part",
-   "Commercial, mortgage and consumer loans"
+   "Net income",
+   "$44.9 million",
+   "Third quarter of 2026, against $41.3 million; diluted EPS $0.45 against $0.39"
   ],
   [
-   "Fees",
-   "smaller",
-   "Trust, insurance and service fees"
+   "Net interest margin",
+   "4.11%",
+   "Third quarter of 2026, up from 4.01% in the second quarter and 3.92% a year earlier"
   ],
   [
-   "Revenue",
-   "$523 million",
-   "Year 2025, up from $478 million in 2024; net income $152 million"
+   "Provision for credit losses",
+   "$14.2 million",
+   "Third quarter of 2026, up $5.3 million from the second quarter"
   ]
  ],
- "moat": "A long-established community bank with stable deposits.",
+ "moat": "A dense branch network and long customer relationships in smaller Pennsylvania and Ohio markets give it a stable, relatively cheap deposit base. That is a local advantage that larger banks and online lenders compete against, not a wide moat.",
  "rivals": [
   "S&T Bancorp|STBA",
-  "Northwest Bancshares|NWBI",
-  "WesBanco|WSBC",
-  "PNC|PNC"
+  "F.N.B. Corp|FNB",
+  "Northwest Bancshares|NWBI"
  ],
  "risks": [
-  "Slow-growing regional economy",
-  "Interest rate changes",
-  "Acquisition integration",
-  "Credit quality"
+  "Nonperforming loans rose to $95.2 million, up $13.6 million in the quarter, and the provision rose",
+  "Average deposits fell $87.1 million in the third quarter as time deposits ran off",
+  "The third quarter’s tax was lowered by $4.7 million of federal energy tax credits, a benefit that may not repeat",
+  "Regional economies in western Pennsylvania and Ohio grow slowly"
  ],
- "watch": "Loan growth, margins, credit quality and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "The net interest margin has widened for several quarters as deposit costs fall",
+  "Steady buybacks: about $88 million in the year to date, plus a new authorisation",
+  "A core return on tangible equity near 16% supports dividends and buybacks"
+ ],
+ "watch": "Credit quality, especially nonperforming loans, and whether the margin keeps rising.",
+ "updated": "2026-12",
+ "view": [
+  "First Commonwealth’s third quarter of 2026 showed rising earnings and a wider margin alongside more credit costs. Net income was $44.9 million, or $0.45 a share, against $41.3 million and $0.39 a year earlier. Net interest income on a fully taxable basis rose to $116.7 million and the net interest margin widened to 4.11% as the cost of funds fell to 1.74%; noninterest income was $26.7 million.",
+  "Credit was the weaker part. The provision for credit losses rose to $14.2 million and nonperforming loans increased by $13.6 million to $95.2 million. The tax provision fell by $6.0 million from the previous quarter because the bank bought federal energy tax credits for the first time, a $4.7 million benefit. The board declared the quarterly dividend and approved an additional share repurchase authorisation.",
+  "Early December 2026 found the shares near $18.23, a market value of about $1.8 billion, or about 10.8 times trailing earnings and 9.2 times expected earnings. The shares trade at about 1.2 times book value and about 3.2 times revenue, with a dividend yield of about 3.0%."
+ ],
+ "bull": "The margin keeps widening, problem loans stabilise and buybacks lift per-share earnings.",
+ "bear": "Credit losses climb, deposits keep shrinking and lower rates squeeze the margin."
 }

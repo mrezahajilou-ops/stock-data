@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "us-reversal-afternoon-dec14",
+   "t": "2026-12-14T17:45:00Z",
+   "text": "Wall Street reverses: S&P 500 down about 0.5% after being up as much as 0.9%; Nasdaq 100 down about 0.6% after rising as much as 1.5%; Dow off about 0.6%. Only ~38% of S&P 500 stocks higher.",
+   "src": "TheStreet Pro",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-14"
+  },
+  {
    "id": "us-stocks-turn-lower-dec14",
    "t": "2026-12-14T16:58:00Z",
    "text": "US stocks give up morning gains and turn lower midday as worries over borrowing costs and the AI trade linger ahead of $ORCL results after the close.",
@@ -48,6 +55,13 @@
    "text": "$ANT gets first analyst calls as its quiet period ends: Jefferies starts at Buy with a $165 target and calls it a top pick; shares fall 4% to $117.12 ahead of Tuesday's lock-up release.",
    "src": "24/7 Wall St.",
    "url": "https://247wallst.com/investing/2026/12/14/jefferies-brent-thill-just-named-anthropic-a-top-pick-with-a-165-target-today-the-stock-is-sliding-4-ahead-of-a-303-million-share-lockup-expiry/"
+  },
+  {
+   "id": "msft-azure-outage-dec14",
+   "t": "2026-12-14T15:15:00Z",
+   "text": "$MSFT: an Azure Storage failure hit multiple regions for about 11 hours (Dec 13 17:20 UTC to Dec 14 04:30 UTC); shares eased 0.26% to $438.77 in early trading. $META apps also suffered outages.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-move-lower-11-175110712.html"
   },
   {
    "id": "us-morning-tech-rebound-dec14",
@@ -3291,5 +3305,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-14T17:30:33Z"
+ "updated": "2026-12-14T18:00:35Z"
 }

@@ -1,11 +1,25 @@
 {
  "items": [
   {
+   "id": "us-stocks-turn-lower-dec14",
+   "t": "2026-12-14T16:58:00Z",
+   "text": "US stocks give up morning gains and turn lower midday as worries over borrowing costs and the AI trade linger ahead of $ORCL results after the close.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html"
+  },
+  {
    "id": "europe-close-dec14",
    "t": "2026-12-14T16:45:00Z",
    "text": "Europe gives back most early gains: STOXX 600 ends up about 0.1% ahead of this week's ECB, BoE and BoJ decisions.",
    "src": "Newsquawk",
    "url": "https://stocknow.ai/en/breaking-news/vvaehcw5y8znq06axgw206lw/newsquawk-european-market-wrap-14th-december-2026"
+  },
+  {
+   "id": "ant-swings-higher-dec14",
+   "t": "2026-12-14T16:30:00Z",
+   "text": "$ANT reverses its premarket drop and trades up about 4% as a wave of Buy initiations outweighs worries about Tuesday's lock-up release.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-midday-dec-14-markets-edge-higher-as-tech-steadies-oracle-gains-ahead-of-earnings/"
   },
   {
    "id": "nvda-senators-export-crackdown-dec14",
@@ -41,6 +55,13 @@
    "text": "Tech leads the rebound: S&P 500 +0.8%, Nasdaq +1.3%, Dow +90 points (0.2%); $ORCL +6% ahead of its earnings after the close.",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+  },
+  {
+   "id": "mu-jumps-pre-earnings-dec14",
+   "t": "2026-12-14T14:50:00Z",
+   "text": "$MU up 5.58% to $798.98 early as memory stocks bounce ahead of Micron's fiscal Q1 report on Thursday, Dec. 17.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-climb-5-58-165434516.html"
   },
   {
    "id": "us-stocks-drift-higher-open-dec14",
@@ -3270,5 +3291,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-14T17:00:50Z"
+ "updated": "2026-12-14T17:30:33Z"
 }

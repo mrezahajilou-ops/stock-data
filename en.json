@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "orcl-capex-fcf-dec14",
+   "t": "2026-12-14T22:15:00Z",
+   "text": "$ORCL rises 4.3% in extended trading; Q2 capex was $30.83B and free cash flow was -$24.4B, while Oracle reaffirmed its $90B–$95B fiscal 2027 capex guidance.",
+   "src": "Seeking Alpha via TradingView",
+   "url": "https://www.tradingview.com/news/seekingalpha:856a2be67094b:0-oracle-pops-as-q2-results-guidance-top-estimates/"
+  },
+  {
    "id": "orcl-q3-guide-dec14",
    "t": "2026-12-14T21:30:00Z",
    "text": "$ORCL guides Q3 revenue growth of 36%–40% in USD, cloud revenue growth of 75%–81%, and non-GAAP EPS of $2.03–$2.11.",
@@ -24,9 +31,9 @@
   {
    "id": "us-close-dec14",
    "t": "2026-12-14T21:00:00Z",
-   "text": "US close: S&P 500 -1.2% after erasing a morning gain of nearly 1%; Dow -1%; Nasdaq -1.2%. Banks were among the heaviest weights on worries that higher rates slow the economy.",
+   "text": "US close: S&P 500 -81.59 (1.2%) to 6,984.58 after erasing a morning gain of nearly 1%; Dow -494.33 (1%) to 48,499.55; Nasdaq -279.21 (1.2%) to 23,308.75. Banks were among the heaviest weights.",
    "src": "AP",
-   "url": "https://www.local10.com/news/2026/12/14/wall-street-wobbles-as-bank-stocks-fall-and-tech-stocks-swing/"
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
   },
   {
    "id": "vietnam-zero-tariffs-greer-dec14",
@@ -3368,5 +3375,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-14T21:35:43Z"
+ "updated": "2026-12-14T22:30:40Z"
 }

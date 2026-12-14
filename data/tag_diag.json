@@ -6,6 +6,13 @@
 "revenue"
 ]
 },
+"AASE": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue"
+]
+},
 "AASP": {
 "candidates": {},
 "fy": 2025,
@@ -214,6 +221,14 @@
 "eps_diluted"
 ]
 },
+"AFJKF": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
 "AFJKR": {
 "candidates": {},
 "fy": 2025,
@@ -223,6 +238,22 @@
 ]
 },
 "AFJKU": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
+"AFJRF": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
+"AFJUF": {
 "candidates": {},
 "fy": 2025,
 "missing": [
@@ -594,6 +625,22 @@
 "revenue"
 ]
 },
+"APCRF": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
+"APCUF": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
 "APGH": {
 "candidates": {},
 "fy": 2025,
@@ -775,6 +822,14 @@
 "eps_diluted"
 ]
 },
+"ASPCF": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
 "ASPCR": {
 "candidates": {},
 "fy": 2025,
@@ -922,6 +977,13 @@
 "AVPMF": {
 "candidates": {},
 "fy": 2024,
+"missing": [
+"revenue"
+]
+},
+"AVRX": {
+"candidates": {},
+"fy": 2025,
 "missing": [
 "revenue"
 ]
@@ -1364,6 +1426,14 @@
 ]
 },
 "BITB": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
+"BITH": {
 "candidates": {},
 "fy": 2025,
 "missing": [
@@ -2114,13 +2184,6 @@
 "revenue"
 ]
 },
-"CINGW": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
 "CION": {
 "candidates": {},
 "fy": 2025,
@@ -2481,6 +2544,14 @@
 "candidates": {},
 "fy": 2025,
 "missing": [
+"eps_diluted"
+]
+},
+"CRWPF": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
 "eps_diluted"
 ]
 },
@@ -3265,6 +3336,14 @@
 "eps_diluted"
 ]
 },
+"ETHK": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
 "EUO": {
 "candidates": {},
 "fy": 2025,
@@ -3895,6 +3974,14 @@
 "fy": 2026,
 "missing": [
 "revenue"
+]
+},
+"GLDU": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
 ]
 },
 "GLEI": {
@@ -4800,6 +4887,30 @@
 "revenue"
 ]
 },
+"IXAQF": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
+"IXQUF": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
+"IXQWF": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
 "JAGU": {
 "candidates": {},
 "fy": 2025,
@@ -5599,6 +5710,14 @@
 "revenue"
 ]
 },
+"NATX": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
 "NAUT": {
 "candidates": {},
 "fy": 2025,
@@ -6219,6 +6338,14 @@
 "fy": 2025,
 "missing": [
 "revenue"
+]
+},
+"OILY": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
 ]
 },
 "OKLO": {
@@ -7639,6 +7766,14 @@
 "revenue"
 ]
 },
+"SLVK": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
+]
+},
 "SLVO": {
 "candidates": {},
 "fy": 2023,
@@ -7983,6 +8118,14 @@
 "fy": 2025,
 "missing": [
 "revenue"
+]
+},
+"TBIT": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue",
+"eps_diluted"
 ]
 },
 "TCPA": {

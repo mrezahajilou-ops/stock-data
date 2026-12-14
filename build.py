@@ -2147,6 +2147,20 @@ def reconcile_per_share(rec, mk, ref):
     if fx_ and fx_.get("end") == t.get("end") and isinstance(fx_.get("eps"), (int, float)):
         t["eps"] = fx_["eps"]
         t["eps_src"] = "sec-reviewed"
+    # 14 Dec 2026: foreign filers - finish() found that the latest fiscal year's net income / shares included profit
+    # that belongs to preferred shares and AT1 notes (filed diluted EPS 0.5-15% lower: Royal Bank, BMO). The trailing
+    # EPS from net income / shares carries the same amount; scale it by that year's ordinary share of profit. This ran
+    # inside finish() on 13 Dec, before this function had set eps_src, so it never applied.
+    # The amount is close to fixed (preferred dividends and AT1 coupons), so the latest year's per-share amount is
+    # taken off rather than a ratio applied: a year with low profit (Scotiabank FY2025) would otherwise over-deduct.
+    _o = rec.pop("_ord_ded", None)
+    _e2 = (ni / sh) if (isinstance(ni, (int, float)) and ni > 0 and sh) else None
+    _fy = (rec.get("annual") or [{}])[-1].get("fy_end")
+    if _o and _o > 0 and _e2 and t.get("eps_src") == "ni/shares" and isinstance(t.get("eps"), (int, float)) \
+            and t["eps"] > 0 and abs(t["eps"] / _e2 - 1) < 1e-6 and _o < 0.15 * t["eps"] \
+            and t.get("end") and _fy and 0 <= days(_fy, t["end"]) <= 370:
+        t["eps"] = t["eps"] - _o
+        t["eps_src"] = "ni/shares-ordinary"
     # dividend per share must be a per-share number (a mis-tagged total shows up as $1,170 "per share")
     for row, key in ((t, "dps"), (last, "div_per_share")):
         v = row.get(key)
@@ -2355,6 +2369,7 @@ def score(rec, mk, sector_pe):
     fill_from_press(rec)
     roll_ttm_quarters(rec)
     reconcile_per_share(rec, mk, (EST.get(rec["ticker"]) or {}).get("ref") or {})
+    rec.pop("_ord_ded", None)
     a, s = rec["annual"], rec["summary"]
     last = a[-1]
     prev3 = a[-4] if len(a) >= 4 else None
@@ -2786,11 +2801,15 @@ def finish(recs, market):
                 if filed_eps and own and ratio and row.get("eps_diluted"):
                     f_ = (filed_eps / ratio) / row["eps_diluted"]
                     if 0.85 <= f_ < 0.995:
+                        _ded = row["eps_diluted"] - filed_eps / ratio
                         row["eps_diluted"] = r4(filed_eps / ratio)
                         if row is last:
                             _ord = f_
-            # the trailing EPS from net income / shares carries the same preferred-share profit: scale it by the latest
-            # fiscal year's ordinary share of profit (the deduction is a near-fixed amount, so this is the closest estimate)
+                            # the per-share amount that went to preferred shares / AT1 notes; taken off the trailing EPS
+                            # by reconcile_per_share() (score), which sets that EPS only after this block has run
+                            r["_ord_ded"] = _ded
+            # (the trailing EPS gets the same deduction in reconcile_per_share(); this older step only applies if the
+            # trailing EPS was already set from net income / shares before this block, which normally it is not)
             _t = r.get("ttm") or {}
             if _ord and _t.get("eps_src") == "ni/shares" and isinstance(_t.get("eps"), (int, float)) and _t["eps"] > 0 \
                     and _t.get("end") and last.get("fy_end") and 0 <= days(last["fy_end"], _t["end"]) <= 370:

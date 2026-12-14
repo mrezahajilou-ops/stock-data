@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "us-stocks-drift-higher-open-dec14",
+   "t": "2026-12-14T14:32:00Z",
+   "text": "US stocks drift higher at the start of the last full trading week before Christmas, with $ORCL earnings after the close as the next read on the AI trade.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html"
+  },
+  {
    "id": "ant-lockup-dec15-dec14",
    "t": "2026-12-14T13:28:00Z",
    "text": "$ANT: up to 303 million Anthropic shares become eligible for sale from 6:00 a.m. ET Tuesday, Dec. 15, its first big lock-up step.",
@@ -22,11 +29,25 @@
    "url": "https://wsau.com/2026/12/14/us-stock-futures-muted-as-ai-stocks-steady-after-selloff"
   },
   {
+   "id": "ba-ge-777x-fix-fails-dec14",
+   "t": "2026-12-14T12:28:00Z",
+   "text": "$BA down around 4% and $GE around 3% premarket after GE Aerospace's proposed fix for a GE9X engine durability issue on the 777X fails validation testing.",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/boeing-ge-aerospace-fall-as-777x-engine-fix-fails-testing-5085150"
+  },
+  {
    "id": "orcl-estimates-dec14",
    "t": "2026-12-14T12:25:00Z",
    "text": "$ORCL after the close: Wall Street expects non-GAAP EPS of $1.88 on revenue of $21.31 billion; shares are down 42.4% since its last report.",
    "src": "Earnings Whispers",
    "url": "https://www.earningswhispers.com/article/ORCL/23405"
+  },
+  {
+   "id": "bmy-milvexian-fail-dec14",
+   "t": "2026-12-14T12:14:00Z",
+   "text": "$BMY falls 10% premarket and $JNJ 1.7% after their stroke drug milvexian fails to prevent repeat clots in a key late-stage study.",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/bristol-myers-and-j-j-s-stroke-drug-fails-in-late-stage-study"
   },
   {
    "id": "cohr-mrvl-bofa-upgrades-dec14",
@@ -3186,5 +3207,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-14T14:00:39Z"
+ "updated": "2026-12-14T14:35:48Z"
 }

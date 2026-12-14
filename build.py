@@ -554,6 +554,21 @@ def revenue_max(per_tag):
             k = next((x for x in out if abs(days(x, e)) <= 10), e)
             if out.get(k) is None or v > out[k]:
                 out[k], who[k] = v, i
+    # 14 Dec 2026: revenue from contracts with customers is a component of "Revenues", so it can only be larger when it
+    # is counted before eliminations (Benchmark Electronics tags its intersegment-gross figure that way: Q3 2026
+    # 834.1M against reported net sales of 810.9M, FY2025 2,748.7M against 2,659.1M). When the company files both for
+    # the same period and the contract figure is at most 10% larger, the reported total "Revenues" is the top line.
+    # (A larger gap means "Revenues" holds only a component, the case the largest-wins rule exists for.)
+    if len(per_tag) == len(REV_TOTAL):
+        i_rv, i_rfc = REV_TOTAL.index("us-gaap:Revenues"), REV_TOTAL.index(
+            "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax")
+        for k in list(out):
+            if who.get(k) != i_rfc:
+                continue
+            rv = nearest(per_tag[i_rv], k) if per_tag[i_rv] else None
+            if isinstance(rv, (int, float)) and rv > 0 and 1.0 < out[k] / rv <= 1.10 \
+                    and any(abs(days(x, k)) <= 10 for x in per_tag[i_rv]):
+                out[k], who[k] = rv, i_rv
     forced = set()
     if not out:
         return out, forced

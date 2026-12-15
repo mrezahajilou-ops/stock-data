@@ -820,6 +820,19 @@ def newlist_extract(cik, entry, facts):
 CUST_FUNDS = ["srt:PayablesToCustomers", "us-gaap:PayablesToCustomers"]
 
 
+def dr_ratio(facts):
+    """Ordinary shares per depositary receipt (ADS), as the company itself tags it in its latest filing; None if untagged.
+    15 Dec 2026: Kazia (1 ADS = 500 shares) multiplied its share count about tenfold after its June 2025 year end, so the
+    market's ADS count / last year's ordinary count (1/48) was read as a 1:50 ratio and every year's loss per ADS came
+    out ten times too small (FY2025 -$1.22 against about -$12.2)."""
+    best = None
+    for f in ((facts.get("ifrs-full", {}).get("NumberOfSharesRepresentedByOneDepositaryReceipt") or {}).get("units", {}) or {}).get("pure") or []:
+        if isinstance(f.get("val"), (int, float)) and (best is None or (f.get("end", ""), f.get("filed", "")) > (best.get("end", ""), best.get("filed", ""))):
+            best = f
+    v = best["val"] if best else None
+    return float(v) if v and 1 < v <= 10000 else None
+
+
 def customer_funds(facts):
     """[{end: balance}] per tag of money held for customers (Mercado Pago wallets, broker cash). Its growth runs
     through operating cash flow but belongs to the customers, so free cash flow excludes the change (MELI: CFO
@@ -1268,6 +1281,7 @@ def build_company(cik, entry, facts):
         "ticker": entry["ticker"], "name": nice_name(entry["title"]), "cik": cik,
         "currency": "USD", "reported_currency": meta.get("currency", "USD"),
         "foreign": bool((meta.get("forms") or set()) & {"20-F", "20-F/A", "40-F", "40-F/A"}),
+        "dr_ratio": dr_ratio(facts),
         "fx_approx": bool(meta.get("fx_approx")), "source": "SEC EDGAR XBRL (companyfacts)",
         "revenue_scaled": bool(meta.get("revenue_scaled")) or None,
         "cfo_dropped": (meta.get("cfo_dropped") or None),
@@ -2385,6 +2399,8 @@ def score(rec, mk, sector_pe):
     roll_ttm_quarters(rec)
     reconcile_per_share(rec, mk, (EST.get(rec["ticker"]) or {}).get("ref") or {})
     rec.pop("_ord_ded", None)
+    rec.pop("_dr", None)
+    rec.pop("dr_ratio", None)
     a, s = rec["annual"], rec["summary"]
     last = a[-1]
     prev3 = a[-4] if len(a) >= 4 else None
@@ -2706,6 +2722,12 @@ def finish(recs, market):
             continue
         k = implied / sh
         n = next((c for c in CAND if abs(k / c - 1) < (0.12 if c in (1000, 1e6) else 0.06)), None) if not (0.87 <= k <= 1.15) else None
+        # the depositary ratio the company tags itself wins over the guess from share counts, when the latest ordinary
+        # shares outstanding / that ratio agree with the market's ADS count (share issuance since the year end cannot
+        # then pose as a different ratio - Kazia, see dr_ratio())
+        _dr, _so = r.get("dr_ratio") if r.get("foreign") else None, (r.get("bs") or {}).get("shares_out") or last.get("shares_out")
+        if _dr and _so and 0.6 < implied / (_so / _dr) < 1.6:
+            n, r["_dr"] = 1.0 / _dr, True
         if not r.get("foreign") and n not in (1000, 1e6):
             # US filers: share counts vs market cap are unreliable for multi-class companies (Interactive Brokers)
             # and spin-offs, so detect a stock split from EPS instead: our EPS of the last four quarters vs the
@@ -2791,6 +2813,8 @@ def finish(recs, market):
             ratio = implied / base if base else None
             if ratio and not (1 / 50 < ratio < 50):
                 ratio = None
+            if r.get("_dr"):
+                ratio = 1.0   # already restated per ADS from the company's own depositary ratio (above)
             # 11 Dec 2026: the ratio also carries the buybacks or new shares since the last fiscal year (TD: 1,728M
             # weighted shares in FY2025 against 1,624M implied today gave 0.94 instead of 1, and every year's EPS came
             # out 6% too high - FY2025 $9.03 against the reported $8.25). Depositary ratios are simple numbers: when the

@@ -23,7 +23,7 @@ import tarfile
 
 import page_extra
 
-_D, _K, _LOADED = {}, {}, [False]
+_D, _K, _S, _LOADED = {}, {}, {}, [False]
 DIVSEG = {'dividend', 'dividends', 'dividendos', 'dividende', 'dividendi', 'dividendes', 'dividen', 'co-tuc', 'temettu',
           'temettuler', 'haitou', 'baedang', 'baedanggeum'}
 
@@ -56,7 +56,9 @@ def load(sd):
                 t = os.path.basename(m.name)[:-5]
                 if t in _D:
                     try:
-                        _K[t] = json.load(tf.extractfile(m)).get('dates') or {}
+                        j = json.load(tf.extractfile(m))
+                        _K[t] = j.get('dates') or {}
+                        _S[t] = (j.get('stats') or {}).get('lastdiv')
                     except Exception:
                         pass
     print('divhist: payment histories', len(_D), 'with dates', len(_K))
@@ -84,6 +86,16 @@ def facts(t, sd=None, today=None):
             continue
         clean.append((d, a))
     pays = clean
+    # Yahoo's chart events round recent amounts to 3 decimals (AT&T 0.2775 -> 0.278). keystats keeps the latest dividend at
+    # full precision: when it rounds to the latest amount, use it for the run of equal payments at the end.
+    ld = _S.get(t)
+    a0 = pays[-1][1]
+    if (ld and abs(a0 * 1000 - round(a0 * 1000)) < 1e-6 and 1e-7 < abs(ld - a0) <= 0.00051
+            and abs(ld * 1000 - round(ld * 1000)) > 1e-6):
+        i = len(pays) - 1
+        while i >= 0 and abs(pays[i][1] - a0) < 1e-9:
+            pays[i] = (pays[i][0], round(ld, 6))
+            i -= 1
     reg = []
     for i, (d, a) in enumerate(pays):
         prev = pays[i - 1][1] if i else None
@@ -131,6 +143,10 @@ def facts(t, sd=None, today=None):
         if i < len(ys) - 1 and ys[i + 1] - ys[i] != 1:
             break
         paid += 1
+    # the run reaches our first record: Yahoo's history starts in the 1960s-80s for old payers (Coca-Cola: 1970, paying since 1920)
+    # (or starts after a gap in the sparse old records: NextEra 1973, then 1983 on); "at least" stays true either way
+    paid_from = ys[len(ys) - paid] if paid else None
+    paid_cap = bool(paid_from and paid_from <= 1990)
     k = _K.get(t) or {}
     nxt_ex = dt.datetime.utcfromtimestamp(k['exdiv']).date() if k.get('exdiv') else None
     nxt_pay = dt.datetime.utcfromtimestamp(k['divpay']).date() if k.get('divpay') else None
@@ -139,7 +155,7 @@ def facts(t, sd=None, today=None):
         nxt_ex = None
     freq = years.get(full[-1], {}).get('n') if full else None
     return dict(t=t, first=pays[0][0], n=len(pays), pays=reg, years=years, full=full, streak=streak, since=since, capped=capped,
-                raised10=raised10, of10=max(len(last10) - 1, 0), paid_years=paid,
+                raised10=raised10, of10=max(len(last10) - 1, 0), paid_years=paid, paid_cap=paid_cap, paid_from=paid_from,
                 last=(last_d, last_a), next_ex=nxt_ex if (nxt_ex and nxt_ex >= today) else None,
                 next_pay=nxt_pay if (nxt_pay and nxt_pay >= today) else None, freq=freq,
                 currency=x.get('currency') or 'USD', splits=x.get('splits') or [])
@@ -148,6 +164,7 @@ def facts(t, sd=None, today=None):
 # ---------------------------------------------------------------- words per site language
 T = {
  'en': dict(h='Every dividend payment since {first}', streak='Years of dividend increases', streak_v='{n} in a row (since {y})', streak_cap='at least {n} in a row (we check back to 1995)', streak_0='no unbroken run',
+            paid_cap='at least {n} (our unbroken records start in {y})',
             paid='Years paying without a break', nex='Next ex-dividend date', npay='Next payment date', last='Latest payment', unk='not announced yet',
             yh='Dividend per share by year', y='Year', tot='Total per share', chg='Change', n='Payments', ph='Last 12 payments', exd='Ex-dividend date', amt='Amount',
             all='All {n} payments since {first}', part='{y} (so far)', spec='incl. special {a}',
@@ -198,7 +215,7 @@ def block(f, nm, lang='en'):
     else:
         sv = w['streak_0']
     kv = [(w['streak'], sv),
-          (w['paid'], str(f['paid_years'])),
+          (w['paid'], w.get('paid_cap', T['en']['paid_cap']).format(n=f['paid_years'], y=f['paid_from']) if f.get('paid_cap') else str(f['paid_years'])),
           (w['nex'], D(f['next_ex']) if f['next_ex'] else w['unk']),
           (w['npay'], D(f['next_pay']) if f['next_pay'] else w['unk']),
           (w['last'], '%s · %s' % (m(f['last'][1]), D(f['last'][0])))]

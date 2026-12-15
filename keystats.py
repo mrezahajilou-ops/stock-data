@@ -114,6 +114,7 @@ def one(t):
         'short_date': ks.get('dateShortInterest'), 'beta': ks.get('beta') or sd.get('beta'), 'chg52': ks.get('52WeekChange'),
         'lo52': sd.get('fiftyTwoWeekLow'), 'hi52': sd.get('fiftyTwoWeekHigh'), 'avgvol': sd.get('averageVolume'),
         'avgvol10': sd.get('averageVolume10days'), 'exdiv': sd.get('exDividendDate'), 'divrate': sd.get('dividendRate'),
+        'lastdiv': ks.get('lastDividendValue'), 'lastdiv_d': ks.get('lastDividendDate'),   # full precision (chart events round to 3 decimals)
         'tgt_median': fd.get('targetMedianPrice'), 'tgt_mean': fd.get('targetMeanPrice'), 'tgt_lo': fd.get('targetLowPrice'), 'tgt_hi': fd.get('targetHighPrice'),
         'n_analysts': fd.get('numberOfAnalystOpinions')}.items() if raw(v) is not None}
     ce = s.get('calendarEvents') or {}

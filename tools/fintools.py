@@ -688,6 +688,7 @@ def p_div(L, ctx):
             + explain(L, "div") + f'<p class="note">{L["edu"]}</p>')
     js = r"""
 var D={},ri=1,pts=[];
+(function(){var h0=decodeURIComponent(location.hash.slice(1));if(/^[A-Za-z0-9.-]{1,8}$/.test(h0))$('rzr-t').value=h0.toUpperCase()})();
 ['KO','O','JNJ','PEP','PG','VZ','ABBV','MSFT'].forEach(function(t){var c=document.createElement('span');c.className='chip';c.textContent=t;c.dataset.t=t;c.onclick=function(){$('rzr-t').value=t;pick()};$('rzr-chips').appendChild(c)});
 fetch(AB+'/assets/sret/divs.json').then(function(r){return r.json()}).then(function(d){D=d;var o='';for(var t in d)o+='<option value="'+t+'">'+d[t][2].replace(/</g,'')+'</option>';$('rzr-tl').innerHTML=o;if($('rzr-t').value)pick()}).catch(function(){});
 function pick(){var t=($('rzr-t').value||'').trim().toUpperCase(),x=D[t];[].forEach.call(document.querySelectorAll('#rzr-chips .chip'),function(c){c.classList.toggle('on',c.dataset.t===t)});

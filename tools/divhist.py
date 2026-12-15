@@ -315,10 +315,36 @@ def apply(url, doc, lang, sd, seg=None, name_of=None):
         if not nm:
             h = re.search(r'<h1[^>]*>(.*?)</h1>', doc, flags=re.S)
             nm = re.sub(r'<[^>]+>', '', h.group(1)).split(' (')[0].strip() if h else t
-        return page_extra.insert(doc, block(f, nm, lang), url)
+        return page_extra.insert(doc, block(f, nm, lang) + calc_links(sd, lang, t), url)
     except Exception as ex:
         print('divhist failed on', url, ex)
         return doc
+
+
+_CL = {}
+
+
+def _esc(s):
+    import html
+    return html.escape(s, quote=False)
+
+
+def calc_links(sd, lang, t):
+    """Links from a dividend tab to the site's own dividend-income and stock-return calculators, pre-filled with the ticker
+    (15 Dec 2026: the calculators had no links from stock pages and no Google impressions). Not on the Arabic/Farsi sites,
+    where a Latin ticker would sit inside the right-to-left text."""
+    if lang in ('ar', 'fa'):
+        return ''
+    try:
+        if lang not in _CL:
+            import fintools
+            _CL[lang] = fintools.strings(sd, lang)
+        L = _CL[lang]
+        return ('<p class="calc-links" style="margin:14px 0 0">🧮 <a href="%s#%s">%s: %s</a> · <a href="%s#%s">%s: %s</a></p>'
+                % (L["url_div"], t, _esc(L["n_div"]), t, L["url_sret"], t, _esc(L["n_sret"]), t))
+    except Exception as ex:
+        print('divhist calc links', lang, ex)
+        return ''
 
 
 # ---------------------------------------------------------------- dividend tab title (Dec 2026, branch seo-1215)

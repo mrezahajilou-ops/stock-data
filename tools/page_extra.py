@@ -6,7 +6,8 @@ Each site keeps files in <site>/content/page_extra/, one per page, named after t
     {"html": "<section class=\"card\">...</section>",       # inserted just before the page's FAQ block
      "qa": [["question", "answer"], ...],                     # added at the top of the FAQ and of its FAQPage data
      "faq_h": "Preguntas frecuentes",                         # heading if the page has no FAQ block yet
-     "until": "2027-03-31"}                                   # optional: after this date the file is ignored
+     "until": "2027-03-31",                                   # optional: after this date the file is ignored
+     "title": "...", "desc": "..."}                           # optional: this page's own title / meta description
 
 Used to answer, on a company's own page, what people actually search for (Search Console queries) with facts
 about that company. A page with no file is written exactly as before; nothing is ever removed from a page.
@@ -52,20 +53,40 @@ def apply(url, doc, cdir, seg=None):
         return doc
     if x.get('until') and str(datetime.date.today()) > x['until']:
         return doc
+    if x.get('title') or x.get('desc'):
+        doc = meta(doc, x.get('title'), x.get('desc'))
+    if not (x.get('html') or x.get('qa')):
+        return doc
     return insert(doc, x, url)
+
+
+def meta(doc, title=None, desc=None):
+    """Single-page title / description (15 Dec 2026, after the SEO freeze): "title" and "desc" in a page's file replace
+    <title>, the meta description and their Open Graph / Twitter copies. Written from that page's Search Console queries."""
+    def sub(pat, val, d):
+        return re.sub(pat, lambda m: m.group(1) + H.escape(val, quote=True) + m.group(2), d, count=1)
+    if title:
+        doc = re.sub(r'<title>[^<]*</title>', lambda m: '<title>' + H.escape(title, quote=False) + '</title>', doc, count=1)
+        doc = sub(r'(<meta property="og:title" content=")[^"]*(")', title, doc)
+        doc = sub(r'(<meta name="twitter:title" content=")[^"]*(")', title, doc)
+    if desc:
+        doc = sub(r'(<meta name="description" content=")[^"]*(")', desc, doc)
+        doc = sub(r'(<meta property="og:description" content=")[^"]*(")', desc, doc)
+        doc = sub(r'(<meta name="twitter:description" content=")[^"]*(")', desc, doc)
+    return doc
 
 
 def has(url, cdir, seg=None):
     """True when a hand-written file exists for this page (generated sections then stay out)."""
     m = _load(cdir)
-    if url in m:
-        return True
-    if seg:
+    x = m.get(url)
+    if not x and seg:
         try:
-            return ('/' + '/'.join(seg(p) for p in url.strip('/').split('/')) + '/') in m
+            x = m.get('/' + '/'.join(seg(p) for p in url.strip('/').split('/')) + '/')
         except Exception:
-            return False
-    return False
+            x = None
+    # a file that only sets the title / description (15 Dec 2026) adds no section, so generated sections stay in
+    return bool(x and (x.get('html') or x.get('qa')))
 
 
 def insert(doc, x, url=''):

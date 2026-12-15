@@ -23,7 +23,7 @@ import tarfile
 
 import page_extra
 
-_D, _K, _S, _LOADED = {}, {}, {}, [False]
+_D, _K, _LOADED = {}, {}, [False]
 DIVSEG = {'dividend', 'dividends', 'dividendos', 'dividende', 'dividendi', 'dividendes', 'dividen', 'co-tuc', 'temettu',
           'temettuler', 'haitou', 'baedang', 'baedanggeum'}
 
@@ -56,9 +56,7 @@ def load(sd):
                 t = os.path.basename(m.name)[:-5]
                 if t in _D:
                     try:
-                        j = json.load(tf.extractfile(m))
-                        _K[t] = j.get('dates') or {}
-                        _S[t] = (j.get('stats') or {}).get('lastdiv')
+                        _K[t] = json.load(tf.extractfile(m)).get('dates') or {}
                     except Exception:
                         pass
     print('divhist: payment histories', len(_D), 'with dates', len(_K))
@@ -86,16 +84,6 @@ def facts(t, sd=None, today=None):
             continue
         clean.append((d, a))
     pays = clean
-    # Yahoo's chart events round recent amounts to 3 decimals (AT&T 0.2775 -> 0.278). keystats keeps the latest dividend at
-    # full precision: when it rounds to the latest amount, use it for the run of equal payments at the end.
-    ld = _S.get(t)
-    a0 = pays[-1][1]
-    if (ld and abs(a0 * 1000 - round(a0 * 1000)) < 1e-6 and 1e-7 < abs(ld - a0) <= 0.00051
-            and abs(ld * 1000 - round(ld * 1000)) > 1e-6):
-        i = len(pays) - 1
-        while i >= 0 and abs(pays[i][1] - a0) < 1e-9:
-            pays[i] = (pays[i][0], round(ld, 6))
-            i -= 1
     reg = []
     for i, (d, a) in enumerate(pays):
         prev = pays[i - 1][1] if i else None

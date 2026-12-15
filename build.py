@@ -833,6 +833,44 @@ def dr_ratio(facts):
     return float(v) if v and 1 < v <= 10000 else None
 
 
+
+DPS_TAGS = ("CommonStockDividendsPerShareDeclared", "CommonStockDividendsPerShareCashPaid")
+
+
+def dps_quarters(facts):
+    """Dividend per share of each quarter as the company tags it (fourth quarter = year minus the first three), newest 24:
+    [[start, end, value], ...] or None. Yahoo rounds recent payments to 3 decimals (AT&T 0.2775 shown as 0.278, about 100
+    payers); tools/divhist.py puts the exact amount back when it rounds to Yahoo's."""
+    g = facts.get("us-gaap", {})
+    for tag in DPS_TAGS:
+        q, yr = {}, {}
+        for f in ((g.get(tag) or {}).get("units", {}) or {}).get("USD/shares") or []:
+            s0, e0, v = f.get("start"), f.get("end"), f.get("val")
+            if not (s0 and e0 and isinstance(v, (int, float)) and 0 < v < 1000):
+                continue
+            n = days(s0, e0)
+            if 80 <= n <= 100:
+                q[(s0, e0)] = v
+            elif 350 <= n <= 380:
+                yr[(s0, e0)] = v
+        for (s0, e0), v in yr.items():
+            inside = sorted(k for k in q if k[0] >= s0 and k[1] <= e0)
+            if len(inside) == 3 and inside[-1][1] < e0 and not any(k[1] == e0 for k in q):
+                v4 = round(v - sum(q[k] for k in inside), 6)
+                if v4 > 0:
+                    q[((dt.date.fromisoformat(inside[-1][1]) + dt.timedelta(days=1)).isoformat(), e0)] = v4
+        if q:
+            return [[a, b, q[(a, b)]] for a, b in sorted(q)][-24:]
+    return None
+
+
+def _dps_safe(facts):
+    try:
+        return dps_quarters(facts)
+    except Exception as ex:   # an odd filing must never cost the company its record
+        log("dps_q skipped:", ex)
+        return None
+
 def customer_funds(facts):
     """[{end: balance}] per tag of money held for customers (Mercado Pago wallets, broker cash). Its growth runs
     through operating cash flow but belongs to the customers, so free cash flow excludes the change (MELI: CFO
@@ -1282,6 +1320,7 @@ def build_company(cik, entry, facts):
         "currency": "USD", "reported_currency": meta.get("currency", "USD"),
         "foreign": bool((meta.get("forms") or set()) & {"20-F", "20-F/A", "40-F", "40-F/A"}),
         "dr_ratio": dr_ratio(facts),
+        "dps_q": _dps_safe(facts),
         "fx_approx": bool(meta.get("fx_approx")), "source": "SEC EDGAR XBRL (companyfacts)",
         "revenue_scaled": bool(meta.get("revenue_scaled")) or None,
         "cfo_dropped": (meta.get("cfo_dropped") or None),

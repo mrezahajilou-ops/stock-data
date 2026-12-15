@@ -23,7 +23,7 @@ import tarfile
 
 import page_extra
 
-_D, _K, _LOADED = {}, {}, [False]
+_D, _K, _LOADED, _SD = {}, {}, [False], [None]
 DIVSEG = {'dividend', 'dividends', 'dividendos', 'dividende', 'dividendi', 'dividendes', 'dividen', 'co-tuc', 'temettu',
           'temettuler', 'haitou', 'baedang', 'baedanggeum'}
 
@@ -38,6 +38,7 @@ def _archive(sd, branch):
 
 
 def load(sd):
+    _SD[0] = _SD[0] or sd
     if _LOADED[0]:
         return
     _LOADED[0] = True
@@ -62,6 +63,30 @@ def load(sd):
     print('divhist: payment histories', len(_D), 'with dates', len(_K))
 
 
+def _exact(t, pays, splits, sd):
+    """Yahoo rounds recent amounts to 3 decimals (AT&T 0.2775 -> 0.278). The SEC build keeps each quarter's dividend per
+    share as the company tags it (data/stocks/<T>.json "dps_q"): a payment after the last split whose 3-decimal amount is
+    that exact figure rounded takes the exact figure. Nothing else changes."""
+    sd = sd or _SD[0]
+    try:
+        q = json.load(open(os.path.join(sd, 'data', 'stocks', t + '.json'))).get('dps_q') if sd else None
+    except Exception:
+        q = None
+    if not q:
+        return pays
+    last_split = max((dt.date.fromisoformat(d) for d, r in splits), default=dt.date(1900, 1, 1))
+    exact = [(dt.date.fromisoformat(e), v) for s0, e, v in q if abs(v * 1000 - round(v * 1000)) > 1e-6]
+    out = []
+    for d, a in pays:
+        if d > last_split and abs(a * 1000 - round(a * 1000)) < 1e-6:
+            for e, v in exact:
+                if -120 <= (d - e).days <= 200 and int(v * 1000 + 0.5 + 1e-9) / 1000.0 == round(a, 3):
+                    a = round(v, 6)
+                    break
+        out.append((d, a))
+    return out
+
+
 def facts(t, sd=None, today=None):
     """Numbers for one company, or None. Specials (a payment above 2.5x the median of its year's payments, or above 2.5x
     the previous regular payment) are kept in the payment list but left out of the yearly rate and the streak."""
@@ -84,6 +109,7 @@ def facts(t, sd=None, today=None):
             continue
         clean.append((d, a))
     pays = clean
+    pays = _exact(t, pays, x.get('splits') or [], sd)
     reg = []
     for i, (d, a) in enumerate(pays):
         prev = pays[i - 1][1] if i else None

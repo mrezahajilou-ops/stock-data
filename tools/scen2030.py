@@ -203,6 +203,7 @@ def short_name(d):
     n = (d.get('name') or d.get('ticker') or '').strip()
     n = re.sub(r'\s*\(.*?\)\s*$', '', n)
     m = SUFFIX.sub('', n).strip(' ,.')
+    m = re.sub(r'\s*&\s*$', '', m).strip(' ,.')   # "JPMorgan Chase & Co." -> "JPMorgan Chase", not "JPMorgan Chase &"
     return m or n
 
 

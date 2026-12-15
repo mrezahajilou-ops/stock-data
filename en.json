@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "us-ppi-nov-dec15",
+   "t": "2026-12-15T13:30:00Z",
+   "text": "US November PPI -0.1% m/m (as expected), +5.7% y/y; goods -1.4% as energy fell 6.8% and gasoline 15.6%; services +0.5%; PPI ex food, energy and trade +0.4%.",
+   "src": "BLS via Bloomingbit",
+   "url": "https://en.bloomingbit.io/feed/news/126644"
+  },
+  {
+   "id": "empire-state-dec-dec15",
+   "t": "2026-12-15T13:30:00Z",
+   "text": "NY Fed Empire State manufacturing index rises to 15.9 in December from 7.8 in November.",
+   "src": "New York Fed via Stock Analysis",
+   "url": "https://stockanalysis.com/news/empire-state-manufacturing-index-december-2026/"
+  },
+  {
    "id": "futures-rebound-orcl-reuters-dec15",
    "t": "2026-12-15T11:50:00Z",
    "text": "Wall St futures rebound as $ORCL results ease AI nerves: Oracle +1.8% premarket after $42B in new contracts incl. Google and Meta; $NET +4.5% on its $8.6B AI deal; $MSFT +0.5%, $GOOGL +0.9%.",
@@ -3452,5 +3466,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-15T12:45:31Z"
+ "updated": "2026-12-15T13:41:03Z"
 }

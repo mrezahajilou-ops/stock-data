@@ -184,12 +184,27 @@ except Exception:
     pass
 
 
+# sites whose build ends with numloc.tree(): they turn English numbers into the local form themselves, and would read a
+# local 0,278 as the English thousands 0,278 -> 0.278. Give them English numbers.
+NUMLOC = {'de', 'pt', 'it', 'fr', 'id', 'vi'}
+
+
+def _pct(c, lang):
+    s = '%.1f' % (abs(c) * 100)
+    sg = '+' if c >= 0 else '−'
+    if T.get(lang, {}).get('pct_before'):
+        return sg + '%' + s
+    return sg + s + '%'
+
+
 def _money(v, cur, lang):
     s = ('%.4f' % v).rstrip('0')
     if s.endswith('.'):
         s += '00'
     elif len(s.split('.')[1]) == 1:
         s += '0'
+    if lang in NUMLOC:
+        return {'USD': '$'}.get(cur, cur + ' ') + s
     if lang not in ('en', 'ja', 'ko', 'ar') and lang in T and T[lang].get('dec') == ',':
         s = s.replace('.', ',')
     sym = {'USD': '$'}.get(cur, cur + ' ')
@@ -228,7 +243,7 @@ def block(f, nm, lang='en'):
         lab = w['part'].format(y=y) if y >= dt.date.today().year else str(y)
         sp = (' <small>(%s)</small>' % w['spec'].format(a=m(v['special']))) if v['special'] else ''
         rows.append('<tr><th>%s</th><td>%s%s</td><td>%s</td><td>%d</td></tr>' % (
-            lab, m(v['total']), sp, ('%s%.1f%%' % ('+' if chg >= 0 else '−', abs(chg) * 100)) if chg is not None else '—', v['n']))
+            lab, m(v['total']), sp, _pct(chg, lang) if chg is not None else '—', v['n']))
     head = '<tr><th>%s</th><th>%s</th><th>%s</th><th>%s</th></tr>' % (w['y'], w['tot'], w['chg'], w['n'])
     show, rest = rows[:15], rows[15:]
     ytab = '<div class="tw"><table><thead>%s</thead><tbody>%s</tbody></table></div>' % (head, ''.join(show))
@@ -240,7 +255,7 @@ def block(f, nm, lang='en'):
     for i, (d, a, sp) in enumerate(last12):
         nxt = last12[i + 1] if i + 1 < len(last12) else None
         chg = (a / nxt[1] - 1) if (nxt and nxt[1] and not sp and not nxt[2]) else None
-        prow.append('<tr><td>%s</td><td>%s</td><td>%s</td></tr>' % (D(d), m(a), ('%s%.1f%%' % ('+' if chg >= 0 else '−', abs(chg) * 100)) if chg else '—'))
+        prow.append('<tr><td>%s</td><td>%s</td><td>%s</td></tr>' % (D(d), m(a), _pct(chg, lang) if chg else '—'))
     ptab = '<div class="tw"><table><thead><tr><th>%s</th><th>%s</th><th>%s</th></tr></thead><tbody>%s</tbody></table></div>' % (
         w['exd'], w['amt'], w['chg'], ''.join(prow))
     sp = ', '.join('%s %s' % (D(dt.date.fromisoformat(d)), r.replace('.0', '')) for d, r in f['splits']) or w['nosplit']

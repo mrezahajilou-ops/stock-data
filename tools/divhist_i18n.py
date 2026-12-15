@@ -22,7 +22,7 @@ def _dmy(lang, sep=' '):
 
 
 T = {
- 'es': dict(dec=',', datefmt=_dmy('es'),
+ 'es': dict(datefmt=_dmy('es'),   # bolsacondor writes $1.14 / 4.93% like the rest of the site
             h='Todos los dividendos pagados desde {first}', streak='Años subiendo el dividendo', streak_v='{n} seguidos (desde {y})',
             streak_cap='al menos {n} seguidos (revisamos hasta 1995)', streak_0='sin racha continua',
             paid_cap='al menos {n} (nuestros datos continuos empiezan en {y})', paid='Años pagando sin interrupción', nex='Próxima fecha ex-dividendo', npay='Próxima fecha de pago', last='Último pago', unk='aún no anunciada',
@@ -87,7 +87,7 @@ T = {
             q2='Quelle est la prochaine date de détachement du dividende de {nm} ?', a2='Le {d}. Il faut détenir les actions avant cette date pour toucher le prochain dividende{p}.', a2p=', versé le {d}',
             a2u='La prochaine date de détachement n’est pas encore annoncée. Le dernier versement était de {a} par action, détaché le {d}.',
             q3='Depuis quand {nm} verse-t-il un dividende ?', a3='Nos données commencent par un versement le {d} ; {n} versements au total depuis.', nosplit='aucune'),
- 'tr': dict(dec=',', datefmt=_dmy('tr'),
+ 'tr': dict(datefmt=_dmy('tr'), pct_before=True,   # borsakartal writes $1.14 / +%0.0 like the rest of the site
             h='{first} yılından bu yana tüm temettü ödemeleri', streak='Temettü artırılan yıl', streak_v='üst üste {n} yıl ({y} yılından beri)',
             streak_cap='üst üste en az {n} yıl (1995’e kadar kontrol ediyoruz)', streak_0='kesintisiz seri yok',
             paid_cap='en az {n} (kesintisiz kayıtlarımız {y} yılında başlıyor)', paid='Kesintisiz ödeme yapılan yıl', nex='Sonraki temettü kesim (hak düşüm) tarihi', npay='Sonraki ödeme tarihi', last='Son ödeme', unk='henüz açıklanmadı',

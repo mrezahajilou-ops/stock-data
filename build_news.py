@@ -1895,9 +1895,37 @@ def anthropic_price_targets_dec_2026_article():
                     ('چرا تحلیل‌ها از ۱۴ دسامبر شروع شد؟', 'بانک‌هایی که عرضه‌ی اولیه را مدیریت می‌کنند، فقط پس از یک دوره‌ی سکوت اجازه‌ی انتشار تحلیل دارند. آنتروپیک از ۱۹ نوامبر در نزدک معامله می‌شود.')],
                 links=[('/blogs/news/anthropic-stock-ant', 'سهم آنتروپیک'), ('/blogs/news/anthropic-lock-up-december-15-2026', 'پایان قفل سهام آنتروپیک'), ('/blogs/news/cloudflare-ai-deal-december-2026', 'قرارداد هوش مصنوعی کلودفلر')])
 
+def micron_preview_dec_2026_article():
+    """Micron FQ1 2027 earnings preview (Farsi, 15 Dec 2026); facts as in stockanaliz stocks__mu__earnings.json."""
+    rows = [('درآمد', '۶۱٫۵ میلیارد دلار، با ۱٫۵ میلیارد بیشتر یا کمتر'),
+            ('سود تعدیل‌شده‌ی هر سهم', '۳۸٫۱۵ دلار، با ۱ دلار بیشتر یا کمتر'),
+            ('حاشیه‌ی سود ناخالص تعدیل‌شده', 'حدود ۸۶٫۲۵ درصد'),
+            ('هزینه‌ی سرمایه‌ای', 'حدود ۱۱٫۵ میلیارد دلار در این فصل و حدود ۲۵ میلیارد دلار در نیمه‌ی اول سال مالی')]
+    tb = ('<table><thead><tr><th>بند</th><th>پیش‌بینی شرکت برای این فصل</th></tr></thead><tbody>'
+          + ''.join('<tr><td>%s</td><td>%s</td></tr>' % r for r in rows) + '</tbody></table>')
+    body = ('<p class="upd">۲۴ آذر ۱۴۰۵ (۱۵ دسامبر ۲۰۲۶)</p>'
+     '<p><b><a href="/pages/stocks/mu">مایکرون</a>، بزرگ‌ترین سازنده‌ی آمریکایی تراشه‌های حافظه، نتایج فصل اول سال مالی ۲۰۲۷ خود (از اوایل سپتامبر تا اوایل دسامبر ۲۰۲۶) را پنجشنبه ۱۷ دسامبر ۲۰۲۶ پس از بسته شدن بازار آمریکا منتشر می‌کند.</b> '
+     'تماس کنفرانسی با تحلیلگران ساعت چهار و نیم بعدازظهر به وقت نیویورک شروع می‌شود. مایکرون این تاریخ را ۱۹ نوامبر تأیید کرده بود.</p>'
+     '<h2>مایکرون برای این فصل چه پیش‌بینی کرده است؟</h2>' + tb +
+     '<h2>مقایسه با فصل قبل و انتظار تحلیلگران</h2>'
+     '<p>درآمد فصل قبل ۵۴٫۲۳ میلیارد دلار بود، ۳۷۹ درصد بیشتر از یک سال پیش؛ سود تعدیل‌شده‌ی هر سهم ۳۳٫۴۲ دلار و حاشیه‌ی سود ناخالص تعدیل‌شده ۸۷ درصد بود. به گفته‌ی مایکرون، حدود ۱ میلیارد دلار هزینه‌ی اضافه (پاداش کارکنان و هزینه‌ی راه‌اندازی ظرفیت تازه) بر این فصل فشار می‌آورد و شرکت آن را پایین‌ترین نقطه‌ی حاشیه‌ی سود در سال مالی ۲۰۲۷ دانسته است.</p>'
+     '<p>میانگین انتظار تحلیلگران درآمدی حدود ۶۲ میلیارد دلار و سود تعدیل‌شده‌ی حدود ۳۸٫۳۰ دلار برای هر سهم است. پشت این عددها قیمت تراشه‌های حافظه است: طبق گزارش‌های مایکرون، میانگین قیمت حافظه‌ی دی‌رم در نه ماه اول سال مالی ۲۰۲۶ حدود ۱۴۰ درصد بالاتر از یک سال قبل بود و تقاضای سرورهای هوش مصنوعی آن را بالا برد. در کل سال مالی ۲۰۲۶ درآمد مایکرون ۱۳۳٫۱۹ میلیارد دلار و سود تعدیل‌شده‌ی هر سهم ۷۵٫۵۲ دلار بود.</p>'
+     '<p class="dis">این مطلب فقط برای اطلاع‌رسانی است و توصیه‌ی خرید یا فروش نیست.</p>')
+    return dict(handle='micron-earnings-preview-december-2026', date='2026-12-15T19:40:00Z', tags=['مایکرون', 'گزارش فصلی', 'خبر'],
+                title='گزارش فصلی مایکرون در ۱۷ دسامبر: پیش‌بینی شرکت و انتظار تحلیلگران',
+                seo_title='گزارش فصلی مایکرون ۱۷ دسامبر | پیش‌بینی درآمد و سود',
+                seo_desc='مایکرون نتایج فصل اول سال مالی ۲۰۲۷ را پنجشنبه ۱۷ دسامبر پس از بسته شدن بازار منتشر می‌کند. پیش‌بینی درآمد، سود و حاشیه‌ی سود، و میانگین انتظار تحلیلگران.',
+                body=body,
+                src=[('گوترید: تاریخ گزارش و پیش‌بینی درآمد مایکرون', 'https://www.heygotrade.com/en/news/micron-earnings-preview-revenue-guidance/'),
+                     ('تیپ‌رنکس و آلفا استریت: میانگین انتظار تحلیلگران', 'https://news.alphastreet.com/micron-technology-mu-q1-2027-preview-eps-est-38-32-reports-december-17/')],
+                qa=[('مایکرون نتایج فصلی را کی منتشر می‌کند؟', 'پنجشنبه ۱۷ دسامبر ۲۰۲۶ پس از بسته شدن بازار آمریکا؛ تماس کنفرانسی ساعت چهار و نیم بعدازظهر به وقت نیویورک است.'),
+                    ('پیش‌بینی مایکرون برای این فصل چیست؟', 'درآمد ۶۱٫۵ میلیارد دلار با ۱٫۵ میلیارد بیشتر یا کمتر، سود تعدیل‌شده‌ی ۳۸٫۱۵ دلار برای هر سهم با ۱ دلار بیشتر یا کمتر، و حاشیه‌ی سود ناخالص تعدیل‌شده‌ی حدود ۸۶٫۲۵ درصد.'),
+                    ('تحلیلگران چه انتظاری دارند؟', 'به‌طور میانگین درآمدی حدود ۶۲ میلیارد دلار و سود تعدیل‌شده‌ی حدود ۳۸٫۳۰ دلار برای هر سهم.')],
+                links=[('/pages/stocks/mu', 'تحلیل سهام مایکرون'), ('/blogs/news/oracle-earnings-results-december-2026', 'نتایج فصلی اوراکل'), ('/blogs/news/cloudflare-ai-deal-december-2026', 'قرارداد هوش مصنوعی کلودفلر')])
+
 def main():
     arts = []
-    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article()) if x]:
+    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article()) if x]:
         src = ''
         if a['src']:
             src = '<h2>منابع</h2><ul>' + ''.join('<li><a href="%s" rel="noopener nofollow" target="_blank">%s</a></li>' % (u, t) for t, u in a['src']) + '</ul>'

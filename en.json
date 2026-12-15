@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "nvda-ticks-up-dec15",
+   "t": "2026-12-15T14:50:00Z",
+   "text": "$NVDA up 0.8% early, a day after its lowest close since May 2025, despite reports it halted some China shipments.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html"
+  },
+  {
+   "id": "us-open-cnbc-dec15",
+   "t": "2026-12-15T14:40:00Z",
+   "text": "Stocks open higher as tech rebounds: Nasdaq +0.9%, S&P 500 +0.5%, Dow +113 points (0.2%); $ORCL +7% after its earnings beat and guidance.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+  },
+  {
    "id": "us-open-dec15",
    "t": "2026-12-15T14:31:00Z",
    "text": "US stocks open higher: Nasdaq +0.9% as $ORCL rises after its beat and investors digest a -0.1% November PPI; bitcoin gives up its December gains.",
@@ -3473,5 +3487,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-15T14:35:43Z"
+ "updated": "2026-12-15T15:00:40Z"
 }

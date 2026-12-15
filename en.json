@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "id": "europe-open-dec15",
+   "t": "2026-12-15T10:06:00Z",
+   "text": "Europe slips on tech and banks: STOXX 600 -0.4% to 639.58 by 10:06 GMT ahead of this week's ECB decision.",
+   "src": "Reuters",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-open-lower-tech-082326480.html"
+  },
+  {
+   "id": "us-futures-tue-dec15",
+   "t": "2026-12-15T10:00:00Z",
+   "text": "US futures rise ahead of PPI as $ORCL climbs premarket: Dow futures +0.5%, S&P 500 futures +0.6%, Nasdaq-100 futures +0.6%; bitcoin gives up its December gains.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+  },
+  {
+   "id": "asia-close-dec15",
+   "t": "2026-12-15T07:30:00Z",
+   "text": "Asia slides on AI selling: Kospi -4.3% to 4,911.69 as Samsung Electronics plunges 4.5%; Nikkei 225 -1.1% to 58,061.26; Taiex -2.5%; ASX 200 -0.3% to 8,843.10.",
+   "src": "AP",
+   "url": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+  },
+  {
+   "id": "nvda-halts-china-shipments-dec15",
+   "t": "2026-12-15T05:09:00Z",
+   "text": "$NVDA has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, including the L20, RTX Pro 5000 and RTX Pro 6000D, sources say — a reversal of its China sales strategy.",
+   "src": "Reuters via CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+  },
+  {
    "id": "asia-open-dec15",
    "t": "2026-12-15T00:20:00Z",
    "text": "Asia opens lower Tuesday: Nikkei 225 -0.81%, Topix -0.45%, Kospi -1.35%, ASX 200 -0.50%.",
@@ -27,6 +55,13 @@
    "text": "$ORCL guides Q3 revenue growth of 36%–40% in USD, cloud revenue growth of 75%–81%, and non-GAAP EPS of $2.03–$2.11.",
    "src": "TipRanks",
    "url": "https://www.tipranks.com/news/oracle-stock-orcl-jumps-after-q2-earnings-impress-investors"
+  },
+  {
+   "id": "net-8-6b-ai-deal-dec14",
+   "t": "2026-12-14T21:30:00Z",
+   "text": "$NET signs a seven-year, $8.6B+ agreement with an unnamed leading US AI company ($7.9B CPU compute + $750M+ cloud services) and raises its revenue outlook; shares rose more than 3% after hours.",
+   "src": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044"
   },
   {
    "id": "orcl-ah-oci-146-dec14",
@@ -3389,5 +3424,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-15T00:30:38Z"
+ "updated": "2026-12-15T11:00:44Z"
 }

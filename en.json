@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "asia-open-dec15",
+   "t": "2026-12-15T00:20:00Z",
+   "text": "Asia opens lower Tuesday: Nikkei 225 -0.81%, Topix -0.45%, Kospi -1.35%, ASX 200 -0.50%.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+  },
+  {
+   "id": "futures-night-orcl-dec14",
+   "t": "2026-12-15T00:15:00Z",
+   "text": "US futures rise after $ORCL beat: Dow futures +102 points (0.2%), S&P 500 futures +0.4%, Nasdaq-100 futures +0.5%, ahead of Tuesday's wholesale inflation (PPI) report.",
+   "src": "CNBC",
+   "url": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+  },
+  {
    "id": "orcl-capex-fcf-dec14",
    "t": "2026-12-14T22:15:00Z",
    "text": "$ORCL rises 4.3% in extended trading; Q2 capex was $30.83B and free cash flow was -$24.4B, while Oracle reaffirmed its $90B–$95B fiscal 2027 capex guidance.",
@@ -3375,5 +3389,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-14T22:30:40Z"
+ "updated": "2026-12-15T00:30:38Z"
 }

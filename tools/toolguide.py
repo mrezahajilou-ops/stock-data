@@ -34,6 +34,7 @@ def _num(v, dec, loc):
     return s
 
 
+MONTHS_ES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 MONTHS_EN = "January February March April May June July August September October November December".split()
 
 
@@ -43,6 +44,9 @@ def _d(s, loc, day=True):
         y, m = int(s[:4]), int(s[5:7])
         if loc.startswith("en"):
             return ("%s %d, %d" % (MONTHS_EN[m - 1], int(s[8:10]), y)) if day and len(s) >= 10 else "%s %d" % (MONTHS_EN[m - 1], y)
+        if loc.startswith("es"):
+            mn = MONTHS_ES[m - 1]
+            return ("%d de %s de %d" % (int(s[8:10]), mn, y)) if day and len(s) >= 10 else "%s de %d" % (mn, y)
     except Exception:
         pass
     return s

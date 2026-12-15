@@ -53,8 +53,8 @@ def apply(url, doc, cdir, seg=None):
         return doc
     if x.get('until') and str(datetime.date.today()) > x['until']:
         return doc
-    if x.get('title') or x.get('desc'):
-        doc = meta(doc, x.get('title'), x.get('desc'))
+    if (x.get('title') or x.get('desc')) and not (x.get('title_until') and str(datetime.date.today()) > x['title_until']):
+        doc = meta(doc, x.get('title'), x.get('desc'))   # title_until: a dated title expires before the page's other additions
     if not (x.get('html') or x.get('qa')):
         return doc
     return insert(doc, x, url)

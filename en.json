@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "futures-rebound-orcl-reuters-dec15",
+   "t": "2026-12-15T11:50:00Z",
+   "text": "Wall St futures rebound as $ORCL results ease AI nerves: Oracle +1.8% premarket after $42B in new contracts incl. Google and Meta; $NET +4.5% on its $8.6B AI deal; $MSFT +0.5%, $GOOGL +0.9%.",
+   "src": "Reuters",
+   "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039"
+  },
+  {
    "id": "btc-below-44k-dollar-dec15",
    "t": "2026-12-15T11:20:00Z",
    "text": "Bitcoin slipped below $44,000 as the dollar's rally continues, then rebounded to about $45,400 (-3.13% on the day).",
@@ -27,6 +34,13 @@
    "text": "Asia slides on AI selling: Kospi -4.3% to 4,911.69 as Samsung Electronics plunges 4.5%; Nikkei 225 -1.1% to 58,061.26; Taiex -2.5%; ASX 200 -0.3% to 8,843.10.",
    "src": "AP",
    "url": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+  },
+  {
+   "id": "nvda-amzn-364-day-terms-dec15",
+   "t": "2026-12-15T06:55:00Z",
+   "text": "$NVDA gives $AMZN up to 364 days to pay for its most advanced GPUs, and $META a 90-day payment window, the FT reports.",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says"
   },
   {
    "id": "nvda-halts-china-shipments-dec15",
@@ -3431,5 +3445,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-15T11:30:44Z"
+ "updated": "2026-12-15T12:00:45Z"
 }

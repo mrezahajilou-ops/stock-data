@@ -1860,9 +1860,44 @@ def cloudflare_deal_dec_2026_article():
                     ('درآمد این قرارداد از کی شروع می‌شود؟', 'از ۲۰۲۷ و هم‌زمان با تحویل توان پردازشی: حدود ۴۵ درصد تا پایان ژوئن و بقیه تا پایان سال. به گفته‌ی شرکت، پیش‌بینی ۲۰۲۶ تقریباً تغییری نمی‌کند.')],
                 links=[('/pages/stocks/net', 'تحلیل سهام کلودفلر'), ('/blogs/news/oracle-earnings-results-december-2026', 'نتایج فصلی اوراکل'), ('/pages/stocks/nvda', 'تحلیل سهام انویدیا')])
 
+def anthropic_price_targets_dec_2026_article():
+    """Anthropic analyst price targets after the IPO quiet period (Farsi, 15 Dec 2026). Facts as in /home/claude/work/news/antpt_1215.py."""
+    banks = [('سیتی‌گروپ', '۱۸۵'), ('جی‌پی مورگان', '۱۷۵'), ('مورگان استنلی', '۱۷۵'), ('تی‌دی کوئن', '۱۷۵'), ('دویچه بانک', '۱۷۰'), ('جفریز', '۱۶۵'),
+             ('گلدمن ساکس', '۱۶۴'), ('کانتور فیتزجرالد', '۱۶۰'), ('اورکور', '۱۶۰'), ('یو‌بی‌اس', '۱۶۰'), ('آر‌بی‌سی', '۱۵۴'),
+             ('بی‌ام‌او', '۱۵۰'), ('ولز فارگو', '۱۵۰'), ('بارکلیز', '۱۴۸'), ('میزوهو', '۱۴۵'), ('روزنبلات', '۱۴۵'), ('برنستاین سوسیته ژنرال', '۱۴۰')]
+    tb = ('<table><thead><tr><th>بانک</th><th>قیمت هدف</th></tr></thead><tbody>'
+          + ''.join('<tr><td>%s</td><td>%s دلار</td></tr>' % r for r in banks) + '</tbody></table>')
+    body = ('<p class="upd">۲۴ آذر ۱۴۰۵ (۱۵ دسامبر ۲۰۲۶)</p>'
+     '<p><b>دوشنبه ۱۴ دسامبر، دوره‌ی سکوت پس از عرضه‌ی اولیه‌ی <a href="/blogs/news/anthropic-stock-ant">آنتروپیک</a> تمام شد و بانک‌هایی که عرضه را مدیریت کرده بودند، نخستین تحلیل‌هایشان را منتشر کردند.</b> '
+     'به گزارش یاهو فایننس، آن روز ۲۲ توصیه‌ی خرید یا هم‌ارز آن صادر شد و هیچ توصیه‌ی فروشی نبود. ۱۷ قیمت هدفی که با نام بانک اعلام شده، از ۱۴۰ دلار (برنستاین سوسیته ژنرال) تا ۱۸۵ دلار (سیتی‌گروپ) است و میانگینشان حدود ۱۶۰ دلار.</p>'
+     '<p>سهم جمعه روی ۱۲۱٫۶۴ دلار بسته شده بود. دوشنبه پیش از بازگشایی حدود ۴ درصد افت کرد و به ۱۱۶٫۶۶ دلار رسید، اما در طول معاملات تا ۴٫۸ درصد بالا رفت و به ۱۲۷٫۴۶ دلار رسید. سه‌شنبه، نخستین روزی که تا ۳۰۳ میلیون سهم دیگر قابل فروش شد، سهم نزدیک ظهر به وقت نیویورک حدود ۱۲۹٫۹۰ دلار معامله می‌شد.</p>'
+     '<h2>همه‌ی قیمت‌های هدف ۱۴ دسامبر</h2>' + tb +
+     '<p>همه‌ی بانک‌های این جدول توصیه‌ی خرید یا هم‌ارز آن داده‌اند. میانگین و میانه‌ی این ۱۷ قیمت هدف هر دو حدود ۱۶۰ دلار است (محاسبه‌ی ما).</p>'
+     '<h2>بانک‌ها روی چه چیزی تأکید می‌کنند؟</h2>'
+     '<p>میزوهو کیفیت مدل‌های هوش مصنوعی، پایگاه مشتریان سازمانی و استفاده‌ی کارآمد از توان پردازشی را نقطه‌ی قوت می‌داند و به برتری در برنامه‌نویسی و عامل‌های هوش مصنوعی که خودشان کار می‌کنند و برنامه‌های خود شرکت اشاره می‌کند. مورگان استنلی آنتروپیک را سهم برگزیده‌ی اول خود اعلام کرد. جفریز به گسترش استفاده در شرکت‌ها و رشد اشاره دارد. بارکلیز ریسک‌ها را هم برمی‌شمارد: کندتر شدن فراگیری هوش مصنوعی، تأخیر در مراکز داده‌ی تازه و تعهدهای سنگین زیرساختی.</p>'
+     '<h2>همه از دوشنبه شروع نکردند</h2>'
+     '<p>چند مؤسسه که در عرضه‌ی اولیه نقشی نداشتند، در نوامبر نظر داده بودند و دامنه‌ی نظرشان بسیار بازتر بود: به گزارش اینوستینگ، از یک توصیه‌ی نگه‌داری با قیمت هدف ۹۰ دلار (۳۰ نوامبر) تا توصیه‌ی خرید آرته با قیمت هدف ۳۰۰ دلار (۲۵ نوامبر).</p>'
+     '<h2>تاریخ‌های بعدی</h2>'
+     '<p>محدودیت فروش سهام سهامداران قدیمی مرحله‌به‌مرحله برداشته می‌شود: ۵ ژانویه تا ۳۰۳ میلیون سهم، و ۱۹ ژانویه و ۲ فوریه هر بار تا ۳۵۳ میلیون سهم. آنتروپیک پیش از بازگشایی ۲۱ دسامبر وارد شاخص نزدک ۱۰۰ می‌شود. بیشتر بخوانید: <a href="/blogs/news/anthropic-lock-up-december-15-2026">پایان دوره‌ی قفل سهام آنتروپیک</a>.</p>'
+     '<p class="dis">قیمت‌های هدف نظر بانک‌هاست، نه پیش‌بینی سهام آنالیز. این مطلب فقط برای اطلاع‌رسانی است و توصیه‌ی خرید یا فروش نیست.</p>')
+    return dict(handle='anthropic-price-targets-december-2026', date='2026-12-15T17:55:00Z', tags=['آنتروپیک', 'قیمت هدف', 'خبر'],
+                title='قیمت هدف سهم آنتروپیک: ۱۷ بانک وال‌استریت، از ۱۴۰ تا ۱۸۵ دلار',
+                seo_title='قیمت هدف سهم آنتروپیک از نگاه ۱۷ بانک | از ۱۴۰ تا ۱۸۵ دلار',
+                seo_desc='با پایان دوره‌ی سکوت پس از عرضه‌ی اولیه، بانک‌ها پوشش سهم آنتروپیک را شروع کردند و همه توصیه‌ی خرید یا هم‌ارز آن دادند. همه‌ی ۱۷ قیمت هدف در یک جدول.',
+                body=body,
+                src=[('اینوستینگ: میزوهو با قیمت هدف ۱۴۵ دلار', 'https://www.investing.com/news/analyst-ratings/mizuho-initiates-anthropic-stock-with-outperform-sets-145-target-93CH-5084698'),
+                     ('یاهو فایننس: ۲۲ توصیه‌ی خرید برای آنتروپیک', 'https://finance.yahoo.com/technology/ai/articles/anthropic-receives-22-buy-ratings-112423495.html'),
+                     ('بنزینگا: چرا سهم آنتروپیک دوشنبه بالا رفت', 'https://www.benzinga.com/markets/tech/26/12/64123139/why-is-anthropic-stock-gaining-monday'),
+                     ('چیپ دیسپچ: ۱۴ بانک و قیمت هدف تا ۱۸۵ دلار', 'https://chipdispatch.com/articles/14-wall-street-banks-launch-anthropic-at-buy-targets-reach-185')],
+                qa=[('قیمت هدف سهم آنتروپیک چقدر است؟', '۱۷ قیمت هدفی که ۱۴ دسامبر ۲۰۲۶ اعلام شد، از ۱۴۰ دلار (برنستاین سوسیته ژنرال) تا ۱۸۵ دلار (سیتی‌گروپ) است؛ میانگین و میانه‌ی آن‌ها حدود ۱۶۰ دلار است.'),
+                    ('بالاترین قیمت هدف را کدام بانک داده است؟', 'در میان تحلیل‌های ۱۴ دسامبر، سیتی‌گروپ با ۱۸۵ دلار؛ پس از آن جی‌پی مورگان، مورگان استنلی و تی‌دی کوئن هر کدام با ۱۷۵ دلار.'),
+                    ('آیا تحلیلگران خرید سهم آنتروپیک را توصیه می‌کنند؟', 'همه‌ی بانک‌هایی که ۱۴ دسامبر پوشش را شروع کردند، توصیه‌ی خرید یا هم‌ارز آن دادند. البته در نوامبر یک توصیه‌ی نگه‌داری با قیمت هدف ۹۰ دلار هم وجود داشت.'),
+                    ('چرا تحلیل‌ها از ۱۴ دسامبر شروع شد؟', 'بانک‌هایی که عرضه‌ی اولیه را مدیریت می‌کنند، فقط پس از یک دوره‌ی سکوت اجازه‌ی انتشار تحلیل دارند. آنتروپیک از ۱۹ نوامبر در نزدک معامله می‌شود.')],
+                links=[('/blogs/news/anthropic-stock-ant', 'سهم آنتروپیک'), ('/blogs/news/anthropic-lock-up-december-15-2026', 'پایان قفل سهام آنتروپیک'), ('/blogs/news/cloudflare-ai-deal-december-2026', 'قرارداد هوش مصنوعی کلودفلر')])
+
 def main():
     arts = []
-    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article()) if x]:
+    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article()) if x]:
         src = ''
         if a['src']:
             src = '<h2>منابع</h2><ul>' + ''.join('<li><a href="%s" rel="noopener nofollow" target="_blank">%s</a></li>' % (u, t) for t, u in a['src']) + '</ul>'

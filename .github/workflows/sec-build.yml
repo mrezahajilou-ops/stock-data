@@ -7,6 +7,10 @@ on:
     # fallback: GitHub sometimes drops a scheduled run (24 Nov 2026: no build after Monday's close, the stock pages kept
     # Friday's prices); this second slot builds only if no build has succeeded yet today
     - cron: "40 2 * * 2-6"
+    # more fallbacks: on Tue 15 Dec 2026 GitHub dropped BOTH slots above (no build from Saturday until a manual run at
+    # 15:54 UTC; sahamanaliz stock pages showed Friday's close). Same rule: build only if nothing has succeeded today.
+    - cron: "50 5 * * 2-6"
+    - cron: "40 12 * * 2-6"
   workflow_dispatch:
 
 permissions:
@@ -27,7 +31,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "${{ github.event.schedule }}" = "40 2 * * 2-6" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" != "20 0 * * 2-6" ]; then
             n=$(gh api "repos/${{ github.repository }}/actions/workflows/sec-build.yml/runs?created=>=$(date -u +%F)&status=success" --jq '.total_count' || echo 0)
             if [ "${n:-0}" -gt 0 ]; then echo "already built today"; echo "run=0" >> $GITHUB_OUTPUT; exit 0; fi
           fi

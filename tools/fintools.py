@@ -1183,10 +1183,17 @@ def build(sd, out, lang, chrome_html, flip, shell, write, site, monthly_url, sto
     suffix = (" | " + brand) if brand else ""
     for k in KEYS:
         b, js = PAGES[k](L, ctx)
-        body = f'<div id="rzr" dir="{dr}"><style>{css}</style>{chrome_html}{b}<script>(function(){{{pre}{js}}})();</script></div>'
+        try:   # full guide under the calculator (15 Dec 2026): stock-data/tools/toolguide.py, content/toolguide/<lang>.json
+            import sys as _s; _d = os.path.dirname(os.path.abspath(__file__))
+            if _d not in _s.path: _s.path.insert(0, _d)
+            import toolguide
+            g_html, g_ld = toolguide.guide(sd, lang, k, ctx, L, site)
+        except Exception as _ge:
+            print("toolguide failed:", k, _ge); g_html, g_ld = "", []
+        body = f'<div id="rzr" dir="{dr}"><style>{css}</style>{chrome_html}{b}{g_html}<script>(function(){{{pre}{js}}})();</script></div>'
         u = L["url_" + k]
         schema = [{"@context": "https://schema.org", "@type": "Dataset" if k == "sy" else "WebApplication", "name": L["n_" + k], "url": site + u,
-                   **({} if k == "sy" else {"applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}})}]
+                   **({} if k == "sy" else {"applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}})}] + g_ld
         write(u, shell(u, L["t_" + k] + suffix, L["m_" + k], body, feature, "", schema))
         bodies[u] = body; smap.append(u)
     # hub

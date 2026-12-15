@@ -1,0 +1,449 @@
+{
+ "_how": "How to use this calculator",
+ "_formula": "The formula",
+ "_example": "Worked example",
+ "_read": "How to read the result",
+ "_limits": "What this calculator does not include",
+ "_faq": "Frequently asked questions",
+ "_related": "Related calculators",
+ "_home": "Home",
+ "_updated": "Updated {date} · Built and checked by the Stock Analiz research team · Calculations run in your browser; nothing you type is stored.",
+ "sret": {
+  "how": [
+   "Type a US stock ticker (for example AAPL or KO) and pick when you would have bought, up to 10 years back.",
+   "Enter the amount: one purchase, or a monthly amount added along the way.",
+   "Read the result with dividends reinvested and on price alone, the yearly return (CAGR) and the worst fall along the way."
+  ],
+  "formula": "Total return = (final value − amount invested) ÷ amount invested<br>CAGR = (final value ÷ amount invested)<sup>1 ÷ years</sup> − 1",
+  "formula_p": [
+   "With dividends reinvested, each dividend buys more shares at that month's closing price, so later dividends are paid on more shares. That compounding is why the reinvested line pulls away from the price-only line over long periods.",
+   "Prices are monthly closes adjusted for stock splits, so a 4-for-1 split does not look like a 75% fall. Dividends are estimated from each fiscal year's cash dividends per share, paid as four equal quarterly amounts."
+  ],
+  "example": [
+   "Say a stock rises from $50 to $75 over 10 years and pays a 3% dividend each year. Price alone is a 50% gain. Reinvesting the dividends buys roughly 3% more shares every year, so after 10 years you own about 34% more shares, and the total gain is closer to 100% than 50%. Run any real ticker above to see its exact number."
+  ],
+  "read": [
+   "<b>Total return</b> is the whole gain on your money, dividends included.",
+   "<b>CAGR</b> (compound annual growth rate) is the steady yearly rate that would turn the same start into the same end. It is the fairest way to compare a 3-year and a 10-year result.",
+   "The gap between the two chart lines is what dividends added."
+  ],
+  "limits": [
+   "Taxes on dividends and on selling, and broker fees.",
+   "Spin-offs and special one-time dividends are not always reflected.",
+   "Past returns say nothing certain about future returns."
+  ],
+  "faq": [
+   [
+    "How do I calculate a stock's total return with dividends reinvested?",
+    "Start with the shares you bought, add the shares each dividend would have bought at that month's price, multiply the final share count by today's price, and compare that value with what you invested. This calculator does it month by month for up to 10 years."
+   ],
+   [
+    "What is the difference between total return and price return?",
+    "Price return counts only the change in the share price. Total return also counts dividends, which for many large US companies adds 1–4 percentage points a year."
+   ],
+   [
+    "What is CAGR in stocks?",
+    "The compound annual growth rate: the constant yearly return that turns your starting amount into the final amount over the same number of years."
+   ],
+   [
+    "Is the data adjusted for stock splits?",
+    "Yes. Prices are split-adjusted, so a split does not show up as a fall in value."
+   ]
+  ],
+  "related": [
+   "div",
+   "ci",
+   "avg",
+   "inf"
+  ]
+ },
+ "div": {
+  "how": [
+   "Enter a stock ticker to load its latest price and its dividends over the last 12 months, or type a yield yourself.",
+   "Enter how much you invest, or how many shares you own.",
+   "Read the yearly, quarterly and monthly income, and switch on reinvestment to see how the income grows over the years."
+  ],
+  "formula": "Dividend yield = annual dividend per share ÷ share price<br>Annual income = shares × annual dividend per share = amount invested × dividend yield",
+  "example": [
+   "Coca-Cola (KO) traded at {div_px} on {div_asof} and paid {div_dps} a share in dividends over the last 12 months, a yield of {div_yld}.",
+   "$10,000 buys about {div_sh} shares, which pay about {div_inc} a year, or about {div_mo} a month on average. Coca-Cola pays quarterly, so in practice that arrives in four payments."
+  ],
+  "read": [
+   "<b>Yield</b> moves when the price moves: if the price falls and the dividend stays, the yield rises.",
+   "<b>Trailing</b> dividends are what the company actually paid in the last 12 months; the next 12 months can differ.",
+   "To live on dividends, compare the monthly figure with your monthly costs, after tax."
+  ],
+  "limits": [
+   "Dividend tax: qualified US dividends are taxed at 0%, 15% or 20%; foreign investors usually have tax withheld.",
+   "Dividend cuts: a company can lower or stop its dividend at any time.",
+   "Changes in the share price, which affect the value of your holding, not the income."
+  ],
+  "faq": [
+   [
+    "How much do I need to invest to get $1,000 a month in dividends?",
+    "Divide $12,000 a year by the dividend yield. At a 3% yield that is $400,000; at 4%, $300,000. The calculator above does it for any yield or stock."
+   ],
+   [
+    "How is dividend income calculated?",
+    "Multiply the number of shares by the dividend per share. For a yearly figure use the annual dividend; for a monthly average divide that by 12."
+   ],
+   [
+    "Do all stocks pay monthly dividends?",
+    "No. Most US companies pay quarterly; some funds and REITs pay monthly, and some companies pay twice a year or not at all."
+   ],
+   [
+    "What is a good dividend yield?",
+    "Large US companies have often yielded 1–4%. A much higher yield can mean the market expects a cut, so check the payout ratio and cash flow too."
+   ]
+  ],
+  "related": [
+   "sret",
+   "sy",
+   "fire",
+   "ci"
+  ]
+ },
+ "ci": {
+  "how": [
+   "Enter your starting amount and how much you add each month.",
+   "Enter the yearly interest rate or expected return and the number of years.",
+   "Read the final balance and how much of it came from your deposits versus growth; the chart shows the two parts year by year."
+  ],
+  "formula": "Final value = P × (1 + r)<sup>n</sup> + D × ((1 + r)<sup>n</sup> − 1) ÷ r",
+  "formula_p": [
+   "P is the starting amount, D the monthly deposit, r the monthly rate (the yearly rate ÷ 12) and n the number of months. The first part grows your starting amount; the second adds up every deposit with the growth it earns."
+  ],
+  "example": [
+   "$10,000 to start, plus $500 a month, at 7% a year compounded monthly for 20 years grows to about {ci_fv}. You put in {ci_in}; growth added about {ci_gain}, more than your own deposits."
+  ],
+  "read": [
+   "The longer the period, the larger the share that comes from growth rather than deposits.",
+   "Small changes in the rate make big differences over decades: compare 5%, 7% and 9%.",
+   "Use a rate after fees; a 1% yearly fee removes a large part of the growth over 30 years."
+  ],
+  "limits": [
+   "Inflation: a balance in 20 years buys less than the same amount today (see the inflation calculator).",
+   "Taxes on interest or gains.",
+   "Real investment returns are not steady; stocks have down years."
+  ],
+  "faq": [
+   [
+    "How does compound interest work?",
+    "You earn interest on your deposits and on the interest already earned. Each period's growth is added to the balance, so the next period grows from a larger base."
+   ],
+   [
+    "How much will $500 a month be worth in 20 years?",
+    "At 7% a year compounded monthly, about $260,000 from the deposits alone; with a $10,000 start, about {ci_fv}."
+   ],
+   [
+    "What is the rule of 72?",
+    "Divide 72 by the yearly rate to estimate how many years money takes to double: at 8%, about 9 years."
+   ],
+   [
+    "Monthly or yearly compounding: does it matter?",
+    "Slightly. Monthly compounding gives a little more than yearly at the same stated rate; the difference grows with the rate and the number of years."
+   ]
+  ],
+  "related": [
+   "goal",
+   "fire",
+   "sret",
+   "inf"
+  ]
+ },
+ "inf": {
+  "how": [
+   "Pick a start month (as early as January 1977) and an end month.",
+   "Enter an amount in dollars of the start month.",
+   "Read what that amount is worth in end-month dollars and the total inflation in between."
+  ],
+  "formula": "Value today = amount × CPI(end month) ÷ CPI(start month)",
+  "formula_p": [
+   "CPI is the US Consumer Price Index for all urban consumers (CPI-U), published monthly by the Bureau of Labor Statistics."
+  ],
+  "example": [
+   "$100 in January 2000 has the same buying power as about {inf_val} in {inf_last}: prices rose {inf_pct} in between."
+  ],
+  "read": [
+   "If your savings or salary grew less than this, you lost buying power.",
+   "To compare an investment's real return, subtract inflation from its yearly return over the same period."
+  ],
+  "limits": [
+   "Your own costs: CPI is an average basket; rent, health care or tuition can rise faster.",
+   "Months not yet published by the BLS."
+  ],
+  "faq": [
+   [
+    "How much is $100 in 2000 worth today?",
+    "About {inf_val} in {inf_last} dollars, using the US CPI."
+   ],
+   [
+    "Which inflation index does this use?",
+    "The CPI-U (all items, all urban consumers) from the US Bureau of Labor Statistics, monthly since January 1977."
+   ],
+   [
+    "How do I calculate inflation between two years?",
+    "Divide the CPI of the later month by the CPI of the earlier month and subtract 1. Multiply an amount by the first ratio to convert it."
+   ]
+  ],
+  "related": [
+   "ci",
+   "sret",
+   "goal",
+   "fire"
+  ]
+ },
+ "sy": {
+  "how": [
+   "Sort the table by dividend yield, buyback yield or total shareholder yield.",
+   "Filter by sector to compare companies that work in the same business.",
+   "Open a company to see its dividends and buybacks year by year."
+  ],
+  "formula": "Shareholder yield = (dividends paid + money spent on share buybacks) ÷ market value",
+  "formula_p": [
+   "Dividends and buybacks come from each company's cash-flow statement for its last fiscal year in SEC filings; market value uses the latest share price."
+  ],
+  "read": [
+   "A company can return cash through buybacks instead of dividends, so dividend yield alone can miss most of it.",
+   "Very high buyback yields after a share-price fall can be a one-year effect; check several years."
+  ],
+  "limits": [
+   "Shares issued to employees: buybacks are the gross amount spent, so a company that buys back stock mainly to offset stock-based pay can show a high buyback yield while its share count barely falls.",
+   "Debt taken on to fund buybacks."
+  ],
+  "faq": [
+   [
+    "What is shareholder yield?",
+    "The cash a company returned to shareholders in its last fiscal year through dividends and share buybacks, divided by its market value."
+   ],
+   [
+    "Is shareholder yield better than dividend yield?",
+    "It is more complete: many US companies return more through buybacks than dividends."
+   ],
+   [
+    "Where does the data come from?",
+    "Each company's cash-flow statement in its latest 10-K filing with the SEC, and the latest share price."
+   ]
+  ],
+  "related": [
+   "div",
+   "sret",
+   "ci"
+  ]
+ },
+ "mtg": {
+  "how": [
+   "Enter the home price, your down payment and the loan term.",
+   "Enter the interest rate; it starts at the latest average US 30-year fixed rate.",
+   "Add property tax, home insurance, HOA fees and PMI if they apply, and read the full monthly payment and the yearly schedule."
+  ],
+  "formula": "Monthly payment = L × r ÷ (1 − (1 + r)<sup>−n</sup>)",
+  "formula_p": [
+   "L is the loan amount, r the monthly rate (yearly rate ÷ 12) and n the number of monthly payments (360 for 30 years). Tax, insurance, HOA and PMI are added on top of this principal and interest."
+  ],
+  "example": [
+   "A $400,000 home with 20% down leaves a $320,000 loan. At {mtg_rate} for 30 years (the US average on {mtg_date}), principal and interest come to about {mtg_pay} a month.",
+   "Over 30 years you would pay about {mtg_tot} in total, of which about {mtg_int} is interest."
+  ],
+  "read": [
+   "Early payments are mostly interest; the yearly schedule shows how that shifts.",
+   "With less than 20% down, lenders usually add PMI until you reach 20% equity.",
+   "Compare a 15-year term: higher payments, far less total interest."
+  ],
+  "limits": [
+   "Closing costs, points and lender fees.",
+   "Rate changes on adjustable-rate loans.",
+   "Local tax rules and insurance quotes, which vary by state and home."
+  ],
+  "faq": [
+   [
+    "How much is the monthly payment on a $320,000 mortgage?",
+    "At {mtg_rate} for 30 years, about {mtg_pay} for principal and interest, before tax, insurance and PMI."
+   ],
+   [
+    "How is a mortgage payment calculated?",
+    "With the fixed-rate formula: loan × monthly rate ÷ (1 − (1 + monthly rate) to the power of minus the number of payments)."
+   ],
+   [
+    "What is PMI?",
+    "Private mortgage insurance, usually charged on conventional loans when the down payment is below 20%; it can be removed once you reach 20% equity."
+   ],
+   [
+    "How much interest will I pay over the life of the loan?",
+    "Multiply the monthly principal-and-interest payment by the number of payments and subtract the loan amount. The calculator shows it under the schedule."
+   ]
+  ],
+  "related": [
+   "goal",
+   "ci",
+   "inf"
+  ]
+ },
+ "fire": {
+  "how": [
+   "Enter your current savings, what you add each month and your expected yearly return.",
+   "Enter your yearly spending in retirement and your withdrawal rate (4% by default).",
+   "Read the amount you need and the age at which your savings reach it."
+  ],
+  "formula": "Amount needed = yearly spending ÷ withdrawal rate",
+  "formula_p": [
+   "At a 4% withdrawal rate you need 25 times your yearly spending. The 4% rule comes from studies of US stock and bond returns, which found that 4% a year, raised with inflation, lasted 30 years in most historical periods."
+  ],
+  "example": [
+   "Spending {fire_spend} a year at a 4% withdrawal rate needs about {fire_need} invested."
+  ],
+  "read": [
+   "A lower withdrawal rate (3–3.5%) gives more safety for retirements longer than 30 years.",
+   "Use a return after inflation if you enter spending in today's money."
+  ],
+  "limits": [
+   "Social Security and pensions, which reduce what your savings must cover.",
+   "Taxes on withdrawals and health-care costs before Medicare.",
+   "Market crashes early in retirement, which hurt more than later ones."
+  ],
+  "faq": [
+   [
+    "How much do I need to retire?",
+    "Roughly 25 times your yearly spending under the 4% rule: {fire_need} for {fire_spend} a year."
+   ],
+   [
+    "What is the 4% rule?",
+    "A rule of thumb: withdraw 4% of your savings in the first year of retirement, then raise the amount with inflation. Historically it lasted 30 years in most periods."
+   ],
+   [
+    "What does FIRE mean?",
+    "Financial independence, retire early: saving a large share of income so investments can cover your spending years before the usual retirement age."
+   ]
+  ],
+  "related": [
+   "ci",
+   "goal",
+   "div",
+   "inf"
+  ]
+ },
+ "avg": {
+  "how": [
+   "Enter each buy: number of shares and price per share. Add a row for every purchase.",
+   "Type the ticker to load today's price, or enter it yourself.",
+   "Optionally enter a price you could buy at now and a target average, to see how many shares it takes to average down."
+  ],
+  "formula": "Average price = total cost ÷ total shares = Σ(shares × price) ÷ Σ shares",
+  "example": [
+   "Buying 50 shares at $182.40, 30 at $141.10 and 20 at $118.75 costs {avg_cost} for 100 shares, an average of {avg_avg} a share. The simple average of the three prices would be $147.42, which is wrong because you bought different amounts each time."
+  ],
+  "read": [
+   "Your break-even price is your average price (before fees).",
+   "Averaging down lowers the average but adds money to a position that has fallen; check why it fell first.",
+   "The return shown is on your total cost, not on each buy."
+  ],
+  "limits": [
+   "Commissions and fees, which you can add to the price of each buy.",
+   "Tax lots: for taxes, US brokers may use first-in first-out or specific lots, not the average."
+  ],
+  "faq": [
+   [
+    "How do I calculate my average stock price?",
+    "Multiply the shares of each buy by its price, add those amounts, and divide by the total number of shares."
+   ],
+   [
+    "How many shares do I need to buy to average down?",
+    "Enter the price you can buy at and the average you want; the calculator works out the share count: (target × current shares − current cost) ÷ (buy price − target)."
+   ],
+   [
+    "Is the average cost the same as cost basis?",
+    "For a simple position, yes before fees. For taxes, your broker may assign cost basis by lot instead."
+   ]
+  ],
+  "related": [
+   "cgt",
+   "sret",
+   "div"
+  ]
+ },
+ "cgt": {
+  "how": [
+   "Choose your filing status and enter your other taxable income for the year.",
+   "Enter the gain and whether you held the shares more than one year.",
+   "Read the federal tax on the gain, the rate band it falls in and the effective rate."
+  ],
+  "formula": "Long-term: 0%, 15% or 20%, by where the gain lands on top of your other taxable income<br>Short-term: taxed as ordinary income at 10–37%",
+  "formula_p": [
+   "For 2026, a single filer pays 0% on long-term gains up to $49,450 of taxable income, 15% up to $545,500 and 20% above that (IRS Revenue Procedure 2025-32). The 3.8% net investment income tax applies above $200,000 of modified adjusted gross income for single filers."
+  ],
+  "example": [
+   "A single filer earns a $60,000 salary; after the $16,100 standard deduction, taxable income is $43,900. Selling shares held more than a year for a $20,000 gain: the first $5,550 of the gain stays under the $49,450 line and is taxed at 0%, the other $14,450 at 15%. Federal tax: about {cgt_lt}, an effective {cgt_lt_eff}.",
+   "Had the shares been held a year or less, the same gain would be taxed as ordinary income at 12% and 22%: about {cgt_st}, or {cgt_st_eff}."
+  ],
+  "read": [
+   "Holding a little longer than one year can move a gain from ordinary rates to long-term rates.",
+   "Losses you realize can offset gains, and up to $3,000 a year of net loss can offset other income."
+  ],
+  "limits": [
+   "State income tax, which ranges from 0% to over 13% depending on the state.",
+   "Wash-sale rules, collectibles and special assets.",
+   "Your full tax return: this is an estimate, not tax advice."
+  ],
+  "faq": [
+   [
+    "What is the capital gains tax rate for 2026?",
+    "Long-term gains: 0%, 15% or 20% depending on taxable income; short-term gains: ordinary income rates from 10% to 37%."
+   ],
+   [
+    "How much tax do I pay on $20,000 of stock gains?",
+    "It depends on your other income. For a single filer with a $60,000 salary, about {cgt_lt} if held over a year and about {cgt_st} if held a year or less (2026 federal rules)."
+   ],
+   [
+    "How long do I need to hold a stock for long-term rates?",
+    "More than one year from the day after you bought it."
+   ],
+   [
+    "Do I pay capital gains tax if I reinvest?",
+    "Yes. Selling triggers the tax even if you buy other shares with the money, unless the account is tax-advantaged (an IRA or 401(k))."
+   ]
+  ],
+  "related": [
+   "avg",
+   "sret",
+   "div"
+  ]
+ },
+ "goal": {
+  "how": [
+   "Enter your goal amount and the date you want to reach it.",
+   "Enter what you already have saved and the yearly return or interest rate.",
+   "Read how much to save each month, or switch to see how long a fixed monthly amount takes."
+  ],
+  "formula": "Monthly saving = (goal − S × (1 + r)<sup>n</sup>) × r ÷ ((1 + r)<sup>n</sup> − 1)",
+  "formula_p": [
+   "S is what you have saved, r the monthly rate and n the number of months until the date."
+  ],
+  "example": [
+   "To reach $20,000 in 3 years from zero at 4% a year, save about {goal_mo} a month. Without any interest it would take {goal_mo0} a month."
+  ],
+  "read": [
+   "The longer the time, the more interest does for you.",
+   "For goals under 3–5 years, a savings account or Treasury bills fit better than stocks, which can fall when you need the money."
+  ],
+  "limits": [
+   "Taxes on interest.",
+   "Inflation: the goal in future dollars buys less (see the inflation calculator)."
+  ],
+  "faq": [
+   [
+    "How much should I save each month to reach my goal?",
+    "Divide what is left to save by the months remaining, then reduce it for the interest your savings will earn. At 4% a year, $20,000 in 3 years needs about {goal_mo} a month."
+   ],
+   [
+    "How long will it take to save $20,000?",
+    "Enter your monthly amount and switch the calculator to time mode; at {goal_mo} a month and 4% a year, 3 years."
+   ]
+  ],
+  "related": [
+   "ci",
+   "fire",
+   "inf",
+   "mtg"
+  ]
+ }
+}

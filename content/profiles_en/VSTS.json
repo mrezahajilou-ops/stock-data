@@ -1,36 +1,48 @@
 {
  "t": "VSTS",
- "what": "Vestis provides uniform rentals and workplace supplies in the US and Canada: uniforms, mats, towels, linens, restroom supplies, first aid and safety products. It was spun off from Aramark in 2023.",
- "customers": "Businesses in manufacturing, hospitality, healthcare, food service and other industries.",
+ "what": "Vestis rents, cleans and delivers uniforms and workplace supplies such as floor mats, towels, restroom products and first-aid supplies to businesses across the United States and Canada. It was spun off from Aramark in 2023.",
+ "customers": "Businesses that need clean uniforms and supplies replaced on a regular route, including manufacturers, food-service companies, hospitals, car dealers and other service businesses, usually under multi-year contracts.",
  "money": [
   [
-   "Uniforms",
-   "large",
-   "Rental and cleaning of uniforms"
-  ],
-  [
-   "Workplace supplies",
-   "large",
-   "Mats, towels, restroom and first aid"
-  ],
-  [
-   "Revenue",
+   "Fiscal 2026 revenue",
    "$2.65 billion",
-   "Fiscal year to September 2026; net income $23 million"
+   "Year to 2 October 2026, down 3.2%, or 1.4% excluding an extra week the year before"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$315 million",
+   "Fiscal 2026, up 22%"
+  ],
+  [
+   "Free cash flow",
+   "$201 million",
+   "Fiscal 2026"
   ]
  ],
- "moat": "Route density and long customer contracts.",
+ "moat": "Uniform rental rewards scale: dense delivery routes and a network of laundry plants lower the cost of each stop, and contracts with automatic renewals keep customers for years. Vestis is the second-largest player in North America but well behind the leader, so it has less room on price and route density.",
  "rivals": [
   "Cintas|CTAS",
   "UniFirst|UNF",
   "Aramark|ARMK"
  ],
  "risks": [
-  "Losing customers to rivals",
-  "High debt",
-  "Turnaround execution",
-  "Labor and energy costs"
+  "Volume is shrinking: pounds processed fell about 5% in the fourth quarter, and the company plans more customer exits in early fiscal 2027",
+  "Net leverage of 3.6 times adjusted EBITDA limits flexibility",
+  "Competition from larger rivals with denser routes",
+  "Legal reserves and transformation costs still separate reported from adjusted results"
  ],
- "watch": "Customer retention, margins, debt reduction and turnaround progress.",
- "updated": "2026-12"
+ "opportunities": [
+  "Revenue per pound rose 6% from a year earlier, showing better pricing and product mix",
+  "Fiscal 2027 outlook of $345 million to $375 million of adjusted EBITDA and $170 million to $190 million of free cash flow",
+  "The company repaid $111 million of debt during fiscal 2026"
+ ],
+ "watch": "Whether pricing gains offset the loss of volume and whether debt keeps falling.",
+ "updated": "2026-12",
+ "view": [
+  "Vestis’s fiscal 2026, which ended on 2 October, was a year of repair. Fourth-quarter revenue fell 7.0% to $661.8 million because the prior-year quarter had an extra week worth $51.6 million; on a comparable basis it rose slightly, the first increase in more than two years. Net income was $15.7 million, or $0.12 a share, against a loss of $12.5 million, and adjusted EBITDA reached $89 million, a margin of 13.5%.",
+  "For the full year revenue was $2.65 billion and net income $23 million, while adjusted EBITDA rose 22% to $315 million and free cash flow reached $201 million. The gains came from price, mix and cost cuts rather than volume, which kept falling. For fiscal 2027 the company expects revenue flat to up 3%, adjusted EBITDA of $345 million to $375 million and free cash flow of $170 million to $190 million.",
+  "Early December 2026 found the shares near $16.72, a market value of about $2.2 billion, or about 98 times trailing earnings, which are still small, and 19.7 times expected earnings. Including debt, enterprise value is about $3.3 billion, or 12.5 times trailing EBITDA. The shares trade at about 0.84 times sales, 11.0 times free cash flow and 2.5 times book value; the company currently pays no dividend."
+ ],
+ "bull": "Pricing and cost cuts keep lifting margins, volume stabilizes and debt keeps falling.",
+ "bear": "Customer losses outpace price gains and high debt limits the turnaround."
 }

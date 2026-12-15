@@ -1,37 +1,48 @@
 {
  "t": "KMPR",
- "what": "Kemper is an insurance company that sells specialty auto insurance, mainly non-standard auto coverage through independent agents, and life and health insurance through career agents.",
- "customers": "Drivers who may not qualify for standard insurance, and individuals buying life insurance.",
+ "what": "Kemper Corporation sells specialty personal auto insurance, mainly non-standard policies for drivers who pay more because of their record or circumstances, with a large book in California, and life and health insurance through its Kemper Life business.",
+ "customers": "Drivers who buy non-standard and specialty auto coverage through independent agents and direct channels, and households that buy life insurance policies.",
  "money": [
   [
-   "Specialty property and casualty",
-   "the largest part",
-   "Non-standard auto and other insurance"
+   "Net income",
+   "$52.4 million",
+   "Third quarter of 2026, or $0.88 a share, against a $21.0 million loss"
   ],
   [
-   "Life insurance",
-   "smaller",
-   "Life and health policies"
+   "Specialty auto combined ratio",
+   "99.2%",
+   "Third quarter of 2026; 101.7% without $23 million of reserve releases"
   ],
   [
-   "Revenue",
-   "$4.79 billion",
-   "Year 2025, up from $4.64 billion in 2024; net income $143 million"
+   "Total revenues",
+   "$1,090.6 million",
+   "Third quarter of 2026, down $149.1 million"
   ]
  ],
- "moat": "Specialized underwriting in non-standard auto insurance.",
+ "moat": "Kemper has long experience pricing drivers that standard insurers avoid, and agent relationships in its key states. The business has little pricing power when claim costs rise faster than regulators allow rates to follow, which is what happened in recent years.",
  "rivals": [
   "Progressive|PGR",
   "Allstate|ALL",
-  "Root|ROOT",
-  "Horace Mann|HMN"
+  "Mercury General|MCY"
  ],
  "risks": [
-  "Auto claim costs and repair inflation",
-  "Regulators limiting rate increases",
-  "Catastrophe losses",
-  "Leadership changes"
+  "The specialty auto book still loses money on the current accident year: its underlying combined ratio was 101.7%",
+  "Policies in force fell 8.3% in the third quarter as the company raised rates and cut back",
+  "California rate approvals and claim-cost inflation drive results",
+  "A large second-quarter loss left a nine-month net loss of $414.1 million"
  ],
- "watch": "Combined ratio, policy growth, reserve development and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Rate and non-rate actions keep improving California results",
+  "Reserve releases show earlier claims settling below estimates",
+  "Life insurance earned $19.8 million of adjusted operating income in the quarter"
+ ],
+ "watch": "The underlying combined ratio in specialty auto and the pace of policy losses.",
+ "updated": "2026-12",
+ "view": [
+  "Kemper’s third quarter of 2026 brought a return to profit. Net income was $52.4 million, or $0.88 a share, against a loss of $21.0 million a year earlier, and adjusted net operating income rose to $59.9 million, or $1.01 a share, from $20.4 million. The specialty auto combined ratio improved to 99.2% from 104.0% in the second quarter, with California improving most.",
+  "Part of the improvement came from about $23 million of favourable reserve development; without it the underlying combined ratio was 101.7%, still above break-even. Earned premiums and policies in force kept shrinking as the company raised rates, and total revenues fell $149.1 million to $1,090.6 million. The life insurance segment reported adjusted net operating income of $19.8 million.",
+  "Early December 2026 found the shares near $28.02, a market value of about $1.7 billion. Trailing earnings are negative after the second-quarter loss, so there is no meaningful P/E; on expected earnings the multiple is about 7.7. The shares trade at about 0.37 times revenue, 5.2 times free cash flow and 0.77 times book value, with a dividend yield of about 4.6%."
+ ],
+ "bull": "Rate increases bring specialty auto below a 100% underlying combined ratio and policy losses slow.",
+ "bear": "Claim costs keep outrunning rates, the book keeps shrinking and more charges follow."
 }

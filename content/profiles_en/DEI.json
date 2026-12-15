@@ -1,36 +1,48 @@
 {
  "t": "DEI",
- "what": "Douglas Emmett is a real estate investment trust that owns office buildings and apartment communities in premier coastal parts of Los Angeles, such as Santa Monica, Beverly Hills and Westwood, and in Honolulu.",
- "customers": "Professional firms, entertainment and financial companies, and residential renters.",
+ "what": "Douglas Emmett is a real estate investment trust that owns office buildings and apartments in the westside of Los Angeles and in Honolulu. Its portfolio holds about 18.2 million square feet of office space and 4,410 apartments, with 1,035 more apartments under development.",
+ "customers": "Office tenants in Santa Monica, Beverly Hills, Century City, Brentwood and nearby submarkets, from small professional firms to larger companies, and apartment renters in the same neighbourhoods and in Honolulu.",
  "money": [
   [
-   "Office",
-   "the largest part",
-   "Office rents"
-  ],
-  [
-   "Multifamily",
-   "smaller",
-   "Apartment rents"
-  ],
-  [
    "Revenue",
-   "$1.00 billion",
-   "Year 2025; net income $16 million"
+   "$260.9 million",
+   "Third quarter of 2026, up from $250.6 million"
+  ],
+  [
+   "Funds from operations",
+   "$69.6 million",
+   "Third quarter of 2026, or $0.34 a share, unchanged per share from a year earlier"
+  ],
+  [
+   "Office occupancy",
+   "76.7%",
+   "End of the third quarter of 2026, up more than one point in the quarter"
   ]
  ],
- "moat": "A dominant share of top office space in supply-constrained West LA submarkets.",
+ "moat": "The company concentrates on a few high-cost westside submarkets where building new offices is slow and difficult, and its large share of those markets lets it offer tenants space to grow without leaving the area. The apartments, which are fully leased, add steadier income. The edge has been weakened by remote work and high interest rates, which have kept occupancy and profits low.",
  "rivals": [
-  "Hudson Pacific Properties|HPP",
   "Kilroy Realty|KRC",
+  "Hudson Pacific Properties|HPP",
   "BXP|BXP"
  ],
  "risks": [
-  "Office demand weakness in Los Angeles",
-  "High debt",
-  "Entertainment industry slowdown",
-  "Higher interest rates"
+  "Debt of about $5.7 billion against book equity of about $1.8 billion makes results sensitive to interest rates",
+  "Higher interest costs offset occupancy gains and kept the company at a net loss",
+  "Same-property cash net operating income fell 3.1% in the third quarter, and adjusted funds from operations fell to $46.8 million from $52.0 million",
+  "Office demand in Los Angeles has been slow to recover since 2020"
  ],
- "watch": "Office occupancy, leasing, apartment development and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Office occupancy posted its largest quarterly gain since 2012, the fourth straight quarter of positive absorption",
+  "New office leases were signed at rents about 1.8% above the expiring ones, according to the company",
+  "1,035 apartments under development add income from the segment that is already fully leased"
+ ],
+ "watch": "Whether office occupancy keeps rising and whether rising income can outrun interest costs.",
+ "updated": "2026-12",
+ "view": [
+  "Douglas Emmett’s third quarter of 2026 brought the first clear sign that its leasing work is turning into occupancy. Office occupancy rose more than a point to 76.7%, the largest quarterly increase since 2012, and revenue grew to $260.9 million from $250.6 million. Funds from operations were $69.6 million, or $0.34 a share, flat per share, while the net loss attributable to common stockholders was $8.8 million, or $0.05 a share.",
+  "Higher borrowing costs are the counterweight. Adjusted funds from operations fell to $46.8 million from $52.0 million and same-property cash net operating income dropped 3.1%. The company reaffirmed 2026 guidance of $1.39 to $1.43 of funds from operations per share and a net loss of $0.16 to $0.20 per share, and it expects office lease-up and new apartments to lift results over time.",
+  "Early December 2026 found the shares near $9.74, a market value of about $2.0 billion. There is no meaningful price-to-earnings ratio because the company reports a net loss. Including about $5.7 billion of debt, enterprise value is about $7.4 billion, or about 12.3 times trailing EBITDA. The shares trade at about 1.9 times sales, 12.9 times free cash flow and 1.07 times book value."
+ ],
+ "bull": "Occupancy keeps climbing, new apartments add income and interest costs stop rising.",
+ "bear": "Office demand stalls again, refinancing costs rise and losses continue."
 }

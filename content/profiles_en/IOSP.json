@@ -1,42 +1,48 @@
 {
  "t": "IOSP",
- "what": "Innospec makes specialty chemicals: fuel additives that improve engine performance and fuel efficiency, ingredients for personal care and home care products, and chemicals used in oil and gas drilling and production.",
- "customers": "Oil refiners and fuel marketers, consumer products companies and oilfield operators.",
+ "what": "Innospec makes specialty chemicals in three businesses: fuel additives that improve the performance of gasoline, diesel and other fuels; performance chemicals used in personal-care, home-care and agricultural products; and oilfield chemicals for drilling, completion and production.",
+ "customers": "Oil refiners and fuel marketers, makers of shampoos, cosmetics and household cleaners, agricultural companies, and oil and gas producers and service companies.",
  "money": [
   [
-   "Performance chemicals",
-   "large",
-   "Personal care and home care ingredients"
-  ],
-  [
-   "Fuel specialties",
-   "large",
-   "Fuel additives"
-  ],
-  [
-   "Oilfield services",
-   "smaller",
-   "Drilling and production chemicals"
-  ],
-  [
    "Revenue",
-   "$1.78 billion",
-   "Year 2025; net income $117 million"
+   "$473.6 million",
+   "Third quarter of 2026, up 7%"
+  ],
+  [
+   "Net income",
+   "$31.8 million",
+   "Third quarter of 2026, or $1.29 a share, against $0.52"
+  ],
+  [
+   "Net cash",
+   "$251.9 million",
+   "30 September 2026, with no debt"
   ]
  ],
- "moat": "Technical expertise and a debt-free balance sheet.",
+ "moat": "Fuel additives are formulated with customers and approved into their products, which makes Innospec hard to replace once chosen, and the company has decades of know-how in the niche. In performance and oilfield chemicals it competes on formulation and service against larger chemical groups, so the advantage there is narrower.",
  "rivals": [
   "NewMarket|NEU",
-  "Lubrizol",
-  "Clariant",
-  "BASF"
+  "Ashland|ASH",
+  "Clariant|CLZNY"
  ],
  "risks": [
-  "Oilfield demand swings",
-  "Raw material costs",
-  "Competition in personal care",
-  "Currency moves"
+  "Oilfield results follow drilling and completion activity",
+  "Performance Chemicals volume fell 5% in the third quarter",
+  "Operating cash flow fell to $17.4 million in the quarter from $39.1 million",
+  "Raw-material costs and currency move margins"
  ],
- "watch": "Segment margins, acquisitions and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Performance Chemicals operating income rose 84% on better pricing and mix",
+  "New capacity in North Carolina should support growth and margins in 2027, according to the company",
+  "No debt and $251.9 million of cash leave room for acquisitions, dividends and buybacks; the annual dividend rose 9%"
+ ],
+ "watch": "Whether Performance Chemicals margins keep improving and cash flow recovers.",
+ "updated": "2026-12",
+ "view": [
+  "Innospec’s third quarter of 2026 showed growth in all three businesses. Revenue rose 7% to $473.6 million and net income to $31.8 million, or $1.29 a share, from $12.9 million, or $0.52, a year earlier, when a contingent-consideration adjustment cut results. Adjusted EPS rose to $1.29 from $1.12. Performance Chemicals led with an 84% rise in operating income as price and mix added 12% while volume fell 5%.",
+  "Fuel Specialties again grew revenue with margins in its target range, and Oilfield Services posted double-digit operating income growth. Operating cash flow was only $17.4 million, down from $39.1 million, but net cash still rose to $251.9 million and the company has no debt. The board declared a semi-annual dividend of 94 cents, bringing the annual dividend to $1.86, up 9%.",
+  "Early December 2026 found the shares near $76.15, a market value of about $1.9 billion, or about 13.4 times trailing earnings and 13.1 times expected earnings. With net cash, enterprise value is about $1.7 billion, or 8.2 times trailing EBITDA. The shares trade at about 1.0 times sales and 1.4 times book value, with a dividend yield of about 2.4%; free cash flow is weak, at about 41 times."
+ ],
+ "bull": "Performance Chemicals margins keep rising, cash flow recovers and the cash funds acquisitions.",
+ "bear": "Oilfield activity slows, volumes keep falling and cash flow stays weak."
 }

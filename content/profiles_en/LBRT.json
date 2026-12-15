@@ -1,37 +1,48 @@
 {
  "t": "LBRT",
- "what": "Liberty Energy is one of the largest US hydraulic fracturing (fracking) service companies, with fleets that complete oil and gas wells, plus proppant delivery and logistics, and a growing power generation business (Liberty Power Innovations) for data centers and industry.",
- "customers": "Oil and gas producers in US shale basins, and power customers.",
+ "what": "Liberty Energy provides hydraulic fracturing and related completion services to oil and gas producers in North America, using fleets increasingly powered by natural gas. It also supplies sand and logistics and, through Liberty Power Innovations, builds power-generation systems for oilfields and data centres.",
+ "customers": "Oil and gas producers in the major US shale basins that hire frac fleets for well completions, and, in power, industrial and data-centre customers that need on-site electricity.",
  "money": [
   [
-   "Completion services",
-   "nearly all",
-   "Fracking and related services"
-  ],
-  [
-   "Power",
-   "growing",
-   "Power generation services"
-  ],
-  [
    "Revenue",
-   "$4.01 billion",
-   "Year 2025, down from $4.32 billion in 2024; net income $148 million"
+   "$1.196 billion",
+   "Third quarter of 2026, up 26%"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$141.6 million",
+   "Third quarter of 2026, up 11%"
+  ],
+  [
+   "Net loss",
+   "$39.1 million",
+   "Third quarter of 2026, including a $62.9 million investment loss"
   ]
  ],
- "moat": "A modern, efficient fleet and strong relationships with large shale producers.",
+ "moat": "Liberty has a reputation for efficient, lower-emission fleets and long relationships with large producers, which helps keep its fleets busy when the market is soft. Fracking remains a competitive, cyclical business, so the advantage shows up mostly as steadier utilization rather than pricing power.",
  "rivals": [
   "Halliburton|HAL",
-  "ProPetro|PUMP",
-  "Patterson-UTI|PTEN",
-  "ProFrac|ACDC"
+  "ProPetro Holding|PUMP",
+  "Patterson-UTI Energy|PTEN"
  ],
  "risks": [
-  "Drilling and completion activity",
-  "Pricing for frac services",
-  "Large investment in power generation",
-  "Equipment costs"
+  "Heavy spending on power generation: net capital expenditure was $621.9 million in the third quarter, including about $450 million of power-generation deposits",
+  "Free cash flow is negative while the power business is built",
+  "Frac pricing and activity follow oil prices and producers’ budgets",
+  "About $1.3 billion of debt against $119 million of cash at the end of September"
  ],
- "watch": "Frac activity and pricing, power contracts, capital spending and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "A strategic agreement for 1.2 gigawatts of power services at data-centre campuses, with a $300 million capacity-fee prepayment",
+  "Most fleet placements for 2027 are already known, with modest price increases",
+  "Natural-gas-powered fleets lowered customers’ fuel costs, which supports demand for Liberty’s equipment"
+ ],
+ "watch": "Progress on the data-centre power projects and how they are financed.",
+ "updated": "2026-12",
+ "view": [
+  "Liberty Energy’s third quarter of 2026 showed a stronger fracking business and a costly push into power. Revenue rose 26% to $1.196 billion and adjusted EBITDA 11% to $141.6 million, helped by steady fleet activity and modest price increases. The company still reported a net loss of $39.1 million, or $0.24 a share, against net income of $43.1 million a year earlier, mainly because of a $62.9 million loss on an investment.",
+  "Liberty Power Innovations signed a development agreement with a leading AI lab and an infrastructure platform for 1.2 gigawatts of integrated power services at data-centre campuses, including a $300 million capacity-fee prepayment, with project financing targeted from early 2027. Net capital spending jumped to $621.9 million in the quarter as the company paid deposits on generation equipment. It paid a $0.09 quarterly dividend and declared $0.10.",
+  "Early December 2026 found the shares near $10.74, a market value of about $1.8 billion, or about 45 times trailing earnings and 92 times expected earnings, which are depressed by the build-out. Including debt, enterprise value is about $3.0 billion, only 5.6 times trailing EBITDA. The shares trade at about 0.39 times sales and 0.91 times book value, with a dividend yield of about 3.5%."
+ ],
+ "bull": "Data-centre power contracts turn into steady income while fracking stays busy.",
+ "bear": "Power projects absorb cash and debt while oil-price weakness cuts frac activity."
 }

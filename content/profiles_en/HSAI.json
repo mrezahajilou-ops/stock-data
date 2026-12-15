@@ -1,32 +1,48 @@
 {
  "t": "HSAI",
- "what": "Hesai Group is a Chinese maker of lidar sensors used for driver assistance in passenger cars, robotaxis and autonomous vehicles, robots and industrial uses, with its own chips and manufacturing.",
- "customers": "Chinese and global automakers, robotaxi companies and robotics firms.",
+ "what": "Hesai Group designs and manufactures lidar sensors, which measure distance with laser light to build 3D maps of a vehicle’s or robot’s surroundings. Its sensors go into driver-assistance systems in cars and into robotaxis, delivery vehicles, lawn mowers and other robots, and it has started selling robotic actuation modules and a 3D-data platform.",
+ "customers": "Carmakers, mostly in China, that fit lidar to driver-assistance systems, and robotics companies building robotaxis, delivery robots, humanoid robots and industrial machines.",
  "money": [
   [
-   "Lidar sensors",
-   "nearly all",
-   "ADAS and robotics lidar"
+   "Net revenues",
+   "RMB1,068.3 million",
+   "Third quarter of 2026, about $159.3 million, up 34.3%"
   ],
   [
-   "Revenue",
-   "$433 million",
-   "Year 2025, up from $285 million in 2024; net income $62 million"
+   "Lidar shipments",
+   "729,673 units",
+   "Third quarter of 2026, up 65.3%"
+  ],
+  [
+   "Net income",
+   "RMB80.8 million",
+   "Third quarter of 2026, down 68.5% from a year earlier"
   ]
  ],
- "moat": "Scale and low costs from in-house chips and manufacturing, leading shipments worldwide.",
+ "moat": "Hesai is one of the largest lidar makers by units shipped, and scale lowers its cost per sensor in a market where carmakers buy on price. Design and manufacturing done largely in house help it cut costs quickly. The moat is limited by fierce price competition from other Chinese suppliers and by carmakers’ power to switch.",
  "rivals": [
   "Ouster|OUST",
-  "Innoviz|INVZ",
-  "RoboSense",
-  "Luminar"
+  "Innoviz Technologies|INVZ",
+  "Mobileye|MBLY"
  ],
  "risks": [
-  "US restrictions on Chinese lidar companies",
-  "Price competition",
-  "Dependence on Chinese carmakers",
-  "Trade tensions"
+  "Carmakers push sensor prices down every year, so revenue grows more slowly than shipments",
+  "Softer car production weighed on driver-assistance shipments in the fourth-quarter outlook",
+  "US–China trade and security tensions can restrict access to some markets",
+  "Profit fell sharply in the third quarter as the company invested in new businesses"
  ],
- "watch": "Shipments, design wins with automakers, margins and US policy.",
- "updated": "2026-12"
+ "opportunities": [
+  "Robotics demand, from robotaxis to humanoid robots, adds a second growth market",
+  "Robotic actuation module shipments rose 97% from the second quarter to 23,405 units",
+  "Cash of about $1.0 billion against about $0.2 billion of debt funds expansion"
+ ],
+ "watch": "Revenue per sensor, robotics shipments and whether the new businesses find customers beyond early partners.",
+ "updated": "2026-12",
+ "view": [
+  "Hesai’s third quarter of 2026 combined strong volume with lower profit. Net revenues rose 34.3% to RMB1,068.3 million, about $159.3 million, its tenth straight quarter of year-over-year growth, as lidar shipments jumped 65.3% to 729,673 units. Driver-assistance shipments rose 67.6% to 638,055 units and robotics shipments 51.1% to 91,618. Net income fell 68.5% to RMB80.8 million.",
+  "Robotics lidar for robotaxis, robovans and humanoid robots offset weaker demand from a robotic-lawnmower customer, and the newer businesses, including actuation modules and the Kosmo 3D-data platform, more than doubled their revenue from the second quarter. For the fourth quarter Hesai expects revenue of RMB1.1 billion to RMB1.15 billion as softer car production weighs on driver-assistance shipments, and it targets a full-year gross margin close to 40%.",
+  "Early December 2026 found the American depositary shares near $13.64, a market value of about $2.1 billion, or about 46 times trailing earnings and 18.3 times expected earnings. With about $1.0 billion of cash against $0.2 billion of debt, enterprise value is about $1.3 billion, or 24 times trailing EBITDA. The shares trade at about 4.0 times sales and 1.6 times book value."
+ ],
+ "bull": "Robotics becomes a large second market, prices stabilize and profit recovers with volume.",
+ "bear": "Price cuts outrun volume growth, car production stays weak and trade tensions limit sales."
 }

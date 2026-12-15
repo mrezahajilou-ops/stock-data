@@ -1,32 +1,48 @@
 {
  "t": "GTY",
- "what": "Getty Realty is a net lease real estate investment trust that owns convenience stores, gas stations, car washes, auto service centers and drive-through restaurants, leased to operators on long-term leases.",
- "customers": "Convenience store, car wash, auto service and quick-service restaurant operators.",
+ "what": "Getty Realty is a real estate investment trust that owns convenience stores, gas stations, car washes, auto-service centres and other convenience and automotive retail properties across the United States, and leases them to operators on long-term net leases.",
+ "customers": "Convenience-store, fuel, car-wash and auto-service operators that rent the properties and pay most property costs themselves under triple-net leases with built-in rent increases.",
  "money": [
   [
-   "Rental income",
-   "nearly all",
-   "Rent from net-leased properties"
+   "Revenues from rental properties",
+   "$62.3 million",
+   "Third quarter of 2026, up from $55.2 million"
   ],
   [
-   "Revenue",
-   "$222 million",
-   "Year 2025, up from $203 million in 2024; net income $79 million"
+   "Adjusted funds from operations",
+   "$0.64 a share",
+   "Third quarter of 2026, up from $0.62"
+  ],
+  [
+   "Investments",
+   "$297.4 million",
+   "Third quarter of 2026, across 68 properties at a 6.9% initial cash yield"
   ]
  ],
- "moat": "A large portfolio of well-located convenience and automotive properties.",
+ "moat": "Long leases with yearly rent increases, a focus on a niche of small, well-located automotive and convenience sites, and relationships with operators who expand with Getty give it steady, growing rent. The niche is less crowded than large retail net lease, but bigger REITs can and do bid for the same properties.",
  "rivals": [
   "Agree Realty|ADC",
-  "NNN REIT|NNN",
-  "Essential Properties|EPRT",
-  "Four Corners|FCPT"
+  "Realty Income|O",
+  "NNN REIT|NNN"
  ],
  "risks": [
-  "Electric vehicles could reduce demand for gas stations",
-  "Tenant concentration",
-  "Environmental cleanup at fuel sites",
-  "Higher interest rates"
+  "A higher cost of capital, after the share price fell, makes new acquisitions less profitable",
+  "Tenants depend on fuel and car-related spending, which could shrink as vehicles change",
+  "Growth relies on acquisitions funded with new debt and shares",
+  "Impairments on weaker properties have hit earnings before"
  ],
- "watch": "Acquisitions, diversification into car washes and auto service, and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Year-to-date investments passed $500 million at a 7.2% initial cash yield, including the $261 million Refuel transaction",
+  "Annualized base rent grew 21% from a year earlier",
+  "More than $75 million of committed investments across 29 properties as of 21 October"
+ ],
+ "watch": "Acquisition volume and yields against the cost of new capital.",
+ "updated": "2026-12",
+ "view": [
+  "Getty Realty’s third quarter of 2026 reflected a record year of buying. Revenues from rental properties rose to $62.3 million from $55.2 million, driven by newly acquired properties and contractual rent increases. Net earnings were $25.6 million, or $0.40 a share, unchanged per share, and adjusted funds from operations rose 14% to $41.1 million, or $0.64 a share, from $0.62.",
+  "The company invested $297.4 million across 68 properties at a 6.9% initial cash yield in the quarter and $46.3 million more at 7.6% afterwards, bringing year-to-date investment above $500 million. It raised its 2026 guidance for adjusted funds from operations to $2.53 to $2.54 per share. Per-share growth has slowed, however, because more shares and debt were issued to pay for the purchases.",
+  "Early December 2026 found the shares near $28.09, a market value of about $1.9 billion, or about 17.0 times trailing earnings and 20.1 times expected earnings. Including about $1.2 billion of debt, enterprise value is about $3.1 billion, or 14.0 times trailing EBITDA. The shares trade at about 7.8 times revenue, 13.5 times free cash flow and 1.5 times book value, with a dividend yield of about 7.3%."
+ ],
+ "bull": "Acquisitions keep adding rent at yields above the cost of capital and per-share growth picks up.",
+ "bear": "Expensive capital slows buying, per-share growth stalls and tenant weakness leads to impairments."
 }

@@ -1,0 +1,95 @@
+{
+ "_how": "So nutzen Sie den Rechner",
+ "_formula": "Die Formel",
+ "_example": "Rechenbeispiel",
+ "_read": "So lesen Sie das Ergebnis",
+ "_limits": "Was der Rechner nicht berücksichtigt",
+ "_faq": "Häufige Fragen",
+ "_related": "Weitere Rechner",
+ "_home": "Startseite",
+ "_updated": "Aktualisiert am {date} · Erstellt und geprüft vom Aktienadler-Analyseteam · Die Berechnung läuft in Ihrem Browser; Ihre Eingaben werden nicht gespeichert.",
+
+ "sret": {
+  "how": ["Geben Sie das Kürzel einer US-Aktie ein (zum Beispiel AAPL oder KO) und wählen Sie, wann Sie gekauft hätten – bis zu 10 Jahre zurück.", "Geben Sie den Betrag ein: einen Einmalkauf oder einen monatlichen Sparbetrag.", "Lesen Sie das Ergebnis mit wiederangelegten Dividenden und nur nach Kurs, die jährliche Rendite (CAGR) und den größten zwischenzeitlichen Verlust ab."],
+  "formula": "Gesamtrendite = (Endwert − investierter Betrag) ÷ investierter Betrag<br>CAGR = (Endwert ÷ investierter Betrag)<sup>1 ÷ Jahre</sup> − 1",
+  "formula_p": ["Bei Wiederanlage kauft jede Dividende zum Monatsschlusskurs weitere Aktien, sodass spätere Dividenden auf mehr Aktien gezahlt werden. Deshalb entfernt sich die Linie mit Wiederanlage über lange Zeiträume von der reinen Kurslinie.", "Die Kurse sind Monatsschlusskurse, bereinigt um Aktiensplits: Ein Split im Verhältnis 4 zu 1 erscheint nicht als Kurssturz um 75 %. Die Dividenden werden aus der Dividende je Aktie jedes Geschäftsjahres geschätzt und in vier gleichen Quartalszahlungen verteilt."],
+  "example": ["Angenommen, eine Aktie steigt in 10 Jahren von 50 auf 75 Dollar und zahlt jedes Jahr 3 % Dividende. Nur nach Kurs sind das 50 % Gewinn. Wer die Dividenden wieder anlegt, kauft jedes Jahr rund 3 % mehr Aktien, besitzt nach 10 Jahren etwa 34 % mehr Stück, und der Gesamtgewinn liegt näher bei 100 % als bei 50 %. Probieren Sie oben ein echtes Kürzel aus, um den genauen Wert zu sehen."],
+  "read": ["<b>Gesamtrendite</b>: der gesamte Gewinn auf Ihr Geld, Dividenden eingeschlossen.", "<b>CAGR</b> (durchschnittliche jährliche Wachstumsrate): die gleichbleibende Jahresrendite, die vom selben Start zum selben Ende führt. Damit lassen sich 3 und 10 Jahre fair vergleichen.", "Der Abstand zwischen den beiden Linien im Diagramm ist der Beitrag der Dividenden."],
+  "limits": ["Steuern auf Dividenden und Kursgewinne sowie Ordergebühren.", "Abspaltungen (Spin-offs) und Sonderdividenden werden nicht immer erfasst.", "Vergangene Renditen garantieren keine künftigen."],
+  "faq": [["Wie berechnet man die Gesamtrendite einer Aktie mit wiederangelegten Dividenden?", "Man startet mit den gekauften Aktien, addiert die Aktien, die jede Dividende zum jeweiligen Monatskurs gekauft hätte, multipliziert die Endstückzahl mit dem heutigen Kurs und vergleicht das mit dem eingesetzten Betrag. Der Rechner macht das Monat für Monat für bis zu 10 Jahre."], ["Was ist der Unterschied zwischen Gesamtrendite und Kursrendite?", "Die Kursrendite zählt nur die Kursveränderung. Die Gesamtrendite rechnet die Dividenden mit ein, die bei vielen großen US-Unternehmen 1 bis 4 Prozentpunkte pro Jahr ausmachen."], ["Was bedeutet CAGR bei Aktien?", "Die durchschnittliche jährliche Wachstumsrate: die konstante Jahresrendite, die den Anfangsbetrag in derselben Zahl von Jahren in den Endbetrag verwandelt."], ["Sind die Daten um Aktiensplits bereinigt?", "Ja. Die Kurse sind splitbereinigt, ein Split erscheint also nicht als Wertverlust."]],
+  "related": ["div", "ci", "avg", "inf"]
+ },
+
+ "div": {
+  "how": ["Geben Sie ein Kürzel ein, um den aktuellen Kurs und die Dividenden der letzten 12 Monate zu laden, oder tragen Sie eine Dividendenrendite selbst ein.", "Geben Sie Ihren Anlagebetrag oder Ihre Stückzahl ein.", "Lesen Sie die jährlichen, vierteljährlichen und monatlichen Einnahmen ab und schalten Sie die Wiederanlage ein, um das Wachstum über die Jahre zu sehen."],
+  "formula": "Dividendenrendite = Jahresdividende je Aktie ÷ Aktienkurs<br>Jährliche Einnahmen = Stückzahl × Jahresdividende je Aktie = Anlagebetrag × Dividendenrendite",
+  "example": ["Coca-Cola (KO) notierte am {div_asof} bei {div_px} und zahlte in den letzten 12 Monaten {div_dps} Dividende je Aktie: eine Rendite von {div_yld}.", "Für 10.000 Dollar bekommt man rund {div_sh} Aktien, die etwa {div_inc} im Jahr ausschütten, im Schnitt rund {div_mo} pro Monat. Coca-Cola zahlt vierteljährlich, das Geld kommt also in vier Zahlungen."],
+  "read": ["<b>Die Rendite</b> ändert sich mit dem Kurs: Fällt der Kurs bei gleicher Dividende, steigt die Rendite.", "<b>Die Dividenden der letzten 12 Monate</b> wurden tatsächlich gezahlt; die nächsten 12 Monate können anders ausfallen.", "Wer von Dividenden leben will, vergleicht den Monatswert nach Steuern mit seinen monatlichen Ausgaben."],
+  "limits": ["Steuern: Auf US-Dividenden werden in der Regel 15 % Quellensteuer einbehalten (mit W-8BEN); in Deutschland fallen zusätzlich Abgeltungsteuer und Solidaritätszuschlag an, mit Anrechnung der Quellensteuer.", "Kürzungen: Ein Unternehmen kann seine Dividende jederzeit senken oder streichen.", "Kursschwankungen, die den Wert Ihrer Anlage betreffen, nicht die Einnahmen."],
+  "faq": [["Wie viel muss man investieren, um 1.000 Dollar Dividende im Monat zu bekommen?", "12.000 Dollar im Jahr geteilt durch die Dividendenrendite, vor Steuern: bei 3 % sind das 400.000 Dollar, bei 4 % 300.000 Dollar. Der Rechner oben macht das für jede Rendite und jede Aktie."], ["Wie berechnet man Dividendeneinnahmen?", "Stückzahl mal Dividende je Aktie. Für den Jahreswert die Jahresdividende nehmen, für den Monatsdurchschnitt durch 12 teilen."], ["Zahlen alle Aktien monatlich Dividende?", "Nein. Die meisten US-Unternehmen zahlen vierteljährlich; einige Fonds und REITs monatlich, andere Unternehmen halbjährlich oder gar nicht."], ["Was ist eine gute Dividendenrendite?", "Große US-Unternehmen rentieren meist zwischen 1 und 4 %. Eine deutlich höhere Rendite kann bedeuten, dass der Markt eine Kürzung erwartet; prüfen Sie auch Ausschüttungsquote und Cashflow."]],
+  "related": ["sret", "sy", "fire", "ci"]
+ },
+
+ "ci": {
+  "how": ["Geben Sie Ihr Startkapital und Ihre monatliche Sparrate ein.", "Geben Sie den jährlichen Zins oder die erwartete Rendite und die Laufzeit in Jahren ein.", "Lesen Sie das Endkapital ab und wie viel davon aus Einzahlungen und wie viel aus Zinseszins stammt; das Diagramm zeigt beides Jahr für Jahr."],
+  "formula": "Endkapital = P × (1 + r)<sup>n</sup> + D × ((1 + r)<sup>n</sup> − 1) ÷ r",
+  "formula_p": ["P ist das Startkapital, D die monatliche Sparrate, r der Monatszins (Jahreszins ÷ 12) und n die Zahl der Monate. Der erste Teil verzinst das Startkapital, der zweite addiert jede Einzahlung samt ihrem Zinseszins."],
+  "example": ["10.000 Dollar Startkapital plus 500 Dollar im Monat, bei 7 % pro Jahr mit monatlicher Verzinsung über 20 Jahre, wachsen auf rund {ci_fv}. Eingezahlt haben Sie {ci_in}; der Zinseszins brachte rund {ci_gain} – mehr als Ihre eigenen Einzahlungen."],
+  "read": ["Je länger die Laufzeit, desto größer der Anteil, der aus Zinsen statt aus Einzahlungen kommt.", "Kleine Unterschiede beim Zins machen über Jahrzehnte viel aus: Vergleichen Sie 5 %, 7 % und 9 %.", "Rechnen Sie mit einer Rendite nach Kosten; 1 % jährliche Gebühr frisst über 30 Jahre einen großen Teil des Zuwachses."],
+  "limits": ["Inflation: Ein Betrag in 20 Jahren kauft weniger als derselbe Betrag heute (siehe Inflationsrechner).", "Steuern auf Zinsen und Kursgewinne.", "Echte Anlagerenditen sind nicht gleichmäßig; Aktien haben auch Verlustjahre."],
+  "faq": [["Wie funktioniert der Zinseszins?", "Sie erhalten Zinsen auf Ihre Einzahlungen und auf die bereits erhaltenen Zinsen. Der Zuwachs jeder Periode kommt zum Kapital hinzu, die nächste Periode wächst also von einer höheren Basis."], ["Was werden 500 Dollar im Monat in 20 Jahren?", "Bei 7 % pro Jahr mit monatlicher Verzinsung rund 260.000 Dollar allein aus den Sparraten; mit 10.000 Dollar Startkapital rund {ci_fv}."], ["Was ist die 72er-Regel?", "72 geteilt durch den Jahreszins ergibt ungefähr die Jahre, bis sich Geld verdoppelt: bei 8 % etwa 9 Jahre."], ["Spielt monatliche oder jährliche Verzinsung eine Rolle?", "Etwas. Monatliche Verzinsung bringt beim gleichen Nominalzins etwas mehr als jährliche; der Unterschied wächst mit Zins und Laufzeit."]],
+  "related": ["goal", "fire", "sret", "inf"]
+ },
+
+ "inf": {
+  "how": ["Wählen Sie das Land, einen Startmonat und einen Endmonat.", "Geben Sie einen Betrag in Geld des Startmonats ein.", "Lesen Sie ab, wie viel dieser Betrag in Geld des Endmonats wert ist und wie hoch die Inflation dazwischen war."],
+  "formula": "Heutiger Wert = Betrag × VPI(Endmonat) ÷ VPI(Startmonat)",
+  "formula_p": ["Der Verbraucherpreisindex (VPI) misst jeden Monat die Kosten eines durchschnittlichen Warenkorbs. Der Rechner nutzt den amtlichen Index des gewählten Landes."],
+  "read": ["Sind Ihre Ersparnisse oder Ihr Gehalt weniger gestiegen als dieser Wert, haben Sie Kaufkraft verloren.", "Für die reale Rendite einer Anlage ziehen Sie die Inflation desselben Zeitraums von ihrer Jahresrendite ab."],
+  "limits": ["Ihre eigenen Ausgaben: Der VPI ist ein Durchschnittswarenkorb; Miete, Gesundheit oder Bildung können stärker steigen.", "Monate, die das Statistikamt noch nicht veröffentlicht hat."],
+  "faq": [["Wie berechnet man die Inflation zwischen zwei Zeitpunkten?", "VPI des späteren Monats durch VPI des früheren Monats teilen und 1 abziehen. Um einen Betrag umzurechnen, multipliziert man ihn mit diesem Verhältnis."], ["Welchen Index nutzt der Rechner?", "Den amtlichen Verbraucherpreisindex des jeweiligen Landes, Monat für Monat; für die USA den CPI-U des Bureau of Labor Statistics."]],
+  "related": ["ci", "sret", "goal", "fire"]
+ },
+
+ "sy": {
+  "how": ["Sortieren Sie die Tabelle nach Dividendenrendite, Rückkaufrendite oder gesamter Aktionärsrendite.", "Filtern Sie nach Sektor, um Unternehmen derselben Branche zu vergleichen.", "Öffnen Sie ein Unternehmen, um Dividenden und Rückkäufe Jahr für Jahr zu sehen."],
+  "formula": "Aktionärsrendite = (gezahlte Dividenden + Ausgaben für Aktienrückkäufe) ÷ Börsenwert",
+  "formula_p": ["Dividenden und Rückkäufe stammen aus der Kapitalflussrechnung des letzten Geschäftsjahres jedes Unternehmens in seinen SEC-Berichten; der Börsenwert nutzt den letzten Aktienkurs."],
+  "read": ["Ein Unternehmen kann Geld per Rückkauf statt per Dividende zurückgeben; die Dividendenrendite allein kann also den Großteil übersehen.", "Eine sehr hohe Rückkaufrendite nach einem Kurseinbruch kann ein Einjahreseffekt sein; prüfen Sie mehrere Jahre."],
+  "limits": ["An Mitarbeiter ausgegebene Aktien: Rückkäufe sind der Bruttobetrag, daher kann ein Unternehmen, das vor allem Aktienvergütung ausgleicht, eine hohe Rückkaufrendite zeigen, obwohl die Aktienzahl kaum sinkt.", "Schulden, die zur Finanzierung von Rückkäufen aufgenommen wurden."],
+  "faq": [["Was ist die Aktionärsrendite (Shareholder Yield)?", "Das Geld, das ein Unternehmen im letzten Geschäftsjahr über Dividenden und Aktienrückkäufe an seine Aktionäre zurückgegeben hat, geteilt durch seinen Börsenwert."], ["Ist sie aussagekräftiger als die Dividendenrendite?", "Sie ist vollständiger: Viele US-Unternehmen geben über Rückkäufe mehr zurück als über Dividenden."], ["Woher stammen die Daten?", "Aus der Kapitalflussrechnung im letzten Jahresbericht (10-K) jedes Unternehmens bei der SEC und aus dem letzten Aktienkurs."]],
+  "related": ["div", "sret", "ci"]
+ },
+
+ "fire": {
+  "how": ["Geben Sie Ihr aktuelles Vermögen, Ihre monatliche Sparrate und die erwartete Jahresrendite ein.", "Geben Sie Ihre jährlichen Ausgaben im Ruhestand und die Entnahmerate ein (Standard 4 %).", "Lesen Sie ab, wie viel Sie brauchen und in welchem Alter Ihr Vermögen diesen Betrag erreicht."],
+  "formula": "Benötigtes Vermögen = jährliche Ausgaben ÷ Entnahmerate",
+  "formula_p": ["Bei 4 % Entnahme brauchen Sie das 25-Fache Ihrer Jahresausgaben. Die 4-%-Regel stammt aus der Trinity-Studie (1998) zu US-Aktien und -Anleihen: 4 % im ersten Jahr entnehmen und danach mit der Inflation erhöhen reichte in den meisten historischen Zeiträumen 30 Jahre."],
+  "example": ["Wer {fire_spend} im Jahr ausgibt, braucht bei 4 % Entnahme rund {fire_need} angelegtes Vermögen."],
+  "read": ["Eine niedrigere Entnahmerate (3–3,5 %) gibt mehr Sicherheit für Ruhestände über 30 Jahre.", "Geben Sie die Ausgaben in heutigem Geld ein, rechnen Sie mit einer Rendite nach Inflation."],
+  "limits": ["Gesetzliche Rente und Betriebsrenten, die den Bedarf aus dem Vermögen senken.", "Steuern auf Entnahmen und Kranken- und Pflegeversicherung im Ruhestand.", "Starke Kursverluste in den ersten Ruhestandsjahren, die schwerer wiegen als spätere."],
+  "faq": [["Wie viel Geld brauche ich für den Ruhestand?", "Nach der 4-%-Regel rund das 25-Fache Ihrer Jahresausgaben: {fire_need} für {fire_spend} im Jahr."], ["Was ist die 4-%-Regel?", "Eine Faustregel: Im ersten Ruhestandsjahr 4 % des Vermögens entnehmen und den Betrag danach mit der Inflation erhöhen. Historisch reichte das in den meisten Zeiträumen 30 Jahre."], ["Was bedeutet FIRE?", "Financial Independence, Retire Early: einen großen Teil des Einkommens sparen, damit die Anlagen die Ausgaben Jahre vor dem üblichen Rentenalter decken."]],
+  "related": ["ci", "goal", "div", "inf"]
+ },
+
+ "avg": {
+  "how": ["Tragen Sie jeden Kauf ein: Stückzahl und Preis je Aktie. Für jeden Kauf eine Zeile.", "Geben Sie das Kürzel ein, um den aktuellen Kurs zu laden, oder tragen Sie ihn selbst ein.", "Optional: einen Kaufkurs für jetzt und einen Ziel-Durchschnittskurs eingeben, um zu sehen, wie viele Aktien Sie zum Verbilligen brauchen."],
+  "formula": "Durchschnittskurs = Gesamtkosten ÷ Gesamtstückzahl = Σ(Stück × Preis) ÷ Σ Stück",
+  "example": ["50 Aktien zu 182,40 Dollar, 30 zu 141,10 und 20 zu 118,75 kosten zusammen {avg_cost} für 100 Aktien: ein Durchschnittskurs von {avg_avg} je Aktie. Der einfache Mittelwert der drei Preise wäre 147,42 Dollar – falsch, weil Sie jedes Mal unterschiedlich viele Aktien gekauft haben."],
+  "read": ["Ihr Break-even-Kurs ist Ihr Durchschnittskurs (vor Gebühren).", "Verbilligen senkt den Durchschnittskurs, steckt aber mehr Geld in eine gefallene Position; prüfen Sie zuerst, warum sie gefallen ist.", "Die angezeigte Rendite bezieht sich auf Ihre Gesamtkosten, nicht auf jeden einzelnen Kauf."],
+  "limits": ["Ordergebühren, die Sie zum Preis jedes Kaufs addieren können.", "Steuerliche Regeln: In Deutschland gilt für Depotbestände bei Verkauf das FIFO-Verfahren, nicht der Durchschnittskurs."],
+  "faq": [["Wie berechne ich meinen durchschnittlichen Kaufkurs?", "Stückzahl jedes Kaufs mal Kaufpreis, diese Beträge addieren und durch die Gesamtzahl der Aktien teilen."], ["Wie viele Aktien muss ich zum Verbilligen nachkaufen?", "Geben Sie den möglichen Kaufkurs und den gewünschten Durchschnitt ein; der Rechner ermittelt die Stückzahl: (Ziel × aktuelle Stückzahl − aktuelle Kosten) ÷ (Kaufkurs − Ziel)."]],
+  "related": ["sret", "div", "ci"]
+ },
+
+ "goal": {
+  "how": ["Geben Sie Ihren Zielbetrag und das Datum ein, bis wann Sie ihn erreichen wollen.", "Geben Sie Ihr bereits Erspartes und den jährlichen Zins oder die Rendite ein.", "Lesen Sie ab, wie viel Sie monatlich sparen müssen, oder wechseln Sie den Modus, um zu sehen, wie lange eine feste Sparrate braucht."],
+  "formula": "Monatliche Sparrate = (Ziel − S × (1 + r)<sup>n</sup>) × r ÷ ((1 + r)<sup>n</sup> − 1)",
+  "formula_p": ["S ist Ihr bereits Erspartes, r der Monatszins und n die Zahl der Monate bis zum Zieldatum."],
+  "example": ["Um in 3 Jahren ohne Startkapital 20.000 Dollar bei 4 % pro Jahr zu erreichen, sparen Sie rund {goal_mo} im Monat. Ohne Zinsen wären es {goal_mo0} im Monat."],
+  "read": ["Je länger die Zeit, desto mehr erledigt der Zins für Sie.", "Für Ziele unter 3–5 Jahren passen Tagesgeld oder Festgeld besser als Aktien, die genau dann fallen können, wenn Sie das Geld brauchen."],
+  "limits": ["Steuern auf Zinsen (oberhalb des Sparer-Pauschbetrags).", "Inflation: Der Zielbetrag kauft in Zukunft weniger (siehe Inflationsrechner)."],
+  "faq": [["Wie viel muss ich monatlich sparen, um mein Sparziel zu erreichen?", "Den fehlenden Betrag durch die verbleibenden Monate teilen und den Zinsertrag abziehen. Bei 4 % pro Jahr brauchen 20.000 Dollar in 3 Jahren rund {goal_mo} im Monat."]],
+  "related": ["ci", "fire", "inf", "mtg"]
+ }
+}

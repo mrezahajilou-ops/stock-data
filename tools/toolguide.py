@@ -34,6 +34,7 @@ def _num(v, dec, loc):
     return s
 
 
+MONTHS_DE = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
 MONTHS_ES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 MONTHS_EN = "January February March April May June July August September October November December".split()
 
@@ -44,6 +45,9 @@ def _d(s, loc, day=True):
         y, m = int(s[:4]), int(s[5:7])
         if loc.startswith("en"):
             return ("%s %d, %d" % (MONTHS_EN[m - 1], int(s[8:10]), y)) if day and len(s) >= 10 else "%s %d" % (MONTHS_EN[m - 1], y)
+        if loc.startswith("de"):
+            mn = MONTHS_DE[m - 1]
+            return ("%d. %s %d" % (int(s[8:10]), mn, y)) if day and len(s) >= 10 else "%s %d" % (mn, y)
         if loc.startswith("es"):
             mn = MONTHS_ES[m - 1]
             return ("%d de %s de %d" % (int(s[8:10]), mn, y)) if day and len(s) >= 10 else "%s de %d" % (mn, y)
@@ -56,12 +60,12 @@ def examples(sd, ctx, loc):
     """Numbers for the worked examples, formatted for the site's locale. Amounts are US dollars."""
     out = {}
     money = lambda v, d=0: "$" + _num(v, d, loc) if loc.split("-")[0] in ("en", "ja", "ko", "pt", "es", "tr", "id") else _num(v, d, loc) + " $"
-    pct = lambda v, d=2: _num(v * 100, d, loc) + "%"
+    pct = lambda v, d=2: _num(v * 100, d, loc) + ("\u00a0%" if loc.split("-")[0] in ("de", "fr") else "%")
     num = lambda v, d=0: _num(v, d, loc)
     # mortgage: $400,000 home, 20% down, 30 years at the latest US 30-year rate
     r30 = float(ctx["mr"]["r30"]); L0 = 320000.0; r = r30 / 1200; n = 360
     pay = L0 * r / (1 - (1 + r) ** -n)
-    out.update(mtg_rate=num(r30, 2) + "%", mtg_date=_d(ctx["mr"].get("d", ""), loc), mtg_pay=money(pay, 2), mtg_int=money(pay * n - L0), mtg_tot=money(pay * n))
+    out.update(mtg_rate=num(r30, 2) + ("\u00a0%" if loc.split("-")[0] in ("de", "fr") else "%"), mtg_date=_d(ctx["mr"].get("d", ""), loc), mtg_pay=money(pay, 2), mtg_int=money(pay * n - L0), mtg_tot=money(pay * n))
     # compound interest: $10,000 + $500 a month, 7% a year compounded monthly, 20 years
     P, Mo, i, m = 10000.0, 500.0, 0.07 / 12, 240
     fv = P * (1 + i) ** m + Mo * ((1 + i) ** m - 1) / i

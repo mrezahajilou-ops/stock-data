@@ -1,45 +1,46 @@
 {
  "t": "KOD",
- "what": "Kodiak Sciences is a biotech developing long-acting injected medicines for retinal diseases such as wet age-related macular degeneration and diabetic eye disease, built on its antibody biopolymer conjugate platform.",
- "customers": "If approved, retina specialists and their patients, paid for mainly by Medicare and private insurers; the company has no product revenue.",
+ "what": "Kodiak Sciences develops long-acting injected medicines for retinal diseases, built on a platform that attaches antibodies to a large polymer so the drug stays active in the eye longer. Its lead drug, Zenkuda (tarcocimab tedromer), has now succeeded in five Phase 3 trials in diabetic retinopathy, retinal vein occlusion and wet age-related macular degeneration: in the DAYBREAK study, reported in 2026, it met its main goal in wet AMD with most patients dosed every 24 weeks, and the second drug in that study, tabirafusp-ted (KSI-501), which blocks both IL-6 and VEGF, also succeeded and is now in a Phase 3 trial in diabetic macular edema. Kodiak planned to file for US approval of Zenkuda in several diseases by the end of 2026 and said it expected the first Phase 3 results for KSI-101, a treatment for macular edema caused by inflammation, in December 2026, with a filing planned for the second quarter of 2027 if successful. The company has no product revenue; at the end of September 2026 it held about $89 million of cash.",
+ "customers": "Retina specialists and their patients with wet AMD, diabetic eye disease, retinal vein occlusion and inflammatory macular edema, once its medicines are approved.",
  "money": [
   [
-   "Tarcocimab tedromer",
-   "lead program",
-   "Anti-VEGF antibody attached to a polymer to stay in the eye longer, tested in wet AMD and diabetic retinopathy"
+   "Zenkuda (tarcocimab tedromer)",
+   "lead candidate",
+   "long-acting anti-VEGF antibody conjugate for diabetic retinopathy, retinal vein occlusion and wet AMD"
   ],
   [
-   "KSI-501",
-   "second program",
-   "Bispecific molecule blocking both IL-6 and VEGF for retinal disease with inflammation"
+   "Tabirafusp-ted and KSI-101",
+   "later candidates",
+   "bispecific medicines blocking IL-6 and VEGF for wet AMD, diabetic macular edema and inflammatory macular edema"
   ],
   [
    "Product revenue",
-   "none",
-   "Spending is funded by its cash reserves and share sales"
+   "none yet",
+   "spending is funded by cash reserves and share sales"
   ]
  ],
- "moat": "A platform designed to stretch the time between eye injections, which is the main burden in treating chronic retinal disease.",
+ "moat": "Its patented antibody biopolymer conjugate technology aims for much longer gaps between injections than standard drugs.",
  "rivals": [
   "Regeneron|REGN",
-  "Ocular Therapeutix|OCUL"
+  "Roche",
+  "Ocular Therapeutix|OCUL",
+  "EyePoint Pharmaceuticals|EYPT"
  ],
  "risks": [
-  "Wet AMD treatment is dominated by Regeneron’s Eylea and Roche’s Vabysmo, both with long dosing intervals of their own",
-  "An earlier version of its lead drug missed its goal in a 2022 trial, a reminder of how hard it is to beat the standard of care",
-  "The balance sheet at the end of September showed only about $89 million of cash and equity of about $13 million, so new funding is a central issue unless it has raised since",
-  "Losses of about $247 million over the last twelve months"
+  "Eylea and Vabysmo dominate wet AMD and already allow long gaps between injections",
+  "The company has never sold a product and still needs regulators to approve its first one",
+  "Cash on hand is small compared with yearly spending, so new funding is a central issue"
  ],
  "opportunities": [
-  "Six analysts cover the stock with an average target of about $130 against a $118 price",
-  "A successful late-stage result would put it among the few challengers in a retinal market worth tens of billions of dollars",
-  "KSI-501 gives a second shot on goal in inflammatory retinal disease"
+  "Five successful Phase three trials give Zenkuda a broad application across several eye diseases",
+  "Dosing every six months would mean far fewer clinic visits for patients",
+  "The bispecific drugs give it further chances in inflammatory eye disease"
  ],
- "watch": "Late-stage trial readouts for tarcocimab and how the company funds its spending.",
- "updated": "2026-11",
+ "watch": "The KSI-101 Phase 3 results, the Zenkuda approval filing and how the company funds its spending.",
+ "updated": "2026-12",
  "view": [
   "Kodiak’s story is about making eye injections less frequent. Its antibody biopolymer conjugates are meant to stay active in the eye far longer than standard anti-VEGF drugs, which would cut the monthly or bimonthly clinic visits that many patients struggle to keep up with.",
-  "The track record is mixed. An earlier trial of its lead drug failed in 2022, and the company has never had product revenue. It lost about $247 million over the last twelve months, close to its yearly run rate since 2021. At the end of September the balance sheet showed only about $89 million of cash and equity of about $13 million, yet the stock trades at $118 for a market value of about $7.7 billion, which tells you investors are pricing in trial success.",
+  "The track record is mixed. An earlier trial of its lead drug failed in 2022, and the company has never had product revenue. It lost about $247 million over the last twelve months, close to its yearly run rate since 2021. At the end of September the balance sheet showed only about $89 million of cash and equity of about $13 million, yet at the 16 December 2026 close of $134 the market value was about $8.8 billion, which tells you investors are pricing in trial success.",
   "Wet AMD is a large market, but the leaders have already stretched their own dosing intervals and spend heavily to defend them. For Kodiak, everything rests on its trials showing durability and safety clearly enough to win doctors over, and on raising money on good terms."
  ],
  "bull": "Phase 3 data show clearly longer intervals between injections with vision results similar to the leading drugs, opening a path to approval and partnerships.",

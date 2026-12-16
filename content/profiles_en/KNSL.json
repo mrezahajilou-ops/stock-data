@@ -1,1 +1,41 @@
-{"t": "KNSL", "what": "Kinsale writes excess and surplus lines insurance: cover for risks standard insurers decline, such as unusual commercial property, contractors and small specialty exposures, underwritten entirely on its own technology.", "customers": "Wholesale brokers bringing hard-to-place risks from retail agents.", "money": [["Excess and surplus lines premiums", "almost all of it", "specialty commercial property and casualty"], ["Investment income", "the rest", "returns on the invested float"]], "moat": "Everything is underwritten in-house on its own systems, with no delegated authority to agents, which gives it better data and a far lower expense ratio than competitors.", "rivals": ["W. R. Berkley|WRB", "RLI|RLI", "Markel|MKL", "Ryan Specialty|RYAN"], "risks": ["Specialty insurance pricing is softening after several very profitable years", "The analyst average target is about 10% below the current price", "Growth has been exceptional, and that is hard to sustain as the company gets larger"], "opportunities": ["A 26.9% net margin and $973M of free cash flow on $2.0B of revenue", "Revenue grew from $654M to $1.9B in four years", "Its combined ratio is among the best in American insurance, which means it earns money on underwriting, not just investments"], "watch": "The combined ratio and gross written premium growth.", "updated": "2026-11"}
+{
+ "t": "KNSL",
+ "what": "Kinsale Capital insures risks that standard insurers turn down, in the excess and surplus lines market: unusual commercial property, construction, products and small specialty businesses. It focuses on small accounts sold through wholesale brokers and runs all its underwriting on its own technology, which keeps its expense ratio among the lowest in the industry. In the third quarter of 2026 gross written premiums fell 4.8% to $462.9 million because property premiums dropped 19.3% amid heavy competition, including a 26.8% fall in its commercial property division, while casualty premiums rose 0.9%. Net earned premiums still grew 3.0% to $423.5 million and the combined ratio was 75.4%, so it kept about 25 cents of underwriting profit per dollar of earned premium before investment income. Net income fell 31% to $98.1 million, or $4.36 per share, while operating earnings, which leave out investment gains and losses, rose 6% to $128.3 million; share buybacks lifted operating earnings per share by about 9%.",
+ "customers": "Small and mid-sized businesses with hard-to-place risks, reached through wholesale insurance brokers.",
+ "money": [
+  [
+   "Casualty",
+   "most of the premiums",
+   "general liability, construction, products, excess casualty, professional and other specialty casualty lines"
+  ],
+  [
+   "Property",
+   "a smaller part, shrinking in 2026",
+   "commercial property, small business property and homeowners risks in the surplus lines market"
+  ],
+  [
+   "Investment income and fees",
+   "the rest of revenue",
+   "returns on invested premiums and policy fees"
+  ]
+ ],
+ "moat": "Its own underwriting technology gives it one of the lowest expense ratios in American insurance, so it can price small, unusual risks profitably while keeping full control of every policy.",
+ "rivals": [
+  "W. R. Berkley|WRB",
+  "RLI|RLI",
+  "Markel|MKL",
+  "Skyward Specialty|SKWD"
+ ],
+ "risks": [
+  "Property insurance prices are falling as new capital and competitors pour into the market",
+  "Premium growth has turned negative after years of rapid expansion",
+  "A large hurricane or other catastrophe can wipe out much of a quarter's underwriting profit"
+ ],
+ "opportunities": [
+  "Its low-cost platform lets it stay profitable at prices where rivals struggle",
+  "Casualty lines are still growing and make up most of the business",
+  "Buybacks and rising investment income lift earnings per share even when premiums shrink"
+ ],
+ "watch": "Gross written premium growth, property pricing and the combined ratio.",
+ "updated": "2026-12"
+}

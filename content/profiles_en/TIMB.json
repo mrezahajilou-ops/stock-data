@@ -1,1 +1,41 @@
-{"t": "TIMB", "what": "TIM is one of Brazil's three big mobile operators, selling phone service and home internet across the country, and it acquired part of Oi's mobile business in 2022.", "customers": "Brazilian households and businesses, mostly on prepaid and postpaid mobile plans.", "money": [["Mobile", "almost all of it", "prepaid and postpaid phone service"], ["Fixed and other", "the rest", "home broadband and corporate connectivity"]], "moat": "A three-operator market after the Oi breakup, with spectrum and towers that would cost a fortune to replicate, in a country of 200 million people.", "rivals": ["Vivo|VIV", "Claro", "Oi", "Telefonica Brasil|VIV"], "risks": ["Earnings are exposed to the Brazilian real, which can move sharply against the dollar", "Brazilian regulators and courts intervene in telecom pricing and consumer terms", "Mobile penetration is already high, so growth has to come from revenue per user"], "opportunities": ["12.6 times earnings and 5.7 times free cash flow with $1.6B of free cash flow", "A 16.2% net margin and only $507M of debt against $659M of cash", "Analysts see about 24% upside, and prepaid customers keep migrating to higher-value postpaid plans"], "watch": "Postpaid subscriber mix and average revenue per user in local currency.", "updated": "2026-11"}
+{
+ "t": "TIMB",
+ "what": "TIM is one of Brazil's three big mobile operators, majority-owned by Italy's Telecom Italia, selling prepaid and postpaid phone plans, TIM UltraFibra home fibre and services for companies; in 2022 it took over part of Oi's mobile business. In the third quarter of 2026 net revenue rose 5.3% to 7.07 billion reais: mobile service revenue grew 4% to 6.45 billion reais on higher postpaid spending per customer, and fixed revenue jumped 30.1% to 430 million reais, helped by the purchases of V8.TECH and I-Systems. Normalised EBITDA rose 6.7% to 3.70 billion reais, a 52.4% margin. Reported net income fell 18% to 991 million reais because of a 207 million reais adjustment to the I-Systems purchase price, consulting costs and one-off tax items; excluding them it fell 7.8% to 1.11 billion reais. Net debt dropped to 11.1 billion reais, 0.78 times EBITDA, and TIM kept its 2026 targets of about 5% service revenue growth and 6% to 8% EBITDA growth.",
+ "customers": "Brazilian consumers on prepaid and postpaid plans, households buying fibre broadband, and companies buying connectivity and digital services.",
+ "money": [
+  [
+   "Mobile services",
+   "about nine tenths",
+   "prepaid, postpaid and control plans, mobile data and services for companies"
+  ],
+  [
+   "Fixed services",
+   "a small but fast-growing part",
+   "TIM UltraFibra home fibre, corporate connectivity and fibre network services"
+  ],
+  [
+   "Equipment",
+   "a small part",
+   "handsets and devices"
+  ]
+ ],
+ "moat": "Nationwide spectrum and network coverage that only three operators have, after the market consolidated with the split of Oi's mobile business.",
+ "rivals": [
+  "Telefônica Brasil (Vivo)|VIV",
+  "Claro (América Movil)|AMX",
+  "Brisanet",
+  "Algar Telecom"
+ ],
+ "risks": [
+  "Results are earned in reais, so a weaker Brazilian currency cuts their value in dollars",
+  "Brazil's regulators, courts and tax authorities can change pricing rules and costs",
+  "The mobile customer base is shrinking slightly, so growth depends on higher spending per user"
+ ],
+ "opportunities": [
+  "Postpaid plans and home fibre raise revenue per customer",
+  "Services for companies, such as connected vehicles and smart cities, are growing fast",
+  "Falling debt leaves room for dividends and share buybacks"
+ ],
+ "watch": "Postpaid revenue per user, UltraFibra customer growth and the EBITDA margin.",
+ "updated": "2026-12"
+}

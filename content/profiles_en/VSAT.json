@@ -1,1 +1,36 @@
-{"t": "VSAT", "what": "Viasat runs satellite broadband and defence communications. It provides internet to aircraft, ships and remote homes, and sells secure communications and encryption to the American military.", "customers": "Airlines fitting in-flight wifi, shipping operators, remote households and the American defence establishment.", "money": [["Communication Services", "the larger part", "in-flight connectivity, maritime and fixed broadband"], ["Defense and Advanced Technologies", "the rest", "secure military communications, encryption and space systems"]], "moat": "Licensed spectrum and satellites already in orbit, plus defence contracts and security clearances that make the government business difficult to displace.", "rivals": ["EchoStar|SATS", "Starlink", "Iridium|IRDM", "Intelsat"], "risks": ["$7.1B of debt against $1.7B of cash, the central problem for this company", "Starlink is taking aviation and maritime customers with lower prices and better performance", "A reported net loss of $97M"], "opportunities": ["$588M of free cash flow at about 15 times cash flow", "Analysts see about 67% upside, with 10 covering the stock", "The defence business is growing and would be worth a substantial sum on its own"], "watch": "In-flight connectivity aircraft installed and the pace of debt reduction.", "updated": "2026-11"}
+{
+ "t": "VSAT",
+ "what": "Viasat runs satellite networks that bring broadband to aircraft, ships, governments and remote homes, including the global services of Inmarsat, which it bought in 2023, and it sells secure communications, encryption and tactical data links to the American military. In the second quarter of its fiscal year 2027, which ended on 30 September 2026, revenue rose 3% to $1.18 billion. Defense and Advanced Technologies grew 20% to $365 million, led by tactical networking and information security, while Communication Services fell 3% to $815 million: aviation revenue rose 8% with about 4,490 commercial aircraft in service, but maritime and home broadband declined. Adjusted EBITDA fell 4% to $370 million. With the ViaSat-3 F2 and F3 satellites in service, Viasat expects mid-single-digit revenue growth for the year, more than $225 million of free cash flow after $850 million to $900 million of capital spending, and about $2 billion of new defence awards. It also said commercial aviation revenue is expected to decline in fiscal 2028 after announcements by some airline customers that will affect 15% to 20% of that revenue over time.",
+ "customers": "Airlines that offer wi-fi on board, shipping companies, governments and armed forces, and households in areas without fast fixed internet.",
+ "money": [
+  [
+   "Communication Services",
+   "about two thirds",
+   "in-flight connectivity, maritime and government satellite services and fixed broadband, including Inmarsat"
+  ],
+  [
+   "Defense and Advanced Technologies",
+   "about a third",
+   "tactical data links, encryption and cyber defence, and space systems for the US military and allies"
+  ]
+ ],
+ "moat": "Its own high-capacity satellites, Inmarsat's global spectrum rights and long-standing, security-cleared defence programmes are hard for newcomers to copy.",
+ "rivals": [
+  "Starlink",
+  "SES",
+  "Gogo|GOGO",
+  "Iridium|IRDM"
+ ],
+ "risks": [
+  "Starlink is winning airline and shipping customers with lower prices and faster service",
+  "Debt remains heavy after the Inmarsat purchase and its costly new satellite programme",
+  "Announcements by airline customers point to lower aviation revenue in the next fiscal year"
+ ],
+ "opportunities": [
+  "Defence demand for secure networks and encryption is growing faster than the rest of the business",
+  "Its newest satellites add capacity that can be sold without building more",
+  "Lower satellite spending after the latest launches leaves more cash to pay down debt"
+ ],
+ "watch": "Defence awards, aviation revenue as airline contracts change, and the pace of debt reduction.",
+ "updated": "2026-12"
+}

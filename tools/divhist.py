@@ -315,7 +315,10 @@ def apply(url, doc, lang, sd, seg=None, name_of=None):
         if not nm:
             h = re.search(r'<h1[^>]*>(.*?)</h1>', doc, flags=re.S)
             nm = re.sub(r'<[^>]+>', '', h.group(1)).split(' (')[0].strip() if h else t
-        return page_extra.insert(doc, block(f, nm, lang) + calc_links(sd, lang, t), url)
+        b = block(f, nm, lang)
+        # block() returns {html, qa}: the calculator links go inside its html (adding a str to the dict raised on every page, 15-16 Dec)
+        b = dict(b, html=b.get('html', '') + calc_links(sd, lang, t))
+        return page_extra.insert(doc, b, url)
     except Exception as ex:
         print('divhist failed on', url, ex)
         return doc

@@ -2150,6 +2150,14 @@ def reconcile_per_share(rec, mk, ref):
         w2 = isinstance(yeps, (int, float)) and yeps and e_now and 0.8 < (e_now / yeps) / F < 1.25
         if not (w1 or w2):
             F = None
+    if F and F > 1.0:
+        # 16 Dec 2026: a split leaves the balance sheet as it was; a stock-for-stock merger or a large share sale does
+        # not. Vivmark (Equity Residential + AvalonBay, Aug 2026) and SM Energy (+ Civitas) doubled their share counts,
+        # and the test above read that as a 2:1 split and halved every past EPS. When assets and equity both grew by
+        # half or more since the last annual report, the new shares are real new shares: keep the reported history.
+        la, le, ba, be = last.get("assets"), last.get("equity"), bs.get("assets"), bs.get("equity")
+        if la and ba and la > 0 and ba / la > 1.5 and (not (le and be and le > 0) or be / le > 1.5):
+            F = None
     if F and F != 1.0:
         for row in rec["annual"] + [t, rec.get("latest") or {}]:
             skip = t_filled if row is t else set()

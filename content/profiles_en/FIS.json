@@ -1,1 +1,41 @@
-{"t": "FIS", "what": "FIS runs the software banks use to keep accounts, process payments and run their branches, and sells capital markets software for trading and treasury operations.", "customers": "Banks and credit unions of every size, plus asset managers and corporate treasuries.", "money": [["Banking Solutions", "the larger part", "core account processing, digital banking and payments"], ["Capital Market Solutions", "a large part", "trading, treasury and lending software"], ["Corporate and other", "the rest", "remaining businesses after the Worldpay separation"]], "moat": "Core banking software is the hardest thing in a bank to replace: an account processing migration takes years and risks every customer record, so contracts renew almost automatically.", "rivals": ["Fiserv|FISV", "Jack Henry|JKHY", "Temenos", "Oracle|ORCL"], "risks": ["$10.6B of debt against $599M of cash", "The Worldpay merger and then separation destroyed a lot of value and the shares are far below their peak", "Banks are slow to spend, and the revenue grows only in the low single digits"], "opportunities": ["3.9 times earnings and 4.8 times free cash flow, among the cheapest valuations in payments software", "$2.8B of free cash flow against a $13.4B market value", "Analysts see about 34% upside, with 23 covering the stock"], "watch": "Recurring revenue growth in Banking Solutions and the pace of debt reduction.", "updated": "2026-11"}
+{
+ "t": "FIS",
+ "what": "FIS runs the software banks use to keep accounts, process payments and run digital banking, and it processes credit and debit cards for card issuers; it also sells capital markets software for trading, treasury and lending. In January 2026 it completed the purchase of Global Payments' card issuer processing business, now FIS Total Issuing Solutions, and sold its remaining stake in Worldpay. Third-quarter 2026 revenue rose 27% to $3.45 billion, or 3.7% on a like-for-like basis; total debt stood at $20.8 billion, and it trimmed its full-year profit outlook because of delayed customer conversions and higher technology spending.",
+ "customers": "Banks and credit unions of every size, card issuers, and asset managers and corporate treasuries.",
+ "money": [
+  [
+   "Banking Solutions",
+   "the larger part",
+   "core account processing, digital banking, payments and card issuer processing"
+  ],
+  [
+   "Capital Market Solutions",
+   "a large part",
+   "trading, treasury and lending software"
+  ],
+  [
+   "Corporate and other",
+   "the rest",
+   "smaller non-strategic businesses being wound down or sold"
+  ]
+ ],
+ "moat": "Core banking software is the hardest thing in a bank to replace: an account processing migration takes years and risks every customer record, so contracts renew almost automatically.",
+ "rivals": [
+  "Fiserv|FISV",
+  "Jack Henry|JKHY",
+  "Temenos",
+  "Oracle|ORCL"
+ ],
+ "risks": [
+  "Debt rose sharply to pay for the card issuing business, and share buybacks are on hold until it comes down",
+  "Like-for-like growth is only in the low single digits",
+  "Delayed customer conversions and higher technology and security spending led it to trim its profit outlook"
+ ],
+ "opportunities": [
+  "Card issuer processing adds a large, high-margin business with long contracts",
+  "Core banking software is rarely replaced, so revenue is highly recurring",
+  "Strong free cash flow to pay down debt"
+ ],
+ "watch": "Like-for-like revenue growth, the integration of Total Issuing Solutions and the pace of debt reduction.",
+ "updated": "2026-12"
+}

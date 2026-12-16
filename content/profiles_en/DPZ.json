@@ -1,1 +1,46 @@
-{"t": "DPZ", "what": "Domino's Pizza is the world's largest pizza chain by sales. It owns few restaurants: franchisees run almost all of them, and Domino's earns royalties and sells them dough, cheese and equipment through its own supply chain.", "customers": "Franchisees, who pay royalties and buy supplies, and ultimately the customers ordering delivery and carryout.", "money": [["Supply chain", "the largest revenue line", "dough, cheese and equipment sold to franchisees"], ["United States franchise royalties and fees", "most of the profit", "royalties on franchisee sales plus advertising fees"], ["International franchise royalties", "a large part", "royalties from about 90 markets"], ["Company-owned stores", "the rest", "the small number of stores it runs itself"]], "moat": "A delivery network of over 21,000 stores and an ordering technology stack built over two decades, which lets it deliver faster and cheaper than any single-market competitor.", "rivals": ["Yum Brands|YUM", "Papa John's|PZZA", "Little Caesars", "DoorDash|DASH"], "risks": ["$5.0B of debt against $126M of cash, the result of years of borrowing to buy back shares", "Delivery apps have given every local pizzeria a delivery capability Domino's used to own alone", "The analyst average target is roughly where the shares trade"], "opportunities": ["19 times earnings with $636M of free cash flow and a 12.2% net margin", "The franchise model means revenue grows without Domino's spending on new stores", "International store count keeps growing and carries royalty revenue at almost no cost"], "watch": "United States same-store sales and net store openings worldwide.", "updated": "2026-11"}
+{
+ "t": "DPZ",
+ "what": "Domino's Pizza is the world's largest pizza company by sales. It owns few restaurants: franchisees run almost all of its more than 22,000 stores, and Domino's earns royalties and sells them dough, cheese and equipment through its own supply chain. US same-store sales rose only 0.3% in the third quarter of 2026 as customers under pressure spent less per order, but order counts grew, global retail sales rose 3.2% excluding currency moves and it added 175 stores net; Joe Jordan became chief executive in 2026.",
+ "customers": "Franchisees, who pay royalties and buy supplies, and ultimately the customers ordering delivery and carryout.",
+ "money": [
+  [
+   "Supply chain",
+   "the largest revenue line",
+   "dough, cheese and equipment sold to franchisees"
+  ],
+  [
+   "United States franchise royalties and fees",
+   "most of the profit",
+   "royalties on franchisee sales plus advertising fees"
+  ],
+  [
+   "International franchise royalties",
+   "a large part",
+   "royalties from about 90 markets"
+  ],
+  [
+   "Company-owned stores",
+   "the rest",
+   "the small number of stores it runs itself"
+  ]
+ ],
+ "moat": "A delivery network of more than 22,000 stores and an ordering technology stack built over two decades, which lets it deliver faster and cheaper than any single-market competitor.",
+ "rivals": [
+  "Yum Brands|YUM",
+  "Papa John's|PZZA",
+  "Little Caesars",
+  "DoorDash|DASH"
+ ],
+ "risks": [
+  "Heavy debt from years of borrowing to buy back shares",
+  "Customers under financial pressure are spending less per order",
+  "Delivery apps give every local pizzeria a delivery service Domino's used to have to itself"
+ ],
+ "opportunities": [
+  "Order counts keep growing and it is gaining share in pizza",
+  "The franchise model means revenue grows without Domino's spending on new stores",
+  "Room for many more US stores, and international openings bring royalties at almost no cost"
+ ],
+ "watch": "US same-store sales and order counts, and net store openings worldwide.",
+ "updated": "2026-12"
+}

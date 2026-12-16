@@ -238,6 +238,8 @@
 #rzs .rnleg i{display:inline-block;width:11px;height:11px;border-radius:3px;vertical-align:middle;margin-left:5px}
 #rzs .rnbar:hover{opacity:.8}
 #rzs .rng{display:flex;gap:4px;flex-wrap:wrap}
+#rzs .rng .rnsep{width:1px;background:var(--line);margin:3px 5px}
+@media(max-width:560px){#rzs .rng .rnsep{display:none}}
 #rzs .rng button{background:var(--bg);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:800;cursor:pointer;font-family:inherit}
 #rzs .rng button.on{background:var(--lime);color:#0b1726;border-color:var(--lime)}
 #rzs .perf{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:10px}
@@ -939,23 +941,28 @@ function drawAnalyst(d){var box=$('rzs-an'),A=d.analyst;if(!box||!A||!A.tgt)retu
     '<p class="xnote">میانگین پیش‌بینی تحلیلگرهای وال‌استریت، روزانه به‌روز میشه. P/E آینده = قیمت ÷ سود پیش‌بینی‌شده‌ی ۱۲ ماه آینده. پیش‌بینی تحلیلگرها اغلب اشتباه از آب درمیاد؛ آموزشیه و پیشنهاد خرید یا فروش نیست.</p>';
   box.innerHTML=ACCESS?h:'<div style="position:relative"><div style="filter:blur(6px);opacity:.5;pointer-events:none;user-select:none">'+h+'</div><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><a class="btn" href="'+esc(SUB_URL)+'">🔒 مخصوص مشترکین Stock Pro</a></div></div>';box.style.display=''}
 
-/* ---- revenue & net income history (annual 10 years / last 12 quarters) ---- */
-var RN_MODE='y';
+/* ---- revenue & net income history (annual 5 years, 10 on request / last 12 quarters) ----
+   16 Dec 2026 (owner): the first view is the last 5 fiscal years (+TTM) with the revenue change between neighbouring
+   bars drawn as a connecting line with its percentage; a 5/10-year switch widens it to 10 years, and there the
+   percentages are left out because the bars get too narrow for them. */
+var RN_MODE='y',RN_YRS=5;
 function rnUnit(m){return m>=5e9?[1e9,'B']:m>=5e6?[1e6,'M']:[1e3,'K']}
 function rnFmt(v,u){if(v==null)return '—';var x=v/u[0],a=Math.abs(x);return (x<0?'-':'')+'$'+(a>=100||a===Math.round(a)?a.toFixed(0):a.toFixed(1))+u[1]}
 function drawRN(d){var box=$('rzs-rn');if(!box)return;
-  var A=(d.annual||[]).slice(-10).map(function(y){return {l:String(y.fy),r:y.revenue,n:y.net_income}}),TTR=ttmRow(d);
+  var AN=(d.annual||[]).length,A=(d.annual||[]).slice(-(RN_YRS===10?10:5)).map(function(y){return {l:String(y.fy),r:y.revenue,n:y.net_income}}),TTR=ttmRow(d);
   if(TTR)A.push({l:'TTM',r:TTR.revenue,n:TTR.net_income,ttm:1});   /* the last twelve months always close the series (same as the small charts and the table) */
   var Q=(d.quarterly||[]).map(function(q){var e=new Date(q[0]+'T12:00:00Z');return {l:'Q'+(Math.floor(e.getUTCMonth()/3)+1)+"'"+String(e.getUTCFullYear()).slice(2),r:q[1],n:q[2],e:q[0]}});
   if(RN_MODE==='q'&&!Q.length)RN_MODE='y';var S=RN_MODE==='q'?Q:A;
-  var head='<div class="axhead"><h3 style="margin:0">درآمد و سود خالص</h3><div class="rng">'+'<button data-rn="y"'+(RN_MODE==='y'?' class="on"':'')+'>سالانه</button>'+(Q.length?'<button data-rn="q"'+(RN_MODE==='q'?' class="on"':'')+'>فصلی</button>':'')+'</div></div>';
+  var head='<div class="axhead"><h3 style="margin:0">درآمد و سود خالص</h3><div class="rng">'+'<button data-rn="y"'+(RN_MODE==='y'?' class="on"':'')+'>سالانه</button>'+(Q.length?'<button data-rn="q"'+(RN_MODE==='q'?' class="on"':'')+'>فصلی</button>':'')+
+    (RN_MODE==='y'&&AN>5?'<span class="rnsep"></span><button data-rny="5"'+(RN_YRS!==10?' class="on"':'')+'>۵ سال</button><button data-rny="10"'+(RN_YRS===10?' class="on"':'')+'>۱۰ سال</button>':'')+'</div></div>';
   var pts=S.filter(function(x){return x.r!=null||x.n!=null});if(pts.length<2){box.innerHTML=head+'<div class="empty" style="padding:14px">داده‌ی کافی نیست.</div>';return}
   var mx=0,mn=0;pts.forEach(function(x){[x.r,x.n].forEach(function(v){if(v!=null){mx=Math.max(mx,v);mn=Math.min(mn,v)}})});if(mx<=0)mx=1;var u=rnUnit(Math.max(mx,-mn));
   var st=(function(r){var e=Math.pow(10,Math.floor(Math.log10(r/4))),m=r/4/e;return (m<=1?1:m<=2?2:m<=5?5:10)*e})(mx-mn);mx=Math.ceil(mx/st)*st;mn=Math.floor(mn/st)*st;
   if(mn<0&&pts.some(function(x){return (x.n!=null&&x.n<0)||(x.r!=null&&x.r<0)}))mn-=st*0.6;   /* labels under negative bars must not touch the quarter labels */
   /* left margin wide enough for the longest axis label (German "−16 Mrd. $" was cut off at the left edge) */
   var _ml=0;for(var _v=Math.ceil(mn/st-1e-9)*st;_v<=mx+st*1e-6;_v+=st)_ml=Math.max(_ml,String(rnFmt(Math.round(_v/st)*st,u)).length);
-  var W=680,H=262,PL=Math.max(46,Math.ceil((_ml+(/^(fa|en|ar)/i.test(document.documentElement.lang||'fa')?0:5))*6.2)+10),PR=8,PT=26,PB=28,span=mx-mn,bw=(W-PL-PR)/pts.length,b=Math.min(26,bw*0.34);
+  var GR=RN_MODE==='y'&&RN_YRS!==10;   /* growth connectors only in the 5-year view */
+  var W=680,H=GR?286:262,PL=Math.max(46,Math.ceil((_ml+(/^(fa|en|ar)/i.test(document.documentElement.lang||'fa')?0:5))*6.2)+10),PR=8,PT=GR?46:26,PB=28,span=mx-mn,bw=(W-PL-PR)/pts.length,b=Math.min(26,bw*0.34);
   var lf=pts.length>8?8.5:9.5,sh=function(v){var a2=Math.abs(v)/u[0];return (v<0?'-':'')+(a2>=100?a2.toFixed(0):a2>=10?a2.toFixed(1):a2.toFixed(2))};
   var Y=function(v){return PT+(H-PT-PB)*(mx-v)/span},z=Y(0),g='';
   /* gridlines on round values only (Dec 2026: with negative years the extra room below shifted every line off the round
@@ -968,6 +975,15 @@ function drawRN(d){var box=$('rzs-rn');if(!box)return;
     if(x.n!=null){var y3=Y(Math.max(0,x.n)),y4=Y(Math.min(0,x.n));g+='<rect class="rnbar" x="'+(cx+1).toFixed(1)+'" y="'+y3.toFixed(1)+'" width="'+b.toFixed(1)+'" height="'+Math.max(1,y4-y3).toFixed(1)+'" rx="3" fill="'+(x.n<0?C.bad:C.mid)+'"><title>'+x.l+' · سود خالص '+rnFmt(x.n,u)+'</title></rect>'+
       '<text x="'+(cx+b/2+1).toFixed(1)+'" y="'+(x.n>=0?y3-3:y4+10).toFixed(1)+'" text-anchor="middle" fill="'+(x.n<0?C.bad:C.mid)+'" font-size="'+lf+'" font-weight="700" font-family="Vazirmatn,Tahoma">'+sh(x.n)+'</text>'}
     g+='<text x="'+cx.toFixed(1)+'" y="'+(H-8)+'" fill="'+(x.ttm?C.mid:'#8A8F99')+'" font-size="10.5" font-weight="'+(x.ttm?'700':'400')+'" text-anchor="middle">'+x.l+'</text>'});
+  if(GR){var gl='';for(var i=1;i<pts.length;i++){var a=pts[i-1],c=pts[i];if(a.r==null||c.r==null||a.r<=0)continue;
+      var ch=c.r/a.r-1,col=ch>=0?C.good:C.bad,x1=PL+bw*(i-1)+bw/2-b/2-1,x2=PL+bw*i+bw/2-b/2-1,ya=Y(Math.max(0,a.r))-17,yb=Y(Math.max(0,c.r))-17;
+      var tx=(Math.abs(ch)>=9.995?(ch>=0?'+':'-')+Math.abs(ch).toFixed(0)+'x':(ch>=0?'+':'')+(Math.abs(ch)>=0.0995?(ch*100).toFixed(0):(ch*100).toFixed(1))+'%'),pw=tx.length*6.4+12,mxp=(x1+x2)/2,myp=(ya+yb)/2;
+      /* the line leaves above the value label of the left bar and lands above the label of the right bar; the TTM step is dashed (12 months against the last fiscal year) */
+      gl+='<path d="M'+x1.toFixed(1)+' '+ya.toFixed(1)+' L'+x2.toFixed(1)+' '+yb.toFixed(1)+'" stroke="'+col+'" stroke-width="1.6" fill="none" stroke-linecap="round"'+(c.ttm?' stroke-dasharray="4 3"':'')+' opacity=".9"/>'+
+        '<circle cx="'+x1.toFixed(1)+'" cy="'+ya.toFixed(1)+'" r="2.4" fill="'+col+'"/><circle cx="'+x2.toFixed(1)+'" cy="'+yb.toFixed(1)+'" r="2.4" fill="'+col+'"/>'+
+        '<g><title>'+a.l+' → '+c.l+' · درآمد '+tx+'</title><rect x="'+(mxp-pw/2).toFixed(1)+'" y="'+(myp-9).toFixed(1)+'" width="'+pw.toFixed(1)+'" height="18" rx="9" fill="#13233a" stroke="'+col+'" stroke-width="1.2"/>'+
+        '<text x="'+mxp.toFixed(1)+'" y="'+(myp+4).toFixed(1)+'" text-anchor="middle" fill="'+col+'" font-size="10.5" font-weight="700" font-family="Vazirmatn,Tahoma">'+tx+'</text></g>'}
+    g+=gl}
   var svg='<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto;display:block;direction:ltr">'+g+'</svg>';
   var f=pts[0],l=pts[pts.length-1],sum='';
   var cg=function(a,b2,n){return a>0&&b2>0&&n>0?Math.pow(b2/a,1/n)-1:null},P=function(v){return '<span class="ltr">'+(v>=0?'+':'')+(v*100).toFixed(1)+'%</span>'};
@@ -977,8 +993,8 @@ function drawRN(d){var box=$('rzs-rn');if(!box)return;
   else{var yo=pts.length>=5?pts[pts.length-5]:null,ry=yo&&yo.r>0&&l.r!=null?l.r/yo.r-1:null,ny=yo&&yo.n>0&&l.n!=null?l.n/yo.n-1:null;
     sum='آخرین فصل ('+l.l+'): درآمد <span class="ltr">'+rnFmt(l.r,u)+'</span>'+(ry!=null?' ('+P(ry)+' نسبت به همین فصل سال قبل)':'')+'، سود خالص <span class="ltr">'+rnFmt(l.n,u)+'</span>'+(ny!=null?' ('+P(ny)+')':'')+'.'}
   box.innerHTML=head+'<p class="rnsum">'+sum+'</p>'+svg+'<div class="rnleg"><span><i style="background:'+C.good+'"></i>درآمد</span><span><i style="background:'+C.mid+'"></i>سود خالص</span><span><i style="background:'+C.bad+'"></i>زیان</span></div>'+
-    '<p class="xnote">از گزارش‌های رسمی 10-K و 10-Q شرکت به SEC'+(d.reported_currency&&d.reported_currency!=='USD'?' (تبدیل‌شده به دلار)':'')+'. '+(RN_MODE==='q'?'فصل چهارم = کل سال منهای سه فصل اول.':'')+'</p>';
-  box.onclick=function(e){var t=e.target.closest('[data-rn]');if(t){RN_MODE=t.dataset.rn;drawRN(d)}}}
+    '<p class="xnote">از گزارش‌های رسمی 10-K و 10-Q شرکت به SEC'+(d.reported_currency&&d.reported_currency!=='USD'?' (تبدیل‌شده به دلار)':'')+'. '+(RN_MODE==='q'?'فصل چهارم = کل سال منهای سه فصل اول.':'')+(GR?'درصدهای روی خط = تغییر درآمد نسبت به سال قبل.':'')+'</p>';
+  box.onclick=function(e){var t=e.target.closest('[data-rn]');if(t){RN_MODE=t.dataset.rn;drawRN(d);return}t=e.target.closest('[data-rny]');if(t){RN_YRS=+t.dataset.rny;drawRN(d)}}}
 
 /* ---- latest quarterly report in plain Persian (branch `earnings`, earnings.py) ---- */
 var FA_MON={Jan:'ژانویه',Feb:'فوریه',Mar:'مارس',Apr:'آوریل',May:'مه',Jun:'ژوئن',Jul:'ژوئیه',Aug:'اوت',Sep:'سپتامبر',Oct:'اکتبر',Nov:'نوامبر',Dec:'دسامبر'};

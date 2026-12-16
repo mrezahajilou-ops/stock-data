@@ -538,11 +538,13 @@ def main(MANAGERS=MANAGERS, tag='', nq=NQ, top_map=None):
 
     def title(s):
         # SEC issuer names carry suffixes such as "WALT DISNEY CO/THE" or "XYZ INC/DE"; drop them before casing
-        s = re.sub(r'\s*/\s*(THE|DE|DEL|MD|NV|NY|NJ|PA|VA|TX|CA|MN|WA|OH|MA|NEW)\s*/?\s*$', '', (s or '').strip(), flags=re.I)
+        s = re.sub(r'\s*/\s*(?:THE|DE|DEL|MD|NV|NY|NJ|PA|VA|TX|CA|MN|WA|OH|MA|NEW)?\s*/?\s*$', '', (s or '').strip(), flags=re.I)
+        s = re.sub(r'[-\s]+SPONS(?:ORED)?\s+ADR$', ' ADR', s, flags=re.I)   # "NOVO-NORDISK A/S-SPONS ADR"
         k = s.upper().strip()
         if k in SHORT_FIX:
             return SHORT_FIX[k]
-        return ' '.join(w if (len(w) <= 3 and w.isupper() and w not in ('INC', 'COM', 'NEW', 'THE', 'CO')) or ('&' in w and len(w) <= 5) else w.capitalize() for w in (s or '').split())
+        return ' '.join(w if (len(w) <= 3 and w.isupper() and w not in ('INC', 'COM', 'NEW', 'THE', 'CO')) or ('&' in w and len(w) <= 5)
+                        else ('A/S' if w.upper() == 'A/S' else w.capitalize()) for w in (s or '').split())
 
     # Corporate reorganisations that swap the CUSIP of the same listed share (holders keep their shares).
     # Without this, every holder shows a fake "sold" of the old CUSIP and a fake "new" buy of the new one.

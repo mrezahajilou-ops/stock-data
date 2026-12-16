@@ -1,31 +1,37 @@
 {
  "t": "KRSA",
- "what": "Korsana Biosciences is a small biotech company developing a new treatment approach for neuropsychiatric conditions, led by CYC-126 for treatment-resistant depression, and plans a Phase 2 proof-of-concept study in Australia in the second half of 2026.",
- "customers": "No approved products.",
+ "what": "Korsana Biosciences, based in Waltham, Massachusetts, develops medicines for neurodegenerative diseases. Its lead program, KRSA-028, is an antibody against amyloid beta for Alzheimer's disease that uses the company's THETA brain-shuttle technology, which is designed to carry more antibody into the brain, lower the risk of brain swelling (ARIA) and allow small injections under the skin. Korsana became public in September 2026 through a reverse merger with Cyclerion Therapeutics, completed together with a private financing of about $380 million; its programs come from Paragon Therapeutics.",
+ "customers": "No approved products; future patients with early Alzheimer's disease and the neurologists who treat them.",
  "money": [
   [
    "Revenue",
-   "$2 million",
-   "Year 2025"
+   "none",
+   "Development-stage company"
   ],
   [
-   "Net loss",
-   "$4 million",
-   "Year 2025"
+   "Private financing",
+   "about $380 million",
+   "Completed with the Cyclerion merger in September 2026"
   ]
  ],
- "moat": "Little evident competitive advantage; its program is at an early stage.",
+ "moat": "A brain-shuttle technology that could make its antibodies more effective and easier to give, plus a strong cash position.",
  "rivals": [
-  "Compass Pathways|CMPS",
-  "Johnson & Johnson (Spravato)|JNJ",
-  "Atai Beckley"
+  "Eli Lilly (Kisunla)|LLY",
+  "Biogen (Leqembi)|BIIB",
+  "Roche (trontinemab)",
+  "Denali Therapeutics|DNLI"
  ],
  "risks": [
-  "Very early-stage program",
-  "Market value far above its current business",
-  "Funding needs",
+  "KRSA-028 has not yet been tested in patients",
+  "Competition from large drugmakers with approved Alzheimer antibodies",
+  "A high market value for an early-stage program",
   "Clinical risk"
  ],
- "watch": "Start of the Phase 2 study, FDA interactions and cash.",
+ "opportunities": [
+  "First data from studies in people",
+  "More brain-shuttle programs for other diseases",
+  "A partnership with a large drugmaker"
+ ],
+ "watch": "Start of the first human study, early data and cash use.",
  "updated": "2026-12"
 }

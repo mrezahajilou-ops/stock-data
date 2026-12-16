@@ -1,11 +1,18 @@
 {
  "items": [
   {
+   "id": "len-q4-fy26-dec16",
+   "t": "2026-12-16T21:30:00Z",
+   "text": "$LEN Q4: EPS $0.06 ($0.79 ex-items) on $7.6B revenue; deliveries down 16% to 19,448, new orders down 20%; gross margin 12.2%; sees about 15,500 Q1 deliveries and about 70,000 for 2027",
+   "src": "Lennar (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm"
+  },
+  {
    "id": "us-close-dec16",
    "t": "2026-12-16T21:00:00Z",
-   "text": "US close: stocks rebound as $NVDA leads tech higher and chipmakers rally on hopes the US opens its chip market more to China; $AMD up 8%",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+   "text": "US close: S&P 500 +80.62 (1.2%) to 6,974.08, Dow +202.91 (0.4%) to 47,916.42, Nasdaq +342.07 (1.5%) to 23,448.50 — biggest gain since the day after Thanksgiving, led by $MU, $NVDA and other AI stocks; airlines fell as oil rose",
+   "src": "AP",
+   "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-16-2026"
   },
   {
    "id": "oil-up-2pct-tanker-attacks-dec16",
@@ -3781,5 +3788,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-16T21:11:57Z"
+ "updated": "2026-12-16T22:01:19Z"
 }

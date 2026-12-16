@@ -1,1 +1,36 @@
-{"t": "BSY", "what": "Bentley Systems writes the software engineers use to design and operate infrastructure: bridges, roads, water networks, power grids and plants, including the MicroStation drafting system and the iTwin digital twin platform.", "customers": "Civil engineering firms, construction companies and the public agencies that own infrastructure.", "money": [["Subscriptions", "almost all of it", "design and operations software licensed by seat and by use"], ["Perpetual licences and services", "the rest", "older licences, training and consulting"]], "moat": "Engineering drawings and models made in Bentley software stay in Bentley formats for the life of the asset, and infrastructure assets last decades. That makes switching nearly unthinkable once a firm has standardised.", "rivals": ["Autodesk|ADSK", "Hexagon", "Trimble|TRMB", "Dassault Systemes"], "risks": ["42 times earnings and 7.8 times sales, a price that needs continued growth", "Revenue depends on infrastructure spending, which is set by government budgets", "The Schwarzman and founding family holdings mean the free float is limited"], "opportunities": ["A 18.5% net margin and $489M of free cash flow on $1.6B of revenue", "Revenue grew from $965M to $1.5B in four years, almost all of it recurring", "Infrastructure programmes in the United States and Europe are funded for years ahead"], "watch": "Annual recurring revenue growth and account retention.", "updated": "2026-11"}
+{
+ "t": "BSY",
+ "what": "Bentley Systems writes the software engineers use to design, build and operate infrastructure: roads, bridges, rail, water networks, power grids, plants and mines, including MicroStation, the iTwin digital twin platform and Seequent's subsurface software. Revenue rose 12% in the third quarter of 2026 and annual recurring revenue reached $1.58 billion. In October it handed its Cohesive consulting business to Naviam in exchange for a stake, and Seequent bought the French seismic interpretation company Eliis.",
+ "customers": "Civil engineering firms, construction companies, mining and energy companies and the public agencies that own infrastructure.",
+ "money": [
+  [
+   "Subscriptions",
+   "almost all of it",
+   "design and operations software licensed by seat and by use"
+  ],
+  [
+   "Perpetual licences and services",
+   "the rest",
+   "older licences, training and consulting"
+  ]
+ ],
+ "moat": "Engineering drawings and models made in Bentley software stay in Bentley formats for the life of the asset, and infrastructure assets last decades. That makes switching nearly unthinkable once a firm has standardised.",
+ "rivals": [
+  "Autodesk|ADSK",
+  "Hexagon",
+  "Trimble|TRMB",
+  "Dassault Systèmes"
+ ],
+ "risks": [
+  "A high valuation relative to earnings leaves little room for disappointment",
+  "Revenue depends on infrastructure spending, which is set by government budgets",
+  "The founding Bentley family keeps a large voting stake through a dual-class share structure"
+ ],
+ "opportunities": [
+  "Spending on power grids, water, transport and the infrastructure behind AI data centres keeps growing",
+  "Existing customers keep expanding their use, and net revenue retention reached a record",
+  "Seequent's subsurface software is growing with mining and grid work, and Eliis adds seismic interpretation"
+ ],
+ "watch": "Annual recurring revenue growth, net revenue retention and margins.",
+ "updated": "2026-12"
+}

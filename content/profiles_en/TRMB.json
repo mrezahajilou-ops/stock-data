@@ -1,1 +1,41 @@
-{"t": "TRMB", "what": "Trimble makes precise positioning technology: the GPS systems that steer tractors and excavators automatically, surveying instruments, and software that runs construction projects and trucking fleets.", "customers": "Construction contractors, surveyors, farmers and trucking companies.", "money": [["Architecture, Engineering and Construction", "the largest part", "construction software, machine control and surveying"], ["Field Systems", "a large part", "positioning hardware for agriculture and civil engineering"], ["Transportation and Logistics", "the rest", "fleet management and freight software"]], "moat": "Positioning hardware and the software that uses it sold together, with correction services and project data that keep customers inside the system once a job is running on it.", "rivals": ["Topcon", "Hexagon", "Deere|DE", "Autodesk|ADSK"], "risks": ["A reported net loss of $157M after divestitures and amortisation", "Revenue has been flat around $3.7B for four years as hardware was sold off", "Construction technology spending follows construction, which follows interest rates"], "opportunities": ["$798M of free cash flow despite the accounting loss, about 15 times cash flow", "Analysts see about 43% upside, the widest gap among industrial technology companies", "The shift from selling hardware once to selling software by subscription raises the quality of the revenue"], "watch": "Annualised recurring revenue growth and the software share of total revenue.", "updated": "2026-11"}
+{
+ "t": "TRMB",
+ "what": "Trimble makes precise positioning technology and the software built on it: systems that guide excavators and survey crews, and software used to design and run construction projects and to manage trucking freight. It has been turning itself into a software company: it moved its farm business into the PTx Trimble venture with AGCO and sold its mobility business, and by September 2026 its annualised recurring revenue reached a record $2.56 billion, up 11% in a year.",
+ "customers": "Construction contractors, engineers, surveyors, owners of infrastructure and trucking companies.",
+ "money": [
+  [
+   "Architecture, Engineering, Construction and Operations",
+   "the largest part",
+   "design and construction software, mostly by subscription"
+  ],
+  [
+   "Field Systems",
+   "a large part",
+   "positioning hardware, machine control and surveying for civil construction and mapping"
+  ],
+  [
+   "Transportation and Logistics",
+   "the smallest part",
+   "freight and fleet software for carriers and shippers"
+  ]
+ ],
+ "moat": "Positioning hardware and the software that uses it sold together, with correction services and project data that keep customers inside the system once a job is running on it.",
+ "rivals": [
+  "Topcon",
+  "Hexagon",
+  "Autodesk|ADSK",
+  "Procore|PCOR"
+ ],
+ "risks": [
+  "The company lowered its recurring revenue growth outlook because farm positioning services and European freight markets weakened",
+  "Construction technology spending follows construction activity, which follows interest rates",
+  "Tariffs raise the cost of the hardware it sells"
+ ],
+ "opportunities": [
+  "Most revenue is moving to subscriptions, which repeat every year and earn higher margins",
+  "Machine control sold as a service is winning many new customers",
+  "Large share buybacks are reducing the share count"
+ ],
+ "watch": "Annualised recurring revenue growth, the software share of revenue and the operating margin.",
+ "updated": "2026-12"
+}

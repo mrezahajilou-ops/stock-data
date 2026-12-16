@@ -1,1 +1,36 @@
-{"t": "PNW", "what": "Pinnacle West is the parent of Arizona Public Service, the regulated electricity utility that serves most of Arizona including Phoenix. Rates are set by the state commission.", "customers": "Households and businesses in Arizona, who have no alternative supplier.", "money": [["Regulated electricity", "almost all of it", "generation, transmission and distribution in Arizona"], ["Other", "the rest", "small unregulated activities"]], "moat": "A legal monopoly over electricity in its service territory, with rates set to earn a return on the money invested in the network.", "rivals": ["Edison International|EIX", "Xcel Energy|XEL", "NextEra Energy|NEE", "Salt River Project"], "risks": ["Free cash flow is negative by about $932M because capital spending exceeds earnings, by design", "$13.5B of debt against almost no cash, so borrowing costs matter", "The Arizona commission has been unpredictable, and a poor rate case hurts for years"], "opportunities": ["A 11.6% net margin guaranteed by the regulated return", "Phoenix is one of the fastest-growing metro areas in America and data centres are arriving", "Revenue grew from $3.8B to $5.3B in four years on customer growth and rate increases"], "watch": "Rate case outcomes and customer growth in the Phoenix area.", "updated": "2026-11"}
+{
+ "t": "PNW",
+ "what": "Pinnacle West is the parent of Arizona Public Service (APS), the regulated utility that supplies electricity to most of Arizona, including the Phoenix area, and operates the Palo Verde nuclear plant. Demand is rising fast: APS customers set an all-time peak of 9,166 megawatts on 2 August 2026, and data centres and chip plants such as TSMC's are the main source of sales growth. Its June 2025 request to raise base rates by about 14% went through one of the longest hearings in the state commission's recent history; in late November 2026 the judge recommended about 11%, and the commission's vote was scheduled for 17 December 2026.",
+ "customers": "Households and businesses across most of Arizona, who have no alternative supplier, plus a fast-growing group of data centres and factories that pay for the grid built to serve them.",
+ "money": [
+  [
+   "Regulated electricity",
+   "almost all of it",
+   "generation, transmission and distribution in Arizona at rates set by the state commission"
+  ],
+  [
+   "Other",
+   "the rest",
+   "small unregulated activities"
+  ]
+ ],
+ "moat": "A legal monopoly over electricity in its service territory, with rates set to earn a return on the money invested in the network.",
+ "rivals": [
+  "Edison International|EIX",
+  "Xcel Energy|XEL",
+  "NextEra Energy|NEE",
+  "Salt River Project"
+ ],
+ "risks": [
+  "The size of the rate increase, and whether the commission approves an annual formula rate, will shape earnings for years",
+  "Building plants and power lines for new demand requires heavy borrowing and new shares",
+  "Arizona's elected commission has been unpredictable, and its membership changes after elections"
+ ],
+ "opportunities": [
+  "Data centres, chip plants and other very large users are adding years of demand growth, and they pay for the grid built for them",
+  "Phoenix is one of the fastest-growing metro areas in the United States",
+  "An annual formula rate, if approved, would let rates follow costs instead of lagging for years"
+ ],
+ "watch": "The commission's final rate decision, sales growth from large customers and the capital spending plan.",
+ "updated": "2026-12"
+}

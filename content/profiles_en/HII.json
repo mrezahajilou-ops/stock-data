@@ -1,1 +1,41 @@
-{"t": "HII", "what": "Huntington Ingalls builds warships. It is the only American builder of nuclear aircraft carriers and one of two that build nuclear submarines, and it also does defence technology and services work.", "customers": "The United States Navy and Coast Guard, under long shipbuilding contracts.", "money": [["Newport News Shipbuilding", "the largest part", "aircraft carriers and Virginia and Columbia class submarines"], ["Ingalls Shipbuilding", "a large part", "destroyers, amphibious ships and cutters"], ["Mission Technologies", "the rest", "unmanned systems, cyber and defence services"]], "moat": "The only dry docks in America that can build a nuclear aircraft carrier, and a workforce of shipbuilders that took generations to assemble. There is no second supplier.", "rivals": ["General Dynamics|GD", "Austal", "Fincantieri Marinette", "Lockheed Martin|LMT"], "risks": ["Shipbuilding margins have been squeezed by labour shortages and wage inflation on fixed-price contracts", "A 4.9% net margin, and free cash flow of $327M is low against $13.5B of revenue", "All revenue depends on Navy budgets and the pace of congressional appropriations"], "opportunities": ["15.4 times earnings and analysts see about 25% upside, with 12 covering the stock", "Revenue grew from $9.5B to $12.5B in four years and the backlog runs for years", "Submarine production rates are being increased under the AUKUS agreement, which means more work for decades"], "watch": "Shipbuilding operating margin and the submarine delivery schedule.", "updated": "2026-11"}
+{
+ "t": "HII",
+ "what": "HII (Huntington Ingalls) is America's largest military shipbuilder: the only builder of nuclear aircraft carriers, one of two builders of nuclear submarines, and the builder of destroyers and amphibious ships at Ingalls in Mississippi. In the third quarter of 2026 it booked $32.4 billion of new contracts, including Block VI Virginia-class and Columbia-class submarines and early material for the carrier CVN-82, lifting its backlog to $86.2 billion. Ingalls also won a contract to prepare construction of the first ship of the Navy's new FF(X) frigate class.",
+ "customers": "The United States Navy and Coast Guard, under long shipbuilding contracts, plus defence and intelligence agencies for its technology work.",
+ "money": [
+  [
+   "Newport News Shipbuilding",
+   "the largest part",
+   "aircraft carriers, their refuelling overhauls, and Virginia and Columbia class submarines"
+  ],
+  [
+   "Ingalls Shipbuilding",
+   "a large part",
+   "destroyers, amphibious ships, cutters and frigates"
+  ],
+  [
+   "Mission Technologies",
+   "the rest",
+   "unmanned vessels, cyber and defence services"
+  ]
+ ],
+ "moat": "The only dry docks in America that can build a nuclear aircraft carrier, and a workforce of shipbuilders that took generations to assemble. There is no second supplier.",
+ "rivals": [
+  "General Dynamics|GD",
+  "Austal",
+  "Fincantieri Marinette",
+  "Lockheed Martin|LMT"
+ ],
+ "risks": [
+  "Shipbuilding margins are thin, and labour shortages and inflation on fixed-price contracts have hurt them before",
+  "All revenue depends on Navy budgets and the timing of congressional funding",
+  "Late deliveries of submarines and carriers draw criticism from the Navy and Congress"
+ ],
+ "opportunities": [
+  "New contracts cover most of the shipbuilding revenue it expects through the end of the decade",
+  "The Navy wants more submarines per year, including boats for Australia under the AUKUS agreement",
+  "Partnerships in robot welding and automation aim to raise output, and its unmanned vessels business is growing"
+ ],
+ "watch": "Shipbuilding operating margin, the submarine delivery schedule and free cash flow.",
+ "updated": "2026-12"
+}

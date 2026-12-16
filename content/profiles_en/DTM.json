@@ -1,1 +1,36 @@
-{"t": "DTM", "what": "DT Midstream owns natural gas pipelines and storage, mostly serving the Appalachian shale fields and the Gulf Coast, and charges fees for moving and holding gas rather than owning it.", "customers": "Gas producers in Appalachia and Louisiana, utilities and power generators, on long-term contracts.", "money": [["Pipeline", "the larger part", "interstate and intrastate transport, storage and gathering"], ["Gathering", "the rest", "collecting gas from wellheads to the pipeline network"]], "moat": "Pipelines are close to impossible to permit and build in the United States today, so the ones already in the ground earn fees under contracts that do not depend on the gas price.", "rivals": ["Williams Companies|WMB", "Kinder Morgan|KMI", "EQT|EQT", "Antero Midstream|AM"], "risks": ["$3.4B of debt against $54M of cash", "Revenue depends on producers keeping the pipelines full, which depends on gas prices they control", "25 times earnings for an infrastructure business growing in the mid single digits"], "opportunities": ["A 35.5% net margin and $533M of free cash flow on $1.3B of revenue: the economics of toll roads", "Analysts see about 29% upside, with 15 covering the stock", "Data centre electricity demand is lifting gas-fired power generation, which needs pipeline capacity"], "watch": "Contracted volumes and progress on new pipeline projects.", "updated": "2026-11"}
+{
+ "t": "DTM",
+ "what": "DT Midstream owns natural gas pipelines, storage and gathering systems, mostly in the Appalachian and Haynesville shale regions and the Midwest, and charges fees for moving and storing gas rather than owning it. Spun off from DTE Energy in 2021, it bought three regulated interstate pipelines (Midwestern, Guardian and Viking) from ONEOK at the end of 2024. In 2026 it approved new expansions, including one that raises Midwestern's capacity by 20%, taking its committed growth projects to about $2.4 billion.",
+ "customers": "Gas producers in Appalachia and Louisiana, utilities, power plants and export terminals, mostly on long-term contracts.",
+ "money": [
+  [
+   "Pipeline",
+   "about two-thirds of earnings",
+   "interstate and intrastate pipelines and storage"
+  ],
+  [
+   "Gathering",
+   "about one-third of earnings",
+   "systems that collect gas from wells and bring it to the pipelines"
+  ]
+ ],
+ "moat": "Pipelines are close to impossible to permit and build in the United States today, so the ones already in the ground earn fees under contracts that do not depend on the gas price.",
+ "rivals": [
+  "Williams Companies|WMB",
+  "Kinder Morgan|KMI",
+  "EQT|EQT",
+  "Antero Midstream|AM"
+ ],
+ "risks": [
+  "Gathering volumes depend on producers drilling, and they drill less when gas prices fall",
+  "Outages on its Stonewall system and weaker gathering volumes in the Northeast weigh on near-term results",
+  "Expansion projects take years to permit and build and can be delayed"
+ ],
+ "opportunities": [
+  "Gas demand from new power plants, including those for data centres, and from export terminals is rising",
+  "Committed expansions add fees for decades, many backed by investment-grade utilities on twenty-year contracts",
+  "Its Midwestern pipeline is well placed to supply new power plants in Indiana and the wider Midwest"
+ ],
+ "watch": "Contracted volumes, progress on committed expansions and the dividend.",
+ "updated": "2026-12"
+}

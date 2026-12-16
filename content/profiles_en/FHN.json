@@ -1,1 +1,41 @@
-{"t": "FHN", "what": "First Horizon is a regional bank based in Memphis, lending to businesses and households across the American South, with specialist lending to mortgage companies and franchise owners.", "customers": "Mid-sized businesses and households in Tennessee, Louisiana, Texas, Florida and neighbouring states.", "money": [["Regional Banking", "the largest part", "commercial and consumer lending and deposits"], ["Specialty Banking", "a large part", "mortgage warehouse lending, franchise finance and fixed income sales"], ["Corporate", "the rest", "treasury and other activities"]], "moat": "Deep local relationships across a Southern footprint, plus specialty lending niches such as mortgage warehouse finance where few banks compete.", "rivals": ["Regions Financial|RF", "Truist|TFC", "Pinnacle Financial|PNFP"], "risks": ["The failed TD Bank acquisition in 2023 left the share price depressed for a long time", "Commercial real estate exposure is meaningful and that market is still repricing", "Deposit costs rise with rates faster than loan yields do"], "opportunities": ["16 times earnings and 5.8 times free cash flow with a 28.7% net margin", "Analysts see about 22% upside, with 21 covering the stock", "The bank has been buying back shares steadily since the failed deal, which lifts earnings per share"], "watch": "Net interest margin and credit losses in commercial real estate.", "updated": "2026-11"}
+{
+ "t": "FHN",
+ "what": "First Horizon is a regional bank based in Memphis, lending to businesses and households across the American South, with specialist lending to mortgage companies and franchise owners. In the third quarter of 2026 it reported a net loss of $94 million, or $0.20 per share, because it agreed to sell about $4.5 billion of low-yielding home mortgages and marked them down; excluding that and other one-off items, earnings were $0.53 per share against $0.51 a year earlier. Net interest income rose $9 million to $683 million, average client deposits grew by $1.3 billion during the quarter and net charge-offs stayed low at 0.22% of loans. The bank expects the mortgage sale to lift earnings and planned to restart share buybacks in the fourth quarter.",
+ "customers": "Mid-sized businesses and households in Tennessee, Louisiana, Texas, Florida and neighbouring states.",
+ "money": [
+  [
+   "Regional Banking",
+   "the largest part",
+   "commercial and consumer lending and deposits"
+  ],
+  [
+   "Specialty Banking",
+   "a large part",
+   "mortgage warehouse lending, franchise finance and fixed income sales"
+  ],
+  [
+   "Corporate",
+   "the rest",
+   "treasury and other activities"
+  ]
+ ],
+ "moat": "Deep local relationships across a Southern footprint, plus specialty lending niches such as mortgage warehouse finance where few banks compete.",
+ "rivals": [
+  "Regions Financial|RF",
+  "Truist|TFC",
+  "Pinnacle Financial|PNFP",
+  "Huntington Bancshares|HBAN"
+ ],
+ "risks": [
+  "Selling the mortgages locked in a large loss and shrinks the loan book until the money is lent again",
+  "Commercial real estate exposure is meaningful and that market is still repricing",
+  "Deposit costs can rise faster than loan yields when competition for deposits heats up"
+ ],
+ "opportunities": [
+  "Reinvesting the mortgage money in higher-yielding loans should lift earnings",
+  "Commercial loans and client deposits are growing",
+  "Restarting share buybacks lifts earnings per share"
+ ],
+ "watch": "Net interest margin, loan growth after the mortgage sale, and credit losses.",
+ "updated": "2026-12"
+}

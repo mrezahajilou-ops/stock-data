@@ -1,1 +1,41 @@
-{"t": "TXG", "what": "10x Genomics makes instruments and kits that analyse individual cells: which genes each cell is expressing, and where cells sit within a tissue, which is how modern biology maps disease.", "customers": "Academic laboratories, pharmaceutical researchers and biotech companies studying cells and tissue.", "money": [["Consumables", "the larger part", "reagent kits used on its instruments"], ["Instruments", "a large part", "Chromium single cell and Xenium spatial systems"], ["Services", "the rest", "support and software"]], "moat": "Instruments placed in laboratories that then buy its consumables for years, with published papers citing its methods, which makes researchers reluctant to switch platforms.", "rivals": ["Illumina|ILMN", "Bruker|BRKR", "Standard BioTools|LAB", "Parse Biosciences"], "risks": ["A $67M net loss and revenue roughly flat at $620M for three years", "Academic funding cuts hit its main customer group directly", "12 times sales for a business that is not growing"], "opportunities": ["$94M of free cash flow and $523M of cash against $84M of debt", "Analysts see about 19% upside, with 14 covering the stock", "Spatial biology, where Xenium competes, is the fastest-growing area in life science instruments"], "watch": "Consumable revenue growth, which shows instrument utilisation rather than one-off sales.", "updated": "2026-11"}
+{
+ "t": "TXG",
+ "what": "10x Genomics makes instruments and kits that analyse individual cells: which genes each cell is expressing and where cells sit within a tissue, which is how modern biology maps disease. In the third quarter of 2026 revenue rose 1% to $150.7 million, with consumables up 5% to $134.3 million while instrument sales fell 43% to $6.9 million as customers waited for its new Atera spatial system, which began shipping in the quarter. Gross margin rose to 75% from 67% and the net loss narrowed to $19.4 million from $27.5 million. It also launched Sentira, a cloud analysis platform with AI tools, and raised its 2026 revenue guidance to $625–635 million.",
+ "customers": "Academic laboratories, pharmaceutical researchers and biotech companies studying cells and tissue.",
+ "money": [
+  [
+   "Consumables",
+   "almost all of it",
+   "single cell and spatial reagent kits used on its instruments"
+  ],
+  [
+   "Instruments",
+   "a small part",
+   "Chromium single cell, Xenium and Atera spatial systems"
+  ],
+  [
+   "Services",
+   "the rest",
+   "support and software"
+  ]
+ ],
+ "moat": "Instruments placed in laboratories that then buy its consumables for years, with published papers citing its methods, which makes researchers reluctant to switch platforms.",
+ "rivals": [
+  "Illumina|ILMN",
+  "Bruker|BRKR",
+  "Standard BioTools",
+  "Vizgen"
+ ],
+ "risks": [
+  "Academic funding cuts hit its main customer group directly",
+  "Instrument sales are falling while customers switch to new systems",
+  "It is still losing money, and patent litigation keeps costing it"
+ ],
+ "opportunities": [
+  "Atera opens new research uses in spatial biology",
+  "Consumables keep growing as installed instruments are used more",
+  "AI-driven biology needs large single-cell datasets, which its tools produce"
+ ],
+ "watch": "Atera orders, consumables growth and the path to profitability.",
+ "updated": "2026-12"
+}

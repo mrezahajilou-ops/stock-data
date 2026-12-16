@@ -1,1 +1,41 @@
-{"t": "JEF", "what": "Jefferies is a full-service investment bank: it advises on mergers, underwrites share and bond issues, trades securities for clients, and holds some legacy merchant banking investments.", "customers": "Corporations raising capital or selling themselves, and institutional investors trading through it.", "money": [["Investment Banking", "the largest part", "merger advice, equity and debt underwriting"], ["Capital Markets", "a large part", "equities and fixed income trading for clients"], ["Asset Management and other", "the rest", "fund management and legacy investments"]], "moat": "A full-service bank at a scale between the boutiques and the bulge bracket, which has taken market share by hiring bankers from larger firms for two decades.", "rivals": ["Goldman Sachs|GS", "Morgan Stanley|MS", "Evercore|EVR", "Lazard|LAZ"], "risks": ["Earnings swing with capital markets activity", "$16.5B of debt, inherent in a trading balance sheet but still leverage", "Only six analysts cover it and the reported margin is thin at 5.8%"], "opportunities": ["10.4 times earnings with $14.0B of cash", "Revenue grew from $7.1B to $10.8B in three years as it kept taking share", "Analysts see about 37% upside"], "watch": "Investment banking revenue market share and the compensation ratio.", "updated": "2026-11"}
+{
+ "t": "JEF",
+ "what": "Jefferies is a full-service investment bank: it advises on mergers, underwrites share and bond issues, trades securities for clients and manages money, and it is winding down its legacy merchant banking investments. In its fiscal third quarter, which ended on 31 August 2026, net revenue rose 9% to $2.22 billion and earnings per share rose to $1.08 from $1.01. Investment banking revenue reached a record $1.33 billion, with advisory fees up 25% to $818 million, and equities trading also set a record, while fixed income fell 26% and asset management revenue roughly halved. It bought back 8.3 million shares for $441 million in the first nine months of the year.",
+ "customers": "Corporations raising capital or selling themselves, and institutional investors trading through it.",
+ "money": [
+  [
+   "Investment Banking",
+   "the largest part",
+   "merger advice, equity and debt underwriting"
+  ],
+  [
+   "Capital Markets",
+   "a large part",
+   "equities and fixed income trading for clients"
+  ],
+  [
+   "Asset Management and other",
+   "the rest",
+   "fund management and legacy investments"
+  ]
+ ],
+ "moat": "A full-service bank at a scale between the boutiques and the bulge bracket, which has taken market share by hiring bankers from larger firms for two decades.",
+ "rivals": [
+  "Goldman Sachs|GS",
+  "Morgan Stanley|MS",
+  "Evercore|EVR",
+  "Lazard|LAZ"
+ ],
+ "risks": [
+  "Earnings swing with deal and trading activity",
+  "Losses in some funds it manages hit asset management revenue",
+  "A trading balance sheet carries large debt and market risk"
+ ],
+ "opportunities": [
+  "Record advisory revenue shows it keeps taking market share",
+  "Selling the remaining legacy investments frees capital for the core bank",
+  "A strong pipeline of deals supports investment banking revenue"
+ ],
+ "watch": "Investment banking revenue, the compensation ratio and the return on tangible equity.",
+ "updated": "2026-12"
+}

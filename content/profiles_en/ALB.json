@@ -1,1 +1,41 @@
-{"t": "ALB", "what": "Albemarle is one of the world's largest lithium producers, mining and processing lithium for electric vehicle batteries, and it also makes bromine-based flame retardants and refinery catalysts.", "customers": "Battery makers and carmakers for lithium, electronics and construction firms for bromine, and refiners for catalysts.", "money": [["Energy Storage", "the largest part", "lithium carbonate and hydroxide for batteries"], ["Specialties", "a large part", "bromine for flame retardants and other specialty chemicals"], ["Ketjen", "the rest", "refinery catalysts"]], "moat": "Low-cost lithium resources in Chile and Australia and the processing plants to convert them, which take years and billions to replicate.", "rivals": ["SQM|SQM", "Arcadium Lithium", "Ganfeng Lithium", "Pilbara Minerals"], "risks": ["Lithium prices collapsed, taking revenue from $9.6B to $5.1B in two years", "A reported operating loss after write-downs on projects started at the top of the cycle", "$3.3B of debt against $1.6B of cash"], "opportunities": ["6.8 times free cash flow with $1.4B of free cash flow", "Analysts see about 70% upside, with 21 covering the stock", "The bromine and catalyst businesses are steady and unrelated to lithium, which supports the company through the trough"], "watch": "Lithium prices and whether production volumes keep growing through the downturn.", "updated": "2026-11"}
+{
+ "t": "ALB",
+ "what": "Albemarle is one of the world's largest lithium producers, mining and processing lithium for electric-vehicle and energy-storage batteries; it also makes bromine-based flame retardants and other specialty chemicals, and in March 2026 it sold 51% of its Ketjen refinery-catalyst business. In the third quarter of 2026 net sales rose 19% to $1.55 billion as the price it received for lithium nearly doubled to $20.02 per kilogram: Energy Storage sales rose 58% to $1.12 billion even though volumes fell 19%, adjusted EBITDA nearly tripled to $646 million and net income was $297 million after a loss a year earlier. It generated $325 million of free cash flow and expects lithium sales and earnings to dip in the fourth quarter on lower market prices.",
+ "customers": "Battery makers and carmakers for lithium, and electronics, construction and pharmaceutical companies for bromine and other specialty chemicals.",
+ "money": [
+  [
+   "Energy Storage",
+   "the largest part",
+   "lithium carbonate, hydroxide and spodumene for batteries"
+  ],
+  [
+   "Specialties",
+   "most of the rest",
+   "bromine for flame retardants and other specialty chemicals"
+  ],
+  [
+   "Ketjen",
+   "a small part",
+   "remaining catalyst businesses and its stake in refinery catalysts"
+  ]
+ ],
+ "moat": "Low-cost lithium resources in Chile and Australia and the processing plants to convert them, which take years and billions to replicate.",
+ "rivals": [
+  "SQM|SQM",
+  "Rio Tinto|RIO",
+  "Ganfeng Lithium",
+  "Tianqi Lithium"
+ ],
+ "risks": [
+  "Lithium prices swing wildly, and the company expects them to soften in the fourth quarter",
+  "Volumes fell as it processed costly ore bought earlier at higher prices",
+  "Chile takes a rising share of the revenue from its lithium salt flats"
+ ],
+ "opportunities": [
+  "Electric vehicles and grid batteries keep raising lithium demand",
+  "Deep cost cuts let it earn money at lower lithium prices than before",
+  "The bromine business is steady and unrelated to lithium"
+ ],
+ "watch": "The lithium price it realises, sales volumes and cost per tonne.",
+ "updated": "2026-12"
+}

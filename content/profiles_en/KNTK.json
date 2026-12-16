@@ -1,1 +1,36 @@
-{"t": "KNTK", "what": "Kinetik gathers, processes and transports natural gas, natural gas liquids and crude oil in the Permian Basin of West Texas and New Mexico, charging producers fees for the service.", "customers": "Oil and gas producers in the Delaware Basin, under long-term acreage dedications.", "money": [["Midstream Logistics", "the larger part", "gathering, compression and processing"], ["Pipeline Transportation", "the rest", "long-haul pipeline capacity to the Gulf Coast"]], "moat": "Pipes already in the ground across dedicated acreage: a producer on that acreage has no practical alternative, and new gathering systems are rarely built over existing ones.", "rivals": ["Targa Resources|TRGP", "Western Midstream|WES", "EnLink Midstream", "Energy Transfer|ET"], "risks": ["$3.9B of debt against $4M of cash", "Permian producer activity decides volumes, and that follows the oil price", "Free cash flow of $265M is modest against the debt load"], "opportunities": ["Revenue grew from $662M to $1.8B in four years", "Analysts see about 12% upside, with 17 covering the stock", "Permian gas production keeps rising even when oil drilling slows, because gas comes up with the oil"], "watch": "Gathered volumes and processing capacity utilisation.", "updated": "2026-11"}
+{
+ "t": "KNTK",
+ "what": "Kinetik gathers, processes and transports natural gas, natural gas liquids and crude oil in the Delaware Basin of the Permian, in West Texas and New Mexico, charging producers fees for the service, and owns stakes in pipelines to the Gulf Coast. In the third quarter of 2026 it processed a record 1.94 billion cubic feet of gas a day; revenue rose 23% to $569 million and adjusted EBITDA was $278 million, with the gathering and processing segment up 34% while pipeline earnings fell 18%, and net income was $51 million. It enlarged its Kings Landing II processing plant by more than 25%, approved a roughly 50% expansion of the ECCC pipeline and expects 2026 adjusted EBITDA at the top of its $1.04–1.10 billion range.",
+ "customers": "Oil and gas producers in the Delaware Basin, under long-term acreage dedications.",
+ "money": [
+  [
+   "Midstream Logistics",
+   "the larger part",
+   "gathering, compression and processing"
+  ],
+  [
+   "Pipeline Transportation",
+   "the rest",
+   "long-haul pipeline capacity to the Gulf Coast"
+  ]
+ ],
+ "moat": "Pipes already in the ground across dedicated acreage: a producer on that acreage has no practical alternative, and new gathering systems are rarely built over existing ones.",
+ "rivals": [
+  "Targa Resources|TRGP",
+  "Western Midstream|WES",
+  "Energy Transfer|ET",
+  "Enterprise Products|EPD"
+ ],
+ "risks": [
+  "Debt is high at nearly four times EBITDA",
+  "Low gas prices at the Waha hub in West Texas can force producers to shut in wells",
+  "Volumes depend on how much Permian producers drill"
+ ],
+ "opportunities": [
+  "Newer Permian wells produce more gas, which needs more processing",
+  "New pipelines to the Gulf Coast should ease local gas price discounts",
+  "Long-term contracts with producers lock in volumes"
+ ],
+ "watch": "Processed gas volumes against the 2.2 Bcf/d fourth-quarter target, new processing capacity and debt.",
+ "updated": "2026-12"
+}

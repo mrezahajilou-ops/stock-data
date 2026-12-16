@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "europe-close-dec16",
+   "t": "2026-12-16T16:35:00Z",
+   "text": "Europe closes lower ahead of ECB and BoE decisions: DAX down 1.20% at 24,840.47, CAC 40 down 1.40% at 8,010.37, FTSE 100 down 1.09% at 10,489.02",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/^STOXX50E/"
+  },
+  {
    "id": "eia-crude-draw-dec16",
    "t": "2026-12-16T15:30:00Z",
    "text": "EIA: US crude inventories fall 2.1M barrels to 422.5M in the week to Dec. 11; gasoline stocks rise 3.1M barrels",
@@ -111,6 +118,13 @@
    "text": "Asia mixed: Nikkei pares losses to close 0.3% lower at 58,033.11 as SoftBank jumps 7.2%; Hang Seng down 0.7% to 21,981.74; Taiwan's Taiex up 2.1%",
    "src": "AP",
    "url": "https://www.clickondetroit.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+  },
+  {
+   "id": "ant-fable-next-buzz-dec16",
+   "t": "2026-12-16T05:04:00Z",
+   "text": "$ANT climbs as much as 3.7% on social media buzz about a possible new model dubbed 'Fable Next', as worries about post-IPO lock-up selling ease; Anthropic has not confirmed the reports",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease"
   },
   {
    "id": "oil-rebound-api-draw-dec16",
@@ -3704,5 +3718,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-16T17:00:45Z"
+ "updated": "2026-12-16T17:30:41Z"
 }

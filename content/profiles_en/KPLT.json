@@ -1,35 +1,37 @@
 {
  "t": "KPLT",
- "what": "Katapult runs a lease-to-own platform that lets nonprime US consumers buy everyday durable goods such as furniture, appliances and electronics through online and store retailers. It integrates its checkout with merchants and e-commerce platforms, and consumers can also shop through its Katapult Pay app. It operates in 46 states and Washington, DC.",
+ "what": "Katapult Holdings, based in Atlanta, serves nonprime US consumers with lease-to-own and other alternative financial products. On 11 August 2026 it completed an all-stock combination with The Aaron's Company, the lease-to-own retailer, and CCF Holdings (CCFI), which offers short-term consumer loans, check cashing and prepaid cards in stores and online; former CCFI unitholders own about 80% of the combined company, former Aaron's holders about 14% and earlier Katapult holders about 6%. Led by former Aaron's CEO Cory Miller, the group still runs the Katapult e-commerce lease-to-own platform and Katapult Pay app, and had more than $4 billion of 2025 pro forma revenue.",
  "customers": "Nonprime consumers in the US and the retailers that offer its lease-to-own option at checkout.",
  "money": [
   [
-   "Lease income",
-   "most",
-   "Lease payments and early purchase options"
+   "Lease-to-own and retail",
+   "major segment",
+   "Aaron's stores and the Katapult platform"
   ],
   [
-   "Other",
-   "small",
-   "Fees"
+   "Consumer finance",
+   "major segment",
+   "CCFI loans, check cashing and prepaid cards"
   ],
   [
    "Revenue",
-   "$292 million",
-   "2025; net income $1 million"
+   "over $4 billion",
+   "2025 pro forma for the combined company; Katapult alone had $292 million"
   ]
  ],
  "moat": "Merchant integrations and underwriting data for customers that banks and buy-now-pay-later lenders turn down.",
  "rivals": [
   "Upbound Group|UPBD",
-  "PROG Holdings|PRG"
+  "PROG Holdings|PRG",
+  "Enova International|ENVA",
+  "OppFi|OPFI"
  ],
  "risks": [
   "Customer defaults and charge-offs",
   "High debt costs",
-  "Consumer protection rules on lease-to-own",
-  "Loss of key merchant partners"
+  "Consumer protection rules on lease-to-own and short-term loans",
+  "Integrating three companies"
  ],
- "watch": "Watch gross originations, write-offs and debt refinancing.",
+ "watch": "Watch merger cost savings, write-offs and debt levels.",
  "updated": "2026-12"
 }

@@ -1,1 +1,41 @@
-{"t": "ORI", "what": "Old Republic writes two unrelated kinds of insurance: title insurance on American property transactions, and specialty commercial insurance for trucking, construction and financial risks.", "customers": "Home buyers and lenders at closing, and businesses buying commercial cover through independent agents.", "money": [["General Insurance", "the larger part", "commercial property and casualty, especially trucking and construction"], ["Title Insurance", "a large part", "title policies and escrow on property transactions"], ["Corporate and other", "the rest", "investments and run-off"]], "moat": "Title plants of property records assembled over a century, and specialty underwriting niches where pricing requires loss data a newcomer does not have.", "rivals": ["Fidelity National Financial|FNF", "First American Financial|FAF", "W. R. Berkley|WRB", "Travelers|TRV"], "risks": ["Title revenue collapses when house sales fall, as they have with high mortgage rates", "Commercial insurance pricing has been softening after several strong years", "Only two analysts cover the stock"], "opportunities": ["8.9 times earnings and 8.3 times free cash flow with $1.1B of free cash flow", "Revenue recovered from $7.3B to $9.1B in two years", "Almost no debt at $193M, and the company has paid a dividend for over eighty years"], "watch": "Title order volumes and the combined ratio in general insurance.", "updated": "2026-11"}
+{
+ "t": "ORI",
+ "what": "Old Republic writes two unrelated kinds of insurance: specialty commercial insurance for trucking, construction, workers' compensation and financial risks, sold largely through independent agents and specialised programmes, and title insurance on American property transactions. In the third quarter of 2026 net premiums and fees earned rose 8.8% to $2.27 billion, with Specialty Insurance up 9.7% to $1.44 billion and Title Insurance up 7.3% to $823.3 million. Net income fell to $243.2 million from $279.5 million, and operating income excluding investment gains fell to $181.4 million, or $0.73 a share, from $0.78, as the combined ratio rose to 96.1% from 95.3%, a $20 million credit loss hit the guaranteed asset protection book and reserve releases helped less than a year earlier. Net income included a one-off $124.9 million gain on an acquisition made below book value. Old Republic repurchased $114 million of shares in the quarter and $60 million more afterwards, and it has paid a regular dividend for more than eighty years.",
+ "customers": "Businesses buying commercial cover through independent agents and programmes, and home buyers, sellers and lenders at closing.",
+ "money": [
+  [
+   "Specialty Insurance",
+   "about two-thirds",
+   "commercial auto, liability, workers' compensation and financial-risk cover"
+  ],
+  [
+   "Title Insurance",
+   "about a third",
+   "title policies and escrow on property transactions"
+  ],
+  [
+   "Corporate and other",
+   "a small part",
+   "investments and small run-off lines"
+  ]
+ ],
+ "moat": "Title plants of property records assembled over a century, and specialty underwriting niches where pricing requires loss data a newcomer does not have.",
+ "rivals": [
+  "Fidelity National Financial|FNF",
+  "First American Financial|FAF",
+  "W. R. Berkley|WRB",
+  "Travelers|TRV"
+ ],
+ "risks": [
+  "Title revenue falls when home sales slow, as they have with high mortgage rates",
+  "Commercial auto and liability claims keep rising with legal costs",
+  "Investment gains and losses make net income jump around"
+ ],
+ "opportunities": [
+  "Rate increases in commercial auto and liability are running ahead of loss trends",
+  "Title revenue would rebound quickly if home sales recover",
+  "Steady buybacks and regular dividends return excess capital"
+ ],
+ "watch": "The combined ratio in Specialty Insurance, title order volumes and reserve development.",
+ "updated": "2026-12"
+}

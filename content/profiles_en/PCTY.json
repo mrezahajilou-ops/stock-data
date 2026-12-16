@@ -1,1 +1,36 @@
-{"t": "PCTY", "what": "Paylocity sells payroll and HR software to mid-sized American companies, with a strong emphasis on employee-facing tools: scheduling, communication, surveys and learning alongside the payroll itself.", "customers": "Mid-sized American employers, on monthly fees per employee.", "money": [["Recurring revenue", "almost all of it", "payroll, HR, time, benefits and talent modules"], ["Implementation and interest", "the rest", "setup fees and interest on client payroll funds"]], "moat": "Payroll conversions are risky and rare, so retention is high, and the employee-facing modules make the software something staff use daily rather than only the HR department.", "rivals": ["Paycom|PAYC", "ADP|ADP", "Paychex|PAYX", "Workday|WDAY"], "risks": ["34 times earnings, a premium valuation", "Growth has slowed as mid-market hiring cooled", "Interest on client funds is a meaningful profit source and falls with rates"], "opportunities": ["A 15.2% net margin and $491M of free cash flow on $1.8B of revenue", "Revenue grew from $853M to $1.8B in four years", "$272M of cash against $133M of debt, and analysts see about 13% upside"], "watch": "Recurring revenue growth and the number of clients.", "updated": "2026-11"}
+{
+ "t": "PCTY",
+ "what": "Paylocity sells cloud software for payroll, HR, time tracking, benefits and recruiting to mid-sized American employers, with a strong emphasis on tools staff use every day, such as scheduling, communication and learning; since buying Airbase in 2024 it also sells spend-management software and now describes itself as a provider of HR, finance and IT solutions. In the first quarter of fiscal 2027, to 30 September 2026, total revenue rose 10.7% to $451.7 million and recurring and other revenue rose 12.0% to $424.5 million, while interest earned on client payroll funds fell to $27.2 million from $29.3 million. Net income rose to $57.6 million, or $1.07 a share, from $48.0 million, and adjusted EBITDA reached $159.5 million. In July 2026 it bought Aidora to add AI-powered leave management, and in the quarter it repurchased 1.1 million shares for $152.5 million. Management raised its fiscal 2027 revenue outlook to about $1.92 billion at the midpoint from $1.89 billion, about half of it because higher interest rates lift income on client funds.",
+ "customers": "Mid-sized American employers paying monthly fees per employee, many of them referred by benefits brokers.",
+ "money": [
+  [
+   "Recurring and other revenue",
+   "almost all of it",
+   "payroll, HR, time, benefits, talent and finance modules billed per employee"
+  ],
+  [
+   "Interest on client funds",
+   "the rest",
+   "interest earned on payroll and tax money held before it is paid out"
+  ]
+ ],
+ "moat": "Payroll conversions are risky and rare, so retention is high, and the employee-facing modules make the software something staff use daily rather than only the HR department.",
+ "rivals": [
+  "Paycom|PAYC",
+  "ADP|ADP",
+  "Paychex|PAYX",
+  "Workday|WDAY"
+ ],
+ "risks": [
+  "Growth has slowed as hiring at mid-sized companies cooled",
+  "Interest on client funds rises and falls with interest rates, so part of the profit is outside its control",
+  "Competition from Paycom, ADP and Paychex keeps pressure on prices"
+ ],
+ "opportunities": [
+  "New AI tools such as Recruiting Optimizer and leave management can be sold to existing clients at premium prices",
+  "Finance and IT products give it a second product line to sell to the same employers",
+  "Strong cash generation funds steady share buybacks"
+ ],
+ "watch": "Recurring revenue growth, client retention and how much of the outlook rests on interest from client funds.",
+ "updated": "2026-12"
+}

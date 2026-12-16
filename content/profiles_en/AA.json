@@ -1,1 +1,36 @@
-{"t": "AA", "what": "Alcoa mines bauxite, refines it into alumina, and smelts alumina into aluminium, selling the metal to carmakers, packaging firms, builders and electrical manufacturers.", "customers": "Aluminium buyers worldwide; the metal trades at a world price set on the London Metal Exchange.", "money": [["Alumina", "a large part", "bauxite mining and alumina refining"], ["Aluminum", "the larger part", "smelting and cast products"]], "moat": "Bauxite mines and smelters with access to cheap, mostly hydroelectric, power, which is what decides who survives when the aluminium price falls.", "rivals": ["Rio Tinto|RIO", "Norsk Hydro", "Century Aluminum|CENX", "Chalco"], "risks": ["Aluminium and alumina prices set the results entirely and are volatile", "Energy is the largest smelting cost, so power prices move the margin", "$2.7B of debt against $1.6B of cash in a cyclical business"], "opportunities": ["6.1 times earnings and 4.0 times EBITDA with $890M of free cash flow", "Analysts see about 55% upside, with 13 covering the stock", "Tariffs on imported aluminium have widened the American premium, which Alcoa's domestic smelters capture"], "watch": "The aluminium price and the American Midwest premium, plus smelter energy costs.", "updated": "2026-11"}
+{
+ "t": "AA",
+ "what": "Alcoa mines bauxite, refines it into alumina and smelts alumina into aluminium, selling the metal to carmakers, packaging firms, builders and electrical manufacturers. In the third quarter of 2026 revenue rose 24% to $3.70 billion and net income rose to $483 million, or $1.81 a share, from $232 million; adjusted EBITDA was $789 million and free cash flow $472 million. Aluminium production rose for a sixth straight quarter, the restart of the Alumar smelter in Brazil was completed and the Pinjarra refinery in Australia ran more steadily, although lower aluminium prices and shipments cut results from the second quarter. Alcoa is buying South32's bauxite, alumina and aluminium assets, including 86% of the Worsley refinery in Australia and the Hillside smelter in South Africa, for $4.1 billion in cash and shares plus price-linked payments; it ended the quarter with $4.4 billion of cash, including $2.6 billion raised for the deal.",
+ "customers": "Aluminium buyers worldwide; the metal trades at a world price set on the London Metal Exchange.",
+ "money": [
+  [
+   "Aluminum",
+   "the larger part",
+   "primary aluminium and cast products from its smelters"
+  ],
+  [
+   "Alumina",
+   "a large part",
+   "bauxite mining and alumina refining, partly sold to other smelters"
+  ]
+ ],
+ "moat": "Bauxite mines and smelters with access to cheap, mostly hydroelectric, power, which is what decides who survives when the aluminium price falls.",
+ "rivals": [
+  "Rio Tinto|RIO",
+  "Norsk Hydro",
+  "Century Aluminum|CENX",
+  "Chalco"
+ ],
+ "risks": [
+  "Aluminium and alumina prices set the results and are volatile",
+  "Energy is the largest smelting cost, so power prices move the margin",
+  "The pending purchase of the Worsley and Hillside assets adds debt, new shares and integration work"
+ ],
+ "opportunities": [
+  "Tariffs on imported aluminium have widened the American premium its domestic smelters earn",
+  "The Worsley, Hillside and Brazilian assets would make it the world's largest bauxite miner with lower-cost refining",
+  "Restarted smelters raise production without building new plants"
+ ],
+ "watch": "The aluminium price and the American Midwest premium, smelter energy costs and the closing of the South32 deal.",
+ "updated": "2026-12"
+}

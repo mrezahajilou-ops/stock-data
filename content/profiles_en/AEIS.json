@@ -1,1 +1,41 @@
-{"t": "AEIS", "what": "Advanced Energy makes precision power supplies: the units that deliver exactly controlled electrical power to the plasma chambers in chipmaking equipment, and to medical, industrial and data centre systems.", "customers": "Semiconductor equipment makers, data centre operators, medical device makers and industrial manufacturers.", "money": [["Semiconductor Equipment", "the largest part", "plasma power supplies and matching networks"], ["Data Center Computing", "a growing part", "power supplies for servers and AI racks"], ["Industrial and Medical", "the rest", "precision power for industrial and medical equipment"]], "moat": "Power supplies designed into a chipmaking tool are qualified with it, and changing them would require requalifying the whole process.", "rivals": ["MKS Inc|MKSI", "Comet Holding", "Delta Electronics", "Vertiv|VRT"], "risks": ["Free cash flow of only $70M against $289M of net income, because inventory and capacity are being funded", "Revenue depends on semiconductor capital spending, which is cyclical", "30 times earnings"], "opportunities": ["Revenue recovered from $1.5B to $1.8B last year", "Analysts see about 83% upside, with 12 covering the stock", "AI server racks need far more sophisticated power delivery than earlier servers, which is a new and growing market"], "watch": "Data centre computing revenue and semiconductor segment orders.", "updated": "2026-11"}
+{
+ "t": "AEIS",
+ "what": "Advanced Energy makes precision power-conversion equipment: the units that deliver exactly controlled power to the plasma chambers in chipmaking tools, power supplies for data centre servers and AI racks, and precision power for industrial, medical and telecom equipment. In the third quarter of 2026 revenue rose 50% to a record $696.4 million: semiconductor equipment revenue grew 64% to $322.2 million and data centre computing 49% to $256.2 million. Net income from continuing operations rose to $116 million, or $2.80 a share, from $46 million, and adjusted earnings per share more than doubled to $3.65, with the adjusted gross margin up to 42.1%. Operating cash flow was only $66 million as the company built inventory and capacity, including a new factory in Thailand. It expects fourth-quarter revenue of about $735 million and roughly 40% revenue growth for 2026, and it is adding capacity to support more than $5 billion of annual revenue by 2028.",
+ "customers": "Semiconductor equipment makers, data centre operators, medical device makers and industrial manufacturers.",
+ "money": [
+  [
+   "Semiconductor Equipment",
+   "the largest part",
+   "plasma power supplies and matching networks for chipmaking tools"
+  ],
+  [
+   "Data Center Computing",
+   "a large part",
+   "power supplies for servers and AI racks"
+  ],
+  [
+   "Industrial, Medical and Telecom",
+   "the rest",
+   "precision power for factories, medical devices and networks"
+  ]
+ ],
+ "moat": "Power supplies designed into a chipmaking tool are qualified with it, and changing them would require requalifying the whole process.",
+ "rivals": [
+  "MKS Inc|MKSI",
+  "Comet Holding",
+  "Delta Electronics",
+  "Vertiv|VRT"
+ ],
+ "risks": [
+  "Semiconductor equipment spending is cyclical",
+  "A few large chip-tool and data centre customers account for much of revenue",
+  "Building inventory and new factories absorbs cash in the meantime"
+ ],
+ "opportunities": [
+  "AI server racks need far more sophisticated power delivery than earlier servers",
+  "New products for advanced chipmaking can win share in coming tool generations",
+  "New capacity in Thailand lets it take on larger orders"
+ ],
+ "watch": "Data centre computing revenue, semiconductor orders and cash flow as the new capacity ramps up.",
+ "updated": "2026-12"
+}

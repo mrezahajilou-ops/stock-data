@@ -1,1 +1,41 @@
-{"t": "HLI", "what": "Houlihan Lokey is an investment bank focused on mid-sized deals, restructuring advice for companies in distress, and valuing illiquid assets for accounting and tax purposes.", "customers": "Mid-sized companies and private equity owners, creditors in bankruptcies, and firms needing independent valuations.", "money": [["Corporate Finance", "the largest part", "merger and capital raising advice for mid-sized companies"], ["Financial Restructuring", "a large part", "advice to distressed companies and their creditors"], ["Financial and Valuation Advisory", "the rest", "fairness opinions and portfolio valuations"]], "moat": "Restructuring earns most when mergers earn least, so the two halves offset each other: it is one of the few investment banks that makes money through a downturn.", "rivals": ["Evercore|EVR", "Lazard|LAZ", "Moelis|MC", "PJT Partners|PJT"], "risks": ["Advisory revenue is cyclical even with the restructuring hedge", "23 times earnings, a premium to other advisory banks", "The business is its bankers, who can leave"], "opportunities": ["A 16.3% net margin and $402M of free cash flow, with $1.2B of cash against $492M of debt", "Revenue recovered from $1.8B to $2.6B in three years", "Analysts see about 20% upside, and private equity firms have a record backlog of companies they must eventually sell"], "watch": "Corporate finance fee revenue and the restructuring pipeline.", "updated": "2026-11"}
+{
+ "t": "HLI",
+ "what": "Houlihan Lokey is an investment bank focused on mid-sized mergers and capital raising, restructuring advice for companies in distress and their creditors, and valuations of illiquid assets. In the second quarter of fiscal 2027, to 30 September 2026, revenue rose 5% to $692 million and net income was $109 million, or $1.64 a share, while adjusted earnings were flat at $1.85 a share. Corporate Finance revenue rose 10% to $481 million on higher average fees even though completed deals fell to 142 from 171; Financial Restructuring revenue fell 12% to $118 million as fewer cases closed, and Financial and Valuation Advisory grew 7%. Management pointed to a record restructuring backlog and expects stronger activity in the second half of the fiscal year; the quarterly dividend is $0.70 a share.",
+ "customers": "Mid-sized companies and private equity owners, creditors in bankruptcies, and firms needing independent valuations.",
+ "money": [
+  [
+   "Corporate Finance",
+   "the largest part",
+   "merger, acquisition and capital-raising advice for mid-sized companies and private equity owners"
+  ],
+  [
+   "Financial Restructuring",
+   "a smaller part",
+   "advice to distressed companies and their creditors"
+  ],
+  [
+   "Financial and Valuation Advisory",
+   "the rest",
+   "fairness opinions and portfolio valuations"
+  ]
+ ],
+ "moat": "Restructuring earns most when mergers earn least, so the two halves offset each other: it is one of the few investment banks that makes money through a downturn.",
+ "rivals": [
+  "Evercore|EVR",
+  "Lazard|LAZ",
+  "Moelis|MC",
+  "PJT Partners|PJT"
+ ],
+ "risks": [
+  "Advisory fees swing with deal activity and markets",
+  "The business is its bankers, who can leave for rivals",
+  "Pay takes most of the revenue, which limits margin gains"
+ ],
+ "opportunities": [
+  "Restructuring work rises when mergers slow, which cushions downturns",
+  "Private equity firms hold many companies they must eventually sell",
+  "Hiring senior bankers widens its reach into new sectors and countries"
+ ],
+ "watch": "Corporate finance fees, the restructuring backlog and the share of revenue paid out as compensation.",
+ "updated": "2026-12"
+}

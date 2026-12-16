@@ -1,1 +1,41 @@
-{"t": "HMY", "what": "Harmony Gold mines gold in South Africa, including some of the world's deepest underground mines, and owns a copper and gold project in Papua New Guinea.", "customers": "Refiners and bullion markets; gold sells at a world price.", "money": [["South African underground", "the largest part", "deep level gold mines"], ["South African surface", "a large part", "reprocessing old tailings dumps"], ["International", "the rest", "Hidden Valley in Papua New Guinea and the Wafi-Golpu project"]], "moat": "Deep mines with decades of remaining reserves and the specific engineering capability to run them, which almost no company outside South Africa possesses.", "rivals": ["Gold Fields|GFI", "AngloGold Ashanti|AU", "Sibanye Stillwater|SBSW", "DRDGOLD|DRD"], "risks": ["South African electricity supply and labour relations are both unreliable", "Deep mining is dangerous and costly, and safety stoppages interrupt production", "Only three analysts cover the stock"], "opportunities": ["4.9 times earnings and 3.0 times EBITDA with a 29.6% net margin", "Revenue grew from $2.6B to $5.7B in four years with the gold price", "Analysts see about 65% upside, and $737M of cash against $110M of debt"], "watch": "All-in sustaining cost per ounce and progress on the Wafi-Golpu copper project.", "updated": "2026-11"}
+{
+ "t": "HMY",
+ "what": "Harmony Gold mines gold in South Africa, including some of the world's deepest underground mines and surface operations that reprocess old mine dumps; it also runs the Hidden Valley gold mine in Papua New Guinea, owns half of the Wafi-Golpu copper-gold project there, and since buying MAC Copper in 2025 operates the CSA copper mine in Australia, alongside the Eva Copper project in Queensland. In the year to 30 June 2026 it produced 1,429,551 ounces of gold, 3% less than a year earlier, at an all-in sustaining cost of $2,195 an ounce, and CSA added 18,207 tonnes of copper. In the first quarter of fiscal 2027, to 30 September 2026, production fell 12%, partly because of a planned ore gap at Moab Khotsong and a regulatory stoppage at Hidden Valley that has since been resolved, but gold revenue still rose 3% to 22.3 billion rand as the average gold price received rose 26% to $4,057 an ounce. Harmony kept its fiscal 2027 guidance of 1.4 to 1.5 million ounces of gold and gold equivalents, with more copper offsetting lower gold output.",
+ "customers": "Refiners and bullion markets for gold, and smelters for copper concentrate; both sell at world prices.",
+ "money": [
+  [
+   "South African underground",
+   "the largest part",
+   "deep-level gold mines such as Mponeng and Moab Khotsong"
+  ],
+  [
+   "South African surface",
+   "a smaller part",
+   "reprocessing old mine dumps and tailings"
+  ],
+  [
+   "International",
+   "a growing part",
+   "Hidden Valley gold in Papua New Guinea and CSA copper in Australia"
+  ]
+ ],
+ "moat": "Deep mines with decades of reserves and the engineering skill to run them, which few companies outside South Africa have, plus a growing copper business that spreads it beyond gold.",
+ "rivals": [
+  "Gold Fields|GFI",
+  "AngloGold Ashanti|AU",
+  "Sibanye Stillwater|SBSW",
+  "DRDGOLD|DRD"
+ ],
+ "risks": [
+  "South African electricity supply and labour relations can interrupt production",
+  "Deep mining is dangerous and costly, and safety stoppages halt output",
+  "Results swing with the gold price and the rand"
+ ],
+ "opportunities": [
+  "High gold prices lift the margin on every ounce mined",
+  "Copper from CSA and future projects spreads the business beyond gold",
+  "Surface operations turn old mine waste into gold at low cost"
+ ],
+ "watch": "Gold output against guidance, all-in sustaining costs and progress at the copper projects.",
+ "updated": "2026-12"
+}

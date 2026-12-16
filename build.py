@@ -1012,7 +1012,9 @@ def build_company(cik, entry, facts):
             debt += lease
             debt_known = True
         ie0 = g("interest_exp")
-        if not debt and not has_debt and g("assets") and (not ie0 or (rev and ie0 <= 0.002 * rev)):
+        # assets far above equity (banks, insurers - Deutsche Bank's 20-F tags no borrowings) are not "debt-free": leave debt unknown
+        if not debt and not has_debt and g("assets") and (not ie0 or (rev and ie0 <= 0.002 * rev)) \
+                and (g("equity") or 0) > 0 and g("assets") <= 4 * g("equity"):
             debt, debt_known = 0.0, True  # the company never reports any borrowings: debt-free
         cash = (g("cash") or 0) + (g("st_investments") or 0)
         equity = g("equity")

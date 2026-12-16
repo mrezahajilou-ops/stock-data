@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "us-afternoon-rally-dec16",
+   "t": "2026-12-16T19:20:00Z",
+   "text": "Afternoon: S&P 500 up 1.2%, Nasdaq up 1.6% and back in positive territory for 2026, Dow up 321 points (0.7%) as tech leads",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+  },
+  {
    "id": "cbrs-cien-susquehanna-dec16",
    "t": "2026-12-16T17:37:00Z",
    "text": "$CBRS climbs almost 11% and $CIEN nearly 8% midday after Susquehanna starts both at Positive, with targets of $150 and $350",
@@ -34,6 +41,13 @@
    "text": "Europe closes lower ahead of ECB and BoE decisions: DAX down 1.20% at 24,840.47, CAC 40 down 1.40% at 8,010.37, FTSE 100 down 1.09% at 10,489.02",
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/^STOXX50E/"
+  },
+  {
+   "id": "oil-up-2pct-tanker-attacks-dec16",
+   "t": "2026-12-16T16:12:00Z",
+   "text": "Oil jumps more than 2% on a surprise US crude draw and new tanker attacks in the Gulf: Brent up $2.08 (2.5%) to $85.25, WTI up $1.62 (2.1%) to $77.70",
+   "src": "Reuters",
+   "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-2-us-crude-stock-draw-middle-east-tanker-attacks"
   },
   {
    "id": "eia-crude-draw-dec16",
@@ -3760,5 +3774,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-16T19:00:40Z"
+ "updated": "2026-12-16T19:30:32Z"
 }

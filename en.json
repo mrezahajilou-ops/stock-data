@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "eia-crude-draw-dec16",
+   "t": "2026-12-16T15:30:00Z",
+   "text": "EIA: US crude inventories fall 2.1M barrels to 422.5M in the week to Dec. 11; gasoline stocks rise 3.1M barrels",
+   "src": "OilPrice.com",
+   "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventory-Rise-Falters.html"
+  },
+  {
    "id": "us-flash-pmi-dec-dec16",
    "t": "2026-12-16T14:45:00Z",
    "text": "US flash composite PMI falls to 51.3 in December from 53.7; manufacturing 52.2 vs 54.0 expected, services 51.7 vs 54.5 expected",
@@ -3676,5 +3683,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-16T15:30:34Z"
+ "updated": "2026-12-16T16:00:46Z"
 }

@@ -1,0 +1,95 @@
+{
+ "_how": "Como usar esta calculadora",
+ "_formula": "A fórmula",
+ "_example": "Exemplo resolvido",
+ "_read": "Como interpretar o resultado",
+ "_limits": "O que esta calculadora não inclui",
+ "_faq": "Perguntas frequentes",
+ "_related": "Calculadoras relacionadas",
+ "_home": "Início",
+ "_updated": "Atualizado em {date} · Elaborado e revisado pela equipe de análise da Bolsa Gavião · Os cálculos são feitos no seu navegador; não guardamos nada do que você digita.",
+
+ "sret": {
+  "how": ["Digite o ticker de uma ação americana (por exemplo AAPL ou KO) e escolha quando você teria comprado, até 10 anos atrás.", "Informe o valor: uma compra única ou um aporte mensal feito ao longo do período.", "Veja o resultado com os dividendos reinvestidos e só pela cotação, a rentabilidade anual composta (CAGR) e a maior queda do período."],
+  "formula": "Rentabilidade total = (valor final − valor investido) ÷ valor investido<br>CAGR = (valor final ÷ valor investido)<sup>1 ÷ anos</sup> − 1",
+  "formula_p": ["Com os dividendos reinvestidos, cada provento compra mais ações pelo preço de fechamento daquele mês, e os dividendos seguintes passam a cair sobre uma quantidade maior de ações. É por isso que, no longo prazo, a linha com reinvestimento se descola da linha só de cotação.", "Os preços são fechamentos mensais ajustados por desdobramentos, então um desdobramento de 4 para 1 não aparece como uma queda de 75%. Os dividendos são estimados a partir do dividendo por ação de cada ano fiscal, dividido em quatro pagamentos trimestrais iguais."],
+  "example": ["Imagine uma ação que sobe de US$ 50 para US$ 75 em 10 anos e paga 3% de dividendos todo ano. Só pela cotação, o ganho é de 50%. Reinvestindo os dividendos, você compra cerca de 3% a mais de ações a cada ano; depois de 10 anos tem por volta de 34% mais ações, e o ganho total fica mais perto de 100% do que de 50%. Teste qualquer ticker real acima para ver o número exato."],
+  "read": ["<b>Rentabilidade total</b>: todo o ganho sobre o seu dinheiro, dividendos incluídos.", "<b>CAGR</b> (taxa de crescimento anual composta): a rentabilidade anual constante que levaria o mesmo ponto de partida ao mesmo ponto de chegada. É a forma justa de comparar um resultado de 3 anos com um de 10.", "A distância entre as duas linhas do gráfico é o que os dividendos acrescentaram."],
+  "limits": ["Impostos sobre dividendos e sobre a venda, e as taxas da corretora.", "Cisões (spin-offs) e dividendos extraordinários, que nem sempre aparecem.", "Rentabilidade passada não garante rentabilidade futura."],
+  "faq": [["Como se calcula a rentabilidade total de uma ação com dividendos reinvestidos?", "Parta das ações que você comprou, some as que cada dividendo teria comprado pelo preço daquele mês, multiplique o total final pela cotação atual e compare com o que foi investido. Esta calculadora faz isso mês a mês, por até 10 anos."], ["Qual a diferença entre rentabilidade total e valorização da cotação?", "A valorização conta só a variação do preço. A rentabilidade total soma também os dividendos, que em muitas grandes empresas americanas acrescentam de 1 a 4 pontos percentuais por ano."], ["O que é CAGR em ações?", "A taxa de crescimento anual composta: a rentabilidade anual constante que transforma o valor inicial no valor final no mesmo número de anos."], ["Os dados são ajustados por desdobramentos?", "Sim. Os preços são ajustados, então um desdobramento não aparece como perda de valor."]],
+  "related": ["div", "ci", "avg", "inf"]
+ },
+
+ "div": {
+  "how": ["Digite um ticker para carregar a cotação e os dividendos dos últimos 12 meses, ou informe você mesmo o dividend yield.", "Informe quanto quer investir ou quantas ações você tem.", "Veja a renda anual, trimestral e mensal, e ative o reinvestimento para ver como ela cresce com os anos."],
+  "formula": "Dividend yield = dividendo anual por ação ÷ cotação da ação<br>Renda anual = ações × dividendo anual por ação = valor investido × dividend yield",
+  "example": ["A Coca-Cola (KO) era negociada a {div_px} em {div_asof} e pagou {div_dps} por ação em dividendos nos últimos 12 meses: um dividend yield de {div_yld}.", "Com US$ 10.000 você compra cerca de {div_sh} ações, que pagam uns {div_inc} por ano, em média algo como {div_mo} por mês. A Coca-Cola paga a cada trimestre, então na prática o dinheiro chega em quatro pagamentos."],
+  "read": ["<b>O dividend yield</b> muda com a cotação: se o preço cai e o dividendo se mantém, o yield sobe.", "<b>Os dividendos dos últimos 12 meses</b> são o que a empresa realmente pagou; os próximos 12 meses podem ser diferentes.", "Para viver de dividendos, compare o valor mensal com os seus gastos mensais, já descontados os impostos."],
+  "limits": ["Impostos: para quem mora no Brasil, os EUA retêm 30% dos dividendos na fonte, porque os dois países não têm tratado contra a bitributação; para quem mora em Portugal, com o formulário W-8BEN a retenção cai para 15%. O país onde você mora ainda pode tributar o restante.", "Cortes: a empresa pode reduzir ou suspender o dividendo a qualquer momento.", "A variação da cotação, que muda o valor do seu investimento, não a renda."],
+  "faq": [["Quanto preciso investir para receber US$ 1.000 por mês em dividendos?", "Divida US$ 12.000 por ano pelo dividend yield. Com yield de 3%, são US$ 400.000; com 4%, US$ 300.000. A calculadora acima faz a conta para qualquer yield ou ação."], ["Como se calcula a renda de dividendos?", "Multiplique o número de ações pelo dividendo por ação. Para o valor anual, use o dividendo anual; para a média mensal, divida por 12."], ["Todas as ações pagam dividendos todo mês?", "Não. A maioria das empresas americanas paga a cada trimestre; alguns fundos e REITs pagam mensalmente, e outras empresas pagam duas vezes por ano ou não pagam nada."], ["O que é um bom dividend yield?", "As grandes empresas americanas costumam render entre 1% e 4%. Um yield muito mais alto pode indicar que o mercado espera um corte; confira também o payout e o fluxo de caixa."]],
+  "related": ["sret", "sy", "fire", "ci"]
+ },
+
+ "ci": {
+  "how": ["Informe o valor inicial e quanto você aporta por mês.", "Informe a taxa de juros anual ou a rentabilidade esperada e o número de anos.", "Veja o saldo final e quanto dele vem dos seus aportes e quanto vem dos juros; o gráfico mostra as duas partes ano a ano."],
+  "formula": "Valor final = P × (1 + r)<sup>n</sup> + A × ((1 + r)<sup>n</sup> − 1) ÷ r",
+  "formula_p": ["P é o valor inicial, A o aporte mensal, r a taxa mensal (a anual ÷ 12) e n o número de meses. A primeira parte faz o valor inicial render; a segunda soma cada aporte com os juros que ele gera até o fim."],
+  "example": ["US$ 10.000 iniciais mais US$ 500 por mês, a 7% ao ano com capitalização mensal durante 20 anos, chegam a cerca de {ci_fv}. Você aportou {ci_in}; os juros somaram uns {ci_gain}, mais do que os seus próprios aportes."],
+  "read": ["Quanto mais longo o prazo, maior a parte que vem dos juros e não dos aportes.", "Pequenas mudanças na taxa fazem grande diferença em décadas: compare 5%, 7% e 9%.", "Use uma taxa já descontada dos custos; uma taxa de administração de 1% ao ano consome boa parte do crescimento em 30 anos."],
+  "limits": ["A inflação: um saldo daqui a 20 anos compra menos do que o mesmo valor hoje (veja a calculadora de inflação).", "Os impostos sobre juros e ganhos.", "Rentabilidades reais não são constantes; a bolsa tem anos de queda."],
+  "faq": [["Como funcionam os juros compostos?", "Você ganha juros sobre os seus aportes e também sobre os juros já ganhos. O rendimento de cada período entra no saldo, então o período seguinte rende sobre uma base maior."], ["Quanto rendem US$ 500 por mês em 20 anos?", "A 7% ao ano com capitalização mensal, cerca de US$ 260.000 só com os aportes; com US$ 10.000 iniciais, cerca de {ci_fv}."], ["O que é a regra do 72?", "Divida 72 pela taxa anual para estimar em quantos anos o dinheiro dobra: a 8% ao ano, cerca de 9 anos."], ["Faz diferença a capitalização ser mensal ou anual?", "Um pouco. A mensal rende um pouco mais que a anual com a mesma taxa nominal, e a diferença cresce com a taxa e com o prazo."]],
+  "related": ["goal", "fire", "sret", "inf"]
+ },
+
+ "inf": {
+  "how": ["Escolha o país (Brasil ou Portugal), um mês inicial e um mês final.", "Digite um valor em dinheiro do mês inicial.", "Veja quanto esse valor equivale no mês final e a inflação acumulada no período."],
+  "formula": "Valor corrigido = valor × índice(mês final) ÷ índice(mês inicial)",
+  "formula_p": ["O índice de preços ao consumidor mede, todo mês, quanto custa uma cesta média de produtos e serviços. Para o Brasil, a calculadora usa o índice nacional ao consumidor na série compilada pela OCDE (o IPCA, do IBGE); para Portugal, o índice harmonizado (IHPC) do Eurostat."],
+  "read": ["Se a sua poupança ou o seu salário cresceram menos do que esse número, você perdeu poder de compra.", "Para a rentabilidade real de um investimento, desconte a inflação do mesmo período da rentabilidade anual dele."],
+  "limits": ["Os seus próprios gastos: o índice é uma cesta média; aluguel, saúde ou educação podem subir mais.", "Os meses que o instituto de estatística ainda não publicou."],
+  "faq": [["Como corrigir um valor pela inflação entre duas datas?", "Divida o índice do mês final pelo índice do mês inicial e multiplique o valor por esse resultado. A inflação acumulada é esse quociente menos 1."], ["Qual índice esta calculadora usa?", "O índice oficial de preços ao consumidor de cada país, mês a mês: no Brasil, o IPCA na série da OCDE; em Portugal, o IHPC do Eurostat."]],
+  "related": ["ci", "sret", "goal", "fire"]
+ },
+
+ "sy": {
+  "how": ["Ordene a tabela por dividend yield, por recompras ou pelo rendimento total ao acionista.", "Filtre por setor para comparar empresas do mesmo negócio.", "Abra uma empresa para ver os dividendos e as recompras ano a ano."],
+  "formula": "Rendimento ao acionista = (dividendos pagos + dinheiro gasto em recompra de ações) ÷ valor de mercado",
+  "formula_p": ["Os dividendos e as recompras vêm da demonstração dos fluxos de caixa do último ano fiscal de cada empresa, nos relatórios entregues à SEC; o valor de mercado usa a última cotação."],
+  "read": ["Uma empresa pode devolver dinheiro recomprando ações em vez de pagar dividendos, então o dividend yield sozinho pode deixar de fora a maior parte.", "Um rendimento de recompras muito alto depois de uma queda da cotação pode ser coisa de um ano só; olhe vários anos."],
+  "limits": ["Ações entregues a funcionários: as recompras são o valor bruto gasto, então uma empresa que recompra sobretudo para compensar a remuneração em ações pode mostrar um rendimento alto enquanto o número de ações quase não cai.", "A dívida tomada para financiar recompras."],
+  "faq": [["O que é shareholder yield?", "O dinheiro que uma empresa devolveu aos acionistas no último ano fiscal, somando dividendos e recompras, dividido pelo seu valor de mercado."], ["É melhor que o dividend yield?", "É mais completo: muitas empresas americanas devolvem mais por meio de recompras do que de dividendos."], ["De onde vêm os dados?", "Da demonstração dos fluxos de caixa de cada empresa no último relatório anual (10-K) entregue à SEC, e da última cotação da ação."]],
+  "related": ["div", "sret", "ci"]
+ },
+
+ "fire": {
+  "how": ["Informe quanto você já tem investido, quanto aporta por mês e a rentabilidade anual esperada.", "Informe o seu gasto anual na aposentadoria e a taxa de retirada (4% por padrão).", "Veja de quanto você precisa e com que idade o seu patrimônio chega a esse valor."],
+  "formula": "Patrimônio necessário = gasto anual ÷ taxa de retirada",
+  "formula_p": ["Com uma taxa de retirada de 4%, você precisa de 25 vezes o seu gasto anual. A regra dos 4% vem do estudo Trinity (1998), feito com ações e títulos americanos: sacar 4% no primeiro ano e corrigir o valor pela inflação durou 30 anos na maior parte dos períodos históricos."],
+  "example": ["Para gastar {fire_spend} por ano com uma taxa de retirada de 4%, são necessários cerca de {fire_need} investidos."],
+  "read": ["Uma taxa menor (3% a 3,5%) dá mais folga para aposentadorias de mais de 30 anos.", "Se você informar o gasto em dinheiro de hoje, use uma rentabilidade já descontada da inflação."],
+  "limits": ["A aposentadoria pública (no Brasil, o INSS) ou privada, que reduz o que o seu patrimônio precisa cobrir.", "Os impostos sobre os resgates.", "Quedas fortes da bolsa logo no início da aposentadoria, que pesam mais do que as quedas posteriores."],
+  "faq": [["Quanto dinheiro preciso para me aposentar?", "Pela regra dos 4%, cerca de 25 vezes o seu gasto anual: {fire_need} para gastar {fire_spend} por ano."], ["O que é a regra dos 4%?", "Uma regra prática: sacar 4% do patrimônio no primeiro ano da aposentadoria e, depois, corrigir esse valor pela inflação a cada ano. Historicamente, isso durou 30 anos na maior parte dos períodos."], ["O que significa FIRE?", "Independência financeira e aposentadoria antecipada: poupar uma parte grande da renda para que os investimentos paguem os gastos anos antes da idade habitual de aposentadoria."]],
+  "related": ["ci", "goal", "div", "inf"]
+ },
+
+ "avg": {
+  "how": ["Informe cada compra: número de ações e preço por ação. Adicione uma linha para cada compra.", "Digite o ticker para carregar a cotação atual, ou informe você mesmo.", "Opcional: informe um preço pelo qual poderia comprar agora e o preço médio que deseja, para ver quantas ações são necessárias para baixar o preço médio."],
+  "formula": "Preço médio = custo total ÷ total de ações = Σ(ações × preço) ÷ Σ ações",
+  "example": ["Comprar 50 ações a US$ 182,40, 30 a US$ 141,10 e 20 a US$ 118,75 custa {avg_cost} por 100 ações: um preço médio de {avg_avg} por ação. A média simples dos três preços daria US$ 147,42, um número errado, porque você comprou quantidades diferentes a cada vez."],
+  "read": ["O seu ponto de equilíbrio é o seu preço médio (antes das taxas).", "Fazer preço médio para baixo reduz o custo médio, mas coloca mais dinheiro numa posição que caiu; antes, veja por que ela caiu.", "A rentabilidade mostrada é sobre o seu custo total, não sobre cada compra."],
+  "limits": ["Taxas e corretagem, que você pode somar ao preço de cada compra.", "As regras fiscais do seu país. No Brasil, o ganho com ações negociadas na B3 é apurado pelo custo médio de aquisição, o mesmo cálculo desta calculadora."],
+  "faq": [["Como calcular o preço médio das minhas ações?", "Multiplique as ações de cada compra pelo preço pago, some esses valores e divida pelo número total de ações."], ["Quantas ações preciso comprar para baixar o meu preço médio?", "Informe o preço pelo qual pode comprar e o preço médio que deseja; a calculadora encontra o número: (preço médio desejado × ações atuais − custo atual) ÷ (preço de compra − preço médio desejado)."]],
+  "related": ["cgt", "sret", "div"]
+ },
+
+ "goal": {
+  "how": ["Informe o valor da meta e a data em que quer alcançá-la.", "Informe quanto já tem guardado e a rentabilidade ou os juros anuais.", "Veja quanto guardar por mês, ou mude o modo para ver quanto tempo leva com um aporte mensal fixo."],
+  "formula": "Aporte mensal = (meta − S × (1 + r)<sup>n</sup>) × r ÷ ((1 + r)<sup>n</sup> − 1)",
+  "formula_p": ["S é o que você já tem guardado, r a taxa mensal e n o número de meses até a data."],
+  "example": ["Para juntar US$ 20.000 em 3 anos começando do zero, a 4% ao ano, guarde cerca de {goal_mo} por mês. Sem juros, seriam necessários {goal_mo0} por mês."],
+  "read": ["Quanto mais tempo, mais os juros trabalham por você.", "Para metas de menos de 3 a 5 anos, uma aplicação de renda fixa com liquidez (no Brasil, por exemplo, o Tesouro Selic ou um CDB de liquidez diária) costuma combinar melhor do que a bolsa, que pode cair justamente quando você precisar do dinheiro."],
+  "limits": ["Os impostos sobre os juros.", "A inflação: a meta em dinheiro do futuro compra menos (veja a calculadora de inflação)."],
+  "faq": [["Quanto devo guardar por mês para atingir a minha meta?", "Divida o que falta pelo número de meses que restam e desconte o que os juros vão render. A 4% ao ano, juntar US$ 20.000 em 3 anos exige cerca de {goal_mo} por mês."]],
+  "related": ["ci", "fire", "inf", "mtg"]
+ }
+}

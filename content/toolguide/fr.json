@@ -1,0 +1,340 @@
+{
+ "_how": "Comment utiliser ce calculateur",
+ "_formula": "La formule",
+ "_example": "Exemple chiffré",
+ "_read": "Comment lire le résultat",
+ "_limits": "Ce que ce calculateur ne prend pas en compte",
+ "_faq": "Questions fréquentes",
+ "_related": "Calculateurs associés",
+ "_home": "Accueil",
+ "_updated": "Mis à jour le {date} · Rédigé et vérifié par l’équipe d’analyse de Bourse Faucon · Les calculs se font dans votre navigateur ; nous n’enregistrons rien de ce que vous saisissez.",
+ "sret": {
+  "how": [
+   "Saisissez le ticker d’une action américaine (par exemple AAPL ou KO) et choisissez la date à laquelle vous l’auriez achetée, jusqu’à 10 ans en arrière.",
+   "Indiquez le montant : un achat unique ou une somme ajoutée chaque mois en cours de route.",
+   "Lisez le résultat dividendes réinvestis et hors dividendes, le rendement annuel composé (TCAC) et la plus forte baisse de la période."
+  ],
+  "formula": "Rendement total = (valeur finale − montant investi) ÷ montant investi<br>TCAC = (valeur finale ÷ montant investi)<sup>1 ÷ années</sup> − 1",
+  "formula_p": [
+   "Dividendes réinvestis, chaque dividende achète de nouvelles actions au cours de clôture du mois, et les dividendes suivants sont versés sur un nombre d’actions plus grand. C’est pourquoi, sur la durée, la courbe avec réinvestissement s’écarte de celle du seul cours.",
+   "Les cours sont des clôtures mensuelles ajustées des divisions d’actions : une division par 4 n’apparaît donc pas comme une chute de 75 %. Les dividendes sont estimés à partir du dividende par action de chaque exercice, réparti en quatre versements trimestriels égaux."
+  ],
+  "example": [
+   "Prenons une action qui passe de 50 à 75 dollars en 10 ans et verse un dividende de 3 % par an. Sur le seul cours, le gain est de 50 %. En réinvestissant les dividendes, vous achetez environ 3 % d’actions en plus chaque année ; au bout de 10 ans, vous détenez à peu près 34 % d’actions de plus, et le gain total se rapproche davantage de 100 % que de 50 %. Essayez un vrai ticker ci-dessus pour obtenir le chiffre exact."
+  ],
+  "read": [
+   "<b>Rendement total</b> : tout le gain sur votre argent, dividendes compris.",
+   "<b>TCAC</b> (taux de croissance annuel composé) : le rendement annuel constant qui mènerait du même point de départ au même point d’arrivée. C’est la façon honnête de comparer un résultat sur 3 ans et un résultat sur 10 ans.",
+   "L’écart entre les deux courbes du graphique, c’est ce qu’ont apporté les dividendes."
+  ],
+  "limits": [
+   "La fiscalité des dividendes et des plus-values, et les frais de courtage.",
+   "Les scissions (spin-offs) et les dividendes exceptionnels, qui ne sont pas toujours pris en compte.",
+   "Les performances passées ne préjugent pas des performances futures."
+  ],
+  "faq": [
+   [
+    "Comment calculer le rendement total d’une action dividendes réinvestis ?",
+    "Partez des actions achetées, ajoutez celles que chaque dividende aurait permis d’acheter au cours du mois, multipliez le total final par le cours actuel et comparez avec la somme investie. Ce calculateur le fait mois par mois, sur 10 ans au maximum."
+   ],
+   [
+    "Quelle différence entre rendement total et performance du cours ?",
+    "La performance du cours ne mesure que la variation du prix. Le rendement total y ajoute les dividendes, qui apportent 1 à 4 points de pourcentage par an pour beaucoup de grandes sociétés américaines."
+   ],
+   [
+    "Qu’est-ce que le TCAC en Bourse ?",
+    "Le taux de croissance annuel composé : le rendement annuel constant qui transforme le montant de départ en montant final sur le même nombre d’années."
+   ],
+   [
+    "Les cours sont-ils ajustés des divisions d’actions ?",
+    "Oui. Les cours sont ajustés : une division d’actions n’apparaît pas comme une perte de valeur."
+   ]
+  ],
+  "related": [
+   "div",
+   "ci",
+   "avg",
+   "inf"
+  ]
+ },
+ "div": {
+  "how": [
+   "Saisissez un ticker pour charger le cours et les dividendes des 12 derniers mois, ou entrez vous-même le rendement du dividende.",
+   "Indiquez la somme investie ou le nombre d’actions que vous détenez.",
+   "Lisez les revenus annuels, trimestriels et mensuels, et activez le réinvestissement pour voir leur progression au fil des années."
+  ],
+  "formula": "Rendement du dividende = dividende annuel par action ÷ cours de l’action<br>Revenu annuel = nombre d’actions × dividende annuel par action = montant investi × rendement du dividende",
+  "example": [
+   "Coca-Cola (KO) cotait {div_px} le {div_asof} et a versé {div_dps} de dividendes par action sur les 12 derniers mois : un rendement de {div_yld}.",
+   "Avec 10 000 dollars, on achète environ {div_sh} actions, qui rapportent quelque {div_inc} par an, soit en moyenne environ {div_mo} par mois. Coca-Cola verse son dividende chaque trimestre : l’argent arrive donc en quatre fois."
+  ],
+  "read": [
+   "<b>Le rendement</b> varie avec le cours : si le cours baisse et que le dividende reste stable, le rendement monte.",
+   "<b>Les dividendes des 12 derniers mois</b> sont ceux que la société a réellement versés ; ceux des 12 prochains mois peuvent être différents.",
+   "Pour vivre de ses dividendes, comparez le montant mensuel à vos dépenses mensuelles, après impôts."
+  ],
+  "limits": [
+   "La fiscalité : pour un résident fiscal français, les États-Unis retiennent 15 % du dividende à la source avec le formulaire W-8BEN (convention fiscale franco-américaine) ; le dividende est ensuite imposé en France, au prélèvement forfaitaire unique ou au barème sur option, avec un crédit d’impôt au titre de la retenue américaine.",
+   "Les actions américaines ne sont pas éligibles au PEA : elles se détiennent sur un compte-titres ordinaire.",
+   "Les baisses : une société peut réduire ou suspendre son dividende à tout moment.",
+   "Les variations du cours, qui changent la valeur de votre placement, pas vos revenus."
+  ],
+  "faq": [
+   [
+    "Combien investir pour toucher 1 000 dollars de dividendes par mois ?",
+    "Divisez 12 000 dollars par an par le rendement du dividende. À 3 %, il faut 400 000 dollars ; à 4 %, 300 000 dollars. Le calculateur ci-dessus fait le calcul pour n’importe quel rendement ou n’importe quelle action."
+   ],
+   [
+    "Comment calculer ses revenus de dividendes ?",
+    "Multipliez le nombre d’actions par le dividende par action. Pour le chiffre annuel, prenez le dividende annuel ; pour la moyenne mensuelle, divisez-le par 12."
+   ],
+   [
+    "Toutes les actions versent-elles un dividende mensuel ?",
+    "Non. La plupart des sociétés américaines versent un dividende trimestriel ; certains fonds et REIT paient chaque mois, d’autres sociétés deux fois par an, ou rien du tout."
+   ],
+   [
+    "Qu’est-ce qu’un bon rendement du dividende ?",
+    "Les grandes sociétés américaines rapportent en général entre 1 % et 4 %. Un rendement nettement plus élevé peut signaler que le marché anticipe une baisse du dividende ; regardez aussi le taux de distribution et les flux de trésorerie."
+   ]
+  ],
+  "related": [
+   "sret",
+   "sy",
+   "fire",
+   "ci"
+  ]
+ },
+ "ci": {
+  "how": [
+   "Indiquez le capital de départ et le montant ajouté chaque mois.",
+   "Indiquez le taux d’intérêt annuel ou le rendement espéré, et le nombre d’années.",
+   "Lisez le solde final, la part qui vient de vos versements et celle qui vient des intérêts ; le graphique montre les deux, année par année."
+  ],
+  "formula": "Valeur finale = C × (1 + r)<sup>n</sup> + V × ((1 + r)<sup>n</sup> − 1) ÷ r",
+  "formula_p": [
+   "C est le capital de départ, V le versement mensuel, r le taux mensuel (le taux annuel ÷ 12) et n le nombre de mois. La première partie fait fructifier le capital de départ ; la seconde ajoute chaque versement avec les intérêts qu’il produit jusqu’à la fin."
+  ],
+  "example": [
+   "10 000 dollars de départ plus 500 dollars par mois, placés à 7 % par an avec capitalisation mensuelle pendant 20 ans, atteignent environ {ci_fv}. Vous avez versé {ci_in} ; les intérêts ont ajouté environ {ci_gain}, plus que vos propres versements."
+  ],
+  "read": [
+   "Plus la durée est longue, plus la part des intérêts l’emporte sur celle des versements.",
+   "De petits écarts de taux font de grandes différences sur plusieurs décennies : comparez 5 %, 7 % et 9 %.",
+   "Retenez un taux net de frais : des frais de gestion de 1 % par an absorbent une bonne partie de la croissance sur 30 ans."
+  ],
+  "limits": [
+   "L’inflation : un solde dans 20 ans achètera moins que la même somme aujourd’hui (voir le calculateur d’inflation).",
+   "Les impôts et prélèvements sociaux sur les intérêts et les gains.",
+   "Les rendements réels ne sont pas constants ; la Bourse connaît des années de baisse."
+  ],
+  "faq": [
+   [
+    "Comment fonctionnent les intérêts composés ?",
+    "Vous touchez des intérêts sur vos versements, mais aussi sur les intérêts déjà gagnés. Les gains de chaque période s’ajoutent au solde : la période suivante rapporte donc sur une base plus grande."
+   ],
+   [
+    "Combien rapportent 500 dollars par mois sur 20 ans ?",
+    "À 7 % par an avec capitalisation mensuelle, environ 260 000 dollars avec les seuls versements ; avec 10 000 dollars de départ, environ {ci_fv}."
+   ],
+   [
+    "Qu’est-ce que la règle de 72 ?",
+    "Divisez 72 par le taux annuel pour estimer en combien d’années votre argent double : à 8 %, environ 9 ans."
+   ],
+   [
+    "Capitalisation mensuelle ou annuelle, quelle différence ?",
+    "Elle est faible. À taux nominal égal, la capitalisation mensuelle rapporte un peu plus que l’annuelle, et l’écart grandit avec le taux et la durée."
+   ]
+  ],
+  "related": [
+   "goal",
+   "fire",
+   "sret",
+   "inf"
+  ]
+ },
+ "inf": {
+  "how": [
+   "Choisissez un mois de départ et un mois d’arrivée.",
+   "Saisissez une somme exprimée en euros du mois de départ.",
+   "Lisez ce que vaut cette somme en euros du mois d’arrivée et l’inflation cumulée sur la période."
+  ],
+  "formula": "Valeur actualisée = somme × indice(mois d’arrivée) ÷ indice(mois de départ)",
+  "formula_p": [
+   "L’indice des prix à la consommation mesure chaque mois le coût d’un panier moyen de biens et de services. Le calculateur utilise l’indice des prix à la consommation harmonisé (IPCH) de la France, publié par Eurostat."
+  ],
+  "read": [
+   "Si votre épargne ou votre salaire ont progressé moins vite que ce chiffre, vous avez perdu du pouvoir d’achat.",
+   "Pour le rendement réel d’un placement, retranchez l’inflation de la même période de son rendement annuel."
+  ],
+  "limits": [
+   "Vos propres dépenses : l’indice suit un panier moyen ; le logement, la santé ou les études peuvent augmenter plus vite.",
+   "Les mois que l’office statistique n’a pas encore publiés."
+  ],
+  "faq": [
+   [
+    "Comment calculer l’inflation entre deux dates ?",
+    "Divisez l’indice du mois d’arrivée par celui du mois de départ et retranchez 1. Pour convertir une somme, multipliez-la par ce rapport."
+   ],
+   [
+    "Quel indice ce calculateur utilise-t-il ?",
+    "L’indice des prix à la consommation harmonisé (IPCH) de la France publié par Eurostat, mois par mois. Il est très proche de l’indice des prix de l’Insee, sans être identique."
+   ]
+  ],
+  "related": [
+   "ci",
+   "sret",
+   "goal",
+   "fire"
+  ]
+ },
+ "sy": {
+  "how": [
+   "Triez le tableau par rendement du dividende, par rachats d’actions ou par rendement total pour l’actionnaire.",
+   "Filtrez par secteur pour comparer des entreprises du même métier.",
+   "Ouvrez une société pour voir ses dividendes et ses rachats, année par année."
+  ],
+  "formula": "Rendement pour l’actionnaire = (dividendes versés + sommes consacrées aux rachats d’actions) ÷ capitalisation boursière",
+  "formula_p": [
+   "Les dividendes et les rachats proviennent du tableau des flux de trésorerie du dernier exercice de chaque société, dans ses rapports déposés auprès de la SEC ; la capitalisation retient le dernier cours."
+  ],
+  "read": [
+   "Une société peut rendre de l’argent en rachetant ses actions plutôt qu’en versant des dividendes : le rendement du dividende seul peut donc laisser de côté l’essentiel.",
+   "Un rendement de rachats très élevé après une chute du cours peut ne concerner qu’une année ; regardez sur plusieurs exercices."
+  ],
+  "limits": [
+   "Les actions attribuées aux salariés : les rachats correspondent au montant brut dépensé, si bien qu’une société qui rachète surtout pour compenser ses attributions d’actions peut afficher un rendement élevé alors que son nombre d’actions baisse à peine.",
+   "La dette contractée pour financer les rachats."
+  ],
+  "faq": [
+   [
+    "Qu’est-ce que le rendement pour l’actionnaire (shareholder yield) ?",
+    "L’argent qu’une société a rendu à ses actionnaires lors de son dernier exercice, dividendes et rachats d’actions compris, divisé par sa capitalisation boursière."
+   ],
+   [
+    "Est-ce mieux que le rendement du dividende ?",
+    "C’est plus complet : beaucoup de sociétés américaines rendent davantage par les rachats d’actions que par les dividendes."
+   ],
+   [
+    "D’où viennent les données ?",
+    "Du tableau des flux de trésorerie du dernier rapport annuel (10-K) déposé auprès de la SEC, et du dernier cours de l’action."
+   ]
+  ],
+  "related": [
+   "div",
+   "sret",
+   "ci"
+  ]
+ },
+ "fire": {
+  "how": [
+   "Indiquez votre épargne actuelle, ce que vous ajoutez chaque mois et le rendement annuel espéré.",
+   "Indiquez vos dépenses annuelles à la retraite et le taux de retrait (4 % par défaut).",
+   "Lisez le capital nécessaire et l’âge auquel votre épargne l’atteint."
+  ],
+  "formula": "Capital nécessaire = dépenses annuelles ÷ taux de retrait",
+  "formula_p": [
+   "Avec un taux de retrait de 4 %, il faut 25 fois ses dépenses annuelles. La règle des 4 % vient de l’étude Trinity (1998), menée sur les actions et les obligations américaines : retirer 4 % la première année, puis revaloriser ce montant avec l’inflation, a tenu 30 ans dans la plupart des périodes historiques."
+  ],
+  "example": [
+   "Dépenser {fire_spend} par an avec un taux de retrait de 4 % suppose environ {fire_need} placés."
+  ],
+  "read": [
+   "Un taux plus bas (3 à 3,5 %) laisse plus de marge pour une retraite de plus de 30 ans.",
+   "Si vous saisissez vos dépenses en argent d’aujourd’hui, retenez un rendement après inflation."
+  ],
+  "limits": [
+   "Les pensions de retraite (régime de base et complémentaire Agirc-Arrco), qui réduisent ce que votre épargne doit couvrir.",
+   "Les impôts et prélèvements sociaux sur les retraits.",
+   "Les fortes baisses de la Bourse au début de la retraite, qui pèsent plus lourd que les baisses ultérieures."
+  ],
+  "faq": [
+   [
+    "De combien d’argent ai-je besoin pour prendre ma retraite ?",
+    "Selon la règle des 4 %, d’environ 25 fois vos dépenses annuelles : {fire_need} pour {fire_spend} par an."
+   ],
+   [
+    "Qu’est-ce que la règle des 4 % ?",
+    "Une règle empirique : retirer 4 % de son épargne la première année de retraite, puis revaloriser ce montant chaque année avec l’inflation. Historiquement, cela a tenu 30 ans dans la plupart des périodes."
+   ],
+   [
+    "Que veut dire FIRE ?",
+    "Financial Independence, Retire Early, c’est-à-dire indépendance financière et retraite anticipée : épargner une grande part de ses revenus pour que ses placements couvrent ses dépenses des années avant l’âge habituel de la retraite."
+   ]
+  ],
+  "related": [
+   "ci",
+   "goal",
+   "div",
+   "inf"
+  ]
+ },
+ "avg": {
+  "how": [
+   "Saisissez chaque achat : nombre d’actions et prix par action. Ajoutez une ligne par achat.",
+   "Saisissez le ticker pour charger le cours actuel, ou entrez-le vous-même.",
+   "En option : indiquez un prix auquel vous pourriez acheter maintenant et le prix moyen visé, pour savoir combien d’actions acheter pour baisser votre prix de revient."
+  ],
+  "formula": "Prix de revient unitaire (PRU) = coût total ÷ nombre total d’actions = Σ(actions × prix) ÷ Σ actions",
+  "example": [
+   "Acheter 50 actions à 182,40 dollars, 30 à 141,10 et 20 à 118,75 coûte {avg_cost} pour 100 actions : un prix de revient de {avg_avg} par action. La moyenne simple des trois prix donnerait 147,42 dollars, un chiffre faux puisque les quantités achetées diffèrent à chaque fois."
+  ],
+  "read": [
+   "Votre point mort est votre prix de revient unitaire (avant frais).",
+   "Moyenner à la baisse réduit le prix de revient, mais ajoute de l’argent sur une position qui a baissé ; regardez d’abord pourquoi elle a baissé.",
+   "La performance affichée porte sur votre coût total, pas sur chaque achat."
+  ],
+  "limits": [
+   "Les frais de courtage, que vous pouvez ajouter au prix de chaque achat.",
+   "La fiscalité : en France, la plus-value sur des titres identiques se calcule justement avec le prix moyen pondéré d’acquisition, le même calcul que ce calculateur."
+  ],
+  "faq": [
+   [
+    "Comment calculer le prix de revient unitaire (PRU) de mes actions ?",
+    "Multipliez le nombre d’actions de chaque achat par son prix, additionnez ces montants et divisez par le nombre total d’actions."
+   ],
+   [
+    "Combien d’actions acheter pour baisser mon PRU ?",
+    "Indiquez le prix auquel vous pouvez acheter et le prix de revient visé ; le calculateur en déduit le nombre : (PRU visé × actions détenues − coût actuel) ÷ (prix d’achat − PRU visé)."
+   ]
+  ],
+  "related": [
+   "cgt",
+   "sret",
+   "div"
+  ]
+ },
+ "goal": {
+  "how": [
+   "Indiquez le montant visé et la date à laquelle vous voulez l’atteindre.",
+   "Indiquez ce que vous avez déjà mis de côté et le rendement ou le taux d’intérêt annuel.",
+   "Lisez combien épargner chaque mois, ou changez de mode pour voir le temps nécessaire avec un versement mensuel fixe."
+  ],
+  "formula": "Épargne mensuelle = (objectif − S × (1 + r)<sup>n</sup>) × r ÷ ((1 + r)<sup>n</sup> − 1)",
+  "formula_p": [
+   "S est ce que vous avez déjà épargné, r le taux mensuel et n le nombre de mois jusqu’à l’échéance."
+  ],
+  "example": [
+   "Pour réunir 20 000 dollars en 3 ans en partant de zéro, à 4 % par an, mettez de côté environ {goal_mo} par mois. Sans intérêts, il faudrait {goal_mo0} par mois."
+  ],
+  "read": [
+   "Plus l’horizon est long, plus les intérêts travaillent pour vous.",
+   "Pour un projet à moins de 3 à 5 ans, un placement sans risque de perte en capital (un livret réglementé comme le Livret A ou le LDDS, par exemple) convient mieux que la Bourse, qui peut baisser au moment où vous avez besoin de l’argent."
+  ],
+  "limits": [
+   "Les impôts et prélèvements sociaux sur les intérêts.",
+   "L’inflation : l’objectif exprimé en argent futur achètera moins (voir le calculateur d’inflation)."
+  ],
+  "faq": [
+   [
+    "Combien épargner par mois pour atteindre mon objectif ?",
+    "Divisez ce qu’il vous manque par le nombre de mois restants, puis retranchez ce que rapporteront les intérêts. À 4 % par an, réunir 20 000 dollars en 3 ans demande environ {goal_mo} par mois."
+   ]
+  ],
+  "related": [
+   "ci",
+   "fire",
+   "inf",
+   "mtg"
+  ]
+ }
+}

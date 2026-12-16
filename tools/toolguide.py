@@ -37,6 +37,8 @@ def _num(v, dec, loc):
 MONTHS_DE = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
 MONTHS_ES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 MONTHS_EN = "January February March April May June July August September October November December".split()
+MONTHS_PT = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
+MONTHS_FR = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 
 
 def _d(s, loc, day=True):
@@ -51,6 +53,13 @@ def _d(s, loc, day=True):
         if loc.startswith("es"):
             mn = MONTHS_ES[m - 1]
             return ("%d de %s de %d" % (int(s[8:10]), mn, y)) if day and len(s) >= 10 else "%s de %d" % (mn, y)
+        if loc.startswith("pt"):
+            mn = MONTHS_PT[m - 1]
+            return ("%d de %s de %d" % (int(s[8:10]), mn, y)) if day and len(s) >= 10 else "%s de %d" % (mn, y)
+        if loc.startswith("fr"):
+            mn = MONTHS_FR[m - 1]
+            dd = int(s[8:10]) if len(s) >= 10 else 0
+            return ("%s %s %d" % ("1er" if dd == 1 else str(dd), mn, y)) if day and dd else "%s %d" % (mn, y)
     except Exception:
         pass
     return s
@@ -59,7 +68,7 @@ def _d(s, loc, day=True):
 def examples(sd, ctx, loc):
     """Numbers for the worked examples, formatted for the site's locale. Amounts are US dollars."""
     out = {}
-    money = lambda v, d=0: "$" + _num(v, d, loc) if loc.split("-")[0] in ("en", "ja", "ko", "pt", "es", "tr", "id") else _num(v, d, loc) + " $"
+    money = lambda v, d=0: "$" + _num(v, d, loc) if loc.split("-")[0] in ("en", "ja", "ko", "pt", "es", "tr", "id") else _num(v, d, loc) + " $"
     pct = lambda v, d=2: _num(v * 100, d, loc) + ("\u00a0%" if loc.split("-")[0] in ("de", "fr") else "%")
     num = lambda v, d=0: _num(v, d, loc)
     # mortgage: $400,000 home, 20% down, 30 years at the latest US 30-year rate
@@ -130,7 +139,7 @@ def guide(sd, lang, key, ctx, L, site):
     rel = [k for k in g.get("related", []) if ("url_" + k) in L]
     if rel:
         parts.append('<h2>%s</h2><p class="rel">%s</p>' % (e(C["_related"]), " · ".join('<a href="%s">%s</a>' % (L["url_" + k], e(L["n_" + k])) for k in rel)))
-    parts.append('<p class="upd">%s</p>' % C["_updated"].replace("{date}", dt.date.today().strftime("%Y-%m-%d")))
+    parts.append('<p class="upd">%s</p>' % C["_updated"].replace("{date}", _d(dt.date.today().isoformat(), loc)))
     css = ('<style>#rzr .tg{max-width:860px;margin:26px auto 0;line-height:1.65}#rzr .tg h2{font-size:20px;margin:26px 0 8px}'
            '#rzr .tg .fx{font-family:ui-monospace,Menlo,monospace;background:var(--card2,rgba(127,127,127,.08));padding:10px 12px;border-radius:10px;overflow-x:auto}'
            '#rzr .tg details{border-top:1px solid var(--line,rgba(127,127,127,.25));padding:10px 0}#rzr .tg summary{cursor:pointer;font-weight:700}'

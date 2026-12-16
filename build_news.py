@@ -1925,9 +1925,49 @@ def micron_preview_dec_2026_article():
                     ('تحلیلگران چه انتظاری دارند؟', 'به‌طور میانگین درآمدی حدود ۶۲ میلیارد دلار و سود تعدیل‌شده‌ی حدود ۳۸٫۳۰ دلار برای هر سهم.')],
                 links=[('/pages/stocks/mu', 'تحلیل سهام مایکرون'), ('/blogs/news/oracle-earnings-results-december-2026', 'نتایج فصلی اوراکل'), ('/blogs/news/cloudflare-ai-deal-december-2026', 'قرارداد هوش مصنوعی کلودفلر')])
 
+def grail_galleri_dec_2026_article():
+    """GRAIL Galleri FDA approval (Farsi, written 16 Dec 2026). Facts as in /home/claude/work/news/galleri_1216.py (8-K accepted 15 Dec 16:40:59 ET)."""
+    rows = [('پژوهش‌ها', 'بیش از ۲۵ هزار و ۴۰۰ و بیش از ۷۰ هزار نفر', 'پژوهش پث‌فایندر ۲ در آمریکا و دور نخست پژوهش ان‌اچ‌اس‌گالری در انگلستان'),
+            ('نرخ مثبت کاذب', '۰٫۱۵ درصد', 'از ۸۰ سالگی بالاتر: حدود ۱۰ نفر از هر هزار نفر'),
+            ('ارزش اخباری مثبت', '۷۷ درصد', 'سهم نشانه‌هایی که سرطان بودنشان تأیید شد'),
+            ('تشخیص درست محل سرطان', '۹۴٫۳ درصد', 'به پزشک نشان می‌دهد کجا را بررسی کند'),
+            ('مرحله‌های اولیه', '۴۹ درصد در مرحله‌ی یک و دو', '۶۹ درصد در مرحله‌ی یک تا سه؛ ۸۲ درصد این موارد با هدف درمان قطعی معالجه شدند'),
+            ('۱۲ سرطان مرگبارتر', 'حدود ۵۰ درصد در مرحله‌ی یک و ۸۰ درصد در مرحله‌ی دو', 'عامل حدود دو سوم مرگ‌های ناشی از سرطان')]
+    tb = ('<table><thead><tr><th>شاخص</th><th>نتیجه</th><th>یعنی چه؟</th></tr></thead><tbody>'
+          + ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>' % r for r in rows) + '</tbody></table>')
+    body = ('<p class="upd">۲۵ آذر ۱۴۰۵ (۱۶ دسامبر ۲۰۲۶)</p>'
+     '<p><b>شرکت <a href="/pages/stocks/gral">گریل</a> سه‌شنبه ۱۵ دسامبر اعلام کرد سازمان غذا و داروی آمریکا آزمایش خون «گالری» را تأیید کرده است؛ آزمایشی که با یک بار خون‌گیری، نشانه‌های حدود ۱۰۰ نوع و زیرنوع سرطان را جست‌وجو می‌کند.</b> '
+     'به گفته‌ی شرکت، این نخستین و تنها آزمایش تأییدشده برای تشخیص هم‌زمان چند نوع سرطان است. گزارش رسمی این خبر ساعت ۴:۴۰ بعدازظهر به وقت نیویورک، پس از بسته شدن بازار، به کمیسیون بورس و اوراق بهادار آمریکا رسید؛ پس چهارشنبه نخستین روز معاملاتی پس از آن است. '
+     'سهم سه‌شنبه با ۱۱٫۲ درصد افت روی ۸۷ دلار بسته شده بود و ارزش بازاری آن حدود ۳٫۹ میلیارد دلار است.</p>'
+     '<h2>این تأیید برای چه کسانی است؟</h2>'
+     '<p>«گالری» برای بزرگسالان ۵۰ سال و بالاتر تأیید شده که به دلیل گمان سرطان تحت بررسی تشخیصی نیستند، و فقط با نسخه‌ی پزشک انجام می‌شود. این آزمایش در کنار غربالگری‌های توصیه‌شده برای هر سرطان، مانند سرطان پستان، دهانه‌ی رحم، روده‌ی بزرگ، ریه (برای افراد پرخطر) و پروستات به کار می‌رود و جای آن‌ها را نمی‌گیرد. سازمان غذا و دارو همچنین از شرکت خواسته پس از تأیید، یک پژوهش تکمیلی انجام دهد.</p>'
+     '<h2>داده‌هایی که تأیید بر آن‌ها تکیه دارد</h2>' + tb +
+     '<h2>قیمت پایین‌تر و پیش‌بینی ۲۰۲۶</h2>'
+     '<p>گریل هم‌زمان با تأیید، قیمت آزمایش را برای کسانی که هزینه را خودشان می‌پردازند از ۹۴۹ به ۷۹۹ دلار کاهش داد و قیمت تازه از همین حالا اجرا می‌شود. شرکت برای ۲۰۲۶ دست‌کم ۲۸٫۵ درصد رشد در شمار آزمایش‌های «گالری» نسبت به ۲۰۲۵ پیش‌بینی می‌کند، یعنی دست‌کم ۲۳۹ هزار آزمایش؛ همچنین دست‌کم ۱۵ درصد رشد در درآمد غربالگری و مصرف نقدینگی حداکثر ۳۰۰ میلیون دلار، و این پیش‌بینی را دوباره تأیید کرد. درآمد شرکت در ۲۰۲۵ حدود ۱۴۷٫۲ میلیون دلار بود.</p>'
+     '<h2>چرا این تأیید مهم است؟</h2>'
+     '<p>«گالری» تا امروز به‌عنوان آزمایش آزمایشگاهی بدون تأیید سازمان غذا و دارو عرضه می‌شد و بیشتر مردم هزینه‌اش را خودشان می‌پرداختند. تأیید پیش‌شرط آن است که برنامه‌ی دولتی مدیکر و بیمه‌های درمانی پوشش آن را بررسی کنند؛ گریل در نوامبر گفته بود پس از تأیید، از مرکز خدمات مدیکر و مدیکید بررسی پوشش سراسری را درخواست می‌کند. تصمیم زودتر از انتظار شرکت هم آمد؛ گریل در نوامبر از اوایل ۲۰۲۷ سخن گفته بود.</p>'
+     '<h2>راه پرفرازونشیب تا تأیید</h2>'
+     '<p>در فوریه، پژوهش بزرگ ان‌اچ‌اس‌گالری در انگلستان به هدف اصلی خود نرسید و سهم در یک روز حدود نیمی از ارزشش را از دست داد. در سپتامبر، یک کمیته‌ی مشورتی سازمان غذا و دارو با ۷ رأی موافق، ۲ رأی مخالف و یک رأی ممتنع اعلام کرد سود این آزمایش از خطرهایش بیشتر است؛ کمیته با ۱۰ رأی به اتفاق آن را ایمن دانست، اما درباره‌ی اثربخشی‌اش با ۶ رأی در برابر ۴ دو دسته شد.</p>'
+     '<p>درباره‌ی قرارداد بزرگ هفته را در <a href="/blogs/news/cloudflare-ai-deal-december-2026">قرارداد کلودفلر</a> بخوانید.</p>')
+    return dict(handle='grail-galleri-fda-approval-december-2026', date='2026-12-16T08:03:00Z', tags=['گریل', 'سلامت', 'خبر'],
+                title='آزمایش خون «گالری» گریل نخستین آزمایش تأییدشده برای چند سرطان در آمریکا شد؛ برای چه کسانی، با چه داده‌ها و چه قیمتی؟',
+                seo_title='تأیید آزمایش خون گالری گریل برای تشخیص سرطان | داده‌ها و قیمت',
+                seo_desc='سازمان غذا و داروی آمریکا ۱۵ دسامبر آزمایش «گالری» گریل را تأیید کرد؛ نخستین آزمایش خون تأییدشده که چند نوع سرطان را هم‌زمان جست‌وجو می‌کند. داده‌ها، قیمت تازه‌ی ۷۹۹ دلار و پیش‌بینی ۲۰۲۶.',
+                body=body,
+                src=[('گریل: فرم ۸ کی، تأیید آزمایش گالری', 'https://www.sec.gov/Archives/edgar/data/0001699031/000162828026079335/gral-20261215.htm'),
+                     ('گریل: اطلاعیه‌ی خبری، پیوست فرم ۸ کی', 'https://www.sec.gov/Archives/edgar/data/0001699031/000162828026079335/ex991december152026pressre.htm'),
+                     ('بلومبرگ گاورنمنت: رأی کمیته‌ی مشورتی سازمان غذا و دارو', 'https://news.bgov.com/antitrust/grails-cancer-detecting-blood-test-wins-fda-panel-backing'),
+                     ('زکس: گزارش فصل سوم گریل', 'https://zacks.com/stock/news/3024397/grail-q3-earnings-call-ties-fda-review-to-pricing-and-sales-growth'),
+                     ('بایوفارما دایو: نتیجه‌ی پژوهش ان‌اچ‌اس‌گالری', 'https://www.biopharmadive.com/news/grails-multi-cancer-early-detection-test-misses-study-goal/812744/')],
+                qa=[('سازمان غذا و داروی آمریکا چه چیزی را تأیید کرد؟', 'آزمایش خون «گالری» شرکت گریل را که با یک بار خون‌گیری، نشانه‌های حدود ۱۰۰ نوع و زیرنوع سرطان را جست‌وجو می‌کند. به گفته‌ی گریل، این نخستین آزمایش از این نوع است که تأیید می‌شود.'),
+                    ('«گالری» برای چه کسانی است و چقدر هزینه دارد؟', 'برای بزرگسالان ۵۰ سال و بالاتر که گمان سرطان درباره‌شان مطرح نیست، با نسخه‌ی پزشک و در کنار غربالگری‌های توصیه‌شده. قیمت برای کسانی که خودشان می‌پردازند اکنون ۷۹۹ دلار است، به جای ۹۴۹ دلار.'),
+                    ('آیا بیمه‌ها هزینه‌ی آزمایش را می‌پردازند؟', 'هنوز تصمیمی گرفته نشده. تأیید پیش‌شرط آن است؛ پوشش را مدیکر و بیمه‌ها جداگانه تعیین می‌کنند.')],
+                links=[('/pages/stocks/gral', 'تحلیل سهام گریل'), ('/blogs/news/cloudflare-ai-deal-december-2026', 'قرارداد کلودفلر'), ('/blogs/news/micron-earnings-preview-december-2026', 'پیش‌نمایش گزارش مایکرون')])
+
+
 def main():
     arts = []
-    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article()) if x]:
+    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article(), grail_galleri_dec_2026_article()) if x]:
         src = ''
         if a['src']:
             src = '<h2>منابع</h2><ul>' + ''.join('<li><a href="%s" rel="noopener nofollow" target="_blank">%s</a></li>' % (u, t) for t, u in a['src']) + '</ul>'

@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "us-midday-dec16",
+   "t": "2026-12-16T17:09:00Z",
+   "text": "Midday: S&P 500 up 0.6% as it fights to keep its 2026 gain, Nasdaq up 0.6%, Dow up 136 points (0.3%) after erasing early losses",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+  },
+  {
    "id": "europe-close-dec16",
    "t": "2026-12-16T16:35:00Z",
    "text": "Europe closes lower ahead of ECB and BoE decisions: DAX down 1.20% at 24,840.47, CAC 40 down 1.40% at 8,010.37, FTSE 100 down 1.09% at 10,489.02",
@@ -55,6 +62,13 @@
    "text": "US retail sales flat in November at $748.7B, as gas station receipts fell 5.3%; excluding gas stations sales rose 0.5%, excluding gas and autos up 0.7%; up 6.2% from a year earlier",
    "src": "The Company Chronicle (Census Bureau data)",
    "url": "https://thecompanychronicle.com/story/retail-sales-november-2026-flat-gas-stations-down-5-3-percent"
+  },
+  {
+   "id": "states-sue-ai-labs-dec16",
+   "t": "2026-12-16T13:00:00Z",
+   "text": "Four states (Rhode Island, Kentucky, New Hampshire, New Mexico) sue $ANT, OpenAI, $META, $GOOGL and SpaceX plus Chinese labs incl. $BABA and DeepSeek, seeking an injunction to halt 'high-risk' frontier AI development",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
   },
   {
    "id": "jbl-q1-fy27-dec16",
@@ -3718,5 +3732,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-16T17:30:41Z"
+ "updated": "2026-12-16T18:00:43Z"
 }

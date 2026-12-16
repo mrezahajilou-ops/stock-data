@@ -1,1 +1,36 @@
-{"t": "PAC", "what": "Grupo Aeroportuario del Pacifico runs 12 airports in western Mexico, including Guadalajara, Tijuana and the resort airports at Puerto Vallarta and Los Cabos, plus two in Jamaica.", "customers": "Airlines paying per passenger, and passengers spending in the terminals.", "money": [["Aeronautical revenue", "the larger part", "regulated fees per departing passenger"], ["Non-aeronautical revenue", "the rest", "shops, restaurants, parking and advertising"]], "moat": "A fifty-year concession to run each airport, with tariffs set in five-year reviews. Nobody builds a competing airport next door.", "rivals": ["Grupo Aeroportuario del Sureste|ASR", "OMA|OMAB", "Corporacion America Airports|CAAP", "Aena"], "risks": ["Mexican regulators reset the tariff formula every five years and the last review was unfavourable", "Passenger numbers depend on American tourism to Mexico, which follows the United States economy", "Required capital spending is set by the concession, not by the company"], "opportunities": ["A 23.1% net margin and revenue up from $931M to $2.2B in four years", "Traffic through Guadalajara and Tijuana grows with Mexican manufacturing, not just tourism", "Commercial revenue per passenger has room to rise toward international levels"], "watch": "Passenger traffic growth and the outcome of tariff reviews.", "updated": "2026-11"}
+{
+ "t": "PAC",
+ "what": "Grupo Aeroportuario del Pacifico runs 12 airports in western and central Mexico, including Guadalajara, Tijuana and the resort airports at Puerto Vallarta and Los Cabos, plus two in Jamaica, and in 2026 it added Cross Border Xpress, the bridge that links Tijuana airport to San Diego. In the third quarter of 2026 passenger numbers across its 14 airports fell 1.4%, but revenue excluding construction work rose 13.2% with the help of Cross Border Xpress, and net income rose 8.1% to 2.91 billion pesos.",
+ "customers": "Airlines paying per passenger, and passengers spending in the terminals.",
+ "money": [
+  [
+   "Aeronautical revenue",
+   "the larger part",
+   "regulated fees per departing passenger"
+  ],
+  [
+   "Non-aeronautical revenue",
+   "the rest",
+   "shops, restaurants, parking and advertising"
+  ]
+ ],
+ "moat": "A fifty-year concession to run each airport, with tariffs set in five-year reviews. Nobody builds a competing airport next door.",
+ "rivals": [
+  "Grupo Aeroportuario del Sureste|ASR",
+  "OMA|OMAB",
+  "Corporacion America Airports|CAAP",
+  "Aena"
+ ],
+ "risks": [
+  "Mexican regulators reset airport tariffs in periodic reviews",
+  "International traffic has weakened as US immigration policy discourages trips by Mexicans living in the United States",
+  "Required capital spending is set by the concession, not by the company"
+ ],
+ "opportunities": [
+  "Cross Border Xpress adds revenue from travellers crossing between Tijuana and San Diego",
+  "Traffic through Guadalajara and Tijuana grows with Mexican manufacturing, not just tourism",
+  "Commercial revenue per passenger has room to rise toward international levels"
+ ],
+ "watch": "Passenger traffic, especially international, and the outcome of tariff reviews.",
+ "updated": "2026-12"
+}

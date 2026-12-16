@@ -1,1 +1,41 @@
-{"t": "MOH", "what": "Molina Healthcare runs health plans for people on government programmes: Medicaid for low-income Americans, Medicare for older ones, and marketplace plans under the Affordable Care Act.", "customers": "State Medicaid agencies and the federal government, which pay Molina a fixed amount per member per month.", "money": [["Medicaid", "the largest part", "managed care for state Medicaid programmes"], ["Medicare", "a large part", "plans for people eligible for both Medicare and Medicaid"], ["Marketplace", "the rest", "individual plans sold on the exchanges"]], "moat": "State Medicaid contracts won through competitive procurement and then held for years, in a business where only a few companies have the scale and track record to bid.", "rivals": ["Centene|CNC", "Elevance Health|ELV", "UnitedHealth|UNH", "CVS Health|CVS"], "risks": ["A net loss of $48M as medical costs ran ahead of the rates states pay", "Medicaid enrolment fell after pandemic-era continuous coverage ended, and the people who stayed are sicker", "A 1.0% margin means a small miss on medical costs wipes out the profit"], "opportunities": ["Revenue grew from $27.8B to $45.4B in four years", "$8.3B of cash against $3.8B of debt", "States reprice Medicaid rates annually, so cost pressure eventually feeds into higher payments"], "watch": "The medical cost ratio and whether state rate updates catch up with costs.", "updated": "2026-11"}
+{
+ "t": "MOH",
+ "what": "Molina Healthcare runs health plans for people on government programmes: Medicaid for low-income Americans, Medicare for older ones, and marketplace plans under the Affordable Care Act. In the third quarter of 2026 revenue fell 3.4% to $11.1 billion as membership shrank, and net income fell 52% to $38 million because medical costs took 92.9% of premiums; the company kept its full-year forecast, which includes start-up losses on a new Florida Medicaid contract in the fourth quarter.",
+ "customers": "State Medicaid agencies and the federal government, which pay Molina a fixed amount per member per month.",
+ "money": [
+  [
+   "Medicaid",
+   "the largest part",
+   "managed care for state Medicaid programmes"
+  ],
+  [
+   "Medicare",
+   "a large part",
+   "plans for people eligible for both Medicare and Medicaid"
+  ],
+  [
+   "Marketplace",
+   "the rest",
+   "individual plans sold on the exchanges"
+  ]
+ ],
+ "moat": "State Medicaid contracts won through competitive procurement and then held for years, in a business where only a few companies have the scale and track record to bid.",
+ "rivals": [
+  "Centene|CNC",
+  "Elevance Health|ELV",
+  "UnitedHealth|UNH",
+  "CVS Health|CVS"
+ ],
+ "risks": [
+  "Profit has collapsed as medical costs rose faster than the rates states pay",
+  "Membership is shrinking, and new Medicaid work requirements could reduce it further",
+  "With margins this thin, a small miss on medical costs wipes out the profit"
+ ],
+ "opportunities": [
+  "Management says recent Medicaid rate increases point to the start of a recovery in margins",
+  "States reprice Medicaid rates regularly, so cost pressure eventually feeds into higher payments",
+  "A new Florida Medicaid contract starting in the fourth quarter adds members"
+ ],
+ "watch": "The medical cost ratio, and whether state rate updates catch up with costs.",
+ "updated": "2026-12"
+}

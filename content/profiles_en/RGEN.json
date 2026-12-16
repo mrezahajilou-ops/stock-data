@@ -1,1 +1,41 @@
-{"t": "RGEN", "what": "Repligen makes the equipment and consumables used to purify biological drugs: filtration systems, chromatography resins and single-use components that go inside a biotech manufacturing line.", "customers": "Pharmaceutical and biotech manufacturers, and the contract manufacturers who make drugs for them.", "money": [["Filtration", "the largest part", "single-use filtration systems and consumables"], ["Chromatography and Proteins", "a large part", "purification resins and protein ligands"], ["Process Analytics", "the rest", "instruments that monitor a production run"]], "moat": "Components written into a drug's approved manufacturing process: changing a filter supplier can require regulatory refiling, so once specified they are bought for the product's life.", "rivals": ["Danaher|DHR", "Sartorius", "Thermo Fisher Scientific|TMO", "Merck KGaA"], "risks": ["Revenue fell from $802M to $632M when biotech customers worked through pandemic-era inventory", "102 times free cash flow and 13.5 times sales, a high price for a recovery", "A small net loss, so the valuation rests entirely on what comes next"], "opportunities": ["Revenue has recovered to $738M and is $806M over the last twelve months", "$768M of cash against $690M of debt", "Analysts see about 19% upside, with 19 covering the stock, and new drug approvals keep adding manufacturing lines"], "watch": "Order growth from biotech customers, which leads revenue by a couple of quarters.", "updated": "2026-11"}
+{
+ "t": "RGEN",
+ "what": "Repligen makes the equipment and consumables used to purify biological drugs: filtration systems, chromatography resins and single-use components that go inside a biotech manufacturing line. In October 2026 it completed the purchase of BioLife Solutions, adding consumables for cell therapy. Third-quarter 2026 revenue rose 11% to $209 million, but a $41 million impairment charge pushed it to a loss under standard accounting, and it raised its full-year revenue forecast to $844–852 million.",
+ "customers": "Pharmaceutical and biotech manufacturers, and the contract manufacturers who make drugs for them.",
+ "money": [
+  [
+   "Filtration",
+   "the largest part",
+   "single-use filtration systems and consumables"
+  ],
+  [
+   "Chromatography and Proteins",
+   "a large part",
+   "purification resins and protein ligands"
+  ],
+  [
+   "Process Analytics",
+   "the rest",
+   "instruments that monitor a production run"
+  ]
+ ],
+ "moat": "Components written into a drug's approved manufacturing process: changing a filter supplier can require regulatory refiling, so once specified they are bought for the product's life.",
+ "rivals": [
+  "Danaher|DHR",
+  "Sartorius",
+  "Thermo Fisher Scientific|TMO",
+  "Merck KGaA"
+ ],
+ "risks": [
+  "Equipment revenue is lagging because deliveries of new orders have moved into next year",
+  "The shares trade at a high multiple of sales and cash flow",
+  "Integrating BioLife adds risk while the core business is still recovering"
+ ],
+ "opportunities": [
+  "Consumables and services are growing fast, and equipment orders are at their highest in five years",
+  "BioLife gives it a foothold in the fast-growing cell therapy market",
+  "Every new biologic drug approval adds manufacturing lines that need its components"
+ ],
+ "watch": "Order growth from biotech customers, which leads revenue by a couple of quarters, and the integration of BioLife.",
+ "updated": "2026-12"
+}

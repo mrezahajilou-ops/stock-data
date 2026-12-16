@@ -1,1 +1,36 @@
-{"t": "S", "what": "SentinelOne sells endpoint security: software agents on laptops, servers and cloud machines that spot and stop attacks automatically, with a platform that stores and searches the security data behind them.", "customers": "Enterprises and mid-sized companies, and managed security providers reselling the platform.", "money": [["Subscription", "almost all of it", "endpoint, cloud and data security agents by seat"], ["Services", "the rest", "incident response and deployment"]], "moat": "Agents installed across every machine a company owns, with detection models tuned to that environment. Replacing them means re-rolling software to every device.", "rivals": ["CrowdStrike|CRWD", "Palo Alto Networks|PANW", "Microsoft|MSFT", "Trend Micro"], "risks": ["A $340M net loss on $1.1B of revenue, largely stock compensation", "CrowdStrike and Microsoft are both larger and bundle more", "The analyst average target is about where the shares trade"], "opportunities": ["Revenue grew from $205M to $1.0B in four years", "$629M of cash against $15M of debt, and free cash flow has turned positive at $57M", "Its data platform competes with security log tools priced far higher, which is a second market"], "watch": "Annual recurring revenue growth and whether free cash flow keeps expanding.", "updated": "2026-11"}
+{
+ "t": "S",
+ "what": "SentinelOne sells endpoint security: software agents on laptops, servers and cloud machines that spot and stop attacks automatically, with a platform that stores and searches the security data behind them and tools that protect companies' use of AI. In the quarter to October 2026 revenue rose 22% to $314.7 million and annual recurring revenue 21% to $1.276 billion, and it reached a record 14% non-GAAP operating margin, though it still makes a loss under standard accounting.",
+ "customers": "Enterprises and mid-sized companies, and managed security providers reselling the platform.",
+ "money": [
+  [
+   "Subscription",
+   "almost all of it",
+   "endpoint, cloud and data security agents by seat"
+  ],
+  [
+   "Services",
+   "the rest",
+   "incident response and deployment"
+  ]
+ ],
+ "moat": "Agents installed across every machine a company owns, with detection models tuned to that environment. Replacing them means re-rolling software to every device.",
+ "rivals": [
+  "CrowdStrike|CRWD",
+  "Palo Alto Networks|PANW",
+  "Microsoft|MSFT",
+  "Trend Micro"
+ ],
+ "risks": [
+  "Still loss-making under standard accounting, largely because of stock compensation",
+  "CrowdStrike and Microsoft are both larger and bundle more",
+  "Large companies take time to modernise their security and spend their budgets, so deals can slip"
+ ],
+ "opportunities": [
+  "Growth is steady and the operating margin keeps widening",
+  "Security for companies' own use of AI is its fastest-growing product",
+  "Its data platform competes with security log tools priced far higher, which is a second market"
+ ],
+ "watch": "Net new annual recurring revenue and whether the margin keeps expanding.",
+ "updated": "2026-12"
+}

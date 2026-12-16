@@ -1,1 +1,36 @@
-{"t": "IVZ", "what": "Invesco manages money: exchange traded funds including QQQ, mutual funds, and institutional mandates, charging a fee on the assets it manages.", "customers": "Individual investors through advisers and platforms, and pension funds and institutions directly.", "money": [["Management fees", "almost all of it", "fees on assets in ETFs, funds and mandates"], ["Performance fees and other", "the rest", "incentive fees and service revenue"]], "moat": "QQQ, the Nasdaq-100 ETF, is one of the most traded funds in the world and gives Invesco a position in passive investing that most active managers lack.", "rivals": ["BlackRock|BLK", "Franklin Resources|BEN", "T. Rowe Price|TROW", "State Street|STT"], "risks": ["A reported net loss of $316M, driven by write-downs", "Active fund fees keep falling as money moves to cheap index products", "The QQQ arrangement earns Invesco far less than its trading volume suggests"], "opportunities": ["6.9 times free cash flow with $1.8B of free cash flow against a $12.2B market value", "Analysts see about 27% upside, with 15 covering the stock", "Revenue has recovered from $5.7B to $6.4B as ETF flows grew"], "watch": "Net flows by asset class, and the average fee rate.", "updated": "2026-11"}
+{
+ "t": "IVZ",
+ "what": "Invesco manages money through exchange traded funds, including QQQ, mutual funds and institutional mandates, and charges fees on assets that stood at $2.5 trillion at the end of September 2026. In December 2025 QQQ was converted from a unit investment trust into an ordinary ETF, so Invesco now earns a management fee on it; the firm has had net long-term inflows for 13 quarters in a row, and it used a bank loan to buy back another $1.5 billion of expensive preferred shares.",
+ "customers": "Individual investors through advisers and platforms, and pension funds and institutions directly.",
+ "money": [
+  [
+   "Management fees",
+   "almost all of it",
+   "fees on assets in ETFs, including QQQ, funds and mandates"
+  ],
+  [
+   "Performance fees and other",
+   "the rest",
+   "incentive fees and service revenue"
+  ]
+ ],
+ "moat": "QQQ, the Nasdaq-100 ETF, is one of the most traded funds in the world and gives Invesco a position in passive investing that most active managers lack.",
+ "rivals": [
+  "BlackRock|BLK",
+  "Franklin Resources|BEN",
+  "T. Rowe Price|TROW",
+  "State Street|STT"
+ ],
+ "risks": [
+  "Fees on actively managed funds keep falling as money moves to cheap index products",
+  "Revenue falls with markets because fees are a share of assets",
+  "Running QQQ as a fee-earning fund also brings higher distribution and marketing costs"
+ ],
+ "opportunities": [
+  "The QQQ conversion turned a giant fund into a fee-earning one",
+  "ETFs and international markets bring steady inflows",
+  "Retiring expensive preferred shares and paying down debt lifts earnings per share"
+ ],
+ "watch": "Net flows by asset class, the average fee rate and the operating margin.",
+ "updated": "2026-12"
+}

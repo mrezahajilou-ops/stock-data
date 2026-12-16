@@ -1,1 +1,36 @@
-{"t": "LII", "what": "Lennox makes heating and air conditioning equipment for American homes and commercial buildings, and sells much of it through its own network of stores rather than independent distributors.", "customers": "Heating and air conditioning contractors, and commercial building owners, in North America.", "money": [["Home Comfort Solutions", "the largest part", "residential furnaces, air conditioners and heat pumps"], ["Building Climate Solutions", "the rest", "rooftop units and commercial refrigeration"]], "moat": "Owning the distribution. Selling through its own stores means Lennox keeps the distributor margin and controls how contractors are served, which rivals who sell through wholesalers cannot do.", "rivals": ["Carrier|CARR", "Trane Technologies|TT", "Daikin", "Johnson Controls|JCI"], "risks": ["Replacement demand depends on weather and consumer confidence", "Revenue has levelled off at about $5.2B after several years of growth", "$1.5B of debt against $35M of cash"], "opportunities": ["A 15.5% net margin, the best in the industry, and $836M of free cash flow", "16 times earnings, cheap relative to Trane and Carrier for a higher margin", "Most sales are emergency replacements rather than new buildings, which holds up better in a downturn"], "watch": "Residential volume separate from price, and the margin in the commercial segment.", "updated": "2026-11"}
+{
+ "t": "LII",
+ "what": "Lennox makes heating, air conditioning and refrigeration equipment for American homes and commercial buildings, and sells much of it through its own chain of stores rather than independent distributors. Revenue rose 10% to $1.6 billion in the third quarter of 2026, helped by acquisitions, but margins fell as it cut prices in parts of the home market to win back share while inflation and tariffs raised costs, and it lowered its full-year earnings forecast.",
+ "customers": "Heating and air conditioning contractors, and commercial building owners, in North America.",
+ "money": [
+  [
+   "Home Comfort Solutions",
+   "the larger part",
+   "residential furnaces, air conditioners and heat pumps"
+  ],
+  [
+   "Building Climate Solutions",
+   "the rest",
+   "rooftop units, commercial heating and cooling, and refrigeration"
+  ]
+ ],
+ "moat": "Owning the distribution. Selling through its own stores means Lennox keeps the distributor margin and controls how contractors are served, which rivals who sell through wholesalers cannot do.",
+ "rivals": [
+  "Carrier|CARR",
+  "Trane Technologies|TT",
+  "Daikin",
+  "Johnson Controls|JCI"
+ ],
+ "risks": [
+  "Competitors pushed prices down in parts of the home market, forcing price cuts that hurt margins",
+  "Inflation and tariffs raise costs faster than it can pass them on",
+  "Replacement demand depends on weather and consumer confidence"
+ ],
+ "opportunities": [
+  "The commercial business keeps growing quickly",
+  "Most home sales replace broken units, which holds up better in a downturn",
+  "Owning its distribution keeps the wholesaler's margin in-house"
+ ],
+ "watch": "Home sales volume separate from price, and margins in both segments.",
+ "updated": "2026-12"
+}

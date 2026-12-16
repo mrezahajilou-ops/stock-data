@@ -1,1 +1,46 @@
-{"t": "NYT", "what": "The New York Times sells digital subscriptions to its journalism, plus bundled access to Games, Cooking, The Athletic and Wirecutter, and it still prints a newspaper.", "customers": "About 12 million subscribers, mostly digital, plus advertisers and licensing partners.", "money": [["Digital subscriptions", "the largest part", "news and bundled product subscriptions"], ["Print subscriptions", "a shrinking part", "home delivery and single copies"], ["Advertising", "a large part", "digital and print advertising"], ["Other", "the rest", "licensing, Wirecutter affiliate revenue and events"]], "moat": "A newsroom of a scale almost nobody else funds, and a bundle where Games and Cooking keep people subscribing between big news events.", "rivals": ["News Corp|NWSA", "Washington Post", "Substack", "USA TODAY Co.|TDAY"], "risks": ["28 times earnings for a business growing revenue in the high single digits", "Print revenue declines every year and still carries fixed costs", "AI answer engines may reduce the search traffic that brings new readers"], "opportunities": ["A 12.2% net margin and $593M of free cash flow, with $642M of cash against $49M of debt", "Revenue grew from $2.1B to $2.8B in four years, almost all from digital subscriptions", "Bundle subscribers pay more and cancel less than news-only subscribers, and the bundle keeps growing"], "watch": "Net digital subscriber additions and average revenue per subscriber.", "updated": "2026-11"}
+{
+ "t": "NYT",
+ "what": "The New York Times sells digital subscriptions to its journalism, bundled with Games, Cooking, The Athletic and Wirecutter, and still prints a newspaper. In the third quarter of 2026 it added about 420,000 digital subscribers, reaching 13.76 million subscribers in total on the way to its goal of 15 million by the end of 2027, and digital subscription revenue rose 14.6%.",
+ "customers": "About 13.8 million subscribers, almost all of them digital, plus advertisers and licensing partners.",
+ "money": [
+  [
+   "Digital subscriptions",
+   "the largest part",
+   "news and bundled product subscriptions"
+  ],
+  [
+   "Print subscriptions",
+   "a shrinking part",
+   "home delivery and single copies"
+  ],
+  [
+   "Advertising",
+   "a large part",
+   "digital and print advertising"
+  ],
+  [
+   "Other",
+   "the rest",
+   "licensing, Wirecutter affiliate revenue and events"
+  ]
+ ],
+ "moat": "A newsroom of a scale almost nobody else funds, and a bundle where Games and Cooking keep people subscribing between big news events.",
+ "rivals": [
+  "News Corp|NWSA",
+  "Washington Post",
+  "Substack",
+  "USA TODAY Co.|TDAY"
+ ],
+ "risks": [
+  "Print revenue keeps shrinking while it still carries fixed costs",
+  "AI chatbots and search summaries may reduce the traffic that brings new readers",
+  "Digital advertising growth has slowed, and lawsuits against AI companies over its articles are costly"
+ ],
+ "opportunities": [
+  "Bundle subscribers pay more and cancel less than news-only subscribers",
+  "Average revenue per subscriber rises as promotional prices end",
+  "Video and new products widen the audience"
+ ],
+ "watch": "Net digital subscriber additions, average revenue per user and digital advertising.",
+ "updated": "2026-12"
+}

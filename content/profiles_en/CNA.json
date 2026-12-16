@@ -1,1 +1,46 @@
-{"t": "CNA", "what": "CNA Financial writes commercial property and casualty insurance in the United States: liability, workers' compensation, professional and management liability, and some specialty lines. It is majority owned by Loews.", "customers": "Businesses of all sizes buying commercial cover through independent agents and brokers.", "money": [["Specialty", "a large part", "professional liability, management liability and surety"], ["Commercial", "the largest part", "property, casualty and workers' compensation"], ["International", "the rest", "European and Canadian operations"]], "moat": "Long-standing agent relationships and a reserve base built over a century of writing liability business, which newer insurers cannot price as confidently.", "rivals": ["Travelers|TRV", "Chubb|CB", "Hartford|HIG", "American Financial|AFG"], "risks": ["Old asbestos and environmental liabilities are reinsured but not entirely gone", "Only one analyst covers the stock, which means little attention and thin liquidity", "Commercial insurance pricing has been softening after several strong years"], "opportunities": ["12.6 times earnings and 5.9 times free cash flow with $2.2B of free cash flow", "Revenue grew from $11.9B to $15.0B in four years", "Higher bond yields mean the investment portfolio earns more than it has in a decade"], "watch": "The combined ratio and net investment income.", "updated": "2026-11"}
+{
+ "t": "CNA",
+ "what": "CNA Financial writes commercial property and casualty insurance in the United States, Canada and Europe: liability, workers' compensation, professional and management liability, surety and other specialty lines; it is majority owned by Loews. Core income for the third quarter of 2026 halved to $203 million after the annual review of its long-term care reserves (a closed block it no longer sells) and higher catastrophe losses; the P&C combined ratio rose to 97%.",
+ "customers": "Businesses of all sizes buying commercial cover through independent agents and brokers.",
+ "money": [
+  [
+   "Specialty",
+   "a large part",
+   "professional and management liability, surety and warranty"
+  ],
+  [
+   "Commercial",
+   "the largest part",
+   "property, casualty and workers' compensation for businesses of all sizes"
+  ],
+  [
+   "International",
+   "a smaller part",
+   "operations in Canada, the UK and Europe"
+  ],
+  [
+   "Life and Group",
+   "a closed block",
+   "long-term care policies it no longer writes"
+  ]
+ ],
+ "moat": "Long-standing agent relationships and a reserve base built over a century of writing liability business, which newer insurers cannot price as confidently.",
+ "rivals": [
+  "Travelers|TRV",
+  "Chubb|CB",
+  "Hartford|HIG",
+  "American Financial|AFG"
+ ],
+ "risks": [
+  "Long-term care policies written decades ago keep requiring reserve increases",
+  "Catastrophe losses and rising jury awards push up claims",
+  "Price increases in commercial insurance are slowing, and it is walking away from business it considers underpriced"
+ ],
+ "opportunities": [
+  "Higher bond yields lift income from a large investment portfolio",
+  "A long record of paying a special dividend on top of the regular one",
+  "Still-meaningful price increases in liability lines hit by rising jury awards"
+ ],
+ "watch": "The underlying combined ratio, catastrophe losses and long-term care reserves.",
+ "updated": "2026-12"
+}

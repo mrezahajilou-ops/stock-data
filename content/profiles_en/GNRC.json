@@ -1,1 +1,36 @@
-{"t": "GNRC", "what": "Generac makes generators: the standby units that start automatically when the power goes out at a house, portable generators, large commercial systems, and increasingly home batteries and solar inverters.", "customers": "Homeowners in storm-prone areas, businesses needing backup power, and data centres and telecom sites.", "money": [["Domestic", "most of it", "home standby, portable and commercial generators in North America"], ["International", "the rest", "generators and energy equipment outside North America"]], "moat": "A dealer and installer network across America that no rival has, plus the brand people name when they decide they need backup power after a blackout.", "rivals": ["Briggs & Stratton", "Kohler", "Cummins|CMI", "Caterpillar|CAT"], "risks": ["Sales spike after major storms and fall in quiet weather years, which makes results erratic", "Revenue has been flat around $4.2B since the 2022 peak", "The home battery and solar business has not met expectations and faces strong incumbents"], "opportunities": ["Analysts see about 41% upside, with 18 covering the stock", "$415M of free cash flow and only $1.3B of debt", "Grid reliability keeps worsening in the United States, and data centre backup power is a growing commercial market"], "watch": "Home standby generator shipments and whether the energy technology business turns profitable.", "updated": "2026-11"}
+{
+ "t": "GNRC",
+ "what": "Generac makes generators: standby units that start automatically when a house loses power, portable generators and large commercial and industrial systems, plus home batteries and energy management products. Its fastest-growing market is now backup power for data centres: by the third quarter of 2026 its data centre backlog had grown to about $4.5 billion, including a long-term supply agreement with Amazon, and quarterly sales rose 16% to a record $1.29 billion.",
+ "customers": "Homeowners in storm-prone areas, businesses that need backup power, telecom sites and, increasingly, data centre operators.",
+ "money": [
+  [
+   "Residential",
+   "the larger part",
+   "home standby and portable generators, plus home energy products"
+  ],
+  [
+   "Commercial and Industrial",
+   "a large and growing part",
+   "industrial generators, including backup power for data centres, sold worldwide"
+  ]
+ ],
+ "moat": "A dealer and installer network across America that no rival has, plus the brand people name when they decide they need backup power after a blackout.",
+ "rivals": [
+  "Briggs & Stratton",
+  "Kohler",
+  "Cummins|CMI",
+  "Caterpillar|CAT"
+ ],
+ "risks": [
+  "Home generator sales jump after big storms and outages and fall in quiet years, which makes results uneven",
+  "Data centre orders depend on a few very large customers and on new factory capacity arriving on time",
+  "The home battery and solar business has struggled against strong incumbents"
+ ],
+ "opportunities": [
+  "Backup power for data centres is becoming a large second business, backed by a long-term agreement with Amazon",
+  "Ageing power grids and more frequent outages keep raising demand for home standby generators",
+  "Few American homes have a standby generator yet"
+ ],
+ "watch": "Data centre shipments against the backlog, home standby demand and margins in the commercial business.",
+ "updated": "2026-12"
+}

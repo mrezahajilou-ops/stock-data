@@ -1,1 +1,36 @@
-{"t": "BIO", "what": "Bio-Rad makes laboratory instruments and reagents: droplet digital PCR systems for counting DNA molecules, protein analysis equipment, and quality control materials for clinical laboratories.", "customers": "Research laboratories, biotech companies and clinical diagnostic laboratories.", "money": [["Life Science", "a large part", "droplet digital PCR, protein analysis and chromatography"], ["Clinical Diagnostics", "the larger part", "quality controls, blood typing and infectious disease testing"]], "moat": "Droplet digital PCR is a technology it largely owns, and clinical quality control materials are written into laboratory accreditation procedures.", "rivals": ["Thermo Fisher Scientific|TMO", "Danaher|DHR", "Qiagen|QGEN", "Roche|RHHBY"], "risks": ["Revenue has fallen every year since 2021, from $2.9B to $2.6B", "Reported earnings are dominated by the value of its stake in Sartorius, not by operations", "Only three analysts cover it and their target is below the price"], "opportunities": ["9.7 times earnings with $1.5B of cash against $1.4B of debt", "A large shareholding in Sartorius worth a substantial part of the market value", "Droplet digital PCR is being adopted for cancer monitoring, a growing clinical use"], "watch": "Core organic revenue growth separate from the Sartorius stake's value.", "updated": "2026-11"}
+{
+ "t": "BIO",
+ "what": "Bio-Rad makes laboratory instruments and supplies: droplet digital PCR systems that count DNA molecules, protein analysis and chromatography products for research, and quality controls, blood typing and diagnostic tests for hospital laboratories; it also owns a large stake in the German lab equipment maker Sartorius. In the third quarter of 2026 sales rose 0.5% to $656 million, its first currency-neutral growth this year, as diagnostics grew 2.7% and droplet digital PCR instrument sales jumped more than 20%, while life science sales fell 2.8%. Reported net income of $459 million came mostly from a $588 million rise in the value of the Sartorius stake, worth $5.85 billion at the end of the quarter; a restructuring programme aims to save $30–35 million a year by 2027.",
+ "customers": "Research laboratories, biotech companies and clinical diagnostic laboratories.",
+ "money": [
+  [
+   "Clinical Diagnostics",
+   "the larger part",
+   "quality controls, blood typing and diagnostic tests"
+  ],
+  [
+   "Life Science",
+   "the rest",
+   "droplet digital PCR, protein analysis and chromatography"
+  ]
+ ],
+ "moat": "Droplet digital PCR is a technology it largely owns, and clinical quality control materials are written into laboratory accreditation procedures.",
+ "rivals": [
+  "Thermo Fisher Scientific|TMO",
+  "Danaher|DHR",
+  "Qiagen|QGEN",
+  "Roche"
+ ],
+ "risks": [
+  "Academic and government research budgets are under pressure",
+  "Sales have barely grown for several years",
+  "Reported earnings swing with the share price of its Sartorius stake"
+ ],
+ "opportunities": [
+  "Droplet digital PCR is winning customers from older PCR methods and is moving into cancer monitoring",
+  "Cost cuts should widen margins",
+  "The Sartorius stake is a large store of value beside the core business"
+ ],
+ "watch": "Organic sales growth, the operating margin and droplet digital PCR adoption.",
+ "updated": "2026-12"
+}

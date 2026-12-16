@@ -1,1 +1,36 @@
-{"t": "SARO", "what": "StandardAero repairs and overhauls aircraft engines. Airlines and operators send engines to its shops for the scheduled heavy maintenance that keeps them certified to fly.", "customers": "Commercial airlines, business jet operators, cargo carriers and military customers.", "money": [["Engine Services", "almost all of it", "overhaul and repair of commercial and business jet engines"], ["Component Repair Services", "the rest", "repairing individual engine parts"]], "moat": "Authorisations from engine makers to overhaul specific engine types, which are granted to few shops and take years and capital to obtain.", "rivals": ["MTU Aero Engines", "Lufthansa Technik", "GE Aerospace|GE", "AAR Corp|AIR"], "risks": ["$2.5B of debt against $290M of cash, from the private equity ownership before its 2024 listing", "A 4.6% net margin: engine overhaul is labour-intensive", "Engine makers increasingly want to do this work themselves"], "opportunities": ["Revenue grew from $4.2B to $6.1B in three years", "Analysts see about 27% upside, with 14 covering the stock", "Older aircraft are being kept flying longer because new deliveries are late, which means more overhauls"], "watch": "Engine shop visit volumes and the margin per visit.", "updated": "2026-11"}
+{
+ "t": "SARO",
+ "what": "StandardAero is one of the largest independent overhaulers of aircraft engines: airlines, business jet operators, helicopter operators and the military send engines to its shops for the scheduled heavy maintenance that keeps them certified to fly. In the third quarter of 2026 revenue rose 4% to $1.56 billion, adjusted EBITDA 15% to $225 million and net income 36% to $93 million, as the newer LEAP and CFM56 engine programmes became more efficient; it raised its 2026 forecasts to revenue of $6.525–6.645 billion and adjusted EBITDA of $905–920 million, and announced a $350 million accelerated share buyback under a new chief executive, Paul McElhinney.",
+ "customers": "Commercial airlines, business jet operators, cargo carriers and military customers.",
+ "money": [
+  [
+   "Engine Services",
+   "almost all of it",
+   "overhaul and repair of commercial and business jet engines"
+  ],
+  [
+   "Component Repair Services",
+   "the rest",
+   "repairing individual engine parts"
+  ]
+ ],
+ "moat": "Authorisations from engine makers to overhaul specific engine types, which are granted to few shops and take years and capital to obtain.",
+ "rivals": [
+  "MTU Aero Engines",
+  "Lufthansa Technik",
+  "GE Aerospace|GE",
+  "AAR Corp|AIR"
+ ],
+ "risks": [
+  "Debt remains significant after its years of private equity ownership",
+  "Engine overhaul is labour-intensive, so margins are thin",
+  "Engine makers increasingly want to do this work themselves"
+ ],
+ "opportunities": [
+  "New aircraft deliveries are late, so airlines keep older planes flying and need more overhauls",
+  "Authorisations for newer engines such as the LEAP build work for decades",
+  "Margins are rising as new engine programmes mature"
+ ],
+ "watch": "Engine shop visit volumes, margins on the LEAP programme and debt reduction.",
+ "updated": "2026-12"
+}

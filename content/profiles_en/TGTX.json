@@ -1,1 +1,36 @@
-{"t": "TGTX", "what": "TG Therapeutics sells Briumvi, an infused antibody treatment for relapsing multiple sclerosis, and is developing a version patients can inject themselves.", "customers": "Neurologists treating multiple sclerosis, paid for by insurers and Medicare.", "money": [["Briumvi product revenue", "almost all of it", "the multiple sclerosis infusion"], ["Licence and other", "the rest", "royalties from partners outside the United States"]], "moat": "An approved drug in a category where the alternatives are dominant and expensive, with an infusion time shorter than the market leader's, which neurologists and infusion centres value.", "rivals": ["Roche|RHHBY", "Novartis|NVS", "Biogen|BIIB", "Sanofi|SNY"], "risks": ["97 times earnings: the price assumes years of continued launch growth", "A single product provides essentially all revenue", "Roche's Ocrevus dominates the category and is launching its own subcutaneous version"], "opportunities": ["Revenue grew from $234M to $616M in two years and is $898M over the last twelve months", "A 72.6% gross-level margin, typical of a specialty biologic", "A subcutaneous version in development would let patients inject at home instead of attending an infusion centre"], "watch": "Briumvi prescription growth and progress on the subcutaneous formulation.", "updated": "2026-11"}
+{
+ "t": "TGTX",
+ "what": "TG Therapeutics sells Briumvi, an infused antibody treatment for relapsing multiple sclerosis, and is developing a version patients can inject themselves under the skin. In the third quarter of 2026 total revenue was $260 million, with United States Briumvi sales up 52% to $233 million, and operating income rose to $86 million; it raised its 2026 revenue forecast to about $1 billion, less than four years after launch, and spent $100 million buying back shares. Results from the late-stage trial of the injectable version are due around the turn of the year, with a possible launch in 2028.",
+ "customers": "Neurologists treating multiple sclerosis, paid for by insurers and Medicare.",
+ "money": [
+  [
+   "Briumvi product revenue",
+   "almost all of it",
+   "the multiple sclerosis infusion"
+  ],
+  [
+   "Licence and other",
+   "the rest",
+   "royalties from partners outside the United States"
+  ]
+ ],
+ "moat": "An approved drug in a category where the alternatives are dominant and expensive, with an infusion time shorter than the market leader's, which neurologists and infusion centres value.",
+ "rivals": [
+  "Roche",
+  "Novartis|NVS",
+  "Biogen|BIIB",
+  "Sanofi|SNY"
+ ],
+ "risks": [
+  "A single product provides almost all revenue",
+  "Roche's Ocrevus dominates the category and already offers an injection under the skin",
+  "Many patients now choose self-injected treatments, a market Briumvi does not yet serve"
+ ],
+ "opportunities": [
+  "An injectable version would open the self-administered part of the market",
+  "A simpler first dose and long-term safety data support further growth",
+  "New uses such as myasthenia gravis and a cell therapy for progressive multiple sclerosis are being tested"
+ ],
+ "watch": "Briumvi sales growth and the results of the trial of the injectable version.",
+ "updated": "2026-12"
+}

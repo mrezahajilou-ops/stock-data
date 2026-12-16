@@ -1,1 +1,41 @@
-{"t": "BWA", "what": "BorgWarner makes drivetrain and propulsion parts: turbochargers, timing systems and transmission components for combustion engines, and motors, inverters and battery systems for electric vehicles.", "customers": "Carmakers worldwide, who design its components into vehicle platforms years before production.", "money": [["Turbos and Thermal Technologies", "the largest part", "turbochargers, fans and thermal management"], ["Drivetrain and Morse Systems", "a large part", "timing chains, clutches and all-wheel-drive systems"], ["PowerDrive Systems and Battery", "the rest", "electric motors, inverters and battery packs"]], "moat": "Components designed into a vehicle platform stay there for the model's life, typically five to seven years, which makes the revenue visible far ahead.", "rivals": ["Aptiv|APTV", "Lear|LEA", "Magna International|MGA", "Bosch"], "risks": ["A 1.9% net margin and earnings that depend on global vehicle production volumes", "The electric vehicle transition has slowed, and the electric segment is not yet profitable", "$4.1B of debt, though against $2.3B of cash"], "opportunities": ["8.4 times free cash flow with $1.2B of free cash flow against a $9.9B market value", "Analysts see about 58% upside, with 15 covering the stock", "Turbochargers are needed on hybrids too, so a slower electric transition helps the profitable half"], "watch": "Growth relative to global vehicle production, and the electric segment's losses.", "updated": "2026-11"}
+{
+ "t": "BWA",
+ "what": "BorgWarner makes drivetrain and propulsion parts: turbochargers, timing systems and transmission components for combustion and hybrid engines, and motors, inverters and battery systems for electric vehicles. In the third quarter of 2026 net sales fell 2.9% to $3.49 billion as global vehicle production and battery sales declined, but cost control lifted the adjusted operating margin to 10.9% and adjusted earnings per share rose 12% to $1.39; it won nine new contracts, including a high-voltage inverter for a global carmaker. It cut gross debt by $864 million, bought back about $175 million of shares in the quarter and raised its 2026 adjusted EPS forecast to $5.20–5.35.",
+ "customers": "Carmakers worldwide, who design its components into vehicle platforms years before production.",
+ "money": [
+  [
+   "Turbos and Thermal Technologies",
+   "the largest part",
+   "turbochargers, fans and thermal management"
+  ],
+  [
+   "Drivetrain and Morse Systems",
+   "a large part",
+   "timing chains, clutches and all-wheel-drive systems"
+  ],
+  [
+   "PowerDrive Systems and Battery",
+   "the rest",
+   "electric motors, inverters and battery packs"
+  ]
+ ],
+ "moat": "Components designed into a vehicle platform stay there for the model's life, typically five to seven years, which makes the revenue visible far ahead.",
+ "rivals": [
+  "Garrett Motion|GTX",
+  "Magna International|MGA",
+  "Bosch",
+  "Schaeffler"
+ ],
+ "risks": [
+  "Sales follow global vehicle production, which is falling",
+  "The battery business is shrinking and electric vehicle demand has been uneven",
+  "Carmakers push suppliers hard on price every year"
+ ],
+ "opportunities": [
+  "Hybrids need both its combustion parts and its electric components",
+  "New contracts for inverters and motors start contributing as models launch",
+  "Strong cash flow funds buybacks and debt reduction"
+ ],
+ "watch": "Sales growth against global vehicle production, the adjusted operating margin and new electric contracts.",
+ "updated": "2026-12"
+}

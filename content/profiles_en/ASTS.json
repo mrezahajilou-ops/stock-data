@@ -1,1 +1,31 @@
-{"t": "ASTS", "what": "AST SpaceMobile is building satellites large enough to connect directly to an ordinary mobile phone, so a normal handset gets a signal anywhere, with no special hardware.", "customers": "Mobile operators such as AT&T, Verizon, Vodafone and Rakuten, who would resell the coverage to their own subscribers.", "money": [["Revenue from operators and government", "almost all of it", "early agreements and government contracts"]], "moat": "Patents on very large phased-array satellites and signed agreements with mobile operators covering billions of subscribers, who would rather partner than build their own.", "rivals": ["Globalstar|GSAT", "Starlink", "Iridium|IRDM", "EchoStar|SATS"], "risks": ["$1.8B of negative free cash flow and a $628M net loss: the constellation is still being built", "72 times sales on $143M of revenue, nearly all of it pre-commercial", "The whole business depends on launching dozens more satellites on schedule and on them working"], "opportunities": ["$4.3B of cash against $2.2B of debt, which funds the next phase of the build", "Revenue grew from $14M to $71M last year as early service began", "Analysts see about 148% upside, with 12 covering the stock; direct-to-phone satellite coverage would be a genuinely new market"], "watch": "Satellites launched and working, and whether operator agreements convert into paid service.", "updated": "2026-11"}
+{
+ "t": "ASTS",
+ "what": "AST SpaceMobile is building satellites large enough to connect directly to ordinary mobile phones, so a normal handset gets a signal anywhere with no special hardware. In the third quarter of 2026 revenue rose to $42.3 million from $14.7 million, from gateway deliveries and U.S. government milestones, while the loss was $0.44 per share; the phone service itself had not yet launched. The company plans intermittent nationwide service in the United States and other key markets before the end of 2026, aims to have more than 100 BlueBird satellites deployed during 2027 and 2028, secured $1.0 billion of non-dilutive Japanese government funding for a satellite constellation there, and announced its own reusable rocket, Blacklift, from late 2028. It held $3.2 billion of cash and expects 2026 revenue of $150–200 million.",
+ "customers": "Mobile operators such as AT&T, Verizon, Vodafone and Rakuten, who would resell the coverage to their own subscribers.",
+ "money": [
+  [
+   "Revenue from operators and government",
+   "almost all of it",
+   "early agreements and government contracts"
+  ]
+ ],
+ "moat": "Patents on very large phased-array satellites and signed agreements with mobile operators covering billions of subscribers, who would rather partner than build their own.",
+ "rivals": [
+  "Starlink",
+  "Globalstar|GSAT",
+  "Iridium|IRDM",
+  "Lynk Global"
+ ],
+ "risks": [
+  "The phone service has not launched yet, so commercial revenue is still unproven",
+  "The plan depends on launching dozens of satellites on schedule and on them working",
+  "Building a constellation and a rocket consumes huge amounts of cash and may need more share issues"
+ ],
+ "opportunities": [
+  "Agreements with more than sixty mobile operators give it a ready sales channel",
+  "Government contracts add a second source of revenue alongside operators",
+  "Coverage straight to ordinary phones anywhere would be a genuinely new market"
+ ],
+ "watch": "Satellite launches, the start of paid service and how quickly cash is used.",
+ "updated": "2026-12"
+}

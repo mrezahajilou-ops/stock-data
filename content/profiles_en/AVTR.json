@@ -1,1 +1,36 @@
-{"t": "AVTR", "what": "Avantor supplies laboratories: chemicals, reagents, lab equipment, single-use bioprocessing components and the services that keep a lab stocked and running.", "customers": "Pharmaceutical and biotech manufacturers, universities, hospitals and industrial laboratories.", "money": [["Laboratory Solutions", "the larger part", "chemicals, consumables and lab services distribution"], ["Bioscience Production", "the rest", "single-use components and materials for drug manufacturing"]], "moat": "Materials written into customers' approved manufacturing processes and a distribution footprint inside their buildings, where changing supplier means revalidating a process.", "rivals": ["Thermo Fisher Scientific|TMO", "Merck KGaA", "Sartorius", "Repligen|RGEN"], "risks": ["Revenue has fallen for four years running, from $7.5B to $6.6B", "$4.1B of debt against $365M of cash, from the leveraged buyout history", "A reported loss on an operating basis after goodwill write-downs"], "opportunities": ["$439M of free cash flow is going to debt reduction", "Analysts see about 15% upside, with 13 covering the stock", "The bioprocessing half serves drug manufacturing, which grows with new biologic approvals"], "watch": "Organic revenue growth, which has to stop falling, and the debt level.", "updated": "2026-11"}
+{
+ "t": "AVTR",
+ "what": "Avantor supplies laboratories and drug manufacturers: chemicals, reagents, lab equipment, single-use bioprocessing components and the services that keep a lab stocked and running, mostly through its VWR distribution business. In the third quarter of 2026 sales rose 4.6% to $1.70 billion, 5.2% organically, its first year-over-year growth in a long time: VWR Distribution & Services grew 5.8% organically and Bioscience & Medtech Products returned to growth. Net income was $203 million after a $712 million loss a year earlier from a goodwill write-down, adjusted EBITDA was $257 million and adjusted earnings per share $0.22. Avantor raised its 2026 guidance for organic growth, adjusted earnings and free cash flow.",
+ "customers": "Pharmaceutical and biotech manufacturers, universities, hospitals and industrial laboratories.",
+ "money": [
+  [
+   "VWR Distribution & Services",
+   "the larger part",
+   "chemicals, consumables, equipment and lab services"
+  ],
+  [
+   "Bioscience & Medtech Products",
+   "the rest",
+   "single-use components and materials for drug and device manufacturing"
+  ]
+ ],
+ "moat": "Materials written into customers' approved manufacturing processes and a distribution footprint inside their buildings, where changing supplier means revalidating a process.",
+ "rivals": [
+  "Thermo Fisher Scientific|TMO",
+  "Merck KGaA",
+  "Sartorius",
+  "Repligen|RGEN"
+ ],
+ "risks": [
+  "Debt is still large from its leveraged buyout history",
+  "Lab and research budgets at universities and biotech firms are under pressure",
+  "Distribution margins are thin and competition with Thermo Fisher is intense"
+ ],
+ "opportunities": [
+  "Revenue is growing again after a long decline",
+  "Bioprocessing serves drug manufacturing, which grows with new biologic medicines",
+  "Free cash flow is paying down debt"
+ ],
+ "watch": "Organic growth, margins in the distribution business and debt reduction.",
+ "updated": "2026-12"
+}

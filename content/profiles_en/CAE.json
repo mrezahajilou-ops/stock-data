@@ -1,1 +1,36 @@
-{"t": "CAE", "what": "CAE builds flight simulators and runs pilot training centres. Airlines send their pilots to CAE to be certified, and air forces use its simulators for military training.", "customers": "Airlines, business jet operators, air forces and healthcare training institutions.", "money": [["Civil Aviation", "the larger part", "flight simulators and commercial pilot training"], ["Defence and Security", "the rest", "military training systems and simulation"]], "moat": "Simulators certified for a specific aircraft type, placed in training centres near airline hubs, where the capital cost and certification make a new entrant impractical.", "rivals": ["FlightSafety International|BRK-B", "L3Harris|LHX", "Thales", "Lockheed Martin|LMT"], "risks": ["46 times earnings after years of write-downs on defence contracts bid too cheaply", "$2.1B of debt against $205M of cash", "Only three analysts cover the stock"], "opportunities": ["$523M of free cash flow, far above reported earnings, at about 17 times cash flow", "Revenue grew from $2.7B to $3.4B in four years", "A global pilot shortage means airlines must train more pilots, which is exactly what CAE sells"], "watch": "Civil training centre utilisation and whether defence margins recover.", "updated": "2026-11"}
+{
+ "t": "CAE",
+ "what": "CAE builds flight simulators and runs pilot training centres: airlines send their pilots to CAE to be certified, and air forces use its simulators for military training. In its fiscal second quarter to 30 September 2026 revenue fell 2.6% to C$1.20 billion, but adjusted earnings per share rose to C$0.33 from C$0.28 and free cash flow was C$179.9 million; the civil business delivered 11 full-flight simulators and holds an adjusted backlog of C$8.3 billion. CAE agreed to sell its Flightscape flight-data software unit to SITA for US$500 million, bought back 3.0 million shares in the first half and raised its fiscal 2027 outlook for adjusted earnings per share to C$1.28–1.35.",
+ "customers": "Airlines, business jet operators, air forces and healthcare training institutions.",
+ "money": [
+  [
+   "Civil Aviation",
+   "the larger part",
+   "flight simulators and commercial pilot training"
+  ],
+  [
+   "Defence",
+   "the rest",
+   "military training systems and simulation"
+  ]
+ ],
+ "moat": "Simulators certified for a specific aircraft type, placed in training centres near airline hubs, where the capital cost and certification make a new entrant impractical.",
+ "rivals": [
+  "FlightSafety International",
+  "L3Harris|LHX",
+  "Thales",
+  "Lockheed Martin|LMT"
+ ],
+ "risks": [
+  "Fewer simulator sales weighed on the civil business this quarter",
+  "Fixed-price defence contracts can turn into losses when costs run over",
+  "Debt is still meaningful, although it is coming down"
+ ],
+ "opportunities": [
+  "Airlines keep hiring pilots, and every one of them needs type training",
+  "Defence budgets are rising across allied countries",
+  "Selling non-core units and buying back shares lifts returns"
+ ],
+ "watch": "Training centre utilisation, defence margins and the civil order backlog.",
+ "updated": "2026-12"
+}

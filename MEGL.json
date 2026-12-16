@@ -1,0 +1,677 @@
+{
+"t": "MEGL",
+"cik": 1881472,
+"name": "Magic Empire Global Ltd",
+"tags": {
+"dei:EntityCommonStockSharesOutstanding|shares": [
+null,
+"2024-12-31",
+20256099,
+"20-F",
+"2025-04-14",
+3
+],
+"us-gaap:AccruedLiabilitiesAndOtherLiabilities|HKD": [
+null,
+"2025-12-31",
+689063,
+"20-F",
+"2026-04-10",
+8
+],
+"us-gaap:AccruedLiabilitiesAndOtherLiabilities|USD": [
+null,
+"2025-12-31",
+88532,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment|HKD": [
+null,
+"2025-12-31",
+3131890,
+"20-F",
+"2026-04-10",
+8
+],
+"us-gaap:AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment|USD": [
+null,
+"2025-12-31",
+402386,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:AdditionalPaidInCapitalCommonStock|HKD": [
+null,
+"2025-12-31",
+138662858,
+"20-F",
+"2026-04-10",
+7
+],
+"us-gaap:AdditionalPaidInCapitalCommonStock|USD": [
+null,
+"2025-12-31",
+17815433,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:Cash|HKD": [
+null,
+"2025-12-31",
+120729816,
+"20-F",
+"2026-04-10",
+8
+],
+"us-gaap:Cash|USD": [
+null,
+"2025-12-31",
+15511392,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations|HKD": [
+null,
+"2025-12-31",
+120729816,
+"20-F",
+"2026-04-10",
+16
+],
+"us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations|USD": [
+null,
+"2025-12-31",
+15511392,
+"20-F",
+"2026-04-10",
+8
+],
+"us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect|HKD": [
+"2025-01-01",
+"2025-12-31",
+-6781871,
+"20-F",
+"2026-04-10",
+12
+],
+"us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect|USD": [
+"2025-01-01",
+"2025-12-31",
+-871336,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:CashFDICInsuredAmount|HKD": [
+null,
+"2023-12-31",
+2022039,
+"20-F",
+"2024-04-22",
+2
+],
+"us-gaap:CommonStockSharesAuthorized|shares": [
+null,
+"2025-12-31",
+600000000,
+"20-F",
+"2026-04-10",
+16
+],
+"us-gaap:CommonStockSharesOutstanding|shares": [
+null,
+"2023-12-31",
+5064050,
+"20-F",
+"2025-04-14",
+5
+],
+"us-gaap:Depreciation|HKD": [
+"2025-01-01",
+"2025-12-31",
+380994,
+"20-F",
+"2026-04-10",
+12
+],
+"us-gaap:Depreciation|USD": [
+"2025-01-01",
+"2025-12-31",
+48950,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:DividendsPayableAmountPerShare|HKD/shares": [
+null,
+"2023-10-03",
+0.31,
+"20-F",
+"2026-04-10",
+7
+],
+"us-gaap:DividendsPayableAmountPerShare|USD/shares": [
+null,
+"2023-10-03",
+0.04,
+"20-F",
+"2025-04-14",
+5
+],
+"us-gaap:DividendsPayableCurrentAndNoncurrent|HKD": [
+null,
+"2025-12-31",
+0,
+"20-F",
+"2026-04-10",
+10
+],
+"us-gaap:DividendsPayableCurrentAndNoncurrent|USD": [
+null,
+"2023-10-03",
+203651,
+"20-F",
+"2025-04-14",
+5
+],
+"us-gaap:EarningsPerShareBasic|HKD/shares": [
+"2025-01-01",
+"2025-12-31",
+-1.64,
+"20-F",
+"2026-04-10",
+12
+],
+"us-gaap:EarningsPerShareBasic|USD/shares": [
+"2025-01-01",
+"2025-12-31",
+-0.21,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:EarningsPerShareDiluted|HKD/shares": [
+"2025-01-01",
+"2025-12-31",
+-1.64,
+"20-F",
+"2026-04-10",
+12
+],
+"us-gaap:EarningsPerShareDiluted|USD/shares": [
+"2025-01-01",
+"2025-12-31",
+-0.21,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities|HKD": [
+"2025-01-01",
+"2025-12-31",
+-4171,
+"20-F",
+"2026-04-10",
+12
+],
+"us-gaap:IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities|USD": [
+"2025-01-01",
+"2025-12-31",
+-536,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:Liabilities|HKD": [
+null,
+"2025-12-31",
+4611572,
+"20-F",
+"2026-04-10",
+8
+],
+"us-gaap:Liabilities|USD": [
+null,
+"2025-12-31",
+592496,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:LiabilitiesAndStockholdersEquity|HKD": [
+null,
+"2025-12-31",
+125840917,
+"20-F",
+"2026-04-10",
+8
+],
+"us-gaap:LiabilitiesAndStockholdersEquity|USD": [
+null,
+"2025-12-31",
+16168067,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:LiabilitiesCurrent|HKD": [
+null,
+"2025-12-31",
+3143606,
+"20-F",
+"2026-04-10",
+8
+],
+"us-gaap:LiabilitiesCurrent|USD": [
+null,
+"2025-12-31",
+403892,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:LiabilitiesNoncurrent|HKD": [
+null,
+"2025-12-31",
+1467966,
+"20-F",
+"2026-04-10",
+6
+],
+"us-gaap:LiabilitiesNoncurrent|USD": [
+null,
+"2025-12-31",
+188604,
+"20-F",
+"2026-04-10",
+3
+],
+"us-gaap:NetCashProvidedByUsedInFinancingActivities|HKD": [
+"2023-01-01",
+"2023-12-31",
+-1581900,
+"20-F",
+"2026-04-10",
+9
+],
+"us-gaap:NetCashProvidedByUsedInFinancingActivities|USD": [
+"2023-01-01",
+"2023-12-31",
+-202525,
+"20-F",
+"2024-04-22",
+2
+],
+"us-gaap:NetCashProvidedByUsedInInvestingActivities|HKD": [
+"2024-01-01",
+"2024-12-31",
+39753736,
+"20-F",
+"2026-04-10",
+8
+],
+"us-gaap:NetCashProvidedByUsedInInvestingActivities|USD": [
+"2024-01-01",
+"2024-12-31",
+5117826,
+"20-F",
+"2025-04-14",
+3
+],
+"us-gaap:NetCashProvidedByUsedInOperatingActivities|HKD": [
+"2025-01-01",
+"2025-12-31",
+-6781871,
+"20-F",
+"2026-04-10",
+12
+],
+"us-gaap:NetCashProvidedByUsedInOperatingActivities|USD": [
+"2025-01-01",
+"2025-12-31",
+-871336,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:NetIncomeLoss|HKD": [
+"2025-01-01",
+"2025-12-31",
+-8308660,
+"20-F",
+"2026-04-10",
+12
+],
+"us-gaap:NetIncomeLoss|USD": [
+"2025-01-01",
+"2025-12-31",
+-1067497,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:OperatingExpenses|HKD": [
+"2025-01-01",
+"2025-12-31",
+23546235,
+"20-F",
+"2026-04-10",
+12
+],
+"us-gaap:OperatingExpenses|USD": [
+"2025-01-01",
+"2025-12-31",
+3025224,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:OperatingIncomeLoss|HKD": [
+"2025-01-01",
+"2025-12-31",
+-12017235,
+"20-F",
+"2026-04-10",
+12
+],
+"us-gaap:OperatingIncomeLoss|USD": [
+"2025-01-01",
+"2025-12-31",
+-1543976,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:OperatingLeaseRightOfUseAssetAmortizationExpense|HKD": [
+"2025-01-01",
+"2025-12-31",
+1456770,
+"20-F",
+"2026-04-10",
+12
+],
+"us-gaap:OperatingLeaseRightOfUseAssetAmortizationExpense|USD": [
+"2025-01-01",
+"2025-12-31",
+187166,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:OtherAccruedLiabilitiesCurrent|HKD": [
+null,
+"2025-12-31",
+17749,
+"20-F",
+"2026-04-10",
+8
+],
+"us-gaap:OtherAccruedLiabilitiesCurrent|USD": [
+null,
+"2025-12-31",
+2281,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:PaymentsOfDividendsCommonStock|HKD": [
+"2023-01-01",
+"2023-12-31",
+1581900,
+"20-F",
+"2026-04-10",
+7
+],
+"us-gaap:PaymentsOfDividendsCommonStock|USD": [
+"2023-01-01",
+"2023-12-31",
+202525,
+"20-F",
+"2024-04-22",
+2
+],
+"us-gaap:ProceedsFromIssuanceOrSaleOfEquity|HKD": [
+null,
+"2022-08-04",
+140537759,
+"20-F",
+"2025-04-14",
+3
+],
+"us-gaap:ProceedsFromIssuanceOrSaleOfEquity|USD": [
+null,
+"2022-08-04",
+18014197,
+"20-F",
+"2025-04-14",
+3
+],
+"us-gaap:ProceedsFromRepaymentsOfRelatedPartyDebt|HKD": [
+"2022-01-01",
+"2022-12-31",
+-10903300,
+"20-F",
+"2025-04-14",
+6
+],
+"us-gaap:ProceedsFromRepaymentsOfRelatedPartyDebt|USD": [
+"2022-01-01",
+"2022-12-31",
+-1397590,
+"20-F",
+"2023-04-03",
+1
+],
+"us-gaap:PropertyPlantAndEquipmentGross|HKD": [
+null,
+"2025-12-31",
+4064908,
+"20-F",
+"2026-04-10",
+8
+],
+"us-gaap:PropertyPlantAndEquipmentGross|USD": [
+null,
+"2025-12-31",
+522260,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:PropertyPlantAndEquipmentNet|HKD": [
+null,
+"2025-12-31",
+933018,
+"20-F",
+"2026-04-10",
+6
+],
+"us-gaap:PropertyPlantAndEquipmentNet|USD": [
+null,
+"2025-12-31",
+119874,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax|HKD": [
+"2025-01-01",
+"2025-12-31",
+11529000,
+"20-F",
+"2026-04-10",
+12
+],
+"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax|USD": [
+"2025-01-01",
+"2025-12-31",
+1481248,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:SaleOfStockNumberOfSharesIssuedInTransaction|shares": [
+"2022-08-25",
+"2022-08-26",
+256099,
+"20-F",
+"2026-04-10",
+7
+],
+"us-gaap:StockholdersEquity|HKD": [
+null,
+"2025-12-31",
+121229345,
+"20-F",
+"2026-04-10",
+16
+],
+"us-gaap:StockholdersEquity|USD": [
+null,
+"2025-12-31",
+15575571,
+"20-F",
+"2026-04-10",
+4
+],
+"us-gaap:StockIssuedDuringPeriodSharesNewIssues|shares": [
+null,
+"2021-07-15",
+15000000,
+"20-F",
+"2024-04-22",
+4
+],
+"us-gaap:StockIssuedDuringPeriodSharesShareBasedCompensationForfeited|shares": [
+null,
+"2021-07-14",
+100,
+"20-F",
+"2024-04-22",
+4
+],
+"us-gaap:StockIssuedDuringPeriodSharesStockSplits|shares": [
+"2021-07-14",
+"2021-07-15",
+150000,
+"20-F",
+"2024-04-22",
+2
+],
+"us-gaap:StockIssuedDuringPeriodValueStockDividend|HKD": [
+"2023-01-01",
+"2023-12-31",
+1581900,
+"20-F",
+"2024-04-22",
+4
+],
+"us-gaap:StockRepurchasedAndRetiredDuringPeriodShares|shares": [
+"2020-01-01",
+"2020-12-31",
+100,
+"20-F",
+"2024-04-22",
+2
+],
+"us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding|shares": [
+"2025-01-01",
+"2025-12-31",
+5064050,
+"20-F",
+"2026-04-10",
+12
+],
+"us-gaap:WeightedAverageNumberOfSharesOutstandingBasic|shares": [
+"2025-01-01",
+"2025-12-31",
+5064050,
+"20-F",
+"2026-04-10",
+12
+],
+"us-gaap:CommonStockSharesIssued|shares": [
+null,
+"2023-12-31",
+20256099,
+"20-F",
+"2024-04-22",
+2
+],
+"us-gaap:PaymentsToAcquirePropertyPlantAndEquipment|HKD": [
+"2023-01-01",
+"2023-12-31",
+1904972,
+"20-F",
+"2026-04-10",
+3
+],
+"us-gaap:PaymentsToAcquirePropertyPlantAndEquipment|USD": [
+"2023-01-01",
+"2023-12-31",
+243886,
+"20-F",
+"2024-04-22",
+1
+],
+"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount|shares": [
+"2025-01-01",
+"2025-12-31",
+0,
+"20-F",
+"2026-04-10",
+6
+],
+"us-gaap:DividendsCommonStockCash|HKD": [
+"2023-01-01",
+"2023-12-31",
+1581900,
+"20-F",
+"2026-04-10",
+3
+],
+"us-gaap:GainsLossesOnSalesOfInvestmentRealEstate|HKD": [
+"2024-01-01",
+"2024-12-31",
+1105998,
+"20-F",
+"2025-04-14",
+1
+],
+"us-gaap:GainsLossesOnSalesOfInvestmentRealEstate|USD": [
+"2024-01-01",
+"2024-12-31",
+142384,
+"20-F",
+"2025-04-14",
+1
+],
+"us-gaap:RepaymentsOfRelatedPartyDebt|HKD": [
+"2023-01-01",
+"2023-12-31",
+96700,
+"20-F",
+"2026-04-10",
+1
+]
+},
+"dei_forms": [
+[
+"20-F",
+2022
+],
+[
+"20-F",
+2023
+],
+[
+"20-F",
+2024
+]
+]
+}

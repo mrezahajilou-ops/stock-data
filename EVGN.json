@@ -1,0 +1,717 @@
+{
+"t": "EVGN",
+"cik": 1574565,
+"name": "EVOGENE LTD.",
+"tags": {
+"dei:EntityCommonStockSharesOutstanding|shares": [
+null,
+"2025-12-31",
+8718193,
+"20-F",
+"2026-03-26",
+9
+],
+"ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense|USD": [
+"2025-01-01",
+"2025-12-31",
+1144000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:AdjustmentsForGainLossOnDisposalsPropertyPlantAndEquipment|USD": [
+"2025-01-01",
+"2025-12-31",
+209000,
+"20-F",
+"2026-03-26",
+19
+],
+"ifrs-full:AdjustmentsForIncreaseDecreaseInEmployeeBenefitLiabilities|USD": [
+"2025-01-01",
+"2025-12-31",
+-756000,
+"20-F",
+"2026-03-26",
+24
+],
+"ifrs-full:AdjustmentsForReconcileProfitLoss|USD": [
+"2025-01-01",
+"2025-12-31",
+3231000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:CapitalReserve|USD": [
+null,
+"2025-12-31",
+281986000,
+"20-F",
+"2026-03-26",
+18
+],
+"ifrs-full:Cash|USD": [
+null,
+"2025-12-31",
+12425000,
+"20-F",
+"2026-03-26",
+18
+],
+"ifrs-full:CashAndCashEquivalents|USD": [
+null,
+"2025-12-31",
+12956000,
+"20-F",
+"2026-03-26",
+36
+],
+"ifrs-full:CashFlowsFromUsedInDecreaseIncreaseInRestrictedCashAndCashEquivalents|USD": [
+"2015-01-01",
+"2015-12-31",
+953000,
+"20-F",
+"2018-03-30",
+1
+],
+"ifrs-full:CashFlowsFromUsedInFinancingActivities|USD": [
+"2025-01-01",
+"2025-12-31",
+-6602000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:CashFlowsFromUsedInInvestingActivities|USD": [
+"2025-01-01",
+"2025-12-31",
+17738000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:CashFlowsFromUsedInOperatingActivities|USD": [
+"2025-01-01",
+"2025-12-31",
+-13502000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:CostOfSales|USD": [
+"2025-01-01",
+"2025-12-31",
+4094000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:CurrentAccruedExpensesAndOtherCurrentLiabilities|USD": [
+null,
+"2018-12-31",
+935000,
+"20-F",
+"2019-04-29",
+4
+],
+"ifrs-full:CurrentLeaseLiabilities|USD": [
+null,
+"2025-12-31",
+716000,
+"20-F",
+"2026-03-26",
+13
+],
+"ifrs-full:CurrentLiabilities|USD": [
+null,
+"2025-12-31",
+3444000,
+"20-F",
+"2026-03-26",
+18
+],
+"ifrs-full:DepreciationExpense|USD": [
+"2025-01-01",
+"2025-12-31",
+522000,
+"20-F",
+"2026-03-26",
+12
+],
+"ifrs-full:DepreciationRightofuseAssets|USD": [
+"2025-01-01",
+"2025-12-31",
+620000,
+"20-F",
+"2026-03-26",
+13
+],
+"ifrs-full:EffectOfExchangeRateChangesOnCashAndCashEquivalents|USD": [
+"2025-01-01",
+"2025-12-31",
+21000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:Equity|USD": [
+null,
+"2025-12-31",
+11975000,
+"20-F",
+"2026-03-26",
+34
+],
+"ifrs-full:EquityAndLiabilities|USD": [
+null,
+"2025-12-31",
+20046000,
+"20-F",
+"2026-03-26",
+18
+],
+"ifrs-full:EquityAttributableToOwnersOfParent|USD": [
+null,
+"2025-12-31",
+-82000,
+"20-F",
+"2026-03-26",
+18
+],
+"ifrs-full:ExpenseRelatingToVariableLeasePaymentsNotIncludedInMeasurementOfLeaseLiabilities|USD": [
+"2019-01-01",
+"2019-12-31",
+1068000,
+"20-F",
+"2020-04-27",
+1
+],
+"ifrs-full:FinancialLiabilities|USD": [
+null,
+"2025-12-31",
+8315000,
+"20-F",
+"2026-03-26",
+18
+],
+"ifrs-full:GainsLossesOnCashFlowHedgesNetOfTax|USD": [
+"2015-01-01",
+"2015-12-31",
+-45000,
+"20-F",
+"2018-03-30",
+1
+],
+"ifrs-full:GrossProfit|USD": [
+"2025-01-01",
+"2025-12-31",
+-241000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:IncreaseDecreaseInCashAndCashEquivalents|USD": [
+"2025-01-01",
+"2025-12-31",
+-2345000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:InterestExpenseOnLeaseLiabilities|USD": [
+"2025-01-01",
+"2025-12-31",
+183000,
+"20-F",
+"2026-03-26",
+13
+],
+"ifrs-full:IssuedCapital|USD": [
+null,
+"2025-12-31",
+488000,
+"20-F",
+"2026-03-26",
+18
+],
+"ifrs-full:IssuedCapital|ILS": [
+null,
+"2025-12-31",
+6000000000,
+"20-F",
+"2026-03-26",
+1
+],
+"ifrs-full:IssueOfEquity|USD": [
+"2019-01-01",
+"2019-12-31",
+27448000,
+"20-F",
+"2022-03-31",
+3
+],
+"ifrs-full:LeaseLiabilities|USD": [
+null,
+"2025-12-31",
+2198000,
+"20-F",
+"2026-03-26",
+19
+],
+"ifrs-full:NoncurrentLeaseLiabilities|USD": [
+null,
+"2025-12-31",
+1482000,
+"20-F",
+"2026-03-26",
+13
+],
+"ifrs-full:NoncurrentLiabilities|USD": [
+null,
+"2025-12-31",
+4627000,
+"20-F",
+"2026-03-26",
+18
+],
+"ifrs-full:NoncurrentRecognisedLiabilitiesDefinedBenefitPlan|USD": [
+null,
+"2019-12-31",
+8000,
+"20-F",
+"2020-04-27",
+6
+],
+"ifrs-full:NumberOfSharesAuthorised|shares": [
+null,
+"2025-12-31",
+30000000,
+"20-F",
+"2026-03-26",
+18
+],
+"ifrs-full:NumberOfSharesIssued|shares": [
+null,
+"2025-12-31",
+8718193,
+"20-F",
+"2026-03-26",
+37
+],
+"ifrs-full:NumberOfSharesOutstanding|shares": [
+null,
+"2025-12-31",
+8718193,
+"20-F",
+"2026-03-26",
+18
+],
+"ifrs-full:OtherComprehensiveIncomeNetOfTaxCashFlowHedges|USD": [
+"2015-01-01",
+"2015-12-31",
+267000,
+"20-F",
+"2018-03-30",
+1
+],
+"ifrs-full:PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities|USD": [
+"2025-01-01",
+"2025-12-31",
+526000,
+"20-F",
+"2026-03-26",
+18
+],
+"ifrs-full:PercentageOfEntitysRevenue|pure": [
+"2024-01-01",
+"2024-12-31",
+1,
+"20-F",
+"2025-03-27",
+21
+],
+"ifrs-full:ProceedsFromIssueOfOrdinaryShares|USD": [
+"2025-01-01",
+"2025-12-31",
+4283000,
+"20-F",
+"2026-03-26",
+21
+],
+"ifrs-full:ProceedsFromIssuingShares|USD": [
+"2021-01-01",
+"2021-12-31",
+0,
+"20-F",
+"2022-03-31",
+5
+],
+"ifrs-full:ProceedsFromSalesOfInvestmentProperty|USD": [
+"2018-01-01",
+"2018-12-31",
+-14212000,
+"20-F",
+"2019-04-29",
+6
+],
+"ifrs-full:ProceedsFromSalesOfInvestmentsOtherThanInvestmentsAccountedForUsingEquityMethod|USD": [
+"2025-01-01",
+"2025-12-31",
+0,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities|USD": [
+"2025-01-01",
+"2025-12-31",
+78000,
+"20-F",
+"2026-03-26",
+11
+],
+"ifrs-full:ProfitLoss|USD": [
+"2025-01-01",
+"2025-12-31",
+-7827000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:ProfitLossAttributableToNoncontrollingInterests|USD": [
+"2025-01-01",
+"2025-12-31",
+658000,
+"20-F",
+"2026-03-26",
+21
+],
+"ifrs-full:ProfitLossAttributableToOwnersOfParent|USD": [
+"2025-01-01",
+"2025-12-31",
+-8485000,
+"20-F",
+"2026-03-26",
+24
+],
+"ifrs-full:ProfitLossBeforeTax|USD": [
+"2025-01-01",
+"2025-12-31",
+-13498000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:ProfitLossFromContinuingOperationsAttributableToOrdinaryEquityHoldersOfParentEntity|USD": [
+"2025-01-01",
+"2025-12-31",
+-13357000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:ProfitLossFromOperatingActivities|USD": [
+"2025-01-01",
+"2025-12-31",
+-14034000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:PropertyPlantAndEquipment|USD": [
+null,
+"2025-12-31",
+812000,
+"20-F",
+"2026-03-26",
+18
+],
+"ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities|USD": [
+"2025-01-01",
+"2025-12-31",
+135000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:RestrictedCashAndCashEquivalents|USD": [
+null,
+"2023-12-31",
+0,
+"20-F",
+"2024-03-28",
+14
+],
+"ifrs-full:Revenue|USD": [
+"2025-01-01",
+"2025-12-31",
+3853000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:RevenueFromInterest|USD": [
+"2025-01-01",
+"2025-12-31",
+356000,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:ShorttermDepositsNotClassifiedAsCashEquivalents|USD": [
+null,
+"2024-12-31",
+10000,
+"20-F",
+"2025-03-27",
+16
+],
+"ifrs-full:WeightedAverageShares|shares": [
+"2025-01-01",
+"2025-12-31",
+7874039,
+"20-F",
+"2026-03-26",
+27
+],
+"ifrs-full:AdjustmentsForIncreaseDecreaseInDeferredIncomeOtherThanContractLiabilities|USD": [
+"2025-01-01",
+"2025-12-31",
+-361000,
+"20-F",
+"2026-03-26",
+15
+],
+"ifrs-full:ExpectedDividendAsPercentageShareOptionsGranted|pure": [
+"2025-01-01",
+"2025-12-31",
+0,
+"20-F",
+"2026-03-26",
+15
+],
+"ifrs-full:IncreaseDecreaseThroughExerciseOfWarrantsEquity|USD": [
+"2025-01-01",
+"2025-12-31",
+389000,
+"20-F",
+"2026-03-26",
+6
+],
+"ifrs-full:NumberOfOtherEquityInstrumentsExercisedOrVestedInSharebasedPaymentArrangement|Shares": [
+"2021-01-01",
+"2021-01-04",
+883534,
+"20-F",
+"2023-03-30",
+2
+],
+"ifrs-full:AdjustedWeightedAverageShares|shares": [
+"2025-01-01",
+"2025-12-31",
+7874039,
+"20-F",
+"2026-03-26",
+12
+],
+"ifrs-full:CurrentTaxLiabilities|USD": [
+null,
+"2023-12-31",
+150000,
+"20-F",
+"2025-03-27",
+3
+],
+"ifrs-full:SalesAndMarketingExpense|USD": [
+"2025-01-01",
+"2025-12-31",
+1476000,
+"20-F",
+"2026-03-26",
+12
+],
+"ifrs-full:DescriptionOfGrowthRateUsedToExtrapolateCashFlowProjections|pure": [
+null,
+"2024-12-31",
+0.03,
+"20-F",
+"2026-03-26",
+5
+],
+"ifrs-full:InvestmentAccountedForUsingEquityMethod|USD": [
+null,
+"2025-12-31",
+43000,
+"20-F",
+"2026-03-26",
+4
+],
+"ifrs-full:CurrentNotesAndDebenturesIssuedAndCurrentPortionOfNoncurrentNotesAndDebenturesIssued|USD": [
+null,
+"2025-12-31",
+0,
+"20-F",
+"2026-03-26",
+4
+],
+"ifrs-full:DepreciationPropertyPlantAndEquipment|USD": [
+"2025-01-01",
+"2025-12-31",
+591000,
+"20-F",
+"2026-03-26",
+6
+],
+"ifrs-full:Liabilities|USD": [
+null,
+"2025-12-31",
+8071000,
+"20-F",
+"2026-03-26",
+4
+],
+"ifrs-full:CashFlowsFromUsedInFinancingActivitiesContinuingOperations|USD": [
+"2025-01-01",
+"2025-12-31",
+-6487000,
+"20-F",
+"2026-03-26",
+3
+],
+"ifrs-full:CashFlowsFromUsedInFinancingActivitiesDiscontinuedOperations|USD": [
+"2025-01-01",
+"2025-12-31",
+-115000,
+"20-F",
+"2026-03-26",
+3
+],
+"ifrs-full:CashFlowsFromUsedInInvestingActivitiesContinuingOperations|USD": [
+"2025-01-01",
+"2025-12-31",
+-6000,
+"20-F",
+"2026-03-26",
+3
+],
+"ifrs-full:CashFlowsFromUsedInInvestingActivitiesDiscontinuedOperations|USD": [
+"2025-01-01",
+"2025-12-31",
+17744000,
+"20-F",
+"2026-03-26",
+3
+],
+"ifrs-full:CashFlowsFromUsedInOperatingActivitiesContinuingOperations|USD": [
+"2025-01-01",
+"2025-12-31",
+-11387000,
+"20-F",
+"2026-03-26",
+3
+],
+"ifrs-full:CashFlowsFromUsedInOperatingActivitiesDiscontinuedOperations|USD": [
+"2025-01-01",
+"2025-12-31",
+-2115000,
+"20-F",
+"2026-03-26",
+3
+],
+"ifrs-full:OtherOperatingIncomeExpense|USD": [
+"2025-01-01",
+"2025-12-31",
+-37000,
+"20-F",
+"2026-03-26",
+3
+],
+"ifrs-full:ProfitLossFromContinuingOperations|USD": [
+"2025-01-01",
+"2025-12-31",
+-13499000,
+"20-F",
+"2026-03-26",
+3
+],
+"ifrs-full:ProfitLossFromDiscontinuedOperations|USD": [
+"2025-01-01",
+"2025-12-31",
+5672000,
+"20-F",
+"2026-03-26",
+3
+],
+"ifrs-full:CurrentRestrictedCashAndCashEquivalents|USD": [
+null,
+"2025-12-31",
+32000,
+"20-F",
+"2026-03-26",
+2
+],
+"ifrs-full:ImpairmentLossRecognisedInProfitOrLossPropertyPlantAndEquipment|USD": [
+"2025-01-01",
+"2025-12-31",
+246000,
+"20-F",
+"2026-03-26",
+3
+],
+"ifrs-full:ProfitLossFromDiscontinuedOperationsAttributableToOrdinaryEquityHoldersOfParentEntity|USD": [
+"2025-01-01",
+"2025-12-31",
+4877000,
+"20-F",
+"2026-03-26",
+3
+],
+"ifrs-full:ProfitLossFromDiscontinuedOperationsAttributableToOrdinaryEquityHoldersOfParentEntityIncludingDilutiveEffects|USD": [
+"2025-01-01",
+"2025-12-31",
+4860000,
+"20-F",
+"2026-03-26",
+1
+]
+},
+"dei_forms": [
+[
+"20-F",
+2017
+],
+[
+"20-F",
+2018
+],
+[
+"20-F",
+2019
+],
+[
+"20-F",
+2020
+],
+[
+"20-F",
+2021
+],
+[
+"20-F",
+2022
+],
+[
+"20-F",
+2023
+],
+[
+"20-F",
+2024
+],
+[
+"20-F",
+2025
+]
+]
+}

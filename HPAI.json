@@ -1,0 +1,496 @@
+{
+"t": "HPAI",
+"cik": 2001699,
+"name": "Helport AI Limited",
+"tags": {
+"us-gaap:AccruedLiabilitiesAndOtherLiabilities|USD": [
+null,
+"2026-06-30",
+11937576,
+"20-F",
+"2026-11-16",
+6
+],
+"us-gaap:AdditionalPaidInCapitalCommonStock|USD": [
+null,
+"2026-06-30",
+5097710,
+"20-F",
+"2026-11-16",
+6
+],
+"us-gaap:AmortizationOfIntangibleAssets|USD": [
+"2025-07-01",
+"2026-06-30",
+7080556,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:Cash|USD": [
+null,
+"2025-06-30",
+152051,
+"20-F",
+"2025-11-17",
+4
+],
+"us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents|USD": [
+null,
+"2026-06-30",
+393230,
+"20-F",
+"2026-11-16",
+12
+],
+"us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect|USD": [
+"2025-07-01",
+"2026-06-30",
+241179,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:CommonStockSharesAuthorized|shares": [
+null,
+"2026-06-30",
+500000000,
+"20-F",
+"2026-11-16",
+6
+],
+"us-gaap:CommonStockSharesIssued|shares": [
+null,
+"2026-06-30",
+37646910,
+"20-F",
+"2026-11-16",
+7
+],
+"us-gaap:CommonStockSharesOutstanding|shares": [
+null,
+"2026-06-30",
+37646910,
+"20-F",
+"2026-11-16",
+6
+],
+"us-gaap:ConvertibleNotesPayableCurrent|USD": [
+null,
+"2024-06-30",
+4889074,
+"20-F",
+"2025-11-17",
+2
+],
+"us-gaap:CostOfRevenue|USD": [
+"2025-07-01",
+"2026-06-30",
+14080209,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:EarningsPerShareBasic|USD/shares": [
+"2025-07-01",
+"2026-06-30",
+-0.69,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:EarningsPerShareDiluted|USD/shares": [
+"2025-07-01",
+"2026-06-30",
+-0.69,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents|USD": [
+"2025-07-01",
+"2026-06-30",
+107116,
+"20-F",
+"2026-11-16",
+8
+],
+"us-gaap:FiniteLivedIntangibleAssetsAccumulatedAmortization|USD": [
+null,
+"2026-06-30",
+16746545,
+"20-F",
+"2026-11-16",
+6
+],
+"us-gaap:GrossProfit|USD": [
+"2025-07-01",
+"2026-06-30",
+7967698,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities|USD": [
+"2025-07-01",
+"2026-06-30",
+6207882,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:Liabilities|USD": [
+null,
+"2026-06-30",
+29940492,
+"20-F",
+"2026-11-16",
+6
+],
+"us-gaap:LiabilitiesAndStockholdersEquity|USD": [
+null,
+"2026-06-30",
+24354440,
+"20-F",
+"2026-11-16",
+6
+],
+"us-gaap:LiabilitiesCurrent|USD": [
+null,
+"2026-06-30",
+29042488,
+"20-F",
+"2026-11-16",
+6
+],
+"us-gaap:NetCashProvidedByUsedInFinancingActivities|USD": [
+"2025-07-01",
+"2026-06-30",
+2561388,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:NetCashProvidedByUsedInInvestingActivities|USD": [
+"2025-07-01",
+"2026-06-30",
+-12753320,
+"20-F",
+"2026-11-16",
+6
+],
+"us-gaap:NetCashProvidedByUsedInOperatingActivities|USD": [
+"2025-07-01",
+"2026-06-30",
+10325995,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:NetIncomeLoss|USD": [
+"2025-07-01",
+"2026-06-30",
+-26108788,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:OperatingExpenses|USD": [
+"2025-07-01",
+"2026-06-30",
+28102078,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:OperatingIncomeLoss|USD": [
+"2025-07-01",
+"2026-06-30",
+-20134380,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:ProceedsFromConvertibleDebt|USD": [
+"2023-07-01",
+"2024-06-30",
+4889074,
+"20-F",
+"2026-11-16",
+3
+],
+"us-gaap:ProceedsFromIssuanceOfOtherLongTermDebt|USD": [
+"2023-07-01",
+"2024-06-30",
+977156,
+"20-F",
+"2024-10-31",
+2
+],
+"us-gaap:ProceedsFromNotesPayable|USD": [
+null,
+"2024-05-15",
+2000000,
+"20-F",
+"2025-11-17",
+2
+],
+"us-gaap:ProceedsFromRelatedPartyDebt|USD": [
+"2025-07-01",
+"2026-06-30",
+761388,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:RepaymentsOfRelatedPartyDebt|USD": [
+"2024-07-01",
+"2025-06-30",
+468795,
+"20-F",
+"2026-11-16",
+8
+],
+"us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax|USD": [
+"2023-07-01",
+"2024-06-30",
+29575625,
+"20-F",
+"2024-10-31",
+3
+],
+"us-gaap:Revenues|USD": [
+"2025-07-01",
+"2026-06-30",
+22047907,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:StockholdersEquity|USD": [
+null,
+"2026-06-30",
+-6039902,
+"20-F",
+"2026-11-16",
+10
+],
+"us-gaap:StockholdersEquityNoteSubscriptionsReceivable|USD": [
+null,
+"2024-06-30",
+156,
+"20-F",
+"2024-10-31",
+2
+],
+"us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding|shares": [
+"2025-07-01",
+"2026-06-30",
+37646910,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:WeightedAverageNumberOfSharesOutstandingBasic|shares": [
+"2025-07-01",
+"2026-06-30",
+37646910,
+"20-F",
+"2026-11-16",
+9
+],
+"us-gaap:AccruedLiabilitiesCurrent|USD": [
+null,
+"2026-06-30",
+11937576,
+"20-F",
+"2026-11-16",
+4
+],
+"us-gaap:AdjustmentsToAdditionalPaidInCapitalStockIssuedIssuanceCosts|USD": [
+"2024-07-01",
+"2025-06-30",
+1030923,
+"20-F",
+"2026-11-16",
+2
+],
+"us-gaap:CashAndCashEquivalentsAtCarryingValue|USD": [
+null,
+"2026-06-30",
+393230,
+"20-F",
+"2026-11-16",
+4
+],
+"us-gaap:ConversionOfStockSharesConverted1|shares": [
+"2025-07-01",
+"2026-06-30",
+30280768,
+"20-F",
+"2026-11-16",
+2
+],
+"us-gaap:ConvertibleNotesPayable|USD": [
+null,
+"2026-06-30",
+2925000,
+"20-F",
+"2026-11-16",
+3
+],
+"us-gaap:DebtInstrumentConvertibleConversionPrice1|USD/shares": [
+null,
+"2024-08-02",
+10.8,
+"20-F",
+"2025-11-17",
+1
+],
+"us-gaap:DebtInstrumentConvertibleStockPriceTrigger|USD/shares": [
+"2025-07-01",
+"2026-06-30",
+18,
+"20-F",
+"2026-11-16",
+2
+],
+"us-gaap:LiabilitiesNoncurrent|USD": [
+null,
+"2026-06-30",
+898004,
+"20-F",
+"2026-11-16",
+3
+],
+"us-gaap:NotesPayableCurrent|USD": [
+null,
+"2026-06-30",
+3125000,
+"20-F",
+"2026-11-16",
+2
+],
+"us-gaap:OperatingLeaseRightOfUseAssetAmortizationExpense|USD": [
+"2025-07-01",
+"2026-06-30",
+282357,
+"20-F",
+"2026-11-16",
+3
+],
+"us-gaap:InterestExpenseDebt|USD": [
+"2025-07-01",
+"2026-06-30",
+59212,
+"20-F",
+"2026-11-16",
+2
+],
+"us-gaap:OtherAccruedLiabilitiesCurrent|USD": [
+null,
+"2025-06-30",
+30000,
+"20-F",
+"2026-11-16",
+2
+],
+"us-gaap:OtherNotesPayableCurrent|USD": [
+null,
+"2026-06-30",
+2925000,
+"20-F",
+"2026-11-16",
+3
+],
+"us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsGrantsInPeriod|shares": [
+null,
+"2025-01-01",
+72000,
+"20-F",
+"2025-11-17",
+1
+],
+"us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsVestedInPeriod|shares": [
+null,
+"2025-01-01",
+100000,
+"20-F",
+"2025-11-17",
+1
+],
+"us-gaap:DebtInstrumentFaceAmount|USD": [
+null,
+"2026-06-30",
+2425000,
+"20-F",
+"2026-11-16",
+1
+],
+"us-gaap:DeferredTaxLiabilities|USD": [
+null,
+"2025-06-30",
+548889,
+"20-F",
+"2026-11-16",
+1
+],
+"us-gaap:IncomeLossFromEquityMethodInvestments|USD": [
+"2025-07-01",
+"2026-06-30",
+-134592,
+"20-F",
+"2026-11-16",
+1
+],
+"us-gaap:NetIncomeLossAttributableToNoncontrollingInterest|USD": [
+"2025-07-01",
+"2026-06-30",
+-46150,
+"20-F",
+"2026-11-16",
+1
+],
+"us-gaap:ProfitLoss|USD": [
+"2025-07-01",
+"2026-06-30",
+-26154938,
+"20-F",
+"2026-11-16",
+3
+],
+"us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsNonvestedNumber|shares": [
+null,
+"2025-06-30",
+735000,
+"20-F",
+"2026-11-16",
+1
+],
+"us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsNonvestedWeightedAverageGrantDateFairValue|USD/shares": [
+null,
+"2025-06-30",
+5.58,
+"20-F",
+"2026-11-16",
+1
+],
+"us-gaap:ShorttermDebtAverageOutstandingAmount|USD": [
+"2025-07-01",
+"2026-06-30",
+200000,
+"20-F",
+"2026-11-16",
+1
+],
+"us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest|USD": [
+null,
+"2026-06-30",
+-5586052,
+"20-F",
+"2026-11-16",
+4
+]
+},
+"dei_forms": []
+}

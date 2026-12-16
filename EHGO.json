@@ -1,0 +1,856 @@
+{
+"t": "EHGO",
+"cik": 1879754,
+"name": "EShallGo Inc.",
+"tags": {
+"us-gaap:AccruedLiabilitiesAndOtherLiabilities|USD": [
+null,
+"2026-03-31",
+196734,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:AccruedLiabilitiesCurrent|USD": [
+null,
+"2026-03-31",
+196734,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment|USD": [
+null,
+"2026-03-31",
+1754830,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:AdditionalPaidInCapital|USD": [
+null,
+"2026-03-31",
+22984723,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:CashAndCashEquivalentsAtCarryingValue|USD": [
+null,
+"2026-03-31",
+3777382,
+"20-F",
+"2026-07-31",
+10
+],
+"us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents|USD": [
+null,
+"2026-03-31",
+3777527,
+"20-F",
+"2026-07-31",
+16
+],
+"us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect|USD": [
+"2025-04-01",
+"2026-03-31",
+-3822911,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:ContractWithCustomerLiabilityRevenueRecognized|USD": [
+"2025-04-01",
+"2026-03-31",
+297021,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:CostOfRevenue|USD": [
+"2025-04-01",
+"2026-03-31",
+13847920,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:DebtInstrumentFaceAmount|CNY": [
+null,
+"2025-01-08",
+1000000,
+"20-F",
+"2025-08-14",
+3
+],
+"us-gaap:DebtInstrumentFaceAmount|USD": [
+null,
+"2025-01-08",
+137781,
+"20-F",
+"2025-08-14",
+3
+],
+"us-gaap:DeferredIncomeTaxLiabilities|USD": [
+null,
+"2026-03-31",
+20495,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:DeferredTaxAssetsLiabilitiesNet|USD": [
+null,
+"2026-03-31",
+6989,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:DeferredTaxLiabilities|USD": [
+null,
+"2026-03-31",
+7709,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:DeferredTaxLiabilitiesLeasingArrangements|USD": [
+null,
+"2026-03-31",
+5796,
+"20-F",
+"2026-07-31",
+5
+],
+"us-gaap:DepreciationDepletionAndAmortization|USD": [
+"2025-04-01",
+"2026-03-31",
+272275,
+"20-F",
+"2026-07-31",
+11
+],
+"us-gaap:EarningsPerShareBasic|USD/shares": [
+"2025-04-01",
+"2026-03-31",
+-5.39,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:EarningsPerShareDiluted|USD/shares": [
+"2025-04-01",
+"2026-03-31",
+-5.39,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations|USD": [
+"2025-04-01",
+"2026-03-31",
+194683,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:GainLossOnSaleOfPropertyPlantEquipment|USD": [
+"2025-04-01",
+"2026-03-31",
+6230,
+"20-F",
+"2026-07-31",
+9
+],
+"us-gaap:GrossProfit|USD": [
+"2025-04-01",
+"2026-03-31",
+2471003,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities|USD": [
+"2025-04-01",
+"2026-03-31",
+-42177,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:IncreaseDecreaseInEmployeeRelatedLiabilities|USD": [
+"2025-04-01",
+"2026-03-31",
+104651,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:IncreaseDecreaseInOtherNoncurrentLiabilities|USD": [
+"2021-04-01",
+"2022-03-31",
+7104,
+"20-F/A",
+"2024-12-16",
+2
+],
+"us-gaap:Liabilities|USD": [
+null,
+"2026-03-31",
+6262052,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:LiabilitiesAndStockholdersEquity|USD": [
+null,
+"2026-03-31",
+20751381,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:LiabilitiesCurrent|USD": [
+null,
+"2026-03-31",
+6055139,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:LiabilitiesNoncurrent|USD": [
+null,
+"2026-03-31",
+206913,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:NetCashProvidedByUsedInFinancingActivities|USD": [
+"2025-04-01",
+"2026-03-31",
+259212,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:NetCashProvidedByUsedInInvestingActivities|USD": [
+"2025-04-01",
+"2026-03-31",
+1398205,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:NetCashProvidedByUsedInOperatingActivities|USD": [
+"2025-04-01",
+"2026-03-31",
+-5675011,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:NetIncomeLoss|USD": [
+"2025-04-01",
+"2026-03-31",
+-11322916,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:NetIncomeLossAttributableToNoncontrollingInterest|USD": [
+"2025-04-01",
+"2026-03-31",
+-735570,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:OperatingExpenses|USD": [
+"2025-04-01",
+"2026-03-31",
+14461027,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:OperatingIncomeLoss|USD": [
+"2025-04-01",
+"2026-03-31",
+-11990024,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:OperatingLeaseRightOfUseAssetAmortizationExpense|USD": [
+"2025-04-01",
+"2026-03-31",
+169897,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:OtherAccruedLiabilitiesCurrent|USD": [
+null,
+"2026-03-31",
+17711,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:OtherLiabilitiesCurrent|USD": [
+null,
+"2026-03-31",
+439912,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:OtherLiabilitiesNoncurrent|USD": [
+null,
+"2024-03-31",
+6313,
+"20-F/A",
+"2024-12-16",
+4
+],
+"us-gaap:PaymentsToAcquireNotesReceivable|USD": [
+"2023-04-01",
+"2024-03-31",
+1170183,
+"20-F/A",
+"2024-12-16",
+2
+],
+"us-gaap:PaymentsToAcquirePropertyPlantAndEquipment|USD": [
+"2025-04-01",
+"2026-03-31",
+137533,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:ProceedsFromCollectionOfNotesReceivable|USD": [
+"2025-04-01",
+"2026-03-31",
+183086,
+"20-F",
+"2026-07-31",
+4
+],
+"us-gaap:ProceedsFromContributedCapital|USD": [
+"2025-04-01",
+"2026-03-31",
+12325,
+"20-F",
+"2026-07-31",
+5
+],
+"us-gaap:ProceedsFromRepaymentsOfRelatedPartyDebt|USD": [
+"2025-04-01",
+"2026-03-31",
+241976,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:ProceedsFromSaleOfPropertyPlantAndEquipment|USD": [
+"2025-04-01",
+"2026-03-31",
+7040,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:ProceedsFromShortTermDebt|USD": [
+"2025-04-01",
+"2026-03-31",
+174588,
+"20-F",
+"2026-07-31",
+10
+],
+"us-gaap:ProfitLoss|USD": [
+"2025-04-01",
+"2026-03-31",
+-12058486,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:PropertyPlantAndEquipmentGross|USD": [
+null,
+"2025-03-31",
+1810103,
+"20-F",
+"2025-08-14",
+6
+],
+"us-gaap:PropertyPlantAndEquipmentNet|USD": [
+null,
+"2026-03-31",
+399903,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:PropertySubjectToOrAvailableForOperatingLeaseAccumulatedDepreciation|USD": [
+null,
+"2026-03-31",
+1102679,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:RepaymentsOfShortTermDebt|USD": [
+"2025-04-01",
+"2026-03-31",
+140797,
+"20-F",
+"2026-07-31",
+6
+],
+"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax|USD": [
+"2025-04-01",
+"2026-03-31",
+14513689,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:Revenues|USD": [
+"2025-04-01",
+"2026-03-31",
+16318923,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceived|USD": [
+null,
+"2026-03-31",
+123215,
+"20-F",
+"2026-07-31",
+4
+],
+"us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedFourYears|USD": [
+null,
+"2026-03-31",
+839,
+"20-F",
+"2026-07-31",
+4
+],
+"us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedNextTwelveMonths|USD": [
+null,
+"2026-03-31",
+64589,
+"20-F",
+"2026-07-31",
+4
+],
+"us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedThreeYears|USD": [
+null,
+"2026-03-31",
+9195,
+"20-F",
+"2026-07-31",
+4
+],
+"us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedTwoYears|USD": [
+null,
+"2026-03-31",
+48332,
+"20-F",
+"2026-07-31",
+4
+],
+"us-gaap:SalesTypeLeaseInterestIncome|USD": [
+"2025-04-01",
+"2026-03-31",
+5399,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:SalesTypeLeaseLeaseReceivable|USD": [
+null,
+"2026-03-31",
+123215,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:SalesTypeLeaseNetInvestmentInLease|USD": [
+null,
+"2026-03-31",
+117894,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:SalesTypeLeaseNetInvestmentInLeaseAfterAllowanceForCreditLoss|USD": [
+null,
+"2026-03-31",
+99734,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:SalesTypeLeaseNetInvestmentInLeaseAfterAllowanceForCreditLossCurrent|USD": [
+null,
+"2026-03-31",
+58657,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:SalesTypeLeaseNetInvestmentInLeaseAfterAllowanceForCreditLossNoncurrent|USD": [
+null,
+"2026-03-31",
+41077,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:SalesTypeLeaseNetInvestmentInLeaseAllowanceForCreditLoss|USD": [
+null,
+"2026-03-31",
+18160,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:SalesTypeLeaseRevenue|USD": [
+"2025-04-01",
+"2026-03-31",
+67154,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:SalesTypeLeaseSellingProfitLoss|USD": [
+"2025-04-01",
+"2026-03-31",
+16000,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:ShortTermBorrowings|USD": [
+null,
+"2023-03-31",
+145603,
+"20-F/A",
+"2024-12-16",
+2
+],
+"us-gaap:ShortTermDebtPercentageBearingFixedInterestRate|pure": [
+null,
+"2025-01-08",
+0.0327,
+"20-F",
+"2025-08-14",
+3
+],
+"us-gaap:StatutoryAccountingPracticesStatutoryCapitalAndSurplusBalance|USD": [
+null,
+"2026-03-31",
+647101,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:StockholdersEquity|USD": [
+null,
+"2026-03-31",
+8833834,
+"20-F",
+"2026-07-31",
+8
+],
+"us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest|USD": [
+null,
+"2026-03-31",
+14489329,
+"20-F",
+"2026-07-31",
+16
+],
+"us-gaap:WeightedAverageNumberDilutedSharesOutstandingAdjustment|shares": [
+"2025-04-01",
+"2026-03-31",
+0,
+"20-F",
+"2026-07-31",
+9
+],
+"us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding|shares": [
+"2025-04-01",
+"2026-03-31",
+2099292,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:WeightedAverageNumberOfSharesOutstandingBasic|shares": [
+"2025-04-01",
+"2026-03-31",
+2099292,
+"20-F",
+"2026-07-31",
+12
+],
+"us-gaap:AdjustmentsToAdditionalPaidInCapitalSharebasedCompensationRequisiteServicePeriodRecognitionValue|USD": [
+"2024-04-01",
+"2025-03-31",
+3643333,
+"20-F",
+"2025-08-14",
+1
+],
+"us-gaap:AmortizationOfFinancingCosts|USD": [
+"2025-04-01",
+"2026-03-31",
+562330,
+"20-F",
+"2026-07-31",
+4
+],
+"us-gaap:EmployeeRelatedLiabilitiesCurrent|USD": [
+null,
+"2026-03-31",
+8620,
+"20-F",
+"2026-07-31",
+4
+],
+"us-gaap:GainsLossesOnRestructuringOfDebt|USD": [
+"2025-04-01",
+"2026-03-31",
+0,
+"20-F",
+"2026-07-31",
+4
+],
+"us-gaap:NoncontrollingInterestIncreaseFromSubsidiaryEquityIssuance|USD": [
+"2025-04-01",
+"2026-03-31",
+12325,
+"20-F",
+"2026-07-31",
+3
+],
+"us-gaap:ProceedsFromConvertibleDebt|USD": [
+"2025-04-01",
+"2026-03-31",
+0,
+"20-F",
+"2026-07-31",
+4
+],
+"us-gaap:RestrictedCashCurrent|USD": [
+null,
+"2026-03-31",
+145,
+"20-F",
+"2026-07-31",
+4
+],
+"us-gaap:ShortTermBankLoansAndNotesPayable|USD": [
+null,
+"2026-03-31",
+179611,
+"20-F",
+"2026-07-31",
+3
+],
+"us-gaap:ShortTermNonBankLoansAndNotesPayable|USD": [
+null,
+"2026-03-31",
+279019,
+"20-F",
+"2026-07-31",
+3
+],
+"us-gaap:CashAndCashEquivalentsAtCarryingValueIncludingDiscontinuedOperations|USD": [
+null,
+"2026-03-31",
+7600438,
+"20-F",
+"2026-07-31",
+3
+],
+"us-gaap:PropertyPlantAndEquipmentExcludingLessorAssetUnderOperatingLeaseBeforeAccumulatedDepreciation|USD": [
+null,
+"2026-03-31",
+2154733,
+"20-F",
+"2026-07-31",
+2
+],
+"us-gaap:RestrictedCash|USD": [
+null,
+"2026-03-31",
+138,
+"20-F",
+"2026-07-31",
+3
+],
+"us-gaap:RestrictedCashAndCashEquivalentsAtCarryingValue|USD": [
+null,
+"2026-03-31",
+7600300,
+"20-F",
+"2026-07-31",
+3
+],
+"us-gaap:CashEquivalentsAtCarryingValue|USD": [
+null,
+"2026-03-31",
+3777382,
+"20-F",
+"2026-07-31",
+3
+],
+"us-gaap:OtherDepreciationAndAmortization|USD": [
+"2025-04-01",
+"2026-03-31",
+265634,
+"20-F",
+"2026-07-31",
+3
+],
+"us-gaap:AmortizationOfIntangibleAssets|USD": [
+"2025-04-01",
+"2026-03-31",
+6641,
+"20-F",
+"2026-07-31",
+3
+],
+"us-gaap:CashFDICInsuredAmount|USD": [
+null,
+"2026-03-31",
+250000,
+"20-F",
+"2026-07-31",
+1
+],
+"us-gaap:FiniteLivedIntangibleAssetsAccumulatedAmortization|USD": [
+null,
+"2026-03-31",
+6832,
+"20-F",
+"2026-07-31",
+2
+],
+"us-gaap:FiniteLivedIntangibleAssetsAmortizationExpenseNextTwelveMonths|USD": [
+null,
+"2026-03-31",
+16398,
+"20-F",
+"2026-07-31",
+1
+],
+"us-gaap:FiniteLivedIntangibleAssetsAmortizationExpenseYearFive|USD": [
+null,
+"2026-03-31",
+9564,
+"20-F",
+"2026-07-31",
+1
+],
+"us-gaap:FiniteLivedIntangibleAssetsAmortizationExpenseYearFour|USD": [
+null,
+"2026-03-31",
+16398,
+"20-F",
+"2026-07-31",
+1
+],
+"us-gaap:FiniteLivedIntangibleAssetsAmortizationExpenseYearThree|USD": [
+null,
+"2026-03-31",
+16398,
+"20-F",
+"2026-07-31",
+1
+],
+"us-gaap:FiniteLivedIntangibleAssetsAmortizationExpenseYearTwo|USD": [
+null,
+"2026-03-31",
+16398,
+"20-F",
+"2026-07-31",
+1
+],
+"us-gaap:LongTermDebtNoncurrent|USD": [
+null,
+"2026-03-31",
+21781,
+"20-F",
+"2026-07-31",
+2
+],
+"us-gaap:NotesPayable|USD": [
+null,
+"2026-03-31",
+1314864,
+"20-F",
+"2026-07-31",
+2
+],
+"us-gaap:PartnersCapital|USD": [
+null,
+"2026-03-31",
+13503916,
+"20-F",
+"2026-07-31",
+1
+],
+"us-gaap:ProceedsFromIssuanceOfOtherLongTermDebt|USD": [
+"2025-04-01",
+"2026-03-31",
+21120,
+"20-F",
+"2026-07-31",
+3
+],
+"us-gaap:ProceedsFromNotesPayable|USD": [
+"2025-04-01",
+"2026-03-31",
+1300000,
+"20-F",
+"2026-07-31",
+3
+],
+"us-gaap:RepaymentsOfConvertibleDebt|USD": [
+"2025-04-01",
+"2026-03-31",
+1350000,
+"20-F",
+"2026-07-31",
+3
+],
+"us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax|USD": [
+"2025-04-01",
+"2026-03-31",
+16318923,
+"20-F",
+"2026-07-31",
+3
+],
+"us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedFiveYears|USD": [
+null,
+"2026-03-31",
+260,
+"20-F",
+"2026-07-31",
+1
+]
+},
+"dei_forms": []
+}

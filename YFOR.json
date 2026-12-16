@@ -1,0 +1,637 @@
+{
+"t": "YFOR",
+"cik": 1985337,
+"name": "YY Group Holding Ltd.",
+"tags": {
+"dei:EntityCommonStockSharesOutstanding|shares": [
+null,
+"2023-12-31",
+33300000,
+"20-F",
+"2024-05-14",
+1
+],
+"ifrs-full:AdjustedWeightedAverageShares|shares": [
+"2024-01-01",
+"2024-12-31",
+33796259,
+"20-F",
+"2025-04-08",
+5
+],
+"ifrs-full:AdjustmentsForGainLossOnDisposalsPropertyPlantAndEquipment|USD": [
+"2022-01-01",
+"2022-12-31",
+-48395,
+"20-F",
+"2025-04-08",
+2
+],
+"ifrs-full:AdjustmentsForIncreaseDecreaseInOtherLiabilities|USD": [
+"2024-01-01",
+"2024-12-31",
+719915,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:AdjustmentsForReconcileProfitLoss|USD": [
+"2024-01-01",
+"2024-12-31",
+1418463,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:AmountsRemovedFromEquityAndIncludedInCarryingAmountOfNonfinancialAssetLiabilityWhoseAcquisitionOrIncurrenceWasHedgedHighlyProbableForecastTransactionBeforeTax|USD": [
+"2023-01-01",
+"2023-12-31",
+2139575,
+"20-F",
+"2024-05-14",
+2
+],
+"ifrs-full:Borrowings|USD": [
+null,
+"2024-12-31",
+4606083,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:CapitalReserve|USD": [
+null,
+"2024-12-31",
+5162803,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:Cash|USD": [
+null,
+"2024-12-31",
+836907,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:CashAndCashEquivalents|USD": [
+null,
+"2024-12-31",
+836907,
+"20-F",
+"2025-04-08",
+8
+],
+"ifrs-full:CashAndCashEquivalentsClassifiedAsPartOfDisposalGroupHeldForSale|USD": [
+null,
+"2023-12-31",
+467235,
+"20-F",
+"2024-05-14",
+2
+],
+"ifrs-full:CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition|USD": [
+null,
+"2024-12-31",
+836907,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:CashFlowsFromUsedInFinancingActivities|USD": [
+"2024-01-01",
+"2024-12-31",
+2079210,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:CashFlowsFromUsedInInvestingActivities|USD": [
+"2024-01-01",
+"2024-12-31",
+-101245,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:CashFlowsFromUsedInOperatingActivities|USD": [
+"2024-01-01",
+"2024-12-31",
+-1501880,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:CashFlowsFromUsedInOperations|USD": [
+"2024-01-01",
+"2024-12-31",
+-1050983,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:CashRepaymentsOfAdvancesAndLoansFromRelatedParties|USD": [
+"2024-01-01",
+"2024-12-31",
+211102,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:CostOfSales|USD": [
+"2024-01-01",
+"2024-12-31",
+35844936,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:CurrentLeaseLiabilities|USD": [
+null,
+"2024-12-31",
+226707,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:CurrentLiabilities|USD": [
+null,
+"2024-12-31",
+7959692,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:CurrentPortionOfLongtermBorrowings|USD": [
+null,
+"2024-12-31",
+3429321,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:DepreciationExpense|USD": [
+"2024-01-01",
+"2024-12-31",
+134308,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:DepreciationPropertyPlantAndEquipment|USD": [
+"2024-01-01",
+"2024-12-31",
+134308,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:DepreciationRightofuseAssets|USD": [
+"2024-01-01",
+"2024-12-31",
+237209,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:DividendsPaid|USD": [
+"2021-01-01",
+"2021-12-31",
+722745,
+"20-F",
+"2024-05-14",
+1
+],
+"ifrs-full:EffectOfExchangeRateChangesOnCashAndCashEquivalents|USD": [
+"2024-01-01",
+"2024-12-31",
+-106413,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:Equity|USD": [
+null,
+"2024-12-31",
+6194575,
+"20-F",
+"2025-04-08",
+8
+],
+"ifrs-full:EquityAndLiabilities|USD": [
+null,
+"2024-12-31",
+15369392,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:EquityAttributableToOwnersOfParent|USD": [
+null,
+"2024-12-31",
+6151241,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:GrossLeaseLiabilities|USD": [
+null,
+"2023-12-31",
+4405075,
+"20-F",
+"2024-05-14",
+1
+],
+"ifrs-full:GrossProfit|USD": [
+"2024-01-01",
+"2024-12-31",
+5258453,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:IncreaseDecreaseInCashAndCashEquivalents|USD": [
+"2024-01-01",
+"2024-12-31",
+369672,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:IncreaseDecreaseThroughFinancingCashFlowsLiabilitiesArisingFromFinancingActivities|USD": [
+"2023-01-01",
+"2023-12-31",
+113493,
+"20-F",
+"2024-05-14",
+3
+],
+"ifrs-full:InterestExpenseOnDebtInstrumentsIssued|USD": [
+"2023-01-01",
+"2023-12-31",
+9870,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:InterestExpenseOnLeaseLiabilities|USD": [
+"2024-01-01",
+"2024-12-31",
+67702,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:InterestExpenseOnOtherFinancialLiabilities|USD": [
+"2023-01-01",
+"2023-12-31",
+99991,
+"20-F",
+"2024-05-14",
+3
+],
+"ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod|USD": [
+"2023-01-01",
+"2023-12-31",
+59559,
+"20-F",
+"2024-05-14",
+1
+],
+"ifrs-full:IssuedCapital|USD": [
+null,
+"2024-12-31",
+5280406,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:IssueOfEquity|USD": [
+"2024-01-01",
+"2024-12-31",
+4500000,
+"20-F",
+"2025-04-08",
+2
+],
+"ifrs-full:LeaseLiabilities|USD": [
+null,
+"2023-12-31",
+4321481,
+"20-F",
+"2024-05-14",
+1
+],
+"ifrs-full:Liabilities|USD": [
+null,
+"2024-12-31",
+9174817,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:LongtermBorrowings|USD": [
+null,
+"2024-12-31",
+144365,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:LossesOnDisposalsOfPropertyPlantAndEquipment|USD": [
+"2022-01-01",
+"2022-12-31",
+48395,
+"20-F",
+"2025-04-08",
+2
+],
+"ifrs-full:NoncurrentLeaseLiabilities|USD": [
+null,
+"2024-12-31",
+985879,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:NoncurrentLiabilities|USD": [
+null,
+"2024-12-31",
+1215125,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:NoncurrentPortionOfOtherNoncurrentBorrowings|USD": [
+null,
+"2024-12-31",
+144365,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:NumberOfSharesIssued|shares": [
+null,
+"2023-02-28",
+1911170,
+"20-F",
+"2024-05-14",
+1
+],
+"ifrs-full:OtherOperatingIncomeExpense|USD": [
+"2024-01-01",
+"2024-12-31",
+-34557,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:OtherRevenue|USD": [
+"2024-01-01",
+"2024-12-31",
+55940,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities|USD": [
+"2024-01-01",
+"2024-12-31",
+269292,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:PercentageOfEntitysRevenue|pure": [
+"2024-01-01",
+"2024-12-31",
+0.1,
+"20-F",
+"2025-04-08",
+2
+],
+"ifrs-full:ProceedsFromIssueOfOrdinaryShares|USD": [
+"2022-01-01",
+"2022-12-31",
+212450,
+"20-F",
+"2024-05-14",
+1
+],
+"ifrs-full:ProceedsFromIssuingShares|USD": [
+"2024-01-01",
+"2024-12-31",
+3922650,
+"20-F",
+"2025-04-08",
+3
+],
+"ifrs-full:ProfitLoss|USD": [
+"2024-01-01",
+"2024-12-31",
+-4844498,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:ProfitLossAttributableToNoncontrollingInterests|USD": [
+"2024-01-01",
+"2024-12-31",
+-6733,
+"20-F",
+"2025-04-08",
+5
+],
+"ifrs-full:ProfitLossAttributableToOwnersOfParent|USD": [
+"2024-01-01",
+"2024-12-31",
+-4837765,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:ProfitLossBeforeTax|USD": [
+"2024-01-01",
+"2024-12-31",
+-4568584,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:ProfitLossFromOperatingActivities|USD": [
+"2024-01-01",
+"2024-12-31",
+-4137149,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:PropertyPlantAndEquipment|USD": [
+null,
+"2024-12-31",
+326756,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities|USD": [
+"2024-01-01",
+"2024-12-31",
+101245,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:RepaymentsOfBorrowingsClassifiedAsFinancingActivities|USD": [
+"2024-01-01",
+"2024-12-31",
+707046,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:Revenue|USD": [
+"2024-01-01",
+"2024-12-31",
+41103389,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:RevenueAndOperatingIncome|USD": [
+"2024-01-01",
+"2024-12-31",
+544080,
+"20-F",
+"2025-04-08",
+3
+],
+"ifrs-full:RevenueFromGovernmentGrants|USD": [
+"2024-01-01",
+"2024-12-31",
+852843,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:RevenueFromSaleOfGoodsRelatedPartyTransactions|USD": [
+"2022-01-01",
+"2022-12-31",
+60351,
+"20-F",
+"2024-05-14",
+1
+],
+"ifrs-full:SalesAndMarketingExpense|USD": [
+"2024-01-01",
+"2024-12-31",
+710210,
+"20-F",
+"2025-04-08",
+6
+],
+"ifrs-full:ShorttermBorrowings|USD": [
+null,
+"2024-12-31",
+3202614,
+"20-F",
+"2025-04-08",
+4
+],
+"ifrs-full:WeightedAverageShares|shares": [
+"2024-01-01",
+"2024-12-31",
+33796259,
+"20-F",
+"2025-04-08",
+5
+],
+"ifrs-full:CashAdvancesAndLoansFromRelatedParties|USD": [
+"2024-01-01",
+"2024-12-31",
+485812,
+"20-F",
+"2025-04-08",
+1
+],
+"ifrs-full:CashAndCashEquivalentsRecognisedAsOfAcquisitionDate|USD": [
+null,
+"2025-01-21",
+816000,
+"20-F",
+"2025-04-08",
+1
+],
+"ifrs-full:CashEquivalents|USD": [
+null,
+"2024-12-31",
+367566,
+"20-F",
+"2025-04-08",
+1
+],
+"ifrs-full:CashTransferred|USD": [
+null,
+"2025-01-21",
+599868,
+"20-F",
+"2025-04-08",
+1
+],
+"ifrs-full:DeferredTaxLiabilities|USD": [
+null,
+"2024-12-31",
+38363,
+"20-F",
+"2025-04-08",
+1
+],
+"ifrs-full:DividendsPayable|USD": [
+null,
+"2024-12-31",
+500000,
+"20-F",
+"2025-04-08",
+1
+],
+"ifrs-full:FinancialLiabilities|USD": [
+null,
+"2024-12-31",
+6385600,
+"20-F",
+"2025-04-08",
+1
+],
+"ifrs-full:OtherFinancialLiabilities|USD": [
+null,
+"2024-12-31",
+6704600,
+"20-F",
+"2025-04-08",
+1
+],
+"ifrs-full:ReductionOfIssuedCapital|USD": [
+"2024-01-01",
+"2024-12-31",
+1298250,
+"20-F",
+"2025-04-08",
+1
+],
+"ifrs-full:TaxEffectOfRevenuesExemptFromTaxation2011|USD": [
+"2024-01-01",
+"2024-12-31",
+26048,
+"20-F",
+"2025-04-08",
+3
+]
+},
+"dei_forms": [
+[
+"20-F",
+2023
+]
+]
+}

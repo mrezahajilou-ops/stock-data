@@ -1,0 +1,529 @@
+{
+"t": "WFF",
+"cik": 1980210,
+"name": "WF Holding Ltd",
+"tags": {
+"dei:EntityCommonStockSharesOutstanding|shares": [
+null,
+"2025-12-31",
+5038018,
+"20-F",
+"2026-04-30",
+2
+],
+"us-gaap:AccruedLiabilitiesAndOtherLiabilities|USD": [
+null,
+"2025-12-31",
+518095,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment|USD": [
+null,
+"2025-12-31",
+1207982,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:AdditionalPaidInCapitalCommonStock|USD": [
+null,
+"2025-12-31",
+6547265,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:CashAndCashEquivalentsAtCarryingValue|USD": [
+null,
+"2025-12-31",
+2300759,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents|USD": [
+null,
+"2025-12-31",
+2300759,
+"20-F",
+"2026-04-30",
+8
+],
+"us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect|USD": [
+"2025-01-01",
+"2025-12-31",
+1110130,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:CommonStockSharesAuthorized|shares": [
+null,
+"2025-12-31",
+200000000,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:CommonStockSharesIssued|shares": [
+null,
+"2025-12-31",
+5038018,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:CommonStockSharesOutstanding|shares": [
+null,
+"2025-12-31",
+5038018,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:CostOfRevenue|USD": [
+"2025-01-01",
+"2025-12-31",
+5041795,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:DeferredIncomeTaxLiabilitiesNet|USD": [
+null,
+"2025-12-31",
+46703,
+"20-F",
+"2026-04-30",
+3
+],
+"us-gaap:DeferredTaxAssetsLiabilitiesNet|USD": [
+null,
+"2025-12-31",
+46124,
+"20-F",
+"2026-04-30",
+3
+],
+"us-gaap:DeferredTaxLiabilities|USD": [
+null,
+"2024-12-31",
+50718,
+"20-F",
+"2025-04-30",
+1
+],
+"us-gaap:DepreciationDepletionAndAmortization|USD": [
+"2025-01-01",
+"2025-12-31",
+160313,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:EarningsPerShareBasic|USD/shares": [
+"2025-01-01",
+"2025-12-31",
+-0.968,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:EarningsPerShareDiluted|USD/shares": [
+"2025-01-01",
+"2025-12-31",
+-0.968,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents|USD": [
+"2025-01-01",
+"2025-12-31",
+291214,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:FiniteLivedIntangibleAssetsAccumulatedAmortization|USD": [
+null,
+"2025-12-31",
+5625,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:GainLossOnSaleOfPropertyPlantEquipment|USD": [
+"2025-01-01",
+"2025-12-31",
+4857,
+"20-F",
+"2026-04-30",
+2
+],
+"us-gaap:GrossProfit|USD": [
+"2025-01-01",
+"2025-12-31",
+2362040,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities|USD": [
+"2025-01-01",
+"2025-12-31",
+115417,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:Liabilities|USD": [
+null,
+"2025-12-31",
+6638873,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:LiabilitiesAndStockholdersEquity|USD": [
+null,
+"2025-12-31",
+11389315,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:LiabilitiesCurrent|USD": [
+null,
+"2025-12-31",
+2049748,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:LiabilitiesNoncurrent|USD": [
+null,
+"2025-12-31",
+4589125,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:LongTermDebt|USD": [
+null,
+"2025-12-31",
+188689,
+"20-F",
+"2026-04-30",
+2
+],
+"us-gaap:LongTermDebtCurrent|USD": [
+null,
+"2025-12-31",
+28909,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalAfterYearFive|USD": [
+null,
+"2025-12-31",
+95483,
+"20-F",
+"2026-04-30",
+2
+],
+"us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths|USD": [
+null,
+"2025-12-31",
+28909,
+"20-F",
+"2026-04-30",
+2
+],
+"us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive|USD": [
+null,
+"2025-12-31",
+17103,
+"20-F",
+"2026-04-30",
+2
+],
+"us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour|USD": [
+null,
+"2025-12-31",
+16401,
+"20-F",
+"2026-04-30",
+2
+],
+"us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree|USD": [
+null,
+"2025-12-31",
+15711,
+"20-F",
+"2026-04-30",
+2
+],
+"us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo|USD": [
+null,
+"2025-12-31",
+15082,
+"20-F",
+"2026-04-30",
+2
+],
+"us-gaap:LongTermDebtNoncurrent|USD": [
+null,
+"2025-12-31",
+159780,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:NetCashProvidedByUsedInFinancingActivities|USD": [
+"2025-01-01",
+"2025-12-31",
+7026969,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:NetCashProvidedByUsedInInvestingActivities|USD": [
+"2025-01-01",
+"2025-12-31",
+-3771258,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:NetCashProvidedByUsedInOperatingActivities|USD": [
+"2025-01-01",
+"2025-12-31",
+-2436795,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:NetIncomeLoss|USD": [
+"2025-01-01",
+"2025-12-31",
+-4769726,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:OperatingIncomeLoss|USD": [
+"2025-01-01",
+"2025-12-31",
+-1517833,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:OperatingLeaseRightOfUseAssetAmortizationExpense|USD": [
+"2025-01-01",
+"2025-12-31",
+38115,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:PaymentsToAcquirePropertyPlantAndEquipment|USD": [
+"2025-01-01",
+"2025-12-31",
+281745,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:ProceedsFromSaleOfPropertyPlantAndEquipment|USD": [
+"2025-01-01",
+"2025-12-31",
+4857,
+"20-F",
+"2026-04-30",
+2
+],
+"us-gaap:PropertyPlantAndEquipmentGross|USD": [
+null,
+"2025-12-31",
+2452613,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:PropertyPlantAndEquipmentNet|USD": [
+null,
+"2025-12-31",
+1244631,
+"20-F",
+"2026-04-30",
+4
+],
+"us-gaap:RepaymentsOfShortTermDebt|USD": [
+"2025-01-01",
+"2025-12-31",
+66913,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:RestrictedCashCurrent|USD": [
+null,
+"2024-12-31",
+133897,
+"20-F",
+"2026-04-30",
+5
+],
+"us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax|USD": [
+"2025-01-01",
+"2025-12-31",
+7403835,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:RevenueRemainingPerformanceObligationPercentage|pure": [
+null,
+"2024-12-31",
+1,
+"20-F",
+"2025-04-30",
+3
+],
+"us-gaap:Revenues|USD": [
+"2025-01-01",
+"2025-12-31",
+7403835,
+"20-F",
+"2026-04-30",
+7
+],
+"us-gaap:ShortTermBorrowings|USD": [
+null,
+"2023-12-31",
+59151,
+"20-F",
+"2025-04-30",
+1
+],
+"us-gaap:StockholdersEquity|USD": [
+null,
+"2025-12-31",
+4750648,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:StockIssuedDuringPeriodSharesNewIssues|shares": [
+null,
+"2024-09-05",
+2,
+"20-F",
+"2025-04-30",
+2
+],
+"us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding|shares": [
+"2025-01-01",
+"2025-12-31",
+4927064,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:WeightedAverageNumberOfSharesOutstandingBasic|shares": [
+"2025-01-01",
+"2025-12-31",
+4927064,
+"20-F",
+"2026-04-30",
+6
+],
+"us-gaap:EquityMethodInvestments|USD": [
+null,
+"2025-12-31",
+4550000,
+"20-F",
+"2026-04-30",
+1
+],
+"us-gaap:IncomeLossFromEquityMethodInvestments|USD": [
+"2025-01-01",
+"2025-12-31",
+-7637,
+"20-F",
+"2026-04-30",
+1
+],
+"us-gaap:IncomeLossFromEquityMethodInvestmentsNetOfDividendsOrDistributions|USD": [
+"2025-01-01",
+"2025-12-31",
+-7637,
+"20-F",
+"2026-04-30",
+1
+],
+"us-gaap:NetIncomeLossAttributableToNoncontrollingInterest|USD": [
+"2025-01-01",
+"2025-12-31",
+19583,
+"20-F",
+"2026-04-30",
+1
+],
+"us-gaap:OtherLiabilitiesNoncurrent|USD": [
+null,
+"2025-12-31",
+4275561,
+"20-F",
+"2026-04-30",
+1
+],
+"us-gaap:PaymentsToAcquireEquityMethodInvestments|USD": [
+"2025-01-01",
+"2025-12-31",
+350000,
+"20-F",
+"2026-04-30",
+2
+],
+"us-gaap:ProfitLoss|USD": [
+"2025-01-01",
+"2025-12-31",
+-4750143,
+"20-F",
+"2026-04-30",
+3
+],
+"us-gaap:RestrictedCashAndInvestmentsCurrent|USD": [
+null,
+"2025-12-31",
+2300759,
+"20-F",
+"2026-04-30",
+3
+],
+"us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest|USD": [
+null,
+"2025-12-31",
+4750442,
+"20-F",
+"2026-04-30",
+4
+]
+},
+"dei_forms": [
+[
+"20-F",
+2024
+],
+[
+"20-F",
+2025
+]
+]
+}

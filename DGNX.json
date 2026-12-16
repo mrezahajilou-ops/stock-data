@@ -1,0 +1,433 @@
+{
+"t": "DGNX",
+"cik": 2010499,
+"name": "DIGINEX LIMITED",
+"tags": {
+"dei:EntityCommonStockSharesOutstanding|shares": [
+null,
+"2026-03-31",
+29130130,
+"20-F/A",
+"2026-11-25",
+5
+],
+"ifrs-full:AdjustedWeightedAverageShares|shares": [
+"2024-04-01",
+"2025-03-31",
+17526071,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:AdjustmentsForDepreciationExpense|USD": [
+"2023-04-01",
+"2024-03-31",
+3696,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:AdjustmentsForIncreaseDecreaseInContractLiabilities|USD": [
+"2024-04-01",
+"2025-03-31",
+182598,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:AdjustmentsForReconcileProfitLoss|USD": [
+"2024-04-01",
+"2025-03-31",
+-5258151,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:BorrowingsInterestRate|pure": [
+null,
+"2024-03-31",
+0.08,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:Cash|USD": [
+null,
+"2025-01-21",
+530019,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:CashAndCashEquivalents|USD": [
+null,
+"2025-03-31",
+3111141,
+"20-F/A",
+"2026-02-09",
+12
+],
+"ifrs-full:CashFlowsFromUsedInFinancingActivities|USD": [
+"2024-04-01",
+"2025-03-31",
+10715808,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:CashFlowsFromUsedInInvestingActivities|USD": [
+"2024-04-01",
+"2025-03-31",
+-10032,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:CashFlowsFromUsedInOperatingActivities|USD": [
+"2024-04-01",
+"2025-03-31",
+-7671255,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:CurrentAssetsLiabilities|USD": [
+null,
+"2025-03-31",
+4397682,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:CurrentContractLiabilities|USD": [
+null,
+"2025-03-31",
+505424,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:CurrentDebtInstrumentsIssued|USD": [
+null,
+"2024-03-31",
+100000,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:CurrentLeaseLiabilities|USD": [
+null,
+"2025-03-31",
+126808,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:CurrentLiabilities|USD": [
+null,
+"2025-03-31",
+1574345,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:CurrentTaxLiabilities|USD": [
+null,
+"2024-03-31",
+8917,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:DepreciationAndAmortisationExpense|USD": [
+"2024-04-01",
+"2025-03-31",
+125575,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:DepreciationPropertyPlantAndEquipment|USD": [
+"2023-04-01",
+"2024-03-31",
+3696,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:DividendPayables|USD": [
+null,
+"2025-03-31",
+0,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:Equity|USD": [
+null,
+"2025-03-31",
+4557950,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:FinancialLiabilitiesAtFairValue|USD": [
+null,
+"2024-03-31",
+13102000,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:GrossLeaseLiabilities|USD": [
+null,
+"2025-03-31",
+248728,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:IncreaseDecreaseInCashAndCashEquivalents|USD": [
+"2024-04-01",
+"2025-03-31",
+3034521,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:IncreaseDecreaseThroughChangesInFairValuesLiabilitiesArisingFromFinancingActivities|USD": [
+"2024-04-01",
+"2025-03-31",
+-3479154,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:InterestExpenseOnLeaseLiabilities|USD": [
+"2024-04-01",
+"2025-03-31",
+17236,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:IssuedCapital|USD": [
+null,
+"2025-03-31",
+1150,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:IssuedCapitalOrdinaryShares|USD": [
+null,
+"2025-01-27",
+9176277,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:LeaseLiabilities|USD": [
+null,
+"2025-03-31",
+237675,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:LiabilitiesArisingFromFinancingActivities|USD": [
+null,
+"2025-03-31",
+34579,
+"20-F/A",
+"2026-02-09",
+12
+],
+"ifrs-full:NetAssetsLiabilities|USD": [
+null,
+"2025-03-31",
+4557950,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:NoncurrentLeaseLiabilities|USD": [
+null,
+"2025-03-31",
+110867,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:NoncurrentLiabilities|USD": [
+null,
+"2025-03-31",
+110867,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:NotesAndDebenturesIssued|USD": [
+null,
+"2024-03-31",
+4090342,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:NumberOfSharesIssued|shares": [
+null,
+"2025-01-21",
+731707,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:NumberOfSharesOutstanding|shares": [
+null,
+"2025-01-27",
+2587500,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities|USD": [
+"2024-04-01",
+"2025-03-31",
+138962,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:ProceedsFromBorrowingsClassifiedAsFinancingActivities|USD": [
+"2023-04-01",
+"2024-03-31",
+100000,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:ProceedsFromCurrentBorrowings|USD": [
+null,
+"2025-01-21",
+530019,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:ProceedsFromIssueOfOrdinaryShares|USD": [
+"2024-04-01",
+"2025-03-31",
+10608750,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:ProceedsFromIssueOfPreferenceShares|USD": [
+null,
+"2025-01-27",
+1261969,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:ProceedsFromIssuingShares|USD": [
+"2024-04-01",
+"2025-03-31",
+50,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:ProfitLoss|USD": [
+"2024-04-01",
+"2025-03-31",
+-5212879,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:ProfitLossBeforeTax|USD": [
+"2024-04-01",
+"2025-03-31",
+-5212879,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:ProfitLossFromOperatingActivities|USD": [
+"2024-04-01",
+"2025-03-31",
+-8303912,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:RepaymentsOfBorrowingsClassifiedAsFinancingActivities|USD": [
+"2024-04-01",
+"2025-03-31",
+530019,
+"20-F/A",
+"2026-02-09",
+6
+],
+"ifrs-full:RestrictedCashAndCashEquivalents|USD": [
+null,
+"2025-03-31",
+399400,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:Revenue|USD": [
+"2024-04-01",
+"2025-03-31",
+2040602,
+"20-F/A",
+"2026-02-09",
+9
+],
+"ifrs-full:ShorttermBorrowings|USD": [
+null,
+"2024-03-31",
+1140931,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:TaxEffectOfRevenuesExemptFromTaxation2011|USD": [
+"2023-04-01",
+"2024-03-31",
+676665,
+"20-F/A",
+"2026-02-09",
+3
+],
+"ifrs-full:WeightedAverageShares|shares": [
+"2024-04-01",
+"2025-03-31",
+15664305,
+"20-F/A",
+"2026-02-09",
+9
+]
+},
+"dei_forms": [
+[
+"20-F",
+2025
+],
+[
+"20-F",
+2026
+],
+[
+"20-F/A",
+2025
+],
+[
+"20-F/A",
+2026
+]
+]
+}

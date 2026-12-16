@@ -1,1 +1,41 @@
-{"t": "KT", "what": "KT Corporation is South Korea's largest fixed-line and broadband operator and its second-largest mobile carrier, and it runs a growing cloud, data centre and media business.", "customers": "South Korean households and businesses on phone, broadband and television subscriptions.", "money": [["Mobile", "the largest part", "phone subscriptions"], ["Fixed line and broadband", "a large part", "internet, telephony and IPTV"], ["Cloud, data centre and other", "the rest", "enterprise IT, media, finance and property"]], "moat": "The national fixed-line network, built when KT was the state monopoly, which no competitor could replicate and which underpins broadband and enterprise services.", "rivals": ["SK Telecom|SKM", "LG Uplus", "Naver", "Kakao"], "risks": ["Korean telecom is saturated and tariffs are under political pressure", "Revenue has been roughly flat for five years", "Only four analysts cover the American listing"], "opportunities": ["9.2 times earnings and 4.6 times EBITDA with $817M of free cash flow", "Analysts see about 30% upside", "Its data centre and cloud business serves a country short of capacity and growing fast"], "watch": "Enterprise and cloud revenue growth against flat telecom revenue.", "updated": "2026-11"}
+{
+ "t": "KT",
+ "what": "KT is South Korea's largest fixed-line and broadband operator and one of its three mobile carriers, and it also runs IPTV, data centre, cloud, media, finance and property businesses. In the third quarter of 2026 revenue fell 1.8% to 7.00 trillion won and operating profit fell 6.1% to 505.3 billion won, because a customer compensation programme after a data breach lowered mobile revenue and a property development gain had lifted the year-earlier quarter; excluding that gain, operating profit rose 3.5%. Net income fell 17.5% to 367.3 billion won and EBITDA 5% to 1.43 trillion won. Mobile service revenue fell 3.9%, while 5G phones reached 83.5% of handset subscribers. KT paid a quarterly dividend of 600 won per share and kept its minimum dividend of 2,400 won for 2026; it plans six new data centres next year and more than one gigawatt of AI data centre capacity by 2031.",
+ "customers": "Korean households and mobile users, and companies and public bodies buying network, cloud, data centre and AI services.",
+ "money": [
+  [
+   "Mobile",
+   "a large part",
+   "phone subscriptions and mobile data"
+  ],
+  [
+   "Fixed line, broadband and IPTV",
+   "a large part",
+   "home internet, telephony and pay TV"
+  ],
+  [
+   "Enterprise, cloud, data centres and other",
+   "the rest",
+   "corporate IT, cloud and data centres, media, card and property businesses"
+  ]
+ ],
+ "moat": "Korea's most extensive fixed network and data centre footprint, plus spectrum shared by only three mobile carriers.",
+ "rivals": [
+  "SK Telecom|SKM",
+  "LG Uplus",
+  "Naver",
+  "Samsung SDS"
+ ],
+ "risks": [
+  "Korean telecom markets are saturated, and tariffs face political pressure",
+  "The data breach brought compensation costs and damaged customer trust",
+  "Building AI data centres requires heavy investment"
+ ],
+ "opportunities": [
+  "Demand for data centres and AI infrastructure in Korea is growing fast",
+  "A steady dividend and buybacks return cash to shareholders",
+  "Mobile revenue is recovering as the compensation programme ends"
+ ],
+ "watch": "Mobile service revenue, AI and data centre orders, and the operating margin.",
+ "updated": "2026-12"
+}

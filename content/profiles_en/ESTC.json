@@ -1,1 +1,41 @@
-{"t": "ESTC", "what": "Elastic makes Elasticsearch, the open-source search engine companies use to search their own data, and sells the hosted and enterprise versions used for log analysis, security monitoring and site search.", "customers": "Software engineering, security and operations teams at companies of every size.", "money": [["Elastic Cloud", "the growing part", "the hosted service on Amazon, Google and Microsoft clouds"], ["Self-managed and other subscriptions", "the rest", "software run on customers' own infrastructure"]], "moat": "Open-source adoption that puts Elasticsearch inside thousands of companies before anyone pays, with the paid tiers selling to teams already dependent on it.", "rivals": ["Splunk|CSCO", "Datadog|DDOG", "OpenSearch|AMZN", "MongoDB|MDB"], "risks": ["Amazon's OpenSearch fork competes with a free alternative", "Growth has slowed as customers optimise how much data they store", "19 times earnings looks cheap but reported profit includes a large one-off tax benefit"], "opportunities": ["A 21.1% net margin and $322M of free cash flow on $1.9B of revenue", "Revenue grew from $862M to $1.7B in four years with cloud growing fastest", "Analysts see about 39% upside, with 26 covering the stock, and vector search for AI applications is a new use"], "watch": "Elastic Cloud revenue growth and net expansion rate.", "updated": "2026-11"}
+{
+ "t": "ESTC",
+ "what": "Elastic develops Elasticsearch, a widely used open search engine, and sells cloud and self-managed versions of its platform for search, security monitoring, observability and AI applications that need to find relevant data quickly. In the second quarter of its fiscal year 2027, which ended on 31 October 2026, revenue rose 17% to $496 million, with subscription revenue up 17% to $465.2 million and Elastic Cloud revenue up 23% to $253.7 million; annual cloud commitments grew 30% to $203.4 million. Current remaining performance obligations, contracted revenue due within a year, rose 19% to $1.157 billion, and the company made an operating profit under GAAP. Adjusted earnings per share jumped 46.9% to $0.94. Elastic authorised a new $500 million share buyback, bought AI observability start-up HoneyHive and expects fiscal 2027 revenue of $2.000 billion to $2.008 billion.",
+ "customers": "Companies and public bodies that run search on their websites and apps, monitor their IT systems and defend against cyberattacks.",
+ "money": [
+  [
+   "Elastic Cloud",
+   "about half",
+   "the hosted platform on Amazon, Google and Microsoft clouds"
+  ],
+  [
+   "Self-managed subscriptions",
+   "about two fifths",
+   "software customers run in their own data centres or cloud accounts"
+  ],
+  [
+   "Services",
+   "the rest",
+   "consulting and training"
+  ]
+ ],
+ "moat": "Elasticsearch is built into countless applications, and its developer community and data platform make it costly to replace.",
+ "rivals": [
+  "Splunk (Cisco)|CSCO",
+  "Datadog|DDOG",
+  "Amazon OpenSearch|AMZN",
+  "MongoDB|MDB"
+ ],
+ "risks": [
+  "Amazon offers a free fork of its software, OpenSearch",
+  "Customers trimming data volumes can slow consumption-based cloud revenue",
+  "A stronger dollar reduces revenue reported from Europe"
+ ],
+ "opportunities": [
+  "AI applications need search over company data, which is Elastic's core strength",
+  "Security is its fastest-growing product line",
+  "Buybacks and rising margins add to earnings per share"
+ ],
+ "watch": "Cloud revenue growth, contracted revenue and the operating margin.",
+ "updated": "2026-12"
+}

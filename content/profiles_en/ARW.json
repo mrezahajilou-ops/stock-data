@@ -1,1 +1,36 @@
-{"t": "ARW", "what": "Arrow Electronics distributes electronic components. It buys chips, connectors and passive parts from manufacturers and sells them to the companies that build electronic products, and it also resells enterprise computing.", "customers": "Electronics manufacturers of every size, and the resellers who serve corporate IT buyers.", "money": [["Global Components", "the larger part", "semiconductors, passives and connectors"], ["Global Enterprise Computing Solutions", "the rest", "servers, storage and software sold through resellers"]], "moat": "Relationships with hundreds of component makers and tens of thousands of customers, plus the inventory and engineering support that smaller manufacturers cannot do without.", "rivals": ["Avnet|AVT", "TD Synnex|SNX", "Future Electronics", "Digi-Key"], "risks": ["A 1.8% net margin: distribution lives on volume", "Revenue fell from $37.1B to $27.9B in the component downturn before recovering", "$3.3B of debt against $307M of cash"], "opportunities": ["9.3 times earnings with $669M of free cash flow", "Revenue recovered to $30.9B last year and is $38.9B over the last twelve months", "Analysts see about 18% upside, and component inventories across the industry have largely normalised"], "watch": "Component segment sales growth and the book-to-bill ratio.", "updated": "2026-11"}
+{
+ "t": "ARW",
+ "what": "Arrow Electronics is one of the world's largest distributors of electronic components, buying chips, memory, connectors and passive parts from manufacturers and selling them, with design and supply-chain services, to the companies that build electronic products; it also resells enterprise computing, cloud and security products through IT partners. In the third quarter of 2026 sales reached a record $10.72 billion, up 39%, helped by higher prices in categories such as memory and by steady volumes in industrial, aerospace and defence markets. Global Components sales rose 43% to $7.94 billion and their operating income more than doubled to $413 million, while Enterprise Computing Solutions sales grew 29% to $2.78 billion. Net income attributable to shareholders almost tripled to $318 million from $109 million. Arrow bought back $93 million of shares and expects fourth-quarter sales of $11.55 billion to $12.15 billion.",
+ "customers": "Electronics manufacturers of every size in industrial, automotive, aerospace and defence, communications and computing markets, plus IT resellers and integrators.",
+ "money": [
+  [
+   "Global Components",
+   "about three quarters",
+   "semiconductors, memory, interconnect, passive and electromechanical parts"
+  ],
+  [
+   "Global Enterprise Computing Solutions",
+   "about a quarter",
+   "servers, storage, software, cloud and security products sold through IT partners"
+  ]
+ ],
+ "moat": "Scale, relationships with hundreds of suppliers and a vast customer base, and engineering and logistics services that small rivals cannot match.",
+ "rivals": [
+  "Avnet|AVT",
+  "TD Synnex|SNX",
+  "Future Electronics",
+  "Digi-Key"
+ ],
+ "risks": [
+  "Distribution margins are thin, so small price swings move profit a lot",
+  "Part of the recent growth came from higher memory prices, which can reverse",
+  "Customers can build up and run down inventory quickly, which makes demand cyclical"
+ ],
+ "opportunities": [
+  "AI data centres and defence spending lift demand for components and enterprise computing",
+  "Value-added services such as design support and supply-chain management earn higher margins",
+  "Strong cash flow funds share buybacks"
+ ],
+ "watch": "Component sales growth, the book-to-bill ratio and operating margins.",
+ "updated": "2026-12"
+}

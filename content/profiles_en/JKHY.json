@@ -1,1 +1,41 @@
-{"t": "JKHY", "what": "Jack Henry provides the core software that small and mid-sized American banks and credit unions run on: the systems that hold accounts, process transactions and connect to payment networks.", "customers": "Community banks and credit unions across the United States, on long-term processing contracts.", "money": [["Core", "the largest part", "account processing systems for banks and credit unions"], ["Payments", "a large part", "card processing, bill pay and real-time payments"], ["Complementary", "the rest", "digital banking, lending and fraud products"]], "moat": "Core banking contracts run five to seven years and a conversion is the riskiest project a small bank ever undertakes, so renewal rates are close to total.", "rivals": ["Fiserv|FISV", "FIS|FIS", "Temenos", "nCino|NCNO"], "risks": ["Community banks keep merging, which slowly reduces the number of customers", "23 times earnings for a business growing revenue in the high single digits", "Almost no cash on the balance sheet, though debt is also minimal at $78M"], "opportunities": ["A 19.8% net margin and $717M of free cash flow on $2.6B of revenue", "Revenue grew from $1.9B to $2.5B in four years, almost entirely recurring", "Real-time payments and digital banking sell into banks already paying for the core system"], "watch": "Core contract renewals and growth in the payments segment.", "updated": "2026-11"}
+{
+ "t": "JKHY",
+ "what": "Jack Henry provides the core software that small and mid-sized American banks and credit unions run on: the systems that hold accounts, process transactions and connect to payment networks, plus digital banking, card processing and fraud tools. In the first quarter of its 2027 financial year (to 30 September 2026) revenue rose 8.8% to about $702 million, or 7.2% on an adjusted basis, and earnings per share rose 15.6% to $2.28; it won nine banks over from competitors' core systems, more than double a year earlier, and raised the bottom of its revenue growth guidance for the year.",
+ "customers": "Community banks and credit unions across the United States, on long-term processing contracts.",
+ "money": [
+  [
+   "Core",
+   "the largest part",
+   "account processing systems for banks and credit unions"
+  ],
+  [
+   "Payments",
+   "a large part",
+   "card processing, bill pay and real-time payments"
+  ],
+  [
+   "Complementary",
+   "the rest",
+   "digital banking, lending and fraud products"
+  ]
+ ],
+ "moat": "Core banking contracts run five to seven years and a conversion is the riskiest project a small bank ever undertakes, so renewal rates are close to total.",
+ "rivals": [
+  "Fiserv|FISV",
+  "FIS|FIS",
+  "Temenos",
+  "nCino|NCNO"
+ ],
+ "risks": [
+  "Community banks keep merging, which slowly reduces the number of customers",
+  "Fiserv and FIS compete hard for the same banks and credit unions",
+  "Bank technology budgets can tighten when banks come under pressure"
+ ],
+ "opportunities": [
+  "Competitive core wins doubled from a year earlier, and most new clients also take its digital banking platform",
+  "Sales of its security products tripled as banks prepare for AI-driven threats",
+  "Revenue is almost entirely recurring, with hosting growing fastest"
+ ],
+ "watch": "Core wins and renewals, growth in hosting and payments, and the operating margin.",
+ "updated": "2026-12"
+}

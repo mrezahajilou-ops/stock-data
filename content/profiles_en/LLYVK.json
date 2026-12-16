@@ -1,31 +1,37 @@
 {
  "t": "LLYVK",
- "what": "Liberty Live Holdings is a holding company split off from Liberty Media in December 2025. Its main asset is about 69.6 million shares of Live Nation, the world's largest concert promoter and Ticketmaster owner; it also owns Quint, which sells official hospitality and travel packages for events such as Formula 1 races and golf tournaments.",
- "customers": "Shareholders get exposure to Live Nation; Quint sells premium event packages to fans and companies.",
+ "what": "Liberty Live Holdings is a holding company split off from Liberty Media in December 2025. Its main asset is about 69.6 million shares of Live Nation, roughly 30% of the world's largest concert promoter and owner of Ticketmaster; it also owns Quint, which sells official hospitality and travel packages for events such as Formula 1 races and golf tournaments. In the third quarter of 2026 Quint's revenue rose 71% to $106 million, helped by Formula 1, new events such as the World Cup and a calendar shift, and the company earned $334 million, mostly from gains on financial instruments and its $129 million share of Live Nation's profit. In April 2026 a US jury found that Live Nation and Ticketmaster held an illegal monopoly over big concert venues; a separate remedies phase, in which the states are asking for a sale of Ticketmaster, is expected to run into 2027.",
+ "customers": "Shareholders get indirect exposure to Live Nation; Quint sells premium event packages to fans and companies.",
  "money": [
   [
    "Live Nation stake",
    "the largest part of the value",
-   "About 69.6 million Live Nation shares, not consolidated in revenue"
+   "About 69.6 million Live Nation shares, counted through its share of Live Nation's profit rather than as revenue"
   ],
   [
    "Quint",
    "all reported revenue",
-   "Hospitality packages; revenue $382 million in 2025"
+   "Official hospitality and experience packages for Formula 1, golf, the World Cup and other events"
   ]
  ],
- "moat": "Its value comes from its large stake in Live Nation, which dominates concert promotion and ticketing.",
+ "moat": "Its value rests on a large stake in Live Nation, which dominates concert promotion and ticketing, plus Quint's official hospitality rights with major sports events.",
  "rivals": [
-  "Live Nation|LYV",
+  "CTS Eventim",
+  "AEG Presents",
   "Madison Square Garden Entertainment|MSGE",
-  "Sphere Entertainment|SPHR"
+  "TKO Group|TKO"
  ],
  "risks": [
   "The share price mainly follows Live Nation's stock",
-  "Live Nation faces a US antitrust case over Ticketmaster",
-  "The shares have usually traded at a discount to the value of the holdings",
-  "Debt at the holding company level"
+  "A US jury found Live Nation and Ticketmaster held an illegal monopoly, and states want the judge to force a sale of Ticketmaster",
+  "Live Nation's profit has been squeezed this year by cost inflation and legal charges",
+  "The shares have usually traded at a discount to the value of the holdings"
  ],
- "watch": "Live Nation's share price and antitrust case, the discount to asset value, and any deal to combine or simplify the structure.",
- "updated": "2026-12"
+ "watch": "The remedies decision in Live Nation's antitrust case, Live Nation's share price, Quint's growth and the discount to asset value.",
+ "updated": "2026-12",
+ "opportunities": [
+  "Quint is growing fast with motor racing and new events such as the World Cup",
+  "A simpler structure or a deal with Live Nation could narrow the discount to asset value",
+  "One share gives exposure to both Live Nation and premium event packages"
+ ]
 }

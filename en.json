@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "us-close-dec16",
+   "t": "2026-12-16T21:00:00Z",
+   "text": "US close: stocks rebound as $NVDA leads tech higher and chipmakers rally on hopes the US opens its chip market more to China; $AMD up 8%",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+  },
+  {
+   "id": "oil-up-2pct-tanker-attacks-dec16",
+   "t": "2026-12-16T19:30:00Z",
+   "text": "Oil settles sharply higher as Middle East hostilities threaten supply: Brent up 3.6% at $86.18, WTI up 3% at $78.34, recovering Tuesday's losses",
+   "src": "Bloomberg via Rigzone",
+   "url": "https://rigzone.com/news/oil_rises_on_oversold_signals_and_supply_risk-16-dec-2026-185333-article"
+  },
+  {
    "id": "us-afternoon-rally-dec16",
    "t": "2026-12-16T19:20:00Z",
    "text": "Afternoon: S&P 500 up 1.2%, Nasdaq up 1.6% and back in positive territory for 2026, Dow up 321 points (0.7%) as tech leads",
@@ -41,13 +55,6 @@
    "text": "Europe closes lower ahead of ECB and BoE decisions: DAX down 1.20% at 24,840.47, CAC 40 down 1.40% at 8,010.37, FTSE 100 down 1.09% at 10,489.02",
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/^STOXX50E/"
-  },
-  {
-   "id": "oil-up-2pct-tanker-attacks-dec16",
-   "t": "2026-12-16T16:12:00Z",
-   "text": "Oil jumps more than 2% on a surprise US crude draw and new tanker attacks in the Gulf: Brent up $2.08 (2.5%) to $85.25, WTI up $1.62 (2.1%) to $77.70",
-   "src": "Reuters",
-   "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-2-us-crude-stock-draw-middle-east-tanker-attacks"
   },
   {
    "id": "eia-crude-draw-dec16",
@@ -3774,5 +3781,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-16T19:30:32Z"
+ "updated": "2026-12-16T21:11:57Z"
 }

@@ -1,42 +1,48 @@
 {
  "t": "OLN",
- "what": "Olin makes chlor-alkali chemicals (chlorine, caustic soda and related products), epoxy resins and vinyl products, and owns Winchester, a leading US maker of ammunition.",
- "customers": "Chemical, water treatment and industrial companies, coatings and composites makers, and ammunition buyers including the US military.",
+ "what": "Olin makes chlorine, caustic soda and the vinyl intermediates and other chemicals built from them, and it is a major producer of epoxy resins. Its Winchester division makes ammunition for hunters, sport shooters, police and the military, and runs the U.S. Army’s Lake City ammunition plant.",
+ "customers": "Chemical, plastics, water-treatment, pulp and paper and coatings makers that buy chlorine, caustic soda and vinyl intermediates; wind-blade, electronics, construction and industrial manufacturers that use epoxy; and retailers, law enforcement agencies and the U.S. military that buy Winchester ammunition.",
  "money": [
   [
-   "Chlor alkali and vinyls",
-   "the largest part",
-   "Chlorine, caustic soda and related chemicals"
+   "Sales",
+   "$1.75 billion",
+   "Third quarter of 2026, up 2% from $1.71 billion"
   ],
   [
-   "Epoxy",
-   "smaller",
-   "Epoxy resins and materials"
+   "Net income",
+   "$14.4 million",
+   "Third quarter of 2026, or 13 cents a share, down from $42.8 million"
   ],
   [
-   "Winchester",
-   "large",
-   "Ammunition"
-  ],
-  [
-   "Revenue",
-   "$6.78 billion",
-   "Year 2025; net loss $101 million"
+   "Adjusted EBITDA",
+   "$191.4 million",
+   "Third quarter of 2026, down from $222.4 million"
   ]
  ],
- "moat": "One of the largest chlor-alkali producers and Winchester's long-standing brand.",
+ "moat": "Olin’s chlor-alkali plants are among the largest in North America, and it turns much of its own chlorine into epoxy, which lets it choose where each unit earns most. Winchester is one of the oldest names in ammunition and holds a long-term military contract. The edge has limits: chlorine, caustic soda and epoxy are commodities whose prices swing with global supply and demand.",
  "rivals": [
   "Westlake|WLK",
-  "Occidental (OxyChem)|OXY",
   "Dow|DOW",
-  "Chemours|CC"
+  "Shin-Etsu Chemical|SHECY"
  ],
  "risks": [
-  "Chemical prices are cyclical",
-  "Energy costs",
-  "Ammunition demand swings",
-  "Plant outages"
+  "Global chemical demand stayed weak, and Chlor Alkali Products and Vinyls segment earnings fell to $71.3 million from $127.6 million in the third quarter",
+  "Debt of about $3.4 billion is more than twice the market value",
+  "The Huntsman merger still has to close and be integrated, and the third quarter carried $13.7 million of merger-related costs",
+  "Epoxy demand in Europe remains weak, and the segment only just broke even in the third quarter"
  ],
- "watch": "Caustic soda prices, epoxy losses, Winchester demand and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "The all-stock merger with Huntsman targets more than $400 million of cost savings and integration benefits",
+  "Winchester sales rose 10.3% to $484.7 million and segment earnings rose to $33.8 million from $19.3 million",
+  "Epoxy moved to a small profit from a $32.2 million loss a year earlier on cost cuts and higher volumes"
+ ],
+ "watch": "Whether the Huntsman merger closes in the first quarter of 2027 as planned and whether chlor-alkali prices improve.",
+ "updated": "2026-12",
+ "view": [
+  "Olin’s third quarter of 2026 showed a split business. Sales rose 2% to $1.75 billion, but net income fell to $14.4 million, or 13 cents a share, from $42.8 million, or 37 cents, a year earlier, and adjusted EBITDA slipped to $191.4 million from $222.4 million. Chlor Alkali Products and Vinyls carried most of the decline: its sales fell to $850.8 million from $924.0 million and segment earnings to $71.3 million from $127.6 million amid weak global demand.",
+  "The other two businesses improved. Winchester sales rose 10.3% to $484.7 million on higher commercial ammunition sales and its earnings jumped to $33.8 million, while Epoxy turned a $32.2 million loss into a small profit through cost cuts and higher volumes. In June 2026 Olin agreed to an all-stock merger of equals with Huntsman, under which Huntsman holders receive 0.5476 Olin shares for each share and Olin holders would own about 54.5% of the renamed OlinHuntsman. Shareholders of both companies have approved it, and Olin expects it to close in the first quarter of 2027.",
+  "Mid-December 2026 found the shares near $13.49, a market value of about $1.5 billion. Trailing results show a loss, so there is no meaningful P/E; on expected earnings the multiple is about 39. Including about $3.4 billion of debt, enterprise value is about $4.7 billion, or 13.5 times trailing EBITDA. The shares trade at about 0.23 times sales, 6.9 times free cash flow and 0.89 times book value, with a dividend yield of nearly 6%."
+ ],
+ "bull": "The merger closes on time, the savings arrive and chlor-alkali prices improve.",
+ "bear": "Chemical demand stays weak, the merger is delayed and the debt load limits flexibility."
 }

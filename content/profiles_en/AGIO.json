@@ -1,36 +1,48 @@
 {
  "t": "AGIO",
- "what": "Agios Pharmaceuticals develops drugs for rare blood diseases. Its drug mitapivat, an activator of the pyruvate kinase enzyme, is approved in the US as Pyrukynd for pyruvate kinase deficiency and as Aqvesme for alpha- and beta-thalassemia. In May 2026 it asked the FDA for accelerated approval in sickle cell disease, based on the RISE UP trials.",
- "customers": "Hematologists treating patients with rare anemias.",
+ "what": "Agios Pharmaceuticals develops and sells medicines for rare blood diseases. Its drug mitapivat is sold as PYRUKYND for pyruvate kinase deficiency and, in Europe, for thalassemia, and as AQVESME for thalassemia in the United States, where it launched in late January 2026. The company is seeking U.S. approval of mitapivat for sickle cell disease and is developing tebapivat and AG-236.",
+ "customers": "Hematologists treating patients with thalassemia and pyruvate kinase deficiency, specialty pharmacies, and the insurers and health systems that pay for the drugs in the United States and Europe.",
  "money": [
   [
-   "Product sales",
-   "growing",
-   "Pyrukynd and Aqvesme"
+   "Mitapivat net revenue",
+   "$55.4 million",
+   "Third quarter of 2026, up from $12.9 million"
   ],
   [
-   "Revenue",
-   "$54 million",
-   "Year 2025; net loss $413 million (2024 profit came from selling a royalty)"
+   "Net loss",
+   "$65.0 million",
+   "Third quarter of 2026, narrowed from $103.4 million"
+  ],
+  [
+   "Cash and securities",
+   "$907.0 million",
+   "At 30 September 2026, down from $1.2 billion at the end of 2025"
   ]
  ],
- "moat": "First approved drugs in its class with patent protection.",
+ "moat": "Mitapivat was the first approved pyruvate kinase activator, and Agios has built a specialised commercial team for rare blood disorders. The moat rests on a single molecule, however, and other drugs and gene therapies compete for some of the same patients.",
  "rivals": [
-  "Vertex|VRTX",
   "Bristol Myers Squibb|BMY",
-  "Pfizer|PFE"
+  "Vertex Pharmaceuticals|VRTX",
+  "Novo Nordisk|NVO"
  ],
  "risks": [
-  "Launch success in thalassemia",
-  "The FDA decision in sickle cell disease: the Phase 3 trial met its hemoglobin goal but not its pain-crisis goal",
-  "Large spending",
-  "Safety monitoring requirements"
+  "The company still loses money: $65.0 million in the third quarter",
+  "AQVESME is prescribed under a REMS safety program, so only certified physicians can start patients on it",
+  "The FDA extended its review of mitapivat in sickle cell disease to 1 February 2027 after a major amendment on the REMS",
+  "Revenue depends on one molecule"
  ],
- "watch": "The Aqvesme launch, the FDA review in sickle cell disease and cash.",
- "updated": "2026-12",
  "opportunities": [
-  "A possible accelerated approval in sickle cell disease, a much larger patient group",
-  "Growing sales of Aqvesme in thalassemia",
-  "A confirmatory trial designed around reducing blood transfusions"
- ]
+  "Third-quarter mitapivat sales exceeded the company’s entire 2025 product revenue",
+  "A sickle cell disease approval would open a larger patient group than thalassemia",
+  "More than 100 research roles are being cut, with savings from 2027, toward a target of non-GAAP profitability in 2028"
+ ],
+ "watch": "The FDA’s 1 February 2027 goal date for sickle cell disease and the pace of AQVESME prescriptions.",
+ "updated": "2026-12",
+ "view": [
+  "Agios’ third quarter of 2026 showed its thalassemia launch taking hold. Worldwide mitapivat net revenue reached $55.4 million, more than four times the $12.9 million of a year earlier, with $48.7 million from the United States and $6.6 million from abroad. REMS-certified U.S. physicians wrote 177 AQVESME prescriptions with completed start forms in the quarter, bringing the total to 619 since launch.",
+  "Research and development spending fell to $73.5 million from $86.8 million, while selling, general and administrative costs rose to $56.5 million from $41.3 million to support the launch, and the net loss narrowed to $65.0 million from $103.4 million. The FDA moved its goal date for mitapivat in sickle cell disease from 1 November 2026 to 1 February 2027 after classifying the company’s REMS response as a major amendment. Agios plans to cut more than 100 research roles and is aiming for non-GAAP profitability in 2028.",
+  "Mid-December 2026 found the shares near $30.05, a market value of about $1.8 billion. The company is still loss-making, so there is no meaningful P/E. Cash, cash equivalents and marketable securities of $907.0 million at the end of September equal about half the market value, and the shares trade at about 12.8 times trailing revenue and 1.8 times book value."
+ ],
+ "bull": "Thalassemia sales keep climbing, the FDA approves mitapivat for sickle cell disease and costs fall.",
+ "bear": "Launch growth slows, the sickle cell decision disappoints and cash keeps shrinking."
 }

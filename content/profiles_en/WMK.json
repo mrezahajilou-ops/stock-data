@@ -1,37 +1,48 @@
 {
  "t": "WMK",
- "what": "Weis Markets runs about 200 supermarkets in Pennsylvania and nearby Mid-Atlantic states, with its own distribution centers, manufacturing for dairy and other products, and fuel stations. The Weis family controls the company.",
- "customers": "Shoppers in Pennsylvania, Maryland, New York, New Jersey, Delaware, Virginia and West Virginia.",
+ "what": "Weis Markets is a Mid-Atlantic supermarket chain founded in 1912 and based in Sunbury, Pennsylvania. Its stores sell groceries, fresh food and pharmacy products, many of them also sell fuel, and the company runs its own supply chain and food-manufacturing operations.",
+ "customers": "Shoppers in Pennsylvania and neighbouring states who buy groceries, prescriptions and fuel, many of them through the Weis loyalty program.",
  "money": [
   [
-   "Groceries",
-   "nearly all",
-   "Food, pharmacy and household products"
+   "Total revenue",
+   "$1.28 billion",
+   "Third quarter of 2026, up 3.0%"
   ],
   [
-   "Fuel",
-   "small",
-   "Gas stations"
+   "Net income",
+   "$22.2 million",
+   "Third quarter of 2026, or 90 cents a share, up 31.4%"
   ],
   [
-   "Revenue",
-   "$4.96 billion",
-   "Year 2025, up from $4.79 billion in 2024; net income $94 million"
+   "Comparable store sales",
+   "+1.3%",
+   "Third quarter of 2026; down 1.2% excluding fuel"
   ]
  ],
- "moat": "Owned real estate and a debt-free balance sheet with a long regional history.",
+ "moat": "Weis has dense store coverage in its home markets, its own distribution and food plants and a customer base built over more than a century, and it carries no bank debt. The moat is narrow: grocery is a low-margin business, and larger chains, discounters and online sellers compete hard on price.",
  "rivals": [
-  "Albertsons|ACI",
-  "Kroger|KR",
-  "Ingles Markets|IMKTA",
-  "Walmart|WMT"
+  "Ahold Delhaize|ADRNY",
+  "Walmart|WMT",
+  "Albertsons|ACI"
  ],
  "risks": [
-  "Competition from discounters and Walmart",
-  "Thin margins",
-  "Labor costs",
-  "Family control"
+  "Comparable store sales excluding fuel fell 1.2% as customers stayed cautious",
+  "Medicare drug-price rules that took effect on 1 January 2026 cut pharmacy sales by about $14.56 million in the quarter",
+  "Price investments to keep shoppers can squeeze thin margins",
+  "Investment income fell and the effective tax rate rose"
  ],
- "watch": "Same-store sales, margins, store remodels and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Gross margin rose to 25.5% from 24.8% on lower inventory shrink and supply chain costs",
+  "Income from operations rose 38.6% to $28.5 million",
+  "New stores and higher fuel sales added revenue"
+ ],
+ "watch": "Whether comparable sales excluding fuel return to growth while margins hold.",
+ "updated": "2026-12",
+ "view": [
+  "Weis Markets’ third quarter of 2026, the 13 weeks to 26 September, showed higher profits on modest sales growth. Total revenue rose 3.0% to $1.28 billion and comparable store sales rose 1.3%, but excluding fuel they fell 1.2% as customers stayed cautious and pharmacy sales absorbed about $14.56 million from Medicare drug-price rules that took effect on 1 January 2026.",
+  "Lower inventory shrink and supply chain costs lifted the gross margin to 25.5% from 24.8%, and income from operations rose 38.6% to $28.5 million. Net income rose 31.4% to $22.2 million, or 90 cents a share, from 69 cents, despite lower investment income and a higher tax rate. For the first 39 weeks net income reached $72.9 million, or $2.95 a share, and the board declared a quarterly dividend of 34 cents.",
+  "Mid-December 2026 found the shares near $72.19, a market value of about $1.8 billion, or about 17.1 times trailing earnings. Enterprise value is about $1.7 billion, or 6.6 times trailing EBITDA. The shares trade at about 0.35 times sales, 23 times free cash flow and 1.3 times book value, with a dividend yield of about 1.9%."
+ ],
+ "bull": "Shoppers spend more freely, fuel and new stores add sales and margins keep improving.",
+ "bear": "Price competition intensifies, pharmacy pressure grows and margins slip."
 }

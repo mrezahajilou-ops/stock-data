@@ -1,31 +1,48 @@
 {
  "t": "ETON",
- "what": "Eton Pharmaceuticals sells medicines for rare diseases, including Increlex for growth failure, Alkindi Sprinkle and Khindivi for adrenal insufficiency, Galzin for Wilson disease, and treatments for rare metabolic disorders, with more candidates in late development.",
- "customers": "Specialists treating children and adults with rare diseases, paid mostly by insurers.",
+ "what": "Eton Pharmaceuticals sells treatments for rare diseases, many of them for children. Its products include ALKINDI SPRINKLE and KHINDIVI for adrenal insufficiency, INCRELEX for severe growth failure caused by IGF-1 deficiency, GALZIN for Wilson disease, DESMODA, an oral desmopressin solution, and HEMANGEOL, the only FDA-approved treatment for infantile hemangioma, whose U.S. rights it took over in May 2026.",
+ "customers": "Pediatric endocrinologists, dermatologists and other specialists, families of children with rare conditions, and the specialty pharmacies and insurers that supply and pay for the drugs, supported by Eton’s patient-support program.",
  "money": [
   [
-   "Rare disease products",
-   "all",
-   "Sales of its eight products"
+   "Revenue",
+   "$57.9 million",
+   "Third quarter of 2026, up 158%"
   ],
   [
-   "Revenue",
-   "$80 million",
-   "Year 2025, up from $39 million in 2024; net loss $5 million"
+   "Adjusted EBITDA",
+   "$28.5 million",
+   "Third quarter of 2026, 49% of revenue"
+  ],
+  [
+   "2026 revenue guidance",
+   "More than $175 million",
+   "Raised from more than $145 million"
   ]
  ],
- "moat": "A portfolio of small, specialized products with few competitors.",
+ "moat": "Eton focuses on small rare-disease markets where large drug makers rarely compete, and its sales teams and patient-support program make each new product cheaper to launch. Several of its products face little direct competition. The moat is moderate: each market is small, and growth depends on buying or licensing new products.",
  "rivals": [
-  "Amneal|AMRX",
+  "Neurocrine Biosciences|NBIX",
   "ANI Pharmaceuticals|ANIP",
-  "Harmony Biosciences|HRMY"
+  "Amneal Pharmaceuticals|AMRX"
  ],
  "risks": [
-  "Small patient populations",
-  "Supply from contract manufacturers",
-  "Insurance coverage",
-  "Integration of acquired products"
+  "Growth depends on buying or licensing new products, which costs cash and carries execution risk",
+  "Third-quarter GAAP earnings were lifted by a one-time tax benefit: reported EPS was $1.06, non-GAAP EPS 50 cents",
+  "Each market is small, so a pricing or reimbursement change can have a large effect",
+  "HEMANGEOL is licensed from Pierre Fabre, which keeps the rights outside the United States"
  ],
- "watch": "Revenue growth, new launches and profitability.",
- "updated": "2026-12"
+ "opportunities": [
+  "HEMANGEOL’s first full quarter after its relaunch drove much of the growth",
+  "The LIBERVANT licensing deal and U.S. rights to ASN-001, a late-stage infantile hemangioma candidate, extend the pipeline",
+  "The company passed its $200 million annualized revenue run-rate goal five quarters early"
+ ],
+ "watch": "Whether growth holds after the HEMANGEOL relaunch and how the new pipeline products progress.",
+ "updated": "2026-12",
+ "view": [
+  "Eton’s third quarter of 2026 was a record. Revenue rose 158% to $57.9 million, driven by the first full quarter of HEMANGEOL sales since its May relaunch and by growth in INCRELEX, ALKINDI SPRINKLE, KHINDIVI, GALZIN, DESMODA and Carglumic Acid. Gross profit rose to $44.3 million from $7.9 million, the adjusted gross margin reached 80%, and adjusted EBITDA was $28.5 million, or 49% of revenue.",
+  "GAAP EPS was $1.06, lifted by a one-time income tax benefit, while non-GAAP EPS was 50 cents against 4 cents a year earlier. Eton raised its 2026 revenue guidance to more than $175 million from more than $145 million and its adjusted EBITDA margin target to more than 40%, the third straight increase in both, and said it had passed its $200 million annualized revenue run-rate goal five quarters ahead of schedule. It has licensed LIBERVANT and in August took U.S. rights to ASN-001, a topical treatment for infantile hemangioma for which it plans an FDA filing in the second half of 2027.",
+  "Mid-December 2026 found the shares near $67.11, a market value of about $1.9 billion, or about 44.8 times trailing earnings, which include the tax benefit, and 21.9 times expected earnings. Enterprise value is also about $1.9 billion, or about 42 times trailing EBITDA. The shares trade at about 13.7 times sales, 51 times free cash flow and 22 times book value."
+ ],
+ "bull": "HEMANGEOL and the other products keep growing, margins stay near 50% and new products launch on time.",
+ "bear": "Growth slows after the relaunch, new products launch late and margins fall back."
 }

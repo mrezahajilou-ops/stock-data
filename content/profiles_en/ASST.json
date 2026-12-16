@@ -1,35 +1,48 @@
 {
  "t": "ASST",
- "what": "Strive is a structured finance company and asset manager that uses bitcoin as its hurdle rate and holds bitcoin as its main treasury asset. It issues instruments such as its SATA preferred stock, and in January 2026 completed its acquisition of Semler Scientific.",
- "customers": "Investors in its securities and funds.",
+ "what": "Strive is a bitcoin treasury company: its main asset is bitcoin, which it buys with money raised by selling perpetual preferred shares and common stock. It also owns Strive Asset Management, which runs exchange-traded funds and other investment accounts. In January 2026 it completed the all-stock purchase of Semler Scientific, which brought 5,048 bitcoin and a medical-device business that Strive has said it plans to monetize.",
+ "customers": "Investors who buy its common and preferred shares for exposure to bitcoin and for preferred dividends, and clients of its asset-management arm.",
  "money": [
   [
-   "Bitcoin holdings",
-   "main asset",
-   "Value changes in bitcoin"
+   "Net income",
+   "$509 million",
+   "Third quarter of 2026, driven by $533.7 million of unrealized gains on bitcoin"
   ],
   [
-   "Asset management and other",
-   "smaller",
-   "Fees and other income"
+   "Bitcoin held",
+   "43,124",
+   "At 30 October 2026, up from 28,000 at 30 September"
   ],
   [
-   "Results",
-   "driven by bitcoin's price",
-   "Reported profit and loss swing with bitcoin's value"
+   "Revenue",
+   "$2.7 million",
+   "Third quarter of 2026, up 74.7%"
   ]
  ],
- "moat": "Early mover among bitcoin treasury companies, with access to capital markets.",
+ "moat": "Strive’s main advantage is access to capital: it has built a market for perpetual preferred shares that lets it buy bitcoin without borrowing, and it increased its bitcoin per share sharply in 2026. That is a financing edge rather than a business moat, and the common shares carry the full swing in the price of bitcoin.",
  "rivals": [
   "Strategy|MSTR",
-  "Coinbase|COIN"
+  "Twenty One Capital|XXI",
+  "Metaplanet|MTPLF"
  ],
  "risks": [
-  "Bitcoin price swings",
-  "Dilution from share issues",
-  "Preferred stock obligations",
-  "Regulation"
+  "Results and book value move with the bitcoin price; purchases reported for 28 November to 6 December cost about $51,050 a coin, against about $78,885 in the third quarter",
+  "Preferred dividends must be paid before common shareholders receive anything",
+  "Selling new common shares to buy bitcoin dilutes existing holders",
+  "The shares are volatile: they traded near $20 on 6 November and at $8.24 on 15 December"
  ],
- "watch": "Watch bitcoin per share and capital raising.",
- "updated": "2026-12"
+ "opportunities": [
+  "Bitcoin per share rose 63.2% in the first nine months of 2026, by the company’s BTC Yield measure",
+  "The SATA and SATS preferred shares give it a source of funding that does not require debt",
+  "Monetizing Semler’s operating business could add cash"
+ ],
+ "watch": "The bitcoin price, the pace of preferred share sales and whether bitcoin per share keeps rising.",
+ "updated": "2026-12",
+ "view": [
+  "Strive’s third quarter of 2026 showed how closely its results follow bitcoin. Net income was $509 million, or $5.24 a diluted share, almost entirely from $533.7 million of unrealized gains on its coins, after bitcoin-driven losses in the first two quarters. Revenue rose 74.7% but was only $2.7 million. The company bought 8,136 bitcoin in the quarter at an average of about $78,885 and held 28,000 at 30 September, worth about $2.34 billion.",
+  "Buying sped up after the quarter: Strive added 15,124 bitcoin between 1 and 30 October, bringing its holdings to 43,124, after the debut of its SATS preferred shares, which joined the SATA preferred first issued in November 2025. Among later reported purchases were 251 coins bought between 7 and 13 November at about $69,853 each and 90 coins between 28 November and 6 December at about $51,050. It completed the Semler Scientific acquisition in January 2026 and has said it plans to monetize Semler’s operating business within a year of the deal.",
+  "Mid-December 2026 found the shares near $8.24, a market value of about $1.1 billion, down from about $20 in early November. Because earnings swing with the bitcoin price, trailing results show a loss and the usual multiples say little; sales are tiny next to the market value. The shares trade at about 0.73 times book value at the end of September, which was measured when bitcoin was higher, and preferred shareholders rank ahead of the common."
+ ],
+ "bull": "Bitcoin recovers, preferred sales keep funding purchases and bitcoin per share keeps rising.",
+ "bear": "Bitcoin keeps falling, preferred dividends strain cash and new share sales dilute holders."
 }

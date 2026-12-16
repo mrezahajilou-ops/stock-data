@@ -1,37 +1,48 @@
 {
  "t": "NEO",
- "what": "NeoGenomics runs cancer-focused testing laboratories in the US and UK, offering pathology, molecular and genetic tests that help diagnose cancers and choose treatments, plus data and services for drug companies.",
- "customers": "Oncologists, pathologists, hospitals and pharmaceutical companies.",
+ "what": "NeoGenomics runs cancer-testing laboratories that analyse tumour and blood samples, using methods that range from traditional pathology to next-generation sequencing (NGS). It also offers RaDaR, a blood test that looks for traces of cancer after treatment, and testing services for drug companies running clinical trials.",
+ "customers": "Oncologists, pathologists, hospital systems and academic medical centres in the United States, with tests paid for by Medicare and private insurers, plus pharmaceutical companies that use its labs in drug development.",
  "money": [
   [
-   "Clinical services",
-   "the largest part",
-   "Cancer tests ordered by doctors"
-  ],
-  [
-   "Advanced diagnostics",
-   "smaller",
-   "Pharma services and data"
-  ],
-  [
    "Revenue",
-   "$727 million",
-   "Year 2025, up from $661 million in 2024; net loss $108 million"
+   "$209.3 million",
+   "Third quarter of 2026, up 11.4%"
+  ],
+  [
+   "Clinical revenue",
+   "$195 million",
+   "Third quarter of 2026, up 13%, with NGS revenue up 29%"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$18.7 million",
+   "Third quarter of 2026, up 53%"
   ]
  ],
- "moat": "A broad cancer test menu and large lab network.",
+ "moat": "NeoGenomics has one of the broadest oncology test menus in the United States, a national sales force and long relationships with community oncologists and pathologists. Winning insurance and Medicare coverage for tests takes years. Competition is intense, though, from large national labs and specialised sequencing companies, and prices depend on payers.",
  "rivals": [
   "Labcorp|LH",
   "Quest Diagnostics|DGX",
-  "Guardant Health|GH",
   "Natera|NTRA"
  ],
  "risks": [
-  "Reimbursement rates",
-  "Competition",
-  "Still not profitable",
-  "Lab regulation"
+  "The company still reports net losses: $7.5 million in the third quarter",
+  "Clinical test volume grew only 2%; most of the growth came from higher revenue per test",
+  "Medicare and insurer reimbursement decisions can change test prices",
+  "Leadership changes on 4 January 2027, when Warren Stone succeeds Tony Zook as CEO"
  ],
- "watch": "Test volume growth, new tests such as RaDaR, margins and profitability.",
- "updated": "2026-12"
+ "opportunities": [
+  "NGS revenue grew 29% as the mix shifts toward higher-value tests",
+  "RaDaR ST gained a third Medicare-covered indication, monitoring immunotherapy response in late-stage solid tumours",
+  "Gross margin widened 340 basis points to 46% and full-year revenue guidance was raised"
+ ],
+ "watch": "Whether NGS and RaDaR growth carries the company to a full-year GAAP profit.",
+ "updated": "2026-12",
+ "view": [
+  "NeoGenomics’ third quarter of 2026 combined double-digit growth with wider margins. Revenue rose 11.4% to $209.3 million, with clinical revenue up 13% to $195 million and next-generation sequencing revenue up 29%. Clinical test volume rose only 2%, but average revenue per clinical test rose 11% to $530 as the mix shifted toward higher-value tests. Gross profit rose 20% to $96.6 million and the GAAP gross margin widened 340 basis points to 46%.",
+  "Operating expenses fell 3% to $104.5 million, so the net loss narrowed to $7.5 million from $27.1 million and adjusted EBITDA rose 53% to $18.7 million. The company raised its 2026 revenue guidance to $807 million to $809 million and expects adjusted EPS of 21 to 22 cents. Medicare widened coverage of the RaDaR ST test to immunotherapy response monitoring in late-stage solid tumours, and Warren Stone, now president and chief operating officer, becomes CEO on 4 January 2027, with Tony Zook moving to executive chairman.",
+  "Mid-December 2026 found the shares near $17.26, a market value of about $2.2 billion. With a trailing net loss there is no meaningful P/E, and on expected earnings the multiple is about 63. Including debt, enterprise value is about $2.5 billion; trailing EBITDA is too small for a meaningful multiple. The shares trade at about 2.8 times sales and 2.8 times book value, and free cash flow over the past year was slightly negative."
+ ],
+ "bull": "NGS and RaDaR keep growing, margins keep widening and the company reaches steady profits.",
+ "bear": "Test volumes stay flat, reimbursement tightens and losses persist."
 }

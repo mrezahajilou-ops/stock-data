@@ -1,32 +1,48 @@
 {
  "t": "FTRE",
- "what": "Fortrea is a global contract research organization (CRO) spun off from Labcorp in 2023. It manages clinical trials from Phase I to IV, runs clinical pharmacology units and provides consulting for drug and device companies.",
- "customers": "Pharmaceutical, biotech and medical device companies.",
+ "what": "Fortrea is a contract research organization that runs clinical trials for drug, biotech and medical-device companies, from early clinical pharmacology studies in its own clinics to large late-stage trials across many countries. It was spun off from Labcorp in 2023.",
+ "customers": "Large pharmaceutical companies, biotech firms and medical-device makers that outsource the planning, running and data work of their clinical trials.",
  "money": [
   [
-   "Clinical services",
-   "nearly all",
-   "Trial management and clinical pharmacology"
+   "Revenue",
+   "$691.5 million",
+   "Third quarter of 2026, down 1.4% from $701.3 million"
   ],
   [
-   "Revenue",
-   "$2.72 billion",
-   "Year 2025; net loss $986 million, mostly from write-downs"
+   "Net income",
+   "$0.6 million",
+   "Third quarter of 2026, against a loss of $15.9 million a year earlier"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$58.0 million",
+   "Third quarter of 2026, up from $50.7 million"
   ]
  ],
- "moat": "Global scale and experience across many therapeutic areas.",
+ "moat": "Fortrea has decades of trial experience inherited from Labcorp, long relationships with drug makers and early-phase clinics that few rivals match. Running global trials requires scale, regulatory know-how and trained staff, which keeps small entrants out. The edge is moderate, because larger rivals compete for the same contracts and sponsors often split work among several CROs.",
  "rivals": [
   "IQVIA|IQV",
   "ICON|ICLR",
-  "Medpace|MEDP",
-  "Charles River|CRL"
+  "Medpace|MEDP"
  ],
  "risks": [
-  "Biotech funding and trial cancellations",
-  "High debt",
-  "Margin pressure",
-  "Leadership changes"
+  "Revenue has fallen from a year earlier for four straight quarters",
+  "Debt of about $1.1 billion against book equity of about $0.5 billion",
+  "A contract review removed $558 million from the backlog in the third quarter",
+  "Cuts in biotech funding and drug-maker budgets can delay or cancel trials"
  ],
- "watch": "Book-to-bill, margins, debt and the turnaround.",
- "updated": "2026-12"
+ "opportunities": [
+  "A book-to-bill ratio of 1.12 in the quarter and over the past 12 months means new orders exceeded revenue",
+  "Adjusted EBITDA rose 14% and adjusted EPS more than doubled to 28 cents as trial delivery costs fell",
+  "Free cash flow was $52.5 million in the third quarter"
+ ],
+ "watch": "Whether revenue returns to growth and the trimmed backlog turns into sales.",
+ "updated": "2026-12",
+ "view": [
+  "Fortrea’s third quarter of 2026 showed better profits on slightly lower revenue. Revenue fell 1.4% to $691.5 million, the fourth straight year-on-year decline, though smaller than the 4.5% drop in the second quarter. GAAP net income was $0.6 million, or 1 cent a share, against a $15.9 million loss a year earlier, and adjusted EPS rose to 28 cents from 12 cents as trial delivery costs fell. Adjusted EBITDA rose to $58.0 million from $50.7 million.",
+  "Orders stayed ahead of revenue, with a book-to-bill ratio of 1.12 both for the quarter and for the trailing 12 months. After a review of older contracts the company removed $558 million from its backlog, leaving an adjusted backlog of $7.316 billion, and said the change does not affect its 2026 outlook. Operating cash flow was $60.8 million and free cash flow $52.5 million, and full-year adjusted EBITDA guidance stands at $210 million to $218 million.",
+  "Mid-December 2026 found the shares near $20.07, a market value of about $1.9 billion. Trailing results show a loss, so there is no meaningful P/E; on expected earnings the multiple is about 19.1. Including about $1.1 billion of debt, enterprise value is about $2.8 billion, or 31 times reported trailing EBITDA, which is far below the adjusted figure. The shares trade at about 0.73 times sales, 11.5 times free cash flow and 3.6 times book value."
+ ],
+ "bull": "Revenue returns to growth as strong bookings turn into work, and margins keep widening.",
+ "bear": "Trial cancellations rise, revenue keeps shrinking and debt weighs on results."
 }

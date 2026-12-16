@@ -1,32 +1,48 @@
 {
  "t": "WS",
- "what": "Worthington Steel processes flat-rolled steel. It slits, cuts, coats and treats steel for automakers and other manufacturers, and makes electrical steel laminations for transformers and motors. It was spun off from Worthington Enterprises in 2023.",
- "customers": "Automakers, construction, agriculture, heavy truck, HVAC and electrical equipment makers.",
+ "what": "Worthington Steel is a steel processor based in Columbus, Ohio, that cuts, coats and shapes flat-rolled steel for carmakers, truck and machinery makers and builders, and makes electrical steel laminations for transformers and motors. Since June 2026 it has owned about 62% of Klöckner & Co, a German steel and metals distributor with operations in Europe and North America.",
+ "customers": "Automotive, heavy truck, agriculture, construction, energy and industrial manufacturers in North America and, through Kloeckner, metal buyers in Europe and the United States.",
  "money": [
   [
-   "Steel processing",
-   "nearly all",
-   "Value-added flat-rolled steel"
+   "Net sales",
+   "$2.73 billion",
+   "First quarter of fiscal 2027 (to 31 August), up 212%, including $1.77 billion from Kloeckner"
   ],
   [
-   "Revenue",
-   "$3.44 billion",
-   "Fiscal year to May 2026; net income $8 million"
+   "Adjusted EBITDA",
+   "$111 million",
+   "First quarter of fiscal 2027, up from $78.8 million"
+  ],
+  [
+   "Net loss",
+   "$7.0 million",
+   "Attributable to Worthington Steel, against net earnings of $36.8 million a year earlier"
   ]
  ],
- "moat": "Value-added processing capabilities and electrical steel expertise for the power grid.",
+ "moat": "Worthington Steel’s value-added processing, close ties with automotive customers and its electrical steel business give it more pricing power than a plain distributor, and Kloeckner adds scale and a European network. The moat is moderate: steel prices and volumes swing with the economy, and integrating a large German company is complex.",
  "rivals": [
-  "Steel Dynamics|STLD",
-  "Nucor|NUE",
   "Reliance|RS",
-  "Commercial Metals|CMC"
+  "Steel Dynamics|STLD",
+  "Russel Metals|RUSMF"
  ],
  "risks": [
-  "Steel price swings affect inventory values",
-  "Auto production cycles",
-  "Electrical steel competition",
-  "Thin margins"
+  "Kloeckner brings debt and complexity; enterprise value of about $4.0 billion is more than twice the market value",
+  "The first quarter of fiscal 2027 ended in a net loss of $7.0 million",
+  "Steel supply was tight, with long lead times, during the quarter",
+  "Construction and energy-related demand was weak"
  ],
- "watch": "Volumes, steel prices, electrical steel growth and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Excluding Kloeckner, net sales rose 9% on 3% higher direct volumes and 6% higher prices",
+  "Adjusted EBIT rose to $78.5 million from $55.5 million",
+  "A domination and profit and loss transfer agreement signed on 8 September 2026 moves it toward full operating control of Kloeckner"
+ ],
+ "watch": "How quickly Kloeckner is integrated and whether its profits lift results.",
+ "updated": "2026-12",
+ "view": [
+  "Worthington Steel’s first quarter of fiscal 2027, the three months to 31 August, was its first with Klöckner & Co. Net sales rose 212% to $2.73 billion, of which Kloeckner contributed $1.77 billion; excluding Kloeckner, sales rose 9% as direct tons rose 3% and prices 6%. Operating income rose to $56.0 million from $48.3 million and adjusted EBITDA to $111 million from $78.8 million.",
+  "The bottom line was weaker: the company reported a net loss attributable to Worthington Steel of $7.0 million, or 14 cents a share, against net earnings of $36.8 million a year earlier, and adjusted EPS was 57 cents against 77 cents. It completed the purchase of about 62% of Kloeckner’s shares on 3 June 2026 and signed a domination and profit and loss transfer agreement on 8 September, a step toward full operating control. Management described one of the most difficult steel supply environments it had seen, and the board declared a quarterly dividend of 16 cents.",
+  "Mid-December 2026 found the shares near $31.97, a market value of about $1.6 billion. The trailing year shows a loss and includes only one quarter of Kloeckner, so trailing multiples are distorted; on expected earnings the P/E is about 8.9. Including Kloeckner’s debt, enterprise value is about $4.0 billion. The shares trade at about 1.6 times book value, with a dividend yield of about 2.0%."
+ ],
+ "bull": "Kloeckner integrates smoothly, its profits add to earnings and automotive and electrical steel demand stays firm.",
+ "bear": "Steel demand weakens, integration costs rise and the extra debt weighs on results."
 }

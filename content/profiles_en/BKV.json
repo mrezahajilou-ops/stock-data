@@ -1,37 +1,48 @@
 {
  "t": "BKV",
- "what": "BKV is a natural gas company that produces gas mainly in the Barnett Shale of North Texas and in Pennsylvania's Marcellus, owns a stake in a gas-fired power plant joint venture in Texas, and is developing carbon capture and storage projects. Its largest shareholder is Thailand's Banpu.",
- "customers": "Gas buyers and the Texas power market (ERCOT).",
+ "what": "BKV is a natural gas producer that describes itself as the largest in Texas’ Barnett Shale, with additional acreage in Pennsylvania’s Marcellus Shale. It also owns gathering pipelines, a carbon capture and sequestration business and 75% of a joint venture that runs the Temple I and Temple II gas-fired power plants in Texas. Thailand’s Banpu controls the company.",
+ "customers": "Buyers of natural gas, natural gas liquids and oil, the Texas ERCOT power market for electricity from the Temple plants, and buyers of carbon credits and of its carbon-sequestered gas.",
  "money": [
   [
-   "Natural gas production",
-   "the largest part",
-   "Gas and NGL sales"
+   "Average net production",
+   "981.2 MMcfe/d",
+   "Third quarter of 2026"
   ],
   [
-   "Power and carbon capture",
-   "smaller",
-   "Power plant joint venture and carbon capture projects"
+   "Adjusted EBITDAX",
+   "$132.7 million",
+   "Third quarter of 2026, attributable to BKV"
   ],
   [
-   "Revenue",
-   "$1.14 billion",
-   "Year 2025, up from $806 million in 2024; net income $179 million"
+   "Operating cash flow",
+   "$164.5 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "Low-cost Barnett gas linked to its own power generation and carbon capture.",
+ "moat": "BKV’s long-lived, low-decline Barnett wells, its own gathering network and its position as the basin’s largest producer give it low costs and room to buy neighbouring assets. Linking gas production, power plants and carbon storage is unusual among U.S. producers. The moat is moderate: gas prices are set by the market, and the power and carbon businesses are still being built.",
  "rivals": [
   "EQT|EQT",
   "Expand Energy|EXE",
-  "Comstock Resources|CRK",
-  "Vistra|VST"
+  "Comstock Resources|CRK"
  ],
  "risks": [
-  "Natural gas prices",
-  "Power prices in Texas",
-  "Carbon capture projects depend on tax credits",
-  "Controlling shareholder"
+  "Natural gas prices drive most of the cash flow and can fall sharply",
+  "Debt of about $2.0 billion, including $575 million of convertible notes issued in September 2026",
+  "The power expansion still needed a long-term offtake agreement when third-quarter results were released in November",
+  "Power margins softened in the third quarter"
  ],
- "watch": "Production, power joint venture results, carbon capture projects and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "A cost reimbursement agreement with a leading frontier AI lab supports an expanded power project in Temple, Texas",
+  "The September 2026 Barnett acquisition added about 65 MMcfe/d of low-decline production, more than half of it liquids",
+  "BKV became the first company to receive Verra carbon credit certification for carbon stored through its CCUS operations"
+ ],
+ "watch": "Whether BKV signs a long-term power purchase agreement for the Temple expansion, and how gas prices move.",
+ "updated": "2026-12",
+ "view": [
+  "BKV’s third quarter of 2026 combined steady gas production with progress on its power plans. Average net production was 981.2 million cubic feet equivalent a day, adjusted EBITDAX attributable to BKV was $132.7 million and operating cash flow was $164.5 million. Adjusted net income rose to $39.9 million, or 36 cents a share, from $23.1 million, and adjusted free cash flow before power growth was $31.2 million.",
+  "On 15 September the company closed a Barnett acquisition that added about 117,000 net acres, 65 MMcfe/d of production, more than half of it liquids, and an operated carbon capture project, a year after buying Bedrock Energy Partners’ Barnett assets for about $370 million. It sold $575 million of convertible notes due 2031, lifting liquidity to $1.2 billion. It also signed a cost reimbursement agreement with a leading frontier AI lab for an expanded power development in Temple, Texas, covering up to about $179 million of costs if no offtake deal is reached, and Verra certified the carbon its CCUS operations store.",
+  "Mid-December 2026 found the shares near $10.79, a market value of about $1.2 billion, or about 5.1 times trailing earnings and 4.4 times expected earnings. Including about $2.0 billion of debt, enterprise value is about $2.6 billion, or 4.3 times trailing EBITDA. The shares trade at about 0.83 times sales, 28 times free cash flow and 0.52 times book value; BKV pays no dividend."
+ ],
+ "bull": "Gas prices firm, the Temple expansion wins a long-term contract and the Barnett deals lift cash flow.",
+ "bear": "Gas prices fall, the power project stalls and debt rises with spending."
 }

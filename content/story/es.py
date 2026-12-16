@@ -70,7 +70,7 @@ T = {
                'El beneficio por acción pasó de {e0} a {e1} entre el ejercicio {fy0} y el ejercicio {fy1} (un {g} anual).', 'El beneficio por acción crece cerca de un {g} anual: de {e0} en el ejercicio {fy0} a {e1} en el ejercicio {fy1}.'],
     'eps_faster': ['El beneficio por acción creció más que las ventas, de {e0} en el ejercicio {fy0} a {e1} en el ejercicio {fy1} (un {g} anual): los márgenes se ampliaron por el camino.',
                    'El beneficio por acción corrió más que los ingresos: de {e0} a {e1} entre el ejercicio {fy0} y el ejercicio {fy1}, cerca de un {g} al año.',
-                   'La última línea fue mejor que la primera: el beneficio por acción sube cerca de un {g} anual hasta {e1} (ejercicio {fy0}: {e0}).'],
+                   'Las ganancias crecieron más que las ventas: el beneficio por acción sube cerca de un {g} anual hasta {e1} (ejercicio {fy0}: {e0}).'],
     'eps_down': ['El beneficio por acción diluido bajó de {e0} en el ejercicio {fy0} a {e1} en el ejercicio {fy1}, cerca de un {g} al año.',
                  'El beneficio por acción se redujo de {e0} a {e1} entre el ejercicio {fy0} y el ejercicio {fy1}.', 'El beneficio por acción es menor que antes: {e1} en el ejercicio {fy1} frente a {e0} en el ejercicio {fy0}.'],
     'opm_up': ['El margen operativo, del {now} el último año, supera su media de cinco años ({avg}).', 'La rentabilidad operativa ha mejorado: {now} el último año frente a una media de cinco años del {avg}.',

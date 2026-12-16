@@ -726,14 +726,6 @@
 "eps_diluted"
 ]
 },
-"ARKB": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "ARLP": {
 "candidates": {},
 "fy": 2025,
@@ -2968,6 +2960,13 @@
 "revenue"
 ]
 },
+"DRMAQ": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue"
+]
+},
 "DROR": {
 "candidates": {},
 "fy": 2025,
@@ -4498,13 +4497,6 @@
 "missing": [
 "revenue",
 "eps_diluted"
-]
-},
-"HSTI": {
-"candidates": {},
-"fy": 2022,
-"missing": [
-"revenue"
 ]
 },
 "HSY": {
@@ -7062,6 +7054,13 @@
 ]
 },
 "RAPP": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue"
+]
+},
+"RBOT": {
 "candidates": {},
 "fy": 2025,
 "missing": [

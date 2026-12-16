@@ -1,1 +1,41 @@
-{"t": "FUTU", "what": "Futu runs the Futubull and moomoo trading apps, used by Chinese and increasingly international retail investors to trade Hong Kong, American and Chinese shares, and it earns commissions, interest and fees.", "customers": "Retail investors in Hong Kong, Singapore, Malaysia, Japan, the United States and among the Chinese diaspora.", "money": [["Brokerage commission", "a large part", "trading commissions"], ["Interest income", "the largest part", "margin lending and interest on client cash"], ["Other", "the rest", "fund distribution, corporate services and advertising"]], "moat": "An app that is genuinely better than the incumbents' and a large base of funded accounts, in markets where the established brokers' technology is dated.", "rivals": ["Tiger Brokers|TIGR", "Interactive Brokers|IBKR", "Robinhood|HOOD", "Chinese bank brokerages"], "risks": ["Chinese regulators have previously restricted onshore marketing to mainland customers", "Revenue depends on trading activity, which falls when markets are quiet", "A Chinese-founded company listed in New York carries delisting and disclosure risk"], "opportunities": ["8.7 times earnings with a 49.6% net margin and $2.2B of cash", "Revenue grew from $912M to $2.9B in four years and is $3.3B over the last twelve months", "Analysts see about 76% upside, with 18 covering the stock"], "watch": "Paying client growth outside mainland China and total client assets.", "updated": "2026-11"}
+{
+ "t": "FUTU",
+ "what": "Futu runs the Futubull and moomoo trading apps, which retail investors in Hong Kong, Singapore, the United States, Malaysia, Australia, Japan and Canada use to trade Hong Kong, American and Chinese shares, options and funds. In May 2026 China's securities regulator fined it about 1.85 billion yuan for serving mainland investors without a licence and gave offshore brokers two years to wind that business down; mainland clients were about a fifth of its assets and revenue.",
+ "customers": "Retail investors in Hong Kong, Singapore, the United States, Malaysia, Australia, Japan and Canada, plus mainland Chinese clients whose business is now being wound down.",
+ "money": [
+  [
+   "Interest income",
+   "the largest part",
+   "margin lending and interest on client cash"
+  ],
+  [
+   "Brokerage commissions",
+   "a large part",
+   "trading fees"
+  ],
+  [
+   "Other",
+   "the rest",
+   "fund distribution, corporate services and advertising"
+  ]
+ ],
+ "moat": "An app that is genuinely better than the incumbents' and a large base of funded accounts, in markets where the established brokers' technology is dated.",
+ "rivals": [
+  "UP Fintech (Tiger Brokers)|TIGR",
+  "Interactive Brokers|IBKR",
+  "Robinhood|HOOD",
+  "Longbridge"
+ ],
+ "risks": [
+  "China's crackdown means its mainland business must shrink and stop within two years",
+  "Revenue depends on trading activity, which falls when markets are quiet",
+  "A Chinese-founded company listed in New York carries regulatory and delisting risk"
+ ],
+ "opportunities": [
+  "Fast growth of moomoo outside China, where most new clients now come from",
+  "Very high profit margins and a large cash pile",
+  "Client assets keep growing as markets and new accounts rise"
+ ],
+ "watch": "Paying clients outside mainland China, client assets and the cost of the mainland wind-down.",
+ "updated": "2026-12"
+}

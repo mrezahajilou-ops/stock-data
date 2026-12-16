@@ -1,1 +1,41 @@
-{"t": "CR", "what": "Crane Company makes engineered industrial products: pumps and valves for chemical and nuclear plants, aerospace components such as brake controls and fuel systems, and specialised sensors.", "customers": "Aerospace manufacturers, chemical and pharmaceutical plants, water utilities and defence contractors.", "money": [["Aerospace and Electronics", "the largest part", "aircraft fluid and power systems, sensors and microwave electronics"], ["Process Flow Technologies", "a large part", "pumps and valves for chemical, pharmaceutical and water industries"], ["Engineered Materials", "the rest", "fibreglass panels for vehicles and buildings"]], "moat": "Parts qualified into aircraft and into chemical plant specifications, where requalification is expensive enough that customers keep buying the same part for decades.", "rivals": ["Parker Hannifin|PH", "Flowserve|FLS", "Curtiss-Wright|CW", "ITT|ITT"], "risks": ["36 times earnings for an industrial company growing in the mid single digits", "Aerospace revenue depends on aircraft production rates that have been missed repeatedly", "Chemical plant capital spending is cyclical"], "opportunities": ["A 15.9% net margin and $380M of free cash flow, strong for an industrial", "$507M of cash against $1.2B of debt, leaving room for acquisitions", "Analysts see about 15% upside, and aerospace aftermarket demand is growing with flight hours"], "watch": "Aerospace aftermarket growth and orders in process flow.", "updated": "2026-11"}
+{
+ "t": "CR",
+ "what": "Crane Company makes engineered industrial parts: aircraft brake controls, fuel and power systems and sensors, plus pumps and valves for chemical, pharmaceutical and water plants. On 1 January 2026 it completed the purchase of Baker Hughes' Precision Sensors & Instrumentation business (Druck, Panametrics and Reuter-Stokes) for about $1.06 billion and renamed its aerospace segment Aerospace & Advanced Technologies.",
+ "customers": "Aerospace manufacturers, chemical and pharmaceutical plants, water utilities and defence contractors.",
+ "money": [
+  [
+   "Aerospace & Advanced Technologies",
+   "the largest part",
+   "aircraft brake controls, fuel and power systems, and pressure and flow sensors"
+  ],
+  [
+   "Process Flow Technologies",
+   "a large part",
+   "pumps and valves for chemical, pharmaceutical and water industries"
+  ],
+  [
+   "Engineered Materials",
+   "the rest",
+   "fibreglass panels for vehicles and buildings"
+  ]
+ ],
+ "moat": "Parts qualified into aircraft and into chemical plant specifications, where requalification is expensive enough that customers keep buying the same part for decades.",
+ "rivals": [
+  "Parker Hannifin|PH",
+  "Curtiss-Wright|CW",
+  "Flowserve|FLS",
+  "ITT|ITT"
+ ],
+ "risks": [
+  "Aerospace sales depend on aircraft production rates that manufacturers have repeatedly missed",
+  "Integrating the sensor businesses bought from Baker Hughes, its largest acquisition in years",
+  "Chemical plant spending is cyclical"
+ ],
+ "opportunities": [
+  "Aftermarket spare parts grow with flight hours and carry high margins",
+  "The sensor deal adds products for space, defence and industrial testing",
+  "More bolt-on acquisitions, such as the US water pump business bought from Trillium"
+ ],
+ "watch": "Aerospace aftermarket growth, margins in the new sensor business and orders in process flow.",
+ "updated": "2026-12"
+}

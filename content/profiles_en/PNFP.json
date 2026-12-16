@@ -1,1 +1,35 @@
-{"t": "PNFP", "what": "Pinnacle Financial Partners is a bank built in Nashville that grew across the American Southeast by hiring experienced local bankers and letting them bring their clients.", "customers": "Owner-operated businesses and wealthier households in Tennessee, the Carolinas, Georgia, Virginia and Alabama.", "money": [["Net interest income", "most of it", "the spread between loan rates and deposit costs"], ["Fees", "the rest", "wealth management, treasury services and its stake in payments firm BHG"]], "moat": "Relationship banking done by hiring whole teams from larger banks: the clients follow the banker, which is how it has taken share in markets it entered from nothing.", "rivals": ["Truist|TFC", "Regions Financial|RF", "First Horizon|FHN"], "risks": ["Commercial real estate is a meaningful part of the loan book, and that market is still repricing", "Deposit costs rise quickly when rates rise, which squeezes the spread", "Growth by hiring is expensive, and a hired team that does not bring clients is a sunk cost"], "opportunities": ["12.7 times earnings with a 31.2% net margin, and analysts see about 28% upside", "Revenue grew from $1.7B to $2.1B in a year while many regional banks shrank", "The planned merger with Synovus would create one of the larger Southeastern banks"], "watch": "Loan growth against deposit costs, and credit losses in the commercial real estate book.", "updated": "2026-11"}
+{
+ "t": "PNFP",
+ "what": "Pinnacle Financial Partners is a large regional bank in the US Southeast. On 2 January 2026 the Nashville bank completed its all-stock merger with Synovus of Georgia; the combined bank has about $117 billion of assets and more than 400 locations in nine states, and all branches are to carry the Pinnacle name from early 2027.",
+ "customers": "Businesses, owner-operators and wealthier households across the Southeast, from Tennessee and Georgia to the Carolinas, Alabama, Florida and Virginia.",
+ "money": [
+  [
+   "Net interest income",
+   "most of it",
+   "the spread between loan rates and deposit costs"
+  ],
+  [
+   "Fees",
+   "the rest",
+   "wealth management, treasury services, card and mortgage fees, and its stake in the lender BHG"
+  ]
+ ],
+ "moat": "Relationship banking done by hiring whole teams from larger banks: the clients follow the banker, which is how it has taken share in markets it entered from nothing.",
+ "rivals": [
+  "Truist|TFC",
+  "Regions Financial|RF",
+  "First Horizon|FHN"
+ ],
+ "risks": [
+  "Combining Synovus's systems and branches with its own carries execution risk until the conversion is done",
+  "Commercial real estate is a meaningful share of the loan book",
+  "Deposit costs can rise quickly when rates rise, squeezing the interest margin"
+ ],
+ "opportunities": [
+  "Cost savings from the merger are expected to lift earnings per share meaningfully",
+  "Pinnacle's model of hiring whole teams of bankers can now be used across Synovus's markets",
+  "The Southeast is one of the fastest-growing regions of the United States"
+ ],
+ "watch": "Merger costs and savings, loan growth against deposit costs, and credit losses in commercial real estate.",
+ "updated": "2026-12"
+}

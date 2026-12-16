@@ -1,1 +1,41 @@
-{"t": "WSO", "what": "Watsco distributes air conditioning and heating equipment. It buys from Carrier, Rheem and others and sells through about 700 branches to the contractors who install and repair systems.", "customers": "Heating and air conditioning contractors across the United States, Canada, Mexico and Latin America.", "money": [["HVAC equipment", "the largest part", "air conditioners, furnaces and heat pumps"], ["Other HVAC products", "a large part", "parts, controls and supplies"], ["Commercial refrigeration", "the rest", "refrigeration equipment"]], "moat": "Branches near contractors who need a part the same morning, in a business where the distributor who has it in stock gets the sale. The network is the moat.", "rivals": ["Ferguson|FERG", "SiteOne Landscape|SITE", "Pool Corp|POOL", "Carrier's own distribution|CARR"], "risks": ["Replacement demand depends on weather and on consumers' willingness to spend", "Revenue fell from $7.6B to $7.2B last year as a refrigerant transition disrupted buying", "26 times earnings for a distributor with a 6.9% net margin"], "opportunities": ["$666M of free cash flow and $733M of cash against $942M of debt", "Analysts see about 18% upside, and the dividend has been raised for decades", "Most of the market is still served by small independent distributors, which Watsco keeps buying"], "watch": "Same-branch sales growth and equipment unit volumes separate from price.", "updated": "2026-11"}
+{
+ "t": "WSO",
+ "what": "Watsco is North America's largest distributor of air conditioning, heating and refrigeration equipment. It buys from manufacturers such as Carrier, Rheem and Daikin and sells through hundreds of branches, about 650 of them in the United States, to the contractors who install and repair systems. The switch to new A2L refrigerants, which disrupted sales in 2025, is complete, and digital sales are now more than a third of revenue.",
+ "customers": "Heating and air conditioning contractors across the United States, Canada, Mexico and Latin America.",
+ "money": [
+  [
+   "HVAC equipment",
+   "about two-thirds of sales",
+   "air conditioners, furnaces and heat pumps"
+  ],
+  [
+   "Other HVAC products",
+   "about 30%",
+   "parts, controls and supplies"
+  ],
+  [
+   "Commercial refrigeration",
+   "the rest",
+   "refrigeration equipment"
+  ]
+ ],
+ "moat": "Branches near contractors who need a part the same morning, in a business where the distributor who has it in stock gets the sale. The network is the moat.",
+ "rivals": [
+  "Ferguson|FERG",
+  "Johnstone Supply",
+  "Carrier|CARR",
+  "Lennox|LII"
+ ],
+ "risks": [
+  "Replacement demand depends on the weather and on homeowners' willingness to spend",
+  "New-home construction is slow, which limits sales for new installations",
+  "Manufacturers selling directly to contractors could bypass distributors"
+ ],
+ "opportunities": [
+  "A debt-free balance sheet and a dividend paid for more than five decades",
+  "Digital tools such as OnCallAir that help contractors quote and sell faster",
+  "Acquisitions in a fragmented market, such as Jackson Supply"
+ ],
+ "watch": "Same-branch sales and equipment unit volumes separate from price.",
+ "updated": "2026-12"
+}

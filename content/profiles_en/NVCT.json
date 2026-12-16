@@ -1,6 +1,6 @@
 {
  "t": "NVCT",
- "what": "Nuvectis Pharma is a clinical-stage biotech in Fort Lee, New Jersey, developing precision cancer medicines. Its lead drug NXP900, licensed from the University of Edinburgh, inhibits the SRC and YES1 kinases and is in early clinical trials. Its second drug, NXP800, is being studied in ovarian cancer with ARID1a mutations.",
+ "what": "Nuvectis Pharma, based in Fort Lee, New Jersey, develops drugs for complement-mediated diseases and cancer. In June 2026 it licensed the rights outside China to two drugs from Haisco Pharmaceutical: ciprocopan (NXP100), a once-daily oral complement factor B inhibitor that was approved in China in July 2026 for paroxysmal nocturnal hemoglobinuria (PNH), and NXP200, a brain-penetrant BRAF inhibitor for BRAF-mutated cancers. Its priority is a US marketing application for ciprocopan in PNH. It still develops NXP900, a SRC and YES1 inhibitor licensed from the University of Edinburgh, mainly in combinations. A July 2026 share sale raised $115 million, and cash of about $140 million is expected to last into the second half of 2029.",
  "customers": "No approved products yet; future patients with specific gene-driven cancers and partners that may license its drugs.",
  "money": [
   [
@@ -20,13 +20,16 @@
   ]
  ],
  "moat": "Licensed patents on its drug candidates and a focus on biomarker-selected patients.",
- "rivals": [],
- "risks": [
-  "Clinical trial failure",
-  "Need to raise more cash, diluting shareholders",
-  "Reliance on two drug candidates",
-  "Larger companies with competing targeted drugs"
+ "rivals": [
+  "Novartis|NVS",
+  "AstraZeneca|AZN"
  ],
- "watch": "Watch NXP900 trial data and cash runway.",
+ "risks": [
+  "Regulatory or clinical setbacks for ciprocopan",
+  "Competition from Novartis's Fabhalta and other PNH drugs",
+  "Reliance on data from partner Haisco",
+  "Need to raise more cash, diluting shareholders"
+ ],
+ "watch": "Watch the path to a US filing for ciprocopan, NXP200 trials and cash runway.",
  "updated": "2026-12"
 }

@@ -1,1 +1,41 @@
-{"t": "HALO", "what": "Halozyme licenses a technology rather than selling a drug. Its enzyme lets biologic medicines be injected under the skin in minutes instead of infused for hours, and drugmakers pay royalties to use it.", "customers": "Large pharmaceutical companies that license the technology for their own drugs, principally Roche, Johnson & Johnson, Takeda and Argenx.", "money": [["Royalties", "the largest and most profitable part", "a share of partners' sales of drugs using the enzyme"], ["Product sales", "a large part", "the enzyme itself supplied to partners"], ["Collaboration and device", "the rest", "milestone payments and auto-injector devices"]], "moat": "Patents on the enzyme and a decade of regulatory precedent: a partner that reformulates a blockbuster around it is committed for that drug's life.", "rivals": ["Alteogen", "Merck|MRK", "Becton Dickinson|BDX", "Ypsomed"], "risks": ["Royalty income depends on partners' sales, which Halozyme does not control", "Key patents expire over the coming decade and competitors are developing alternative enzymes", "$2.2B of debt against $134M of cash, from share buybacks"], "opportunities": ["A 22.7% net margin and $886M of free cash flow on $1.8B of revenue", "Revenue grew from $443M to $1.4B in four years", "Analysts see about 29% upside, and more partners keep converting infused drugs to injections"], "watch": "Royalty revenue growth and any patent challenges to the core enzyme.", "updated": "2026-11"}
+{
+ "t": "HALO",
+ "what": "Halozyme licenses a technology rather than selling a drug. Its ENHANZE enzyme lets biologic medicines be injected under the skin in minutes instead of infused for hours, and drugmakers such as Johnson & Johnson, Roche, argenx and Bristol Myers Squibb pay royalties to use it. In the third quarter of 2026 revenue rose 39% to $493 million and royalties 44% to $341 million. It is in a patent dispute with Merck: a Dutch court found that Merck's under-the-skin Keytruda infringes a Halozyme patent, restricting it in eight European markets. In November 2025 it bought Elektrofi, whose technology packs more drug into a small injection.",
+ "customers": "Large pharmaceutical companies that license the technology for their own drugs, led by Johnson & Johnson, Roche, argenx, Bristol Myers Squibb and Takeda.",
+ "money": [
+  [
+   "Royalties",
+   "the largest and most profitable part",
+   "a share of partners' sales of drugs using the enzyme"
+  ],
+  [
+   "Product sales",
+   "a large part",
+   "the enzyme itself supplied to partners, and auto-injector devices"
+  ],
+  [
+   "Collaboration",
+   "the rest",
+   "upfront and milestone payments from partners"
+  ]
+ ],
+ "moat": "Patents on the enzyme and a decade of regulatory precedent: a partner that reformulates a blockbuster around it is committed for that drug's life.",
+ "rivals": [
+  "Alteogen",
+  "Merck|MRK",
+  "Becton Dickinson|BDX",
+  "Ypsomed"
+ ],
+ "risks": [
+  "Royalty income depends on partners' sales, which Halozyme does not control",
+  "Key patents expire over the coming decade, and Alteogen's rival enzyme is already used in Merck's Keytruda",
+  "Debt has grown through convertible notes, partly used for share buybacks"
+ ],
+ "opportunities": [
+  "More partners keep converting infused drugs into injections under the skin",
+  "A very high profit margin and strong cash generation",
+  "Elektrofi's technology for concentrated injections widens what it can license"
+ ],
+ "watch": "Royalty revenue growth and the outcome of the patent dispute with Merck.",
+ "updated": "2026-12"
+}

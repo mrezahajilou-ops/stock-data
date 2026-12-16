@@ -1,1 +1,40 @@
-{"t": "SKM", "what": "SK Telecom is South Korea's largest mobile operator. It sells phone subscriptions, fixed broadband through its SK Broadband arm, and has been building data centre and AI services.", "customers": "South Korean households and businesses, on mobile and broadband subscriptions.", "money": [["Mobile", "the largest part", "phone subscriptions and devices"], ["Fixed line and broadband", "a large part", "SK Broadband internet and television"], ["Enterprise and AI", "the rest", "data centres, cloud and AI services"]], "moat": "A network and spectrum in a market with three operators, and the largest subscriber base in a country where almost everyone already has a phone.", "rivals": ["KT Corporation|KT", "LG Uplus", "Korea Telecom", "Naver"], "risks": ["Korean mobile is saturated, so growth has to come from somewhere other than subscriptions", "A 2025 data breach of subscriber identity information led to customer losses and penalties", "The Korean government periodically pressures carriers to cut tariffs"], "opportunities": ["12.4 times earnings and 6.4 times free cash flow with $1.9B of free cash flow", "$1.4B of cash against only $68M of debt at the parent level", "Data centre and AI services grow from a small base in a country short of capacity"], "watch": "Mobile subscriber trends after the breach, and data centre revenue.", "updated": "2026-11"}
+{
+ "t": "SKM",
+ "what": "SK Telecom is South Korea's largest mobile operator. It sells phone subscriptions, provides fixed broadband and television through SK Broadband, and is building an AI data centre business. A 2025 breach of subscribers' SIM data cost it customers, fines and compensation payments, but profits recovered in 2026: third-quarter revenue rose 13% to 4.5 trillion won, and operating income topped 500 billion won for a third straight quarter.",
+ "customers": "South Korean households and businesses on mobile and broadband subscriptions, plus companies buying data centre and AI services.",
+ "money": [
+  [
+   "Mobile",
+   "the largest part",
+   "phone subscriptions and devices"
+  ],
+  [
+   "Fixed line and broadband",
+   "a large part",
+   "SK Broadband internet and television"
+  ],
+  [
+   "Enterprise and AI",
+   "the rest",
+   "data centres, cloud and AI services"
+  ]
+ ],
+ "moat": "A network and spectrum in a market with three operators, and the largest subscriber base in a country where almost everyone already has a phone.",
+ "rivals": [
+  "KT Corporation|KT",
+  "LG Uplus",
+  "Naver"
+ ],
+ "risks": [
+  "Korean mobile is saturated, so growth has to come from somewhere other than subscriptions",
+  "Trust is still being rebuilt after the SIM data breach, which brought fines and customer losses",
+  "The government periodically pressures carriers to cut tariffs"
+ ],
+ "opportunities": [
+  "Profits have recovered strongly from the breach year",
+  "AI data centres in a country short of capacity",
+  "A steady quarterly dividend backed by stable telecom cash flow"
+ ],
+ "watch": "Subscriber numbers and churn after the breach, and AI data centre revenue.",
+ "updated": "2026-12"
+}

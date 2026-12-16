@@ -1,1 +1,40 @@
-{"t": "TLK", "what": "Telkom Indonesia is the country's largest telecom operator. Its Telkomsel arm is the biggest mobile network, and it also provides fixed broadband, data centres and enterprise connectivity.", "customers": "Indonesian households and businesses, mostly on prepaid mobile and IndiHome broadband.", "money": [["Mobile", "the largest part", "Telkomsel prepaid and postpaid service"], ["Fixed broadband and IndiHome", "a large part", "home internet and television"], ["Enterprise, wholesale and data centre", "the rest", "corporate connectivity, towers and data centres"]], "moat": "A network reaching across an archipelago of thousands of islands, built over decades with state backing, which no competitor can match for coverage.", "rivals": ["Indosat", "XL Axiata", "Smartfren", "Singtel|SGAPY"], "risks": ["Indonesian mobile pricing has been competitive and revenue per user is low", "The state is the controlling shareholder and its priorities are not purely commercial", "Only one analyst covers the American listing"], "opportunities": ["12 times earnings and 5.3 times free cash flow with $2.1B of free cash flow", "A 11.9% net margin and $2.1B of cash against $2.3B of debt", "Indonesian broadband penetration is still low and data use per subscriber keeps rising"], "watch": "Telkomsel's revenue per subscriber and IndiHome broadband additions.", "updated": "2026-11"}
+{
+ "t": "TLK",
+ "what": "Telkom Indonesia is the country's largest telecom group and is controlled by the state. Its Telkomsel arm runs the biggest mobile network, and the group also provides IndiHome home broadband, enterprise services and data centres. On 30 September 2026 it finished moving its wholesale fibre business, valued at 49.86 trillion rupiah, into its infrastructure arm InfraNexia, which now holds most of the group's network assets and sells capacity to other operators. Revenue in the first nine months of 2026 rose 3.5% to 113.5 trillion rupiah.",
+ "customers": "Indonesian households and businesses, mostly on prepaid mobile and IndiHome broadband, plus operators renting network capacity.",
+ "money": [
+  [
+   "Mobile and home broadband",
+   "the largest part",
+   "Telkomsel mobile service and IndiHome internet"
+  ],
+  [
+   "Enterprise",
+   "a large part",
+   "corporate connectivity and IT services"
+  ],
+  [
+   "Wholesale, infrastructure and data centres",
+   "the rest",
+   "network capacity sold to other operators, towers and data centres"
+  ]
+ ],
+ "moat": "A network reaching across an archipelago of thousands of islands, built over decades with state backing, which no competitor can match for coverage.",
+ "rivals": [
+  "Indosat Ooredoo Hutchison",
+  "XLSmart",
+  "Biznet"
+ ],
+ "risks": [
+  "Mobile pricing in Indonesia is competitive and revenue per user is low",
+  "The state is the controlling shareholder and its priorities are not purely commercial",
+  "Swings in the rupiah against the dollar"
+ ],
+ "opportunities": [
+  "Moving the network into InfraNexia lets it sell capacity to rivals and bring in partners",
+  "Broadband penetration is still low and data use per subscriber keeps rising",
+  "Data centres for cloud and AI providers"
+ ],
+ "watch": "Telkomsel's revenue per user, IndiHome additions and InfraNexia's sales to outside customers.",
+ "updated": "2026-12"
+}

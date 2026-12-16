@@ -1,1 +1,36 @@
-{"t": "FMS", "what": "Fresenius Medical Care treats kidney failure. It runs about 4,000 dialysis clinics worldwide, most of them in the United States, and it also makes the dialysis machines and filters used in them.", "customers": "Patients with end-stage kidney disease, paid for by Medicare, insurers and national health systems.", "money": [["Care Delivery", "the larger part", "running dialysis clinics, mostly in the United States"], ["Care Enablement", "the rest", "dialysis machines, dialysers and solutions sold worldwide"]], "moat": "A clinic network near where patients live, because dialysis means travelling three times a week, combined with being one of two companies that make the machines.", "rivals": ["DaVita|DVA", "Baxter|BAX", "Nipro", "Outset Medical|OM"], "risks": ["$12.7B of debt against $1.9B of cash", "Medicare rates set most of the revenue and rise more slowly than nurse wages", "GLP-1 weight loss drugs may slow the growth of diabetes-related kidney failure, which is the main source of patients"], "opportunities": ["5.7 times free cash flow with $2.0B of free cash flow against an $11.2B market value", "Revenue grew from $20.1B to $23.1B last year", "A multi-year cost programme has raised the margin and treatment volumes are recovering"], "watch": "Same-market treatment growth in the United States and the operating margin.", "updated": "2026-11"}
+{
+ "t": "FMS",
+ "what": "Fresenius Medical Care, based in Bad Homburg, Germany, is the world's largest dialysis company. It runs thousands of dialysis clinics worldwide, most of them in the United States, and makes the dialysis machines, filters and supplies used in its own and many other clinics. In the third quarter of 2026 revenue was broadly flat at 4.94 billion euros and operating income fell, partly because of lower US add-on payments for certain dialysis drugs; it narrowed its full-year outlook, and a new chief executive took over in October 2026. Its new 5008X dialysis machine is now used in 348 US clinics.",
+ "customers": "Patients with end-stage kidney disease, paid for by Medicare, insurers and national health systems.",
+ "money": [
+  [
+   "Care Delivery",
+   "the larger part",
+   "running dialysis clinics, mostly in the United States"
+  ],
+  [
+   "Care Enablement",
+   "the rest",
+   "dialysis machines, dialysers and solutions sold worldwide"
+  ]
+ ],
+ "moat": "A clinic network near where patients live, because dialysis means travelling three times a week, combined with being one of two companies that make the machines.",
+ "rivals": [
+  "DaVita|DVA",
+  "Vantive",
+  "Nipro",
+  "Outset Medical|OM"
+ ],
+ "risks": [
+  "Medicare rates set most of the US revenue and rise more slowly than wages",
+  "Weight-loss and diabetes drugs may slow the growth of kidney failure over time",
+  "Lower US payments for certain dialysis drugs are weighing on profit"
+ ],
+ "opportunities": [
+  "A new generation of dialysis machines and a newer treatment method are being rolled out across US clinics",
+  "A multi-year cost programme has raised the margin",
+  "Home dialysis and value-based care contracts can widen its role in kidney care"
+ ],
+ "watch": "US treatment volumes, the operating margin and the new chief executive's plans.",
+ "updated": "2026-12"
+}

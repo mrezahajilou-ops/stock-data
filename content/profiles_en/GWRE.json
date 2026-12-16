@@ -1,1 +1,41 @@
-{"t": "GWRE", "what": "Guidewire writes the core software property and casualty insurers run on: the systems that issue policies, handle claims and collect premiums.", "customers": "Property and casualty insurers worldwide, moving from decades-old systems onto its cloud platform.", "money": [["Subscription and support", "the growing part", "the cloud platform, priced by premium volume"], ["Licence", "the shrinking part", "older on-premise software"], ["Services", "the rest", "implementation work"]], "moat": "Replacing a claims system is the largest IT project an insurer undertakes, takes years, and is done roughly once a generation. Once Guidewire is in, it stays.", "rivals": ["Duck Creek", "Majesco", "in-house systems"], "risks": ["86 times earnings and 7.5 times sales", "Implementations are long and expensive, which slows how fast customers can be converted", "Services revenue carries low margins and dilutes the software economics"], "opportunities": ["$378M of free cash flow and $753M of cash against $757M of debt", "Revenue grew from $813M to $1.5B in four years as the cloud transition progressed", "Analysts see about 58% upside, with 15 covering the stock"], "watch": "Annual recurring revenue growth and the number of cloud deals signed.", "updated": "2026-11"}
+{
+ "t": "GWRE",
+ "what": "Guidewire writes the core software property and casualty insurers run on: the systems that issue policies, handle claims and collect premiums, now sold mainly as a cloud subscription. More than 570 insurers in 44 countries use its products. In the quarter to October 2026 annual recurring revenue rose 19% at constant currency to $1.26 billion and revenue 15% to $381 million, and it agreed to buy hyperexponential, whose software helps insurers price risks.",
+ "customers": "Property and casualty insurers worldwide, moving from decades-old systems onto its cloud platform.",
+ "money": [
+  [
+   "Subscription and support",
+   "the growing part",
+   "the cloud platform, priced by premium volume"
+  ],
+  [
+   "Licence",
+   "the shrinking part",
+   "older on-premise software"
+  ],
+  [
+   "Services",
+   "the rest",
+   "implementation work"
+  ]
+ ],
+ "moat": "Replacing a claims system is the largest IT project an insurer undertakes, takes years, and is done roughly once a generation. Once Guidewire is in, it stays.",
+ "rivals": [
+  "Duck Creek",
+  "Sapiens",
+  "Majesco",
+  "insurers' own systems"
+ ],
+ "risks": [
+  "The shares trade at a high multiple of earnings and sales",
+  "Implementations are long and expensive, which slows how fast customers can be converted",
+  "Services revenue carries low margins and dilutes the software economics"
+ ],
+ "opportunities": [
+  "Recurring revenue keeps growing as insurers move to its cloud platform",
+  "Replacing an insurer's core system is rare, so customers stay for many years",
+  "The hyperexponential purchase adds pricing software it can offer to existing customers"
+ ],
+ "watch": "Annual recurring revenue growth, cloud deals signed and the integration of hyperexponential.",
+ "updated": "2026-12"
+}

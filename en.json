@@ -1,11 +1,25 @@
 {
  "items": [
   {
+   "id": "len-afterhours-drop-dec16",
+   "t": "2026-12-16T22:45:00Z",
+   "text": "$LEN falls 9.1% after hours to $63.58 as Q4 profit of $0.06 a share misses the roughly $1.43 consensus; home sales revenue down 17% to $7.3B",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-lennar-stock-tumbling-today-93CH-5091078"
+  },
+  {
    "id": "len-q4-fy26-dec16",
    "t": "2026-12-16T21:30:00Z",
    "text": "$LEN Q4: EPS $0.06 ($0.79 ex-items) on $7.6B revenue; deliveries down 16% to 19,448, new orders down 20%; gross margin 12.2%; sees about 15,500 Q1 deliveries and about 70,000 for 2027",
    "src": "Lennar (SEC 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm"
+  },
+  {
+   "id": "exk-ag-acquisition-dec16",
+   "t": "2026-12-16T21:15:00Z",
+   "text": "$EXK gains 12% after agreeing to a stock-and-cash takeover by First Majestic Silver $AG valued at about $2.6B",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html"
   },
   {
    "id": "us-close-dec16",
@@ -3788,5 +3802,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-16T22:01:19Z"
+ "updated": "2026-12-16T23:00:36Z"
 }

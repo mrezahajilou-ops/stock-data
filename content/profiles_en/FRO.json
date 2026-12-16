@@ -1,1 +1,36 @@
-{"t": "FRO", "what": "Frontline owns one of the world's largest fleets of crude oil tankers, including very large carriers, and earns money by hauling oil between producers and refineries at whatever the market rate is.", "customers": "Oil producers, traders and refiners chartering tankers, on spot voyages and time charters.", "money": [["VLCC", "the largest part", "very large crude carriers on long-haul routes"], ["Suezmax and LR2/Aframax", "the rest", "mid-size crude and product tankers"]], "moat": "A large modern fleet that cannot be expanded quickly: a new tanker takes three years to build, so when rates rise there is no way to add supply in time.", "rivals": ["DHT Holdings|DHT", "International Seaways|INSW", "Teekay Tankers|TNK", "Euronav"], "risks": ["Tanker rates are extremely volatile and the company has no control over them", "$3.1B of debt against $251M of cash in a cyclical business", "Only four analysts cover the stock"], "opportunities": ["6.7 times earnings with a 19.2% net margin and $689M of free cash flow", "Analysts see about 28% upside", "Longer shipping routes caused by sanctions and rerouting keep more tankers busy for the same barrels"], "watch": "Average daily tanker rates and the order book for new tankers worldwide.", "updated": "2026-11"}
+{
+ "t": "FRO",
+ "what": "Frontline owns one of the world's largest fleets of crude oil tankers, including very large crude carriers (VLCCs), and earns money by hauling oil between producers and refineries at whatever the market rate is. Escalation in the Middle East, longer trading routes and tight tanker supply pushed rates to records in 2026: in the third quarter its spot VLCCs earned $148,500 a day, profit was $641.4 million, or $2.88 a share, including a $111 million gain on ship sales, and it declared a $2.38 dividend. It has booked 68% of its fourth-quarter VLCC days at $562,600 a day, and the last of nine new VLCCs it bought for $1.22 billion arrives in early 2027.",
+ "customers": "Oil producers, traders and refiners chartering tankers, on spot voyages and time charters.",
+ "money": [
+  [
+   "VLCC",
+   "the largest part",
+   "very large crude carriers on long-haul routes"
+  ],
+  [
+   "Suezmax and LR2/Aframax",
+   "the rest",
+   "mid-size crude and product tankers"
+  ]
+ ],
+ "moat": "A large modern fleet that cannot be expanded quickly: a new tanker takes three years to build, so when rates rise there is no way to add supply in time.",
+ "rivals": [
+  "DHT Holdings|DHT",
+  "International Seaways|INSW",
+  "Teekay Tankers|TNK",
+  "CMB.Tech|CMBT"
+ ],
+ "risks": [
+  "Tanker rates are extremely volatile, and a calmer Middle East could bring them down quickly",
+  "Many new tankers ordered across the industry will arrive in the coming years",
+  "Debt is large in a cyclical business"
+ ],
+ "opportunities": [
+  "Record fourth-quarter bookings point to the strongest results in its history",
+  "Most of the profit is paid out as dividends",
+  "A modern, fuel-efficient fleet earns more per day"
+ ],
+ "watch": "Daily tanker rates, events in the Middle East and new tanker deliveries.",
+ "updated": "2026-12"
+}

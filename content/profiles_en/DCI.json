@@ -1,1 +1,41 @@
-{"t": "DCI", "what": "Donaldson makes filters: the air, fuel and hydraulic filters on trucks and construction machines, dust collection systems in factories, and increasingly filtration for pharmaceutical manufacturing.", "customers": "Equipment manufacturers who fit the filters, and the fleets and factories that replace them.", "money": [["Mobile Solutions", "the largest part", "engine and hydraulic filters for trucks and off-road equipment"], ["Industrial Solutions", "a large part", "dust collection and industrial air filtration"], ["Life Sciences", "the rest", "filtration for bioprocessing and food and beverage"]], "moat": "Filters are consumables replaced on a service schedule, and equipment owners mostly buy the original brand. The installed base generates revenue for the machine's life.", "rivals": ["Parker Hannifin|PH", "Cummins|CMI", "Camfil", "Mann+Hummel"], "risks": ["Off-road and truck equipment demand follows construction and agriculture cycles", "Revenue grows in the low single digits", "22 times earnings for that growth rate"], "opportunities": ["A 11.7% net margin and $426M of free cash flow, with revenue up from $3.3B to $3.9B in four years", "Replacement filters are roughly two-thirds of revenue, which makes it far steadier than equipment sales", "Analysts see about 21% upside, and the dividend has been raised for about thirty years"], "watch": "Aftermarket filter volumes and the Life Sciences segment's growth.", "updated": "2026-11"}
+{
+ "t": "DCI",
+ "what": "Donaldson makes filters: air, fuel and hydraulic filters for trucks and construction machines, dust collection systems for factories, and increasingly filtration for pharmaceutical, food and data-storage manufacturing; in May 2026 it bought Facet Filtration. In the first quarter of its 2027 financial year (to 31 October 2026) sales rose 10.0% to a record $1.03 billion, 7% organically, with growth in all three segments, and earnings per share rose 10.8% to $1.07; it raised its full-year EPS forecast to $4.29–4.45.",
+ "customers": "Equipment manufacturers who fit the filters, and the fleets and factories that replace them.",
+ "money": [
+  [
+   "Mobile Solutions",
+   "the largest part",
+   "engine and hydraulic filters for trucks and off-road equipment"
+  ],
+  [
+   "Industrial Solutions",
+   "a large part",
+   "dust collection and industrial air filtration"
+  ],
+  [
+   "Life Sciences",
+   "the rest",
+   "filtration for bioprocessing and food and beverage"
+  ]
+ ],
+ "moat": "Filters are consumables replaced on a service schedule, and equipment owners mostly buy the original brand. The installed base generates revenue for the machine's life.",
+ "rivals": [
+  "Parker Hannifin|PH",
+  "Cummins|CMI",
+  "Camfil",
+  "Mann+Hummel"
+ ],
+ "risks": [
+  "Truck and off-road equipment demand follows construction and farming cycles",
+  "Industrial margins were held back by a large turbine project",
+  "Tariffs and input costs can squeeze margins"
+ ],
+ "opportunities": [
+  "Replacement filters are a large and steady share of sales",
+  "Data centre demand lifts sales of filters for disk drives and liquid purification",
+  "New equipment sales grow the installed base that buys replacement filters later"
+ ],
+ "watch": "Aftermarket filter sales, Life Sciences growth and the operating margin.",
+ "updated": "2026-12"
+}

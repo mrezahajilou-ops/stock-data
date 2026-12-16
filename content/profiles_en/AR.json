@@ -1,1 +1,41 @@
-{"t": "AR", "what": "Antero Resources produces natural gas and natural gas liquids from the Marcellus and Utica shales in Appalachia, and is the largest American exporter of propane and butane by ship.", "customers": "Gas utilities and power generators, petrochemical plants, and overseas buyers of propane.", "money": [["Natural gas", "the largest part", "dry and wet gas from Appalachian wells"], ["Natural gas liquids", "a large part", "propane, butane and ethane, much of it exported"], ["Oil and marketing", "the rest", "condensate and marketing activities"]], "moat": "Acreage in the liquids-rich window of Appalachia plus firm transport contracts to the Gulf Coast, which let it sell liquids at export prices rather than depressed local ones.", "rivals": ["Range Resources|RRC", "EQT|EQT", "Chesapeake Energy|EXE"], "risks": ["Gas and propane prices set the revenue entirely", "Revenue swung from $7.1B to $4.3B and back to $5.3B in three years", "$3.5B of debt against $210M of cash"], "opportunities": ["8.1 times earnings and 5 times free cash flow with $2.2B of free cash flow", "Analysts see about 39% upside, with 22 covering the stock", "Propane exports to Asia and Europe pay far more than the American market, and Antero has the transport to reach them"], "watch": "Realised liquids prices against benchmarks, and free cash flow after capital spending.", "updated": "2026-11"}
+{
+ "t": "AR",
+ "what": "Antero Resources produces natural gas and natural gas liquids from the Marcellus shale in West Virginia and is one of the largest American exporters of propane and butane by ship; in 2026 it bought HG Energy's neighbouring Marcellus assets for $2.8 billion and sold its Ohio Utica assets. In the third quarter of 2026 revenue rose 29% to $1.56 billion and production reached a record 4.2 billion cubic feet equivalent a day, 23% higher; cash costs fell to $2.05 per thousand cubic feet equivalent from $2.44, adjusted EBITDAX nearly doubled to $634 million and adjusted free cash flow rose 137% to $215 million. Low local gas prices are forcing it to curtail some output in the fourth quarter.",
+ "customers": "Gas utilities and power generators, petrochemical plants, and overseas buyers of propane.",
+ "money": [
+  [
+   "Natural gas",
+   "the largest part",
+   "dry and wet gas from Appalachian wells"
+  ],
+  [
+   "Natural gas liquids",
+   "a large part",
+   "propane, butane and ethane, much of it exported"
+  ],
+  [
+   "Oil and marketing",
+   "the rest",
+   "condensate and marketing activities"
+  ]
+ ],
+ "moat": "Acreage in the liquids-rich window of Appalachia plus firm transport contracts to the Gulf Coast, which let it sell liquids at export prices rather than depressed local ones.",
+ "rivals": [
+  "EQT|EQT",
+  "Expand Energy|EXE",
+  "Range Resources|RRC",
+  "CNX Resources|CNX"
+ ],
+ "risks": [
+  "Gas and propane prices set the revenue",
+  "Low local gas prices in Appalachia can force production cuts",
+  "Commodity price swings make earnings volatile from quarter to quarter"
+ ],
+ "opportunities": [
+  "Lower costs per unit lift margins even when gas prices fall",
+  "Propane exports to Asia and Europe pay more than the American market",
+  "Gas demand from LNG exports and data centres is rising"
+ ],
+ "watch": "Gas and liquids prices against benchmarks, unit costs and free cash flow after capital spending.",
+ "updated": "2026-12"
+}

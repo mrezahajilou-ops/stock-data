@@ -1,1 +1,46 @@
-{"t": "MORN", "what": "Morningstar rates and analyses investments. It publishes fund research and star ratings, sells data and indexes to the industry, owns credit rating agency DBRS Morningstar, and runs the PitchBook private markets database.", "customers": "Financial advisers, asset managers, institutional investors and private equity professionals.", "money": [["Morningstar Data and Analytics", "the largest part", "investment data, software and research"], ["PitchBook", "a large and fast-growing part", "private company and venture capital data"], ["Credit and other", "the rest", "DBRS Morningstar ratings, indexes and retirement services"]], "moat": "Fund ratings the industry treats as a standard, and in PitchBook a private markets dataset that no competitor has matched.", "rivals": ["FactSet|FDS", "S&P Global|SPGI", "MSCI|MSCI", "Preqin"], "risks": ["20 times earnings and only three analysts cover the stock", "The Morningstar family controls the company, which limits outside influence", "PitchBook's growth has slowed as venture capital activity fell"], "opportunities": ["A 15.3% net margin and $493M of free cash flow on $2.6B of revenue", "Revenue grew from $1.7B to $2.4B in four years, most of it recurring subscriptions", "Private markets keep growing as a share of investing, and PitchBook is the reference dataset for them"], "watch": "PitchBook revenue growth and overall organic revenue growth.", "updated": "2026-11"}
+{
+ "t": "MORN",
+ "what": "Morningstar rates and analyses investments: it publishes fund research and its well-known star ratings, sells data, software and indexes to the investment industry, owns the credit rating agency DBRS Morningstar and runs PitchBook, a database of private companies and deals. In the third quarter of 2026 revenue rose 8.9% to $672.1 million, or 6.8% excluding acquisitions and currency effects. Morningstar Credit grew fastest, up 18.3% to $107.8 million, Morningstar Retirement rose 21.3% and the Direct data platform 5.4%, while PitchBook grew only 3.9% to $175.6 million and the Wealth unit shrank as it closed its Morningstar Office software. Index revenue jumped to $39.0 million from $21.8 million, helped by the purchase of the index provider CRSP. Operating income rose 31.0% to $167.4 million, lifting the operating margin to 24.9% from 20.7%, and net income rose to $115.5 million, or $3.06 per share, from $91.6 million. Morningstar has spent $500 million on buybacks so far in 2026, partly funded by debt, which rose to about $1.7 billion.",
+ "customers": "Asset managers, financial advisers, banks, private equity and venture capital firms, bond issuers and individual investors.",
+ "money": [
+  [
+   "Morningstar Direct Platform",
+   "about one third",
+   "investment data, research and software for asset managers and advisers"
+  ],
+  [
+   "PitchBook",
+   "about a quarter",
+   "data on private companies, venture capital and private equity"
+  ],
+  [
+   "Morningstar Credit",
+   "about one sixth",
+   "credit ratings from DBRS Morningstar"
+  ],
+  [
+   "Wealth, Retirement, indexes and other",
+   "about a quarter",
+   "model portfolios, retirement plan services, indexes and research tools"
+  ]
+ ],
+ "moat": "A trusted brand, ratings that investors and fund platforms rely on, and data sets that took decades to build.",
+ "rivals": [
+  "S&P Global|SPGI",
+  "MSCI|MSCI",
+  "FactSet|FDS",
+  "Moody's|MCO"
+ ],
+ "risks": [
+  "Weak markets reduce asset-based fees and the budgets of fund managers",
+  "PitchBook growth has slowed as some customers cancel desktop subscriptions",
+  "Higher debt taken on for buybacks and acquisitions raises interest costs"
+ ],
+ "opportunities": [
+  "Credit ratings grow as private credit and bond issuance expand",
+  "Selling data to artificial intelligence tools and platforms opens a new channel",
+  "Index licensing grows with the assets that track its indexes"
+ ],
+ "watch": "PitchBook growth, Morningstar Credit revenue and the operating margin.",
+ "updated": "2026-12"
+}

@@ -1,1 +1,41 @@
-{"t": "GTLB", "what": "GitLab is a software development platform: source code management, automated testing and deployment, security scanning and project planning, all in one application rather than a stack of separate tools.", "customers": "Software engineering organisations, from startups to large enterprises, on per-seat subscriptions.", "money": [["Subscription, self-managed and SaaS", "almost all of it", "seats on the platform, hosted or on the customer's own servers"], ["Licence and services", "the rest", "support and professional services"]], "moat": "Source code repositories and the automated pipelines built around them, which is where a company's entire engineering workflow lives. Moving it is a months-long project.", "rivals": ["GitHub|MSFT", "Atlassian|TEAM", "JFrog|FROG", "CircleCI"], "risks": ["A $53M net loss, mostly stock compensation", "GitHub has far more users and is bundled with Microsoft's enterprise agreements", "AI coding tools could reduce the number of developer seats companies buy"], "opportunities": ["$214M of free cash flow and $230M of cash with no debt", "Revenue grew from $253M to $955M in four years", "Analysts see about 29% upside, with 24 covering the stock, and its higher tiers sell security and compliance features"], "watch": "Net dollar retention and the number of customers paying over $100,000 a year.", "updated": "2026-11"}
+{
+ "t": "GTLB",
+ "what": "GitLab sells a software development platform that combines code management, automated testing and deployment, security scanning and project planning in one application, with AI agents, the Duo Agent Platform, that help write and review code; customers can use it as a cloud service or run it on their own servers. In its fiscal third quarter, which ended on 31 October 2026, revenue rose 20.2% to $293.6 million. Bookings topped $100 million for the first time, orders from new customers more than doubled and existing customers spent 19% more than a year earlier, while Flex, a plan under which customers pay for usage, passed a paid run rate of $160 million. Under GAAP GitLab still made an operating loss, $41.1 million against $12.4 million a year earlier, as it spent more on AI products, hosting and sales, but its non-GAAP operating income was $43.4 million and operating cash flow doubled to $63.5 million. The company bought back about 3.1 million shares and expects revenue of $1,156 million to $1,158 million for the fiscal year.",
+ "customers": "Software teams at companies and public bodies of all sizes, from start-ups to large banks, carmakers and government agencies, many of which need to keep code on their own servers.",
+ "money": [
+  [
+   "Self-managed subscriptions",
+   "about half",
+   "software customers run on their own servers"
+  ],
+  [
+   "Cloud (SaaS)",
+   "about a third",
+   "GitLab.com and GitLab Dedicated, hosted by GitLab"
+  ],
+  [
+   "Licences and services",
+   "the rest",
+   "licences, usage charges and professional services"
+  ]
+ ],
+ "moat": "One platform for the whole software process that can run on customers' own servers, an important advantage in regulated industries and government.",
+ "rivals": [
+  "Microsoft (GitHub)|MSFT",
+  "Atlassian|TEAM",
+  "JFrog|FROG",
+  "Harness"
+ ],
+ "risks": [
+  "GitHub, owned by Microsoft, is far larger and bundles AI coding tools with its platform",
+  "AI tools could reduce the number of developer seats that companies buy",
+  "Operating losses under GAAP widened as spending on AI and hosting rose"
+ ],
+ "opportunities": [
+  "AI is multiplying the amount of code written, which raises use of its platform",
+  "The Flex usage plan lets customers buy more without renegotiating contracts",
+  "Security and compliance products sell well in regulated industries"
+ ],
+ "watch": "Revenue growth, the Flex usage run rate and the net retention rate.",
+ "updated": "2026-12"
+}

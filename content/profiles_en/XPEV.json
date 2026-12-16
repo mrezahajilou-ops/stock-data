@@ -1,1 +1,36 @@
-{"t": "XPEV", "what": "XPeng makes electric cars in China, with a focus on driver assistance software it develops itself, and it is also building flying vehicles and humanoid robots.", "customers": "Chinese buyers of mid-priced electric cars, sold through its own stores.", "money": [["Vehicle sales", "almost all of it", "the G, P and M series electric cars and the Mona brand"], ["Services and other", "the rest", "software, charging and the technology agreement with Volkswagen"]], "moat": "Driver assistance software developed in-house rather than bought in, which it now also licenses to Volkswagen, giving it a technology revenue stream other Chinese carmakers lack.", "rivals": ["NIO|NIO", "Li Auto|LI", "BYD|BYDDY", "Tesla|TSLA"], "risks": ["A $468M net loss and $2.2B of negative free cash flow", "Chinese electric vehicle price competition is severe", "Flying cars and robots consume cash with no near-term revenue"], "opportunities": ["Revenue nearly doubled from $5.6B to $11.0B last year as the cheaper Mona range sold well", "$2.9B of cash against $1.9B of debt", "Analysts see about 71% upside, and the Volkswagen platform agreement pays regardless of its own car sales"], "watch": "Monthly deliveries and the gross margin per vehicle.", "updated": "2026-11"}
+{
+ "t": "XPEV",
+ "what": "XPeng makes smart electric cars in China under the XPeng and lower-priced Mona brands, with driver-assistance software and AI chips it develops itself; it also supplies technology to Volkswagen for jointly developed cars in China, sells abroad, and is working on robotaxis, flying cars and humanoid robots. In the third quarter of 2026 it delivered 118,390 vehicles, 2.1% more than a year earlier, and revenue reached a record 24.28 billion yuan ($3.62 billion), up 19.1%, helped by a richer model mix. The gross margin slipped to 18.9% from 20.1%, while the margin on vehicles held at 13.1%, and the net loss widened to 0.87 billion yuan from 0.38 billion a year earlier, though it narrowed from 1.34 billion yuan in the second quarter. Cash and deposits were 45.41 billion yuan ($6.77 billion). XPeng delivered a record 50,237 cars in October and expects 169,000 to 174,000 deliveries and revenue of 30.40 to 31.80 billion yuan in the fourth quarter; in October it also won approval for robotaxi demonstration operations in Guangzhou.",
+ "customers": "Car buyers in China and a growing number of export markets in Europe, Asia and the Middle East, plus Volkswagen as a technology customer.",
+ "money": [
+  [
+   "Vehicle sales",
+   "about nine tenths",
+   "XPeng and Mona electric cars"
+  ],
+  [
+   "Services and other",
+   "about one tenth",
+   "software, parts, charging and technology services, including the work for Volkswagen"
+  ]
+ ],
+ "moat": "Driver-assistance software and chips developed in-house, which have also won a paying technology partner in Volkswagen.",
+ "rivals": [
+  "BYD",
+  "Tesla|TSLA",
+  "Li Auto|LI",
+  "NIO|NIO"
+ ],
+ "risks": [
+  "A long price war in China's car market keeps margins thin",
+  "The company still loses money each quarter and spends heavily on research",
+  "Trade barriers and tariffs can slow exports to Europe and other markets"
+ ],
+ "opportunities": [
+  "Deliveries are climbing to records with new models and the Mona brand",
+  "Selling its software and chip technology to Volkswagen adds income beyond its own cars",
+  "Robotaxis and humanoid robots could open new businesses"
+ ],
+ "watch": "Monthly deliveries, the vehicle margin and whether losses keep shrinking.",
+ "updated": "2026-12"
+}

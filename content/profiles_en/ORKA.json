@@ -1,48 +1,48 @@
 {
  "t": "ORKA",
- "what": "Oruka Therapeutics is a clinical-stage biotech developing long-acting antibodies for psoriasis and other inflammatory skin diseases, aiming for injections given once or twice a year instead of every few weeks.",
- "customers": "If approved, dermatologists and their psoriasis patients, paid for by insurers; today it has no product revenue.",
+ "what": "Oruka Therapeutics is a clinical-stage biotech developing long-acting antibodies for psoriasis and other chronic skin diseases, designed so that patients need an injection only once or twice a year instead of every few weeks or months; it has no approved product yet. Its lead drug ORKA-001 blocks IL-23. In the EVERLAST-B phase 2b trial, 61% of patients on the highest dose had completely clear skin (PASI 100) after 16 weeks and 86% reached PASI 90, and in December 2026 the EVERLAST-A trial showed that 89% of patients who were completely clear at week 28 were still clear at week 52 without another dose, which supports dosing once a year. Oruka plans to start phase 3 trials in early 2027. Its second drug ORKA-002, which blocks IL-17A and IL-17F, is in phase 2 trials for psoriasis and hidradenitis suppurativa, with psoriasis data due in the first quarter of 2027, and ORKA-004, aimed at TL1A, is entering the clinic. The net loss in the third quarter of 2026 was $50.0 million, against $30.3 million a year earlier, as research spending rose to $53.7 million, and cash and investments stood at about $1.2 billion at the end of September.",
+ "customers": "If approved, dermatologists and their patients with psoriasis and other skin diseases, paid for by insurers; today it has no product revenue.",
  "money": [
   [
    "ORKA-001",
-   "lead program",
-   "Half-life-extended antibody against IL-23p19 for plaque psoriasis, designed for very infrequent dosing"
+   "lead programme",
+   "long-acting antibody against IL-23 for plaque psoriasis, aimed at one injection a year"
   ],
   [
    "ORKA-002",
-   "second program",
-   "Long-acting antibody against IL-17A/F for psoriasis and related diseases"
+   "second programme",
+   "long-acting antibody against IL-17A and IL-17F for psoriasis and hidradenitis suppurativa"
   ],
   [
    "Product revenue",
    "none yet",
-   "The company is funded by share sales, not sales of medicines"
+   "the company is funded by share sales, not sales of medicines"
   ]
  ],
  "moat": "Antibody engineering that stretches dosing intervals in a market where the targets are proven and convenience is the main way to win patients.",
  "rivals": [
-  "Johnson & Johnson|JNJ",
-  "AbbVie|ABBV",
-  "Eli Lilly|LLY"
+  "AbbVie (Skyrizi)|ABBV",
+  "Johnson & Johnson (Tremfya)|JNJ",
+  "Eli Lilly|LLY",
+  "UCB (Bimzelx)"
  ],
  "risks": [
-  "No approved product; the value rests on trial results that have not yet reached a final phase 3 readout",
+  "There is no approved product yet, and the value rests on phase three trials that have not started",
   "Psoriasis already has highly effective biologics from AbbVie, Johnson & Johnson and Lilly, so a new drug must prove a clear practical edge",
-  "Losses are growing: about $153 million over the last twelve months against $105 million in 2025",
-  "More share sales are likely before any launch, which dilutes existing holders"
+  "Losses are rising as the trials grow, and more share sales may be needed before any launch"
  ],
  "opportunities": [
-  "About $920 million of cash at the end of September covers several years of spending at the current rate",
-  "Twelve analysts cover the stock with an average target of about $156, well above the $107 price",
-  "Once- or twice-yearly dosing could take share in a market measured in tens of billions of dollars"
+  "A single injection a year could take share in one of the largest markets in immunology",
+  "A large cash balance pays for phase three and for the second drug",
+  "The same long-acting approach can be used in other skin diseases such as hidradenitis suppurativa"
  ],
- "watch": "Clinical data for ORKA-001 on how long skin clearance lasts between doses, and the start of phase 3.",
- "updated": "2026-11",
+ "watch": "The start of phase 3 for ORKA-001, the first psoriasis data for ORKA-002 and longer follow-up from the phase 2 trials.",
+ "updated": "2026-12",
  "view": [
   "Oruka is a bet that dosing convenience can still win share in one of the most crowded and best-served markets in immunology. The biology is not the risk here: IL-23 and IL-17 are proven targets with blockbuster drugs behind them. The question is whether a shot once or twice a year changes how doctors and insurers choose.",
-  "The company has no revenue. It lost about $153 million over the last twelve months, up from $105 million in 2025, and ended September with roughly $920 million in cash, so funding is not the near-term problem. At $107 the market value of about $7.3 billion already prices in a good chance of success for a company that has not yet run a phase 3 trial.",
-  "That leaves the stock highly sensitive to each data update on durability and safety. Analysts are positive, with an average target near $156, but the incumbents will defend the market on price and on decades of safety data, and payers may not pay a premium for convenience alone."
+  "The company has no revenue. It lost $50.0 million in the third quarter of 2026 alone, up from $30.3 million a year earlier, but it ended September with about $1.2 billion of cash and investments, so funding is not the near-term problem. At about $122 a share in mid-December 2026, after the jump that followed the one-year data, the market already prices in a good chance of success for a company that has not yet run a phase 3 trial.",
+  "That leaves the stock highly sensitive to each data update on durability and safety. The phase 2 results so far are strong, but the incumbents will defend the market on price and on many years of safety data, and payers may not pay a premium for convenience alone."
  ],
- "bull": "Mid-stage data show skin clearance that holds for six months or more per dose, phase 3 starts on schedule and the drug becomes a credible challenger to the leading psoriasis biologics.",
- "bear": "Durability falls short of the twice-a-year promise, a safety signal appears or payers refuse to pay for convenience, leaving a costly late-stage program and a valuation built on hope."
+ "bull": "Phase 3 confirms that one injection a year keeps skin clear, the trials start on time in 2027 and the drug becomes a credible challenger to the leading psoriasis biologics.",
+ "bear": "Phase 3 falls short of the phase 2 durability, a safety signal appears or payers refuse to pay for convenience, leaving a costly late-stage programme and a valuation built on hope."
 }

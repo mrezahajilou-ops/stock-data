@@ -1,1 +1,41 @@
-{"t": "ALLY", "what": "Ally is an online bank with no branches. Its largest business is car loans, inherited from its days as General Motors' finance arm, funded by deposits gathered online at competitive rates.", "customers": "Car buyers financing through dealers, and savers who want a better deposit rate than a branch bank pays.", "money": [["Automotive Finance", "the largest part", "car loans and leases originated through dealers"], ["Insurance", "a smaller part", "vehicle service contracts and dealer insurance"], ["Corporate Finance and other", "the rest", "lending to mid-sized companies"]], "moat": "Relationships with thousands of car dealers built over a century, combined with a deposit base gathered without the cost of branches.", "rivals": ["Capital One|COF", "Santander Consumer", "Credit Acceptance|CACC", "Wells Fargo|WFC"], "risks": ["Car loan losses rise when unemployment rises, and the borrower mix skews toward weaker credit", "Deposit costs move up quickly with rates, squeezing the margin", "Used car values set what a repossessed car recovers, and they have been falling"], "opportunities": ["8.5 times earnings with $10.0B of cash", "Analysts see about 28% upside, with 18 covering the stock", "Falling interest rates would widen the net interest margin, since deposit costs reprice faster than the loan book"], "watch": "Net charge-off rates on car loans and the net interest margin.", "updated": "2026-11"}
+{
+ "t": "ALLY",
+ "what": "Ally is an online bank with no branches. Its largest business is car loans, inherited from its days as General Motors' finance arm, funded by deposits gathered online; it also insures car dealers and lends to mid-sized companies, and in 2025 it sold its credit card business and stopped making mortgages. In the third quarter of 2026 net revenue rose to $2.33 billion from $2.17 billion and earnings per share rose 10% to $1.30; the core net interest margin widened to 3.66%, retail car loan charge-offs were 1.89% and retail deposits stood at $142 billion.",
+ "customers": "Car buyers financing through dealers, and savers who want a better deposit rate than a branch bank pays.",
+ "money": [
+  [
+   "Automotive Finance",
+   "the largest part",
+   "car loans and leases made through dealers, plus loans for dealer inventory"
+  ],
+  [
+   "Insurance",
+   "a smaller part",
+   "vehicle service contracts and dealer insurance"
+  ],
+  [
+   "Corporate Finance",
+   "the rest",
+   "loans to mid-sized companies"
+  ]
+ ],
+ "moat": "Relationships with thousands of car dealers built over a century, combined with a deposit base gathered without the cost of branches.",
+ "rivals": [
+  "Capital One|COF",
+  "Santander Consumer",
+  "Credit Acceptance|CACC",
+  "Wells Fargo|WFC"
+ ],
+ "risks": [
+  "The newest car loans are showing higher early delinquencies than older ones",
+  "Deposit costs move quickly with interest rates, which can squeeze the margin",
+  "Used car prices set what a repossessed car recovers"
+ ],
+ "opportunities": [
+  "The net interest margin has widened as deposit costs came down",
+  "Returns on tangible equity more than doubled in two years as it focused on car loans and corporate lending",
+  "Leaving credit cards and mortgages made the bank simpler and less exposed to unsecured lending"
+ ],
+ "watch": "Delinquencies on the newest car loans, net charge-offs and the net interest margin.",
+ "updated": "2026-12"
+}

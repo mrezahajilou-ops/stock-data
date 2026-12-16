@@ -1,1 +1,41 @@
-{"t": "SUZ", "what": "Suzano is the world's largest producer of hardwood pulp, grown from eucalyptus plantations in Brazil and shipped to paper mills worldwide. It also makes its own paper and tissue.", "customers": "Paper and tissue manufacturers in China, Europe and North America, plus Brazilian paper buyers.", "money": [["Pulp", "the largest part", "bleached eucalyptus pulp exported worldwide"], ["Paper and packaging", "the rest", "printing paper, tissue and paperboard sold mostly in Brazil"]], "moat": "Brazilian eucalyptus grows in seven years rather than the decades softwood takes in the north, which makes Suzano the lowest-cost pulp producer on earth by a wide margin.", "rivals": ["International Paper|IP", "Arauco", "CMPC", "Stora Enso"], "risks": ["Pulp is a commodity and the price swings hard with Chinese demand", "$17.3B of debt, large even against $8.9B of revenue, much of it from the Cerrado mill", "Most debt is in dollars while costs are in reais, so the exchange rate matters a great deal"], "opportunities": ["7.2 times earnings with a 26.8% net margin and $977M of free cash flow", "The new Cerrado mill is the largest single pulp line in the world and the cheapest to run", "Analysts see about 30% upside, with 6 covering the stock"], "watch": "Pulp prices in China and the pace of debt reduction after the Cerrado spending.", "updated": "2026-11"}
+{
+ "t": "SUZ",
+ "what": "Suzano is the world's largest producer of hardwood pulp, grown from eucalyptus plantations in Brazil and shipped to paper mills worldwide; it also makes paper, packaging and tissue. In July 2026 it formed Arbex with Kimberly-Clark, paying about $1.3 billion for 51% of Kimberly-Clark's international tissue business, which it now consolidates. In the third quarter of 2026 net revenue rose 36% to a record R$16.5 billion, adjusted EBITDA rose 9% to R$5.7 billion and net income 6% to R$2.08 billion; net debt rose to $14.7 billion, 3.7 times EBITDA, and it raised its 2026 pulp cash-cost estimate to about R$825 a tonne because of oil prices and the dollar.",
+ "customers": "Paper and tissue manufacturers in China, Europe and North America, plus Brazilian paper buyers.",
+ "money": [
+  [
+   "Pulp",
+   "the largest part",
+   "bleached eucalyptus pulp exported worldwide"
+  ],
+  [
+   "Consumer goods",
+   "a large new part",
+   "tissue from Arbex, the joint business with Kimberly-Clark, and Suzano's own brands"
+  ],
+  [
+   "Paper and packaging",
+   "the rest",
+   "printing paper and paperboard, mostly in Brazil, plus US packaging mills"
+  ]
+ ],
+ "moat": "Brazilian eucalyptus grows in seven years rather than the decades softwood takes in the north, which makes Suzano the lowest-cost pulp producer on earth by a wide margin.",
+ "rivals": [
+  "International Paper|IP",
+  "Arauco",
+  "CMPC",
+  "Stora Enso"
+ ],
+ "risks": [
+  "Net debt rose after the Arbex deal and is high relative to earnings",
+  "Pulp is a commodity and the price swings with Chinese demand and new Asian supply",
+  "Higher oil prices and a stronger dollar raised its pulp production cost"
+ ],
+ "opportunities": [
+  "The lowest-cost pulp in the world, from eucalyptus that grows in about seven years",
+  "Management expects the fourth quarter to be the strongest of the year and net debt to fall",
+  "Arbex adds a consumer tissue business that depends less on the pulp price"
+ ],
+ "watch": "Pulp prices in China, debt reduction and Arbex's margins.",
+ "updated": "2026-12"
+}

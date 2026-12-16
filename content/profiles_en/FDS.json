@@ -1,1 +1,41 @@
-{"t": "FDS", "what": "FactSet sells a financial data terminal and the data feeds behind it: company financials, estimates, portfolio analytics and market data, used by analysts and portfolio managers.", "customers": "Investment banks, asset managers, hedge funds and wealth managers, on annual subscriptions per user.", "money": [["Americas", "the largest part", "subscriptions in North America"], ["EMEA", "a large part", "subscriptions in Europe, the Middle East and Africa"], ["Asia Pacific", "the rest", "subscriptions in Asia"]], "moat": "Analysts build models and workflows inside it, and a firm's data feeds are wired into its systems. Switching means rebuilding both, which is why retention runs above 90%.", "rivals": ["Bloomberg", "S&P Global|SPGI", "MSCI|MSCI", "Morningstar|MORN"], "risks": ["Bloomberg is larger and better funded, and the two compete for the same desks", "Financial firm headcount drives seat counts, and banks have been cutting", "The analyst average target is right where the shares trade"], "opportunities": ["A 21.5% net margin and $708M of free cash flow on $2.5B of revenue", "Revenue grew from $1.8B to $2.5B in four years with subscriptions renewing above 90%", "21 times earnings, cheap against the other financial data companies"], "watch": "Annual subscription value growth and the client retention rate.", "updated": "2026-11"}
+{
+ "t": "FDS",
+ "what": "FactSet sells financial data and analytics: company financials, estimates, portfolio analytics and market data, delivered through its own workstation and as data feeds wired into clients' systems. In the fourth quarter of fiscal 2026 (to 31 August) revenue rose 6.3% to $634.7 million and organic annual subscription value grew 7.0% to $2.57 billion, its largest quarterly increase ever, helped by AI products; adjusted earnings per share rose 11.6% to $4.52, while net income fell 21% to $121.1 million. For fiscal 2027 it guided to revenue of $2.60–2.625 billion and organic subscription growth of 5–6.5%.",
+ "customers": "Investment banks, asset managers, hedge funds and wealth managers, on annual subscriptions per user.",
+ "money": [
+  [
+   "Americas",
+   "about two thirds",
+   "subscriptions in North and South America"
+  ],
+  [
+   "EMEA",
+   "about a quarter",
+   "subscriptions in Europe, the Middle East and Africa"
+  ],
+  [
+   "Asia Pacific",
+   "the rest",
+   "subscriptions in Asia, the fastest-growing region"
+  ]
+ ],
+ "moat": "Analysts build models and workflows inside it, and a firm's data feeds are wired into its systems. Switching means rebuilding both, which is why retention runs above 90%.",
+ "rivals": [
+  "Bloomberg",
+  "S&P Global|SPGI",
+  "MSCI|MSCI",
+  "Morningstar|MORN"
+ ],
+ "risks": [
+  "Bloomberg is larger and better funded, and the two compete for the same desks",
+  "Guidance points to slower subscription growth this year than last",
+  "AI tools could make some data and research easier to get elsewhere"
+ ],
+ "opportunities": [
+  "New subscription value from AI products more than doubled in a year",
+  "Clients renew at high rates and are signing longer enterprise contracts",
+  "Management expects margins to rise again this fiscal year"
+ ],
+ "watch": "Organic subscription value growth against the guidance, and the operating margin.",
+ "updated": "2026-12"
+}

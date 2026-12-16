@@ -1,1 +1,41 @@
-{"t": "PNR", "what": "Pentair makes water equipment: pool pumps, filters and heaters, residential water softeners and filtration, and industrial pumps and valves for food and beverage plants.", "customers": "Pool builders and service companies, plumbing contractors, and industrial customers, through distributors.", "money": [["Pool", "the largest part and most of the profit", "pool pumps, filters, heaters and automation"], ["Water Solutions", "a large part", "residential and commercial water treatment"], ["Flow", "the rest", "pumps for agriculture, wastewater and industry"]], "moat": "Pool equipment is replaced on a schedule by service professionals who fit what they know, and Pentair is one of two brands that dominate American pool equipment.", "rivals": ["Hayward Holdings|HAYW", "Pool Corp|POOL", "Xylem|XYL", "A.O. Smith|AOS"], "risks": ["New pool construction fell sharply with interest rates and has not recovered", "Revenue has been flat around $4.1B for four years", "$1.8B of debt against $102M of cash"], "opportunities": ["A 15.7% net margin and $647M of free cash flow, after a transformation programme that raised margins", "Most pool revenue is replacement rather than new build, which is far steadier", "18 times earnings with the dividend raised for about fifty years"], "watch": "Pool segment sales and the operating margin, which the transformation programme targets.", "updated": "2026-11"}
+{
+ "t": "PNR",
+ "what": "Pentair makes water equipment: pool pumps, filters and heaters, residential and commercial water treatment, and pumps and valves for farms, wastewater and industry. In the third quarter of 2026 sales fell 4% to $976 million because pool sales dropped 18% while distributors finished cutting their inventories; the Flow and Water Solutions segments grew their profits by 15% and 16%, and adjusted earnings per share were $1.18 against $1.24 a year earlier. Its guidance includes the purchase of Taco, a maker of pumps and valves for heating and cooling systems, and fourth-quarter sales up 7–9%.",
+ "customers": "Pool builders and service companies, plumbing contractors, and industrial customers, through distributors.",
+ "money": [
+  [
+   "Water Solutions",
+   "the largest part in the latest quarter",
+   "residential and commercial water treatment and filtration"
+  ],
+  [
+   "Pool",
+   "a large part, usually the most profitable",
+   "pool pumps, filters, heaters and automation"
+  ],
+  [
+   "Flow",
+   "the rest",
+   "pumps for agriculture, wastewater and industry"
+  ]
+ ],
+ "moat": "Pool equipment is replaced on a schedule by service professionals who fit what they know, and Pentair is one of two brands that dominate American pool equipment.",
+ "rivals": [
+  "Hayward Holdings|HAYW",
+  "Pool Corp|POOL",
+  "Xylem|XYL",
+  "A.O. Smith|AOS"
+ ],
+ "risks": [
+  "Pool sales fell sharply this year as distributors cut their inventories",
+  "New pool construction is still weak while interest rates stay high",
+  "A weak pool season would hit what is usually its most profitable segment"
+ ],
+ "opportunities": [
+  "Pool distributors have finished cutting stock, so shipments can follow real demand again",
+  "Flow and Water Solutions grew their profits strongly",
+  "Taco adds pumps and valves for heating and cooling systems"
+ ],
+ "watch": "Pool sales in the 2027 season, the Taco integration and the operating margin.",
+ "updated": "2026-12"
+}

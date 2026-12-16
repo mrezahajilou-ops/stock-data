@@ -16,11 +16,34 @@ multiples (5.2x), which numloc leaves alone and are therefore written in the loc
 build(sd, lang, market, helpers, paged) -> [dict(url, title, desc, html, ld, date)]
   helpers: dict(fecha=fn(date) -> local date text, TODAY=date, MONTH=text, bars=fn(title, vals, fmt[, color]) -> svg html)
 """
-import json, subprocess, statistics, hashlib, html as H, datetime as dt
+import json, subprocess, statistics, hashlib, html as H, datetime as dt, time
 
 from local_pages_i18n import PACKS, MARKET
 
 e = lambda s: H.escape(str(s if s is not None else ''), quote=True)
+
+
+def _load(sd, market, tries=3):
+    """Read <market>.json from the stock-data branch "local". The site build scripts fetch that branch with "|| true",
+    so one failed fetch used to publish the site without its home-market pages (16 Dec 2026: 48 Jakarta pages vanished
+    from sahamelang.com in one build). When the data is missing, fetch the branch again before giving up."""
+    for i in range(tries):
+        try:
+            d = json.loads(subprocess.run(['git', '-C', sd, 'show', 'origin/local:%s.json' % market],
+                                          capture_output=True, timeout=60).stdout or b'null')
+        except Exception:
+            d = None
+        if d and d.get('rows'):
+            return d
+        if i + 1 < tries:
+            print('local_pages %s: data branch missing, fetching it again (try %d)' % (market, i + 2))
+            try:
+                subprocess.run(['git', '-C', sd, 'fetch', '-q', '--depth', '1', 'origin', '+local:refs/remotes/origin/local'],
+                               capture_output=True, timeout=180)
+            except Exception:
+                pass
+            time.sleep(5 * (i + 1))
+    return None
 
 
 def series(r, k):
@@ -462,10 +485,7 @@ def hub(U, med, asof, L, M, F, h):
 def build(sd, lang, market, helpers, paged=()):
     L, M = PACKS[lang], MARKET[market]
     F = Fmt(L, M)
-    try:
-        d = json.loads(subprocess.run(['git', '-C', sd, 'show', 'origin/local:%s.json' % market], capture_output=True, timeout=60).stdout or b'null')
-    except Exception:
-        d = None
+    d = _load(sd, market)
     if not d or not d.get('rows'):
         print('local_pages %s/%s: no data' % (lang, market))
         return []

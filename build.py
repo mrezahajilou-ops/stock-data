@@ -3116,9 +3116,15 @@ def write_related(recs, market, screener, ci):
     for k in ind:
         ind[k].sort(reverse=True)
     rivals = {}
-    pdir = os.path.join(os.getcwd(), "content", "profiles")
-    if os.path.isdir(pdir):
+    # 16 Dec 2026 (weekly review): Fair Isaac has no Farsi profile, so its strip showed Visa, Mastercard and Alibaba (the
+    # same Nasdaq "business services" industry) instead of Equifax and TransUnion. The English profiles name rivals for
+    # about 1,000 more companies; they fill in wherever the Farsi profile is missing or names none.
+    for pdir in (os.path.join(os.getcwd(), "content", "profiles"), os.path.join(os.getcwd(), "content", "profiles_en")):
+        if not os.path.isdir(pdir):
+            continue
         for f in os.listdir(pdir):
+            if not f.endswith(".json") or rivals.get(f[:-5]):
+                continue
             try:
                 pr = json.load(open(os.path.join(pdir, f), encoding="utf-8"))
                 rivals[f[:-5]] = [x.split("|")[1] for x in (pr.get("rivals") or []) if "|" in x]

@@ -1,1 +1,36 @@
-{"t": "ALSN", "what": "Allison Transmission makes automatic transmissions for heavy vehicles: refuse trucks, buses, fire engines, military vehicles and medium-duty commercial trucks.", "customers": "Truck and bus manufacturers who fit its transmissions, and fleets buying replacement parts.", "money": [["North America On-Highway", "the largest part", "transmissions for medium and heavy trucks and buses"], ["Defense", "a smaller part", "transmissions for tracked and wheeled military vehicles"], ["Outside North America and service parts", "the rest", "international sales and aftermarket parts"]], "moat": "Effectively the standard fully automatic transmission for North American vocational trucks, specified by fleets and built into vehicle designs that change slowly.", "rivals": ["Eaton|ETN", "Dana|DAN", "ZF Friedrichshafen", "Daimler Truck"], "risks": ["Electric trucks would not need a conventional automatic transmission at all", "Revenue fell from $3.2B to $3.0B as truck production slowed", "$2.9B of debt, though against $1.5B of cash"], "opportunities": ["A 20.7% net margin, exceptional for a vehicle parts maker, with $831M of free cash flow", "17.6 times earnings and the company buys back shares steadily", "Defence demand is rising, and service parts for the installed fleet earn high margins regardless of new truck sales"], "watch": "North American vocational truck build rates and the defence order book.", "updated": "2026-11"}
+{
+ "t": "ALSN",
+ "what": "Allison Transmission makes automatic transmissions for heavy vehicles such as refuse trucks, buses, fire engines, military vehicles and medium-duty trucks, and since 1 January 2026 it also owns Dana's former off-highway business, which makes axles, transmissions and drives for construction, farm and mining machines. In the third quarter of 2026 net sales rose 121% to $1.53 billion including the new unit; the original Allison business grew 27% to $881 million, with record North American on-highway sales, and the company raised its full-year guidance for the second quarter in a row. Diluted earnings per share rose 41% to $2.30, and net debt was $3.5 billion after the purchase.",
+ "customers": "Truck, bus and equipment makers that fit its transmissions and axles, the military, and fleets buying replacement parts.",
+ "money": [
+  [
+   "Allison Transmission",
+   "the larger part",
+   "automatic transmissions for trucks, buses and military vehicles, plus service parts"
+  ],
+  [
+   "Allison Off-Highway",
+   "a large part",
+   "axles, transmissions and drives for construction, farm and mining equipment, bought from Dana"
+  ]
+ ],
+ "moat": "Effectively the standard fully automatic transmission for North American vocational trucks, specified by fleets and built into vehicle designs that change slowly.",
+ "rivals": [
+  "ZF Friedrichshafen",
+  "Eaton|ETN",
+  "Voith",
+  "Carraro"
+ ],
+ "risks": [
+  "Electric trucks would not need a conventional automatic transmission",
+  "The off-highway business earns much lower margins than the original business",
+  "Debt rose sharply to pay for the purchase"
+ ],
+ "opportunities": [
+  "Demand for medium-duty and vocational trucks has picked up",
+  "Defence orders and service parts earn high margins",
+  "Savings and cross-selling from combining the off-highway business"
+ ],
+ "watch": "North American vocational truck builds, off-highway margins and debt reduction.",
+ "updated": "2026-12"
+}

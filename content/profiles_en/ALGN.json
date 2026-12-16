@@ -1,1 +1,36 @@
-{"t": "ALGN", "what": "Align Technology makes Invisalign, the clear plastic aligners that straighten teeth instead of metal braces, and the iTero scanners dentists use to take a digital impression of a mouth.", "customers": "Orthodontists and general dentists, who buy the aligners and prescribe them to patients.", "money": [["Clear Aligner", "the larger part", "Invisalign treatments sold to dental practices"], ["Imaging Systems and CAD/CAM", "the rest", "iTero intraoral scanners and software"]], "moat": "Twenty-five years of treatment data and software that predicts how teeth will move, plus scanners installed in practices that feed cases straight into the Invisalign workflow.", "rivals": ["Envista|NVST", "Dentsply Sirona|XRAY", "SmileDirectClub", "Straumann"], "risks": ["Revenue has been flat around $4.0B for four years: the growth phase has ended for now", "Orthodontic treatment is discretionary and often financed, so it suffers when credit tightens", "Patents on the core technology have expired and cheaper aligners are entering"], "opportunities": ["23 times earnings with $1.1B of cash against $114M of debt", "A 10.2% net margin and $603M of free cash flow", "Only a fraction of the world's orthodontic cases are treated with clear aligners, and teenagers are the largest untapped group"], "watch": "Clear aligner case volumes, particularly teenage cases.", "updated": "2026-11"}
+{
+ "t": "ALGN",
+ "what": "Align Technology makes Invisalign, the clear plastic aligners that straighten teeth instead of metal braces, and the iTero scanners dentists use to take a digital impression of the mouth. In the third quarter of 2026 revenue rose 1.9% to $1.01 billion: aligner shipments grew 6.6% to 690,600 cases and aligner revenue 4.2%, while scanner and software revenue fell 7.6% as dentists moved to cheaper models. Earnings per share rose to $1.90 from $0.78, but the company trimmed its 2026 revenue outlook to $4.11–4.13 billion as demand for elective dental care stays soft.",
+ "customers": "Orthodontists and general dentists, who buy the aligners and prescribe them to patients.",
+ "money": [
+  [
+   "Clear Aligner",
+   "the larger part",
+   "Invisalign treatments sold to dental practices"
+  ],
+  [
+   "Imaging Systems and CAD/CAM",
+   "the rest",
+   "iTero intraoral scanners and software"
+  ]
+ ],
+ "moat": "Twenty-five years of treatment data and software that predicts how teeth will move, plus scanners installed in practices that feed cases straight into the Invisalign workflow.",
+ "rivals": [
+  "Straumann",
+  "Dentsply Sirona|XRAY",
+  "Envista|NVST",
+  "Angel Align"
+ ],
+ "risks": [
+  "Orthodontic treatment is discretionary and often financed, so it suffers when consumers cut back",
+  "Scanner revenue is falling as dentists move to cheaper models",
+  "Patents on the core technology have expired and cheaper aligners keep entering"
+ ],
+ "opportunities": [
+  "Aligner volumes are growing again, and North American orthodontist shipments rose for the first time in six quarters",
+  "Only a fraction of orthodontic cases use clear aligners, and teenagers are the largest untapped group",
+  "Large cash reserves fund steady share buybacks"
+ ],
+ "watch": "Clear aligner case volumes, especially teenage cases, and the average selling price.",
+ "updated": "2026-12"
+}

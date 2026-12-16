@@ -1,1 +1,35 @@
-{"t": "PEN", "what": "Penumbra makes the catheters and devices doctors use to pull blood clots out of arteries and veins: stroke clots in the brain, pulmonary embolisms in the lungs, and clots in the legs.", "customers": "Interventional neurologists, radiologists and vascular specialists in hospitals.", "money": [["Thrombectomy", "the larger and growing part", "clot removal devices for brain, lung and peripheral vessels"], ["Embolization and access", "the rest", "coils and catheters for blocking vessels, plus access devices"]], "moat": "Devices designed for a procedure the company largely created, with physicians trained on its system and clinical evidence built specifically for it.", "rivals": ["Stryker|SYK", "Medtronic|MDT", "Johnson & Johnson|JNJ", "Inari Medical"], "risks": ["81 times earnings and 8 times sales, so the price assumes years of rapid growth", "Larger device makers are entering clot removal with their own systems", "Hospital capital and procedure budgets can delay adoption"], "opportunities": ["Revenue grew from $748M to $1.4B in four years with a 12.7% net margin", "$545M of cash against $197M of debt", "Clot removal in the lungs and legs is still early: most of those patients are treated with drugs today"], "watch": "Thrombectomy revenue growth and adoption in pulmonary embolism.", "updated": "2026-11"}
+{
+ "t": "PEN",
+ "what": "Penumbra makes the catheters and pumps doctors use to pull blood clots out of arteries and veins: stroke clots in the brain, pulmonary embolisms in the lungs and clots in the legs. In January 2026 Boston Scientific agreed to buy the company for $374 a share in cash and stock; the deal is awaiting approval from the US competition authority and is expected to close in early 2027.",
+ "customers": "Interventional neurologists, radiologists, cardiologists and vascular specialists in hospitals.",
+ "money": [
+  [
+   "Thrombectomy",
+   "the larger and growing part",
+   "computer-assisted clot removal systems for brain, lung and peripheral vessels"
+  ],
+  [
+   "Embolization and access",
+   "the rest",
+   "coils and catheters that block vessels to stop bleeding, plus access devices"
+  ]
+ ],
+ "moat": "Devices designed for a procedure the company largely created, with physicians trained on its system and clinical evidence built specifically for it.",
+ "rivals": [
+  "Stryker (Inari Medical)|SYK",
+  "Medtronic|MDT",
+  "Johnson & Johnson|JNJ"
+ ],
+ "risks": [
+  "The US competition authority asked for more information on the deal, which could delay or block it",
+  "Part of the price is paid in Boston Scientific shares, so the offer's value moves with that stock",
+  "Stryker, which bought Inari Medical, is a strong competitor in vein clot removal"
+ ],
+ "opportunities": [
+  "Boston Scientific agreed to sell its own peripheral coils to Merit Medical to clear the way for the deal",
+  "Clot removal in the lungs and legs is still early: most of those patients are treated with drugs today",
+  "Computer-assisted suction raises revenue per procedure"
+ ],
+ "watch": "The competition review and the closing date of the Boston Scientific deal.",
+ "updated": "2026-12"
+}

@@ -1,1 +1,36 @@
-{"t": "CHYM", "what": "Chime is an American banking app. It has no branches and holds no banking licence of its own: partner banks hold the deposits, and Chime earns most of its money from the fees merchants pay when customers use its debit cards.", "customers": "Americans earning roughly $35,000 to $75,000 a year, many of whom were charged overdraft fees by traditional banks.", "money": [["Payments revenue", "most of it", "interchange fees on debit and credit card spending"], ["Platform revenue", "the rest", "instant transfer fees, lending and other services"]], "moat": "Customers who route their salary into the account. Direct deposit makes an account the one people actually use, and moving it is enough effort that most never do.", "rivals": ["SoFi|SOFI", "Dave|DAVE", "Cash App|XYZ", "traditional banks"], "risks": ["Interchange fees are set by card networks and have been a target for regulators before", "A 2.1% margin after costs: the model needs enormous scale to earn much per customer", "SoFi and Cash App offer similar accounts and compete for the same customers"], "opportunities": ["$418M of free cash flow and $1.1B of cash against $135M of debt", "Revenue grew from $1.3B to $2.2B in two years", "Analysts see about 37% upside, with 21 covering the stock"], "watch": "Active members with direct deposit and revenue per active member.", "updated": "2026-11"}
+{
+ "t": "CHYM",
+ "what": "Chime is an American banking app. It has no branches, and partner banks hold its customers' deposits; Chime earns most of its money from the fees merchants pay when customers use its debit cards. In September 2026 it agreed to buy its partner Stride Bank for $590 million in cash, which would give it its own national bank charter as Chime Bank; the deal is expected to close in the first half of 2027.",
+ "customers": "Americans earning roughly $35,000 to $75,000 a year who want an account without monthly or overdraft fees, many of whom route their salary to Chime.",
+ "money": [
+  [
+   "Payments revenue",
+   "most of it",
+   "interchange fees on debit and credit card spending"
+  ],
+  [
+   "Platform revenue",
+   "the rest",
+   "fees for early pay (MyPay), instant transfers, lending and other services"
+  ]
+ ],
+ "moat": "Customers who route their salary into the account. Direct deposit makes an account the one people actually use, and moving it is enough effort that most never do.",
+ "rivals": [
+  "SoFi|SOFI",
+  "Block (Cash App)|XYZ",
+  "Dave|DAVE",
+  "PayPal|PYPL"
+ ],
+ "risks": [
+  "Interchange fees are set by card networks and have been a target for regulators before",
+  "Becoming a bank brings bank supervision and capital rules",
+  "Losses on early-pay advances and fee-free overdrafts rise when customers come under financial pressure"
+ ],
+ "opportunities": [
+  "Owning Stride would end the fees paid to partner banks and lower its funding costs",
+  "Chime has started to report quarterly profits as a listed company",
+  "Members who make Chime their main account bring more revenue each"
+ ],
+ "watch": "Active members, revenue per member, and approval of the Stride Bank purchase.",
+ "updated": "2026-12"
+}

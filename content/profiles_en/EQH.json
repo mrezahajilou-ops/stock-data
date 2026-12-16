@@ -1,1 +1,46 @@
-{"t": "EQH", "what": "Equitable Holdings sells retirement and life products in the United States: variable annuities, employer retirement plans and life insurance. It also owns most of AllianceBernstein, the asset manager.", "customers": "Americans saving for retirement through financial advisers, employers running workplace plans, and institutions investing with AllianceBernstein.", "money": [["Individual Retirement", "the largest part", "variable and registered index-linked annuities"], ["Group Retirement", "a large part", "retirement plans for schools and non-profits"], ["Investment Management and Research", "a large part", "its stake in AllianceBernstein"], ["Protection Solutions", "the rest", "life insurance and employee benefits"]], "moat": "A distribution force of advisers and a book of policies that stay for decades, plus an asset manager that earns fees on the same money.", "rivals": ["Corebridge Financial|CRBG", "Prudential Financial|PRU", "Lincoln National|LNC", "Brighthouse|BHF"], "risks": ["Variable annuity profits depend on equity markets, so a bear market hits both fees and hedging", "Reported earnings swing on hedge accounting rather than on the underlying business", "$4.6B of debt, and an insurance balance sheet whose value moves with bond markets"], "opportunities": ["10 times earnings and 5.3 times free cash flow, with $2.6B of free cash flow and $12.5B of cash", "Analysts see about 26% upside, with 11 covering the stock", "Registered index-linked annuities, where it is a leader, are the fastest-growing retirement product in America"], "watch": "Annuity net flows and the AllianceBernstein fee base.", "updated": "2026-11"}
+{
+ "t": "EQH",
+ "what": "Equitable Holdings sells retirement and life products in the United States, mainly annuities sold through advisers and retirement plans for teachers, and owns about two-thirds of the asset manager AllianceBernstein. In March 2026 it agreed an all-stock merger with Corebridge Financial; shareholders of both approved it in July 2026, and the combined company is to keep the Equitable name and the EQH ticker once regulators sign off.",
+ "customers": "Americans saving for retirement through financial advisers, school districts and non-profits running workplace plans, and institutions investing with AllianceBernstein.",
+ "money": [
+  [
+   "Individual Retirement",
+   "the largest part",
+   "registered index-linked and variable annuities"
+  ],
+  [
+   "Group Retirement",
+   "a large part",
+   "retirement plans for teachers and non-profits"
+  ],
+  [
+   "Asset Management",
+   "a large part",
+   "fees earned by AllianceBernstein"
+  ],
+  [
+   "Wealth Management and Protection",
+   "the rest",
+   "its own advisers and life insurance"
+  ]
+ ],
+ "moat": "One of the largest annuity distribution networks in the United States, teacher retirement plans that run for decades, and an asset manager that earns fees on the same money.",
+ "rivals": [
+  "Jackson Financial|JXN",
+  "Brighthouse Financial|BHF",
+  "Prudential Financial|PRU",
+  "Lincoln National|LNC"
+ ],
+ "risks": [
+  "Merging with Corebridge, a company of similar size, needs regulatory approval and a long integration",
+  "Equity market falls cut fees and raise hedging costs on annuities",
+  "Reported earnings swing on hedge accounting rather than on the underlying business"
+ ],
+ "opportunities": [
+  "The combined company would be one of the largest US retirement providers, targeting more than half a billion dollars of yearly cost savings",
+  "Registered index-linked annuities, where it is a leader, are among the fastest-growing retirement products",
+  "Moving Corebridge assets to AllianceBernstein would add fee income"
+ ],
+ "watch": "Regulatory approval and closing of the Corebridge merger, annuity sales and AllianceBernstein flows.",
+ "updated": "2026-12"
+}

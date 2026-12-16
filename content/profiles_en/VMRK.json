@@ -1,32 +1,38 @@
 {
  "t": "VMRK",
- "what": "This company owns and manages apartment buildings in large American cities. Its properties are concentrated in dense coastal and Sunbelt markets where renters are typically higher-income professionals.",
- "customers": "Apartment renters in major metropolitan areas, on leases typically of one year.",
+ "what": "Vivmark Residential is the largest listed owner of rental apartments in the United States. It was formed in August 2026 when AvalonBay Communities and Equity Residential completed a merger of equals: Equity Residential was renamed Vivmark, and AvalonBay shareholders received 2.793 Vivmark shares for each share they held. The company owns more than 184,000 apartments, mostly in Boston, New York, Washington, Seattle and California, and is growing in cities such as Denver, Dallas, Austin and Atlanta.",
+ "customers": "Renters in large US metropolitan areas, mostly working professionals on one-year leases in mid- and upper-priced buildings close to city centres and employment hubs.",
  "money": [
   [
-   "Rental income",
+   "Apartment rents",
    "almost all of revenue",
-   "apartment rents and associated fees"
+   "rent and fees from more than 184,000 apartments in about 15 metropolitan markets"
+  ],
+  [
+   "Development",
+   "small today, growing",
+   "about 11,100 apartments under construction, worth about $4.4 billion, that add rent once they are leased"
   ]
  ],
- "moat": "Buildings in locations where new apartment supply is restricted by land scarcity and planning rules, so existing stock holds pricing power.",
+ "moat": "Scale that no other listed landlord matches, a high credit rating that keeps its borrowing cheap, and buildings in coastal cities where scarce land and slow permits keep new competition out.",
  "rivals": [
   "Essex Property Trust|ESS",
   "UDR|UDR",
   "Camden Property Trust|CPT",
-  "Mid-America Apartment|MAA"
+  "Mid-America Apartment Communities|MAA",
+  "Greystar"
  ],
  "risks": [
-  "New apartment supply in Sunbelt markets has held down rents",
-  "Debt of about $6 billion against almost no cash",
-  "Rent control rules in some of its markets limit increases",
-  "Property values fall when interest rates rise"
+  "Combining two large companies' systems, staff and buildings can cost more and take longer than planned",
+  "Debt of about $17 billion after the merger, so higher interest rates raise its financing costs",
+  "Heavy new apartment supply in Sunbelt cities has held down rents there",
+  "Rent control rules in California and other coastal markets cap rent increases"
  ],
  "opportunities": [
-  "High mortgage rates keep would-be buyers renting for longer",
-  "Coastal markets have very little new supply under construction",
-  "A dividend yield above 4% backed by lease income"
+  "Cost savings from running two portfolios on one platform",
+  "Very little new construction in its coastal cities supports rents",
+  "A development pipeline that adds apartments at building cost rather than market prices"
  ],
- "watch": "Same-store rent growth and occupancy, and new supply in its markets.",
- "updated": "2026-11"
+ "watch": "Same-store rent growth and occupancy, the merger cost savings, and new supply in its Sunbelt markets.",
+ "updated": "2026-12"
 }

@@ -1,1 +1,41 @@
-{"t": "GME", "what": "GameStop sells video games, consoles and collectibles through about 3,000 stores, and since 2024 it has put much of its cash into bitcoin and treasury holdings.", "customers": "Gamers buying and trading in games and hardware, and collectors buying trading cards and figures.", "money": [["Hardware and accessories", "the largest part", "consoles, controllers and accessories"], ["Software", "a large part", "new and pre-owned games"], ["Collectibles", "the rest", "trading cards, figures and toys"]], "moat": "A trade-in business other retailers do not run: buying used games and consoles and reselling them earns a much higher margin than selling new ones, and the stores are where that happens.", "rivals": ["Amazon|AMZN", "Walmart|WMT", "Best Buy|BBY", "Steam"], "risks": ["Games are increasingly downloaded rather than bought on disc, which removes the core business", "Revenue fell from $6.0B to $3.6B in four years and stores keep closing", "The share price has long been driven by retail investor enthusiasm rather than results, and only one analyst covers it"], "opportunities": ["$9.0B of cash, well above the $13.6B market value once the convertible debt is counted", "Profitable again at $893M of net income, with $688M of free cash flow", "Collectibles and trading cards grow while game discs shrink, and carry better margins"], "watch": "Comparable store sales and what the company does with its cash pile.", "updated": "2026-11"}
+{
+ "t": "GME",
+ "what": "GameStop sells video games, consoles and collectibles through its stores, mostly in the United States, and online. In the third quarter of fiscal 2026 (to 31 October) net sales fell 9.1% to $746.0 million as stores closed and the French business was sold, but collectibles rose 47% to $376.6 million, just over half of sales, and operating income reached a third-quarter record of $163.7 million. In the same quarter it sold all of its bitcoin, about 3,858 coins for $328.7 million, with the rest delivered to settle options. At 31 October it held $5.2 billion of cash and short-term securities plus eBay shares worth $5.3 billion; eBay's board rejected GameStop's $125-a-share takeover proposal in May 2026.",
+ "customers": "Gamers buying and trading in games and hardware, and collectors buying trading cards and figures.",
+ "money": [
+  [
+   "Collectibles",
+   "just over half",
+   "trading cards, figures, toys and apparel"
+  ],
+  [
+   "Hardware and accessories",
+   "a large part",
+   "consoles, controllers and accessories"
+  ],
+  [
+   "Software",
+   "the rest",
+   "new and pre-owned games"
+  ]
+ ],
+ "moat": "A trade-in business other retailers do not run: buying used games, consoles and collectibles and reselling them earns a much higher margin than selling new ones, and the stores are where that happens.",
+ "rivals": [
+  "Amazon|AMZN",
+  "Walmart|WMT",
+  "Best Buy|BBY",
+  "Steam"
+ ],
+ "risks": [
+  "Games are increasingly downloaded rather than bought on disc, which removes the core business",
+  "Sales keep shrinking as stores close and foreign businesses are sold",
+  "Profits now swing with the value of its eBay shares and with financing moves such as the loss on exchanging convertible notes"
+ ],
+ "opportunities": [
+  "A very large pile of cash and securities, plus a sizeable stake in eBay",
+  "Operating profit hit a third-quarter record as costs fell and higher-margin products grew",
+  "Collectibles are growing fast and now make up more than half of sales"
+ ],
+ "watch": "Collectibles growth, holiday-quarter sales, and what GameStop does with its cash and its eBay stake.",
+ "updated": "2026-12"
+}

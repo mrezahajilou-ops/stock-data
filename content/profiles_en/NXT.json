@@ -1,1 +1,36 @@
-{"t": "NXT", "what": "Nextracker makes solar trackers: the steel structures and motors that tilt solar panels to follow the sun through the day, which raises a solar farm's output by roughly a fifth.", "customers": "Utility-scale solar developers and the engineering firms that build their projects.", "money": [["Solar trackers", "almost all of it", "tracker hardware and the software that controls it"], ["Foundations and software", "the rest", "foundation systems and yield optimisation software"]], "moat": "Trackers are engineered to a site and qualified into a developer's standard design, and Nextracker has the largest installed base and the supply chain to deliver at scale.", "rivals": ["Array Technologies|ARRY", "FTC Solar|FTCI", "GameChange Solar", "Soltec"], "risks": ["American solar tax credits have been changed by legislation, which moves project timing", "Steel prices and tariffs move the cost of every tracker", "Revenue is concentrated in large projects, so a handful of delays move a quarter"], "opportunities": ["Revenue grew from $1.5B to $3.6B in four years with a 16.5% net margin", "$1.1B of cash against $53M of debt", "Analysts see about 67% upside, with 29 covering the stock, and data centre power demand is driving new solar"], "watch": "Backlog and bookings, which lead revenue by about a year.", "updated": "2026-11"}
+{
+ "t": "NXT",
+ "what": "Nextpower, called Nextracker until November 2025, is the largest maker of solar trackers: the steel structures and motors that tilt solar panels to follow the sun, which raises a solar farm's output by roughly a fifth. It now also sells foundations, electrical wiring systems, inverters and battery storage. In its fiscal second quarter to 2 October 2026 revenue rose 23% to a record $1.11 billion and net income was $165 million; bookings topped $1 billion and the order backlog passed $6 billion. It raised its forecast for the year to March 2027 to revenue of $4.2–4.45 billion.",
+ "customers": "Utility-scale solar developers, the engineering firms that build their projects, and lately data centre owners buying storage and power equipment.",
+ "money": [
+  [
+   "Solar trackers",
+   "most of it",
+   "tracker hardware and the software that controls it"
+  ],
+  [
+   "Storage, electrical and other products",
+   "about a fifth and growing",
+   "battery storage, wiring systems, foundations, inverters and fixed-tilt structures"
+  ]
+ ],
+ "moat": "Trackers are engineered to a site and qualified into a developer's standard design, and Nextpower has the largest installed base and the supply chain to deliver at scale, now with more products to sell into each project.",
+ "rivals": [
+  "Array Technologies|ARRY",
+  "Arctech",
+  "GameChange Solar",
+  "FTC Solar|FTCI"
+ ],
+ "risks": [
+  "US solar tax credits were cut back by law, so projects that miss the deadlines lose their subsidy",
+  "Higher diesel, steel, freight and logistics costs are expected to squeeze margins in the second half",
+  "About four fifths of revenue comes from the United States, and a handful of large projects can move a quarter"
+ ],
+ "opportunities": [
+  "Record bookings lifted the backlog to a new high",
+  "More than a billion dollars of cash and no debt",
+  "Storage and power equipment for AI data centres open a second market beyond solar"
+ ],
+ "watch": "Bookings and backlog, which lead revenue by about a year, and margins as costs rise.",
+ "updated": "2026-12"
+}

@@ -1,1 +1,41 @@
-{"t": "SMTC", "what": "Semtech makes analogue and mixed-signal chips: the transceivers that move data over copper and fibre in data centres, circuit protection, and the LoRa radio technology used by long-range sensors.", "customers": "Data centre equipment makers, telecom operators, carmakers and industrial sensor manufacturers.", "money": [["Signal Integrity", "the largest part", "data centre and optical transceivers and retimers"], ["Analog Mixed Signal and Wireless", "a large part", "protection chips and LoRa radio"], ["IoT Systems and Connectivity", "the rest", "modules, routers and connectivity services"]], "moat": "LoRa is a de facto standard for long-range low-power sensor networks, and its data centre copper interconnect chips are designed into platforms years ahead.", "rivals": ["Marvell Technology|MRVL", "Broadcom|AVGO", "Credo Technology|CRDO", "MACOM|MTSI"], "risks": ["63 times earnings and 8 times sales", "A reported operating loss after write-downs on the Sierra Wireless acquisition", "$530M of debt against $195M of cash"], "opportunities": ["Revenue grew from $741M to $1.0B in four years with $184M of free cash flow", "Analysts see about 102% upside, with 15 covering the stock", "Data centre copper interconnect demand is rising with AI cluster build-outs, which is its best business"], "watch": "Data centre segment revenue and the gross margin.", "updated": "2026-11"}
+{
+ "t": "SMTC",
+ "what": "Semtech makes chips that move data and connect devices: high-speed optical, copper and photonic links for AI data centres, the LoRa radio used by long-range low-power sensors, and protection chips for electronics. In its fiscal third quarter to 25 October 2026 sales rose 58% to a record $423.0 million, with data centre revenue up 158% to $145 million and LoRa sales up 69% to $68 million, and net income was $98.6 million. It is selling the cellular module business that came with Sierra Wireless to Compal Electronics for $62 million, with closing expected by the end of January 2027.",
+ "customers": "Data centre equipment makers, network operators, industrial and utility customers building sensor networks, and consumer electronics makers.",
+ "money": [
+  [
+   "Industrial",
+   "about half",
+   "LoRa radios, IoT modules and routers, industrial protection chips"
+  ],
+  [
+   "Infrastructure",
+   "about two fifths",
+   "data centre and telecom chips for optical, copper and photonic links"
+  ],
+  [
+   "High-end consumer",
+   "the rest",
+   "protection and power chips for phones, PCs and wearables"
+  ]
+ ],
+ "moat": "LoRa is the de facto standard for long-range low-power sensor networks, and its data centre interconnect chips are designed into platforms years ahead.",
+ "rivals": [
+  "Marvell Technology|MRVL",
+  "Broadcom|AVGO",
+  "Credo Technology|CRDO",
+  "MACOM|MTSI"
+ ],
+ "risks": [
+  "Debt is about twice its cash",
+  "Expanding the photonics factory holds back the gross margin for now",
+  "Data centre sales depend on a handful of large AI build-outs and can swing"
+ ],
+ "opportunities": [
+  "The company expects data centre revenue to more than double this fiscal year and to pass a billion dollars the next",
+  "LoRa sales are at a record and growing fast",
+  "Selling the low-margin module business leaves it focused on data centres and LoRa"
+ ],
+ "watch": "Data centre revenue, the gross margin as photonics output grows, and the closing of the module sale.",
+ "updated": "2026-12"
+}

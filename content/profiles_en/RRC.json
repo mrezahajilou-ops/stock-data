@@ -1,1 +1,41 @@
-{"t": "RRC", "what": "Range Resources drills for natural gas in the Marcellus shale of Pennsylvania, and produces a large volume of natural gas liquids such as ethane and propane alongside it.", "customers": "Gas utilities, power generators, petrochemical plants and export terminals.", "money": [["Natural gas", "the largest part", "dry gas from Marcellus wells"], ["Natural gas liquids", "a large part", "ethane, propane and butane, much of it exported"], ["Oil and condensate", "the rest", "a small liquids stream"]], "moat": "Acreage in the liquids-rich part of the Marcellus, where the gas comes with valuable liquids attached, and decades of drilling inventory already held.", "rivals": ["EQT|EQT", "Antero Resources|AR", "CNX Resources|CNX"], "risks": ["Natural gas prices set the revenue and the company has no influence over them", "Revenue swung from $5.3B to $2.4B and back to $3.1B in three years", "Appalachian pipeline capacity limits how much gas can reach better-paying markets"], "opportunities": ["12.9 times earnings with a 21.1% net margin and $765M of free cash flow", "Liquefied natural gas exports and data centre power demand are both new sources of gas demand", "Natural gas liquids are priced off oil rather than gas, which diversifies the revenue"], "watch": "Realised gas prices against the benchmark, and the natural gas liquids share of revenue.", "updated": "2026-11"}
+{
+ "t": "RRC",
+ "what": "Range Resources drills for natural gas in the Marcellus shale of Pennsylvania and produces a large volume of natural gas liquids such as ethane and propane alongside it. In October 2026 it agreed to be bought by EQT in an all-stock deal: each Range share becomes 0.987 EQT shares, Range holders would own about 27% of the combined company, and closing is expected in the first quarter of 2027. In the third quarter of 2026 revenue rose 26% to $842.8 million and net income was $175.3 million; liquids output reached a record 133,173 barrels a day.",
+ "customers": "Gas utilities, power generators, petrochemical plants and export terminals.",
+ "money": [
+  [
+   "Natural gas",
+   "the largest part",
+   "about two thirds of output, from Marcellus wells"
+  ],
+  [
+   "Natural gas liquids",
+   "a large part",
+   "ethane, propane and butane, much of it exported"
+  ],
+  [
+   "Oil and condensate",
+   "the rest",
+   "a small liquids stream"
+  ]
+ ],
+ "moat": "Acreage in the liquids-rich part of the Marcellus, where the gas comes with valuable liquids attached, and decades of drilling inventory already held.",
+ "rivals": [
+  "EQT|EQT",
+  "Expand Energy|EXE",
+  "Antero Resources|AR",
+  "CNX Resources|CNX"
+ ],
+ "risks": [
+  "The EQT deal still needs shareholder and regulatory approval, and with a fixed exchange ratio the share price now largely follows EQT's",
+  "Natural gas prices set the revenue and the company has no influence over them",
+  "Appalachian pipeline capacity limits how much gas can reach better-paying markets"
+ ],
+ "opportunities": [
+  "Holders would own about a quarter of the largest US natural gas producer, with decades of drilling inventory",
+  "Record liquids output after new infrastructure came into service in its liquids-rich area",
+  "Liquefied natural gas exports and data centre power demand are new sources of gas demand"
+ ],
+ "watch": "The shareholder votes and regulatory approval for the EQT merger, expected to close in the first quarter of 2027.",
+ "updated": "2026-12"
+}

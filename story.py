@@ -339,10 +339,11 @@ def paragraphs(d, ctx, P, name, ind_name, stock_url, peer_name, wrap=lambda x: x
         pe, mpe = r.get('pe'), g['med_pe']
         if pe and 0 < pe < 300 and mpe:
             ratio = pe / mpe
-            if ratio > 1.3:
+            # "close to the median" only within about 15%: a P/E 24% below the median is not "in line with peers"
+            if ratio > 1.18:
                 w.say('peer_pe_hi', pe=F.num(pe), med=F.num(mpe), x=F.times(ratio))
                 sal += 1
-            elif ratio < 0.75:
+            elif ratio < 0.85:
                 w.say('peer_pe_lo', pe=F.num(pe), med=F.num(mpe))
                 sal += 1
             else:

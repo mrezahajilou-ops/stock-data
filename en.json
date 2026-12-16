@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "stm-aws-lasers-premarket-dec16",
+   "t": "2026-12-16T11:00:00Z",
+   "text": "$STM up 5.56% at $42.18 premarket after a second multiyear, multibillion-dollar deal to supply AI data-centre lasers to $AMZN's AWS; AWS gets warrants for up to 13.6M shares",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64194306/stmicroelectronics-lands-another-multibillion-dollar-amazon-ai-deal"
+  },
+  {
+   "id": "wor-q2-beat-premarket-dec16",
+   "t": "2026-12-16T10:30:00Z",
+   "text": "$WOR jumps 12.5% premarket to $61.10 after Worthington Enterprises beats fiscal Q2 earnings and sales estimates",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64194276/why-worthington-enterprises-shares-are-trading-higher-by-over-12-here-are-20-stocks-moving-premarket"
+  },
+  {
    "id": "us-futures-wed-dec16",
    "t": "2026-12-16T08:30:00Z",
    "text": "US futures point to a rebound: S&P 500 futures up 0.6%, Nasdaq futures up 1.0% ahead of retail sales data",
@@ -13,6 +27,13 @@
    "text": "Europe opens lower ahead of ECB decision: STOXX 600 down 0.39% to 632.24, defence stocks drag; $STM surges on a multibillion-dollar deal with $AMZN",
    "src": "Reuters",
    "url": "https://www.aol.com/articles/european-shares-slip-defence-stocks-082439000.html"
+  },
+  {
+   "id": "uk-cpi-nov-dec16",
+   "t": "2026-12-16T07:00:00Z",
+   "text": "UK inflation holds at 3.6% in November, below the 3.7% economists expected, a day before the Bank of England's rate decision",
+   "src": "PA via Yahoo News UK",
+   "url": "https://uk.news.yahoo.com/uk-inflation-holds-3-6-092557471.html"
   },
   {
    "id": "asia-close-dec16",
@@ -3606,5 +3627,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-16T11:00:48Z"
+ "updated": "2026-12-16T11:30:29Z"
 }

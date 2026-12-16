@@ -1,37 +1,46 @@
 {
  "t": "AIN",
- "what": "Albany International has two businesses: Machine Clothing, which makes the custom belts and fabrics used on paper machines, and Albany Engineered Composites, which makes 3D-woven composite parts for aircraft engines and airframes.",
- "customers": "Paper and packaging mills, and aerospace companies such as Safran, GE and Sikorsky.",
+ "what": "Albany International has two businesses. Machine Clothing makes the large custom belts and fabrics that run on paper, tissue, packaging-board and nonwovens machines and wear out with use. Albany Engineered Composites makes advanced composite parts for aircraft and defense programs, including the fan blades and fan cases of the LEAP jet engine and parts for the CH-53K helicopter, the F-35 and the JASSM missile.",
+ "customers": "Paper, tissue, packaging-board and nonwovens producers worldwide, which replace machine clothing regularly; and aerospace and defense manufacturers such as the LEAP engine program, Sikorsky (CH-53K), Lockheed Martin (F-35, JASSM) and Boeing (787).",
  "money": [
   [
-   "Machine clothing",
-   "about 60%",
-   "Paper machine fabrics"
+   "Net revenue",
+   "$349.5 million",
+   "Third quarter of 2026, up from $261.4 million"
   ],
   [
-   "Engineered composites",
-   "about 40%",
-   "Aerospace composite parts"
+   "Net income",
+   "$41.7 million",
+   "Third quarter of 2026, or $1.46 a share, against a loss of $97.8 million"
   ],
   [
-   "Revenue",
-   "$1.18 billion",
-   "Year 2025; net loss $57 million, after charges"
+   "Adjusted EBITDA",
+   "$100.1 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "Specialized weaving technology and long-standing relationships with paper mills and aircraft programs.",
+ "moat": "Machine clothing is a consumable: every paper and tissue machine needs replacement belts, and Albany’s long customer relationships and know-how across machine sections keep orders coming back. In aerospace it is the exclusive supplier of LEAP composite fan blades and fan cases under a long-term contract, a position that took years of qualification. Competition from Valmet, Andritz and Voith in machine clothing and cost overruns on fixed-price aerospace work limit the edge.",
  "rivals": [
-  "Valmet",
-  "Andritz",
-  "Hexcel|HXL",
-  "Howmet Aerospace|HWM"
+  "Hexcel|HXL"
  ],
  "risks": [
-  "Paper industry decline in some grades",
-  "Aerospace program changes",
-  "Charges on composite contracts",
-  "Currency moves"
+  "Fixed-price aerospace work can turn into losses, as the CH-53K program did with a $147.3 million charge in the third quarter of 2025",
+  "Machine Clothing revenue fell 3.0% in the third quarter, and management expects it to be slightly lower for 2026",
+  "Third-quarter profit included about $33.4 million of favorable adjustments from renegotiating the CH-53K contract",
+  "Fourth-quarter guidance of 65 to 75 cents of adjusted EPS is well below the third quarter’s $1.68"
  ],
- "watch": "Machine clothing margins, aerospace program rates and portfolio changes.",
- "updated": "2026-12"
+ "opportunities": [
+  "The strategic review of the Amelia Earhart Drive facility ended in the third quarter, and the CH-53K contract was renegotiated",
+  "Engineered Composites is growing as production ramps up across several programs",
+  "Management sees openings in missiles, hypersonics, space and next-generation aircraft"
+ ],
+ "watch": "Engineered Composites margins after the CH-53K renegotiation and whether Machine Clothing volumes stabilize.",
+ "updated": "2026-12",
+ "view": [
+  "Albany International’s third quarter of 2026 marked a turn after a difficult year. Net revenue rose 33.7% to $349.5 million from $261.4 million a year earlier, when results were hit by a $147.3 million CH-53K loss-reserve adjustment. Net income attributable to the company was $41.7 million, or $1.46 a share, against a loss of $97.8 million, or $3.37 a share; adjusted EBITDA was $100.1 million and adjusted EPS $1.68.",
+  "Engineered Composites drove the improvement with higher volumes and about $33.4 million of favorable adjustments after the CH-53K contract was renegotiated, while Machine Clothing revenue fell 3.0% on lower volume and geographic mix. President and chief executive Gunnar Kleveland said the strategic review of the Amelia Earhart Drive facility was completed in under a year and that the company can now focus on aerospace and defense opportunities such as missiles, hypersonics, space and next-generation aircraft. Free cash flow was $36.5 million, and Albany paid $7.9 million of dividends in the quarter.",
+  "Mid-December 2026 found the shares near $59.80, a market value of about $1.7 billion, or about 19.6 times trailing earnings, which include the CH-53K adjustments, and 20.5 times expected earnings. Enterprise value of about $2.0 billion is 8.7 times trailing EBITDA. The shares trade at about 1.3 times sales, 24.3 times free cash flow and 2.2 times book value, with a dividend yield of about 1.8%."
+ ],
+ "bull": "Aerospace programs ramp up profitably, composite margins rise toward management’s mid-teens goal and paper markets steady.",
+ "bear": "New cost overruns hit fixed-price programs and demand for paper-machine fabrics weakens further."
 }

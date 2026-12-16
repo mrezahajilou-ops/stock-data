@@ -1,31 +1,47 @@
 {
  "t": "AGM",
- "what": "Federal Agricultural Mortgage Corporation (Farmer Mac) is a government-sponsored enterprise that provides a secondary market for agricultural real estate loans, rural utility loans and renewable energy and broadband infrastructure loans.",
- "customers": "Banks, insurance companies and cooperatives that make rural and agricultural loans.",
+ "what": "Farmer Mac, the Federal Agricultural Mortgage Corporation, is a federally chartered company that provides a secondary market for loans to farms, ranches and rural infrastructure. It buys, guarantees and funds agricultural mortgages and loans to rural power providers, renewable-energy projects and broadband networks, financing itself mainly by issuing debt.",
+ "customers": "Banks, insurance companies and other lenders that serve rural America and want to free up capital, plus rural electric cooperatives, renewable-energy projects and broadband providers that borrow through its Infrastructure Finance business.",
  "money": [
   [
-   "Net interest income",
-   "nearly all",
-   "Interest on loans and guarantees it holds"
+   "Net income to common stockholders",
+   "$54.9 million",
+   "Third quarter of 2026, or $5.03 a share, up from $48.7 million"
   ],
   [
-   "Revenue",
-   "$408 million",
-   "Year 2025; net income $207 million"
+   "Core earnings",
+   "$52.6 million",
+   "Third quarter of 2026, or $4.82 a share, up 6%"
+  ],
+  [
+   "Outstanding business volume",
+   "$38.5 billion",
+   "September 30, 2026, a record, up 24% from a year earlier"
   ]
  ],
- "moat": "A federal charter that gives it low funding costs and a unique role in rural finance.",
+ "moat": "Farmer Mac’s federal charter as a secondary market for agricultural credit and its access to low-cost funding in the debt markets let it earn a steady spread with low overhead, and lenders use it to free up capital. The edge is narrower than the charter suggests: Farm Credit System lenders, banks and insurance companies compete directly for the best loans.",
  "rivals": [
-  "Farm Credit System banks",
-  "Rabobank",
-  "Banks holding farm loans"
+  "MetLife|MET",
+  "Wells Fargo|WFC"
  ],
  "risks": [
-  "Farm income and land values",
-  "Credit losses in renewable or broadband loans",
-  "Interest rate changes",
-  "Government policy changes"
+  "About $36 billion of debt funds the loans it holds, so funding costs and interest-rate moves can squeeze its spread",
+  "The company described a market environment of greater uncertainty and increasingly challenging conditions",
+  "Higher provisions for losses and operating costs held core earnings growth to 6% while core revenue rose about 17%",
+  "Core earnings fell $6.2 million from the second quarter, which had a one-time benefit"
  ],
- "watch": "Loan volume growth, credit quality, net interest margin and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Renewable Energy business volume grew 57% from a year earlier to about $3.6 billion",
+  "Rural electric providers are investing in grid upgrades and electrification, adding Power & Utilities volume",
+  "Net interest income rose 18% to $115.9 million as the portfolio grew"
+ ],
+ "watch": "How fast business volume keeps growing and whether credit costs stay low as farm conditions get tougher.",
+ "updated": "2026-12",
+ "view": [
+  "Farmer Mac’s third quarter of 2026 brought another record in business volume. Outstanding business volume rose 24% from a year earlier to $38.5 billion, with net growth of $1.3 billion in the quarter across all segments. Net interest income rose 18% to $115.9 million, and net effective spread, the company’s non-GAAP measure of its lending margin, rose 16% to $113.9 million.",
+  "Net income attributable to common stockholders rose to $54.9 million, or $5.03 a share, from $48.7 million, or $4.44, a year earlier. Core earnings rose 6% to $52.6 million, or $4.82 a share, as higher provisions for losses and operating costs offset part of the revenue growth. Renewable Energy volume grew 57% to about $3.6 billion, and the company ended the quarter with core capital of $1.9 billion and a Tier 1 capital ratio of 12.9%. It said the results came in a market environment of greater uncertainty and increasingly challenging conditions.",
+  "Mid-December 2026 found the shares near $157.98, a market value of about $1.7 billion, or about 8.4 times trailing earnings and 7.3 times expected earnings. The shares trade at about 0.93 times book value and yield nearly 4%. Enterprise-value and cash-flow multiples are left out because Farmer Mac is a lender: its roughly $36 billion of debt funds the loans it holds, so those ratios say little about the business."
+ ],
+ "bull": "Business volume keeps growing at double-digit rates, spreads hold and credit losses stay low.",
+ "bear": "Farm conditions worsen, credit losses rise and funding costs squeeze the spread."
 }

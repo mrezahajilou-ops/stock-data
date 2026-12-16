@@ -1,32 +1,48 @@
 {
  "t": "NSP",
- "what": "Insperity is a professional employer organization (PEO) that handles HR, payroll, benefits, compliance and workers' compensation for small and mid-sized US businesses, acting as co-employer of their workers, and sells HR software.",
- "customers": "Small and mid-sized businesses across the US.",
+ "what": "Insperity is a professional employer organization (PEO): it becomes the co-employer of the staff at small and midsize businesses and takes over payroll, health and retirement benefits, workers’ compensation, HR compliance and related services, alongside software for HR and payroll.",
+ "customers": "Small and midsize U.S. businesses that want big-company benefits and HR support without building their own HR department; in the third quarter of 2026 it paid an average of 307,265 worksite employees a month.",
  "money": [
   [
-   "PEO services",
-   "nearly all",
-   "Fees covering payroll, benefits and HR services"
+   "Revenue",
+   "$1.65 billion",
+   "Third quarter of 2026, up 2%"
   ],
   [
-   "Revenue",
-   "$6.81 billion",
-   "Year 2025, up from $6.58 billion in 2024; net loss $7 million"
+   "Net loss",
+   "$1 million",
+   "Third quarter of 2026, or 2 cents a share, against a $20 million loss a year earlier"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$31 million",
+   "Third quarter of 2026, up 210%"
   ]
  ],
- "moat": "Bundled benefits at large-group prices and high-touch HR service.",
+ "moat": "Insperity’s scale lets it buy health insurance and other benefits on terms a small company could not get alone, and decades of HR, payroll and compliance know-how make clients reluctant to switch once payroll and benefits run through it. The edge is limited: rival PEOs and payroll companies offer similar bundles, and rising health costs can squeeze margins quickly.",
  "rivals": [
   "TriNet|TNET",
   "ADP|ADP",
-  "Paychex|PAYX",
-  "Justworks"
+  "Paychex|PAYX"
  ],
  "risks": [
-  "Health insurance claims costs rising faster than pricing",
-  "Clients cutting staff",
-  "Competition",
-  "Benefit plan renewals"
+  "Benefits costs per covered employee rose about 5% in the first nine months of 2026; when health costs outrun pricing, as in 2025, profits fall quickly",
+  "The average number of paid worksite employees fell 2% in the third quarter, so growth relies on higher pricing",
+  "Book value is small after years of dividends and buybacks, which leaves little equity cushion",
+  "Fourth-quarter guidance allows for adjusted EPS as low as 7 cents"
  ],
- "watch": "Worksite employee growth, benefit cost trends, margins and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Gross profit per worksite employee rose 8% to $225 a month in the third quarter as pricing caught up with benefits costs",
+  "Operating expenses fell 5% in the third quarter as part of the margin-recovery plan",
+  "Management says combining AI tools with its HR professionals can strengthen demand from small and midsize businesses"
+ ],
+ "watch": "Whether pricing keeps running ahead of benefits costs and whether worksite-employee numbers stop falling.",
+ "updated": "2026-12",
+ "view": [
+  "Insperity’s third quarter of 2026 showed its margin recovery taking hold. Revenue rose 2% to $1.65 billion even though the average number of paid worksite employees fell 2% to 307,265, because revenue per worksite employee rose 4% on higher pricing. The net loss narrowed to $1 million, or 2 cents a share, from $20 million a year earlier, and adjusted EBITDA rose 210% to $31 million, with adjusted EPS of 22 cents against an adjusted loss of 20 cents.",
+  "For the first nine months, revenue rose 2% to $5.2 billion, net income rose 38% to $36 million, or 95 cents a share, and adjusted EBITDA rose 18% to $170 million. Insperity paid $69 million of dividends and bought back about 302,000 shares in that period. Its fourth-quarter guidance calls for adjusted EPS of 7 to 42 cents, which puts full-year adjusted EPS at $1.93 to $2.28, and chairman and chief executive Paul Sarvadi said margin recovery remains the top priority.",
+  "Mid-December 2026 found the shares near $40.85, a market value of about $1.6 billion. Trailing earnings are close to zero, so the trailing P/E of about 511 says little; on expected earnings the multiple is about 14. The shares trade at about 0.23 times revenue and 7.9 times free cash flow, and enterprise value is about $1.4 billion. EV/EBITDA is left out because trailing EBITDA in our data is far below the company’s adjusted figure, and the dividend yield because it does not match the dividends paid."
+ ],
+ "bull": "Pricing keeps outrunning benefits costs, margins return to earlier levels and worksite employees grow again.",
+ "bear": "Health costs jump again, clients leave and the thin equity base limits dividends and buybacks."
 }

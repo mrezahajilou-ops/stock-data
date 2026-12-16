@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "us-flash-pmi-dec-dec16",
+   "t": "2026-12-16T14:45:00Z",
+   "text": "US flash composite PMI falls to 51.3 in December from 53.7; manufacturing 52.2 vs 54.0 expected, services 51.7 vs 54.5 expected",
+   "src": "S&P Global via MLQ.ai",
+   "url": "https://mlq.ai/news/us-flash-pmi-falls-to-513-as-services-and-factories-miss-forecasts/"
+  },
+  {
    "id": "us-open-dec16",
    "t": "2026-12-16T14:31:00Z",
    "text": "US open: S&P 500 up 0.5% and Nasdaq up 0.8% as $MU leads a chip-stock comeback; Dow down 131 points (0.3%)",
@@ -13,6 +20,13 @@
    "text": "US industrial production falls 0.1% in November vs +0.1% expected; manufacturing output down 0.2%, capacity utilization slips to 76.7%",
    "src": "Federal Reserve via ROIC.ai",
    "url": "https://www.roic.ai/news/us-industrial-production-slips-01-in-november-missing-forecasts-12-16-2026"
+  },
+  {
+   "id": "mu-aapl-modem-memory-dec16",
+   "t": "2026-12-16T13:56:00Z",
+   "text": "$MU up 6.6% premarket after deals with $AAPL to supply US-made memory for Apple's in-house 5G modems, with about $8.5B in direct commitments for chips from Micron's Manassas, Virginia plant",
+   "src": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-shares-climb-apple-signs-145631357.html"
   },
   {
    "id": "us-retail-sales-nov-dec16",
@@ -3662,5 +3676,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-16T15:00:40Z"
+ "updated": "2026-12-16T15:30:34Z"
 }

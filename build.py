@@ -529,8 +529,9 @@ REV_TOTAL = ["us-gaap:RevenuesNetOfInterestExpense", "us-gaap:Revenues", "us-gaa
 BANK_NII, BANK_NONII = "us-gaap:InterestIncomeExpenseNet", "us-gaap:NoninterestIncome"
 
 
-def revenue_max(per_tag):
+def revenue_max(per_tag, tops=None):
     """per_tag: list of {end: value}. Max per period end (ends within 10 days are the same period).
+    tops: optional {end: gross profit + cost of revenue}, the top line as the income statement adds it up.
 
     One definition for the whole series. Taking the largest tag year by year is right when a high-priority tag holds
     only a component, but it breaks when a company retires a tag: Diageo's older years carry sales including excise
@@ -568,6 +569,14 @@ def revenue_max(per_tag):
             rv = nearest(per_tag[i_rv], k) if per_tag[i_rv] else None
             if isinstance(rv, (int, float)) and rv > 0 and 1.0 < out[k] / rv <= 1.10 \
                     and any(abs(days(x, k)) <= 10 for x in per_tag[i_rv]):
+                # 16 Dec 2026: NetApp files its Hybrid Cloud segment (2,096M) as "Revenues" next to total net revenues of
+                # 2,300M (Q2 FY2027), 9.7% apart, so the rule above showed the segment as the company's revenue. When
+                # gross profit plus cost of revenue add up to the contract figure and not to "Revenues", the contract
+                # figure is the top line and stays.
+                top = nearest(tops, k, 10) if tops else None
+                if isinstance(top, (int, float)) and top > 0 and abs(top / out[k] - 1) <= 0.005 \
+                        and abs(top / rv - 1) > 0.005:
+                    continue
                 out[k], who[k] = rv, i_rv
     forced = set()
     if not out:
@@ -955,7 +964,9 @@ def build_company(cik, entry, facts):
     alts = [annual_series(facts, [tg], "dur", {})[0] for tg in REV_TOTAL]
     nii, nonii = annual_series(facts, [BANK_NII], "dur", {})[0], annual_series(facts, [BANK_NONII], "dur", {})[0]
     bank = {e: v + nearest(nonii, e) for e, v in nii.items() if nearest(nonii, e) is not None}
-    best, restated = revenue_max(alts)
+    _gp, _cg = annual_series(facts, CONCEPTS["gross_profit"][1], "dur", {})[0], annual_series(facts, CONCEPTS["cogs"][1], "dur", {})[0]
+    tops = {e: v + nearest(_cg, e, 10) for e, v in _gp.items() if v is not None and nearest(_cg, e, 10) is not None}
+    best, restated = revenue_max(alts, tops)
     for e, v in best.items():
         cur = nearest(series["revenue"], e)
         # restated: an older year rewritten in the definition the company files today, so it must overwrite the
@@ -1202,7 +1213,9 @@ def build_company(cik, entry, facts):
         q_alts = [quarterly(facts, [tg]) for tg in REV_TOTAL]
         q_nii, q_non = quarterly(facts, [BANK_NII]), quarterly(facts, [BANK_NONII])
         q_bank = {e: v + q_non[e] for e, v in q_nii.items() if v is not None and q_non.get(e) is not None}
-        qbest, q_restated = revenue_max(q_alts)
+        _qgp, _qcg = quarterly(facts, CONCEPTS["gross_profit"][1]), quarterly(facts, CONCEPTS["cogs"][1])
+        q_tops = {e: v + nearest(_qcg, e, 10) for e, v in _qgp.items() if v is not None and nearest(_qcg, e, 10) is not None}
+        qbest, q_restated = revenue_max(q_alts, q_tops)
         for e, v in qbest.items():
             k = next((x for x in qr if abs(days(x, e)) <= 10), None)
             if k is None:

@@ -1,1 +1,36 @@
-{"t": "PAYC", "what": "Paycom sells payroll and HR software to American companies, and unusually it makes employees enter their own payroll data through its Beti product, which cuts the errors employers pay to fix.", "customers": "Mid-sized American employers, on monthly fees per employee.", "money": [["Recurring revenue", "almost all of it", "payroll, HR, time and talent modules billed per employee per month"], ["Implementation and other", "the rest", "setup fees and interest on client payroll funds"]], "moat": "Payroll is changed reluctantly: a conversion risks paying people wrong, which no HR director wants to own. Retention runs around 90% year after year.", "rivals": ["ADP|ADP", "Paylocity|PCTY", "Paychex|PAYX", "Workday|WDAY"], "risks": ["Revenue growth has slowed from the 25%-plus of earlier years", "Beti reduces the services revenue Paycom used to earn from fixing payroll errors", "Interest on client funds is a meaningful profit source and falls with interest rates"], "opportunities": ["A 22.1% net margin and $659M of free cash flow on $2.2B of revenue", "$370M of cash against $90M of debt", "23 times earnings for a business with recurring revenue and 90% retention; analysts see about 13% upside"], "watch": "Recurring revenue growth and the annual retention rate.", "updated": "2026-11"}
+{
+ "t": "PAYC",
+ "what": "Paycom sells payroll and HR software to American companies, and unusually it makes employees enter their own payroll data through its Beti product, which cuts the errors employers pay to fix. In the third quarter of 2026 revenue rose 10% to $544 million and net income 20% to $133 million; it raised its full-year revenue forecast to $2.213–2.218 billion, which includes about $107 million of interest on client funds.",
+ "customers": "Mid-sized American employers, on monthly fees per employee.",
+ "money": [
+  [
+   "Recurring revenue",
+   "almost all of it",
+   "payroll, HR, time and talent modules billed per employee per month"
+  ],
+  [
+   "Implementation and other",
+   "the rest",
+   "setup fees and interest on client payroll funds"
+  ]
+ ],
+ "moat": "Payroll is changed reluctantly: a conversion risks paying people wrong, which no HR director wants to own. Retention runs around 90% year after year.",
+ "rivals": [
+  "ADP|ADP",
+  "Paylocity|PCTY",
+  "Paychex|PAYX",
+  "Workday|WDAY"
+ ],
+ "risks": [
+  "Revenue growth has slowed from the much faster pace of earlier years",
+  "Interest on client funds is a meaningful profit source and falls with interest rates",
+  "It now carries more debt than cash"
+ ],
+ "opportunities": [
+  "Automation and AI tools are lifting margins",
+  "Payroll is rarely changed, so revenue is highly recurring",
+  "Strong cash generation is paying down debt"
+ ],
+ "watch": "Recurring revenue growth, margins and the annual retention rate.",
+ "updated": "2026-12"
+}

@@ -1,1 +1,46 @@
-{"t": "UNM", "what": "Unum sells employee benefits: disability insurance that pays part of someone's salary if they cannot work, group life, dental and supplemental health cover, mostly bought by employers for their staff.", "customers": "Employers in the United States and Britain, who offer the cover to employees.", "money": [["Unum US", "the largest part", "group disability, life and supplemental benefits"], ["Unum International", "a smaller part", "the same products in Britain and Poland"], ["Colonial Life", "a large part", "voluntary benefits sold at the workplace"], ["Closed Block", "the rest", "the long-term care policies no longer sold"]], "moat": "Relationships with employers and the claims data of a century of disability underwriting, which is what lets it price a risk most insurers avoid.", "rivals": ["MetLife|MET", "Principal Financial|PFG", "Lincoln National|LNC", "Guardian Life"], "risks": ["The closed long-term care block still requires reserve strengthening from time to time", "52 times earnings because a reserve charge depressed the latest year's profit", "Disability claims rise in a recession, exactly when premiums stop growing"], "opportunities": ["7.3 times free cash flow with $1.6B of free cash flow against a $11.9B market value", "Analysts see about 26% upside, with 13 covering the stock", "Higher bond yields raise investment income on the reserves backing long-dated policies"], "watch": "Benefit ratios in group disability and any further long-term care reserve action.", "updated": "2026-11"}
+{
+ "t": "UNM",
+ "what": "Unum sells employee benefits: disability insurance that pays part of someone's salary if they cannot work, group life, dental and supplemental health cover, mostly bought by employers for their staff. In the third quarter of 2026 it reported a net loss of $419.7 million because of an $853 million investment loss tied to its agreement to move about 50,000 individual long-term care policies to the reinsurer Fortitude Re; premium income rose 4.2% to $2.80 billion, but after-tax adjusted operating income fell 27% to $349 million as group disability claims rose in the United States and Britain.",
+ "customers": "Employers in the United States and Britain, who offer the cover to employees.",
+ "money": [
+  [
+   "Unum US",
+   "the largest part",
+   "group disability, life and supplemental benefits"
+  ],
+  [
+   "Unum International",
+   "a smaller part",
+   "the same products in Britain and Poland"
+  ],
+  [
+   "Colonial Life",
+   "a large part",
+   "voluntary benefits sold at the workplace"
+  ],
+  [
+   "Closed Block",
+   "the rest",
+   "the long-term care policies no longer sold"
+  ]
+ ],
+ "moat": "Relationships with employers and the claims data of a century of disability underwriting, which is what lets it price a risk most insurers avoid.",
+ "rivals": [
+  "MetLife|MET",
+  "Principal Financial|PFG",
+  "Lincoln National|LNC",
+  "Guardian Life"
+ ],
+ "risks": [
+  "Group disability claims have risen for three quarters in a row, pushing the benefit ratio up",
+  "The long-term care policies it keeps can still need reserve increases",
+  "Disability claims rise in a recession, exactly when premiums stop growing"
+ ],
+ "opportunities": [
+  "The Fortitude Re deal moves a large block of long-term care risk off its books",
+  "Premiums in the core business keep growing",
+  "Higher bond yields raise investment income on the reserves backing long-dated policies"
+ ],
+ "watch": "The group disability benefit ratio and the closing of the Fortitude Re transaction.",
+ "updated": "2026-12"
+}

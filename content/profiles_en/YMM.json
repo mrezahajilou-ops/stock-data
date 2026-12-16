@@ -1,1 +1,35 @@
-{"t": "YMM", "what": "Full Truck Alliance runs China's largest freight matching platform. Shippers post loads, truckers bid for them, and the company takes a commission, much like a ride-hailing app for lorries.", "customers": "Chinese shippers with goods to move and the millions of independent truckers who move them.", "money": [["Freight matching services", "the largest part", "transaction commissions and freight brokerage"], ["Value-added services", "a large part", "credit, insurance, fuel and tyre sales to truckers"], ["Membership and advertising", "the rest", "subscriptions paid by truckers for better listings"]], "moat": "Both sides of a two-sided market at national scale: the shippers are there because the truckers are, and vice versa, which no new entrant can bootstrap.", "rivals": ["Didi Freight", "Manbang's regional rivals", "Uber Freight|UBER", "Chinese logistics firms"], "risks": ["Chinese regulators have intervened in platform businesses before and could cap commissions", "Freight volumes follow Chinese industrial activity, which has been uneven", "A Chinese company listed in New York carries delisting and disclosure risk"], "opportunities": ["13.5 times earnings with a 35.7% net margin and $643M of free cash flow", "$2.4B of cash against $5M of debt", "Revenue grew from $731M to $1.8B in four years, and the take rate on transactions is still rising"], "watch": "Fulfilled order volume and the monetisation rate per order.", "updated": "2026-11"}
+{
+ "t": "YMM",
+ "what": "Full Truck Alliance runs China's largest online freight-matching platform: shippers post loads, truck drivers take them through an app, and the company earns commissions, fees and income from services such as loans and insurance for drivers. In the third quarter of 2026 net revenue rose 6.8% to 3.59 billion yuan and net income 49% to 1.37 billion yuan; fulfilled orders grew 11.3% to 70.6 million, monthly active shippers 12.4% to 3.76 million and commission revenue 25%, while revenue from credit services fell sharply as it shrank its loan book. It expects fourth-quarter revenue of 3.19–3.29 billion yuan.",
+ "customers": "Chinese shippers with goods to move and the millions of independent truckers who move them.",
+ "money": [
+  [
+   "Freight matching services",
+   "the largest part",
+   "transaction commissions, freight brokerage and listing memberships"
+  ],
+  [
+   "Value-added services",
+   "a small part",
+   "credit, insurance and other services for truckers"
+  ]
+ ],
+ "moat": "Both sides of a two-sided market at national scale: the shippers are there because the truckers are, and vice versa, which no new entrant can bootstrap.",
+ "rivals": [
+  "Huolala",
+  "Didi Freight",
+  "GoGoX"
+ ],
+ "risks": [
+  "Chinese regulators have intervened in platform businesses before and could cap fees",
+  "Freight volumes follow Chinese industrial activity, which is uneven",
+  "Bad loans in its driver credit business have risen"
+ ],
+ "opportunities": [
+  "Commission revenue is still growing much faster than orders",
+  "More shippers and more repeat orders on the platform",
+  "Strong cash generation pays for regular dividends"
+ ],
+ "watch": "Fulfilled orders, commission revenue per order and the quality of its loan book.",
+ "updated": "2026-12"
+}

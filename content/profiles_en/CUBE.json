@@ -1,1 +1,36 @@
-{"t": "CUBE", "what": "CubeSmart owns and manages self-storage facilities across the United States, concentrated in large coastal cities, and also manages stores owned by other people for a fee.", "customers": "Households between homes or short of space, and small businesses storing stock and equipment.", "money": [["Rental income", "almost all of it", "monthly storage unit rents"], ["Management fees and other", "the rest", "managing third-party owned stores"]], "moat": "Storage is chosen by location: customers pick the facility nearest them, so owning the sites in dense cities where new building is hard is the whole advantage.", "rivals": ["Public Storage|PSA", "Extra Space Storage|EXR", "U-Haul|UHAL"], "risks": ["Storage demand follows house moves, which are depressed by high mortgage rates", "Revenue has been flat at $1.1B for three years", "The analyst average target is roughly where the shares trade"], "opportunities": ["A 29.7% net margin and $609M of free cash flow on $1.1B of revenue", "Almost no debt at $50M, unusual for a property company", "New storage construction has fallen sharply, which should let rents recover when moving activity returns"], "watch": "Same-store revenue growth and move-in rents, which lead it.", "updated": "2026-11"}
+{
+ "t": "CUBE",
+ "what": "CubeSmart owns self-storage facilities across the United States, with a large presence in big cities such as New York, and also manages more than 880 stores owned by others for a fee. In the third quarter of 2026 adjusted FFO was $0.66 a share against $0.65 a year earlier; same-store revenue rose 1.9% and net operating income 2.1%, and occupancy ended at 89.9% against 89.0% a year before. It raised its 2026 adjusted FFO forecast to $2.58–2.60 a share and bought back 2.1 million shares for $83.9 million during the quarter.",
+ "customers": "Households between homes or short of space, and small businesses storing stock and equipment.",
+ "money": [
+  [
+   "Rental income",
+   "almost all of it",
+   "monthly storage unit rents"
+  ],
+  [
+   "Management fees and other",
+   "the rest",
+   "managing third-party owned stores"
+  ]
+ ],
+ "moat": "Storage is chosen by location: customers pick the facility nearest them, so owning the sites in dense cities where new building is hard is the whole advantage.",
+ "rivals": [
+  "Public Storage|PSA",
+  "Extra Space Storage|EXR",
+  "U-Haul|UHAL",
+  "SmartStop Self Storage|SMA"
+ ],
+ "risks": [
+  "Storage demand follows house moves, which high mortgage rates hold down",
+  "Property taxes and wages push up operating costs",
+  "Big rivals compete hard on price for new customers"
+ ],
+ "opportunities": [
+  "Same-store revenue has started growing again",
+  "New storage construction has fallen sharply, which supports rents",
+  "The third-party management business adds fees and a pipeline of stores it could buy"
+ ],
+ "watch": "Same-store revenue growth, occupancy and move-in rents.",
+ "updated": "2026-12"
+}

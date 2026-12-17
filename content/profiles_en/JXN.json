@@ -1,1 +1,41 @@
-{"t": "JXN", "what": "Jackson Financial sells variable annuities in the United States: retirement products whose value moves with markets, with optional guarantees. It was spun out of Britain's Prudential plc.", "customers": "Americans saving for retirement, through independent financial advisers and broker-dealers.", "money": [["Retail Annuities", "almost all of it", "variable, fixed indexed and registered index-linked annuities"], ["Institutional and closed block", "the rest", "funding agreements and older policy blocks"]], "moat": "One of the largest variable annuity books in America and a distribution network of independent advisers built over decades, with hedging expertise that the guarantees require.", "rivals": ["Equitable Holdings|EQH", "Corebridge Financial|CRBG", "Brighthouse|BHF", "Lincoln National|LNC"], "risks": ["Reported revenue and earnings swing violently with hedge accounting, from $9.8B to $3.1B and back", "Variable annuity guarantees are a long-dated market risk that must be hedged continuously", "Only four analysts cover the stock"], "opportunities": ["10.5 times earnings with $5.7B of cash against $2.1B of debt", "Analysts see about 16% upside", "The company returns a large share of its capital through buybacks, shrinking the share count quickly"], "watch": "Annuity net flows and the hedging result relative to the guarantees.", "updated": "2026-11"}
+{
+ "t": "JXN",
+ "what": "Jackson Financial, based in Lansing, Michigan, is one of the largest providers of retirement annuities in the United States: through financial advisers, brokers and banks it sells variable annuities whose value moves with markets and can carry lifetime income guarantees, registered index-linked annuities, fixed and fixed index annuities and institutional products, reinsures part of its older guaranteed business with its affiliate Brooke Re and manages money through PPM America. It was spun off from Britain's Prudential plc in 2021. In the third quarter of 2026 retail annuity sales hit a record $6.5 billion, up 22%: registered index-linked annuities rose to a record $3.0 billion, fixed and fixed index annuities jumped 79% to $796 million, and variable annuities slipped 3% to $2.8 billion. Net income attributable to shareholders surged to $847 million, or $12.37 a share, from $65 million, helped by hedging results and gains on reinsured business, and adjusted operating earnings rose to $517 million, or $7.55 a share, from $433 million, or $6.16. Jackson generated $275 million of free cash flow, returned $291 million to shareholders through buybacks and dividends, added $1 billion to its buyback authorization and held nearly $1.4 billion of cash at the holding company, with an estimated risk-based capital ratio of 524%. Its president and chief executive is Don Cummings.",
+ "customers": "Americans saving for or living in retirement, reached through independent financial advisers, brokers and banks.",
+ "money": [
+  [
+   "Retail annuities",
+   "most of it",
+   "fees on variable annuities and spread income on index-linked and fixed annuities"
+  ],
+  [
+   "Institutional products",
+   "a small part",
+   "funding agreements and other products for institutions"
+  ],
+  [
+   "Closed blocks",
+   "the rest",
+   "older life insurance and annuity business"
+  ]
+ ],
+ "moat": "A leading position in variable annuities, broad distribution among financial advisers and a low-cost platform.",
+ "rivals": [
+  "Equitable Holdings|EQH",
+  "Corebridge Financial|CRBG",
+  "Brighthouse Financial|BHF",
+  "Lincoln National|LNC"
+ ],
+ "risks": [
+  "Falling markets cut fees and raise the cost of guarantees",
+  "Interest-rate moves",
+  "Policyholders behaving differently from assumptions"
+ ],
+ "opportunities": [
+  "Growing demand for retirement income",
+  "More index-linked and fixed annuities",
+  "Share buybacks and dividends"
+ ],
+ "watch": "Annuity sales, capital generation and the year-end review of policyholder-behaviour assumptions.",
+ "updated": "2026-12"
+}

@@ -113,6 +113,8 @@ def facts(d, peers=None, today=None):
     F['ni'] = _num(base.get('net_income'))
     F['fcf'] = _num(base.get('fcf')) if base is not tt else (_num(tt.get('fcf')) if 'fcf' in tt else (
         (_num(tt.get('cfo')) - _num(tt.get('capex'))) if _num(tt.get('cfo')) is not None and _num(tt.get('capex')) is not None else None))
+    if F['fcf'] == 0:
+        F['fcf'] = None   # exactly zero is a gap in the cash-flow data (SOLV TTM: cfo == capex), not a fact worth a sentence
     F['nm'] = (F['ni'] / F['rev']) if (F['rev'] and F['rev'] > 0 and F['ni'] is not None) else None
     F['fcf_m'] = (F['fcf'] / F['rev']) if (F['rev'] and F['rev'] > 0 and F['fcf'] is not None) else None
     # growth

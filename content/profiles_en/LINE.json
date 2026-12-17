@@ -1,1 +1,36 @@
-{"t": "LINE", "what": "Lineage is the world's largest temperature-controlled warehouse owner. It stores frozen and chilled food for producers and retailers, and handles the logistics of moving it.", "customers": "Food producers, retailers and distributors who need frozen and chilled storage near production and markets.", "money": [["Global Warehousing", "the larger part", "cold storage rent and handling fees"], ["Global Integrated Solutions", "the rest", "transport, brokerage and value-added services"]], "moat": "Cold stores are expensive to build, sited next to food plants and ports, and almost impossible to permit in built-up areas. Lineage owns more of them than anyone.", "rivals": ["Americold Realty|COLD", "NewCold", "Interstate Warehousing", "regional operators"], "risks": ["A $218M net loss and free cash flow of only $26M against $6.8B of debt", "Food producers have been running down inventories, which empties warehouse space", "Occupancy has fallen since the 2024 listing and the share price with it"], "opportunities": ["Revenue has been steady around $5.4B through the downturn", "Analysts see about 28% upside, with 20 covering the stock", "Food inventories cannot fall forever, and almost no new cold storage is being built"], "watch": "Same-store occupancy and warehouse segment net operating income.", "updated": "2026-11"}
+{
+ "t": "LINE",
+ "what": "Lineage is the world's largest owner and operator of temperature-controlled warehouses: a real estate investment trust with about 500 warehouses in 19 countries, where it stores frozen and chilled food for producers, processors, retailers and restaurant chains, while its Global Integrated Solutions business adds transport, freight brokerage, customs and other logistics services. In the third quarter of 2026 revenue fell 1.2% to $1.36 billion and the GAAP net loss widened to $173 million, or $0.68 per share, from $112 million a year earlier; adjusted EBITDA was $317 million and AFFO, the cash earnings measure behind its dividend, was $0.73 per share. Same-warehouse economic occupancy rose 0.3 points from a year earlier to 82.5%, the second quarter in a row of year-on-year growth, which management said showed customer inventories had normalised, but net operating income in Global Integrated Solutions fell 13.8% to $56 million because of higher third-party trucking costs and trade disruptions, and a fire at one of its warehouses also weighed on results. Lineage cut its 2026 adjusted EBITDA guidance, now expects same-warehouse net operating income to fall 2% to 3% for the year and expects AFFO of $2.86 to $2.98 per share; net debt rose to $8.12 billion, 6.4 times adjusted EBITDA. Its chief executive is Greg Lehmkuhl.",
+ "customers": "Food producers, processors, retailers and food-service distributors that need frozen and chilled storage near farms, ports and cities.",
+ "money": [
+  [
+   "Global Warehousing",
+   "the larger part",
+   "storage rent and handling fees in cold warehouses"
+  ],
+  [
+   "Global Integrated Solutions",
+   "the rest",
+   "transport, freight brokerage, customs and other logistics services"
+  ]
+ ],
+ "moat": "The largest network of cold warehouses in the world, close to food producers, ports and big cities, is expensive and slow to replicate, and big food companies value one partner that can serve them across many regions.",
+ "rivals": [
+  "Americold Realty|COLD",
+  "United States Cold Storage",
+  "NewCold",
+  "Interstate Warehousing"
+ ],
+ "risks": [
+  "Cold storage capacity built in recent years exceeds demand and pressures prices",
+  "High debt makes results sensitive to interest rates",
+  "Trade disruptions and trucking costs hit the logistics business"
+ ],
+ "opportunities": [
+  "Construction of new cold storage capacity is slowing",
+  "Automation and its own software raise warehouse productivity",
+  "Customer inventories have returned to normal levels"
+ ],
+ "watch": "Same-warehouse occupancy, net operating income from Global Integrated Solutions and debt relative to EBITDA.",
+ "updated": "2026-12"
+}

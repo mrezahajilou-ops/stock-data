@@ -1,25 +1,25 @@
 {
  "t": "PCVX",
- "what": "Vaxcyte is a clinical-stage vaccine company developing broader pneumococcal vaccines, led by VAX-31, designed to protect against more strains of the bacteria that cause pneumonia and meningitis than current vaccines; it has no products on the market.",
- "customers": "Future infant and adult vaccine programs run by health systems and governments; today it is funded by investors.",
+ "what": "Vaxcyte is a clinical-stage vaccine company developing pneumococcal conjugate vaccines that cover more strains of the bacterium Streptococcus pneumoniae, a leading cause of pneumonia, meningitis and bloodstream infections, than today's vaccines; its lead candidate, VAX-31, covers 31 strains, and it has no products on the market yet. In the OPUS-1 pivotal Phase 3 trial in adults, VAX-31 met all its prespecified primary endpoints against the current vaccines PCV20 and PCV21, with a similar safety profile; results from two more adult Phase 3 trials, OPUS-2, which tests VAX-31 alongside a flu vaccine, and OPUS-3, in previously vaccinated adults, are expected in the first half of 2027, ahead of a planned US approval application in the first half of 2028. Topline data from the VAX-31 infant Phase 2 trial are expected by the end of the first half of 2027, and from the adult Phase 1 trial of VAX-A1, a vaccine against group A strep, in the second half of 2027. The third-quarter 2026 net loss widened 40% to $297.1 million as trial and manufacturing scale-up costs rose; Vaxcyte had $2.26 billion of cash and investments at the end of September and about $3.4 billion pro forma after raising roughly $1.15 billion in October through shares, pre-funded warrants and convertible notes. Its vaccines are made by the contract manufacturer Lonza, and its chief executive is co-founder Grant Pickering.",
+ "customers": "Health systems, governments and vaccination programmes that buy pneumococcal vaccines for adults and infants; today the company is funded by investors.",
  "money": [
   [
-   "Adult pneumococcal vaccine",
-   "lead program",
-   "VAX-31 for adults"
-  ],
-  [
-   "Infant pneumococcal vaccine",
-   "major program",
-   "Vaccines for the infant market, the largest part of the category"
-  ],
-  [
    "Revenue",
-   "none",
-   "No approved products"
+   "none yet",
+   "no approved products"
+  ],
+  [
+   "Adult vaccine",
+   "lead programme",
+   "VAX-31 for adults, in Phase 3"
+  ],
+  [
+   "Infant vaccine",
+   "major programme",
+   "VAX-31 for infants, the largest part of the market, in Phase 2"
   ]
  ],
- "moat": "A cell-free protein synthesis platform that lets it pack more strains into one vaccine than conventional methods.",
+ "moat": "Its cell-free protein synthesis platform lets it attach more strain-specific sugars to a carrier protein without weakening the immune response, which is why it can include more strains than rival vaccines; the technology, protected by patents and years of trial data, is hard to copy quickly.",
  "rivals": [
   "Pfizer|PFE",
   "Merck & Co.|MRK",
@@ -27,18 +27,17 @@
   "Sanofi|SNY"
  ],
  "risks": [
-  "No revenue: the value depends on trial results and approvals",
-  "Net loss of $1.15 billion over the last twelve months as it builds manufacturing and runs large trials",
-  "Competes with Pfizer and Merck, which dominate the market today",
-  "Manufacturing scale-up is complex and expensive"
+  "Further trials or regulators may not confirm the results so far",
+  "Making a vaccine with so many components at large scale is difficult",
+  "Pfizer and Merck are developing broader vaccines of their own"
  ],
  "opportunities": [
-  "Pneumococcal vaccines are one of the largest vaccine markets in the world",
-  "Broader strain coverage is the main way new vaccines win share",
-  "A large cash position from earlier share sales"
+  "Wider coverage could win share in a large global vaccine market",
+  "The infant programme opens the biggest part of the market",
+  "Ample cash funds the trials and the manufacturing build-out"
  ],
- "watch": "Phase 3 readouts for VAX-31, regulatory filings and manufacturing readiness.",
- "updated": "2026-11",
+ "watch": "The OPUS-2 and OPUS-3 results, the infant trial data and the cash burn.",
+ "updated": "2026-12",
  "view": [
   "Vaxcyte is going after one of the most valuable franchises in vaccines, dominated today by Pfizer’s Prevnar and Merck’s Capvaxive and Vaxneuvance. Its pitch is simple: a vaccine that covers more strains wins, and its technology lets it include more of them.",
   "That ambition is expensive. The net loss over the last twelve months was $1.15 billion and free cash flow about −$974 million, as the company runs large trials and builds manufacturing capacity ahead of approval. The market value of about $10 billion reflects confidence in the data so far.",

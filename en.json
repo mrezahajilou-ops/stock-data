@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "us-morning-rally-dec17",
+   "t": "2026-12-17T15:48:00Z",
+   "text": "Nasdaq 100 jumps 3.1% and S&P 500 rises 2.3% by 10:48 a.m. ET as chips rally for a second day; $NVDA up 8.8%, on track for its biggest gain since Nov 23",
+   "src": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/nasdaq-100-jumps-nvidia-leads-chip-rebound/"
+  },
+  {
    "id": "lutnick-megaspeed-smuggled-dec17",
    "t": "2026-12-17T15:20:00Z",
    "text": "Lutnick tells senators \"some percentage\" of Megaspeed's advanced $NVDA chip purchases made it to China, and pushes back on reports that he delayed blacklisting the company",
@@ -34,6 +41,13 @@
    "text": "At the Senate $NVDA chip hearing, Lutnick says he expects Alice Huang and Kang Wei to be indicted in the near future; Sen. Warren says his department went \"all in to boost Nvidia\"",
    "src": "CBS News",
    "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+  },
+  {
+   "id": "ecb-inflation-forecast-dec17",
+   "t": "2026-12-17T13:55:00Z",
+   "text": "ECB lifts its 2027 inflation forecast to 3.1% from 2.5% and says it is not committing to a particular rate path; STOXX 600 up 0.75% at 633.76 after the decision",
+   "src": "Reuters",
+   "url": "https://lufkindailynews.com/news_reuters/business/european-shares-pare-gains-after-ecb-decision-tech-and-commodities-boost/article_757bc039-998e-5895-b731-4d2c16d9ff06.html"
   },
   {
    "id": "us-jobless-claims-dec17",
@@ -3935,5 +3949,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-17T15:30:40Z"
+ "updated": "2026-12-17T16:45:43Z"
 }

@@ -441,7 +441,7 @@ def list_facts(rows):
             sec[x['sector']] = sec.get(x['sector'], 0) + 1
     big = max(rows, key=lambda x: x.get('mcap') or 0)
     top_sec = max(sec.items(), key=lambda z: z[1]) if sec else None
-    return dict(n=len(rows), big=(big.get('t'), big.get('en'), big.get('mcap')),
+    return dict(n=len(rows), big=(big.get('t'), big.get('en') or big.get('name') or big.get('t'), big.get('mcap')),
                 pe=med(pe) if len(pe) >= 3 else None,
                 g3=med([_num((x.get('s') or {}).get('rev_cagr_3y')) for x in rows]),
                 nm=med([_num((x.get('s') or {}).get('net_margin_avg_3y')) for x in rows]),

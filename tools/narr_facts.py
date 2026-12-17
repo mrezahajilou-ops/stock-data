@@ -347,3 +347,27 @@ def metric_facts(d, key, n=12):
     T['at_peak'] = a[-1][0] == T['peak'][0] and a[-1][1] > a[-2][1]
     T['at_low'] = a[-1][0] == T['low'][0] and a[-1][1] < a[-2][1]
     return T
+
+
+def duel(FA, FB):
+    """Head-to-head numbers for the comparison pages (BIG CHANGE phase 3): [(dim, winner 'a'|'b'|None, value_a, value_b)].
+    Higher wins except leverage and P/E; net cash counts as the best balance sheet. Numbers only, no text."""
+    out = []
+
+    def add(dim, va, vb, hi=True):
+        if va is None or vb is None:
+            return
+        w = None if va == vb else (('a' if va > vb else 'b') if hi else ('a' if va < vb else 'b'))
+        out.append((dim, w, va, vb))
+
+    add('growth', FA['g5'], FB['g5'])
+    add('margin', FA['nm'], FB['nm'])
+    if not FA['fin'] and not FB['fin']:
+        add('cash', FA['fcf_m'], FB['fcf_m'])
+        lev = lambda F: -1.0 if (F['net_cash'] is not None and F['net_cash'] > 0) else F['nd_ebitda']
+        add('debt', lev(FA), lev(FB), hi=False)
+    add('pe', FA['pe'], FB['pe'], hi=False)
+    if (FA['dy'] or 0) > 0 or (FB['dy'] or 0) > 0:
+        add('dividend', FA['dy'] or 0.0, FB['dy'] or 0.0)
+    add('score', FA['score'], FB['score'])
+    return out

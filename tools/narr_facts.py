@@ -322,3 +322,28 @@ def tab_facts(d, kind, F=None, today=None):
         T['shares_span'] = (sh[-1][0] - sh[0][0]) if len(sh) >= 4 else None
         T['fin'] = F['fin']
     return T
+
+
+def metric_facts(d, key, n=12):
+    """Numbers for the metric-history intros (BIG CHANGE phase 3): one annual series (revenue, net income, EPS, free cash
+    flow, net margin, shares...). Numbers only - each site words them in its own voice (tools/voice_<lang>.py: metric())."""
+    a = [(r['fy'], _num(r.get(key))) for r in (d.get('annual') or []) if isinstance(r.get('fy'), int) and _num(r.get(key)) is not None][-n:]
+    if len(a) < 3:
+        return None
+    T = dict(key=key, series=a, n=len(a), fy0=a[0][0], fy1=a[-1][0])
+    T['peak'] = max(a, key=lambda x: x[1])
+    T['low'] = min(a, key=lambda x: x[1])
+    T['ups'] = sum(1 for i in range(1, len(a)) if a[i][1] > a[i - 1][1])
+    T['steps'] = len(a) - 1
+    T['neg'] = sum(1 for _, v in a if v < 0)
+    T['last'], T['prev'] = a[-1], a[-2]
+    run = 0
+    for i in range(len(a) - 1, 0, -1):
+        if a[i][1] > a[i - 1][1]:
+            run += 1
+        else:
+            break
+    T['run_up'] = run
+    T['at_peak'] = a[-1][0] == T['peak'][0] and a[-1][1] > a[-2][1]
+    T['at_low'] = a[-1][0] == T['low'][0] and a[-1][1] < a[-2][1]
+    return T

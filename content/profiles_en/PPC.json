@@ -1,1 +1,41 @@
-{"t": "PPC", "what": "Pilgrim's Pride is one of the world's largest chicken producers. It raises, processes and packs chicken in the United States, Mexico and the United Kingdom and Europe, where it also owns prepared-food brands. It is majority-owned by the Brazilian meat group JBS.", "customers": "Supermarkets, restaurant chains, foodservice distributors and food manufacturers. In Europe it sells branded prepared meats and ready meals directly to retailers.", "money": [["United States", "~55%", "Fresh and prepared chicken sold to retailers and foodservice."], ["Europe", "~30%", "Chicken plus branded prepared foods and pork products in the UK and Continental Europe."], ["Mexico", "~15%", "Fresh chicken and prepared foods for the Mexican market."]], "moat": "Scale in a commodity business is the advantage: Pilgrim's operates very large processing plants whose cost per bird is lower than smaller competitors, and it has long supply relationships with the biggest restaurant chains. Vertical integration from feed and hatchery through to processing controls quality and cost.", "rivals": ["Tyson Foods|TSN", "Sanderson Farms|private", "Hormel Foods|HRL", "BRF|BRFS"], "risks": ["Chicken is a commodity. Margins depend on the gap between feed costs, mostly corn and soybean meal, and chicken prices, and neither is controllable.", "Free cash flow was essentially nil at $2.5M in the trailing period despite $320.4M of net income, because of capital spending and working capital.", "Avian influenza outbreaks can force culls, close export markets and disrupt supply without warning.", "Debt is about $3.4B against $640.2M of cash.", "JBS holds a controlling stake, so minority shareholders have limited influence, and related-party arrangements deserve scrutiny."], "opportunities": ["Revenue has grown every year shown, from $14.8B in 2021 to $18.5B in 2025.", "The shares trade at about 0.36 times sales and 8.4 times EV/EBITDA.", "Chicken is the cheapest animal protein, so consumers trade into it when beef prices rise, and beef prices have been high.", "The European prepared-foods brands earn steadier margins than commodity chicken and reduce the group's cyclicality.", "Seven analysts average a $33.00 target, about 19% above the current price."], "watch": "The spread between feed cost and chicken price. In a commodity protein business this one relationship explains almost all the variation in earnings, and watching it is more useful than watching revenue.", "updated": "2026-11"}
+{
+ "t": "PPC",
+ "what": "Pilgrim's Pride, based in Greeley, Colorado, is one of the world's largest chicken producers: it breeds, raises, processes and packs chicken in the United States, Mexico, the United Kingdom, Ireland and continental Europe, sells fresh, frozen and prepared chicken under brands such as Pilgrim's and Just Bare and to restaurant chains, and in Europe also makes pork, lamb and ready meals with brands such as Fridge Raiders; it employs about 63,000 people, and the Brazilian meat group JBS owns most of its shares. In the third quarter of 2026 net sales slipped 2.2% to $4.65 billion as chicken prices fell from last year's very high levels while feed grain cost more, and net income dropped to $116.3 million, or $0.49 a share, from $342.8 million, or $1.44; adjusted EBITDA halved to $316.3 million, a 6.8% margin, from $633.1 million, with margins of 6.9% in the United States, 7.4% in Europe and 4.9% in Mexico. US prepared foods kept growing, helped by Just Bare, and Mexico improved from the second quarter. In August 2026 Pilgrim's Europe agreed to buy Walkers Deli & Sausage, a Leicester maker of premium sausages, sliced cooked meats and bacon, from Samworth Brothers, subject to approval by the UK competition authority, and Pilgrim's is building a new prepared-foods plant due to start up in the second half of 2027. Its chief executive is Fabio Sandri.",
+ "customers": "Supermarkets, restaurant and fast-food chains, food-service distributors and export buyers.",
+ "money": [
+  [
+   "United States",
+   "more than half",
+   "fresh, frozen and prepared chicken"
+  ],
+  [
+   "Europe",
+   "almost a third",
+   "chicken, pork, lamb, ready meals and snacks"
+  ],
+  [
+   "Mexico",
+   "the rest",
+   "fresh and prepared chicken"
+  ]
+ ],
+ "moat": "Large scale, efficient farms and plants, a strong position with big customers such as fast-food chains and supermarkets, and the backing of JBS.",
+ "rivals": [
+  "Tyson Foods|TSN",
+  "Wayne-Sanderson Farms",
+  "Perdue Farms",
+  "Hormel Foods|HRL"
+ ],
+ "risks": [
+  "Chicken prices fall when supply outruns demand",
+  "Feed grain prices raise costs",
+  "Bird flu outbreaks and lawsuits"
+ ],
+ "opportunities": [
+  "Prepared foods and brands bring steadier profits",
+  "Acquisitions in Europe",
+  "Chicken remains the cheapest meat for shoppers"
+ ],
+ "watch": "Chicken prices against feed costs, margins in each region and growth in prepared foods.",
+ "updated": "2026-12"
+}

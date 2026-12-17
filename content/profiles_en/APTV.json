@@ -1,1 +1,36 @@
-{"t": "APTV", "what": "Aptiv makes the electrical architecture of a car: the wiring harnesses, connectors, computers and software that carry power and data between everything in the vehicle.", "customers": "Carmakers worldwide, who design its architecture into vehicle platforms years before production.", "money": [["Electrical Distribution Systems", "the larger part", "wiring harnesses, connectors and power distribution"], ["Engineered Components", "a large part", "connectors and sensors"], ["Advanced Safety and User Experience", "the rest", "driver assistance systems, cockpit computing and software"]], "moat": "The electrical architecture is designed with the vehicle itself, so once Aptiv wins a platform it supplies it for the model's whole life, typically five to seven years.", "rivals": ["BorgWarner|BWA", "Lear|LEA", "Magna International|MGA", "Bosch"], "risks": ["A 0.8% net margin: wiring harnesses are labour-intensive and heavily price-negotiated", "$8.1B of debt against $1.9B of cash", "Vehicle production volumes have been flat and carmakers demand annual price cuts"], "opportunities": ["10.3 times earnings and 4.9 times EBITDA", "Analysts see about 52% upside, with 18 covering the stock", "Electric and software-defined vehicles need far more electrical content per car, which is exactly what Aptiv sells"], "watch": "Growth relative to vehicle production, and the planned separation of the electrical business.", "updated": "2026-11"}
+{
+ "t": "APTV",
+ "what": "Aptiv, based in Schaffhausen, Switzerland, is an industrial technology group that supplies carmakers and, increasingly, makers of commercial vehicles, aircraft and defence systems, telecom and data-centre equipment and other industrial products: its Engineered Components segment makes connectors, cable assemblies and high-voltage interconnects, and its Intelligent Systems segment provides sensors, radar, computers and software for driver assistance, vehicle networks and industrial automation. On 1 April 2026 Aptiv spun off its wire-harness business, Electrical Distribution Systems, as a separate listed company, Versigent, giving shareholders one Versigent share for every three Aptiv shares and using a $1.9 billion dividend from Versigent to repay debt. In the third quarter of 2026 revenue from the remaining business rose 2% to a record $3.20 billion, with Engineered Components up 7% to $1.84 billion and Intelligent Systems down 3% to $1.40 billion; net income from continuing operations was $194 million, or $0.94 a share, against a $488 million loss a year earlier that included a $648 million goodwill write-down, and adjusted earnings per share were $1.42 against $1.48. Aptiv bought back $233 million of shares in the quarter and expects 2026 revenue of $12.65 billion to $12.75 billion and adjusted earnings per share of $5.60 to $5.80. Its chairman and chief executive is Kevin Clark.",
+ "customers": "Carmakers around the world and makers of trucks, aircraft, defence systems, telecom equipment, data centres and industrial equipment.",
+ "money": [
+  [
+   "Engineered Components",
+   "more than half",
+   "connectors, cable assemblies and high-voltage interconnects"
+  ],
+  [
+   "Intelligent Systems",
+   "less than half",
+   "sensors, radar, computers and software for driver assistance and networks"
+  ]
+ ],
+ "moat": "Engineering ties with almost every carmaker, a broad range of connectors that are designed into products for years, and software and computing know-how.",
+ "rivals": [
+  "TE Connectivity|TEL",
+  "Amphenol|APH",
+  "Mobileye|MBLY",
+  "Bosch"
+ ],
+ "risks": [
+  "Car production swings and Europe is weak",
+  "Import tariffs and trade disputes",
+  "Competition in software and driver assistance"
+ ],
+ "opportunities": [
+  "Growth outside cars in aerospace, defence and data centres",
+  "Software-defined vehicles and electric vehicles",
+  "Buybacks funded by strong cash flow"
+ ],
+ "watch": "Growth outside cars, Intelligent Systems margins and free cash flow.",
+ "updated": "2026-12"
+}

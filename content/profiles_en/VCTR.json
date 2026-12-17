@@ -1,1 +1,36 @@
-{"t": "VCTR", "what": "Victory Capital runs investment funds through a set of separately branded investment teams, each keeping its own process, on one shared operating platform, and it bought Amundi's American business in 2025.", "customers": "Financial advisers, retirement plans and institutions investing in its mutual funds and ETFs.", "money": [["Investment management fees", "almost all of it", "fees on assets in funds and separate accounts"], ["Fund administration and other", "the rest", "servicing fees"]], "moat": "A shared platform for distribution, compliance and operations that lets small investment teams keep their autonomy while running at a cost ratio they could not achieve alone.", "rivals": ["Affiliated Managers|AMG", "Franklin Resources|BEN", "Invesco|IVZ", "Federated Hermes|FHI"], "risks": ["Active management keeps losing assets to index funds", "Revenue depends on market levels, so a bear market cuts fees directly", "$1.0B of debt from acquisitions against $164M of cash"], "opportunities": ["A 25.3% net margin and $621M of free cash flow on $1.6B of revenue, among the best margins in asset management", "Revenue grew from $821M to $1.3B in two years with the Amundi US deal", "Analysts see about 13% upside, with 6 covering the stock"], "watch": "Net client flows and the realised fee rate after the Amundi integration.", "updated": "2026-11"}
+{
+ "t": "VCTR",
+ "what": "Victory Capital, based in San Antonio, is an asset manager that runs a family of separately branded investment teams, each keeping its own process, on one shared operations, distribution and technology platform, offering mutual funds, ETFs, separately managed accounts and institutional mandates; it bought Amundi's US business in 2025, which made the French manager a large shareholder and its distribution partner outside the United States. In the third quarter of 2026 Victory took in record long-term gross sales of $30.5 billion and record net inflows of $11.7 billion, and total client assets reached a record $355.5 billion; revenue rose 9.8% to $396.6 million, while GAAP net income slipped 5.4% to $91.3 million, or $1.11 a share, because of deal costs, and adjusted earnings per share rose to $1.98 from $1.63, with an adjusted EBITDA margin of 53.5%. In August 2026 Victory agreed to buy First Eagle Investments, a New York manager founded in 1864 with about $222 billion of assets, for about $7 billion in cash and shares, which would lift combined client assets to about $571 billion; the deal is expected to close by the end of the first quarter of 2027. Its chairman and chief executive is David Brown.",
+ "customers": "Individual investors through financial advisers, brokers and retirement plans, plus pension funds, insurers and other institutions in the United States and abroad.",
+ "money": [
+  [
+   "Management fees",
+   "almost all of it",
+   "fees charged as a share of assets in funds, ETFs and accounts"
+  ],
+  [
+   "Fund administration and other",
+   "the rest",
+   "administration, distribution and other fees"
+  ]
+ ],
+ "moat": "A shared platform that lowers costs with every team added, a long record of integrating acquisitions, and wide distribution helped by Amundi.",
+ "rivals": [
+  "Affiliated Managers Group|AMG",
+  "Franklin Resources|BEN",
+  "Invesco|IVZ",
+  "Federated Hermes|FHI"
+ ],
+ "risks": [
+  "Falling markets shrink assets and fees",
+  "Investors moving to cheap index funds",
+  "Integrating First Eagle is a big job"
+ ],
+ "opportunities": [
+  "First Eagle adds global value investing and private credit",
+  "Selling through Amundi outside the United States",
+  "Growth in ETFs and fixed income"
+ ],
+ "watch": "Net flows, fee rates and the closing and integration of First Eagle.",
+ "updated": "2026-12"
+}

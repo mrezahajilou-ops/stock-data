@@ -243,3 +243,80 @@ def facts(d, peers=None, today=None):
     if F['gap'] is not None and (F['fin'] or not -0.7 <= F['gap'] <= 1.5):
         F['gap'] = None
     return F
+
+
+def tab_facts(d, kind, F=None, today=None):
+    """Numbers for the stock-tab intros (BIG CHANGE phase 2), kind = 'forecast' | 'dividend' | 'financials'.
+    Numbers and dates only - every site words them in its own voice (tools/voice_<lang>.py: tab())."""
+    import datetime as _dt
+    today = today or _dt.date.today().isoformat()
+    F = F if F is not None else facts(d)
+    m = d.get('market') or {}
+    px = _num(m.get('price'))
+    T = dict(kind=kind, px=px, as_of=str(m.get('as_of') or '')[:10] or None)
+    a = [r for r in (d.get('annual') or []) if isinstance(r.get('fy'), int)]
+    if kind == 'forecast':
+        an = d.get('analyst') or {}
+        tgt = _num(an.get('tgt'))
+        T['n'] = an.get('nt') or an.get('n')
+        T['tgt'] = tgt
+        T['up'] = (tgt / px - 1) if (tgt and px) else None
+        T['lo'], T['hi'] = _num(an.get('tlo')), _num(an.get('thi'))
+        T['spread'] = ((T['hi'] - T['lo']) / tgt) if (T['hi'] and T['lo'] and tgt and T['hi'] > T['lo']) else None
+        rt = [x or 0 for x in (an.get('rt') or [])]
+        tot = sum(rt)
+        T['n_rt'] = tot or None
+        T['buy'] = (sum(rt[:2]) / tot) if (tot and len(rt) >= 2) else None
+        T['hold'] = (rt[2] / tot) if (tot and len(rt) >= 3) else None
+        T['sell'] = (sum(rt[3:5]) / tot) if (tot and len(rt) >= 4) else None
+        ok0 = bool(an.get('fy0')) and str(an['fy0'])[:10] >= today
+        ok1 = bool(an.get('fy1')) and str(an['fy1'])[:10] >= today
+        T['fy0'] = str(an['fy0'])[:10] if ok0 else None
+        T['eps0'], T['geps0'], T['rev0'] = (_num(an.get('e0')), _num(an.get('ge0')), _num(an.get('r0'))) if ok0 else (None, None, None)
+        T['fy1'] = str(an['fy1'])[:10] if ok1 else None
+        T['eps1'], T['geps1'], T['rev1'] = (_num(an.get('e1')), _num(an.get('ge1')), _num(an.get('r1'))) if ok1 else (None, None, None)
+        r30 = an.get('rev30') or {}
+        T['rev_up'], T['rev_down'] = (r30.get('upLast30days') or 0), (r30.get('downLast30days') or 0)
+        T['gap'] = F.get('gap')
+    elif kind == 'dividend':
+        rows = [(r['fy'], _num(r.get('div_per_share'))) for r in a if _num(r.get('div_per_share')) is not None][-11:]
+        T['series'] = rows
+        streak = 0
+        for _, v in reversed(rows):
+            if v and v > 0:
+                streak += 1
+            else:
+                break
+        T['streak'] = streak or None
+        T['raises'] = sum(1 for i in range(1, len(rows)) if rows[i][1] and rows[i - 1][1] and rows[i][1] > rows[i - 1][1] * 1.001)
+        T['cuts'] = sum(1 for i in range(1, len(rows)) if rows[i - 1][1] and (rows[i][1] or 0) < rows[i - 1][1] * 0.98)
+        T['steps'] = max(len(rows) - 1, 0)
+        pos = [v for _, v in rows if v and v > 0]
+        T['cagr5'] = ((pos[-1] / pos[-6]) ** 0.2 - 1) if (len(pos) >= 6 and pos[-6] > 0) else None
+        T['dps_last'], T['fy_last'] = (rows[-1][1], rows[-1][0]) if rows else (None, None)
+        T['dy'], T['dyears'], T['payout_ni'], T['payout_fcf'], T['reit'] = F['dy'], F['dyears'], F['payout_ni'], F['payout_fcf'], F['reit']
+        T['dps_now'] = (F['dy'] * px) if (F['dy'] and px) else None
+    elif kind == 'financials':
+        rows = a[-10:]
+        rv = [(r['fy'], _num(r.get('revenue'))) for r in rows if _num(r.get('revenue'))]
+        ni = [(r['fy'], _num(r.get('net_income'))) for r in rows if _num(r.get('net_income')) is not None]
+        fc = [(r['fy'], _num(r.get('fcf'))) for r in rows if _num(r.get('fcf')) is not None]
+        T['n_years'] = len(rows)
+        T['fy_first'], T['fy_last'] = (rows[0]['fy'], rows[-1]['fy']) if rows else (None, None)
+        T['rev_first'], T['rev_last'] = (rv[0], rv[-1]) if len(rv) >= 2 else (None, None)
+        sp = (rv[-1][0] - rv[0][0]) if len(rv) >= 2 else 0
+        T['rev_cagr'] = ((rv[-1][1] / rv[0][1]) ** (1 / sp) - 1) if (sp >= 3 and rv[0][1] > 0 and rv[-1][1] > 0) else None
+        T['rev_peak'] = max(rv, key=lambda x: x[1]) if rv else None
+        T['ni_best'] = max(ni, key=lambda x: x[1]) if ni else None
+        T['ni_worst'] = min(ni, key=lambda x: x[1]) if ni else None
+        T['loss_years'] = sum(1 for _, v in ni if v < 0) if ni else None
+        T['ni_years'] = len(ni) or None
+        T['fcf_pos'] = sum(1 for _, v in fc if v > 0) if fc else None
+        T['fcf_years'] = len(fc) or None
+        nm = [(r['fy'], _num(r.get('net_margin'))) for r in rows if _num(r.get('net_margin')) is not None]
+        T['nm_first'], T['nm_last'] = (nm[0], nm[-1]) if len(nm) >= 2 else (None, None)
+        sh = [(r['fy'], _num(r.get('shares_diluted'))) for r in rows if _num(r.get('shares_diluted'))]
+        T['shares_chg'] = (sh[-1][1] / sh[0][1] - 1) if (len(sh) >= 4 and abs(sh[-1][1] / sh[0][1] - 1) < 3) else None
+        T['shares_span'] = (sh[-1][0] - sh[0][0]) if len(sh) >= 4 else None
+        T['fin'] = F['fin']
+    return T

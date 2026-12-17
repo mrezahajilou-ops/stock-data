@@ -122,6 +122,38 @@ def one(item):
     return sym, {k: v for k, v in o.items() if v not in (None, '', [], {})}
 
 
+def _carry(rows, m):
+    """17 Dec 2026: the provider sometimes leaves out a company's market value and share count (Banorte and Megacable in
+    Mexico on 17 Dec), and the page builder skips companies without a market value, so their pages vanished from
+    bolsacondor.com in one build. Carry them over from the previous run (the workflow unpacks it into OUT first), scaled
+    with the price; without a previous value, use price/earnings x trailing net income (the same identity with the
+    weighted share count), only when the statements are in the trading currency. A company whose fetch failed keeps last
+    run's row for up to 7 days."""
+    try:
+        prev = (json.load(open(os.path.join(OUT, m + '.json'))) or {}).get('rows') or {}
+    except Exception:
+        prev = {}
+    cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=7)).strftime('%Y-%m-%d')
+    kept = [c for c, p in prev.items() if c not in rows and p.get('price') and str(p.get('pt') or '') >= cut]
+    for c in kept:
+        rows[c] = prev[c]
+    filled = []
+    for c, r in rows.items():
+        if c in kept:
+            continue
+        p = prev.get(c) or {}
+        if not r.get('mcap') and p.get('mcap') and p.get('price') and r.get('price'):
+            r['mcap'] = p['mcap'] * r['price'] / p['price']; filled.append(c)
+        if not r.get('sh') and p.get('sh'):
+            r['sh'] = p['sh']
+        if not r.get('mcap') and (r.get('pe') or 0) > 0 and r.get('fcur') in (None, r.get('cur')):
+            ni = (((r.get('ts') or {}).get('trailingNetIncomeCommonStockholders') or [[None, None]])[-1] + [None, None])[1]
+            if ni and ni > 0:
+                r['mcap'] = r['pe'] * ni; filled.append(c + '(pe)')
+    if kept or filled:
+        print(m, 'kept from the previous run:', ' '.join(kept) or '-', '| market value filled:', ' '.join(filled) or '-')
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     mk = sys.argv[1:] or list(MARKETS)
@@ -138,6 +170,7 @@ def main():
         print(m, len(rows), 'of', len(items))
         if len(rows) < len(items) // 2:
             print('too few rows for', m, '- not written'); continue
+        _carry(rows, m)
         # dollars per local unit: some companies (Petrobras, Vale, Embraer...) report in US dollars
         fx = None
         try:

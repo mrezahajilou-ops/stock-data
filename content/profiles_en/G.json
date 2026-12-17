@@ -1,1 +1,36 @@
-{"t": "G", "what": "Genpact runs business processes for other companies. Clients hand over finance and accounting, supply chain administration, insurance claims handling or customer service, and Genpact performs the work from delivery centres in India and elsewhere, increasingly with automation and artificial intelligence layered on top.", "customers": "Large corporations in banking, insurance, healthcare, consumer goods and manufacturing. Contracts usually run for several years.", "money": [["Data, technology and AI", "~45%", "Analytics, data engineering and AI-enabled process work."], ["Digital operations", "~55%", "Running finance, procurement, supply chain, claims and customer service operations for clients."]], "moat": "Once Genpact runs a client's accounts payable or claims process, taking it back in-house is disruptive and expensive, so contracts renew. It began as GE's own back office, which gave it process discipline, and its delivery scale in India keeps cost per transaction low.", "rivals": ["Accenture|ACN", "Infosys|INFY", "Wipro|WIT"], "risks": ["Generative AI threatens the core logic of this business. If software can do work that previously needed a person in a delivery centre, the number of billable people falls even if the work remains.", "Revenue growth is modest, from $4.8B in 2024 to $5.1B in 2025.", "Pricing is under pressure as clients expect AI-driven productivity to be passed back to them.", "Free cash flow of $356.5M is below net income of $588.5M.", "Debt of $1.7B is largely offset by $1.2B of cash, but client concentration in financial services adds cyclical risk."], "opportunities": ["The shares trade at about 11.9 times earnings and 8.6 times EV/EBITDA, a low multiple that already assumes AI damages the business.", "Clients who want AI applied to their processes still need someone who knows those processes, which is exactly what Genpact has.", "Long contracts provide revenue visibility that few mid-cap companies have.", "Eleven analysts average a $47.64 target, about 17% above the current price."], "watch": "Revenue per employee. This is the single number that shows whether Genpact is capturing the benefit of automation or giving it away to clients, and it decides whether AI is an opportunity or a threat here.", "updated": "2026-11"}
+{
+ "t": "G",
+ "what": "Genpact, based in New York and incorporated in Bermuda, began in 1997 as a General Electric unit in India before becoming independent: it runs processes such as accounting and finance, procurement and supply chain, insurance claims, compliance and customer service for large companies, increasingly with artificial intelligence agents that it calls Agentic Operations, while its Advanced Technology Solutions business provides data, artificial intelligence and cloud services. Most of its employees work in India. In the third quarter of 2026 revenue rose 7.3% to $1.385 billion, or 7.5% at constant currency, led by Advanced Technology Solutions, up 30.3% to $405 million, while Genpact is moving away from lower-value contracts in its core services. Adjusted earnings per share rose 10.3% to $1.07 and the company raised its 2026 outlook for gross margin and adjusted earnings per share. It bought back about 870,000 shares for $31 million and paid the same amount in dividends, bringing returns to shareholders so far this year to about $246 million. Its CEO is Balkrishan \"BK\" Kalra.",
+ "customers": "Large banks, insurers, healthcare, consumer goods and industrial companies, many of them clients for years.",
+ "money": [
+  [
+   "Core Business Services",
+   "about seven tenths",
+   "running finance, procurement, claims and customer service operations"
+  ],
+  [
+   "Advanced Technology Solutions",
+   "about three tenths",
+   "data, artificial intelligence, cloud and digital consulting"
+  ]
+ ],
+ "moat": "Deep knowledge of clients' processes, multi-year contracts and a skilled, lower-cost workforce.",
+ "rivals": [
+  "Accenture|ACN",
+  "Cognizant|CTSH",
+  "Infosys|INFY",
+  "EXL Service|EXLS"
+ ],
+ "risks": [
+  "Artificial intelligence could reduce the need for outsourced work",
+  "Dependence on a few large clients",
+  "Price pressure from Indian rivals"
+ ],
+ "opportunities": [
+  "Artificial intelligence agents paid by outcome",
+  "Growth in data and cloud services",
+  "Share buybacks"
+ ],
+ "watch": "Growth in Advanced Technology Solutions, the gross margin and cash flow.",
+ "updated": "2026-12"
+}

@@ -1,1 +1,36 @@
-{"t": "HR", "what": "Healthcare Realty Trust is a REIT that owns medical office buildings: the outpatient clinics, surgery centres and physician offices that sit near hospital campuses. It grew substantially by merging with Healthcare Trust of America.", "customers": "Hospital systems and physician groups who lease clinical space, mostly on long leases with annual rent increases.", "money": [["Rental income", "~100%", "Leases on outpatient medical buildings, with tenants reimbursing most operating costs."]], "moat": "Doctors' practices are expensive to move: the space is fitted with specialised plumbing, imaging equipment and patient flows, and patients know the address. Buildings adjacent to hospital campuses are particularly sticky, because referral patterns depend on proximity, and new medical office supply is limited.", "rivals": ["Ventas|VTR", "Healthpeak Properties|DOC", "Universal Health Realty|UHT"], "risks": ["Debt of about $4.1B against only $26.2M of cash is the central weakness, and refinancing costs have risen.", "The trailing period shows a net loss of roughly $44.9M, and revenue slipped from $1.3B to $1.2B as buildings were sold.", "The merger has taken longer to integrate than expected, and the company has been selling assets rather than growing.", "Occupancy has been below what comparable medical office portfolios achieve, which suggests an operational rather than market problem.", "The dividend was reduced, which for a REIT signals pressure on distributable cash."], "opportunities": ["Demand for outpatient medical space grows with an ageing population, and care continues shifting out of hospitals into cheaper outpatient settings.", "Free cash flow of $442.7M is substantial relative to a $6.6B market value.", "Raising occupancy toward sector norms would lift income without buying a single building, which is the clearest path to value here.", "Twelve analysts average a $21.50 target, about 11% above the current price."], "watch": "Occupancy. This portfolio's problem is not demand for medical space but how much of its own space is let, so the occupancy trend is the direct measure of whether the turnaround is working.", "updated": "2026-11"}
+{
+ "t": "HR",
+ "what": "Healthcare Realty Trust, based in Nashville, Tennessee, is a real estate investment trust (REIT) that owns outpatient medical buildings: doctors' offices, ambulatory surgery centers and clinics, most of them on or near the campuses of large hospitals. It grew sharply through its 2022 merger with Healthcare Trust of America and has since been shrinking its portfolio by selling properties to cut debt. In the third quarter of 2026 revenue fell 3.7% to $286.6 million because of those sales, the net loss attributable to common shareholders narrowed to $15.8 million from $57.7 million a year earlier and normalized FFO, the main REIT earnings measure, rose to $0.42 a share from $0.41. Same-store cash net operating income grew 5.1%, same-store occupancy reached 93.1%, 88.0% of tenants renewed and new rents were 8.6% above the old ones; leases signed covered 1.5 million square feet. Its joint venture with KKR acquired $211 million of properties, the company sold $68 million, bought back 4.2 million of its shares at an average of $17.74 and raised its 2026 normalized FFO outlook for the third time, to $1.65 to $1.67 a share.",
+ "customers": "Hospital systems, physician groups and outpatient care centers that lease space near hospitals.",
+ "money": [
+  [
+   "Rent",
+   "almost all",
+   "rent from outpatient medical buildings"
+  ],
+  [
+   "Other",
+   "a tiny share",
+   "interest on loans and other income"
+  ]
+ ],
+ "moat": "One of the largest portfolios of outpatient medical buildings in the United States, located near hospitals.",
+ "rivals": [
+  "Welltower|WELL",
+  "Ventas|VTR",
+  "Healthpeak Properties|DOC",
+  "Community Healthcare Trust|CHCT"
+ ],
+ "risks": [
+  "Heavy debt",
+  "Interest rates weigh on property values",
+  "Empty space that is hard to re-lease"
+ ],
+ "opportunities": [
+  "Care moving from hospitals to outpatient settings",
+  "Rising occupancy",
+  "The joint venture with KKR"
+ ],
+ "watch": "Occupancy, rent increases and debt reduction.",
+ "updated": "2026-12"
+}

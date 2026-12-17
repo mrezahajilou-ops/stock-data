@@ -1,1 +1,36 @@
-{"t": "TTMI", "what": "TTM Technologies makes printed circuit boards, the layered boards that hold and connect the chips inside electronic equipment. Its focus has shifted toward complex, high-reliability boards and radio-frequency components for defence and aerospace.", "customers": "Defence contractors and government programmes, aerospace manufacturers, data centre and networking equipment makers, medical device companies and automotive suppliers.", "money": [["Aerospace and defence", "~45%", "Boards and RF assemblies for radar, electronic warfare, satellites and missiles, often on long programme contracts."], ["Data centre computing", "~25%", "High-layer-count boards for servers, switches and AI computing hardware."], ["Networking, medical, industrial and automotive", "~30%", "General commercial boards across several end markets."]], "moat": "Defence boards must be made in qualified facilities by cleared personnel, and each board is designed into a specific weapon or radar system, so once qualified a supplier stays for the programme's life. North American capacity for these boards is limited, which matters increasingly as customers move supply chains away from Asia.", "rivals": ["Benchmark Electronics|BHE", "Celestica|CLS", "Sanmina|SANM", "Rogers Corporation|ROG"], "risks": ["Free cash flow was only about $14.8M in the trailing period against net income of $268.5M, because the company is building new plants. That gap makes the 27 times earnings multiple look worse on a cash basis.", "Revenue fell from $2.5B in 2022 to $2.2B in 2023 before recovering to $2.9B, showing how sharply commercial demand swings.", "Board manufacturing is capital-intensive, and new capacity must be filled to earn a return.", "Defence revenue depends on government budgets and programme timing, which can slip.", "Only five analysts cover the stock, and the $185.80 average target against a $68.00 price is an exceptionally wide gap that should be treated with caution rather than as a forecast."], "opportunities": ["Defence electronics demand is rising, and the backlog on such programmes extends years out.", "AI server hardware uses very complex boards, which is the highest-margin part of the commercial business.", "New North American capacity positions the company for customers who want to reduce reliance on Asian suppliers.", "Debt of $1.0B is partly offset by $501.2M of cash."], "watch": "Free cash flow once the new plants are finished. The earnings are real, but the stock only works if the heavy construction spending ends and cash flow catches up with reported profit.", "updated": "2026-11"}
+{
+ "t": "TTMI",
+ "what": "TTM Technologies, based in Santa Ana, California, is one of the world's largest printed circuit board makers: it produces complex boards and substrates for data centers and networking, aerospace and defense, medical, industrial and automotive customers, as well as radio-frequency components, microwave modules and mission systems such as radar subsystems for military programs. In the third quarter of 2026, which ended on 28 September, net sales reached a record $1.204 billion, up 60%: sales to data center and networking customers more than doubled, up 115% on demand tied to artificial intelligence, and made up 41% of the total; the Commercial segment jumped 92.7% to $787.9 million and the Aerospace & Defense segment rose 20.9% to $416.5 million. Net income rose to $84.8 million, or $0.79 a share, from $53.1 million a year earlier, adjusted earnings per share rose to $1.46 from $0.67 and adjusted EBITDA doubled to $242.3 million, or 20.1% of sales. Orders were 2.13 times the quarter's sales and the defense program backlog reached $2.0 billion. TTM completed the purchases of Swiss Technology Group and Epiq Solutions, agreed to buy MKS's Ophir Optics business for $650 million as well as the German circuit board maker ILFA, and is investing a further $400 million in capacity through early 2028. Its CEO is Edwin Roks.",
+ "customers": "Makers of networking equipment and servers for data centers, defense and aerospace groups, and medical, instrumentation and automotive companies.",
+ "money": [
+  [
+   "Commercial",
+   "about two thirds",
+   "circuit boards and substrates for data centers, networking, medical, industrial and automotive"
+  ],
+  [
+   "Aerospace & Defense",
+   "about a third",
+   "boards, radio-frequency components and mission systems for the military and aviation"
+  ]
+ ],
+ "moat": "Rare skill in the most complex boards, factories cleared for US defense programs and long relationships with large customers.",
+ "rivals": [
+  "Sanmina|SANM",
+  "Unimicron",
+  "Zhen Ding Technology",
+  "Mercury Systems|MRCY"
+ ],
+ "risks": [
+  "Data center demand could slow sharply",
+  "Price pressure from Asian manufacturers",
+  "Integrating several acquisitions at once"
+ ],
+ "opportunities": [
+  "Servers and switches for artificial intelligence",
+  "Rising defense budgets",
+  "New capacity in North America and Southeast Asia"
+ ],
+ "watch": "Data center growth, the adjusted EBITDA margin and the integration of acquisitions.",
+ "updated": "2026-12"
+}

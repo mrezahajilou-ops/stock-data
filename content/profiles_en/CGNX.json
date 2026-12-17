@@ -1,1 +1,41 @@
-{"t": "CGNX", "what": "Cognex makes machine vision: the cameras and software that let factory equipment see, reading barcodes, checking parts for defects and guiding robots.", "customers": "Logistics operators, carmakers, electronics manufacturers and consumer goods factories.", "money": [["Factory automation", "the larger part", "vision sensors and systems for inspection and guidance"], ["Logistics", "a large part", "barcode reading and dimensioning in warehouses"], ["Semiconductor and electronics", "the rest", "vision for chip and electronics manufacturing"]], "moat": "Vision algorithms tuned over thirty years and deployed in production lines where a false reject costs money, which makes customers reluctant to experiment with alternatives.", "rivals": ["Keyence", "Omron", "Zebra Technologies|ZBRA", "Basler"], "risks": ["Revenue fell from $1.0B to $838M in 2023 and has only partly recovered", "33 times earnings for a business growing in the high single digits", "Its three end markets, logistics, autos and electronics, have all been weak at once"], "opportunities": ["A 11.5% net margin and $286M of free cash flow, with $337M of cash against $77M of debt", "Analysts see about 47% upside, with 20 covering the stock", "Warehouse automation and electric vehicle battery inspection are both long-term demand sources"], "watch": "Logistics segment revenue and overall bookings growth.", "updated": "2026-11"}
+{
+ "t": "CGNX",
+ "what": "Cognex makes machine vision: cameras, sensors and software that let factory and warehouse equipment see, reading barcodes, checking parts for defects and guiding robots; on 1 December 2026 it completed the purchase of RealSense, a maker of depth-sensing cameras for robots, for about $500 million in cash. In the third quarter, which ended on 4 October 2026, revenue rose 13% to a record $313.4 million, or 19% excluding a one-time benefit from a commercial partnership a year earlier, with growth across most end markets and an eleventh straight quarter of double-digit growth in logistics. The gross margin rose to 70.8% from 67.6%, operating expenses fell 7% thanks to cost cuts, and operating income rose 74% to $100.8 million, a margin of 32.2%. Net income was $84.8 million, or $0.50 per share, against $17.7 million, or $0.10, a year earlier. Cognex raised its 2026 revenue forecast to $1.143 billion to $1.163 billion and its quarterly dividend to $0.09; before the RealSense deal it had $846 million of cash and investments and no debt.",
+ "customers": "Factories, warehouses and logistics companies, carmakers, electronics and chip makers, and packaging and consumer goods producers.",
+ "money": [
+  [
+   "Factory automation",
+   "the larger part",
+   "vision sensors and systems for inspection and robot guidance"
+  ],
+  [
+   "Logistics",
+   "a large part",
+   "barcode reading and package scanning in warehouses"
+  ],
+  [
+   "Electronics and other",
+   "the rest",
+   "vision for electronics and chip manufacturing"
+  ]
+ ],
+ "moat": "Decades of machine-vision know-how, a large installed base and deep relationships with big factory and logistics customers.",
+ "rivals": [
+  "Keyence",
+  "Zebra Technologies|ZBRA",
+  "Teledyne|TDY",
+  "Basler"
+ ],
+ "risks": [
+  "Factory and warehouse spending rises and falls with the economy",
+  "A few very large customers account for a big share of revenue",
+  "Keyence and others compete hard on price and features"
+ ],
+ "opportunities": [
+  "Artificial intelligence makes vision systems easier to use for more tasks",
+  "RealSense opens the market for perception in mobile and humanoid robots",
+  "Warehouse automation keeps driving logistics growth"
+ ],
+ "watch": "Logistics and factory automation revenue, the operating margin and the integration of RealSense.",
+ "updated": "2026-12"
+}

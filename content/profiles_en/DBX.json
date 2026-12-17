@@ -1,1 +1,36 @@
-{"t": "DBX", "what": "Dropbox stores files in the cloud and syncs them across devices. It also sells Dropbox Sign for electronic signatures and DocSend for sharing documents with tracking.", "customers": "Individuals, freelancers and small teams paying monthly or annual subscriptions.", "money": [["Subscriptions", "almost all of it", "storage and collaboration plans for individuals and teams"], ["Sign and DocSend", "the rest", "electronic signature and document sharing"]], "moat": "Hundreds of millions of files already stored, synced into people's folder habits and shared links, which makes moving to another service a chore few users undertake.", "rivals": ["Google|GOOGL", "Microsoft|MSFT", "Box|BOX", "Apple|AAPL"], "risks": ["Revenue has been flat at $2.5B for three years: this is not a growing business", "Google and Microsoft bundle storage into subscriptions customers already pay for", "Paying user numbers have started to decline"], "opportunities": ["8.3 times free cash flow with $915M of free cash flow against a $7.6B market value", "A 20.2% net margin and relentless share buybacks, which have cut the share count sharply", "$1.0B of cash against $1.1B of debt"], "watch": "Paying user count and free cash flow per share, which buybacks keep lifting.", "updated": "2026-11"}
+{
+ "t": "DBX",
+ "what": "Dropbox stores files in the cloud and keeps them in sync across devices for individuals and teams, and also sells Dropbox Sign for electronic signatures, DocSend for sharing documents and Dash, an AI tool that searches content across many apps; it is now adding AI infrastructure through DBX Agent Cloud. In the third quarter of 2026 revenue rose 0.5% to $637.3 million, or 1.0% excluding FormSwift, a forms business it finished closing in the quarter. Paying users rose to 18.20 million from 18.07 million, while average revenue per paying user slipped to $138.76, and annual recurring revenue was $2.555 billion. Under GAAP the operating margin held at 27.5% and net income was $116.1 million against $123.8 million a year earlier, but earnings per share rose to $0.52 from $0.47 because buybacks keep reducing the share count; Dropbox spent $150.2 million on buybacks in the quarter. In November it completed the purchase of Tigris Data, an object-storage platform built for AI, for about $350 million, and it expects revenue of $2.528 billion to $2.531 billion for 2026.",
+ "customers": "Individuals, freelancers and teams at small and mid-sized businesses that need to store, share and sign files.",
+ "money": [
+  [
+   "Subscriptions",
+   "almost all of it",
+   "storage and collaboration plans for individuals and teams"
+  ],
+  [
+   "Sign, DocSend and other",
+   "a small part",
+   "electronic signatures, document sharing and new AI products"
+  ]
+ ],
+ "moat": "A well-known brand with about eighteen million paying users and strong cash generation that funds steady buybacks.",
+ "rivals": [
+  "Microsoft (OneDrive)|MSFT",
+  "Alphabet (Google Drive)|GOOGL",
+  "Box|BOX",
+  "Apple (iCloud)|AAPL"
+ ],
+ "risks": [
+  "Revenue is barely growing as free storage from Google, Microsoft and Apple competes with its core product",
+  "Average revenue per paying user is slipping",
+  "New AI products are untested and add costs"
+ ],
+ "opportunities": [
+  "Dash and the new AI infrastructure business could open new growth",
+  "Strong cash flow funds buybacks that cut the share count",
+  "A large base of paying users can be offered new products"
+ ],
+ "watch": "Paying users, revenue growth and the uptake of Dash and DBX Agent Cloud.",
+ "updated": "2026-12"
+}

@@ -1,1 +1,35 @@
-{"t": "BPOP", "what": "Popular is Puerto Rico's largest bank, with branches across the island and a mainland operation in New York, Florida and New Jersey serving Hispanic communities.", "customers": "Households and businesses in Puerto Rico, plus customers of its mainland United States branches.", "money": [["Banco Popular de Puerto Rico", "the largest part", "lending, deposits and card services on the island"], ["Popular Bank, United States", "a large part", "mainland commercial and consumer banking"], ["Other", "the rest", "insurance, processing and investment services"]], "moat": "Roughly half the banking market on an island of three million people, where scale in branches, payments and card processing gives it an advantage nobody else can build.", "rivals": ["OFG Bancorp|OFG", "First BanCorp|FBP", "Banco Santander", "mainland regional banks"], "risks": ["Puerto Rico's economy and population have shrunk for years, which limits loan growth", "Much of the island's recent growth came from federal disaster and pandemic funds that are ending", "Deposit costs rise with rates"], "opportunities": ["9.6 times earnings with a 26.0% net margin and $885M of free cash flow", "Analysts see about 29% upside, with 11 covering the stock", "The bank has been buying back a large share of its own stock each year"], "watch": "Loan growth on the island and the net interest margin.", "updated": "2026-11"}
+{
+ "t": "BPOP",
+ "what": "Popular is the largest bank in Puerto Rico, with branches across the island and in the US Virgin Islands, and runs Popular Bank in New York, New Jersey and Florida, serving many Hispanic communities. In the third quarter of 2026 net income rose to $266.3 million, or $4.21 per share, from $211.3 million, or $3.14, a year earlier, though it was below the $278.2 million of the second quarter. Net interest income grew by $52.4 million from a year earlier to $698.9 million, helped by higher income from investment securities and commercial loans, with a net interest margin of 3.63%, and the provision for credit losses fell to $58.6 million from $75.1 million. Loans rose to $40.04 billion and deposits were $68.7 billion. Popular bought back $179 million of shares in the quarter, raised its quarterly dividend by 20% to $0.90 and expects net interest income to grow about 8.5% in 2026.",
+ "customers": "Households, businesses and government bodies in Puerto Rico, and Hispanic communities and businesses on the US mainland.",
+ "money": [
+  [
+   "Net interest income",
+   "about four fifths",
+   "loans and investments funded by deposits"
+  ],
+  [
+   "Non-interest income",
+   "about a fifth",
+   "card, deposit, insurance, mortgage and trust fees"
+  ]
+ ],
+ "moat": "By far the largest bank in Puerto Rico, with a large share of the island's deposits and a low-cost funding base.",
+ "rivals": [
+  "First BanCorp|FBP",
+  "OFG Bancorp|OFG",
+  "Valley National Bancorp|VLY"
+ ],
+ "risks": [
+  "Puerto Rico's economy is small and exposed to hurricanes",
+  "Some commercial loans have caused unexpected charge-offs",
+  "Lower interest rates would squeeze the margin on its large deposit base"
+ ],
+ "opportunities": [
+  "Reinvesting maturing securities at higher yields lifts net interest income",
+  "A strong capital position funds buybacks and dividends",
+  "Federal rebuilding funds support Puerto Rico's economy"
+ ],
+ "watch": "Net interest income, credit losses on commercial loans and the pace of buybacks.",
+ "updated": "2026-12"
+}

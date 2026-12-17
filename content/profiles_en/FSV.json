@@ -1,1 +1,36 @@
-{"t": "FSV", "what": "FirstService runs two businesses. FirstService Residential manages residential communities: condominium boards and homeowner associations hire it to handle budgets, maintenance, staff and compliance. FirstService Brands is a group of franchised and company-owned property service businesses including restoration, roofing, painting and fire protection.", "customers": "Community associations and condominium boards across North America, plus homeowners, insurers and commercial property owners who buy restoration, roofing and fire protection work.", "money": [["FirstService Residential", "~45%", "Property management contracts for residential communities, largely recurring fee revenue."], ["FirstService Brands", "~55%", "Restoration, roofing, painting, fire protection and home services through franchises and company operations."]], "moat": "Residential management contracts renew almost automatically because switching manager is disruptive for a volunteer condominium board, and the business is built on thousands of small contracts rather than a few large ones. The restoration business benefits from insurer relationships: when a building floods, insurers direct work to approved contractors who can mobilise immediately.", "rivals": ["Colliers International|CIGI", "CBRE Group|CBRE", "Rollins|ROL", "Service Corporation|SCI"], "risks": ["The shares trade at about 47 times earnings, which is a high multiple for a services business with 2.6% net margin.", "Growth has come substantially from acquiring businesses, which adds goodwill and integration risk.", "Restoration revenue depends partly on storms and floods, which is genuinely unpredictable from year to year.", "Labour availability and wage inflation affect every one of these businesses directly, since they are people-intensive.", "Debt of $1.4B against $154.4M of cash has risen with the acquisition programme."], "opportunities": ["Revenue has grown every year shown, from $3.2B in 2021 to $5.5B in 2025, with trailing revenue of about $5.7B.", "The residential management business is genuinely recurring and grows with the number of communities under contract.", "Free cash flow of $298.4M is double net income, because amortisation of acquired intangibles depresses reported earnings without consuming cash.", "Eight analysts average a $179.00 target, about 17% above the current price.", "The property services markets it operates in are highly fragmented, so there is a long runway for consolidating small operators."], "watch": "Organic revenue growth separate from acquisitions. The acquisition machine works, but the valuation assumes the underlying businesses grow on their own too, and only the organic figure shows that.", "updated": "2026-11"}
+{
+ "t": "FSV",
+ "what": "FirstService, based in Toronto, is a North American leader in outsourced property services with two divisions: FirstService Residential, North America's largest manager of condominiums and residential communities, and FirstService Brands, a group of company-owned businesses and franchise systems in restoration (First Onsite, Paul Davis), roofing, fire protection (Century Fire Protection), painting (CertaPro) and storage (California Closets). In the third quarter of 2026 revenue rose 6% to $1.53 billion and adjusted EPS 7% to $1.89, while GAAP EPS fell to $0.99 from $1.24: FirstService Residential grew 5% to $633 million, all of it organic, helped by new contracts, and FirstService Brands rose 7% to $898 million, 3% organically, as restoration and Century Fire offset lower activity at Roofing Corp. of America in a more competitive roofing market.",
+ "customers": "Condominium boards and homeowner associations across North America, plus homeowners, insurers and commercial property owners who use its services.",
+ "money": [
+  [
+   "FirstService Brands",
+   "about three fifths",
+   "restoration, roofing, fire protection, painting and home services, company-owned or franchised"
+  ],
+  [
+   "FirstService Residential",
+   "about two fifths",
+   "management of condominiums and communities, largely recurring fees"
+  ]
+ ],
+ "moat": "Management contracts that renew almost automatically, unmatched scale in its field and well-known brands in each service.",
+ "rivals": [
+  "Associa",
+  "BELFOR",
+  "ServiceMaster",
+  "APi Group|APG"
+ ],
+ "risks": [
+  "A weaker, more competitive roofing business",
+  "Rising labour costs",
+  "Reliance on weather-driven damage work"
+ ],
+ "opportunities": [
+  "New management contracts",
+  "Buying small service businesses",
+  "Growth in fire protection"
+ ],
+ "watch": "Organic growth, the FirstService Brands margin and a recovery in roofing.",
+ "updated": "2026-12"
+}

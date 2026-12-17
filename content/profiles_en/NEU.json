@@ -1,1 +1,36 @@
-{"t": "NEU", "what": "NewMarket makes chemical additives for fuels and lubricants. Through its Afton Chemical business it sells the additive packages that engine oil, transmission fluid and fuel blenders mix into their products to prevent wear, control deposits and extend oil life.", "customers": "Oil majors and lubricant blenders worldwide, plus fuel refiners and marketers. Additive packages are formulated for a customer's specific product and qualified against industry specifications.", "money": [["Petroleum additives", "~95%", "Lubricant and fuel additive packages sold to oil companies and blenders globally."], ["Specialty materials and other", "~5%", "Tetraethyl lead for remaining legacy uses, and other specialty chemistry."]], "moat": "Additive formulations have to pass expensive industry engine tests, and once a lubricant blender's product is approved with a particular additive package, changing supplier means repeating that testing. Only a handful of companies worldwide can do this work, which keeps the industry structurally concentrated and pricing rational.", "rivals": ["Lubrizol (Berkshire Hathaway)|BRK-B", "Infineum|private", "Chevron Oronite|CVX", "Innospec|IOSP"], "risks": ["Revenue has been flat at about $2.7B to $2.8B for four years, so growth comes from margin and buybacks rather than volume.", "The long-term shift to electric vehicles reduces demand for engine oil additives, which is the largest end use.", "Base chemical and oil feedstock costs move margins between quarters until price increases catch up.", "No analysts are shown as covering the stock, so there is no external consensus to compare against.", "Debt of $961.6M against only $77.6M of cash means the company depends on steady cash generation to service it."], "opportunities": ["The shares trade at about 14.5 times earnings and 10.8 times EV/EBITDA for a business with very high barriers to entry.", "Free cash flow of $383.4M on $2.8B of revenue funds a long record of share repurchases, which has steadily reduced the share count.", "Heavy-duty trucking, marine and industrial lubricants are much slower to electrify than passenger cars, and they use more additive per litre.", "Growth in vehicle fleets in developing markets continues to raise global lubricant volumes."], "watch": "Volume growth in heavy-duty and industrial additives. Passenger car oil will decline over decades; whether the heavy-duty and industrial side grows fast enough to offset it determines the long-run value.", "updated": "2026-11"}
+{
+ "t": "NEU",
+ "what": "NewMarket, based in Richmond, Virginia, mainly makes lubricant and fuel additives through Afton Chemical: formulations that oil companies and lubricant blenders mix into engine oil, transmission fluids and fuels to reduce wear, control deposits and extend life. Its specialty materials arm, AMPAC, bought in 2024, makes products such as propellant ingredients for rockets and missiles. In the third quarter of 2026 net income rose to $124.1 million, or $13.50 a share, from $100.3 million, or $10.67, on higher operating profit and a lower tax rate: petroleum additives sales held steady at $651 million despite 8% lower shipments in a softer lubricant market, with surcharges offsetting higher costs from disruption in the Middle East, and the segment's operating profit stayed at about $131 million; specialty materials sales rose to $62 million from $38 million and operating profit to $16 million from $6 million, helped by the acquisition of Calca Solutions.",
+ "customers": "Oil majors and lubricant blenders worldwide, fuel refiners and marketers, and, for AMPAC, the defence and space industry.",
+ "money": [
+  [
+   "Petroleum additives",
+   "about nine tenths",
+   "lubricant and fuel additive packages for oil companies and blenders worldwide"
+  ],
+  [
+   "Specialty materials",
+   "about a tenth",
+   "AMPAC: propellant ingredients and other chemicals for defence and space"
+  ]
+ ],
+ "moat": "Formulations must pass costly engine tests before approval, which makes switching supplier hard, in a market dominated by four big players.",
+ "rivals": [
+  "Lubrizol (Berkshire Hathaway)",
+  "Infineum",
+  "Chevron Oronite|CVX",
+  "Innospec|IOSP"
+ ],
+ "risks": [
+  "Weaker demand for lubricant additives",
+  "Rising and volatile raw material costs",
+  "Electric cars, which need no engine oil"
+ ],
+ "opportunities": [
+  "Growth in defence and space",
+  "Higher-value formulations for more demanding engines",
+  "Share buybacks"
+ ],
+ "watch": "Additive volumes, the margin and AMPAC's results.",
+ "updated": "2026-12"
+}

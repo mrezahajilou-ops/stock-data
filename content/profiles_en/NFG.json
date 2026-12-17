@@ -1,1 +1,41 @@
-{"t": "NFG", "what": "National Fuel Gas is an unusual utility: it does four things along the same chain of gas. It drills for natural gas in Appalachia through Seneca Resources, gathers it, ships it through its own pipelines and storage fields, and sells it to households in western New York and Pennsylvania through a regulated distribution utility.", "customers": "Homeowners and businesses in its regulated service territory, plus pipeline shippers, gas marketers and utilities who buy the production and transport capacity.", "money": [["Exploration and production", "~45%", "Seneca Resources: natural gas wells in the Appalachian basin, sold at market prices."], ["Pipeline and storage", "~25%", "Regulated transportation and seasonal storage, paid for by contracted capacity rather than volume."], ["Utility", "~25%", "Regulated gas distribution to roughly 750,000 customers in New York and Pennsylvania."], ["Gathering", "~5%", "Gathering systems connecting its own wells to the pipeline network."]], "moat": "Owning production, pipelines and the end customer means the company captures margin at each step and is less exposed to any single one. Its pipeline and storage assets have regulated returns, and building new interstate pipeline capacity in the Northeast is extremely difficult, which makes existing capacity more valuable.", "rivals": ["EQT Corporation|EQT", "UGI Corporation|UGI", "Southwest Gas|SWX"], "risks": ["Natural gas prices drive the production segment, and revenue has swung widely: $3.1B in 2022 down to $1.9B in 2024 and back to $2.3B.", "Free cash flow of $181.2M is far below net income of $665.4M, because drilling and pipeline spending absorb most of the cash.", "Debt of $2.7B against only $43.2M of cash leaves little flexibility.", "New York State's climate policy is hostile to natural gas distribution, which threatens the long-term growth of the utility segment.", "Only two analysts cover the stock, so the $91.00 average target is a very thin consensus."], "opportunities": ["The shares trade at about 10.4 times earnings and 6.3 times EV/EBITDA, cheap even for a utility.", "Rising electricity demand from data centres increases demand for gas-fired generation in the Northeast, where pipeline capacity is scarce.", "The regulated segments provide steady earnings that cushion the volatility of gas production.", "The company has one of the longest dividend-increase records in the US utility sector."], "watch": "Whether free cash flow catches up with earnings. The business model is sound, but it currently consumes most of what it earns, so capital spending discipline is what would turn reported profit into shareholder returns.", "updated": "2026-11"}
+{
+ "t": "NFG",
+ "what": "National Fuel Gas, based in Williamsville near Buffalo, New York, works along the whole natural gas chain: it produces gas in Appalachia through Seneca Resources, gathers it, moves and stores it in its own pipelines and underground storage, and delivers it to homes and businesses in western New York and Pennsylvania and, since 1 October 2026, Ohio, after buying CenterPoint Energy's gas utility there, which adds about 335,000 customers and doubles its utility rate base. In the fiscal year to 30 September 2026 revenue rose about 10% to $2.52 billion and adjusted EPS 9% to $7.55, while production of about 419 billion cubic feet fell short of target because some wells underperformed; fourth-quarter adjusted EPS was unchanged at $1.22. The company plans to spin off its production and gathering business in the second half of 2027 as a listed company to be named Seneca Resources, raised its annual dividend to $2.22, its 56th consecutive increase, and expects fiscal 2027 adjusted EPS of $6.00 to $6.40 on a lower gas price assumption.",
+ "customers": "Homes and businesses in its utility territories, shippers that reserve pipeline and storage capacity, and buyers of gas in the market.",
+ "money": [
+  [
+   "Production and gathering (Seneca)",
+   "most of the profit",
+   "Appalachian gas wells and gathering systems, gas sold at market prices"
+  ],
+  [
+   "Pipeline and storage",
+   "a large share",
+   "regulated transportation and storage, paid for by reserved capacity"
+  ],
+  [
+   "Utility",
+   "a growing share",
+   "regulated gas distribution in New York, Pennsylvania and now Ohio"
+  ]
+ ],
+ "moat": "Regulated pipelines and storage that are hard to replicate, large low-cost gas reserves in Appalachia and integration that captures margin at each step.",
+ "rivals": [
+  "EQT Corporation|EQT",
+  "Range Resources|RRC",
+  "Antero Resources|AR",
+  "UGI Corporation|UGI"
+ ],
+ "risks": [
+  "Lower natural gas prices",
+  "Regulators' rate decisions",
+  "Executing the spin-off and the Ohio integration"
+ ],
+ "opportunities": [
+  "Utility growth with Ohio",
+  "New pipeline projects",
+  "Two more focused companies after the spin-off"
+ ],
+ "watch": "Seneca's production, the Ohio integration and the spin-off timetable.",
+ "updated": "2026-12"
+}

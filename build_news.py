@@ -1965,6 +1965,40 @@ def grail_galleri_dec_2026_article():
                 links=[('/pages/stocks/gral', 'تحلیل سهام گریل'), ('/blogs/news/cloudflare-ai-deal-december-2026', 'قرارداد کلودفلر'), ('/blogs/news/micron-earnings-preview-december-2026', 'پیش‌نمایش گزارش مایکرون')])
 
 
+def xenon_x_nova2_dec_2026_article():
+    """Xenon azetukalner Phase 3 X-NOVA2 result in depression (Farsi, written 17 Dec 2026). Facts as in /home/claude/work/news/xenon_1217.py."""
+    rows = [('بیماران', '۱۷۹ نفر (۲۰ میلی‌گرم یک بار در روز)', '۱۷۸ نفر'),
+            ('کاهش نمره‌ی افسردگی هامیلتون در هفته‌ی ششم', '۱۲٫۲۸ واحد', '۸٫۳۳ واحد'),
+            ('اختلاف در هفته‌ی ششم', '۳٫۹۴ واحد', 'معنادار از نظر آماری'),
+            ('اختلاف پس از هفته‌ی نخست', '۳٫۲۲ واحد', '—'),
+            ('قطع درمان به دلیل عوارض', '۱۹٫۸ درصد', '۱٫۷ درصد'),
+            ('سرگیجه', '۲۴٫۹ درصد', '۴ درصد')]
+    tb = ('<table><thead><tr><th>شاخص</th><th>ازتوکالنر</th><th>دارونما</th></tr></thead><tbody>'
+          + ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>' % r for r in rows) + '</tbody></table>')
+    body = ('<p class="upd">۲۶ آذر ۱۴۰۵ (۱۷ دسامبر ۲۰۲۶)</p>'
+     '<p><b>شرکت <a href="/pages/stocks/xene">زنون فارماسوتیکالز</a> چهارشنبه ۱۶ دسامبر، پیش از گشایش بازار، اعلام کرد قرص ازتوکالنر در آزمایش فاز سه‌ی «ایکس‌نووا ۲» برای افسردگی شدید به هدف اصلی رسیده است.</b> سهم شرکت با ۲۴٫۹ درصد رشد روی ۵۲٫۸۶ دلار بسته شد؛ روز قبل ۴۲٫۳۳ دلار بود.</p>'
+     '<h2>آزمایش چه نشان داد؟</h2>' + tb +
+     '<p>در این آزمایش شش‌هفته‌ای ۳۵۷ بزرگسال شرکت کردند و ازتوکالنر را بدون داروی ضدافسردگی دیگری مصرف کردند. دارو افزون بر هدف اصلی، در کاهش ناتوانی در لذت بردن و در شدت کلی بیماری هم از دارونما بهتر بود. ازتوکالنر کانال‌های پتاسیمی «کی‌وی‌هفت» را باز می‌کند؛ روشی متفاوت با داروهای رایج ضدافسردگی.</p>'
+     '<h2>عوارض جانبی</h2>'
+     '<p>سرگیجه در ۲۴٫۹ درصد بیماران گروه دارو در برابر ۴ درصد گروه دارونما گزارش شد، سردرد در ۱۴٫۷ درصد در برابر ۹٫۶ درصد و خواب‌آلودگی در ۱۳٫۶ درصد در برابر ۴٫۵ درصد. ۱۹٫۸ درصد بیماران به دلیل عوارض درمان را کنار گذاشتند، در برابر ۱٫۷ درصد در گروه دارونما؛ هیچ عارضه‌ی جدی به دارو نسبت داده نشد.</p>'
+     '<h2>گام بعدی</h2>'
+     '<p>زنون قصد دارد در سه‌ماهه‌ی نخست ۲۰۲۷ با سازمان غذا و داروی آمریکا درباره‌ی گام‌های بعدی در درمان افسردگی گفت‌وگو کند و ثبت‌نام بیماران در آزمایش‌های فاز سه‌ی روان‌پزشکی را از سر بگیرد. ازتوکالنر برای تشنج‌های کانونی صرع هم‌اکنون در حال بررسی این سازمان است و شرکت برای تأیید و عرضه در درمان صرع در ۲۰۲۷ آماده می‌شود. زنون در پایان سپتامبر ۱٫۱۵ میلیارد دلار پول نقد و اوراق بهادار داشت و گفته است این مبلغ هزینه‌هایش را تا ۲۰۲۹ تأمین می‌کند.</p>'
+     '<p>آزمایش پیشین فاز دو با نام «ایکس‌نووا» در ۲۰۲۳ در مقیاس اصلی افسردگی به نتیجه‌ی معنادار آماری نرسیده بود. همه‌ی داده‌های زنده: <a href="/pages/stocks/xene">تحلیل سهام زنون</a>.</p>'
+     '<p><i>این مطلب صرفاً اطلاع‌رسانی است و توصیه‌ی سرمایه‌گذاری نیست.</i></p>')
+    return dict(handle='xenon-azetukalner-depression-phase-3-december-2026', date='2026-12-17T07:58:00Z', tags=['زنون', 'سلامت', 'خبر'],
+                title='قرص افسردگی ازتوکالنر زنون به هدف اصلی آزمایش فاز سه رسید؛ داده‌ها، عوارض و گام بعدی',
+                seo_title='آزمایش فاز سه‌ی ازتوکالنر زنون در درمان افسردگی | داده‌ها و عوارض',
+                seo_desc='قرص ازتوکالنر شرکت زنون در آزمایش فاز سه نمره‌ی افسردگی را بیشتر از دارونما کاهش داد و سهم ۲۴٫۹ درصد جهش کرد. داده‌ها، عوارض جانبی و گام‌های بعدی.',
+                body=body,
+                src=[('زنون: اطلاعیه‌ی نتایج آزمایش فاز سه‌ی ایکس‌نووا ۲', 'https://www.globenewswire.com/news-release/2026/12/16/3422469/33485/en/xenon-announces-positive-topline-data-from-phase-3-x-nova2-trial-of-azetukalner-in-major-depressive-disorder.html'),
+                     ('یونیوژوال ویلز: جهش پیش از بازار سهم زنون', 'https://unusualwhales.com/news/xenon-pharmaceuticals-stock-azetukalner-depression-trial-data-2026-12-16'),
+                     ('اچ‌سی‌پی‌لایو: ازتوکالنر به هدف اصلی آزمایش رسید', 'https://www.hcplive.com/view/azetukalner-primary-endpoint-phase-3-major-depression-trial'),
+                     ('آر‌تی‌تی‌نیوز: نتایج فصل سوم زنون', 'https://www.rttnews.com/3712562/xenon-reports-q3-results-expects-x-nova2-data-in-december-and-advances-pain-programs-toward-phase-2.aspx')],
+                qa=[('آزمایش ایکس‌نووا ۲ چه نشان داد؟', 'در هفته‌ی ششم نمره‌ی افسردگی هامیلتون در گروه ازتوکالنر ۱۲٫۲۸ واحد و در گروه دارونما ۸٫۳۳ واحد کاهش یافته بود؛ اختلاف ۳٫۹۴ واحدی از نظر آماری معنادار است.'),
+                    ('ازتوکالنر کی ممکن است برای افسردگی تأیید شود؟', 'هنوز زمانی اعلام نشده است. زنون در سه‌ماهه‌ی نخست ۲۰۲۷ گام‌های بعدی را با سازمان غذا و داروی آمریکا بررسی می‌کند؛ بررسی آن برای صرع هم‌اکنون در جریان است.')],
+                links=[('/pages/stocks/xene', 'تحلیل سهام زنون'), ('/blogs/news/grail-galleri-fda-approval-december-2026', 'تأیید آزمایش گالری گریل')])
+
+
 def best_stocks_2027_article():
     """6 best US stocks for 2027 (Farsi, written 16 Dec 2026). Facts and numbers as in /home/claude/work/news/en_best2027.py."""
     rows = [('<a href="/pages/stocks/aph">امفنول</a>', '۶۵٪+', '۷۰٫۳۹ دلار', '۳۰٫۳', '۲۰٫۴', '۱۵٪', '۱۷۴ میلیارد دلار'),
@@ -2032,7 +2066,7 @@ def best_stocks_2027_article():
 
 def main():
     arts = []
-    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article(), grail_galleri_dec_2026_article(), best_stocks_2027_article()) if x]:
+    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article(), grail_galleri_dec_2026_article(), best_stocks_2027_article(), xenon_x_nova2_dec_2026_article()) if x]:
         src = ''
         if a['src']:
             src = '<h2>منابع</h2><ul>' + ''.join('<li><a href="%s" rel="noopener nofollow" target="_blank">%s</a></li>' % (u, t) for t, u in a['src']) + '</ul>'

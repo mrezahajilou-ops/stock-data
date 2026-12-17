@@ -236,4 +236,8 @@ def facts(d, peers=None, today=None):
     if F['sbc'] is not None and F['sbc'] > 0.10:
         fl.append('high_sbc')
     F['flags'] = fl
+    # the DCF gap only where the model means something: not for banks and insurers (cash flow is not what they earn), and
+    # not when it lands absurdly far from the price (cyclical peaks, loss-makers) - same rule as Saqr's fair_ok()
+    if F['gap'] is not None and (F['fin'] or not -0.7 <= F['gap'] <= 1.5):
+        F['gap'] = None
     return F

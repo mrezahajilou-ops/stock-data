@@ -27,6 +27,19 @@ def _us(v):
     return _SEP.sub('\\1\u2060\\2', v)
 
 
+def _keep(fp, key, new, cap):
+    """The entries already published for this company plus the new one, newest first (17 Dec 2026). The translations
+    file keeps only the latest move and the latest report per company, so writing [new] alone replaced the older
+    article: ORKA's 14 Dec move page left bolsacondor.com when its 16 Dec move was translated, and 44 older move pages
+    in fa/es/tr/ar had gone the same way since November."""
+    try:
+        old = json.load(io.open(fp, encoding='utf-8')).get(key) or []
+    except Exception:
+        old = []
+    same = lambda o: o.get('d') == new.get('d') or (key == 'notes' and o.get('q') == new.get('q'))
+    return sorted([new] + [o for o in old if not same(o)], key=lambda z: z.get('d') or '', reverse=True)[:cap]
+
+
 def build():
     for lang in SRC_WORD:
         p = os.path.join(SD, 'content', 'i18n_notes', lang + '.json')
@@ -49,7 +62,9 @@ def build():
                 for k in ('headline', 'takeaway', 'results', 'mgmt', 'view', 'watch'):
                     if n.get(k):
                         n[k] = _us(n[k])
-            io.open(os.path.join(od, t + '.json'), 'w', encoding='utf-8').write(json.dumps({'t': t, 'notes': [n]}, ensure_ascii=False))
+            fp = os.path.join(od, t + '.json')
+            keep = _keep(fp, 'notes', n, 8)   # read before the file is opened for writing (that truncates it)
+            io.open(fp, 'w', encoding='utf-8').write(json.dumps({'t': t, 'notes': keep}, ensure_ascii=False))
             idx[t] = {'d': n['d'], 'q': n['q'], 'headline': n['headline']}
         io.open(os.path.join(od, 'index.json'), 'w', encoding='utf-8').write(json.dumps(idx, ensure_ascii=False))
         md = os.path.join(SD, 'data', 'movers', lang); os.makedirs(md, exist_ok=True)
@@ -62,7 +77,9 @@ def build():
             m = dict(t=t, d=en['d'], pct=en['pct'], close=en['close'], prev=en['prev'], kind=en['kind'],
                      headline=x['headline'], summary=x['summary'], why=x.get('why') or [], context=x.get('context') or [],
                      src=[{'title': '%s %d' % (SRC_WORD[lang], i + 1), 'url': z['url']} for i, z in enumerate(en.get('src') or [])])
-            io.open(os.path.join(md, t + '.json'), 'w', encoding='utf-8').write(json.dumps({'t': t, 'moves': [m]}, ensure_ascii=False, separators=(',', ':')))
+            fp = os.path.join(md, t + '.json')
+            keep = _keep(fp, 'moves', m, 12)
+            io.open(fp, 'w', encoding='utf-8').write(json.dumps({'t': t, 'moves': keep}, ensure_ascii=False, separators=(',', ':')))
             latest[t] = {'d': m['d'], 'pct': m['pct'], 'headline': m['headline']}
         io.open(os.path.join(md, 'index.json'), 'w', encoding='utf-8').write(json.dumps({'latest': latest}, ensure_ascii=False, separators=(',', ':')))
         print(lang, 'notes', len(idx), 'moves', len(latest))

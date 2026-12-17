@@ -433,6 +433,7 @@ def quarterly(facts, tags, n=12, unit="USD"):
         if unit not in units:
             continue
         direct, cum = {}, {}
+        cum_all = defaultdict(set)  # (start, end) -> every value filed for that span (restated comparatives too)
         for f in units[unit]:
             st, en = f.get("start"), f.get("end")
             if not st or not en or f.get("form") not in QFORMS:
@@ -446,6 +447,8 @@ def quarterly(facts, tags, n=12, unit="USD"):
                 continue  # a full year inside a 10-Q is a tagging error (Comfort Systems), not a YTD figure
             if 80 <= k <= 115 or 165 <= k <= 200 or 245 <= k <= 290 or 350 <= k <= 380:
                 key = (st, en)
+                if f.get("val") is not None:
+                    cum_all[key].add(f["val"])
                 if key not in cum or fd >= cum[key][1]:
                     cum[key] = (f["val"], fd)
         q = {en: v for en, (v, _) in direct.items()}
@@ -460,6 +463,18 @@ def quarterly(facts, tags, n=12, unit="USD"):
             rows.sort()
             for (e0, v0), (e1, v1) in zip(rows, rows[1:]):
                 if 80 <= days(e0, e1) <= 115:
+                    if days(st, e1) >= 350 and v1 and v1 > 0 and len(cum_all[(st, e0)]) > 1:
+                        # Q4 = full year - 9 months. A later 10-Q can restate the prior-year 9 months (discontinued
+                        # operations: Broadwind, VSee 2025) while the 10-K full year is still on the old basis; the
+                        # newest 9-month figure then leaves a Q4 several times the other quarters. Use the 9-month
+                        # figure on the same basis: the one whose Q4 is closest to its own average quarter.
+                        def _gap(y9):
+                            q4 = v1 - y9
+                            if y9 <= 0 or q4 <= 0:
+                                return 99.0
+                            return abs(math.log(q4 / (y9 / 3)))
+                        if _gap(v0) > 0.9:  # newest Q4 more than ~2.5x (or under ~0.4x) its average quarter
+                            v0 = min(sorted(cum_all[(st, e0)]), key=_gap)
                     derived[e1] = v1 - v0
         for en, v in derived.items():
             if en not in q:

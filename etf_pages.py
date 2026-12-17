@@ -56,7 +56,7 @@ class Pack:
     """Everything that differs between the five editions."""
 
     def __init__(self, lang, ui, text, base, stock_url, site, rtl=False, iso=None,
-                 countries=None, fdate=None, shariah=False, ucits=None, tool_url=None):
+                 countries=None, fdate=None, shariah=False, ucits=None, tool_url=None, voice=None):
         self.lang = lang
         # labels carry {N} for the number of funds covered (it grows); Persian prints its own digits
         import etf_list as _el
@@ -78,6 +78,9 @@ class Pack:
         # the European-alternative notes are written in etf_list.py in English; each edition
         # supplies its own wording for them, keyed by the English string
         self.ucits = ucits or {}
+        # BIG CHANGE (17 Dec 2026): the edition's own short reading of each page, written for that site only
+        # (voice(kind, data) -> html; kind = 'etf', 'etf_cmp' or 'etf_hold'); None keeps the pages as they were
+        self.voice = voice
 
     def u(self, t=None):
         return self.base if not t else '%s%s/' % (self.base, t.lower())
@@ -347,6 +350,17 @@ def where(rec, p):
     return '<section class="card"><h2>%s</h2>%s</section>' % (e(p.L('where')), body)
 
 
+def _voice(p, kind, **kw):
+    f = getattr(p, 'voice', None)
+    if not f:
+        return ''
+    try:
+        return f(kind, kw) or ''
+    except Exception as ex:
+        print('etf voice skip', kind, repr(ex))
+        return ''
+
+
 def detail(sd, rec, spy, p, sector_labels=None):
     t, nm = rec['t'], rec['name']
     w, r = rec.get('weighted') or {}, rec.get('returns') or {}
@@ -420,7 +434,7 @@ def detail(sd, rec, spy, p, sector_labels=None):
 
     qk = quick_keys(p, [('e-idea', p.L('k_idea')), ('e-val', p.L('k_val')), ('e-ret', p.L('k_ret')), ('e-hold', p.L('k_hold'))])
     body = ('<article class="sa-list sa-etf">%s%s%s%s%s%s%s<p class="dis">%s</p>%s</article>'
-            % (head, qk, about, fund, perf, tbl, where(rec, p), e(p.L('dis')), assets(p)))
+            % (head, qk, about + _voice(p, 'etf', rec=rec, spy=spy), fund, perf, tbl, where(rec, p), e(p.L('dis')), assets(p)))
     ld = [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': 1, 'name': p.L('home'), 'item': p.site + '/'},
         {'@type': 'ListItem', 'position': 2, 'name': p.L('etfs'), 'item': p.site + p.u()},
@@ -624,7 +638,7 @@ def compare_page(a, b, recs, p):
              % (e(p.L('c_what')), p.u(a), ltr(a, p), e(p.iso(ia or '')), p.u(b), ltr(b, p), e(p.iso(ib or ''))))
     body = ('<article class="sa-list sa-etf">%s%s%s<section class="card" id="e-side"><h2>%s</h2>%s%s</section>'
             '<section class="card" id="e-says"><h2>%s</h2>%s%s</section><p class="dis">%s</p>%s</article>'
-            % (quick_keys(p, [('e-side', p.L('c_side')), ('e-says', p.L('c_says'))]), head, ideas, e(p.L('c_side')), tbl, '<p class="note">%s</p>' % e(p.L('note_ret')),
+            % (quick_keys(p, [('e-side', p.L('c_side')), ('e-says', p.L('c_says'))]), head, ideas + _voice(p, 'etf_cmp', a=a, b=b, A=A, B=B, ov=ov), e(p.L('c_side')), tbl, '<p class="note">%s</p>' % e(p.L('note_ret')),
                e(p.L('c_says')), ''.join('<p>%s</p>' % e(x) for x in say), shared, e(p.L('dis')), assets(p)))
     url = p.u(cmp_slug(a, b))
     ld = [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
@@ -664,7 +678,7 @@ def holders_page(t, name, rows, recs, p):
     body = ('<article class="sa-list sa-etf">' + quick_keys(p, []).replace('%', '%%') + '%s<section class="card"><p>%s</p><p><a href="%s"><strong>%s</strong></a></p></section>'
             '<style>@media(max-width:620px){table.hold th:nth-child(4),table.hold td:nth-child(4){display:none}}</style><section class="card"><div class="tw"><table class="hold"><thead><tr><th>%s</th><th>%s</th><th>%s</th><th>%s</th></tr></thead><tbody>%s</tbody></table></div>'
             '<p class="note">%s</p></section><p class="dis">%s</p>%s</article>'
-            % (head, e(say), p.stock_url(t), e(p.L('h_stock', name=name)), e(p.L('fundcol')), e(p.L('type')), e(p.L('weight')),
+            % (head + _voice(p, 'etf_hold', t=t, name=name, rows=rows, recs=recs), e(say), p.stock_url(t), e(p.L('h_stock', name=name)), e(p.L('fundcol')), e(p.L('type')), e(p.L('weight')),
                e(p.L('y1')), trs, e(p.L('h_note', N=n_all)), e(p.L('dis')), assets(p)))
     url = hold_url(p, t)
     ld = [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [

@@ -1,1 +1,31 @@
-{"t": "QLYS", "what": "Qualys sells cloud-based security software. It scans a company's servers, laptops, cloud accounts and web applications for known vulnerabilities and misconfigurations, prioritises what to fix and increasingly applies the patches itself.", "customers": "Security and IT operations teams at large and mid-sized companies, government agencies and regulated industries that must document their security posture for auditors.", "money": [["Subscription revenue", "~100%", "Annual subscriptions to the cloud platform, priced by the number of assets scanned and the modules enabled."]], "moat": "Vulnerability scanning is a compliance requirement, so the spending is non-discretionary. Qualys has been collecting vulnerability signatures for over two decades, and once its agents are deployed across thousands of machines, replacing them is a large project with no obvious benefit.", "rivals": ["Tenable Holdings|TENB", "Rapid7|RPD", "CrowdStrike|CRWD", "Wiz (Google)|GOOGL"], "risks": ["Growth has slowed markedly: revenue rose from $607.6M in 2024 to $669.1M in 2025, well below the pace of earlier years.", "Larger security platforms, CrowdStrike and Microsoft above all, are adding vulnerability management to suites customers already buy, which squeezes standalone vendors.", "The shares trade at about 32 times earnings and 9.3 times sales, which requires growth to hold up.", "The eighteen analysts average a $196.81 target, only about 2% above the current price, meaning the market and the analysts agree there is little upside priced in.", "Customer counts have grown slowly, so revenue growth depends on selling more modules to existing customers."], "opportunities": ["Profitability is unusual for a security software company: about 30% net margin and $324.4M of free cash flow on $721.1M of revenue.", "The balance sheet carries only $52.3M of debt against $250.3M of cash, and the company buys back shares consistently.", "Cloud and container security are newer modules that expand what each customer can be sold.", "Compliance-driven demand is resilient in a downturn because auditors do not relax requirements when budgets tighten."], "watch": "Revenue growth rate. The profitability is excellent and well established; the only real question is whether growth stabilises in the low teens or continues to decelerate toward nothing.", "updated": "2026-11"}
+{
+ "t": "QLYS",
+ "what": "Qualys sells cloud-based security software that scans a company's servers, laptops, cloud accounts and web applications for known vulnerabilities and misconfigurations, ranks what to fix first and increasingly fixes the problems itself. In the third quarter of 2026 revenue rose 11% to $188.0 million and net income 14% to $57.2 million, or $1.62 a share; the GAAP operating margin held at 35% and adjusted EBITDA was $89.9 million, 48% of revenue. Calculated current billings grew 14%, helped by new federal government contracts, customers spending at least $500,000 a year rose 15% to 243, and channel partners brought in 55% of revenue, up from 50% a year earlier. Qualys raised its 2026 forecast to revenue of $736.9-738.9 million, about 10% growth, and expects $191-193 million in the fourth quarter.",
+ "customers": "Security and IT teams at large and mid-sized companies, government agencies and regulated industries that must show auditors their systems are secure.",
+ "money": [
+  [
+   "Subscriptions",
+   "almost all of it",
+   "annual subscriptions to its cloud platform, priced by the assets scanned and the modules used"
+  ]
+ ],
+ "moat": "Vulnerability scanning is required by auditors, so spending is hard to cut, and once its agents run on thousands of machines, replacing them is a large project with little benefit.",
+ "rivals": [
+  "Tenable|TENB",
+  "Rapid7|RPD",
+  "CrowdStrike|CRWD",
+  "Microsoft|MSFT"
+ ],
+ "risks": [
+  "Growth has slowed to around a tenth a year",
+  "Larger security platforms are adding vulnerability management to suites customers already buy",
+  "Customer numbers grow slowly, so growth depends on selling more modules"
+ ],
+ "opportunities": [
+  "Very high margins and strong cash flow fund steady buybacks",
+  "Automatic fixing of vulnerabilities and AI security are new modules to sell",
+  "Demand from the federal government is growing"
+ ],
+ "watch": "Revenue and billings growth, and uptake of its newer modules.",
+ "updated": "2026-12"
+}

@@ -1,1 +1,36 @@
-{"t": "COMP", "what": "Compass is America's largest residential estate agency by sales volume. It recruits agents, gives them technology and marketing tools, and takes a share of each commission.", "customers": "Home buyers and sellers, through its agents, concentrated in expensive coastal markets.", "money": [["Commissions", "almost all of it", "a share of the commission on each home sale"], ["Other", "the rest", "title, escrow and mortgage services"]], "moat": "A technology platform agents actually prefer, which has let it recruit top producers from established brokerages, and that is how market share is won in residential property.", "rivals": ["Douglas Elliman|DOUG", "Zillow|ZG"], "risks": ["Home sales volumes are at multi-decade lows because of mortgage rates", "Antitrust settlements changed how commissions are set and shared, which may compress them", "71 times earnings with a slim operating margin"], "opportunities": ["$294M of free cash flow and revenue up from $4.9B to $7.0B in two years", "Analysts see about 25% upside, with 12 covering the stock", "The Anywhere Real Estate acquisition would make it far larger and bring cost savings"], "watch": "Agent count and market share, which grow even when transaction volumes do not.", "updated": "2026-11"}
+{
+ "t": "COMP",
+ "what": "Compass is America's largest residential real estate brokerage group: alongside its own Compass brand it has, since buying Anywhere Real Estate in January 2026, owned Coldwell Banker, Century 21, Sotheby's International Realty and Better Homes and Gardens Real Estate, plus title and settlement businesses. It recruits agents, gives them technology and marketing tools and takes a share of each commission, and it earns fees from franchised offices. In the third quarter of 2026 revenue more than doubled to $3.90 billion because of the acquisition, and rose 11.6% on a pro forma basis that includes Anywhere in both years, even though home sales across America fell. Net income was $62 million, a record for a third quarter, against a loss of $4.6 million a year earlier; adjusted EBITDA rose from $94 million to $306 million, above the top of its own guidance, helped by merger savings, and free cash flow reached a record $240 million. Compass ended the quarter with 85,476 brokerage agents and $841 million of cash, which leaves it able to redeem $500 million of 9.75% notes in the second quarter of 2027, and it expects fourth-quarter revenue of $3.15-3.35 billion.",
+ "customers": "Home buyers and sellers through its agents, plus independent brokerages that pay to use its franchise brands.",
+ "money": [
+  [
+   "Owned brokerage",
+   "most of it",
+   "commissions on home sales by Compass and the brokerages it owns"
+  ],
+  [
+   "Franchise, title and other",
+   "the rest",
+   "fees from franchised Coldwell Banker, Century 21 and other offices, plus title and settlement services"
+  ]
+ ],
+ "moat": "The largest network of agents and some of the best-known brokerage brands in America, with a technology platform that helps it recruit top agents.",
+ "rivals": [
+  "eXp World Holdings",
+  "Keller Williams",
+  "Zillow|ZG",
+  "Douglas Elliman|DOUG"
+ ],
+ "risks": [
+  "Home sales remain weak because of high mortgage rates",
+  "Rule changes on commissions could squeeze what agents and brokerages earn",
+  "Integrating a merger this large carries execution risk"
+ ],
+ "opportunities": [
+  "Cost savings from combining with Anywhere are still coming through",
+  "A recovery in home sales would lift revenue quickly",
+  "Strong cash flow lets it pay down expensive debt"
+ ],
+ "watch": "Transaction volumes, agent numbers and the pace of merger savings.",
+ "updated": "2026-12"
+}

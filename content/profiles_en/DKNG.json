@@ -1,1 +1,41 @@
-{"t": "DKNG", "what": "DraftKings runs online sports betting and casino games in the United States and Canada, plus daily fantasy sports, in every state that has legalised them.", "customers": "American sports bettors and online casino players, in roughly 25 states.", "money": [["Sportsbook", "the larger part", "online sports betting"], ["iGaming", "a large and more profitable part", "online casino games"], ["Other", "the rest", "daily fantasy and media"]], "moat": "One of the two brands American bettors know, with the marketing budget and product development to stay there as each new state legalises.", "rivals": ["Flutter Entertainment|FLUT", "BetMGM|MGM", "Caesars Entertainment|CZR", "Fanatics"], "risks": ["A $379M net loss: customer acquisition and promotions still consume the gross profit", "Several states have raised betting tax rates after legalising, which cuts the margin retroactively", "Prediction markets offering sports contracts are an emerging competitor with lighter regulation"], "opportunities": ["$324M of free cash flow, the first meaningful positive cash generation", "Revenue grew from $1.3B to $6.1B in four years", "Analysts see about 57% upside, with 36 covering, and large states including Texas and California have not legalised yet"], "watch": "Monthly unique payers and the structural hold percentage in mature states.", "updated": "2026-11"}
+{
+ "t": "DKNG",
+ "what": "DraftKings runs online sports betting and online casino games in the American states where they are legal and in Ontario, along with daily fantasy sports, the Jackpocket lottery app and DraftKings Predictions, its prediction-market product. In the third quarter of 2026 revenue rose 16% to $1.33 billion, as monthly unique payers grew 13% to 4.1 million and the sportsbook kept 5.6% of amounts wagered, against 5.2% a year earlier; online casino revenue rose 2% to $460.9 million. But heavy marketing and the build-out of Predictions widened the net loss from $256.8 million to $468.7 million, or $0.94 a share, and adjusted EBITDA was a loss of $316.9 million. DraftKings cut its 2026 revenue forecast to $6.35-6.55 billion from $6.50-6.90 billion, with adjusted EBITDA of $175-275 million after $650-700 million of spending on Predictions, and expects 2027 revenue of $7.35-7.75 billion and adjusted EBITDA of $800 million to $1.0 billion.",
+ "customers": "Sports bettors and online casino players in the legal American states and Ontario, plus fantasy sports and lottery players.",
+ "money": [
+  [
+   "Sportsbook",
+   "the larger part",
+   "online sports betting"
+  ],
+  [
+   "iGaming",
+   "about a third",
+   "online casino games"
+  ],
+  [
+   "Other",
+   "the rest",
+   "daily fantasy sports, lottery and predictions"
+  ]
+ ],
+ "moat": "One of the two sports betting brands most Americans know, with the scale in marketing and technology to keep that position as more states legalise.",
+ "rivals": [
+  "Flutter (FanDuel)|FLUT",
+  "MGM Resorts (BetMGM)|MGM",
+  "Caesars Entertainment|CZR",
+  "Kalshi"
+ ],
+ "risks": [
+  "Spending on predictions and marketing has pushed it back into losses",
+  "States keep raising taxes on online betting",
+  "Prediction markets regulated as financial products compete under lighter rules"
+ ],
+ "opportunities": [
+  "Large states such as Texas and California have not legalised sports betting",
+  "Predictions can reach customers in states without legal sports betting",
+  "Better pricing has raised the share of each bet it keeps"
+ ],
+ "watch": "Monthly unique payers, the sportsbook margin and losses from Predictions.",
+ "updated": "2026-12"
+}

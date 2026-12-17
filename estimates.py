@@ -171,27 +171,58 @@ def one(t):
     return t, None
 
 
+def _prev():
+    """The previous full run (branch "estimates", fetched by the workflow into est_prev.json), or {}."""
+    f = os.environ.get('EST_PREV') or os.path.join(ROOT, 'est_prev.json')
+    try:
+        p = json.load(open(f))
+        return p.get('est') or {}, (p.get('as_of') or '')[:10]
+    except Exception:
+        return {}, ''
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     sc = json.load(open(os.path.join(ROOT, 'data', 'screener.json')))
     ci = {c: i for i, c in enumerate(sc['cols'])}
+    listed = {r[ci['t']] for r in sc['rows']}
     tickers = [r[ci['t']] for r in sc['rows'] if (r[ci['mcap']] or 0) >= 2e8]
+    full = len(sys.argv) <= 1
+    prev, prev_day = _prev() if full else ({}, '')
+    # 17 Dec 2026: a company that slips under $200M of market value keeps its estimates. Before, the nightly run left
+    # it out and replaced the whole branch, so 61 companies lost their analyst data overnight after the December
+    # selloff and their price-target pages disappeared from the sites (SEO audit 17 Dec: 39 pages on bolsacondor.com,
+    # 25 on borsafalco.com). Companies covered last time stay in the run while they are still listed.
+    if full and prev:
+        have = set(tickers)
+        tickers += sorted(t for t in prev if t in listed and t not in have)
     if len(sys.argv) > 1:
         tickers = sys.argv[1:] if not sys.argv[1].isdigit() else tickers[:int(sys.argv[1])]
-    print('crumb:', bool(crumb()), 'tickers:', len(tickers))
+    print('crumb:', bool(crumb()), 'tickers:', len(tickers), '(previous run: %d)' % len(prev))
     out, ok = {}, 0
+    today = dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d')
     t0 = time.time()
     with cf.ThreadPoolExecutor(max_workers=4) as ex:
         for i, (t, o) in enumerate(ex.map(one, tickers)):
             if o:
+                o['d'] = today
                 out[t] = o; ok += 1
             if i % 500 == 0:
                 print(i, ok, round(time.time() - t0), flush=True)
     if ok < max(10, len(tickers) // 4) and len(sys.argv) <= 1:
         sys.exit('too few estimates (%d of %d) - not publishing' % (ok, len(tickers)))
+    # a company whose fetch failed this time keeps last run's entry for up to 7 days (dated by "d", or by the
+    # previous file's as_of for entries written before 17 Dec 2026), so one bad night does not wipe its pages
+    kept = 0
+    if full and prev:
+        cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=7)).strftime('%Y-%m-%d')
+        for t, v in prev.items():
+            if t not in out and t in listed and v and (v.get('d') or prev_day) >= cut:
+                out[t] = dict(v, d=v.get('d') or prev_day)
+                kept += 1
     json.dump({'as_of': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'), 'est': out},
               open(os.path.join(OUT, 'est.json'), 'w'), separators=(',', ':'))
-    print('estimates:', ok, 'of', len(tickers))
+    print('estimates:', ok, 'of', len(tickers), '- kept from the previous run:', kept)
     print('with fundamentals series:', sum(1 for v in out.values() if v.get('ts')))
     for t in ('AAPL', 'CRDO', 'TSM', 'BRK-B'):
         print(t, out.get(t))

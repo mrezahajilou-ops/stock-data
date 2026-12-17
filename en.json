@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "us-midday-dec17",
+   "t": "2026-12-17T18:14:00Z",
+   "text": "Midday: Nasdaq +3.7%, S&P 500 +2.3%, Dow +0.7% and back positive for 2026; $NVDA up more than 9% from its lowest level since May 2025",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+  },
+  {
    "id": "nvda-surges-lutnick-unlikely-dec17",
    "t": "2026-12-17T17:55:00Z",
    "text": "$NVDA up more than 9% and Nasdaq 100 up over 3% after Lutnick testifies it was \"unlikely\" chips flowed directly from Nvidia to Megaspeed; he also says he did not know of Trump accounts trading Nvidia stock",
@@ -27,6 +34,13 @@
    "text": "Nasdaq 100 jumps 3.1% and S&P 500 rises 2.3% by 10:48 a.m. ET as chips rally for a second day; $NVDA up 8.8%, on track for its biggest gain since Nov 23",
    "src": "StockAnalysis",
    "url": "https://stockanalysis.com/news/nasdaq-100-jumps-nvidia-leads-chip-rebound/"
+  },
+  {
+   "id": "btc-46k-dec17",
+   "t": "2026-12-17T15:30:00Z",
+   "text": "Bitcoin tops $46,000 as markets go risk-on with the Nasdaq rally",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
   },
   {
    "id": "lutnick-megaspeed-smuggled-dec17",
@@ -3970,5 +3984,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-17T18:00:43Z"
+ "updated": "2026-12-17T18:30:39Z"
 }

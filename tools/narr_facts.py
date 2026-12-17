@@ -424,7 +424,10 @@ def etf_facts(kind, x):
 
 def list_facts(rows):
     """Numbers for the stock-list intros (BIG CHANGE phase 4): rows are the list's companies in order, each a dict with
-    t, en (name), sector, mcap, tot (score), r (ratios) and s (summary) as the list builders load them. Numbers only."""
+    t, en (name), sector, mcap, tot (score), r (ratios) and s (summary) as the list builders load them. Numbers only.
+    A company the list shows but that has no data row yet (None: new listings such as SpaceX or Anthropic before their
+    first 10-K) still counts in n, so the count matches the list the reader sees; the medians use the rows with data."""
+    n_all = len(rows)
     rows = [x for x in rows if x]
     if len(rows) < 3:
         return None
@@ -442,7 +445,7 @@ def list_facts(rows):
     big = max(rows, key=lambda x: x.get('mcap') or 0)
     top_sec = max(sec.items(), key=lambda z: z[1]) if sec else None
     # the list loaders name the company 'en' on some sites and 'em' on others (de, pt, ja, ko): read both, the ticker last
-    return dict(n=len(rows), big=(big.get('t'), big.get('en') or big.get('em') or big.get('name') or big.get('t'), big.get('mcap')),
+    return dict(n=n_all, big=(big.get('t'), big.get('en') or big.get('em') or big.get('name') or big.get('t'), big.get('mcap')),
                 pe=med(pe) if len(pe) >= 3 else None,
                 g3=med([_num((x.get('s') or {}).get('rev_cagr_3y')) for x in rows]),
                 nm=med([_num((x.get('s') or {}).get('net_margin_avg_3y')) for x in rows]),

@@ -420,3 +420,32 @@ def etf_facts(kind, x):
         return dict(kind=kind, t=x.get('t'), n=len(rows), N=len(recs), top=rows[0], low=rows[-1],
                     over5=sum(1 for _, v in rows if v >= 0.05), best_y1=max(y1, key=lambda z: z[1]) if y1 else None)
     return None
+
+
+def list_facts(rows):
+    """Numbers for the stock-list intros (BIG CHANGE phase 4): rows are the list's companies in order, each a dict with
+    t, en (name), sector, mcap, tot (score), r (ratios) and s (summary) as the list builders load them. Numbers only."""
+    rows = [x for x in rows if x]
+    if len(rows) < 3:
+        return None
+
+    def med(v):
+        v = sorted(z for z in v if z is not None)
+        return (v[len(v) // 2] if len(v) % 2 else (v[len(v) // 2 - 1] + v[len(v) // 2]) / 2) if v else None
+
+    pe = [_num((x.get('r') or {}).get('pe')) for x in rows]
+    pe = [z for z in pe if z is not None and 0 < z < 1000]
+    sec = {}
+    for x in rows:
+        if x.get('sector'):
+            sec[x['sector']] = sec.get(x['sector'], 0) + 1
+    big = max(rows, key=lambda x: x.get('mcap') or 0)
+    top_sec = max(sec.items(), key=lambda z: z[1]) if sec else None
+    return dict(n=len(rows), big=(big.get('t'), big.get('en'), big.get('mcap')),
+                pe=med(pe) if len(pe) >= 3 else None,
+                g3=med([_num((x.get('s') or {}).get('rev_cagr_3y')) for x in rows]),
+                nm=med([_num((x.get('s') or {}).get('net_margin_avg_3y')) for x in rows]),
+                dy=med([_num((x.get('r') or {}).get('div_yield')) or 0 for x in rows]),
+                payers=sum(1 for x in rows if (_num((x.get('r') or {}).get('div_yield')) or 0) > 0),
+                score=med([_num(x.get('tot')) for x in rows]),
+                top_sec=top_sec, n_sec=len(sec))

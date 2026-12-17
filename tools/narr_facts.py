@@ -177,6 +177,10 @@ def facts(d, peers=None, today=None):
     for k, kk in (('pe', 'pe'), ('fpe', 'fwd_pe'), ('pfcf', 'pfcf'), ('ps', 'ps'), ('pb', 'pb'), ('evebitda', 'ev_ebitda'), ('peg', 'peg'), ('spe', 'sector_pe')):
         v = _num(r.get(kk))
         F[k] = v if (v is not None and 0 < v < 1000) else None
+    # payout on today's dividend against the last twelve months of earnings (yield x P/E = dividend per share / EPS), so it
+    # agrees with the yield and P/E on the page; the fiscal-year cash figure lags a dividend raise (NVDA: 1% vs ~11%)
+    if F['dy'] and F['pe']:
+        F['payout_ni'] = F['dy'] * F['pe']
     F['gap'] = (r['fair_mcap'] / F['mcap'] - 1) if (_num(r.get('fair_mcap')) and F['mcap']) else None
     # scores
     F['score'] = _num(sc.get('total'))

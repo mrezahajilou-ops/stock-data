@@ -1,1 +1,41 @@
-{"t": "AGCO", "what": "AGCO makes agricultural machinery: tractors, combine harvesters, planters, sprayers and the guidance and precision-farming technology that goes with them. Its main brands are Fendt, Massey Ferguson, Valtra and the PTx precision agriculture range.", "customers": "Farmers and agricultural contractors worldwide, sold through independent dealers. Europe and South America are more important to AGCO than to its American rivals.", "money": [["Europe and Middle East", "~55%", "Fendt and Valtra tractors and harvesting equipment, the most profitable region."], ["North America", "~20%", "Massey Ferguson equipment and PTx precision farming products."], ["South America and rest of world", "~25%", "Equipment for Brazilian and Argentine row-crop farming and other markets."]], "moat": "Fendt is a genuine premium brand in European farming, commanding higher prices for better technology, and dealer networks for farm equipment take decades to build. The precision agriculture products are designed to work on equipment from any manufacturer, which widens the addressable market beyond AGCO's own machines.", "rivals": ["Deere & Company|DE", "CNH Industrial|CNH", "Kubota|private", "Lindsay Corporation|LNN"], "risks": ["Farm equipment is deeply cyclical and is in a downturn. Revenue fell from $14.4B in 2023 to $10.1B, a decline of nearly 30%.", "Farmer income depends on crop prices, which have been weak, and farmers postpone buying machines when margins are thin.", "Large exposure to Brazil and Argentina adds currency and political risk.", "Debt of about $2.6B against $861.8M of cash must be serviced through the trough of the cycle.", "The shares trade at about 26 times earnings, which looks expensive until you remember that earnings are at a cyclical low."], "opportunities": ["Cyclical troughs in farm equipment have historically been followed by multi-year recoveries, and used equipment inventories eventually clear.", "The precision agriculture business carries higher margins than machinery and grows with the adoption of guidance, spraying and data systems.", "Fendt's European premium position is the most profitable part of the group and continues to take share.", "Fifteen analysts average a $124.67 target, about 21% above the current price."], "watch": "Dealer inventory levels. In farm equipment, the recovery begins when dealers have worked off excess stock, not when farmers feel better, so inventory is the leading indicator of the next upcycle.", "updated": "2026-11"}
+{
+ "t": "AGCO",
+ "what": "AGCO, based in Duluth, Georgia, makes tractors, combine harvesters, hay and forage equipment, sprayers and precision-farming technology under the Fendt, Massey Ferguson, Valtra and PTx brands. In the third quarter of 2026 net sales fell 8.6% to $2.26 billion in what the company called the weakest global farm-equipment demand in more than a decade: sales dropped 19% in Europe and the Middle East, mainly in Germany, France, Italy and Spain, and 15% in Latin America, while North America rose 35% and Asia, the Pacific and Africa 14%. Adjusted earnings per share fell to $1.05 from $1.35, and reported earnings to $0.75 from $4.09, a figure lifted by one-off items a year earlier; AGCO expects 2026 net sales of $9.8–$10.0 billion, an adjusted operating margin of about 7% and adjusted earnings per share of about $5.50.",
+ "customers": "Farmers and agricultural contractors around the world, reached through independent dealers.",
+ "money": [
+  [
+   "Europe and Middle East",
+   "about half",
+   "Fendt, Valtra and Massey Ferguson machines, the most profitable region"
+  ],
+  [
+   "North America",
+   "about a quarter",
+   "tractors, planters, sprayers and PTx precision technology"
+  ],
+  [
+   "South America, Asia, Pacific and Africa",
+   "about a quarter",
+   "farm machinery for Brazil, Argentina, Australia and other markets"
+  ]
+ ],
+ "moat": "Premium European brands such as Fendt, a global dealer network and precision-farming technology that works across machine brands.",
+ "rivals": [
+  "Deere & Company|DE",
+  "CNH Industrial|CNH",
+  "CLAAS",
+  "Kubota"
+ ],
+ "risks": [
+  "Weak farm incomes and low crop prices",
+  "Too much stock at dealers",
+  "Tariffs and trade disputes"
+ ],
+ "opportunities": [
+  "A recovery as old machines need replacing",
+  "Precision farming and automation",
+  "Cost cuts that lift margins in the upturn"
+ ],
+ "watch": "Retail demand in Europe, dealer inventories and the margin.",
+ "updated": "2026-12"
+}

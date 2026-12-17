@@ -1,1 +1,36 @@
-{"t": "ETSY", "what": "Etsy runs an online marketplace for handmade, custom and vintage goods. It does not hold inventory; independent sellers list items and Etsy takes a cut of each sale plus fees for payments and advertising. It also owns Depop, a resale app popular with younger shoppers.", "customers": "Shoppers looking for something not mass-produced, and the millions of small sellers who list on the platform and pay its fees.", "money": [["Marketplace revenue", "~65%", "Transaction fees, listing fees and payment processing on goods sold."], ["Services revenue", "~35%", "Seller advertising, promoted listings and shipping label sales."]], "moat": "The marketplace is self-reinforcing: buyers come because of the breadth of unusual items, and sellers come because the buyers are there. No competitor has assembled a comparable catalogue of handmade and vintage goods, and the brand itself signals what the site is for.", "rivals": ["Amazon Handmade|AMZN", "eBay|EBAY", "Shopify|SHOP", "Pinterest|PINS"], "risks": ["Gross merchandise sales have been flat to declining, which is the measure that matters most for a marketplace, and revenue has only grown because Etsy raised fees.", "Raising take rates on sellers can work for a while, but it also pushes sellers toward building their own shops on Shopify.", "Debt of $3.0B against $1.6B of cash is unusually high for a marketplace with no inventory.", "Discretionary spending on non-essential gifts and decor is among the first things consumers cut.", "Search traffic from Google is an important acquisition channel, and algorithm changes can cut it without warning."], "opportunities": ["Free cash flow of roughly $592.5M against a $6.8B market value is a strong yield, and the business needs almost no capital.", "The shares trade at about 21 times earnings and 11.5 times free cash flow.", "Depop is growing in resale, a category expanding faster than the core marketplace.", "Twenty-seven analysts average a $98.48 target, about 25% above the current price."], "watch": "Gross merchandise sales, not revenue. Fee increases can mask a shrinking marketplace for several years; the value of goods sold through the platform is the honest measure of whether Etsy is still growing.", "updated": "2026-11"}
+{
+ "t": "ETSY",
+ "what": "Etsy, based in Brooklyn, New York, runs an online marketplace for handmade, vintage and custom items: it holds no inventory and earns fees from independent sellers on each sale, plus payments, advertising and shipping services. It sold Depop in July 2026, after selling Reverb in 2025, so its results now cover the Etsy marketplace alone. In the third quarter of 2026 gross merchandise sales rose 8.8% to $2.65 billion and revenue 10.9% to $692.5 million, with services revenue such as seller ads up 15%; active buyers grew for the first time in two years, by 1% to about 88 million, net income from continuing operations rose 8.6% to $113.6 million, or $1.00 a share, and adjusted EBITDA rose 14.6% to $210.4 million, while the Depop sale added a gain of $839.7 million before tax. For the fourth quarter Etsy expects gross merchandise sales of $3.46–$3.52 billion, up about 5–7%.",
+ "customers": "Millions of buyers looking for unique gifts and goods, and millions of independent makers and small sellers who pay fees to use the marketplace.",
+ "money": [
+  [
+   "Marketplace revenue",
+   "about two thirds",
+   "transaction, listing and payment fees"
+  ],
+  [
+   "Services revenue",
+   "about a third",
+   "seller advertising, shipping labels and other tools"
+  ]
+ ],
+ "moat": "A large marketplace of unique goods that is hard to copy, with millions of sellers and buyers who find each other there.",
+ "rivals": [
+  "Amazon (Handmade)|AMZN",
+  "eBay|EBAY",
+  "Temu (PDD)|PDD",
+  "Shein"
+ ],
+ "risks": [
+  "Competition from cheap marketplaces",
+  "Weak consumer spending",
+  "Seller anger at higher fees"
+ ],
+ "opportunities": [
+  "Personalised search and recommendations with AI",
+  "More active buyers and repeat purchases",
+  "Share buybacks"
+ ],
+ "watch": "Active buyers, gross merchandise sales and the take rate.",
+ "updated": "2026-12"
+}

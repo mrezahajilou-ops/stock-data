@@ -1,1 +1,41 @@
-{"t": "PRI", "what": "Primerica sells term life insurance to middle-income North American families through a sales force of more than 150,000 part-time representatives, and also sells mutual funds and annuities.", "customers": "Middle-income households in the United States and Canada, visited at home by a local representative.", "money": [["Term Life Insurance", "the largest part", "term policies sold by the representative force"], ["Investment and Savings Products", "a large part", "mutual funds, annuities and managed accounts"], ["Corporate and other", "the rest", "investment income and other"]], "moat": "A sales force that recruits itself: representatives are mostly customers who became sellers, which gives Primerica distribution into a market large insurers cannot reach economically.", "rivals": ["Globe Life|GL", "Aflac|AFL", "Lincoln National|LNC", "MetLife|MET"], "risks": ["Growth depends on recruiting and licensing new representatives, which is unpredictable", "The business model draws periodic criticism and regulatory attention", "Only six analysts cover the stock"], "opportunities": ["11.4 times earnings and 9.4 times free cash flow with a 22.8% net margin", "Revenue grew from $2.7B to $3.3B over four years", "Policies stay in force for decades, and the investment products business grows with the same client base"], "watch": "Life policies issued and the size of the licensed representative force.", "updated": "2026-11"}
+{
+ "t": "PRI",
+ "what": "Primerica sells term life insurance, mutual funds, annuities and managed accounts to middle-income families in the United States and Canada through a sales force of about 147,000 life-licensed representatives, most of them part-time. In the third quarter of 2026 total revenue rose 7% to $902 million and net income rose 1% to $209 million, while earnings per share rose 6% to $6.76 because buybacks cut the share count; adjusted operating earnings per share rose 7% to $6.77, and return on equity was 31.3%. Investment and savings products drove the quarter: sales hit a record $4.4 billion, up 19%, client assets grew 10% to $140 billion and the segment's pre-tax operating income rose 21%. Term life was weaker: recruiting fell 10%, the number of life-licensed representatives fell 3% to 147,058, policies issued fell 7% and the segment's pre-tax operating income fell 12% to $152.7 million, although the face amount of term life insurance in force reached $969 billion.",
+ "customers": "Middle-income households in the United States and Canada, usually met at home by a local representative.",
+ "money": [
+  [
+   "Term life insurance",
+   "the largest part",
+   "premiums on term policies sold by the representative force"
+  ],
+  [
+   "Investment and savings products",
+   "a large part",
+   "commissions and fees on mutual funds, annuities and managed accounts"
+  ],
+  [
+   "Corporate and other",
+   "the rest",
+   "investment income and other distributed products"
+  ]
+ ],
+ "moat": "A sales force that largely recruits itself, since many representatives start as customers, giving Primerica reach into middle-income households that large insurers find too costly to serve.",
+ "rivals": [
+  "Globe Life|GL",
+  "Lincoln National|LNC",
+  "Equitable Holdings|EQH",
+  "Edward Jones"
+ ],
+ "risks": [
+  "Recruiting and licensing of new representatives has slowed, which holds back term life sales",
+  "Middle-income families under financial pressure buy fewer policies",
+  "The business model draws periodic regulatory attention"
+ ],
+ "opportunities": [
+  "Record investment sales are growing the fee-earning base of client assets",
+  "Policies stay in force for many years and produce steady income",
+  "Strong cash generation funds steady buybacks"
+ ],
+ "watch": "Recruiting, the number of licensed representatives and term life policies issued.",
+ "updated": "2026-12"
+}

@@ -1,42 +1,43 @@
 {
  "t": "ELPC",
- "what": "Copel (Companhia Paranaense de Energia) is a Brazilian electric utility based in the state of Paraná that generates, transmits and distributes electricity; it became a privately controlled corporation with dispersed ownership in 2023.",
- "customers": "Homes and businesses in Paraná through its distribution company, and buyers of electricity from its hydroelectric and wind plants.",
+ "what": "Copel (Companhia Paranaense de Energia) is one of Brazil's largest electricity companies, based in Curitiba in the state of Paraná: it generates power mostly from hydro and wind plants, owns transmission lines, distributes electricity to homes and businesses across Paraná and trades energy. It became a company with widely held shares and no controlling shareholder in 2023, moved to the Novo Mercado listing segment of Brazil's stock exchange in December 2025 with a single class of common shares, and its New York-listed ADSs now trade as ELPC. In the third quarter of 2026 net operating revenue rose 2.1% to R$6.95 billion, while recurring EBITDA rose 35% to R$1.81 billion and net income reached R$688.4 million; recurring net income rose 79.6% to R$673.1 million. Distribution drove the gain: its recurring EBITDA rose 70.2% to R$1.11 billion after the 2026 tariff review and a 5.8% rise in the billed grid market, while generation and transmission EBITDA fell 4.5% as the grid operator curtailed wind output. Net debt was R$19.84 billion, 2.7 times EBITDA, and Copel's dividend policy pays out at least 75% of net income.",
+ "customers": "Homes and businesses in Paraná served by its distribution company, and buyers of electricity from its hydro and wind plants in Brazil's regulated and free markets.",
  "money": [
   [
    "Distribution",
-   "largest share",
-   "Electricity distribution to millions of customers in Paraná"
+   "the largest part",
+   "electricity distribution to millions of customers in Paraná"
   ],
   [
    "Generation and transmission",
-   "significant",
-   "Hydroelectric and wind plants and transmission lines"
+   "a large part",
+   "hydro and wind plants and transmission lines"
   ],
   [
-   "Energy trading",
-   "smaller",
-   "Selling electricity in Brazil’s free market"
+   "Energy trading and other",
+   "the rest",
+   "selling electricity in Brazil's free market and other services"
   ]
  ],
- "moat": "A regulated distribution concession and a mostly renewable, low-cost generation fleet in one of Brazil’s larger state economies.",
+ "moat": "A long regulated distribution concession in one of Brazil's larger states, and a mostly renewable, low-cost generation fleet.",
  "rivals": [
-  "Eletrobras|EBR",
-  "CEMIG|CIG"
+  "Eletrobras",
+  "CEMIG|CIG",
+  "Equatorial",
+  "Energisa"
  ],
  "risks": [
   "Results are earned in Brazilian reais, so currency moves change dollar figures",
-  "Hydro output depends on rainfall",
-  "Regulated returns are set by Brazil’s energy regulator",
-  "Debt of about $4.6 billion against $4.5 billion of equity"
+  "Hydro output depends on rainfall and wind output on grid curtailment",
+  "Regulated returns are set by Brazil's energy regulator"
  ],
  "opportunities": [
-  "Revenue grew from $3.77 billion in 2021 to $5.06 billion over the last twelve months",
-  "Privatisation in 2023 shifted the focus toward efficiency and dividends",
-  "A dividend yield of about 4.6% at the 27 November price"
+  "Tariff reviews and a growing grid market lift distribution earnings",
+  "A policy of paying out most profits supports steady dividends",
+  "Cost cuts since privatisation keep improving efficiency"
  ],
- "watch": "Distribution tariff reviews, hydro conditions and cost cuts after privatisation.",
- "updated": "2026-11",
+ "watch": "Distribution tariffs, wind curtailment and net debt relative to EBITDA.",
+ "updated": "2026-12",
  "view": [
   "Copel is a classic Brazilian utility that changed its character in 2023, when the state of Paraná gave up control and the company became a corporation with no controlling shareholder. Since then the story has been about cutting costs, selling non-core assets and paying more to shareholders.",
   "Revenue rose from $3.77 billion in 2021 to $5.06 billion over the last twelve months, and net income was $629 million over that period. At $11.71 the shares trade at about 11.5 times trailing earnings and about 16 times expected earnings, with a dividend yield of about 4.6%.",

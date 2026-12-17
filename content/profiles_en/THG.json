@@ -1,1 +1,41 @@
-{"t": "THG", "what": "The Hanover Insurance Group writes property and casualty insurance for American businesses and households: commercial packages for small firms, specialty lines, and home and motor cover.", "customers": "Small and mid-sized businesses and households, through independent agents.", "money": [["Core Commercial", "the largest part", "commercial multi-peril, motor and workers' compensation"], ["Personal Lines", "a large part", "home and motor insurance"], ["Specialty", "the rest", "professional liability, marine and surety"]], "moat": "Deep relationships with independent agents who place a disproportionate share of their book with Hanover, built over decades of consistent service.", "rivals": ["Travelers|TRV", "Cincinnati Financial|CINF", "Selective Insurance|SIGI", "Chubb|CB"], "risks": ["Severe weather losses in the Midwest hurt the personal lines book for several years", "Commercial insurance pricing is softening after several strong years", "The analyst average target is roughly where the shares trade"], "opportunities": ["11.6 times earnings and 6.8 times free cash flow with $1.2B of free cash flow", "Revenue grew from $5.2B to $6.6B in four years", "Reinsurance and underwriting changes have cut the weather exposure that caused the losses"], "watch": "The combined ratio, particularly in personal lines, and premium rate increases.", "updated": "2026-11"}
+{
+ "t": "THG",
+ "what": "The Hanover Insurance Group, based in Worcester, Massachusetts, sells property and casualty insurance through independent agents: commercial packages for small and mid-sized businesses, specialty lines such as professional liability, marine and surety, and home and car insurance for households. In the third quarter of 2026 net income was $172.6 million, or $4.86 a share, against $178.7 million a year earlier, and operating income was $183.1 million, or $5.15 a share, a record for a third quarter. Net premiums written rose 3.1% to $1.79 billion and net investment income rose 12.7% to $131.9 million. The combined ratio rose to 92.3% from 91.1% because catastrophe losses climbed to $109.7 million, or 6.8 points, but excluding catastrophes it improved to 85.5% from 88.1%. Core Commercial posted a combined ratio of 100.5% as storms hit, while renewal prices there rose 7.4%. Operating return on equity was 18.7%, and Hanover expects its full-year combined ratio to come in clearly better than its original guidance.",
+ "customers": "Small and mid-sized businesses and households in the United States, reached through independent insurance agents.",
+ "money": [
+  [
+   "Core Commercial",
+   "the largest part",
+   "packages for small and mid-sized businesses: property, liability, commercial auto and workers' compensation"
+  ],
+  [
+   "Personal Lines",
+   "a large part",
+   "home and car insurance"
+  ],
+  [
+   "Specialty",
+   "the rest",
+   "professional liability, marine, surety and other specialty cover"
+  ]
+ ],
+ "moat": "Long relationships with independent agents who place a large share of their business with Hanover, and pricing skill built over decades in its chosen markets.",
+ "rivals": [
+  "Travelers|TRV",
+  "Cincinnati Financial|CINF",
+  "Selective Insurance|SIGI",
+  "Chubb|CB"
+ ],
+ "risks": [
+  "Storms and other catastrophes can wipe out a quarter's underwriting profit",
+  "Commercial insurance prices are softening as competition grows",
+  "Rising repair and legal costs push up claims"
+ ],
+ "opportunities": [
+  "Underwriting changes have cut weather losses in personal lines",
+  "Higher investment yields lift investment income",
+  "Growth in specialty lines adds profitable premium"
+ ],
+ "watch": "The combined ratio excluding catastrophes, catastrophe losses and renewal price increases.",
+ "updated": "2026-12"
+}

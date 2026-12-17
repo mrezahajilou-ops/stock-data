@@ -1,1 +1,41 @@
-{"t": "VOYA", "what": "Voya Financial sells workplace benefits and retirement plans: employer-sponsored savings plans, group life, disability and supplemental health insurance, and it manages investments for institutions.", "customers": "Employers and their staff, plus institutional investors in its asset management arm.", "money": [["Wealth Solutions", "the largest part", "workplace retirement plans and recordkeeping"], ["Health Solutions", "a large part", "group life, disability and supplemental health"], ["Investment Management", "the rest", "institutional and retail asset management"]], "moat": "Retirement plan recordkeeping relationships with employers, which are sticky because changing provider means migrating every employee's account.", "rivals": ["Principal Financial|PFG", "Empower", "Unum|UNM", "Equitable Holdings|EQH"], "risks": ["Stop-loss medical insurance claims came in far above expectations and hurt earnings", "$2.2B of debt, and reported earnings swing with investment marks", "Recordkeeping is a scale business where the largest providers have a cost advantage"], "opportunities": ["15.6 times earnings and 5.2 times free cash flow with $1.7B of free cash flow", "Revenue grew from $4.2B to $8.2B in four years", "Analysts see about 13% upside, and higher rates raise the spread earned on retirement assets"], "watch": "The stop-loss loss ratio and net flows into workplace retirement plans.", "updated": "2026-11"}
+{
+ "t": "VOYA",
+ "what": "Voya Financial runs workplace retirement plans, employee benefits and asset management in the United States: it keeps records and manages savings for employer plans at companies, schools, hospitals and governments, sells group life, disability and supplemental health insurance through employers, and manages money for institutions and individuals through Voya Investment Management. In the third quarter of 2026 net income available to common shareholders rose to $193 million, or $2.09 a share, from $176 million, or $1.80, and after-tax adjusted operating earnings were $240 million, or $2.60 a share, up 6% per share despite about $25 million of pre-tax severance costs from a cost-cutting programme. Retirement earnings rose to $266 million from $261 million, and Employee Benefits became more profitable as Voya put margins ahead of growth, so its annualised in-force premiums and fees fell to $3.5 billion. Voya generated about $225 million of excess capital, returned about $150 million to shareholders, raised its quarterly dividend 21% to $0.57 and added $500 million to its buyback authorisation.",
+ "customers": "Employers and their employees, from companies to schools, hospitals and public bodies, plus institutional and individual investors.",
+ "money": [
+  [
+   "Retirement",
+   "the largest part",
+   "recordkeeping, plan administration and savings products for workplace retirement plans"
+  ],
+  [
+   "Employee Benefits",
+   "a large part",
+   "group life, disability, medical stop-loss and supplemental health insurance"
+  ],
+  [
+   "Investment Management",
+   "the rest",
+   "fees for managing money for institutions and individuals"
+  ]
+ ],
+ "moat": "Recordkeeping relationships with employers are sticky, because changing provider means moving every employee's account, and scale lowers the cost per account.",
+ "rivals": [
+  "Empower",
+  "Fidelity Investments",
+  "Principal Financial|PFG",
+  "Unum|UNM"
+ ],
+ "risks": [
+  "Earnings move with stock and bond markets, which drive fees on plan assets",
+  "Medical stop-loss insurance has produced large losses in the past",
+  "Recordkeeping is a scale business where the biggest providers have a cost edge"
+ ],
+ "opportunities": [
+  "Strong cash generation funds a higher dividend and buybacks",
+  "Cost cuts lower the expense base and improve operating leverage",
+  "Workplace savings keep growing as employers add plans and employees save more"
+ ],
+ "watch": "Net flows in retirement plans, the Employee Benefits loss ratio and excess capital generation.",
+ "updated": "2026-12"
+}

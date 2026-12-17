@@ -1,1 +1,36 @@
-{"t": "EGO", "what": "Eldorado Gold mines and processes gold. It operates mines in Turkey, Greece and Canada, and is building Skouries in northern Greece, a large gold and copper project that will be the biggest single addition to its production.", "customers": "Refineries and bullion dealers who buy gold at the market price, and smelters who buy copper and zinc concentrate. There are no customer relationships to manage; the product is a commodity.", "money": [["Gold sales", "~90%", "Doré and concentrate from the Turkish, Greek and Canadian mines, sold at spot prices."], ["Base metals", "~10%", "Zinc, lead and silver by-products from the Greek operations."]], "moat": "Long-lived ore bodies with permits already in hand. In mining, permitted reserves in reasonably stable jurisdictions are the asset, and Eldorado's Greek and Turkish operations give it decades of production. Skouries adds copper, which widens exposure beyond gold alone.", "rivals": ["Alamos Gold|AGI", "B2Gold|BTG", "Kinross Gold|KGC", "Centerra Gold|CGAU"], "risks": ["Free cash flow was about negative $820.1M in the trailing period, because Skouries construction consumes cash before it produces any.", "Political and currency risk is concentrated: Turkey has high inflation and a volatile lira, and Greek permitting has historically been contentious.", "Large mine construction frequently runs over budget and behind schedule, and Eldorado has little room for either.", "Gold prices decide revenue. A fall would hit cash flow while the construction bill still has to be paid.", "Debt is about $1.3B against $869.4M of cash."], "opportunities": ["Revenue has grown strongly, from $1.0B in 2023 to $1.8B in 2025, helped by higher gold prices and higher output.", "The shares trade at about 9.3 times earnings and 7.3 times EV/EBITDA, a discount to larger gold producers.", "Skouries will add meaningful gold and copper production, and copper is in structural demand from electrification.", "Six analysts average a $43.50 target against a $26.84 price, reflecting the value they attribute to Skouries once it is running."], "watch": "Skouries: capital spent, schedule and first production. The current discount exists because the project is unfinished; closing that discount depends entirely on delivering it.", "updated": "2026-11"}
+{
+ "t": "EGO",
+ "what": "Eldorado Gold mines gold in Turkey (Kışladağ and Efemçukuru), Greece (Olympias) and Quebec (the Lamaque complex), and is bringing two new mines into production: Skouries, a gold-copper mine in northern Greece, and McIlvenna Bay, a copper-zinc mine in Saskatchewan that came with its purchase of Foran Mining in April 2026. In the third quarter of 2026 it produced 106,351 ounces of gold and sold gold at an average of $4,326 an ounce; revenue was $511.9 million, net earnings were $118.0 million, or $0.45 a share, and adjusted net earnings were $127.0 million, or $0.49. All-in sustaining costs rose to $2,050 an ounce from $1,679 a year earlier. Skouries produced its first copper-gold concentrate in September and McIlvenna Bay its first copper and zinc concentrates in June and July; both are expected to reach commercial production late in the fourth quarter, but their slower ramp-ups led Eldorado to cut its 2026 gold guidance to 425,000-475,000 ounces and raise the Skouries capital estimate to about $1.425 billion. Free cash flow was negative $191.1 million because of spending on the two projects, while the existing mines generated $98.3 million. Christian Milau succeeded George Burns as chief executive on 30 September 2026.",
+ "customers": "Refiners and bullion dealers that buy gold at market prices, and smelters that buy copper, zinc and lead concentrates.",
+ "money": [
+  [
+   "Gold",
+   "most of it",
+   "doré and concentrate from the Turkish, Greek and Canadian mines"
+  ],
+  [
+   "Base metals and silver",
+   "the rest",
+   "copper, zinc, lead and silver, growing as Skouries and McIlvenna Bay ramp up"
+  ]
+ ],
+ "moat": "Long-lived, permitted deposits in Turkey, Greece and Canada, and two new mines that add copper to its gold output.",
+ "rivals": [
+  "Alamos Gold|AGI",
+  "Kinross Gold|KGC",
+  "Equinox Gold|EQX",
+  "B2Gold|BTG"
+ ],
+ "risks": [
+  "Gold prices decide revenue",
+  "New mines are ramping up more slowly and at higher cost than planned",
+  "Turkey's high inflation and Greek permitting carry political and currency risk"
+ ],
+ "opportunities": [
+  "Once Skouries and McIlvenna Bay run at full capacity, spending turns into production and cash flow",
+  "Copper adds exposure to demand from electrification",
+  "Expansions at Olympias and Kışladağ lift output from existing mines"
+ ],
+ "watch": "The ramp-up of Skouries and McIlvenna Bay, all-in sustaining costs and free cash flow.",
+ "updated": "2026-12"
+}

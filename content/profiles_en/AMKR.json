@@ -1,1 +1,46 @@
-{"t": "AMKR", "what": "Amkor packages and tests chips. After a foundry makes a wafer, Amkor cuts it, encases each chip in its package, connects it to the board and tests that it works, as a service to chip designers.", "customers": "Chip designers and manufacturers including Apple's suppliers, automotive chipmakers and communications companies.", "money": [["Communications", "the largest part", "packaging for smartphone and networking chips"], ["Automotive and industrial", "a large part", "packaging for vehicle electronics"], ["Computing and consumer", "the rest", "packaging for computing and consumer devices"]], "moat": "Packaging lines qualified for a specific chip, in a business that requires enormous capital and where a handful of companies serve the whole industry.", "rivals": ["ASE Technology|ASX", "JCET", "Powertech", "Intel|INTC"], "risks": ["Free cash flow was negative by $156M as it builds an Arizona packaging plant", "Revenue is concentrated in a few large customers and follows smartphone cycles", "$1.5B of debt, though against $2.0B of cash"], "opportunities": ["13.8 times earnings and 6.1 times EBITDA", "Analysts see about 93% upside, the widest gap in semiconductor packaging", "Advanced packaging is the bottleneck for AI chips, and the new Arizona plant serves American onshoring"], "watch": "Advanced packaging revenue and utilisation of the new capacity.", "updated": "2026-11"}
+{
+ "t": "AMKR",
+ "what": "Amkor Technology packages and tests chips for chip designers and foundries: after a wafer is made, Amkor cuts it, mounts each chip in a package or combines several chips into one module, connects it and tests it. It runs plants in South Korea, Taiwan, China, Japan, Vietnam, Malaysia, the Philippines and Portugal and is building a large advanced packaging campus in Arizona. In the third quarter of 2026 net sales were $1.99 billion, level with a year earlier, as record sales in computing and in automotive and industrial chips offset an expected decline in communications. Gross margin rose to 18.3% from 14.3%, operating income to $225 million from $159 million, and net income to $191 million, or $0.76 a share, from $126.6 million, or $0.51; EBITDA was $435 million. Advanced products made up $1.63 billion of sales. Amkor bought back about $32 million of shares, expects fourth-quarter sales of $1.90-2.00 billion and net income of $160-185 million, and now plans capital spending of about $2.5 billion for 2026.",
+ "customers": "Chip designers and manufacturers that make processors, smartphone and networking chips, car electronics and industrial parts, including some of the world's largest semiconductor companies.",
+ "money": [
+  [
+   "Communications",
+   "a large part",
+   "packaging for smartphone and networking chips"
+  ],
+  [
+   "Computing",
+   "a large part",
+   "packaging for processors, AI and data-centre chips and PCs"
+  ],
+  [
+   "Automotive and industrial",
+   "a large part",
+   "packaging for vehicle electronics and industrial chips"
+  ],
+  [
+   "Consumer",
+   "the rest",
+   "packaging for consumer devices and wearables"
+  ]
+ ],
+ "moat": "Packaging lines qualified for specific customers' chips, the scale to invest billions a year, and a place among the handful of companies able to package the most demanding processors.",
+ "rivals": [
+  "ASE Technology|ASX",
+  "JCET",
+  "Powertech Technology",
+  "TSMC|TSM"
+ ],
+ "risks": [
+  "Sales depend heavily on a few large customers and on smartphone cycles",
+  "Heavy spending on new plants weighs on free cash flow",
+  "Rivals in Asia, and chipmakers such as TSMC that package their own chips, compete hard on price"
+ ],
+ "opportunities": [
+  "Advanced packaging is a bottleneck for AI chips",
+  "The Arizona campus serves customers that want their chips packaged in America",
+  "Cars and industrial machines use more and more chips"
+ ],
+ "watch": "Advanced packaging sales, gross margin and progress on the Arizona campus.",
+ "updated": "2026-12"
+}

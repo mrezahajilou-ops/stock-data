@@ -365,6 +365,20 @@ def page(code, r, U, med, rank, paged, L, M, F, h):
     if adr and adr in paged:
         P.append(T('adr', name=e(name), t=adr, url=M['us_url'] % adr.lower()))
     about = '<section class="card"><h2>%s</h2>%s</section>' % (T('h_about', code=code), ''.join('<p>%s</p>' % x for x in P))
+    # BIG CHANGE (17 Dec 2026): each site reads the company in its own words (tools/voice_<lang>.py local(), numbers from
+    # narr_facts.local_facts()); the shared sentences above remain only for an edition without its own reading
+    vo = h.get('voice')
+    if vo is not None and hasattr(vo, 'local'):
+        try:
+            import narr_facts as _NF
+            _v = vo.local(_NF.local_facts(r, U, med, rank, h['TODAY']), dict(
+                code=code, name=e(name), exch=exch, idx=M.get('idx'), sec=sec, px=F.px, money=F.money, pc=F.pc, x=F.x,
+                fecha=fecha, fy=fy, rec=lambda k: L['rec'].get(k) or '',
+                adr=(adr, M['us_url'] % adr.lower()) if (adr and adr in paged) else None))
+            if _v:
+                about = _v
+        except Exception as _ex:
+            print('local voice: skip', code, repr(_ex))
 
     bars = h['bars']
     charts = ''.join(x for x in (
@@ -485,6 +499,10 @@ def hub(U, med, asof, L, M, F, h):
 def build(sd, lang, market, helpers, paged=()):
     L, M = PACKS[lang], MARKET[market]
     F = Fmt(L, M)
+    try:   # the edition's own voice (BIG CHANGE): voice_<lang>.py of the site being built, when it has local()
+        helpers = dict(helpers, voice=__import__('voice_' + lang))
+    except Exception:
+        helpers = dict(helpers, voice=None)
     d = _load(sd, market)
     if not d or not d.get('rows'):
         print('local_pages %s/%s: no data' % (lang, market))

@@ -473,3 +473,67 @@ def earn_facts(q, nx=None):
                 last_rx=_num(x0.get('rx')), avg_rx=(sum(abs(r) for r in rx) / len(rx)) if rx else None,
                 big_rx=max(rx, key=abs) if rx else None, rg_up=sum(1 for g in rg if g > 0), n_rg=len(rg),
                 next_d=str((nx or {}).get('d') or '')[:10] or None)
+
+
+def local_facts(r, U, med, rank, today):
+    """Numbers for the home-market pages (BIG CHANGE, 17 Dec 2026): one company of a local exchange, as
+    local_pages.clean() leaves it (stock-data branch "local"). The same figures and the same plausibility checks as the
+    page's own sentences in local_pages.page(), so a voice never says more than the data supports. Numbers only."""
+    def S(k):
+        return (r.get('ts') or {}).get(k) or []
+
+    def last(k):
+        return (S(k) or [[None, None]])[-1][1]
+
+    wk = r.get('wk') or []
+
+    def ret(weeks):
+        if not wk or len(wk) <= weeks:
+            return None
+        a, b = wk[-1 - weeks][1], wk[-1][1]
+        return (b / a - 1) if a else None
+
+    px = r['price']
+    T = dict(n=len(U), rank=rank, price=px, chg=_num(r.get('chg')), mcap=_num(r.get('mcap')), asof=r.get('pt'),
+             fin=bool(r.get('fin')), usd=bool(r.get('usd')), sector=r.get('sector'),
+             r1=ret(52), r5=ret(len(wk) - 1) if len(wk) > 200 else None, r5_years=round((len(wk) - 1) / 52) if len(wk) > 200 else None,
+             hi52=_num(r.get('hi52')), lo52=_num(r.get('lo52')), off_hi=None, over_lo=None)
+    if T['hi52'] and T['lo52']:
+        T['off_hi'] = px / T['hi52'] - 1          # 0 or below: how far under the 52-week high
+        T['over_lo'] = px / T['lo52'] - 1         # how far above the 52-week low
+    ttm_ni = last('trailingNetIncomeCommonStockholders')
+    T['pe'], T['pe_med'] = _num(r.get('pe')), _num(med.get('pe'))
+    T['fpe'] = _num(r.get('fpe'))
+    T['loss'] = ttm_ni if (not T['pe'] and ttm_ni is not None and ttm_ni < 0 and not r.get('pe_bad') and not r.get('pe_odd')) else None
+    T['pb'], T['pb_med'] = _num(r.get('pb')), _num(med.get('pb'))
+    T['divy'], T['dps'], T['divy_med'] = _num(r.get('divy')), _num(r.get('dps')), _num(med.get('divy'))
+    T['roe'] = _num(r.get('roe'))
+    rev, op = S('annualTotalRevenue'), S('annualOperatingIncome')
+    T['rev_y'] = T['rev'] = T['rev_g'] = T['cagr'] = T['cagr_y0'] = T['om0'] = T['om1'] = None
+    if len(rev) >= 2 and rev[-2][1]:
+        a, b = rev[-2], rev[-1]
+        T['rev_y'], T['rev'], T['rev_g'] = b[0], b[1], b[1] / a[1] - 1
+        if len(rev) >= 4 and rev[0][1] and rev[0][1] > 0 and rev[-1][1] > 0:
+            T['cagr'], T['cagr_y0'] = (rev[-1][1] / rev[0][1]) ** (1 / (len(rev) - 1)) - 1, rev[0][0]
+        om = dict(op)
+        if not r.get('fin') and not r.get('op_bad') and b[0] in om and a[0] in om and a[1] and b[1]:
+            m0, m1 = om[a[0]] / a[1], om[b[0]] / b[1]
+            # only when the annual margin agrees with the reported operating margin (else one of the series is off)
+            if -1 < m1 < 1 and (r.get('om') is None or abs(m1 - r['om']) <= max(0.06, abs(r['om']) * 0.5)):
+                T['om0'], T['om1'] = m0, m1
+    q = S('quarterlyTotalRevenue')
+    T['q_d'], T['q_rev'], T['q_g'] = (q[-1][0], q[-1][1], q[-1][1] / q[-5][1] - 1) if (len(q) >= 5 and q[-5][1]) else (None, None, None)
+    T['tgt'], T['nt'] = (_num(r.get('tgt')), r.get('nt')) if (r.get('tgt') and r.get('nt')) else (None, None)
+    T['tgt_up'] = (T['tgt'] / px - 1) if T['tgt'] else None
+    T['tlo'], T['thi'], T['rec'] = _num(r.get('tlo')), _num(r.get('thi')), r.get('rec')
+    nx = r.get('next')
+    T['next'] = None
+    if nx and isinstance(nx[0], (int, float)):
+        import datetime as _dt
+        d = _dt.datetime.utcfromtimestamp(nx[0]).date()
+        T['next'] = d if d >= today else None
+    # peers: the same sector on this exchange, by market value
+    sec = [x for x in U.values() if x.get('sector') == r.get('sector') and x.get('mcap')]
+    T['n_sec'] = len(sec)
+    T['rank_sec'] = 1 + sum(1 for x in sec if (x.get('mcap') or 0) > (r.get('mcap') or 0))
+    return T

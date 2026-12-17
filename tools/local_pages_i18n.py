@@ -294,11 +294,11 @@ PACKS['es'] = dict(
     hub_desc='Las {n} mayores acciones de {exch} con precio, capitalización, PER y rentabilidad por dividendo; {k} rinden un 5 % o más. Cierre del {date}, actualizado tras cada sesión.',
 )
 
-PACKS['tr'] = dict(
+PACKS['tr'] = dict(   # pct: Turkish writes the percent sign first (%12,3)
     why_pe_odd='F/K: 12 aylık kâr beklenen kârdan çok farklı olduğu için gösterilmedi (genellikle bölünme veya değer düşüklüğü gibi tek seferlik bir etki)',
     why_pe_bad='F/K: veri sağlayıcının 12 aylık kârı son dört çeyreğin toplamıyla uyuşmadığı için gösterilmedi',
     at_lo='52 haftanın en düşük seviyesinde ({lo}).',
-    ietf='tr-TR', dec=',', xs='x', sector=_SECT['tr'], other='Diğer', stop='.', list_sep=', ', clause_sep='; ',
+    ietf='tr-TR', dec=',', xs='x', pct='%%%s', sector=_SECT['tr'], other='Diğer', stop='.', list_sep=', ', clause_sep='; ',
     rec={'strong_buy': 'güçlü al', 'buy': 'al', 'hold': 'tut', 'underperform': 'endeksin altında', 'sell': 'sat'},
     kv=['Fiyat (kapanış)', 'Günlük değişim', 'Piyasa değeri', 'F/K (12 ay)', 'Beklenen F/K', 'PD/DD', 'Temettü verimi', 'Hisse başı temettü (yıllık)',
         'Özsermaye kârlılığı', 'Faaliyet marjı', '52 haftanın en yükseği', '52 haftanın en düşüğü'],

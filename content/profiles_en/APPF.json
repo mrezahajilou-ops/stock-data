@@ -1,1 +1,36 @@
-{"t": "APPF", "what": "AppFolio sells software that property managers use to run rental housing. One system handles listings, applications, tenant screening, leases, rent collection, maintenance requests, accounting and owner reporting.", "customers": "Residential property management companies, from small firms with a few hundred units to large operators with tens of thousands. The company also serves community associations and some commercial property managers.", "money": [["Value-added services", "~70%", "Payments processing, tenant screening, insurance, maintenance contact centre and AI-assisted leasing, charged per transaction."], ["Core subscription", "~30%", "Monthly fee per unit under management."]], "moat": "Property managers run their whole business inside this software, so moving means migrating years of accounting records and retraining staff. Revenue grows on its own as customers add units, and the payments business grows faster than the subscription because fees ride on rent volume.", "rivals": ["RealPage|private", "Yardi|private", "Entrata|private", "CoStar Group|CSGP"], "risks": ["The shares trade at about 43 times earnings and 25 times free cash flow, which assumes growth continues at the current pace.", "Growth is slowing in percentage terms as the base gets larger: revenue rose from $794.2M in 2024 to $950.8M in 2025.", "Payments revenue depends on both the number of units and on rent levels, so a weak rental market slows two lines at once.", "Yardi and Entrata are large, well-funded and attack the same customers, and RealPage competes aggressively in the enterprise tier.", "US rental housing policy, including rules on screening and on fees charged to tenants, could limit some value-added revenue."], "opportunities": ["The attached services are still early. Each new service sold into the existing customer base adds revenue without adding a customer.", "Free cash flow is about $282.1M on $1.1B of revenue, a strong conversion rate for a software business of this size.", "The balance sheet carries only $38.2M of debt against $107.0M of cash, so growth is self-funded.", "Eight analysts average a $245.91 target, roughly 20% above the current price."], "watch": "Revenue per unit under management. Unit growth alone is slow; the thesis rests on AppFolio collecting more from each unit each year, so that figure shows whether the attached-services strategy is working.", "updated": "2026-11"}
+{
+ "t": "APPF",
+ "what": "AppFolio, based in Santa Barbara, California, sells cloud software that property managers use to run rental housing and other real estate: one system handles advertising vacancies, tenant applications and screening, leases, rent collection, maintenance requests, accounting and owner reports, and it earns growing fees from payments, tenant screening, insurance and other value-added services, increasingly with AI tools such as its Realm-X assistants. In the third quarter of 2026 revenue rose 19% to $295.7 million, units under management grew 8% to 9.8 million and customers rose 6% to 23,121. GAAP operating income jumped 64% to $57.4 million, or 19.4% of revenue, net income rose to $46.0 million, or $1.29 per share, from $33.6 million, or $0.93, and non-GAAP operating income rose 38% to $80.7 million, 27.3% of revenue; the company raised its 2026 revenue and margin guidance. Its chairman and chief executive is Shane Trigg.",
+ "customers": "Property management companies of all sizes running residential, student, affordable, community-association and commercial properties in the United States.",
+ "money": [
+  [
+   "Value-added services",
+   "the largest part",
+   "fees from online payments, tenant screening, insurance and other services"
+  ],
+  [
+   "Core subscriptions",
+   "the rest",
+   "monthly software fees per unit managed"
+  ]
+ ],
+ "moat": "An all-in-one platform that property managers run their whole business on, so switching is disruptive, plus payment and screening services that grow with each unit managed.",
+ "rivals": [
+  "RealPage",
+  "Yardi",
+  "Entrata",
+  "CoStar Group|CSGP"
+ ],
+ "risks": [
+  "Competition from RealPage, Yardi and Entrata",
+  "A weaker rental market could slow growth",
+  "Payment revenue depends on transaction volumes and fees"
+ ],
+ "opportunities": [
+  "AI tools that automate leasing and maintenance work",
+  "Winning larger property managers",
+  "Selling more services per unit managed"
+ ],
+ "watch": "Growth in units under management, value-added services revenue and the operating margin.",
+ "updated": "2026-12"
+}

@@ -1,1 +1,36 @@
-{"t": "HUBS", "what": "HubSpot sells software that small and mid-sized companies use to find and keep customers: marketing campaigns, a sales pipeline, customer service tickets and a shared contact database.", "customers": "Small and mid-sized businesses, mostly without a dedicated IT department, on monthly subscriptions.", "money": [["Subscription", "almost all of it", "the connected marketing, sales and service platform"], ["Professional services", "the rest", "onboarding and training"]], "moat": "A single customer database that marketing, sales and support all work from, which gets harder to leave the longer a company's history sits inside it.", "rivals": ["Salesforce|CRM", "Zoho", "Adobe|ADBE", "Microsoft|MSFT"], "risks": ["Growth has slowed as small business software spending tightened", "46 times earnings, though free cash flow is far stronger than reported profit", "Salesforce has been pushing down into HubSpot's customer size"], "opportunities": ["11 times free cash flow with $843M of free cash flow against a $9.4B market value", "$1.7B of cash against $262M of debt", "Revenue grew from $1.3B to $3.1B in four years, and analysts see about 18% upside"], "watch": "Customer count and average subscription revenue per customer.", "updated": "2026-11"}
+{
+ "t": "HUBS",
+ "what": "HubSpot sells the software that small and mid-sized companies use to find and keep customers: marketing campaigns, a sales pipeline, customer service tickets and a shared customer database, increasingly with Breeze AI agents that carry out tasks on their own. In the third quarter of 2026 revenue rose 17% to $947.6 million, of which subscriptions were $930.2 million, up 18%. The customer count grew 12% to 311,704 and average subscription revenue per customer rose 4% to $12,038, but net revenue retention slipped to about 101%, and management said demand headwinds that began in the second quarter, as AI changes how businesses find, evaluate and buy software, grew stronger. Profit improved: net income was $83.0 million, or $1.67 a share, non-GAAP operating income rose 33% to $214.2 million, about 23% of revenue, and free cash flow was $188.0 million. HubSpot bought back $237.2 million of its shares in the quarter under the $1 billion programme approved in the second quarter, and forecast fourth-quarter revenue of $945-947 million, about level with the third quarter.",
+ "customers": "Small and mid-sized businesses, often without a dedicated IT department, on monthly or annual subscriptions.",
+ "money": [
+  [
+   "Subscriptions",
+   "almost all of it",
+   "the connected marketing, sales, service and data platform"
+  ],
+  [
+   "Professional services",
+   "the rest",
+   "onboarding and training"
+  ]
+ ],
+ "moat": "A single customer database that marketing, sales and support all work from, which gets harder to leave the longer a company's history sits inside it.",
+ "rivals": [
+  "Salesforce|CRM",
+  "Microsoft (Dynamics)|MSFT",
+  "Zoho",
+  "Pipedrive"
+ ],
+ "risks": [
+  "AI is changing how businesses buy software, which has slowed new customer growth",
+  "Small businesses cut software spending quickly when budgets tighten",
+  "Salesforce and Microsoft compete for its larger customers"
+ ],
+ "opportunities": [
+  "AI agents can raise the value of each seat and support price rises",
+  "Larger customers are consolidating their tools on HubSpot",
+  "Strong free cash flow funds buybacks"
+ ],
+ "watch": "Net customer additions, net revenue retention and fourth-quarter revenue.",
+ "updated": "2026-12"
+}

@@ -1,1 +1,36 @@
-{"t": "TWST", "what": "Twist Bioscience makes synthetic DNA. It prints genes on silicon chips rather than in plastic tubes, which makes DNA far cheaper, and sells it to researchers, drug developers and diagnostic companies.", "customers": "Pharmaceutical and biotech researchers, diagnostics companies, and academic laboratories.", "money": [["Synthetic biology", "a large part", "genes, oligonucleotides and libraries"], ["Next-generation sequencing tools", "the largest part", "target enrichment panels for sequencing"], ["Biopharma solutions", "the rest", "antibody discovery services"]], "moat": "Silicon-based DNA synthesis that no competitor has matched at the same cost per base, which is the entire reason customers buy from it.", "rivals": ["Integrated DNA Technologies|DHR", "Agilent Technologies|A", "GenScript", "Ansa Biotechnologies"], "risks": ["A $130M net loss and negative free cash flow", "17 times sales for a company that does not yet make money", "Academic and biotech research budgets have been tight"], "opportunities": ["Revenue grew from $204M to $459M in four years, and it has not stopped growing through the downturn", "$582M of cash against $95M of debt", "Analysts see about 15% upside, and DNA data storage would be an entirely new market for the same technology"], "watch": "Revenue growth and the path to positive cash flow.", "updated": "2026-11"}
+{
+ "t": "TWST",
+ "what": "Twist Bioscience makes synthetic DNA by writing it on silicon chips instead of in plastic tubes, which makes it far cheaper; it sells genes, DNA libraries and sequencing panels to drug developers, diagnostic companies and researchers, and increasingly supplies DNA, proteins and data to companies that use AI to discover drugs. In the fourth quarter of its fiscal year, to 30 September 2026, revenue rose about 28% to a record $126.6 million, its fifteenth straight quarter of sequential growth, with sequencing tools up 24% to $65.7 million. Gross margin improved from 51.3% to 53.1% and adjusted EBITDA turned positive at $2.2 million, against a loss of $7.8 million a year earlier, though the company still lost $0.32 a share. For the full fiscal year revenue rose 22% to $459.4 million and gross margin reached 52.4%. Twist expects revenue of $550-560 million in fiscal 2027, about 21% growth, including about $100 million from AI drug discovery customers.",
+ "customers": "Pharmaceutical and biotech companies, diagnostics makers, AI drug discovery firms and academic laboratories.",
+ "money": [
+  [
+   "Sequencing tools",
+   "about half",
+   "target enrichment panels that prepare samples for DNA sequencing"
+  ],
+  [
+   "DNA synthesis and protein solutions",
+   "about half",
+   "synthetic genes, oligo pools, DNA libraries and antibody discovery services"
+  ]
+ ],
+ "moat": "Silicon-based DNA synthesis that competitors have not matched on cost per base, with fast turnaround at scale.",
+ "rivals": [
+  "Integrated DNA Technologies (Danaher)|DHR",
+  "Agilent Technologies|A",
+  "GenScript",
+  "Ansa Biotechnologies"
+ ],
+ "risks": [
+  "It is still loss-making on a reported basis",
+  "A handful of large customers account for a big share of sequencing revenue",
+  "Research and biotech budgets can tighten quickly"
+ ],
+ "opportunities": [
+  "AI drug discovery companies need large volumes of DNA and proteins",
+  "Diagnostics customers are driving growth in sequencing tools",
+  "A rising gross margin brings lasting profitability closer"
+ ],
+ "watch": "Revenue growth, gross margin and adjusted EBITDA.",
+ "updated": "2026-12"
+}

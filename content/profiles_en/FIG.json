@@ -1,1 +1,31 @@
-{"t": "FIG", "what": "Figma makes the design tool that product teams work in: interface design, prototyping and the shared files where designers, engineers and managers comment on the same screen at once, all in a browser.", "customers": "Product designers, engineers and product managers at companies of every size, on per-seat subscriptions.", "money": [["Subscriptions", "almost all of it", "design, prototyping and whiteboard seats"]], "moat": "Design files live in Figma and the whole team comments on them, so leaving means moving every file and every engineer's reference point at once. It has become the default in its category.", "rivals": ["Adobe|ADBE", "Sketch", "Canva", "Framer"], "risks": ["A $563M net loss, mostly stock compensation after the 2025 listing", "6.2 times sales, and the share price has fallen well below the listing level", "Adobe and Canva both compete directly, and AI tools that generate interfaces could change the category"], "opportunities": ["$224M of free cash flow despite the accounting loss, and $1.7B of cash against $59M of debt", "Revenue grew from $505M to $1.1B in two years", "Analysts see about 69% upside, with 11 covering the stock, and new products sell to the same accounts"], "watch": "Net dollar retention and the number of customers paying over $100,000 a year.", "updated": "2026-11"}
+{
+ "t": "FIG",
+ "what": "Figma makes the browser-based design tool that product teams work in: Figma Design for interfaces, FigJam whiteboards, Dev Mode for engineers, Figma Slides and Figma Make, which builds working prototypes and apps from text prompts; it has been listed on the New York Stock Exchange since July 2025. In the third quarter of 2026 revenue rose 43% to $391.4 million, $16.4 million above the top of its own forecast, as customers added seats and spent more: net dollar retention was 131%, paid customers with more than $10,000 of annual recurring revenue rose by more than 3,650 to 16,566, and those above $100,000 by more than 450 to 1,717. Its AI agent, launched in October, was used weekly by 65% of those larger customers by the end of that month. The net loss narrowed to $81.3 million from $1.1 billion a year earlier, when share awards linked to the stock market listing swelled costs; non-GAAP operating income was $47.0 million, a 12% margin, free cash flow was $41.5 million, and Figma held $1.7 billion of cash and securities. It raised its 2026 revenue forecast by $33 million to $1.497-1.499 billion, about 42% growth, and expects $402-404 million in the fourth quarter.",
+ "customers": "Designers, engineers, product managers and marketers at companies of every size, on per-seat subscriptions plus AI credits.",
+ "money": [
+  [
+   "Subscriptions",
+   "almost all of it",
+   "seats for design, whiteboards, developer tools and slides, with AI credits on top"
+  ]
+ ],
+ "moat": "Design files live in Figma and whole teams comment on them, so leaving means moving every file and every engineer's reference point at once; it has become the default tool in its category.",
+ "rivals": [
+  "Adobe|ADBE",
+  "Canva",
+  "Sketch",
+  "Framer"
+ ],
+ "risks": [
+  "The cost of running AI features weighs on gross margin",
+  "AI tools that generate interfaces from text could reduce the need for design seats",
+  "Share awards to staff keep the reported loss high and dilute shareholders"
+ ],
+ "opportunities": [
+  "Paid AI credits open a new source of revenue on top of seats",
+  "Large customers keep adding seats and products",
+  "Developers, marketers and other non-designers are becoming users"
+ ],
+ "watch": "Net dollar retention, use of AI credits and gross margin.",
+ "updated": "2026-12"
+}

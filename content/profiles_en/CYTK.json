@@ -1,1 +1,36 @@
-{"t": "CYTK", "what": "Cytokinetics is a biotechnology company that designs drugs acting directly on muscle. Its lead medicine, aficamten, is for obstructive hypertrophic cardiomyopathy, a condition where the heart muscle thickens and obstructs blood flow. It has further muscle-targeting compounds in development for heart failure and for neuromuscular disease.", "customers": "Cardiologists treating hypertrophic cardiomyopathy, and ultimately the insurers and health systems that pay for specialist cardiac medicines.", "money": [["Research and collaboration revenue", "~100%", "Milestone and partnership payments. Trailing revenue of about $113.3M is not product sales at scale; commercial revenue is only now beginning."]], "moat": "Two decades of work on muscle biology has produced a compound library and clinical expertise few others have. Aficamten has large, completed cardiology trials behind it, and the specialist prescriber base for this condition is small enough for a focused sales force to reach.", "rivals": ["Bristol Myers Squibb|BMY", "Edgewise Therapeutics|EWTX", "BioMarin Pharmaceutical|BMRN", "Ionis Pharmaceuticals|IONS"], "risks": ["The trailing twelve months show a net loss of about $777.9M and free cash flow of roughly negative $588.6M. The company is spending heavily ahead of revenue.", "Cash of $882.2M against $1.1B of debt means further financing is likely, which usually dilutes existing shareholders.", "Bristol Myers Squibb's mavacamten reached this market first and has an established prescriber base; aficamten must take share from an incumbent.", "The whole investment case rests on one drug class. A safety signal or a disappointing launch would be difficult to offset.", "Revenue history is erratic, from $94.6M in 2022 down to $7.5M in 2023 and back to $88.0M, because it reflects partnership milestones rather than sales."], "opportunities": ["Hypertrophic cardiomyopathy is widely believed to be under-diagnosed, so the treated population can grow well beyond today's patients.", "The same muscle-biology platform supports additional programmes in heart failure and neuromuscular disease, each addressing far larger populations.", "Nineteen analysts average a $109.58 target against a $51.46 price.", "A successful launch would transform the company from a loss-making developer into a commercial-stage cardiology business."], "watch": "The aficamten launch curve: prescriptions written and patients started each quarter. Nothing else at this company will change its value as much over the next two years.", "updated": "2026-11"}
+{
+ "t": "CYTK",
+ "what": "Cytokinetics, based in South San Francisco, is a specialty cardiology biotech that designs medicines acting directly on muscle. Its drug Myqorzo (aficamten), a cardiac myosin inhibitor for obstructive hypertrophic cardiomyopathy, a disease in which the heart muscle thickens and blocks blood flow, is approved in the United States, China, the European Union, the UK and Canada. In the third quarter of 2026 Myqorzo net sales jumped 76% from the previous quarter to $44.5 million, $43.1 million in the US and $1.4 million in Germany, and total revenue reached $47.6 million against $1.9 million a year earlier; about 1,100 US doctors had prescribed it and about 2,800 patients had received it. The net loss narrowed to $190.1 million, or $1.37 a share, from $306.2 million, and cash and investments were about $1.6 billion. After positive results from the Phase 3 ACACIA-HCM trial in the non-obstructive form of the disease, Cytokinetics plans to file for an expanded US approval in the fourth quarter of 2026. Its CEO is Robert Blum.",
+ "customers": "Cardiologists and patients with hypertrophic cardiomyopathy, through specialty pharmacies and insurers.",
+ "money": [
+  [
+   "Myqorzo",
+   "almost all",
+   "net sales of the drug in the US and Europe"
+  ],
+  [
+   "Collaborations",
+   "the rest",
+   "partnership and license revenue"
+  ]
+ ],
+ "moat": "Decades of research in muscle biology and a drug approved in the major markets.",
+ "rivals": [
+  "Bristol Myers Squibb (Camzyos)|BMY",
+  "Edgewise Therapeutics|EWTX",
+  "BioMarin Pharmaceutical|BMRN",
+  "Ionis Pharmaceuticals|IONS"
+ ],
+ "risks": [
+  "The commercial launch could slow",
+  "Competition from Bristol Myers Squibb's Camzyos",
+  "Losses are still heavy"
+ ],
+ "opportunities": [
+  "Expansion into the non-obstructive form of the disease",
+  "Launches in Europe and Asia",
+  "Other muscle diseases"
+ ],
+ "watch": "Myqorzo sales, patient numbers and the decision on the non-obstructive form.",
+ "updated": "2026-12"
+}

@@ -1,1 +1,36 @@
-{"t": "CHE", "what": "Chemed owns two unrelated businesses. VITAS Healthcare is one of the largest hospice providers in the United States, caring for terminally ill patients at home and in dedicated units. Roto-Rooter is a plumbing and drain-cleaning service brand.", "customers": "VITAS serves patients at the end of life, with the bill paid almost entirely by Medicare. Roto-Rooter serves homeowners with blocked drains and burst pipes, plus commercial property managers.", "money": [["VITAS Healthcare", "~60%", "Hospice care reimbursed per patient day by Medicare and Medicaid."], ["Roto-Rooter", "~40%", "Drain cleaning, plumbing repair and water damage restoration, through company branches and franchisees."]], "moat": "VITAS has scale in hospice markets where referral relationships with hospitals and nursing homes take years to build, and hospice licences are regulated. Roto-Rooter is the name people recall when a drain blocks, backed by national advertising and a fleet that can arrive the same day.", "rivals": ["Addus HomeCare|ADUS", "Service Experts|private"], "risks": ["Nearly all VITAS revenue comes from Medicare, so a change in the hospice payment rate changes profit directly.", "Hospice is subject to payment caps and to audits, and billing disputes can produce large one-off charges.", "Roto-Rooter's residential call volume has been soft; homeowners defer non-urgent plumbing work when budgets tighten.", "Nursing staff shortages raise VITAS labour costs and limit how many patients it can admit.", "The shares trade at about 26 times earnings, a premium that assumes steady growth from both halves."], "opportunities": ["Hospice demand rises mechanically with the ageing of the population, independent of the economy.", "Revenue has grown each year shown, from $2.1B in 2021 to $2.5B in 2025.", "The balance sheet is nearly debt-free: $143.8M of debt against $74.5M of cash, unusual for a healthcare provider.", "Free cash flow of roughly $295.5M funds continuous share buybacks, which have shrunk the share count for years."], "watch": "VITAS admissions and average daily census. Hospice is paid per patient day, so the census is the revenue driver, and it shows whether referral relationships and staffing are both working.", "updated": "2026-11"}
+{
+ "t": "CHE",
+ "what": "Chemed, based in Cincinnati, Ohio, owns two very different businesses: VITAS, the largest US provider of end-of-life hospice care, which looks after terminally ill patients at home and in dedicated units and is paid mostly by Medicare, and Roto-Rooter, the largest US plumbing and drain-cleaning service for homes and businesses. In the third quarter of 2026 revenue rose 10.6% to $690.9 million, earnings per share rose 22.2% to $5.45 and adjusted earnings per share rose 28.1% to $6.75. VITAS revenue grew 12.2% to $457.4 million, with average daily census up 9.4% to 24,428 and admissions up 7.2%, and its adjusted EBITDA excluding the Medicare cap jumped 31.4% to $92.5 million. Roto-Rooter revenue rose 7.5% to $233.5 million, but its adjusted EBITDA fell 2.5% to $48.2 million, partly because of higher advertising spending.",
+ "customers": "Patients at the end of life and their families, with costs covered mostly by Medicare, and homes and businesses that need a plumber.",
+ "money": [
+  [
+   "VITAS",
+   "about two thirds",
+   "end-of-life care paid mostly by Medicare"
+  ],
+  [
+   "Roto-Rooter",
+   "about a third",
+   "plumbing, drain cleaning and water damage cleanup"
+  ]
+ ],
+ "moat": "Two leading brands in their fields, large scale and decades of experience with Medicare rules.",
+ "rivals": [
+  "BrightSpring Health Services|BTSG",
+  "Addus HomeCare|ADUS",
+  "UnitedHealth (Amedisys)|UNH",
+  "Mr. Rooter"
+ ],
+ "risks": [
+  "Medicare rates and caps",
+  "Hiring nurses and aides",
+  "Rising online marketing costs at Roto-Rooter"
+ ],
+ "opportunities": [
+  "An aging population",
+  "Share buybacks",
+  "Commercial customers for Roto-Rooter"
+ ],
+ "watch": "Patient growth at VITAS, the Roto-Rooter margin and Medicare rates.",
+ "updated": "2026-12"
+}

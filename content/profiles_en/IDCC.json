@@ -1,1 +1,41 @@
-{"t": "IDCC", "what": "InterDigital owns patents and licenses them. Its portfolio covers wireless standards such as 4G, 5G and Wi-Fi, and video compression standards used in streaming and displays. It does not make products; it collects royalties from companies that do.", "customers": "Smartphone makers, television and display manufacturers, streaming video services and consumer electronics companies. Agreements are negotiated company by company and often follow litigation.", "money": [["Smartphone licences", "~55%", "Royalties from handset makers using cellular and Wi-Fi standards."], ["Consumer electronics, IoT and auto", "~30%", "Televisions, tablets, computers and connected devices."], ["Video and streaming services", "~15%", "Licences covering video compression used by streaming platforms."]], "moat": "Its patents are declared essential to standards that the whole industry must implement, so anyone building a 5G phone or a modern television needs a licence. The company employs engineers who contribute to standards bodies, which keeps the portfolio relevant as standards evolve.", "rivals": ["Qualcomm|QCOM", "Dolby Laboratories|DLB", "Nokia|NOK", "Rambus|RMBS"], "risks": ["Revenue is lumpy. It depends on when agreements are signed, so $868.5M in 2024 fell to $834.0M in 2025 and periods without a major renewal look weak.", "Growth depends on litigation outcomes. A court ruling that royalty rates are too high would reset the economics across many agreements.", "A handful of large licensees account for much of the revenue, so one renegotiation matters enormously.", "The shares trade at about 30 times earnings, which assumes further successful licence expansion.", "Only three analysts cover the stock, and the $462.67 average target against a $270.75 price is an extremely wide gap on minimal coverage."], "opportunities": ["Net margin is very high at roughly 49%, because collecting royalties costs little once a licence exists.", "Cash of about $1.2B exceeds debt of $492.3M, and free cash flow of $252.0M funds dividends and buybacks.", "Each new licence signed with a previously unlicensed manufacturer adds almost pure profit.", "Video and streaming licensing is the newest area and still has many unlicensed potential payers."], "watch": "New licence agreements signed. Revenue in this business arrives in steps rather than a smooth line, so the announcement of a major agreement, not quarterly revenue, is what changes the value.", "updated": "2026-11"}
+{
+ "t": "IDCC",
+ "what": "InterDigital, based in Wilmington, Delaware, develops wireless, video and artificial intelligence technology and licenses its patents, many of them essential to 4G and 5G mobile standards, Wi-Fi and video compression: it makes no products and collects royalties from makers of smartphones, TVs, computers and cars and from streaming services. In the third quarter of 2026 revenue rose 17% to $193.4 million, including $36.2 million of catch-up revenue for past periods against $17.7 million a year earlier: smartphones brought in $122.6 million, consumer electronics, IoT and automotive $55.7 million, nearly double a year earlier thanks to a new license with a major PC maker secured through arbitration, and streaming and cloud services $15.0 million. Net income rose 19% to $80.2 million, or $2.34 a share, and adjusted EBITDA rose 25% to $131.3 million; annualized recurring revenue reached a record $629 million. Dell, Apple and Samsung each made up at least 10% of revenue. InterDigital raised its quarterly dividend to $0.75 and expects 2026 revenue of $813 million to $819 million. Its CEO is Liren Chen.",
+ "customers": "Smartphone makers such as Apple and Samsung, PC makers such as Dell, TV and car makers, and streaming services.",
+ "money": [
+  [
+   "Smartphones",
+   "nearly two thirds",
+   "royalties from phone makers"
+  ],
+  [
+   "CE, IoT and automotive",
+   "more than a quarter",
+   "royalties on PCs, TVs, connected devices and cars"
+  ],
+  [
+   "Streaming and cloud",
+   "under a tenth",
+   "royalties from video services"
+  ]
+ ],
+ "moat": "Patents essential to global standards that every maker has to use, and decades of research in wireless and video.",
+ "rivals": [
+  "Qualcomm|QCOM",
+  "Nokia|NOK",
+  "Ericsson|ERIC",
+  "Dolby Laboratories|DLB"
+ ],
+ "risks": [
+  "Litigation and arbitration with manufacturers",
+  "Renewal of large license agreements",
+  "Dependence on a few large customers"
+ ],
+ "opportunities": [
+  "Licensing in video streaming",
+  "The next generation of mobile standards",
+  "Connected devices and cars"
+ ],
+ "watch": "License renewals, recurring revenue and pending disputes.",
+ "updated": "2026-12"
+}

@@ -1,43 +1,41 @@
 {
  "t": "FPS",
- "what": "Forgent Power Solutions designs and builds electrical distribution equipment: switchgear, switchboards, panelboards, automatic transfer switches, transformers and related gear that move electricity safely from the grid into data centers, utility substations and heavy industrial plants.",
- "customers": "Data center developers and operators, electric utilities and grid operators, and energy-intensive industrial facilities in the United States, often buying through contractors and distributors.",
+ "what": "Forgent Power Solutions, based in Dayton, Minnesota, and listed in New York since 2026, designs and builds electrical distribution equipment: switchgear, switchboards, panelboards, automatic transfer switches, transformers and related gear that move electricity safely from the grid into data centers, utility substations and heavy industrial plants. In the first quarter of its 2027 fiscal year, which ended on 30 September 2026, revenue jumped 69% to a record $479 million as its factories ramped up production, net income rose 252% to $55 million and adjusted EBITDA rose 61% to $105 million, or 21.9% of revenue; operating cash flow reached $136 million. Orders roughly doubled from a year earlier, led by data centers and industrial customers, and the backlog fully covers the fiscal-year outlook. Forgent raised its targets for the fiscal year ending in June 2027 to revenue of $2.45 billion to $2.65 billion and adjusted EBITDA of $587 million to $637 million, and said it is gaining traction with frontier artificial intelligence labs and hyperscalers.",
+ "customers": "Data center developers and operators, electric utilities and large industrial sites in the United States, often buying through contractors and distributors.",
  "money": [
   [
    "Data centers",
-   "large",
-   "Power distribution equipment for new data center buildings"
+   "a large share",
+   "power distribution equipment for new data center buildings"
   ],
   [
    "Grid",
-   "large",
-   "Equipment for utility substations and transmission and distribution networks"
+   "a large share",
+   "equipment for utility substations and transmission and distribution networks"
   ],
   [
    "Industrial",
-   "smaller",
-   "Distribution gear for factories and other energy-heavy sites"
-  ],
-  [
-   "Revenue",
-   "$1.42 billion",
-   "Fiscal year to June 2026, up from $753 million a year earlier"
+   "a smaller share",
+   "distribution gear for factories and other energy-heavy sites"
   ]
  ],
- "moat": "A broad catalog that covers every major category of electrical distribution equipment, and customers who rank reliability and safety above price because a failure can shut down a site or injure people.",
+ "moat": "A complete range of electrical distribution equipment and customers who rank reliability and safety above price, because a failure can shut down a site.",
  "rivals": [
   "Eaton|ETN",
   "Hubbell|HUBB",
-  "Schneider Electric",
-  "Siemens",
-  "Powell Industries|POWL"
+  "Powell Industries|POWL",
+  "Schneider Electric"
  ],
  "risks": [
-  "Demand is concentrated in data center construction, which could slow if spending on AI computing cools",
-  "Factory capacity, copper and steel costs and component supply limit how fast it can deliver",
-  "Recently listed on the NYSE, with former private-equity owners still holding a large stake",
-  "Large global competitors have deeper balance sheets and long customer relationships"
+  "The pace of data center spending",
+  "Copper and steel prices",
+  "Ramping up factory output"
  ],
- "watch": "Order backlog and lead times, data center versus grid mix, factory expansions, and gross margin as copper and steel prices move.",
- "updated": "2026-12"
+ "watch": "Orders, the backlog and the gross margin.",
+ "updated": "2026-12",
+ "opportunities": [
+  "Artificial intelligence campuses",
+  "Grid modernization",
+  "Direct sales to hyperscalers"
+ ]
 }

@@ -1,1 +1,36 @@
-{"t": "SSL", "what": "Sasol turns coal and gas into liquid fuels and chemicals. Its Secunda plant in South Africa makes a large share of the country's petrol and diesel from coal, and it sells specialty chemicals worldwide.", "customers": "South African fuel buyers, and chemical customers in Europe, Asia and North America.", "money": [["Energy", "the larger part", "synthetic fuels, gas and mining in South Africa"], ["Chemicals", "the rest", "specialty and commodity chemicals in Africa, America and Eurasia"]], "moat": "The Secunda coal-to-liquids plant is unique in the world: nobody else operates this technology at scale, and it supplies a large share of South Africa's transport fuel.", "rivals": ["Shell|SHEL", "LyondellBasell|LYB", "Dow|DOW", "PetroSA"], "risks": ["Coal-to-liquids is extremely carbon-intensive, which brings regulatory and financing pressure", "$5.8B of debt against $2.3B of cash", "South African electricity, rail and port problems all constrain operations"], "opportunities": ["10.5 times earnings and 3.3 times EBITDA with $671M of free cash flow", "Revenue recovered to $15.7B over the last twelve months", "Only one analyst covers it, and that target implies about 69% upside"], "watch": "Secunda production volumes and the rand oil price.", "updated": "2026-11"}
+{
+ "t": "SSL",
+ "what": "Sasol, based in Johannesburg, is a South African energy and chemicals group: its Secunda complex turns coal and gas into fuels and chemicals and supplies much of South Africa's petrol and diesel, and the group also runs the Natref refinery, produces gas in Mozambique and sells chemicals in Africa, North America and Europe. In the fiscal year that ended on 30 June 2026 turnover rose 9% to R272.1 billion, adjusted EBITDA rose 17% to R60.7 billion and operating profit (EBIT) rose 37% to R25.7 billion, helped by Secunda's highest output in five years, up 8%, flat cash fixed costs and higher oil prices; adjusted EBITDA at the international chemicals business jumped 47% to $604 million, but the group booked R16.8 billion of impairments. Sasol cut net debt by 11% to $3.3 billion, below its $3.7 billion target, has liquidity of $5 billion and brought another 330 megawatts of renewable power online; it paid no final dividend. Its CEO is Simon Baloyi.",
+ "customers": "South African drivers and transport companies through service stations and wholesalers, airlines, and manufacturers that buy its chemicals around the world.",
+ "money": [
+  [
+   "Energy",
+   "about half",
+   "fuels from Secunda and Natref, gas from Mozambique and coal"
+  ],
+  [
+   "Chemicals",
+   "about half",
+   "chemicals in Africa, the Americas and Eurasia"
+  ]
+ ],
+ "moat": "Unique technology for turning coal and gas into fuels, giant plants and a central place in South Africa's fuel supply.",
+ "rivals": [
+  "Dow|DOW",
+  "LyondellBasell|LYB",
+  "Shell|SHEL",
+  "BASF"
+ ],
+ "risks": [
+  "Carbon emissions and climate regulation",
+  "Oil prices and the rand exchange rate",
+  "Further asset impairments"
+ ],
+ "opportunities": [
+  "Debt reduction",
+  "Cost savings from its reset",
+  "Renewable power for its plants"
+ ],
+ "watch": "Secunda output, net debt and the return of the dividend.",
+ "updated": "2026-12"
+}

@@ -1,1 +1,36 @@
-{"t": "OSCR", "what": "Oscar Health sells individual health insurance on the Affordable Care Act marketplaces, built around its own technology platform rather than the legacy systems the big insurers run on.", "customers": "Individuals and families buying their own health cover on the exchanges, mostly subsidised.", "money": [["Premium revenue", "almost all of it", "individual marketplace health plans"], ["Services and other", "the rest", "technology services sold to other health organisations"]], "moat": "A technology stack built for the individual market specifically, which lets it price, enrol and manage members at lower administrative cost than insurers running on decades-old systems.", "rivals": ["Centene|CNC", "Elevance Health|ELV", "Molina Healthcare|MOH", "UnitedHealth|UNH"], "risks": ["Enhanced federal subsidies for marketplace plans are due to expire, which would shrink the market sharply", "Medical costs ran above expectations and produced an operating loss", "Individual market membership churns heavily from year to year"], "opportunities": ["Revenue grew from $1.8B to $11.7B in four years and is $17.5B over the last twelve months", "$4.0B of cash against $499M of debt", "Analysts see about 41% upside, and the individual market keeps growing as employers drop coverage"], "watch": "The medical loss ratio and what happens to the enhanced subsidies.", "updated": "2026-11"}
+{
+ "t": "OSCR",
+ "what": "Oscar Health sells health insurance, mainly individual and family plans on the Affordable Care Act marketplaces, built on its own technology platform; it also offers small-business plans and sells parts of its software to other insurers. In the third quarter of 2026 revenue jumped 72% to $5.14 billion on higher prices and membership, including a $250 million benefit from updated risk-adjustment estimates, and membership rose 27% to about 2.7 million. The medical loss ratio, the share of premiums paid out in claims, fell to 84.0% from 88.5% and the administrative expense ratio to 14.0% from 17.5%, so earnings from operations were $178.0 million against a loss of $129.3 million, and net income was $167.3 million, or $0.49 a share, against a loss of $137.5 million. Oscar raised its 2026 outlook for the third time, to earnings from operations of $850-950 million on revenue of $19.0-19.3 billion, and is expanding into South Carolina for 2027. Mark Bertolini is chief executive.",
+ "customers": "Individuals and families who buy their own health cover on the marketplaces, most of them with federal premium subsidies, plus small businesses.",
+ "money": [
+  [
+   "Premiums",
+   "almost all of it",
+   "health insurance premiums, net of risk-adjustment transfers"
+  ],
+  [
+   "Investment income and other",
+   "the rest",
+   "interest on its reserves and technology services"
+  ]
+ ],
+ "moat": "A technology platform built for the individual market, which lets it price, enrol and manage members at lower administrative cost, and a consumer brand known among younger buyers.",
+ "rivals": [
+  "Centene (Ambetter)|CNC",
+  "UnitedHealth|UNH",
+  "Elevance Health|ELV",
+  "Molina Healthcare|MOH"
+ ],
+ "risks": [
+  "Changes to federal premium subsidies could shrink the marketplaces",
+  "Medical costs can rise faster than the premiums it set a year earlier",
+  "Risk-adjustment transfers between insurers can swing results"
+ ],
+ "opportunities": [
+  "Lower medical and administrative cost ratios lift profits",
+  "New states and products widen its market",
+  "Employers giving staff money to buy individual cover add customers"
+ ],
+ "watch": "Membership after open enrollment, the medical loss ratio and the administrative expense ratio.",
+ "updated": "2026-12"
+}

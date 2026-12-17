@@ -1,1 +1,41 @@
-{"t": "VNO", "what": "Vornado Realty Trust owns office buildings and retail property, almost all of it in Manhattan. Its portfolio includes towers around Penn Station, where it is redeveloping a large district, plus retail space on Fifth Avenue and Times Square, and some property in Chicago and San Francisco.", "customers": "Corporate office tenants in New York, above all financial, legal and technology firms, and retailers leasing flagship space in Manhattan's best-known shopping streets.", "money": [["Office rental income", "~70%", "Leases in Manhattan office towers, typically long-term."], ["Retail rental income", "~25%", "Flagship retail on Fifth Avenue, Times Square and Penn District."], ["Other", "~5%", "Hotel, trade show and management fee income."]], "moat": "Irreplaceable locations. Vornado owns a concentration of property around Penn Station, Manhattan's busiest transport hub, and flagship retail on streets where there is no substitute address. Those sites cannot be recreated, which is why the properties retain value even through office downturns.", "rivals": ["SL Green Realty|SLG", "Empire State Realty Trust|ESRT", "Boston Properties|BXP"], "risks": ["The trailing twelve months show a net loss of about $52.9M, and revenue has been flat at $1.8B for four years.", "Office demand in New York has not returned to pre-pandemic patterns, and older buildings in particular struggle to attract tenants.", "Debt is about $3.0B at the corporate level with much more at the property level, and refinancing office buildings at current rates is expensive and in some cases impossible without putting in more equity.", "The Penn District redevelopment requires enormous capital over many years before it produces income.", "Retail rents on Fifth Avenue recovered strongly, but retail is a smaller share of the portfolio than office."], "opportunities": ["The best Manhattan buildings have seen a genuine recovery in leasing as tenants consolidate into higher-quality space, and Vornado's core assets qualify.", "Free cash flow of about $409.3M and $840.9M of cash provide room to wait out the cycle.", "Penn District will eventually transform a neglected area next to the busiest transport hub in the country.", "Thirteen analysts average a $39.15 target, about 18% above the current price."], "watch": "Office leasing volume and occupancy in the Manhattan portfolio. Everything else, including the long-term Penn District story, depends on whether tenants are signing leases now.", "updated": "2026-11"}
+{
+ "t": "VNO",
+ "what": "Vornado Realty Trust owns office towers and street-level retail space, almost all in Manhattan, with a large cluster around Penn Station that it is redeveloping as the PENN District, flagship shops on Fifth Avenue and in Times Square, and The Mart in Chicago and 555 California Street in San Francisco. In the third quarter of 2026 revenue rose to $467.7 million from $453.7 million and comparable funds from operations, the usual earnings measure for a REIT, rose 14% to $0.65 a share; on a GAAP basis it posted a net loss of $47.1 million, or $0.25 a share, mainly because depreciation rose to $155.7 million from $103.6 million. New York office occupancy rose to 93.0% from 88.4% a year earlier, and Vornado signed 30 office leases covering 489,000 square feet at an average starting rent of $123 a square foot, with rents on re-leased space 37.2% above the previous ones on a GAAP basis. After the quarter it closed a joint venture for a new tower at 350 Park Avenue, which it expects to produce a gain of about $485 million in the fourth quarter.",
+ "customers": "Office tenants in New York, above all financial, legal, technology and media firms, and retailers leasing flagship space on Manhattan's best-known shopping streets.",
+ "money": [
+  [
+   "New York office",
+   "most of it",
+   "rent from Manhattan office towers, including the PENN District"
+  ],
+  [
+   "New York retail",
+   "a large part",
+   "rent from flagship shops on Fifth Avenue, in Times Square and on other streets"
+  ],
+  [
+   "Other",
+   "the rest",
+   "The Mart in Chicago, 555 California Street in San Francisco and signage"
+  ]
+ ],
+ "moat": "Hard-to-replace locations in Manhattan, especially the cluster of buildings around Penn Station, the city's busiest transport hub.",
+ "rivals": [
+  "SL Green Realty|SLG",
+  "Empire State Realty Trust|ESRT",
+  "BXP|BXP",
+  "Brookfield Properties"
+ ],
+ "risks": [
+  "Remote and hybrid work still limit office demand",
+  "High debt makes results sensitive to interest rates",
+  "Its property is concentrated in a single city"
+ ],
+ "opportunities": [
+  "Demand for the best Manhattan offices is pushing occupancy and rents up",
+  "The redeveloped PENN District offers modern space next to the main rail hub",
+  "Joint ventures and asset sales release cash to cut debt"
+ ],
+ "watch": "New York office occupancy, rents on new leases and progress in the PENN District.",
+ "updated": "2026-12"
+}

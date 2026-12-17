@@ -1,1 +1,36 @@
-{"t": "ESI", "what": "Element Solutions makes specialty chemicals for electronics manufacturing: the plating chemistry used to build circuit boards and semiconductor packages, plus chemistry for metal finishing and offshore drilling fluids.", "customers": "Circuit board makers, semiconductor packaging houses, carmakers and industrial finishers.", "money": [["Electronics", "the larger part", "circuit board and semiconductor packaging chemistry"], ["Industrial and Specialty", "the rest", "metal finishing, graphics and energy chemistry"]], "moat": "Chemistry qualified into a customer's manufacturing process, where changing supplier means requalifying every board or package produced.", "rivals": ["MKS Inc|MKSI", "DuPont|DD", "Atotech", "JSR Corporation"], "risks": ["38 times earnings for a business growing in the mid single digits", "Circuit board production is concentrated in Asia and follows electronics cycles", "$1.7B of debt against $627M of cash"], "opportunities": ["Revenue grew from $2.4B to $2.6B and is $3.5B over the last twelve months", "Analysts see about 48% upside, with 12 covering the stock", "Advanced semiconductor packaging uses far more plating chemistry per chip, which is its best market"], "watch": "Electronics segment organic growth and the margin.", "updated": "2026-11"}
+{
+ "t": "ESI",
+ "what": "Element Solutions makes specialty chemicals used to manufacture electronics and to finish metal surfaces: plating and assembly chemistry for circuit boards, semiconductor packaging and wafer processes, solders and pastes, plus coatings for car parts and industrial goods and fluids for offshore oil platforms. In the third quarter of 2026 net sales rose 52% to a record $995 million, or 13% organically, helped by the Micromax and EFC acquisitions; Electronics sales jumped 68% to $780 million, 18% organically, on demand from AI infrastructure and other high-performance electronics, while Specialties rose 13% to $216 million, 1% organically. Net income rose 67% to $66 million, adjusted EBITDA reached $191 million against $147 million and free cash flow was $135 million. Element raised its 2026 adjusted EBITDA guidance to about $720 million. In July Solstice Advanced Materials agreed to buy Element Solutions for about $14.5 billion in cash and stock, but the two companies ended the deal by mutual agreement in August, with no fees, after feedback from shareholders.",
+ "customers": "Makers of circuit boards, semiconductor packages and electronic assemblies, car-parts suppliers, industrial finishers and offshore energy operators.",
+ "money": [
+  [
+   "Electronics",
+   "most of it",
+   "chemistry and materials for circuit boards, chip packaging, semiconductor fabrication and electronic assembly"
+  ],
+  [
+   "Specialties",
+   "the rest",
+   "industrial surface finishing, graphics and offshore energy fluids"
+  ]
+ ],
+ "moat": "Chemistry qualified into each customer's production process, where changing supplier means requalifying every board or package, backed by technical service teams close to customers' plants.",
+ "rivals": [
+  "Qnity Electronics|Q",
+  "MKS (Atotech)|MKSI",
+  "Entegris|ENTG",
+  "JSR"
+ ],
+ "risks": [
+  "Electronics demand moves in cycles",
+  "Prices of metals such as tin and silver change its costs and sales",
+  "Much of its electronics business depends on factories in China and the rest of Asia"
+ ],
+ "opportunities": [
+  "AI servers and data centres need more advanced boards and chip packages",
+  "Acquisitions add new materials to sell to the same customers",
+  "Strong free cash flow funds further deals and buybacks"
+ ],
+ "watch": "Organic growth in Electronics, the adjusted EBITDA margin and new acquisitions.",
+ "updated": "2026-12"
+}

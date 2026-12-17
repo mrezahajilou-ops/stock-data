@@ -1,1 +1,36 @@
-{"t": "SLAB", "what": "Silicon Labs makes wireless chips for connected devices: the Bluetooth, Zigbee, Thread and Matter radios inside smart home sensors, door locks, lighting, industrial meters and medical devices.", "customers": "Makers of smart home products, industrial sensors, medical devices and retail electronics.", "money": [["Home and Life", "a large part", "smart home, consumer and medical device radios"], ["Industrial and Commercial", "the larger part", "industrial sensors, metering and commercial building devices"]], "moat": "Chips designed into a product's hardware and firmware, with development tools engineers learn once and reuse, which makes a change of supplier a redesign.", "rivals": ["Nordic Semiconductor", "NXP Semiconductors|NXPI", "Texas Instruments|TXN", "Espressif"], "risks": ["Revenue collapsed from $1.0B to $584M in the inventory correction before recovering to $785M", "Still slightly loss-making, with free cash flow of only $7M", "The analyst average target is right where the shares trade"], "opportunities": ["$444M of cash against $24M of debt", "Revenue grew 34% last year as customers restocked", "Matter, the smart home standard it helped create, should raise the number of connected devices per home"], "watch": "Revenue recovery toward the previous peak and the gross margin.", "updated": "2026-11"}
+{
+ "t": "SLAB",
+ "what": "Silicon Labs designs wireless chips for connected devices: the Bluetooth, Wi-Fi, Zigbee, Thread and Matter radios inside smart home products, door locks, lighting, industrial meters and sensors, and medical devices. In February 2026 Texas Instruments agreed to buy the company for $231.00 a share in cash; shareholders approved the deal on 30 April and it is expected to close in the first half of 2027, subject to regulatory approvals, so Silicon Labs no longer gives guidance. In the third quarter of 2026 revenue rose 22% from a year earlier to $251 million, and 10% from the previous quarter, with Industrial & Commercial up 20% to $141 million and Home & Life up 24% to $110 million; medical revenue set another record. Gross margin rose to 60.8% from 57.8%, and the company returned to a GAAP profit: operating income was $8.0 million against a loss of $12.3 million, despite $6.9 million of merger costs, and net income was $8.9 million, or $0.26 a share. Distributor inventory fell to a multi-year low.",
+ "customers": "Makers of smart home products, industrial sensors and meters, medical devices and other connected electronics, served directly and through distributors.",
+ "money": [
+  [
+   "Industrial & Commercial",
+   "the larger part",
+   "chips for smart meters, industrial automation, commercial lighting and retail"
+  ],
+  [
+   "Home & Life",
+   "the rest",
+   "chips for smart home products, door locks, appliances and personal devices"
+  ]
+ ],
+ "moat": "Chips designed into a product's hardware and software, with development tools engineers learn once and reuse, which makes changing supplier a redesign.",
+ "rivals": [
+  "Nordic Semiconductor",
+  "NXP Semiconductors|NXPI",
+  "STMicroelectronics|STM",
+  "Espressif Systems"
+ ],
+ "risks": [
+  "The Texas Instruments deal could be delayed or blocked by regulators",
+  "Chip demand moves in cycles of stocking and destocking",
+  "Low-cost Chinese rivals compete hard in simpler wireless chips"
+ ],
+ "opportunities": [
+  "Medical devices are a fast-growing market for its chips",
+  "Low inventories at distributors and customers support orders",
+  "Common standards such as Matter connect more home devices"
+ ],
+ "watch": "Regulatory approval of the Texas Instruments deal, revenue growth and gross margin.",
+ "updated": "2026-12"
+}

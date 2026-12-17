@@ -1,1 +1,36 @@
-{"t": "PACS", "what": "PACS Group operates skilled nursing facilities and some assisted living communities. It buys underperforming facilities, usually from smaller operators, and tries to raise occupancy and the share of higher-paying patients.", "customers": "Elderly patients needing post-hospital rehabilitation or long-term nursing care. The bills are paid mainly by Medicare and Medicaid, with a smaller share from private insurers.", "money": [["Skilled nursing services", "~95%", "Daily rates for nursing and rehabilitation care, mostly government-reimbursed."], ["Assisted living and other", "~5%", "Residential care and ancillary services."]], "moat": "Nursing facility licences and bed allocations are controlled state by state and very difficult to obtain, so capacity is effectively fixed. PACS has built a repeatable method for turning around acquired facilities, and operating many homes in the same state spreads regional management cost.", "rivals": ["Ensign Group|ENSG", "Brookdale Senior Living|BKD", "National HealthCare|NHC", "Genesis Healthcare|private"], "risks": ["The company has faced allegations about how it billed government programmes, and its financial reporting was delayed as a result. This is the central risk and it has not fully receded.", "Almost all revenue comes from Medicare and Medicaid, so a change in reimbursement rates or in billing rules affects profit directly.", "Debt is about $3.4B against $197.0M of cash, much of it property financing.", "Nursing staff are scarce and expensive, and minimum staffing rules raise the cost of running each facility.", "Growth has come from rapid acquisition, which is hard to integrate while also under regulatory scrutiny."], "opportunities": ["Revenue has grown very fast, from $2.4B in 2022 to $5.3B in 2025, as the acquisition strategy added facilities.", "Demand rises with the ageing population, and the supply of nursing beds is not growing.", "Free cash flow of roughly $447.7M against a $6.8B market value is substantial.", "Six analysts average a $62.50 target, about 45% above the current price."], "watch": "The resolution of the billing investigations. Everything else about this company, including a genuinely strong operating record, is subordinate to whether the regulatory questions are settled without major penalties.", "updated": "2026-11"}
+{
+ "t": "PACS",
+ "what": "PACS Group is one of the largest post-acute care companies in the United States: it runs 355 skilled nursing and senior living facilities in 20 states, caring mainly for patients recovering after a hospital stay and for long-term residents, and grows by buying underperforming facilities and improving them. In the third quarter of 2026 revenue rose 11.5% to $1.50 billion and net income rose 16.2% to $60.8 million, or $0.37 a share, while adjusted EBITDA climbed 33.6% to $175.7 million. Same-store skilled nursing revenue rose 6.4%, same-store occupancy rose 2.0 points to 91.3% and the share of higher-paying skilled patients increased, against an industry average occupancy of 80.2%. PACS invested $213.0 million in acquisitions in the quarter, including facilities in Florida and Texas, ended with $707.4 million of available liquidity and raised its 2026 guidance to revenue of $5.95-6.05 billion and adjusted EBITDA of $685-695 million. Legal costs tied to ongoing investigations and an SEC matter came to $9.5 million in the quarter.",
+ "customers": "Elderly patients needing rehabilitation after a hospital stay or long-term nursing care; their bills are paid mainly by Medicare and Medicaid, with a smaller share from private insurers.",
+ "money": [
+  [
+   "Skilled nursing",
+   "almost all of it",
+   "short-term rehabilitation and long-term nursing care"
+  ],
+  [
+   "Senior living and other",
+   "the rest",
+   "assisted and independent living communities and other services"
+  ]
+ ],
+ "moat": "Nursing facility licences and beds are tightly controlled by states, and PACS has a repeatable method for turning around acquired facilities, run by local leaders with a stake in results.",
+ "rivals": [
+  "Ensign Group|ENSG",
+  "National HealthCare|NHC",
+  "Brookdale Senior Living|BKD",
+  "Life Care Centers of America"
+ ],
+ "risks": [
+  "Investigations into its past practices could lead to fines or repayments",
+  "Medicare and Medicaid rate changes drive revenue",
+  "Staffing shortages and rising wages push up costs"
+ ],
+ "opportunities": [
+  "An ageing population raises demand for post-acute care",
+  "Fragmented ownership leaves many facilities available to buy",
+  "Turning around newly bought facilities lifts occupancy and margins"
+ ],
+ "watch": "Occupancy, the skilled mix and the outcome of the investigations.",
+ "updated": "2026-12"
+}

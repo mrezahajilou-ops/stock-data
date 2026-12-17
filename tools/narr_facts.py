@@ -371,3 +371,52 @@ def duel(FA, FB):
         add('dividend', FA['dy'] or 0.0, FB['dy'] or 0.0)
     add('score', FA['score'], FB['score'])
     return out
+
+
+def etf_facts(kind, x):
+    """Numbers for the ETF intros (BIG CHANGE phase 4): kind = 'etf' (fund page; x: rec, spy), 'etf_cmp' (two funds;
+    x: a, b, A, B, ov) or 'etf_hold' (funds holding one stock; x: t, name, rows, recs). Numbers only, no text."""
+    def W(r):
+        return r.get('weighted') or {}
+
+    def R(r):
+        return r.get('returns') or {}
+
+    def top10(r):
+        h = r.get('holdings') or []
+        return sum(_num(z.get('pct')) or 0 for z in h[:10]) / 100 if h else None
+
+    def eq(r):
+        w = W(r)
+        return not (w.get('not_equity') or w.get('thin'))
+
+    if kind == 'etf':
+        r, s = x['rec'], x.get('spy') or {}
+        w, ws = W(r), W(s)
+        T = dict(kind=kind, t=r.get('t'), since=r.get('since'), n=_num(w.get('holdings_n')), top10=top10(r), eq=eq(r),
+                 pe=_num(w.get('pe')) if eq(r) else None, pe_spy=_num(ws.get('pe')) if r.get('t') != 'SPY' else None,
+                 growth=_num(w.get('revenue_growth')) if eq(r) else None, margin=_num(w.get('net_margin')) if eq(r) else None,
+                 profitable=(_num(w.get('profitable_weight')) / 100) if (eq(r) and _num(w.get('profitable_weight')) is not None) else None,
+                 y1=_num(R(r).get('y1')), y5=_num(R(r).get('y5')), ytd=_num(R(r).get('ytd')),
+                 y1_spy=_num(R(s).get('y1')) if r.get('t') != 'SPY' else None, y5_spy=_num(R(s).get('y5')) if r.get('t') != 'SPY' else None,
+                 cagr=_num(r.get('cagr')), cagr_years=_num(r.get('cagr_years')))
+        h = r.get('holdings') or []
+        T['top'] = (h[0].get('t') or h[0].get('name'), _num(h[0].get('pct')) / 100) if (h and _num(h[0].get('pct'))) else None
+        return T
+    if kind == 'etf_cmp':
+        A, B = x['A'], x['B']
+        return dict(kind=kind, a=x['a'], b=x['b'], ov=(_num(x.get('ov')) or 0) / 100,
+                    y1a=_num(R(A).get('y1')), y1b=_num(R(B).get('y1')), y5a=_num(R(A).get('y5')), y5b=_num(R(B).get('y5')),
+                    pea=_num(W(A).get('pe')) if eq(A) else None, peb=_num(W(B).get('pe')) if eq(B) else None,
+                    na=_num(W(A).get('holdings_n')), nb=_num(W(B).get('holdings_n')), t10a=top10(A), t10b=top10(B))
+    if kind == 'etf_hold':
+        rows = [(f, _num(wt) / 100) for f, wt in (x.get('rows') or []) if _num(wt) is not None]
+        if not rows:
+            return None
+        rows.sort(key=lambda z: -z[1])
+        recs = x.get('recs') or {}
+        y1 = [(f, _num(R(recs.get(f) or {}).get('y1'))) for f, _ in rows]
+        y1 = [z for z in y1 if z[1] is not None]
+        return dict(kind=kind, t=x.get('t'), n=len(rows), N=len(recs), top=rows[0], low=rows[-1],
+                    over5=sum(1 for _, v in rows if v >= 0.05), best_y1=max(y1, key=lambda z: z[1]) if y1 else None)
+    return None

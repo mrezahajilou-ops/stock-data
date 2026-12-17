@@ -1,0 +1,304 @@
+{
+ "_how": "Bu hesaplayıcı nasıl kullanılır",
+ "_formula": "Formül",
+ "_example": "Rakamlarla örnek",
+ "_read": "Sonuç nasıl okunur",
+ "_limits": "Bu hesaplayıcının hesaba katmadıkları",
+ "_faq": "Sık sorulan sorular",
+ "_related": "İlgili hesaplayıcılar",
+ "_home": "Ana sayfa",
+ "_updated": "Güncelleme: {date} · Borsa Kartal analiz ekibi tarafından yazıldı ve kontrol edildi · Hesaplamalar tarayıcınızda yapılır; girdiğiniz hiçbir bilgiyi kaydetmeyiz.",
+ "sret": {
+  "how": [
+   "Bir ABD hissesinin kodunu girin (örneğin AAPL veya KO) ve hisseyi alacağınız tarihi seçin; en fazla 10 yıl geriye gidebilirsiniz.",
+   "Tutarı girin: tek seferlik bir alım ya da her ay eklenen bir tutar.",
+   "Temettüler yeniden yatırıldığında ve yatırılmadığında ortaya çıkan sonucu, yıllık bileşik getiriyi (CAGR) ve dönemin en büyük düşüşünü okuyun."
+  ],
+  "formula": "Toplam getiri = (son değer − yatırılan tutar) ÷ yatırılan tutar<br>CAGR = (son değer ÷ yatırılan tutar)<sup>1 ÷ yıl</sup> − 1",
+  "formula_p": [
+   "Temettüler yeniden yatırıldığında her temettü, o ayın kapanış fiyatından yeni hisse alır ve sonraki temettüler daha fazla hisse üzerinden ödenir. Bu yüzden yıllar geçtikçe yeniden yatırımlı eğri, yalnızca fiyatı gösteren eğriden uzaklaşır.",
+   "Fiyatlar hisse bölünmelerine göre düzeltilmiş aylık kapanışlardır: 4’e 1 bölünme %75’lik bir çöküş gibi görünmez. Temettüler her mali yılın hisse başına temettüsünden tahmin edilir ve dört eşit üç aylık ödemeye bölünür."
+  ],
+  "example": [
+   "On yılda 50 dolardan 75 dolara çıkan ve yılda %3 temettü veren bir hisse düşünün. Yalnızca fiyata bakarsanız kazanç %50’dir. Temettüleri yeniden yatırırsanız her yıl yaklaşık %3 daha fazla hisse alırsınız; 10 yılın sonunda yaklaşık %34 daha fazla hisseniz olur ve toplam kazanç %50’den çok %100’e yaklaşır. Tam rakam için yukarıya gerçek bir hisse kodu girin."
+  ],
+  "read": [
+   "<b>Toplam getiri</b>: temettüler dahil, paranız üzerindeki bütün kazanç.",
+   "<b>CAGR</b> (yıllık bileşik büyüme oranı): aynı başlangıç noktasından aynı sonuca götürecek sabit yıllık getiri. 3 yıllık bir sonucu 10 yıllık bir sonuçla karşılaştırmanın doğru yolu budur.",
+   "Grafikteki iki eğri arasındaki fark, temettülerin katkısıdır."
+  ],
+  "limits": [
+   "Temettü ve satış kazancı vergileri ile aracı kurum komisyonları.",
+   "Bölünmeyle ayrılan şirketler (spin-off) ve olağanüstü temettüler; bunlar her zaman hesaba katılmaz.",
+   "Dolar/TL kuru: sonuçlar dolar cinsindendir; TL cinsinden getiri kurla birlikte değişir.",
+   "Geçmiş getiriler gelecekteki getirilerin göstergesi değildir."
+  ],
+  "faq": [
+   [
+    "Temettüler yeniden yatırıldığında bir hissenin toplam getirisi nasıl hesaplanır?",
+    "Aldığınız hisselerden başlayın, her temettünün o ayın fiyatından alabileceği hisseleri ekleyin, sondaki toplam hisse sayısını güncel fiyatla çarpın ve yatırdığınız tutarla karşılaştırın. Bu hesaplayıcı bunu ay ay, en fazla 10 yıl için yapar."
+   ],
+   [
+    "Toplam getiri ile fiyat getirisi arasındaki fark nedir?",
+    "Fiyat getirisi yalnızca fiyattaki değişimi ölçer. Toplam getiri buna temettüleri ekler; birçok büyük ABD şirketinde temettüler yılda 1 ila 4 puanlık katkı yapar."
+   ],
+   [
+    "Borsada CAGR nedir?",
+    "Yıllık bileşik büyüme oranı: başlangıç tutarını aynı yıl sayısında son tutara dönüştüren sabit yıllık getiri."
+   ],
+   [
+    "Fiyatlar hisse bölünmelerine göre düzeltiliyor mu?",
+    "Evet. Fiyatlar düzeltilmiştir: bir hisse bölünmesi değer kaybı gibi görünmez."
+   ]
+  ],
+  "related": ["div", "ci", "avg", "inf"]
+ },
+ "div": {
+  "how": [
+   "Son 12 ayın fiyatını ve temettülerini yüklemek için bir hisse kodu girin ya da temettü verimini kendiniz yazın.",
+   "Yatırdığınız tutarı veya sahip olduğunuz hisse sayısını girin.",
+   "Yıllık, üç aylık ve aylık geliri okuyun; yeniden yatırımı açarak gelirin yıllar içinde nasıl büyüdüğünü görün."
+  ],
+  "formula": "Temettü verimi = hisse başına yıllık temettü ÷ hisse fiyatı<br>Yıllık gelir = hisse sayısı × hisse başına yıllık temettü = yatırılan tutar × temettü verimi",
+  "example": [
+   "Coca-Cola (KO) {div_asof} tarihinde {div_px} fiyattan işlem gördü ve son 12 ayda hisse başına {div_dps} temettü ödedi: verim {div_yld}.",
+   "10.000 dolarla yaklaşık {div_sh} hisse alınır; bu hisseler yılda yaklaşık {div_inc}, yani ayda ortalama yaklaşık {div_mo} getirir. Coca-Cola temettüsünü üç ayda bir öder, yani para yılda dört taksitte gelir."
+  ],
+  "read": [
+   "<b>Verim</b> fiyatla birlikte değişir: fiyat düşer ve temettü aynı kalırsa verim yükselir.",
+   "<b>Son 12 ayın temettüleri</b> şirketin gerçekten ödediği tutarlardır; önümüzdeki 12 ayınkiler farklı olabilir.",
+   "Temettüyle geçinmeyi düşünüyorsanız aylık tutarı, vergiden sonra, aylık giderlerinizle karşılaştırın."
+  ],
+  "limits": [
+   "Vergi: Türkiye–ABD çifte vergilendirmeyi önleme anlaşmasına göre ABD, W-8BEN formu verilmişse temettüden en fazla %20 vergi keser (form yoksa %30). Türkiye’de yaşayan biri için temettü Türkiye’de de vergiye tabidir: beyan sınırını aşan tutarlar yıllık gelir vergisi beyannamesiyle beyan edilir ve ABD’de kesilen vergi, Türkiye’de hesaplanan vergiden mahsup edilebilir.",
+   "Dolar/TL kuru: temettüler dolarla ödenir; TL karşılığı kurla birlikte değişir.",
+   "Kesintiler: bir şirket temettüsünü istediği zaman azaltabilir veya durdurabilir.",
+   "Fiyat dalgalanmaları; bunlar yatırımınızın değerini değiştirir, gelirinizi değil."
+  ],
+  "faq": [
+   [
+    "Ayda 1.000 dolar temettü almak için ne kadar yatırım gerekir?",
+    "Yıllık 12.000 doları temettü verimine bölün. %3 verimde 400.000 dolar, %4 verimde 300.000 dolar gerekir (vergi öncesi). Yukarıdaki hesaplayıcı bu hesabı her verim ve her hisse için yapar."
+   ],
+   [
+    "Temettü geliri nasıl hesaplanır?",
+    "Hisse sayısını hisse başına temettüyle çarpın. Yıllık rakam için yıllık temettüyü kullanın; aylık ortalama için sonucu 12’ye bölün."
+   ],
+   [
+    "Bütün hisseler aylık temettü öder mi?",
+    "Hayır. ABD şirketlerinin çoğu üç ayda bir öder; bazı fonlar ve gayrimenkul yatırım ortaklıkları (REIT) her ay, bazı şirketler yılda iki kez öder, bazıları da hiç ödemez."
+   ],
+   [
+    "İyi bir temettü verimi ne kadardır?",
+    "Büyük ABD şirketlerinde verim genellikle %1 ile %4 arasındadır. Çok daha yüksek bir verim, piyasanın temettü kesintisi beklediğine işaret edebilir; dağıtım oranına ve nakit akışına da bakın."
+   ]
+  ],
+  "related": ["sret", "sy", "fire", "ci"]
+ },
+ "ci": {
+  "how": [
+   "Başlangıç sermayesini ve her ay eklenecek tutarı girin.",
+   "Yıllık faiz oranını veya beklenen getiriyi ve yıl sayısını girin.",
+   "Son bakiyeyi, bunun ne kadarının sizin yatırdıklarınızdan, ne kadarının faizden geldiğini okuyun; grafik ikisini yıl yıl gösterir."
+  ],
+  "formula": "Son değer = C × (1 + r)<sup>n</sup> + V × ((1 + r)<sup>n</sup> − 1) ÷ r",
+  "formula_p": [
+   "C başlangıç sermayesi, V aylık yatırım, r aylık oran (yıllık oran ÷ 12) ve n ay sayısıdır. İlk kısım başlangıç sermayesini büyütür; ikinci kısım her aylık yatırımı, sona kadar kazandırdığı faizle birlikte ekler."
+  ],
+  "example": [
+   "10.000 dolar başlangıç sermayesi ve ayda 500 dolar, yıllık %7 getiriyle ve aylık bileşik olarak 20 yıl boyunca yatırılırsa yaklaşık {ci_fv} olur. Siz {ci_in} yatırdınız; faiz yaklaşık {ci_gain} ekledi, yani kendi yatırdığınızdan fazlasını."
+  ],
+  "read": [
+   "Süre uzadıkça faizin payı, yatırdıklarınızın payını geride bırakır.",
+   "Küçük oran farkları onlarca yılda büyük farklar yaratır: %5, %7 ve %9’u karşılaştırın.",
+   "Masraflar düşülmüş bir oran kullanın: yılda %1’lik bir yönetim ücreti, 30 yıllık büyümenin önemli bir kısmını alır."
+  ],
+  "limits": [
+   "Enflasyon: 20 yıl sonraki bakiye, bugün aynı tutarın alabileceğinden daha azını alır (enflasyon hesaplayıcısına bakın). Enflasyonun yüksek olduğu dönemlerde nominal faiz ile reel getiri arasındaki fark çok büyüyebilir.",
+   "Faiz ve kazançlar üzerindeki vergiler ve stopaj.",
+   "Gerçek getiriler sabit değildir; borsanın düştüğü yıllar olur."
+  ],
+  "faq": [
+   [
+    "Bileşik faiz nasıl çalışır?",
+    "Yalnızca yatırdığınız paraya değil, daha önce kazandığınız faize de faiz alırsınız. Her dönemin kazancı bakiyeye eklenir; bir sonraki dönem daha büyük bir tutar üzerinden kazandırır."
+   ],
+   [
+    "20 yıl boyunca ayda 500 dolar ne kadar eder?",
+    "Yıllık %7 ve aylık bileşik getiriyle, yalnızca aylık yatırımlarla yaklaşık 260.000 dolar; 10.000 dolarlık başlangıç sermayesiyle yaklaşık {ci_fv}."
+   ],
+   [
+    "72 kuralı nedir?",
+    "Paranızın kaç yılda ikiye katlanacağını tahmin etmek için 72’yi yıllık orana bölün: %8’de yaklaşık 9 yıl."
+   ],
+   [
+    "Aylık ve yıllık bileşik arasında ne fark var?",
+    "Fark küçüktür. Aynı nominal oranda aylık bileşik, yıllıktan biraz daha fazla kazandırır; fark oran ve süre arttıkça büyür."
+   ]
+  ],
+  "related": ["goal", "fire", "sret", "inf"]
+ },
+ "inf": {
+  "how": [
+   "Bir başlangıç ayı ve bir bitiş ayı seçin.",
+   "Başlangıç ayının Türk lirasıyla bir tutar girin.",
+   "Bu tutarın bitiş ayının lirasıyla ne kadar ettiğini ve dönem boyunca biriken enflasyonu okuyun."
+  ],
+  "formula": "Güncel değer = tutar × endeks(bitiş ayı) ÷ endeks(başlangıç ayı)",
+  "formula_p": [
+   "Tüketici fiyat endeksi her ay ortalama bir mal ve hizmet sepetinin maliyetini ölçer. Hesaplayıcı 1996’dan itibaren Eurostat’ın yayımladığı Türkiye uyumlaştırılmış tüketici fiyat endeksini (UTFE), daha önceki yıllar için OECD’nin derlediği ulusal tüketici fiyat endeksini kullanır; iki seri, uyumlaştırılmış endeksin ilk ayında birbirine bağlanır."
+  ],
+  "read": [
+   "Birikiminiz veya maaşınız bu rakamdan daha yavaş arttıysa satın alma gücü kaybettiniz.",
+   "Bir yatırımın reel getirisini bulmak için aynı dönemin enflasyonunu hesaba katın: (1 + getiri) ÷ (1 + enflasyon) − 1. Enflasyon yüksekken getiriden enflasyonu düz çıkarmak yanıltıcı bir sonuç verir."
+  ],
+  "limits": [
+   "Kendi harcamalarınız: endeks ortalama bir sepeti izler; kira, gıda veya eğitim daha hızlı artabilir.",
+   "İstatistik kurumunun henüz yayımlamadığı aylar.",
+   "2005 öncesi tutarlar: 1 Ocak 2005’te paradan altı sıfır atıldı (1.000.000 eski lira = 1 yeni Türk lirası). Eski liralı tutarları önce yeni Türk lirasına çevirin."
+  ],
+  "faq": [
+   [
+    "İki tarih arasındaki enflasyon nasıl hesaplanır?",
+    "Bitiş ayının endeksini başlangıç ayının endeksine bölün ve 1 çıkarın. Bir tutarı güncellemek için onu bu oranla çarpın."
+   ],
+   [
+    "Bu hesaplayıcı hangi endeksi kullanıyor?",
+    "1996’dan itibaren Eurostat’ın yayımladığı Türkiye uyumlaştırılmış tüketici fiyat endeksini (UTFE), ay ay. TÜİK’in açıkladığı TÜFE’ye yakındır ama birebir aynı değildir; kira artışları gibi resmi hesaplarda genellikle TÜFE kullanılır."
+   ]
+  ],
+  "related": ["ci", "sret", "goal", "fire"]
+ },
+ "sy": {
+  "how": [
+   "Tabloyu temettü verimine, hisse geri alımlarına veya hissedara toplam getiriye göre sıralayın.",
+   "Aynı işi yapan şirketleri karşılaştırmak için sektöre göre filtreleyin.",
+   "Bir şirketin temettülerini ve geri alımlarını yıl yıl görmek için şirketi açın."
+  ],
+  "formula": "Hissedar getirisi = (ödenen temettüler + hisse geri alımına harcanan tutar) ÷ piyasa değeri",
+  "formula_p": [
+   "Temettüler ve geri alımlar, her şirketin SEC’e sunduğu raporlardaki son mali yıla ait nakit akış tablosundan gelir; piyasa değeri son fiyatla hesaplanır."
+  ],
+  "read": [
+   "Bir şirket temettü ödemek yerine kendi hisselerini geri alarak da hissedarlarına para iade edebilir; bu yüzden yalnızca temettü verimine bakmak işin büyük kısmını gözden kaçırabilir.",
+   "Fiyat düştükten sonra çok yüksek görünen bir geri alım getirisi tek bir yıla ait olabilir; birkaç yıla bakın."
+  ],
+  "limits": [
+   "Çalışanlara verilen hisseler: geri alımlar harcanan brüt tutardır; ağırlıklı olarak çalışan hisselerini telafi etmek için geri alım yapan bir şirket, hisse sayısı neredeyse hiç azalmazken yüksek bir getiri gösterebilir.",
+   "Geri alımları finanse etmek için alınan borç."
+  ],
+  "faq": [
+   [
+    "Hissedar getirisi (shareholder yield) nedir?",
+    "Bir şirketin son mali yılında temettü ve hisse geri alımı yoluyla hissedarlarına iade ettiği paranın piyasa değerine oranı."
+   ],
+   [
+    "Temettü veriminden daha mı iyi?",
+    "Daha kapsamlıdır: birçok ABD şirketi hissedarlarına temettüden çok hisse geri alımıyla para iade eder."
+   ],
+   [
+    "Veriler nereden geliyor?",
+    "SEC’e sunulan son yıllık raporun (10-K) nakit akış tablosundan ve hissenin son fiyatından."
+   ]
+  ],
+  "related": ["div", "sret", "ci"]
+ },
+ "fire": {
+  "how": [
+   "Mevcut birikiminizi, her ay eklediğiniz tutarı ve beklenen yıllık getiriyi girin.",
+   "Emeklilikteki yıllık harcamalarınızı ve çekim oranını girin (varsayılan %4).",
+   "Gereken sermayeyi ve birikiminizin ona hangi yaşta ulaşacağını okuyun."
+  ],
+  "formula": "Gereken sermaye = yıllık harcama ÷ çekim oranı",
+  "formula_p": [
+   "%4’lük çekim oranıyla yıllık harcamanın 25 katı gerekir. %4 kuralı, ABD hisse senetleri ve tahvilleri üzerinde yapılan Trinity çalışmasından (1998) gelir: ilk yıl birikimin %4’ünü çekip bu tutarı her yıl enflasyona göre artırmak, tarihsel dönemlerin çoğunda 30 yıl dayanmıştır."
+  ],
+  "example": [
+   "Yılda {fire_spend} harcamak, %4’lük bir çekim oranıyla yaklaşık {fire_need} yatırım gerektirir."
+  ],
+  "read": [
+   "Daha düşük bir oran (%3 ile %3,5 arası) 30 yıldan uzun sürecek bir emeklilik için daha fazla pay bırakır.",
+   "Harcamalarınızı bugünün parasıyla giriyorsanız enflasyondan arındırılmış bir getiri kullanın."
+  ],
+  "limits": [
+   "SGK emekli aylığı ve Bireysel Emeklilik Sistemi (BES) birikimleri; bunlar birikiminizin karşılaması gereken tutarı azaltır.",
+   "Getiriler ve çekimler üzerindeki vergiler.",
+   "Emekliliğin ilk yıllarındaki sert borsa düşüşleri; bunlar sonraki düşüşlerden daha ağır sonuçlar doğurur."
+  ],
+  "faq": [
+   [
+    "Emekli olmak için ne kadar paraya ihtiyacım var?",
+    "%4 kuralına göre yıllık harcamalarınızın yaklaşık 25 katına: yılda {fire_spend} için {fire_need}."
+   ],
+   [
+    "%4 kuralı nedir?",
+    "Bir pratik kural: emekliliğin ilk yılında birikimin %4’ünü çekmek, ardından bu tutarı her yıl enflasyona göre artırmak. Tarihsel olarak dönemlerin çoğunda 30 yıl dayanmıştır."
+   ],
+   [
+    "FIRE ne demek?",
+    "Financial Independence, Retire Early, yani finansal bağımsızlık ve erken emeklilik: gelirin büyük bir kısmını biriktirip yatırımların harcamaları olağan emeklilik yaşından yıllar önce karşılamasını sağlamak."
+   ]
+  ],
+  "related": ["ci", "goal", "div", "inf"]
+ },
+ "avg": {
+  "how": [
+   "Her alımı girin: hisse adedi ve hisse başına fiyat. Her alım için bir satır ekleyin.",
+   "Güncel fiyatı yüklemek için hisse kodunu girin ya da fiyatı kendiniz yazın.",
+   "İsteğe bağlı: şimdi alabileceğiniz bir fiyatı ve ulaşmak istediğiniz ortalama maliyeti girin; maliyetinizi düşürmek için kaç hisse almanız gerektiğini görün."
+  ],
+  "formula": "Ortalama maliyet = toplam maliyet ÷ toplam hisse adedi = Σ(adet × fiyat) ÷ Σ adet",
+  "example": [
+   "50 hisseyi 182,40 dolardan, 30 hisseyi 141,10 dolardan ve 20 hisseyi 118,75 dolardan almak, 100 hisse için {avg_cost} tutar: hisse başına {avg_avg} ortalama maliyet. Üç fiyatın basit ortalaması 147,42 dolar ederdi; ama her seferinde alınan adet farklı olduğu için bu rakam yanlıştır."
+  ],
+  "read": [
+   "Başa baş noktanız ortalama maliyetinizdir (komisyonlar hariç).",
+   "Düşüşte alım yapmak ortalama maliyeti azaltır, ama değer kaybetmiş bir pozisyona daha fazla para koymak demektir; önce neden düştüğüne bakın.",
+   "Gösterilen getiri tek tek alımlara değil, toplam maliyetinize göredir."
+  ],
+  "limits": [
+   "Aracı kurum komisyonları; bunları her alımın fiyatına ekleyebilirsiniz.",
+   "Vergi: ABD hisselerinin satış kazancı Türkiye’de değer artış kazancı olarak beyan edilir; hesap için sermaye kazancı vergisi hesaplayıcımıza bakın."
+  ],
+  "faq": [
+   [
+    "Hisselerimin ortalama maliyeti nasıl hesaplanır?",
+    "Her alımdaki hisse adedini fiyatıyla çarpın, bu tutarları toplayın ve toplam hisse adedine bölün."
+   ],
+   [
+    "Ortalama maliyeti düşürmek için kaç hisse almalıyım?",
+    "Alım yapabileceğiniz fiyatı ve hedeflediğiniz ortalama maliyeti girin; hesaplayıcı adedi şöyle bulur: (hedef maliyet × mevcut adet − mevcut toplam maliyet) ÷ (alış fiyatı − hedef maliyet)."
+   ]
+  ],
+  "related": ["cgt", "sret", "div"]
+ },
+ "goal": {
+  "how": [
+   "Ulaşmak istediğiniz tutarı ve ona ulaşmak istediğiniz tarihi girin.",
+   "Şimdiye kadar biriktirdiğiniz tutarı ve yıllık getiri ya da faiz oranını girin.",
+   "Her ay ne kadar biriktirmeniz gerektiğini okuyun ya da sabit bir aylık tutarla ne kadar süre gerektiğini görmek için modu değiştirin."
+  ],
+  "formula": "Aylık birikim = (hedef − S × (1 + r)<sup>n</sup>) × r ÷ ((1 + r)<sup>n</sup> − 1)",
+  "formula_p": [
+   "S şimdiye kadar biriktirdiğiniz tutar, r aylık oran ve n hedef tarihe kadarki ay sayısıdır."
+  ],
+  "example": [
+   "Sıfırdan başlayarak 3 yılda 20.000 dolar biriktirmek için, yıllık %4 getiriyle ayda yaklaşık {goal_mo} ayırın. Faiz olmasaydı ayda {goal_mo0} gerekirdi."
+  ],
+  "read": [
+   "Vade uzadıkça faiz sizin için daha çok çalışır.",
+   "3-5 yıldan kısa bir hedef için anaparayı kaybetme riski taşımayan bir araç (örneğin vadeli mevduat), paraya ihtiyaç duyduğunuz anda düşebilecek borsadan daha uygundur."
+  ],
+  "limits": [
+   "Faiz üzerindeki vergiler ve stopaj.",
+   "Enflasyon: gelecekteki parayla ifade edilen hedef daha az şey alır (enflasyon hesaplayıcısına bakın)."
+  ],
+  "faq": [
+   [
+    "Hedefime ulaşmak için ayda ne kadar biriktirmeliyim?",
+    "Eksik kalan tutarı kalan ay sayısına bölün, sonra faizin getireceğini çıkarın. Yıllık %4 ile 3 yılda 20.000 dolar biriktirmek ayda yaklaşık {goal_mo} gerektirir."
+   ]
+  ],
+  "related": ["ci", "fire", "inf", "mtg"]
+ }
+}

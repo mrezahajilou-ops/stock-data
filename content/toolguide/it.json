@@ -1,0 +1,304 @@
+{
+ "_how": "Come usare questo calcolatore",
+ "_formula": "La formula",
+ "_example": "Un esempio con i numeri",
+ "_read": "Come leggere il risultato",
+ "_limits": "Che cosa questo calcolatore non considera",
+ "_faq": "Domande frequenti",
+ "_related": "Calcolatori collegati",
+ "_home": "Home",
+ "_updated": "Aggiornato il {date} · Scritto e verificato dal team di analisi di Borsa Falco · I calcoli avvengono nel tuo browser: non salviamo nulla di ciò che inserisci.",
+ "sret": {
+  "how": [
+   "Inserisci il ticker di un’azione americana (per esempio AAPL o KO) e scegli la data in cui l’avresti comprata, fino a 10 anni fa.",
+   "Indica l’importo: un unico acquisto oppure una somma aggiunta ogni mese lungo il percorso.",
+   "Leggi il risultato con i dividendi reinvestiti e senza, il rendimento annuo composto (CAGR) e il calo massimo del periodo."
+  ],
+  "formula": "Rendimento totale = (valore finale − importo investito) ÷ importo investito<br>CAGR = (valore finale ÷ importo investito)<sup>1 ÷ anni</sup> − 1",
+  "formula_p": [
+   "Con i dividendi reinvestiti, ogni dividendo compra nuove azioni al prezzo di chiusura del mese, e i dividendi successivi vengono pagati su un numero di azioni più alto. Per questo, con il passare degli anni, la curva con il reinvestimento si allontana da quella del solo prezzo.",
+   "I prezzi sono chiusure mensili rettificate per i frazionamenti azionari: uno split 4 per 1 non compare quindi come un crollo del 75%. I dividendi sono stimati dal dividendo per azione di ciascun esercizio, diviso in quattro pagamenti trimestrali uguali."
+  ],
+  "example": [
+   "Prendiamo un’azione che in 10 anni passa da 50 a 75 dollari e paga un dividendo del 3% all’anno. Con il solo prezzo il guadagno è del 50%. Reinvestendo i dividendi compri circa il 3% di azioni in più ogni anno; dopo 10 anni ne possiedi all’incirca il 34% in più, e il guadagno totale si avvicina più al 100% che al 50%. Prova un ticker reale qui sopra per ottenere il numero esatto."
+  ],
+  "read": [
+   "<b>Rendimento totale</b>: tutto il guadagno sul tuo capitale, dividendi compresi.",
+   "<b>CAGR</b> (tasso di crescita annuo composto): il rendimento annuo costante che porterebbe dallo stesso punto di partenza allo stesso punto di arrivo. È il modo corretto per confrontare un risultato su 3 anni con uno su 10.",
+   "La distanza tra le due curve del grafico è il contributo dei dividendi."
+  ],
+  "limits": [
+   "Le tasse su dividendi e plusvalenze e le commissioni del broker.",
+   "Gli scorpori (spin-off) e i dividendi straordinari, che non sempre vengono conteggiati.",
+   "Il cambio euro/dollaro: i risultati sono in dollari, e il rendimento in euro cambia insieme al cambio.",
+   "I rendimenti passati non sono indicativi di quelli futuri."
+  ],
+  "faq": [
+   [
+    "Come si calcola il rendimento totale di un’azione con i dividendi reinvestiti?",
+    "Parti dalle azioni comprate, aggiungi quelle che ogni dividendo avrebbe permesso di comprare al prezzo del mese, moltiplica il totale finale per il prezzo attuale e confrontalo con la somma investita. Questo calcolatore lo fa mese per mese, fino a 10 anni."
+   ],
+   [
+    "Che differenza c’è tra rendimento totale e performance del prezzo?",
+    "La performance del prezzo misura solo la variazione della quotazione. Il rendimento totale aggiunge i dividendi, che per molte grandi società americane valgono da 1 a 4 punti percentuali all’anno."
+   ],
+   [
+    "Che cos’è il CAGR in Borsa?",
+    "Il tasso di crescita annuo composto: il rendimento annuo costante che trasforma l’importo iniziale in quello finale nello stesso numero di anni."
+   ],
+   [
+    "I prezzi sono rettificati per i frazionamenti azionari?",
+    "Sì. I prezzi sono rettificati: un frazionamento non compare come una perdita di valore."
+   ]
+  ],
+  "related": ["div", "ci", "avg", "inf"]
+ },
+ "div": {
+  "how": [
+   "Inserisci un ticker per caricare il prezzo e i dividendi degli ultimi 12 mesi, oppure scrivi tu il rendimento da dividendo.",
+   "Indica la somma investita o il numero di azioni che possiedi.",
+   "Leggi il reddito annuo, trimestrale e mensile, e attiva il reinvestimento per vedere come cresce negli anni."
+  ],
+  "formula": "Rendimento da dividendo = dividendo annuo per azione ÷ prezzo dell’azione<br>Reddito annuo = numero di azioni × dividendo annuo per azione = importo investito × rendimento da dividendo",
+  "example": [
+   "Coca-Cola (KO) quotava {div_px} il {div_asof} e negli ultimi 12 mesi ha pagato {div_dps} di dividendi per azione: un rendimento del {div_yld}.",
+   "Con 10.000 dollari si comprano circa {div_sh} azioni, che rendono circa {div_inc} all’anno, cioè in media circa {div_mo} al mese. Coca-Cola paga il dividendo ogni trimestre: il denaro arriva quindi in quattro rate."
+  ],
+  "read": [
+   "<b>Il rendimento</b> cambia con il prezzo: se il prezzo scende e il dividendo resta uguale, il rendimento sale.",
+   "<b>I dividendi degli ultimi 12 mesi</b> sono quelli effettivamente pagati dalla società; quelli dei prossimi 12 mesi possono essere diversi.",
+   "Per vivere di dividendi, confronta l’importo mensile con le tue spese mensili, dopo le tasse."
+  ],
+  "limits": [
+   "Le tasse: per un residente fiscale in Italia, gli Stati Uniti trattengono alla fonte il 15% del dividendo se hai consegnato al broker il modulo W-8BEN (convenzione Italia–USA; senza modulo il 30%). Su quanto resta, il cosiddetto netto frontiera, l’intermediario italiano applica poi l’imposta del 26%, senza credito per la ritenuta americana: con il W-8BEN il prelievo complessivo è di circa il 37,1%.",
+   "Il cambio euro/dollaro: i dividendi sono pagati in dollari e il loro valore in euro cambia con il cambio.",
+   "I tagli: una società può ridurre o sospendere il dividendo in qualsiasi momento.",
+   "Le oscillazioni del prezzo, che cambiano il valore del tuo investimento, non il tuo reddito."
+  ],
+  "faq": [
+   [
+    "Quanto investire per ricevere 1.000 dollari di dividendi al mese?",
+    "Dividi 12.000 dollari all’anno per il rendimento da dividendo. Al 3% servono 400.000 dollari, al 4% 300.000 dollari, prima delle tasse. Il calcolatore qui sopra fa il conto per qualsiasi rendimento o azione."
+   ],
+   [
+    "Come si calcola il reddito da dividendi?",
+    "Moltiplica il numero di azioni per il dividendo per azione. Per il dato annuo usa il dividendo annuo; per la media mensile dividilo per 12."
+   ],
+   [
+    "Tutte le azioni pagano dividendi mensili?",
+    "No. La maggior parte delle società americane paga ogni trimestre; alcuni fondi e REIT pagano ogni mese, altre società due volte l’anno, altre ancora non pagano affatto."
+   ],
+   [
+    "Qual è un buon rendimento da dividendo?",
+    "Le grandi società americane rendono in genere tra l’1% e il 4%. Un rendimento molto più alto può segnalare che il mercato si aspetta un taglio del dividendo; guarda anche il payout e i flussi di cassa."
+   ]
+  ],
+  "related": ["sret", "sy", "fire", "ci"]
+ },
+ "ci": {
+  "how": [
+   "Indica il capitale iniziale e la somma aggiunta ogni mese.",
+   "Indica il tasso di interesse annuo o il rendimento atteso, e il numero di anni.",
+   "Leggi il saldo finale, la parte che viene dai tuoi versamenti e quella che viene dagli interessi; il grafico le mostra entrambe, anno per anno."
+  ],
+  "formula": "Valore finale = C × (1 + r)<sup>n</sup> + V × ((1 + r)<sup>n</sup> − 1) ÷ r",
+  "formula_p": [
+   "C è il capitale iniziale, V il versamento mensile, r il tasso mensile (il tasso annuo ÷ 12) e n il numero di mesi. La prima parte fa crescere il capitale iniziale; la seconda aggiunge ogni versamento con gli interessi che produce fino alla fine."
+  ],
+  "example": [
+   "10.000 dollari iniziali più 500 dollari al mese, investiti al 7% annuo con capitalizzazione mensile per 20 anni, arrivano a circa {ci_fv}. Hai versato {ci_in}; gli interessi hanno aggiunto circa {ci_gain}, più dei tuoi stessi versamenti."
+  ],
+  "read": [
+   "Più lunga è la durata, più la parte degli interessi supera quella dei versamenti.",
+   "Piccole differenze di tasso fanno grandi differenze nell’arco di alcuni decenni: confronta il 5%, il 7% e il 9%.",
+   "Usa un tasso al netto dei costi: commissioni di gestione dell’1% all’anno si mangiano una buona parte della crescita in 30 anni."
+  ],
+  "limits": [
+   "L’inflazione: un saldo tra 20 anni comprerà meno della stessa somma oggi (vedi il calcolatore di inflazione).",
+   "Le tasse sugli interessi e sui guadagni: in Italia il 26% sulla maggior parte dei redditi finanziari, il 12,5% sugli interessi dei titoli di Stato.",
+   "I rendimenti reali non sono costanti; la Borsa ha anni di calo."
+  ],
+  "faq": [
+   [
+    "Come funziona l’interesse composto?",
+    "Ricevi interessi sui tuoi versamenti, ma anche sugli interessi già maturati. I guadagni di ogni periodo si sommano al saldo: il periodo successivo rende quindi su una base più grande."
+   ],
+   [
+    "Quanto rendono 500 dollari al mese per 20 anni?",
+    "Al 7% annuo con capitalizzazione mensile, circa 260.000 dollari con i soli versamenti; con 10.000 dollari iniziali, circa {ci_fv}."
+   ],
+   [
+    "Che cos’è la regola del 72?",
+    "Dividi 72 per il tasso annuo per stimare in quanti anni il tuo denaro raddoppia: all’8%, circa 9 anni."
+   ],
+   [
+    "Capitalizzazione mensile o annuale: che differenza fa?",
+    "Poca. A parità di tasso nominale, la capitalizzazione mensile rende un po’ più di quella annuale, e la differenza cresce con il tasso e con la durata."
+   ]
+  ],
+  "related": ["goal", "fire", "sret", "inf"]
+ },
+ "inf": {
+  "how": [
+   "Scegli un mese di partenza e un mese di arrivo.",
+   "Inserisci una somma espressa in euro del mese di partenza.",
+   "Leggi quanto vale quella somma in euro del mese di arrivo e l’inflazione accumulata nel periodo."
+  ],
+  "formula": "Valore rivalutato = somma × indice(mese di arrivo) ÷ indice(mese di partenza)",
+  "formula_p": [
+   "L’indice dei prezzi al consumo misura ogni mese il costo di un paniere medio di beni e servizi. Dal 1996 il calcolatore usa l’indice armonizzato dei prezzi al consumo (IPCA) dell’Italia pubblicato da Eurostat; per gli anni precedenti usa l’indice nazionale dei prezzi al consumo raccolto dall’OCSE, collegato all’IPCA nel primo mese della serie armonizzata."
+  ],
+  "read": [
+   "Se i tuoi risparmi o il tuo stipendio sono cresciuti meno di questo dato, hai perso potere d’acquisto.",
+   "Per il rendimento reale di un investimento, togli dal suo rendimento annuo l’inflazione dello stesso periodo."
+  ],
+  "limits": [
+   "Le tue spese: l’indice segue un paniere medio; casa, salute o istruzione possono aumentare più in fretta.",
+   "I mesi che l’istituto di statistica non ha ancora pubblicato.",
+   "Le somme in lire: prima del 2002 convertile in euro al cambio fisso di 1.936,27 lire per euro."
+  ],
+  "faq": [
+   [
+    "Come si calcola l’inflazione tra due date?",
+    "Dividi l’indice del mese di arrivo per quello del mese di partenza e togli 1. Per rivalutare una somma, moltiplicala per questo rapporto."
+   ],
+   [
+    "Quale indice usa questo calcolatore?",
+    "Dal 1996 l’indice armonizzato dei prezzi al consumo (IPCA) dell’Italia pubblicato da Eurostat, mese per mese. È vicino agli indici NIC e FOI dell’Istat, ma non identico; per aggiornare affitti e assegni di mantenimento si usa di norma il FOI."
+   ]
+  ],
+  "related": ["ci", "sret", "goal", "fire"]
+ },
+ "sy": {
+  "how": [
+   "Ordina la tabella per rendimento da dividendo, per riacquisti di azioni o per rendimento totale per l’azionista.",
+   "Filtra per settore per confrontare aziende dello stesso comparto.",
+   "Apri una società per vedere i suoi dividendi e riacquisti, anno per anno."
+  ],
+  "formula": "Rendimento per l’azionista = (dividendi pagati + somme spese per riacquistare azioni) ÷ capitalizzazione di Borsa",
+  "formula_p": [
+   "Dividendi e riacquisti vengono dal rendiconto finanziario dell’ultimo esercizio di ogni società, nei documenti depositati presso la SEC; la capitalizzazione usa l’ultimo prezzo."
+  ],
+  "read": [
+   "Una società può restituire denaro riacquistando le proprie azioni invece di pagare dividendi: il solo rendimento da dividendo può quindi lasciare fuori la parte più grande.",
+   "Un rendimento da riacquisti molto alto dopo un calo del prezzo può riguardare un solo anno; guarda più esercizi."
+  ],
+  "limits": [
+   "Le azioni assegnate ai dipendenti: i riacquisti sono l’importo lordo speso, quindi una società che riacquista soprattutto per compensare le azioni assegnate può mostrare un rendimento alto mentre il numero di azioni scende appena.",
+   "Il debito contratto per finanziare i riacquisti."
+  ],
+  "faq": [
+   [
+    "Che cos’è il rendimento per l’azionista (shareholder yield)?",
+    "Il denaro che una società ha restituito agli azionisti nell’ultimo esercizio, tra dividendi e riacquisti di azioni, diviso per la sua capitalizzazione di Borsa."
+   ],
+   [
+    "È meglio del rendimento da dividendo?",
+    "È più completo: molte società americane restituiscono più denaro con i riacquisti di azioni che con i dividendi."
+   ],
+   [
+    "Da dove vengono i dati?",
+    "Dal rendiconto finanziario dell’ultimo bilancio annuale (10-K) depositato presso la SEC e dall’ultimo prezzo dell’azione."
+   ]
+  ],
+  "related": ["div", "sret", "ci"]
+ },
+ "fire": {
+  "how": [
+   "Indica i tuoi risparmi attuali, quanto aggiungi ogni mese e il rendimento annuo atteso.",
+   "Indica le spese annue in pensione e il tasso di prelievo (4% di base).",
+   "Leggi il capitale necessario e l’età in cui i tuoi risparmi lo raggiungono."
+  ],
+  "formula": "Capitale necessario = spese annue ÷ tasso di prelievo",
+  "formula_p": [
+   "Con un tasso di prelievo del 4% servono 25 volte le spese annue. La regola del 4% viene dallo studio Trinity (1998), condotto su azioni e obbligazioni americane: prelevare il 4% il primo anno e poi adeguare quell’importo all’inflazione ha retto 30 anni nella maggior parte dei periodi storici."
+  ],
+  "example": [
+   "Spendere {fire_spend} all’anno con un tasso di prelievo del 4% richiede circa {fire_need} investiti."
+  ],
+  "read": [
+   "Un tasso più basso (dal 3 al 3,5%) lascia più margine per una pensione che duri oltre 30 anni.",
+   "Se inserisci le spese in denaro di oggi, usa un rendimento al netto dell’inflazione."
+  ],
+  "limits": [
+   "La pensione pubblica dell’INPS ed eventuali fondi pensione, che riducono quanto devono coprire i tuoi risparmi.",
+   "Le tasse sui rendimenti e sui prelievi.",
+   "I forti cali della Borsa nei primi anni di pensione, che pesano più di quelli successivi."
+  ],
+  "faq": [
+   [
+    "Di quanti soldi ho bisogno per andare in pensione?",
+    "Secondo la regola del 4%, di circa 25 volte le tue spese annue: {fire_need} per {fire_spend} all’anno."
+   ],
+   [
+    "Che cos’è la regola del 4%?",
+    "Una regola empirica: prelevare il 4% dei risparmi il primo anno di pensione e poi adeguare l’importo all’inflazione ogni anno. Storicamente ha retto 30 anni nella maggior parte dei periodi."
+   ],
+   [
+    "Che cosa vuol dire FIRE?",
+    "Financial Independence, Retire Early, cioè indipendenza finanziaria e pensione anticipata: risparmiare una grande parte del reddito perché gli investimenti coprano le spese anni prima dell’età della pensione."
+   ]
+  ],
+  "related": ["ci", "goal", "div", "inf"]
+ },
+ "avg": {
+  "how": [
+   "Inserisci ogni acquisto: numero di azioni e prezzo per azione. Aggiungi una riga per ogni acquisto.",
+   "Inserisci il ticker per caricare il prezzo attuale, oppure scrivilo tu.",
+   "Facoltativo: indica un prezzo a cui potresti comprare adesso e il prezzo medio che vuoi raggiungere, per sapere quante azioni comprare per abbassare il prezzo di carico."
+  ],
+  "formula": "Prezzo medio di carico (PMC) = costo totale ÷ numero totale di azioni = Σ(azioni × prezzo) ÷ Σ azioni",
+  "example": [
+   "Comprare 50 azioni a 182,40 dollari, 30 a 141,10 e 20 a 118,75 costa {avg_cost} per 100 azioni: un prezzo medio di carico di {avg_avg} per azione. La media semplice dei tre prezzi darebbe 147,42 dollari, un dato sbagliato perché le quantità comprate sono diverse ogni volta."
+  ],
+  "read": [
+   "Il tuo punto di pareggio è il prezzo medio di carico (prima delle commissioni).",
+   "Mediare al ribasso riduce il prezzo di carico, ma aggiunge denaro su una posizione in perdita: prima guarda perché è scesa.",
+   "La performance mostrata si riferisce al tuo costo totale, non al singolo acquisto."
+  ],
+  "limits": [
+   "Le commissioni del broker, che puoi aggiungere al prezzo di ogni acquisto.",
+   "Il fisco: nel regime amministrato (banche e broker italiani) la plusvalenza si calcola proprio con il costo medio ponderato, lo stesso calcolo di questo strumento; nel regime dichiarativo, tipico dei broker esteri, la legge usa invece il criterio LIFO."
+  ],
+  "faq": [
+   [
+    "Come si calcola il prezzo medio di carico (PMC) delle mie azioni?",
+    "Moltiplica il numero di azioni di ogni acquisto per il suo prezzo, somma gli importi e dividi per il numero totale di azioni."
+   ],
+   [
+    "Quante azioni devo comprare per abbassare il prezzo medio di carico?",
+    "Indica il prezzo a cui puoi comprare e il prezzo medio che vuoi raggiungere; il calcolatore ricava il numero così: (PMC obiettivo × azioni possedute − costo attuale) ÷ (prezzo di acquisto − PMC obiettivo)."
+   ]
+  ],
+  "related": ["cgt", "sret", "div"]
+ },
+ "goal": {
+  "how": [
+   "Indica la somma da raggiungere e la data entro cui vuoi arrivarci.",
+   "Indica quanto hai già messo da parte e il rendimento o tasso di interesse annuo.",
+   "Leggi quanto risparmiare ogni mese, oppure cambia modalità per vedere il tempo necessario con un versamento mensile fisso."
+  ],
+  "formula": "Risparmio mensile = (obiettivo − S × (1 + r)<sup>n</sup>) × r ÷ ((1 + r)<sup>n</sup> − 1)",
+  "formula_p": [
+   "S è quanto hai già risparmiato, r il tasso mensile e n il numero di mesi fino alla scadenza."
+  ],
+  "example": [
+   "Per mettere insieme 20.000 dollari in 3 anni partendo da zero, al 4% annuo, metti da parte circa {goal_mo} al mese. Senza interessi servirebbero {goal_mo0} al mese."
+  ],
+  "read": [
+   "Più lungo è l’orizzonte, più gli interessi lavorano per te.",
+   "Per un progetto a meno di 3-5 anni, un impiego senza rischio di perdere il capitale, come un conto deposito o titoli di Stato a breve scadenza (per esempio i BOT), è più adatto della Borsa, che può scendere proprio quando ti servono i soldi."
+  ],
+  "limits": [
+   "Le tasse sugli interessi.",
+   "L’inflazione: l’obiettivo espresso in denaro futuro comprerà meno (vedi il calcolatore di inflazione)."
+  ],
+  "faq": [
+   [
+    "Quanto risparmiare al mese per raggiungere il mio obiettivo?",
+    "Dividi quanto ti manca per i mesi che restano, poi togli ciò che renderanno gli interessi. Al 4% annuo, mettere insieme 20.000 dollari in 3 anni richiede circa {goal_mo} al mese."
+   ]
+  ],
+  "related": ["ci", "fire", "inf", "mtg"]
+ }
+}

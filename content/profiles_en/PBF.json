@@ -1,1 +1,36 @@
-{"t": "PBF", "what": "PBF Energy refines crude oil into petrol, diesel and jet fuel at six American refineries on the East and Gulf Coasts and in California, and holds a stake in a renewable diesel joint venture.", "customers": "Fuel distributors, airlines and wholesale buyers across the United States.", "money": [["Refining", "almost all of it", "petrol, diesel, jet fuel and other products"], ["Logistics", "the rest", "pipelines and terminals serving its refineries"]], "moat": "Refineries cannot be built in America any more: the permitting is effectively impossible, so existing capacity is a scarce asset whatever the margin cycle does.", "rivals": ["Valero|VLO", "Marathon Petroleum|MPC", "Phillips 66|PSX", "Delek US|DK"], "risks": ["Refining margins are volatile and set by the spread between crude and product prices", "A fire at the Martinez refinery in California cut output and cost money", "Revenue fell from $46.8B to $29.3B as crack spreads normalised"], "opportunities": ["2.7 times earnings and 2.0 times EBITDA: among the lowest valuations in American refining", "$2.6B of free cash flow against a $7.5B market value", "Analysts see about 36% upside, and no new American refining capacity is being built"], "watch": "Refining margins per barrel and the Martinez refinery's return to full rates.", "updated": "2026-11"}
+{
+ "t": "PBF",
+ "what": "PBF Energy, based in Parsippany, New Jersey, is one of the largest independent oil refiners in the United States: its six refineries in Delaware, New Jersey, Ohio, Louisiana and California turn crude oil into petrol, diesel, jet fuel and other products, and it owns half of St. Bernard Renewables, a renewable diesel plant in Louisiana, with Eni. In the third quarter of 2026 net income rose to $1.54 billion, or $12.54 a share, from $171.7 million a year earlier, as refining margins widened sharply amid tight supplies of refined products: the New York Harbor crack spread averaged nearly $65 a barrel, against about $26 a year earlier. The refineries processed about 924,000 barrels a day, the Martinez refinery in California, damaged by a fire in February 2025, has been running again since the second quarter, net debt fell by more than $1.2 billion in the quarter, leaving more cash than debt, and the quarterly dividend was raised by 18% to $0.325.",
+ "customers": "Fuel wholesalers and distributors, airlines and other buyers of unbranded petrol, diesel and jet fuel on the East Coast, in the Midwest, on the Gulf Coast and on the West Coast.",
+ "money": [
+  [
+   "Refining",
+   "almost all of it",
+   "petrol, diesel, jet fuel, asphalt and other products from six refineries"
+  ],
+  [
+   "Logistics",
+   "a small part",
+   "pipelines, terminals, rail and storage serving its refineries"
+  ]
+ ],
+ "moat": "Large, complex refineries that can process cheaper heavy crude, sites close to big fuel markets, and the fact that almost no new refineries are being built in the United States.",
+ "rivals": [
+  "Valero|VLO",
+  "Marathon Petroleum|MPC",
+  "Phillips 66|PSX",
+  "HF Sinclair|DINO"
+ ],
+ "risks": [
+  "Refining margins can fall as fast as they rose",
+  "Fires and outages at its refineries",
+  "Stricter fuel and climate rules in California"
+ ],
+ "opportunities": [
+  "Lower debt and more cash for shareholders",
+  "Higher throughput after the autumn maintenance work",
+  "Insurance payments for the Martinez fire"
+ ],
+ "watch": "Refining margins, throughput and the final insurance settlement for the Martinez fire.",
+ "updated": "2026-12"
+}

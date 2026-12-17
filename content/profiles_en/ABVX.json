@@ -1,1 +1,31 @@
-{"t": "ABVX", "what": "Abivax is a French biotechnology company developing obefazimod, an oral medicine for ulcerative colitis, an inflammatory disease of the colon. The drug works by raising levels of a small RNA molecule that dampens inflammation, a different mechanism from existing treatments.", "customers": "If approved, gastroenterologists treating inflammatory bowel disease, and the insurers and health systems who pay for these expensive medicines. Today the company has no commercial product.", "money": [["Grants and other income", "~100%", "Trailing revenue of about $5.4M is research funding and grants, not product sales. Abivax is a pre-commercial developer."]], "moat": "An oral medicine with a novel mechanism would be genuinely differentiated in a market dominated by injected biologics and by JAK inhibitors that carry safety warnings. Patients prefer pills, and the mechanism is protected by patents and years of proprietary research.", "rivals": ["AbbVie|ABBV", "Johnson & Johnson|JNJ", "Takeda|private", "Arena (Pfizer)|PFE"], "risks": ["The company lost about $394.9M in the trailing period and burned roughly $189.5M of free cash flow, with $607.1M of cash left.", "Everything depends on one drug in one indication. A regulatory setback or a disappointing trial would remove most of the company's value.", "Ulcerative colitis is an intensely competitive market with established biologics from very large pharmaceutical firms.", "Even with positive data, building a commercial launch in the US and Europe needs far more money than the company now has, which means dilution or a partnership on unfavourable terms.", "The twelve analysts average a $163.58 target against an $80.65 price. Such a wide gap reflects a binary outcome, not a measured forecast."], "opportunities": ["A convenient oral option with a clean safety profile could take substantial share from injected treatments.", "The same mechanism may apply to Crohn's disease and other inflammatory conditions, which would multiply the opportunity.", "Positive late-stage data in this field historically attracts acquisition interest from large pharmaceutical companies.", "The $607.1M cash balance and absence of debt fund the programme through the near term."], "watch": "Regulatory filings and the review timeline for obefazimod. For a company with one asset and no revenue, nothing else moves the value.", "updated": "2026-11"}
+{
+ "t": "ABVX",
+ "what": "Abivax, based in Paris, is a biotechnology company developing obefazimod, a once-daily pill for ulcerative colitis, a chronic inflammatory disease of the colon; the drug raises levels of a small RNA molecule, miR-124, that dampens inflammation, a mechanism different from the injected biologics and the pills used today. After two positive Phase 3 induction trials in 2025, the 44-week ABTECT maintenance trial in 580 patients showed in 2026 that about half of the patients on either dose were in clinical remission, against about one in ten on placebo, with no new safety signals. Abivax raised €807 million before costs in a share sale in July 2026, held €1.12 billion of cash and short-term investments at the end of September and said it remained on track to file for US approval by the end of 2026, with applications in other key markets planned for the second quarter of 2027 and results of its Crohn's disease trial expected in mid-2027. Its net loss for the first nine months of 2026 was €236 million.",
+ "customers": "If approved, gastroenterologists treating ulcerative colitis, and the insurers and health systems that pay for these medicines; Abivax has no product on the market yet.",
+ "money": [
+  [
+   "Grants and other income",
+   "all of its small revenue",
+   "research funding and grants; there are no product sales yet"
+  ]
+ ],
+ "moat": "A first-in-class oral drug with a new mechanism, long-term safety data from up to seven years of treatment and patents on its miR-124 platform.",
+ "rivals": [
+  "AbbVie (Rinvoq, Skyrizi)|ABBV",
+  "Eli Lilly (Omvoh)|LLY",
+  "Johnson & Johnson (Tremfya)|JNJ",
+  "Pfizer (Velsipity)|PFE"
+ ],
+ "risks": [
+  "The US approval decision",
+  "Strong competition from big pharmaceutical groups",
+  "The cost of launching a drug on its own"
+ ],
+ "opportunities": [
+  "Approval and launch in ulcerative colitis",
+  "Crohn's disease and combination treatments",
+  "Partnerships or interest from large drugmakers"
+ ],
+ "watch": "The US filing and its acceptance by the FDA, the Crohn's disease results and cash spending.",
+ "updated": "2026-12"
+}

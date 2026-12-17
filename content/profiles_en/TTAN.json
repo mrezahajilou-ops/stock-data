@@ -1,1 +1,41 @@
-{"t": "TTAN", "what": "ServiceTitan makes software for home and commercial trades: plumbers, electricians, roofers and HVAC contractors use it to schedule jobs, dispatch technicians, quote work, invoice and run marketing.", "customers": "Residential and commercial trade contractors in North America, on subscriptions plus payment fees.", "money": [["Subscription", "the larger part", "platform access by technician or office seat"], ["Usage and payments", "a growing part", "payment processing and financing on jobs booked in the platform"]], "moat": "A contractor runs the whole business in it: scheduling, pricing, payroll and payments. Leaving means rebuilding how the company operates, not just swapping an app.", "rivals": ["Jobber", "Housecall Pro", "FieldEdge", "Salesforce|CRM"], "risks": ["A $129M net loss, largely stock compensation after the 2024 listing", "7 times sales for a company that is not yet profitable", "Trade contractor demand follows home services spending, which follows the housing cycle"], "opportunities": ["$137M of free cash flow and $429M of cash against $51M of debt", "Revenue grew from $468M to $961M in three years", "Analysts see about 26% upside, and payments revenue grows faster than subscriptions at better economics"], "watch": "Net dollar retention and the share of revenue from payments.", "updated": "2026-11"}
+{
+ "t": "TTAN",
+ "what": "ServiceTitan, based in the Los Angeles area, makes software that runs businesses in the trades: plumbing, heating and air-conditioning, electrical, roofing and other contractors use it to book jobs, dispatch technicians, price and quote work, take payments, run marketing and track their finances, and its Max system adds AI agents that automate much of that work. In its fiscal third quarter to 31 October 2026 revenue rose 19% to $296.0 million, with platform revenue up 21% to $289.2 million, and the value of invoices that customers sent through the platform rose 17% to $25.3 billion. The GAAP net loss narrowed to $33.7 million from $39.5 million, adjusted operating income almost doubled to $39.9 million and free cash flow reached $54.6 million; about 500 contractor locations had enrolled in Max, and the company now expects nearly 800 by the end of its fiscal year in January and revenue of $1.152–$1.154 billion for the year.",
+ "customers": "Residential and commercial trade contractors, mostly in North America, from small firms to large multi-location companies, paying subscriptions plus fees for payments and other services.",
+ "money": [
+  [
+   "Subscriptions",
+   "about three quarters",
+   "software licences per technician or office user"
+  ],
+  [
+   "Usage",
+   "about a quarter",
+   "payments, financing, marketing and other services used through the platform"
+  ],
+  [
+   "Professional services",
+   "a small part",
+   "setup and training"
+  ]
+ ],
+ "moat": "Contractors run their whole business on it, from scheduling to payroll and payments, so switching means changing how the company works.",
+ "rivals": [
+  "Jobber",
+  "Housecall Pro",
+  "Salesforce (Field Service)|CRM",
+  "FieldEdge"
+ ],
+ "risks": [
+  "Continued losses under accounting rules",
+  "Slower spending on home services",
+  "Competition from cheaper software for small contractors"
+ ],
+ "opportunities": [
+  "The Max AI system and its paid add-ons",
+  "More revenue from payments and financing",
+  "Larger commercial and construction customers"
+ ],
+ "watch": "Growth in usage revenue, Max enrolments and the path to accounting profit.",
+ "updated": "2026-12"
+}

@@ -449,3 +449,23 @@ def list_facts(rows):
                 payers=sum(1 for x in rows if (_num((x.get('r') or {}).get('div_yield')) or 0) > 0),
                 score=med([_num(x.get('tot')) for x in rows]),
                 top_sec=top_sec, n_sec=len(sec))
+
+
+def earn_facts(q, nx=None):
+    """Numbers for the earnings-tab intro (BIG CHANGE phase 2b): q = the last reports, newest first, as the sites load
+    them (d, q, f = EPS expected, act = EPS reported, sur = surprise in %, rev, revly, rx = next-session move); nx = the
+    next report if dated. Numbers only."""
+    q = [x for x in (q or []) if x and x.get('act') is not None]
+    if not q:
+        return None
+    sur = [_num(x.get('sur')) for x in q if _num(x.get('sur')) is not None]
+    rg = [(x['rev'] / x['revly'] - 1) for x in q if _num(x.get('rev')) and _num(x.get('revly')) and x['revly'] > 0]
+    rx = [_num(x.get('rx')) for x in q if _num(x.get('rx')) is not None]
+    x0 = q[0]
+    return dict(kind='earnings', n=len(q), n_sur=len(sur), beats=sum(1 for s in sur if s > 0), misses=sum(1 for s in sur if s < 0),
+                last_d=str(x0.get('d') or '')[:10] or None, last_act=_num(x0.get('act')), last_f=_num(x0.get('f')),
+                last_sur=(_num(x0.get('sur')) / 100) if _num(x0.get('sur')) is not None else None,
+                last_rg=((x0['rev'] / x0['revly'] - 1) if (_num(x0.get('rev')) and _num(x0.get('revly')) and x0['revly'] > 0) else None),
+                last_rx=_num(x0.get('rx')), avg_rx=(sum(abs(r) for r in rx) / len(rx)) if rx else None,
+                big_rx=max(rx, key=abs) if rx else None, rg_up=sum(1 for g in rg if g > 0), n_rg=len(rg),
+                next_d=str((nx or {}).get('d') or '')[:10] or None)

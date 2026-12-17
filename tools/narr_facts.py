@@ -259,6 +259,8 @@ def tab_facts(d, kind, F=None, today=None):
         an = d.get('analyst') or {}
         tgt = _num(an.get('tgt'))
         T['n'] = an.get('nt') or an.get('n')
+        if not isinstance(T['n'], int) or T['n'] < 2:
+            T['n'] = None   # one analyst is not a consensus: no target sentence
         T['tgt'] = tgt
         T['up'] = (tgt / px - 1) if (tgt and px) else None
         T['lo'], T['hi'] = _num(an.get('tlo')), _num(an.get('thi'))

@@ -1,31 +1,48 @@
 {
  "t": "KARO",
- "what": "Karooooo runs Cartrack, a software platform for fleet management and vehicle tracking that turns vehicle and operational data into insights, sold as subscriptions mainly in South Africa, Asia, Europe and other markets.",
- "customers": "Businesses with vehicle fleets, and consumers for stolen vehicle recovery.",
+ "what": "Karooooo, based in Singapore, owns Cartrack, a software platform that connects vehicles and equipment to the cloud for tracking, fleet management, video safety, fuel and driver monitoring and stolen-vehicle recovery. It also owns most of Karooooo Logistics, a delivery business in South Africa. South Africa is its largest market.",
+ "customers": "Businesses that run fleets of trucks, vans, cars and equipment, from small firms to large companies, plus private car owners who subscribe to tracking and recovery services, mainly in South Africa, Asia, Europe and the Americas.",
  "money": [
   [
-   "Cartrack subscriptions",
-   "nearly all",
-   "Monthly software and tracking fees"
+   "Revenue",
+   "ZAR1.64 billion",
+   "Second quarter of fiscal 2027, up 22% (25% at constant currency)"
   ],
   [
-   "Revenue",
-   "$314 million",
-   "Fiscal year to February 2026, up from $248 million; net income $57 million"
+   "Operating profit",
+   "ZAR422 million",
+   "Second quarter of fiscal 2027, a record, up 19%"
+  ],
+  [
+   "Cartrack subscribers",
+   "2.9 million",
+   "August 31, 2026, up 18%"
   ]
  ],
- "moat": "A large subscriber base and in-house hardware and software.",
+ "moat": "Cartrack builds its own hardware and software and sells subscriptions, so most revenue repeats every month, and annual recurring revenue retention is about 95%. Switching a fleet to another provider means new devices and retraining, which keeps customers. Rivals such as Samsara are larger in the United States, and the rand’s swings affect reported figures.",
  "rivals": [
   "Samsara|IOT",
-  "Trimble|TRMB",
-  "Garmin|GRMN"
+  "Powerfleet|AIOT",
+  "Trimble|TRMB"
  ],
  "risks": [
-  "South African rand moves",
-  "Competition",
-  "Customer churn",
-  "Expansion costs"
+  "Most revenue is earned in South African rand, so a stronger or weaker rand moves reported results",
+  "Sales and marketing costs grew faster than revenue in recent quarters",
+  "Competition from larger fleet software companies in Europe and the Americas",
+  "Free cash flow was weaker in the first half; the company expects it to improve in the second half"
  ],
- "watch": "Subscriber growth, margins and international expansion.",
- "updated": "2026-12"
+ "opportunities": [
+  "A record 94,516 net subscriber additions for a second quarter",
+  "Cartrack subscription revenue growth at constant currency rose to 23% from 21% in the first quarter",
+  "Video safety products and the Cartrack Tag are bringing in new customers"
+ ],
+ "watch": "Whether subscriber additions keep growing and whether free cash flow improves in the second half of fiscal 2027 as the company expects.",
+ "updated": "2026-12",
+ "view": [
+  "Karooooo’s second quarter of fiscal 2027, which ended August 31, 2026, showed faster growth. Revenue rose 22% to ZAR1.64 billion, or 25% at constant currency. Cartrack subscription revenue increased 20% to ZAR1,415 million, or 23% at constant currency, up from 21% in the first quarter. Annual recurring revenue reached ZAR5,708 million, equal to about $354 million.",
+  "Operating profit rose 19% to a record ZAR422 million, and earnings per share rose 18% to ZAR9.28. Cartrack added a record 94,516 net subscribers in the quarter, bringing the total to 2,899,210, 18% more than a year earlier. Cash at the end of the quarter was ZAR649 million after ZAR752 million of dividends paid in July. Management kept its fiscal 2027 outlook.",
+  "Mid-December 2026 found the shares near $57.72, a market value of about $1.8 billion, or about 29.6 times trailing earnings and 20.4 times expected earnings. Enterprise value is also about $1.8 billion, or 20.6 times trailing EBITDA. The shares trade at about 5.2 times sales, 33.8 times free cash flow and 10.3 times book value, with a dividend yield of about 2.6%."
+ ],
+ "bull": "Subscriber growth keeps speeding up, margins hold and cash returns to shareholders continue.",
+ "bear": "A strong rand, higher sales costs and tougher competition slow growth."
 }

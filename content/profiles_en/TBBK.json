@@ -1,37 +1,48 @@
 {
  "t": "TBBK",
- "what": "The Bancorp is a financial holding company whose bank, The Bancorp Bank in Sioux Falls, South Dakota, focuses on fintech solutions: it issues prepaid and debit cards and provides banking services for fintech companies such as Chime, plus specialty lending such as vehicle fleet leasing, SBA loans and securities-backed lines of credit.",
- "customers": "Fintech companies and payment programs, plus specialty loan borrowers.",
+ "what": "The Bancorp is a financial holding company based in Wilmington, Delaware. Its bank issues prepaid, debit and credit cards and moves payments for fintech companies, and it lends through fintech partners and in specialty areas such as loans backed by securities or life insurance, vehicle fleet leases and small-business loans.",
+ "customers": "Fintech and payment companies that need a bank partner to issue cards and hold deposits, wealth managers whose clients borrow against investments, fleet operators that lease vehicles, and small businesses.",
  "money": [
   [
-   "Fintech solutions",
-   "large",
-   "Card issuing fees and low-cost deposits from partners"
+   "Net income",
+   "$62.8 million",
+   "Third quarter of 2026, up from $54.9 million"
   ],
   [
-   "Specialty lending",
-   "large",
-   "Fleet leasing, SBA and other loans"
+   "Diluted EPS",
+   "$1.53",
+   "Third quarter of 2026, up 29.7%"
   ],
   [
-   "Revenue",
-   "$704 million",
-   "Year 2025, up from $534 million in 2024; net income $228 million"
+   "Net interest margin",
+   "3.75%",
+   "Third quarter of 2026, down from 4.45%"
   ]
  ],
- "moat": "A leading bank partner for fintech card programs, which brings low-cost deposits.",
+ "moat": "The Bancorp is one of the main U.S. banks behind fintech cards and payment programmes, and these partners bring low-cost deposits and fee income that ordinary banks find hard to win. Its compliance systems and long partner list are hard to copy quickly. The edge depends on keeping regulators satisfied and holding on to its largest fintech partners.",
  "rivals": [
-  "Customers Bancorp|CUBI",
-  "Marqeta|MQ",
-  "Pathward|CASH",
+  "Pathward Financial|CASH",
+  "Green Dot|GDOT",
   "Coastal Financial|CCB"
  ],
  "risks": [
-  "Depends on a few large fintech partners",
-  "Banking regulation of fintech partnerships",
-  "Credit quality in real estate bridge loans",
-  "Interest rate changes"
+  "Net interest income fell 4.4% as more lending went to lower-yield fintech loans",
+  "The net interest margin narrowed to 3.75% from 4.45%",
+  "A legal settlement accrual and restructuring costs affected third-quarter GAAP results",
+  "Heavy reliance on a few large fintech partners"
  ],
- "watch": "Fintech fee growth, partner concentration, credit quality and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Total fintech fees rose 19.2% to $41.8 million",
+  "Average fintech loans rose 141.4% from a year earlier to $1.55 billion",
+  "The bank plans to spend about 100% of adjusted net income on buybacks from 2027 through the first quarter of 2028"
+ ],
+ "watch": "Whether fee growth keeps offsetting the lower margin and how much stock the company buys back in 2027.",
+ "updated": "2026-12",
+ "view": [
+  "The Bancorp reported third-quarter 2026 net income of $62.8 million, or $1.53 a diluted share, up 29.7% per share from $1.18 a year earlier. Excluding restructuring costs, a legal settlement accrual and certain tax benefits, adjusted net income rose 9.9% to $60.4 million, or $1.47 a share. The quarter’s return on equity was 36.0% and return on assets 2.51%.",
+  "Fintech activity drove the gain. Total fintech fees rose 19.2% to $41.8 million, and average fintech loans grew 141.4% to $1.55 billion. That shift lowered yields: net interest income fell 4.4% to $90.1 million and the net interest margin narrowed to 3.75% from 4.45%. The bank repurchased 822,229 shares for $50 million in the quarter, plans $200 million of buybacks for 2026 and targets about 100% of adjusted net income for repurchases from 2027 through the first quarter of 2028.",
+  "Mid-December 2026 found the shares near $44.77, a market value of about $1.8 billion, or about 7.9 times trailing earnings and 6.5 times expected earnings. The shares trade at about 2.6 times book value and 2.7 times revenue. As with other banks, EBITDA-based multiples say little, so they are left out. The Bancorp pays no dividend and returns capital through buybacks."
+ ],
+ "bull": "Fintech fees and loans keep growing, buybacks shrink the share count and earnings per share keep rising.",
+ "bear": "Margins keep narrowing, a large partner leaves or regulators tighten rules for fintech banks."
 }

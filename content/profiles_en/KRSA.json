@@ -1,37 +1,48 @@
 {
  "t": "KRSA",
- "what": "Korsana Biosciences, based in Waltham, Massachusetts, develops medicines for neurodegenerative diseases. Its lead program, KRSA-028, is an antibody against amyloid beta for Alzheimer's disease that uses the company's THETA brain-shuttle technology, which is designed to carry more antibody into the brain, lower the risk of brain swelling (ARIA) and allow small injections under the skin. Korsana became public in September 2026 through a reverse merger with Cyclerion Therapeutics, completed together with a private financing of about $380 million; its programs come from Paragon Therapeutics.",
- "customers": "No approved products; future patients with early Alzheimer's disease and the neurologists who treat them.",
+ "what": "Korsana Biosciences is a biotech company developing antibody drugs for neurodegenerative diseases. Its lead candidate, KRSA-028, is an anti-amyloid beta antibody for Alzheimer’s disease designed to cross the blood-brain barrier more easily. It became a public company in September 2026 through a reverse merger with Cyclerion Therapeutics.",
+ "customers": "There are no customers yet: KRSA-028 is still in preclinical testing. If it is ever approved, the buyers would be neurologists, hospitals and health insurers treating people with Alzheimer’s disease.",
  "money": [
   [
-   "Revenue",
-   "none",
-   "Development-stage company"
+   "Net loss",
+   "$46.4 million",
+   "Third quarter of 2026, including $15.2 million of stock-based compensation"
   ],
   [
-   "Private financing",
-   "about $380 million",
-   "Completed with the Cyclerion merger in September 2026"
+   "Research and development",
+   "$42.1 million",
+   "Third quarter of 2026"
+  ],
+  [
+   "Cash",
+   "$456.2 million",
+   "September 30, 2026, which the company says lasts into 2029"
   ]
  ],
- "moat": "A brain-shuttle technology that could make its antibodies more effective and easier to give, plus a strong cash position.",
+ "moat": "Korsana’s possible edge is its brain-shuttle design, which aims to get more antibody into the brain than older amyloid drugs, perhaps at lower doses and with fewer side effects. A large cash balance funds the programme into 2029. The edge is unproven: the antibody has not yet been tested in people, and much larger drug makers already sell or develop amyloid antibodies.",
  "rivals": [
-  "Eli Lilly (Kisunla)|LLY",
-  "Biogen (Leqembi)|BIIB",
-  "Roche (trontinemab)",
+  "Eli Lilly|LLY",
+  "Biogen|BIIB",
   "Denali Therapeutics|DNLI"
  ],
  "risks": [
-  "KRSA-028 has not yet been tested in patients",
-  "Competition from large drugmakers with approved Alzheimer antibodies",
-  "A high market value for an early-stage program",
-  "Clinical risk"
+  "KRSA-028 has not yet been tested in humans, and preclinical results often fail to carry over",
+  "Larger rivals already sell approved amyloid antibodies and are working on their own brain-shuttle versions",
+  "The company has a single named programme, so one setback would hit the whole business",
+  "Losses will rise as clinical trials start, and new share sales could dilute holders"
  ],
  "opportunities": [
-  "First data from studies in people",
-  "More brain-shuttle programs for other diseases",
-  "A partnership with a large drugmaker"
+  "The $380 million private placement and about $456 million of cash fund operations into 2029",
+  "KRSA-028 preclinical data were accepted for a poster at the CTAD 2026 Alzheimer’s conference",
+  "Phase 1 data in healthy volunteers are expected in mid-2027"
  ],
- "watch": "Start of the first human study, early data and cash use.",
- "updated": "2026-12"
+ "watch": "When KRSA-028 starts human testing and what the healthy-volunteer data show in mid-2027.",
+ "updated": "2026-12",
+ "view": [
+  "Korsana Biosciences completed its reverse merger with Cyclerion Therapeutics in September 2026 and raised $380 million in a private placement at the same time, which gave it about $456.2 million of cash at the end of September. The company says that money should fund operations into 2029. The listed shares went through a one-for-seven reverse split on September 9, 2026.",
+  "The third quarter showed a net loss of $46.4 million, including $15.2 million of non-cash stock-based compensation. Research and development spending was $42.1 million and general and administrative costs $6.1 million. KRSA-028 is still preclinical; Korsana expects Phase 1 data in healthy volunteers in mid-2027 and interim proof-of-concept data in Alzheimer’s patients by the end of 2027 or early 2028.",
+  "Mid-December 2026 found the shares near $42.20, a market value of about $1.9 billion. Korsana has no product sales and a loss, so P/E and price-to-sales ratios have no meaning here. Because cash is large, enterprise value is only about $1.5 billion, the price the market puts on the pipeline itself. The shares trade at about 4.9 times book value, and there is no dividend."
+ ],
+ "bull": "KRSA-028 enters the clinic on schedule, early data show good brain uptake and safety, and the cash lasts until key results.",
+ "bear": "Human data disappoint, larger rivals reach the market first and spending forces new share sales."
 }

@@ -1,36 +1,48 @@
 {
  "t": "FLOC",
- "what": "Flowco Holdings provides production equipment and services for oil and gas wells: artificial lift systems such as gas lift and plunger lift, and vapor recovery units that capture natural gas emissions. It went public in 2025.",
- "customers": "Oil and gas producers in US shale basins.",
+ "what": "Flowco provides equipment and services that keep oil and gas wells producing: gas lift and plunger lift systems, rod lift, vapour recovery units that capture gas that would otherwise be released, and related surface equipment. It reports two segments, Production Solutions and Natural Gas Technologies, and bought Lifting Solutions in October 2026.",
+ "customers": "Oil and gas producers, mostly in U.S. shale basins such as the Permian, that rent or buy artificial lift and emissions equipment to raise output from existing wells.",
  "money": [
   [
-   "Production solutions",
-   "large",
-   "Artificial lift equipment and services"
-  ],
-  [
-   "Natural gas technologies",
-   "large",
-   "Vapor recovery and gas systems rentals"
-  ],
-  [
    "Revenue",
-   "$760 million",
-   "Year 2025, up from $535 million in 2024; net income $41 million"
+   "$258.6 million",
+   "Third quarter of 2026, up 46.2%"
+  ],
+  [
+   "Net income",
+   "$40.7 million",
+   "Third quarter of 2026"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$103.9 million",
+   "Third quarter of 2026, a margin of 40.2%"
   ]
  ],
- "moat": "A large rental fleet and service network for production equipment.",
+ "moat": "Shale wells lose pressure quickly, so lifting equipment is needed for most of a well’s life, and Flowco’s large rental fleet earns recurring income. Its vapour recovery business also helps producers meet emissions rules. The edge is moderate, because larger oilfield service firms sell competing lift systems and customer spending follows oil and gas prices.",
  "rivals": [
-  "SLB (ChampionX)|SLB",
+  "SLB|SLB",
   "Dover|DOV",
-  "DNOW|DNOW"
+  "Archrock|AROC"
  ],
  "risks": [
-  "Oil and gas activity",
-  "Customer concentration",
-  "Equipment costs",
-  "Competition"
+  "About $9 million of third-quarter revenue came from a one-time early equipment return",
+  "Fourth-quarter adjusted EBITDA guidance of $93 million to $99 million is below the third quarter",
+  "Adjusted EBITDA margin fell to 40.2% from 43.4% a year earlier",
+  "Lower oil prices would slow producers’ spending"
  ],
- "watch": "Rental fleet growth, margins and free cash flow.",
- "updated": "2026-12"
+ "opportunities": [
+  "Free cash flow was about $72 million in the third quarter, roughly 70% of adjusted EBITDA",
+  "The Lifting Solutions purchase adds a full quarter of revenue from the fourth quarter",
+  "Production Solutions revenue rose 4.5% from the second quarter on higher surface equipment sales"
+ ],
+ "watch": "Whether rental demand holds after the one-time return and how Lifting Solutions adds to results.",
+ "updated": "2026-12",
+ "view": [
+  "Flowco’s third quarter of 2026 brought record results. Revenue rose 46.2% to $258.6 million, net income was $40.7 million and adjusted net income $48.0 million. Adjusted EBITDA reached $103.9 million, above the top of the company’s own guidance, with a margin of 40.2%. About $9 million of revenue came early because a major customer returned high-pressure gas lift equipment before its contract ended.",
+  "Cash generation was strong: operating cash flow was about $103 million and capital spending $31 million, leaving roughly $72 million of free cash flow. In early October Flowco completed the purchase of Lifting Solutions. Even with that business included, fourth-quarter adjusted EBITDA guidance is $93 million to $99 million, lower than the third quarter, because of seasonal factors and the absence of the one-time revenue.",
+  "Mid-December 2026 found the shares near $21.11, a market value of about $1.9 billion, or about 15.9 times trailing earnings and 13.6 times expected earnings. Including about $0.4 billion of debt, enterprise value is about $2.2 billion, or 6.2 times trailing EBITDA. The shares trade at about 2.1 times sales, 8.0 times free cash flow and 3.5 times book value, with a dividend yield of about 1.7%."
+ ],
+ "bull": "Lifting Solutions adds growth, rental demand holds and strong cash flow continues.",
+ "bear": "Producers cut spending, rental units sit idle and margins keep slipping."
 }

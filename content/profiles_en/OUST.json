@@ -1,37 +1,48 @@
 {
  "t": "OUST",
- "what": "Ouster makes digital lidar sensors and perception software that let machines see in 3D, used in industrial automation, robotics, smart infrastructure such as traffic systems, and vehicles.",
- "customers": "Industrial, robotics, smart city and automotive companies.",
+ "what": "Ouster makes digital lidar sensors and, since buying Stereolabs, stereo depth cameras, together with the perception software and compute that turn their data into a picture of the surroundings. Its sensors guide robots, warehouse and farm machines, delivery vehicles, traffic systems and security installations.",
+ "customers": "Makers of robots, autonomous trucks and industrial machines, warehouse and logistics operators, farm-equipment makers, city and highway agencies that monitor traffic, and security integrators; the company also collects patent royalties from other lidar makers.",
  "money": [
   [
-   "Sensors",
-   "nearly all",
-   "Digital lidar sensors"
-  ],
-  [
-   "Software",
-   "small",
-   "Perception software"
-  ],
-  [
    "Revenue",
-   "$169 million",
-   "Year 2025, up from $111 million in 2024; net loss $60 million"
+   "$59.3 million",
+   "Third quarter of 2026, up 50% from a year earlier"
+  ],
+  [
+   "Net loss",
+   "$14.2 million",
+   "Third quarter of 2026, narrower than $21.7 million"
+  ],
+  [
+   "Cash and short-term investments",
+   "$421 million",
+   "September 30, 2026, including restricted cash"
   ]
  ],
- "moat": "Digital lidar technology and patents, plus a broad customer base outside autos.",
+ "moat": "Ouster’s lidar is built on its own digital chips, which lets it lower costs as volumes rise, and its new Rev8 line adds native colour to lidar data. Owning both lidar and Stereolabs cameras lets it sell one sensing platform instead of a single part, and its patents now bring in royalty income. The edge is still being tested, because several Chinese and U.S. makers sell competing sensors and prices in the industry keep falling.",
  "rivals": [
   "Hesai|HSAI",
-  "Innoviz|INVZ",
-  "Luminar",
-  "Mobileye|MBLY"
+  "Aeva Technologies|AEVA",
+  "Innoviz|INVZ"
  ],
  "risks": [
-  "Price competition from Chinese lidar makers",
-  "Still loss-making",
-  "Customer adoption speed",
-  "Tariffs and supply chains"
+  "The company still loses money: the net loss was $49.7 million in the first nine months of 2026",
+  "GAAP gross margin fell to 43% from 49% in the second quarter",
+  "Chinese lidar makers compete hard on price",
+  "Rev8 is still in its first production ramp, and delivery delays would hold back sales"
  ],
- "watch": "Revenue growth, gross margin, new customers and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "Product revenue has grown for 15 straight quarters",
+  "Stereolabs camera shipments set a record on demand from robot makers",
+  "Patent royalties added $3.3 million in the third quarter, against almost nothing a year earlier"
+ ],
+ "watch": "Whether fourth-quarter revenue lands in the guided $61 million to $64 million range and how quickly Rev8 deliveries rise in 2027.",
+ "updated": "2026-12",
+ "view": [
+  "Ouster reported third-quarter 2026 revenue of $59.3 million, up 50% from a year earlier and 9% from the second quarter. Product revenue rose 42% to $56.0 million, and patent royalties added $3.3 million. The company shipped more than 27,000 sensors, of which lidar made up about 27%, because Stereolabs cameras had a record quarter on demand from robotics customers.",
+  "Losses kept shrinking. The net loss narrowed to $14.2 million from $21.7 million, and the adjusted EBITDA loss improved to $3.4 million from $8.4 million. GAAP gross margin was 43%, against 42% a year earlier but down from 49% in the second quarter. Ouster ended September with $421 million of cash and short-term investments and guided fourth-quarter revenue to $61 million to $64 million, including about $3 million of royalties.",
+  "Mid-December 2026 found the shares near $26.35, a market value of about $1.9 billion. Trailing results show a loss, so there is no meaningful P/E, and expected earnings are so close to zero that the forward multiple is above 300. Net of cash, enterprise value is about $1.5 billion. The shares trade at about 8.6 times sales and 3.4 times book value, and the company pays no dividend."
+ ],
+ "bull": "Rev8 deliveries speed up, camera and lidar sales keep growing and the company reaches steady profits.",
+ "bear": "Price competition squeezes margins, Rev8 ramps slowly and losses keep using up cash."
 }

@@ -1,32 +1,48 @@
 {
  "t": "GFR",
- "what": "Greenfire Resources produces oil from the oil sands in Alberta, Canada, using steam-assisted gravity drainage (SAGD) at its Hangingstone projects. Waterous Energy Fund, which also controls Strathcona Resources, became its controlling shareholder in 2025.",
- "customers": "Oil marketers and refiners buying heavy oil (bitumen blend).",
+ "what": "Greenfire Resources produces bitumen from oil sands in the Athabasca region of Alberta using steam-assisted gravity drainage. It owns 75% of the Hangingstone Expansion project and all of the Hangingstone Demonstration project, and in August 2026 it bought Connacher’s oil-sands assets, which roughly doubled its output.",
+ "customers": "Refiners and oil marketers in Canada and the United States that buy blended Western Canadian Select heavy crude; Greenfire sells its bitumen mixed with diluent.",
  "money": [
   [
-   "Oil sands production",
-   "all",
-   "Bitumen blend sales"
+   "Oil sales",
+   "C$305.3 million",
+   "Third quarter of 2026, up from C$141.1 million"
   ],
   [
-   "Revenue",
-   "$427 million",
-   "Year 2025, down from $550 million in 2024; net income $35 million"
+   "Net loss",
+   "C$21.0 million",
+   "Third quarter of 2026, wider than C$8.8 million"
+  ],
+  [
+   "Bitumen production",
+   "27,166 barrels a day",
+   "Third quarter of 2026, double the second quarter"
   ]
  ],
- "moat": "Long-life oil sands reserves.",
+ "moat": "Oil-sands projects hold decades of reserves and do not need the constant new drilling that shale wells do, and the plants, steam generators and permits are costly to replace. The edge is limited, though: Greenfire is a small producer, its heavy crude sells at a discount to WTI, and its profits follow oil prices.",
  "rivals": [
-  "Cenovus|CVE",
-  "Suncor|SU",
-  "Canadian Natural|CNQ",
-  "Strathcona Resources"
+  "Cenovus Energy|CVE",
+  "Suncor Energy|SU",
+  "Imperial Oil|IMO"
  ],
  "risks": [
-  "Oil prices and heavy oil discounts",
-  "Debt",
-  "Operational outages",
-  "Carbon pricing in Canada"
+  "Results swing with oil prices and the price gap for Western Canadian heavy crude",
+  "Hedging cost C$36.9 million in realized losses in the third quarter",
+  "Debt of about C$423 million after the Connacher deal",
+  "Adding Connacher brings integration work and higher operating costs"
  ],
- "watch": "Production, costs, debt and plans under its new controlling owner.",
- "updated": "2026-12"
+ "opportunities": [
+  "Pad 7 at the Expansion Asset reached first oil in November 2026 and should ramp through the third quarter of 2027",
+  "The company has drilled 26 well pairs on three new pads and targets full plant capacity of about 26,000 barrels a day by 2028",
+  "Cash from operating activities rose to C$85.4 million from C$48.8 million"
+ ],
+ "watch": "How fast the new Expansion pads ramp up and how the Connacher assets perform in their first full quarters.",
+ "updated": "2026-12",
+ "view": [
+  "Greenfire Resources’ third quarter of 2026 was shaped by the Connacher acquisition, completed on August 5. Bitumen production averaged 27,166 barrels a day, double the second quarter, also helped by the Expansion Asset, where output rose 24% to 9,664 barrels a day after a planned turnaround ended. Oil sales climbed to C$305.3 million from C$141.1 million a year earlier and C$179.4 million in the second quarter.",
+  "Profits did not keep pace. Royalties rose to C$35.2 million, diluent costs to C$104.8 million and realized hedging losses reached C$36.9 million, so Greenfire reported a net loss of C$21.0 million against C$8.8 million a year earlier. Cash from operating activities rose to C$85.4 million, and adjusted free cash flow was C$8.6 million after C$40.6 million of capital spending. Pad 7 at the Expansion Asset reached first oil in November.",
+  "Mid-December 2026 found the shares near $7.54, a market value of about $1.8 billion. Trailing results show a loss, so there is no meaningful P/E; on expected earnings the multiple is about 14.6. Including debt, enterprise value is about $2.2 billion. Trailing sales and EBITDA include less than two months of Connacher, so those multiples are left out. The shares trade at about 1.4 times book value, and there is no dividend."
+ ],
+ "bull": "The new pads and Connacher lift output, heavy oil prices hold and cash flow pays down debt.",
+ "bear": "Oil prices fall, the heavy-oil discount widens and integration costs keep results in the red."
 }

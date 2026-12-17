@@ -1,37 +1,48 @@
 {
  "t": "RARE",
- "what": "Ultragenyx Pharmaceutical develops and sells treatments for rare and ultra-rare genetic diseases. Its products include Crysvita for XLH, Mepsevii, Dojolvi, Evkeeza and the gene therapy Fayuvi (UX111), approved in September 2026. Its antibody setrusumab failed its main goal in two Phase 3 trials in osteogenesis imperfecta in December 2025.",
- "customers": "Specialists and patients with rare genetic diseases worldwide.",
+ "what": "Ultragenyx develops and sells medicines for rare and ultra-rare genetic diseases. Its products include CRYSVITA for X-linked hypophosphatemia, DOJOLVI for long-chain fatty acid oxidation disorders, MEPSEVII, EVKEEZA outside the U.S., and two gene therapies approved in 2026, GENGLYCOS and FAYUVI.",
+ "customers": "Hospitals, specialty pharmacies and governments that pay for treatment of patients with rare genetic diseases, and partner Kyowa Kirin, which shares CRYSVITA revenue and pays royalties.",
  "money": [
   [
-   "Crysvita",
-   "the largest part",
-   "XLH treatment, shared with Kyowa Kirin"
+   "Total revenue",
+   "$173 million",
+   "Third quarter of 2026, up from $160 million"
   ],
   [
-   "Other products",
-   "smaller, growing",
-   "Dojolvi, Mepsevii, Evkeeza and the new gene therapy Fayuvi"
+   "CRYSVITA revenue",
+   "$109 million",
+   "Third quarter of 2026"
+  ],
+  [
+   "Net loss",
+   "$118 million",
+   "Third quarter of 2026, narrower than $180 million"
   ]
  ],
- "moat": "Expertise in rare disease development and a global commercial network for small patient groups.",
+ "moat": "Rare-disease drugs face few rivals because each disease has small patient numbers, and Ultragenyx has built specialist sales teams and doctor relationships around them. Its gene therapy manufacturing is hard to copy. The edge is limited by its spending: the company has lost money every year and depends on CRYSVITA for most of its revenue.",
  "rivals": [
-  "BioMarin|BMRN",
-  "Sarepta|SRPT",
-  "Alnylam|ALNY",
-  "Amgen|AMGN"
+  "BioMarin Pharmaceutical|BMRN",
+  "Sarepta Therapeutics|SRPT",
+  "Ascendis Pharma|ASND"
  ],
  "risks": [
-  "Large losses",
-  "Gene therapy launches and manufacturing",
-  "The setrusumab failure removed a large expected product",
-  "Pricing for rare disease drugs"
+  "Losses continue: the net loss was $395 million in the first nine months of 2026",
+  "Book equity is negative",
+  "Revenue missed analysts’ estimates in the third quarter, and full-year guidance needs a large fourth quarter",
+  "Gene therapy launches are slow and costly"
  ],
- "watch": "Product sales, the Fayuvi launch, the Angelman syndrome trial and cash.",
- "updated": "2026-12",
  "opportunities": [
-  "The launch of Fayuvi, its first gene therapy, approved in September 2026",
-  "A Phase 3 program in Angelman syndrome",
-  "Cost cuts announced after the setrusumab results"
- ]
+  "The FDA approved GENGLYCOS and FAYUVI, the company’s first gene therapies, in the third quarter",
+  "Two priority review vouchers are under agreement for a combined $413 million",
+  "Planned cuts aim to halve 2027 research spending from 2025 levels"
+ ],
+ "watch": "Whether 2026 revenue reaches the reaffirmed $730 million to $760 million and whether the company reports a full-year GAAP profit in 2027 as it plans.",
+ "updated": "2026-12",
+ "view": [
+  "Ultragenyx reported third-quarter 2026 revenue of $173 million, up 8% from $160 million a year earlier but below analysts’ estimates. Product sales rose to $105 million and royalty revenue to $68 million; CRYSVITA brought in $109 million and DOJOLVI $30 million. The net loss narrowed to $118 million, or $1.16 a share, from $180 million, as operating expenses fell to $283 million from $331 million.",
+  "The quarter also changed the company’s shape. The FDA approved GENGLYCOS and FAYUVI, its first two gene therapies, and Ultragenyx agreed to sell two priority review vouchers for a combined $413 million. It announced substantial cuts in staff and spending, expecting 2027 research costs below $350 million, at least 50% under 2025, and SG&A below $375 million. It reaffirmed 2026 revenue guidance of $730 million to $760 million, excluding the new launches, and its goal of GAAP profitability in 2027.",
+  "Mid-December 2026 found the shares near $18.55, a market value of about $1.9 billion. Trailing results show a loss, so there is no meaningful P/E; on the earnings analysts expect for 2027 the multiple is about 13.9. Enterprise value is about $1.7 billion, or about 2.6 times sales. Book equity is negative, so there is no meaningful price-to-book ratio, and the company pays no dividend."
+ ],
+ "bull": "Cost cuts and voucher sales bring profits in 2027 while the gene therapies and CRYSVITA keep growing.",
+ "bear": "Revenue misses guidance, launches stall and losses continue into 2027."
 }

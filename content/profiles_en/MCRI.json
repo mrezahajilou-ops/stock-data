@@ -1,37 +1,48 @@
 {
  "t": "MCRI",
- "what": "Monarch Casino & Resort owns and runs two casino resorts: Atlantis Casino Resort Spa in Reno, Nevada, and Monarch Casino Resort Spa in Black Hawk, Colorado.",
- "customers": "Casino guests and hotel visitors, mostly from the region.",
+ "what": "Monarch Casino & Resort owns and runs two casino resorts: the Atlantis Casino Resort Spa in Reno, Nevada, and the Monarch Casino Resort Spa in Black Hawk, Colorado. Both combine a casino with a hotel, restaurants, a spa and event space.",
+ "customers": "Local and regional gamblers, hotel guests and tourists in the Reno and Denver areas, and groups booking meetings and events.",
  "money": [
   [
-   "Casino",
-   "the largest part",
-   "Slot and table game revenue"
+   "Net revenue",
+   "$146.3 million",
+   "Third quarter of 2026, a record, up 2.4%"
   ],
   [
-   "Hotel, food and beverage",
-   "large",
-   "Rooms, restaurants and spa"
+   "Net income",
+   "$32.0 million",
+   "Third quarter of 2026, up 1.4%"
   ],
   [
-   "Revenue",
-   "$545 million",
-   "Year 2025, up from $522 million in 2024; net income $101 million"
+   "Adjusted EBITDA margin",
+   "38.3%",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "High-quality properties in limited-license markets and a debt-free balance sheet.",
+ "moat": "Casino licences in Nevada and Colorado are limited, and Monarch’s two properties are among the best-kept in their markets, which brings steady visits. It owns its real estate and has no borrowings on its credit line. The edge is narrow by geography: two properties mean results depend on two local economies and on competition in Reno and Black Hawk.",
  "rivals": [
   "Boyd Gaming|BYD",
   "Red Rock Resorts|RRR",
-  "Caesars|CZR",
-  "Golden Entertainment"
+  "Caesars Entertainment|CZR"
  ],
  "risks": [
-  "Depends on only two properties",
-  "Regional economic conditions",
-  "Competition in Black Hawk",
-  "Gaming taxes"
+  "All income comes from two properties in two markets",
+  "SG&A rose to 19.8% of revenue from 19.3% on higher legal and employee costs",
+  "Earnings per share fell short of analysts’ estimates in the third quarter",
+  "A slowdown in consumer spending would hit gaming and hotel revenue"
  ],
- "watch": "Black Hawk revenue, margins, buybacks and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Third-quarter net revenue and adjusted EBITDA were records",
+  "Bought back 300,859 shares for $37 million in the third quarter",
+  "Management says it is studying acquisitions, backed by $137.4 million of cash and no borrowings"
+ ],
+ "watch": "Whether Monarch keeps growing revenue at its two properties and whether it announces an acquisition.",
+ "updated": "2026-12",
+ "view": [
+  "Monarch Casino & Resort reported record third-quarter 2026 net revenue of $146.3 million, up 2.4% from $142.8 million a year earlier. Casino revenue rose 3.4% on more visits and higher gaming volume, food and beverage revenue 1.3% and hotel revenue 0.9%, with occupancy at 89.8%. Net income rose 1.4% to $32.0 million, and diluted earnings per share rose 4.1% to $1.76, helped by a smaller share count.",
+  "Adjusted EBITDA rose 2.1% to about $56 million, a record, with a margin of 38.3%. The company bought 300,859 of its own shares for $37 million and paid $5.3 million in dividends in the quarter, and declared another 30-cent dividend payable on December 15. It ended September with $137.4 million of cash, no borrowings on its credit facility, and 670,644 shares left under its buyback authorization.",
+  "Mid-December 2026 found the shares near $103.70, a market value of about $1.8 billion, or about 16.4 times trailing earnings and 15.1 times expected earnings. Because cash exceeds debt, enterprise value is lower, about $1.7 billion, or 8.9 times trailing EBITDA. The shares trade at about 3.2 times sales, 12.8 times free cash flow and 3.2 times book value, with a dividend yield of about 1.1%."
+ ],
+ "bull": "Both properties keep growing, buybacks continue and a well-priced acquisition adds earnings.",
+ "bear": "Local competition rises, costs climb and consumer spending on gaming weakens."
 }

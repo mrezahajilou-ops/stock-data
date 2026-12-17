@@ -1,36 +1,48 @@
 {
  "t": "ARHS",
- "what": "Arhaus is a premium home furnishings brand founded in 1986 by John Reed and his father. It designs and sources furniture, lighting, rugs and décor from artisans and vendors worldwide, makes much of its upholstery in the US, and sells through its own showrooms, catalogs and website.",
- "customers": "Affluent households, plus interior designers.",
+ "what": "Arhaus is a U.S. retailer of premium home furnishings, including sofas, tables, beds, lighting and rugs, much of it handmade by artisans. It sells through its own showrooms, its catalogue and its website, and offers in-home design services.",
+ "customers": "Affluent households furnishing or redecorating their homes, and interior designers who order for clients; customers often pay deposits on custom pieces that are delivered later.",
  "money": [
   [
-   "Showrooms",
-   "majority",
-   "Sales in its own showrooms across the US"
+   "Net revenue",
+   "$368.1 million",
+   "Third quarter of 2026, up 6.8%"
   ],
   [
-   "E-commerce and catalog",
-   "rest",
-   "Online and catalog orders"
+   "Net income",
+   "$7.8 million",
+   "Third quarter of 2026, down 36%"
   ],
   [
-   "Revenue",
-   "$1.38 billion",
-   "2025; net income $67 million"
+   "Comparable written sales",
+   "+13.9%",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "Distinctive, artisan-made product line sold only through its own stores, which supports pricing.",
+ "moat": "Arhaus sells its own designs, so shoppers cannot find the same pieces elsewhere, and its large showrooms and design service build loyal, high-spending customers. The edge is moderate: furniture is a cyclical purchase, and RH and Williams-Sonoma’s Pottery Barn chase the same buyers.",
  "rivals": [
   "RH|RH",
   "Williams-Sonoma|WSM",
   "Ethan Allen|ETD"
  ],
  "risks": [
-  "Weak housing market reducing furniture demand",
-  "Tariffs on imported goods",
-  "Cost of opening new showrooms",
-  "Competition in premium home goods"
+  "SG&A costs rose 14.8% in the third quarter, faster than sales",
+  "Net income fell 36% even as revenue grew",
+  "Furniture spending drops when housing turnover and confidence weaken",
+  "Tariffs and transport costs raise the price of imported goods"
  ],
- "watch": "Watch comparable sales, new showroom openings and gross margin under tariffs.",
- "updated": "2026-12"
+ "opportunities": [
+  "Comparable written sales, a measure of new orders, rose 13.9%",
+  "Client deposits rose 28% to $325.0 million, a backlog of future deliveries",
+  "Full-year revenue guidance was raised to $1.465 billion to $1.485 billion"
+ ],
+ "watch": "Whether fourth-quarter revenue reaches the guided $398 million to $418 million as the order backlog is delivered.",
+ "updated": "2026-12",
+ "view": [
+  "Arhaus reported third-quarter 2026 net revenue of $368.1 million, up 6.8% from a year earlier and inside its guidance range, while net income fell 36% to $7.8 million, or 5 cents a share, against 9 cents. Retail revenue rose 7.1% to $306.3 million and e-commerce 5.8% to $61.8 million. Costs weighed on profit: selling, general and administrative expenses rose 14.8%, partly because the company more than doubled distribution of its 40th-anniversary fall catalogue.",
+  "Demand improved. Comparable written sales, which count new orders, rose 13.9%, and client deposits climbed 28% to $325.0 million. Arhaus raised its 2026 revenue forecast to $1.465 billion to $1.485 billion, kept net income guidance at $71 million to $80 million and expects fourth-quarter revenue of $398 million to $418 million. It ended the quarter with 109 showrooms in 31 states.",
+  "Mid-December 2026 found the shares near $10.57, a market value of about $1.5 billion, or about 23 times trailing earnings and 18.3 times expected earnings. Enterprise value, which here includes lease obligations, is about $1.7 billion, or 12.4 times trailing EBITDA. The shares trade at about 1.05 times sales, 14.3 times free cash flow and 3.5 times book value. There is no regular dividend."
+ ],
+ "bull": "The order backlog turns into strong deliveries, cost growth slows and margins recover.",
+ "bear": "Housing and consumer spending weaken, costs keep rising and profits stay under pressure."
 }

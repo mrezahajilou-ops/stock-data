@@ -1,36 +1,48 @@
 {
  "t": "ZBIO",
- "what": "Zenas BioPharma is a biotech developing immunology drugs, led by obexelimab, an antibody that inhibits B-cell activity. Obexelimab met its main goal in the Phase 3 INDIGO trial in IgG4-related disease, cutting the risk of flares by 56% against placebo, and Zenas submitted its US approval application (BLA) in May 2026. It is also being tested in lupus and multiple sclerosis.",
- "customers": "No approved products.",
+ "what": "Zenas BioPharma develops medicines for autoimmune and inflammatory diseases. Its lead drug, obexelimab, is an antibody that dampens B-cell activity by targeting CD19 and FcγRIIb; it is under FDA review for IgG4-related disease. The pipeline also includes orelabrutinib for multiple sclerosis and ZB021, an oral IL-17 inhibitor.",
+ "customers": "No products are on sale yet. Revenue so far comes from milestone payments by partners such as Bristol Myers Squibb, which holds obexelimab rights in Japan and other Asian markets. If obexelimab is approved, buyers would be rheumatologists, hospitals and insurers.",
  "money": [
   [
    "Revenue",
-   "$10 million",
-   "Year 2025"
+   "$10.0 million",
+   "Third quarter of 2026, from partner milestones"
   ],
   [
    "Net loss",
-   "$378 million",
-   "Year 2025"
+   "$108.9 million",
+   "Third quarter of 2026"
+  ],
+  [
+   "Cash and investments",
+   "$647.1 million",
+   "September 30, 2026"
   ]
  ],
- "moat": "A late-stage asset in IgG4-related disease with few treatments.",
+ "moat": "Obexelimab is a self-injected antibody with positive Phase 3 data in IgG4-related disease, a rare condition with few treatments, which gives Zenas a chance to build a niche business. The edge is uncertain: Amgen’s UPLIZNA is already approved for the disease, and the lupus trial failure narrows the drug’s wider use for now.",
  "rivals": [
+  "Amgen|AMGN",
   "argenx|ARGX",
-  "Amgen (Uplizna)|AMGN",
   "Immunovant|IMVT"
  ],
  "risks": [
-  "The FDA may still reject or delay approval",
-  "Large losses",
-  "Competition, including Amgen's Uplizna, already approved in IgG4-related disease",
-  "Funding needs before sales begin"
+  "The Phase 2 SunStone trial in lupus missed its primary endpoint in November 2026",
+  "The company has no approved products and losses exceed $100 million a quarter",
+  "Amgen’s UPLIZNA already competes in IgG4-related disease",
+  "A debt facility of up to $250 million and royalty commitments to Royalty Pharma reduce future income"
  ],
- "watch": "The FDA review of obexelimab, the lupus trial results, launch preparation and cash.",
- "updated": "2026-12",
  "opportunities": [
-  "A possible US approval in IgG4-related disease after the May 2026 filing, and a European filing planned for the second half of 2026",
-  "Topline results from the Phase 2 SunStone trial in lupus expected in the fourth quarter of 2026",
-  "Self-injected dosing and fewer serious side effects than placebo in INDIGO"
- ]
+  "The FDA set a May 27, 2027 decision date for obexelimab in IgG4-related disease",
+  "The European marketing application was validated in October 2026",
+  "Orelabrutinib is in Phase 3 trials in progressive multiple sclerosis"
+ ],
+ "watch": "The FDA decision on obexelimab by May 27, 2027, and the first Phase 1 data for ZB021.",
+ "updated": "2026-12",
+ "view": [
+  "Zenas BioPharma’s third quarter of 2026 was a step toward a possible first product. The FDA accepted the obexelimab application for IgG4-related disease with a decision date of May 27, 2027, and the European application was validated in October. Revenue was $10.0 million of partner milestones against none a year earlier, and the net loss was $108.9 million, or $1.65 a share, as Zenas spent on trials and launch preparation.",
+  "On November 30, 2026 the company reported that the Phase 2 SunStone trial of obexelimab in systemic lupus did not meet its primary endpoint, the BICLA response at week 24, although results numerically favoured the drug on the SRI-4 measure and no new safety signals appeared. Zenas said further analysis will guide any future lupus work. The company had $647.1 million of cash and investments at the end of September.",
+  "Mid-December 2026 found the shares near $22.47, a market value of about $1.5 billion. Zenas has a loss and only milestone revenue, so P/E and price-to-sales ratios carry little meaning. Net of cash and debt, enterprise value is about $1.2 billion. The shares trade at about 7.2 times book value, and there is no dividend."
+ ],
+ "bull": "Obexelimab wins approval in May 2027, the launch goes well and orelabrutinib succeeds in multiple sclerosis.",
+ "bear": "The FDA delays or rejects obexelimab, UPLIZNA keeps the market and losses force new share sales."
 }

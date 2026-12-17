@@ -1,37 +1,48 @@
 {
  "t": "KC",
- "what": "Kingsoft Cloud is a Chinese cloud computing provider that offers public cloud and enterprise cloud services, with a fast-growing AI computing business, and counts Kingsoft and Xiaomi among its key shareholders and customers.",
- "customers": "Internet, AI, video, game and public sector customers in China.",
+ "what": "Kingsoft Cloud is one of China’s larger independent cloud providers. It rents computing power, storage and AI training and inference capacity through its public cloud, and it builds private and industry clouds for government, finance, health and public-service customers. Kingsoft Corporation and Xiaomi are its main strategic shareholders.",
+ "customers": "AI model developers, internet and video companies, the Kingsoft and Xiaomi ecosystems, and government agencies, banks and hospitals that buy enterprise cloud projects.",
  "money": [
   [
-   "Public cloud",
-   "the largest part",
-   "Computing, storage and AI services"
-  ],
-  [
-   "Enterprise cloud",
-   "smaller",
-   "Solutions for government and businesses"
-  ],
-  [
    "Revenue",
-   "$1.37 billion",
-   "Year 2025, up from $1.07 billion in 2024; net loss $134 million"
+   "RMB3.48 billion",
+   "Third quarter of 2026, or about $519 million, up 40.4%"
+  ],
+  [
+   "Operating profit",
+   "RMB47.9 million",
+   "Third quarter of 2026, against a RMB145.3 million loss a year earlier"
+  ],
+  [
+   "Net loss",
+   "RMB118.1 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "Ties to the Xiaomi and Kingsoft ecosystem.",
+ "moat": "Kingsoft Cloud’s ties to Kingsoft and Xiaomi bring steady demand, and its large stock of AI computing power has made it a supplier for model developers in China. The edge is narrow: cloud computing is capital-heavy, giants such as Alibaba and Baidu have far more scale, and access to advanced chips depends on export rules.",
  "rivals": [
-  "Alibaba Cloud|BABA",
+  "Alibaba|BABA",
   "Baidu|BIDU",
-  "VNET|VNET",
-  "GDS Holdings|GDS"
+  "JD.com|JD"
  ],
  "risks": [
-  "Customer concentration",
-  "US chip export controls",
-  "Losses",
-  "Competition from larger cloud providers"
+  "Heavy spending on servers: capital expenditure reached RMB6.2 billion in the third quarter",
+  "The company still posted a GAAP net loss despite its first operating profit in some time",
+  "U.S. export controls limit access to the most advanced AI chips",
+  "Enterprise cloud revenue slipped 0.6% from a year earlier"
  ],
- "watch": "AI revenue growth, margins and losses.",
- "updated": "2026-12"
+ "opportunities": [
+  "AI cloud gross billings more than doubled, rising 115% to RMB1.68 billion",
+  "Public cloud revenue grew 57.3% and now leans on AI demand",
+  "Non-GAAP EBITDA rose to RMB1.38 billion from RMB826.6 million"
+ ],
+ "watch": "Whether AI cloud demand keeps revenue growing near 40% and whether margins keep widening while capital spending stays high.",
+ "updated": "2026-12",
+ "view": [
+  "Kingsoft Cloud’s third quarter of 2026 brought its fastest growth in five years. Revenue rose 40.4% to RMB3,478.1 million, about $518.8 million, and 13.2% from the second quarter. Public cloud revenue rose 57.3% to RMB2,756.7 million, driven by AI: AI cloud gross billings grew 115% to RMB1,683 million and made up 61% of public cloud revenue, up from 45% a year earlier. Enterprise cloud revenue was flat at RMB721.4 million.",
+  "Profit measures improved. GAAP operating profit was RMB47.9 million against a loss of RMB145.3 million a year earlier, and the adjusted operating margin reached 4.4%. The company still reported a net loss of RMB118.1 million. Non-GAAP EBITDA rose to RMB1,378.2 million from RMB826.6 million. Cash capital spending was RMB6.2 billion in the quarter, which the company says operating cash flow nearly covered.",
+  "Mid-December 2026 found the American depositary shares near $6.91, a market value of about $2.1 billion. Trailing results show a loss, so there is no meaningful P/E; on expected earnings the multiple is above 240. Including about $1.0 billion of debt, enterprise value is about $2.4 billion. The shares trade at about 1.2 times sales and 1.6 times book value. Cash-flow and EBITDA multiples in our data rest on figures that do not match the company’s own, so they are left out."
+ ],
+ "bull": "AI cloud demand stays strong, margins keep improving and the company turns a net profit.",
+ "bear": "Capital spending outruns cash flow, chip supply tightens and price competition with larger clouds hurts margins."
 }

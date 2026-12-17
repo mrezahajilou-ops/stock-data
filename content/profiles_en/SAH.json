@@ -1,42 +1,48 @@
 {
  "t": "SAH",
- "what": "Sonic Automotive operates car dealerships in the US, selling new and used vehicles of many brands, arranging financing and offering service and parts, plus EchoPark used-car stores and a powersports business.",
- "customers": "Car buyers and owners, mainly in Texas, California, Florida and other states.",
+ "what": "Sonic Automotive is one of the largest U.S. car dealership groups. Its Franchised Dealerships segment sells new and used cars and offers service and parts mainly for luxury and import brands, its EchoPark segment sells only used vehicles, and its Powersports segment sells motorcycles and other powersport vehicles.",
+ "customers": "Consumers buying, financing, servicing or trading in cars, trucks and motorcycles; lenders and insurers that pay commissions for finance and insurance products; and carmakers that pay for warranty work.",
  "money": [
   [
-   "Franchised dealerships",
-   "the largest part",
-   "New and used vehicles, parts and service"
-  ],
-  [
-   "EchoPark",
-   "smaller",
-   "Used vehicle stores"
-  ],
-  [
-   "Powersports",
-   "small",
-   "Motorcycle and powersports dealerships"
-  ],
-  [
    "Revenue",
-   "$15.15 billion",
-   "Year 2025, up from $14.22 billion in 2024; net income $119 million"
+   "$3.99 billion",
+   "Third quarter of 2026, a record, up 0.4%"
+  ],
+  [
+   "Gross profit",
+   "$617.5 million",
+   "Third quarter of 2026, a record, up 0.3%"
+  ],
+  [
+   "Net income",
+   "$41.1 million",
+   "Third quarter of 2026, down 12%"
   ]
  ],
- "moat": "Strong luxury brand dealerships and a growing used-car format.",
+ "moat": "Dealer franchises for luxury brands are limited by carmakers and state laws, and service and parts work brings steady, high-margin income. EchoPark gives Sonic a separate used-car brand. The edge is moderate: dealers compete hard on price, and profit per vehicle falls when supply returns to normal.",
  "rivals": [
-  "Lithia Motors|LAD",
   "AutoNation|AN",
-  "Penske Automotive|PAG",
-  "Group 1|GPI"
+  "Lithia Motors|LAD",
+  "Group 1 Automotive|GPI"
  ],
  "risks": [
-  "Car sales and margins falling from their peak",
-  "Used car pricing",
-  "Interest rates",
-  "Debt"
+  "Selling, general and administrative costs rose to 75.4% of gross profit on an adjusted basis from 72.8%",
+  "Adjusted EPS of $1.30 was down 8% from a year earlier and below the second quarter’s $1.82",
+  "Debt of about $2.0 billion",
+  "Profits in the Franchised Dealerships segment are falling"
  ],
- "watch": "Gross profit per vehicle, EchoPark profitability and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "EchoPark retail used-vehicle sales rose 22% to 19,923 units, and segment gross profit reached a third-quarter record",
+  "Powersports set records at the Sturgis Motorcycle Rally",
+  "Retail used-vehicle revenue rose 10% to $1.38 billion"
+ ],
+ "watch": "Whether the franchised dealerships stop losing earnings and whether costs fall back relative to gross profit.",
+ "updated": "2026-12",
+ "view": [
+  "Sonic Automotive’s third quarter of 2026 brought record revenue of $3,988.8 million, up 0.4%, and record gross profit of $617.5 million, but lower earnings. Net income fell 12% to $41.1 million, or $1.28 a diluted share, and adjusted earnings were $1.30 a share, down 8% from a year earlier. Operating income dropped 8% to $112.4 million and adjusted EBITDA 10% to $134.4 million.",
+  "The smaller segments grew while the core weakened. EchoPark revenue rose 14% to $596.0 million as retail unit sales jumped 22% to 19,923, and Powersports had record segment revenue and income helped by the Sturgis rally. Costs rose faster than gross profit, so adjusted SG&A reached 75.4% of gross profit against 72.8% a year earlier. For the first nine months, net income was $159.4 million, against $71.8 million a year earlier, which included $173.8 million of impairment charges.",
+  "Mid-December 2026 found the shares near $54.92, a market value of about $1.7 billion, or about 8.8 times trailing earnings and 8.5 times expected earnings. Including about $2.0 billion of debt, enterprise value is about $3.8 billion, or 5.7 times trailing EBITDA. The shares trade at about 0.11 times sales and 1.6 times book value, with a dividend yield of about 3%. Free cash flow swings with vehicle inventory financing, so that multiple is left out."
+ ],
+ "bull": "EchoPark and Powersports keep growing, costs come down and franchised profits stabilise.",
+ "bear": "Car prices and margins keep falling, costs stay high and debt limits room to move."
 }

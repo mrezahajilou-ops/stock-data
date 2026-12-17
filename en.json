@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "us-open-dec17",
+   "t": "2026-12-17T14:31:00Z",
+   "text": "US open: Nasdaq +1.9%, S&P 500 +1.4%, Dow +0.6% as the tech recovery extends into a second day; $NVDA climbs",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+  },
+  {
+   "id": "lutnick-indictments-nvda-dec17",
+   "t": "2026-12-17T14:30:00Z",
+   "text": "At the Senate $NVDA chip hearing, Lutnick says he expects Alice Huang and Kang Wei to be indicted in the near future; Sen. Warren says his department went \"all in to boost Nvidia\"",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+  },
+  {
    "id": "us-jobless-claims-dec17",
    "t": "2026-12-17T13:30:00Z",
    "text": "US initial jobless claims fall 14,000 to 181,000 in the week ended Dec 12, lowest in more than 57 years; economists expected 195,000",
@@ -3886,5 +3900,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-17T14:00:34Z"
+ "updated": "2026-12-17T14:35:40Z"
 }

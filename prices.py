@@ -78,7 +78,7 @@ def stooq_bulk(wanted):
 def nasdaq(t, assetclass='stocks'):
     url = ('https://api.nasdaq.com/api/quote/%s/chart?assetclass=%s&fromdate=%s&todate=%s'
            % (t.replace('.', '%2E'), assetclass, CUTOFF, TODAY.isoformat()))
-    j = json.loads(get(url, timeout=30, headers={'Accept': 'application/json, text/plain, */*',
+    j = json.loads(get(url, timeout=15, headers={'Accept': 'application/json, text/plain, */*',
                                                   'Accept-Language': 'en-US,en;q=0.9', 'Origin': 'https://www.nasdaq.com',
                                                   'Referer': 'https://www.nasdaq.com/'}))
     ch = ((j.get('data') or {}).get('chart')) or []
@@ -121,20 +121,29 @@ def nasdaq_etf(t):
     return nasdaq(t, 'etf')
 
 
+# Nasdaq circuit breaker: on 18 Dec 2026 the Nasdaq chart API stopped answering (every call ran into its timeout), so each
+# ticker spent ~60 s on Nasdaq before Yahoo answered and the run needed ~35 h for 6,300 tickers (cancelled after 5.5 h, no
+# prices published). After 25 Nasdaq failures with no success at all, go straight to Yahoo for the rest of the run.
+NAS = {'ok': 0, 'fail': 0}
+
+
 def nasdaq_one(t):
     # share classes: our BRK-B is BRK.B at Nasdaq; a few NYSE names answer only with assetclass=etf
     variants = [t] + ([t.replace('-', '.'), t.replace('-', '%2F')] if '-' in t else []) + [t + '?etf']
+    if NAS['ok'] == 0 and NAS['fail'] >= 25:
+        variants = []
     for attempt in range(3):
         try:
             for v in variants:
                 try:
                     rows = nasdaq_etf(v[:-4]) if v.endswith('?etf') else nasdaq(v)
                 except urllib.error.HTTPError as e:
-                    LOG.append('%s %s http %s' % (t, v, e.code)); continue
+                    LOG.append('%s %s http %s' % (t, v, e.code)); NAS['fail'] += 1; continue
                 except Exception as e:
-                    LOG.append('%s %s %s' % (t, v, repr(e)[:80])); continue
+                    LOG.append('%s %s %s' % (t, v, repr(e)[:80])); NAS['fail'] += 1; continue
                 LOG.append('%s %s rows %d' % (t, v, len(rows)))
                 if len(rows) >= 4:
+                    NAS['ok'] += 1
                     return t, rows
             try:
                 rows = yahoo(t)

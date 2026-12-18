@@ -40,6 +40,7 @@ MONTHS_EN = "January February March April May June July August September October
 MONTHS_PT = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
 MONTHS_FR = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 MONTHS_IT = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
+MONTHS_ID = "Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember".split()
 MONTHS_TR = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
 
 
@@ -66,6 +67,11 @@ def _d(s, loc, day=True):
             mn = MONTHS_IT[m - 1]
             dd = int(s[8:10]) if len(s) >= 10 else 0
             return ("%s %s %d" % ("1º" if dd == 1 else str(dd), mn, y)) if day and dd else "%s %d" % (mn, y)
+        if loc.startswith("id"):
+            mn = MONTHS_ID[m - 1]
+            return ("%d %s %d" % (int(s[8:10]), mn, y)) if day and len(s) >= 10 else "%s %d" % (mn, y)
+        if loc.startswith("vi"):   # ngày 18 tháng 12 năm 2026 / tháng 12 năm 2026
+            return ("ngày %d tháng %d năm %d" % (int(s[8:10]), m, y)) if day and len(s) >= 10 else "tháng %d năm %d" % (m, y)
         if loc.startswith("tr"):
             mn = MONTHS_TR[m - 1]
             return ("%d %s %d" % (int(s[8:10]), mn, y)) if day and len(s) >= 10 else "%s %d" % (mn, y)
@@ -79,7 +85,10 @@ def examples(sd, ctx, loc):
     out = {}
     # Turkish (17 Dec 2026): amount first and the percent sign in front, as borsakartal.com's numloc writes them
     # ("93,25 $", "%2,61"); "$93,25" would be split by numloc into "93 $,25"
-    money = lambda v, d=0: "$" + _num(v, d, loc) if loc.split("-")[0] in ("en", "ja", "ko", "pt", "es", "id") else _num(v, d, loc) + " $"
+    # Vietnamese (18 Dec 2026): "93,25 USD" as cophieudaibang.com's numloc writes amounts; "$93,25" would be split into "93 USD,25".
+    # Indonesian keeps "$93,25": sahamelang.com's numloc turns it into "US$93,25" and leaves local thousands (10.000) alone.
+    money = lambda v, d=0: ("$" + _num(v, d, loc) if loc.split("-")[0] in ("en", "ja", "ko", "pt", "es", "id")
+                            else _num(v, d, loc) + ("\u00a0USD" if loc.startswith("vi") else "\u00a0$"))
     pct = lambda v, d=2: ("%" + _num(v * 100, d, loc)) if loc.startswith("tr") else _num(v * 100, d, loc) + ("\u00a0%" if loc.split("-")[0] in ("de", "fr") else "%")
     num = lambda v, d=0: _num(v, d, loc)
     # mortgage: $400,000 home, 20% down, 30 years at the latest US 30-year rate

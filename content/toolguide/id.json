@@ -1,0 +1,342 @@
+{
+ "_how": "Cara memakai kalkulator ini",
+ "_formula": "Rumusnya",
+ "_example": "Contoh dengan angka sungguhan",
+ "_read": "Cara membaca hasilnya",
+ "_limits": "Yang belum dihitung di sini",
+ "_faq": "Pertanyaan yang sering diajukan",
+ "_related": "Kalkulator lain yang berkaitan",
+ "_home": "Beranda",
+ "_updated": "Diperbarui {date} · Ditulis dan diperiksa oleh tim analis Saham Elang · Semua hitungan berjalan di peramban Anda; angka yang Anda ketik tidak kami simpan.",
+ "sret": {
+  "how": [
+   "Ketik kode saham AS yang ingin dicek, misalnya MSFT atau JNJ, lalu pilih bulan pembelian. Data tersedia hingga 10 tahun ke belakang.",
+   "Isi jumlah uangnya: sekali beli di awal, atau setoran rutin setiap bulan.",
+   "Bandingkan dua hasil: dividen diinvestasikan ulang atau diambil tunai. Di bawahnya ada CAGR dan penurunan terdalam selama periode itu."
+  ],
+  "formula": "Imbal hasil total = (nilai akhir − modal yang disetor) ÷ modal yang disetor<br>CAGR = (nilai akhir ÷ modal yang disetor)<sup>1 ÷ jumlah tahun</sup> − 1",
+  "formula_p": [
+   "Pada mode investasi ulang, setiap dividen dibelikan saham baru dengan harga penutupan bulan itu. Saham tambahan itu ikut menerima dividen berikutnya, sehingga dari tahun ke tahun kurva dengan investasi ulang makin menjauh dari kurva harga saja.",
+   "Harga yang dipakai adalah harga penutupan bulanan yang sudah disesuaikan dengan pemecahan saham (stock split), jadi split 1 menjadi 4 tidak terlihat sebagai anjlok 75%. Dividen diperkirakan dari dividen per saham tiap tahun buku dan dibagi menjadi empat pembayaran kuartalan yang sama besar."
+  ],
+  "example": [
+   "Misalkan sebuah saham naik dari $40 ke $60 dalam sepuluh tahun dan membayar dividen sekitar 3% setahun. Dari harga saja, untungnya 50%. Kalau dividen terus dibelikan saham lagi, jumlah saham Anda bertambah kira-kira sepertiga dalam 10 tahun, dan untung totalnya mendekati 100%. Ketik kode saham yang sebenarnya di atas untuk melihat angka pastinya."
+  ],
+  "read": [
+   "<b>Imbal hasil total</b> adalah seluruh keuntungan atas uang Anda, termasuk dividen.",
+   "<b>CAGR</b> (tingkat pertumbuhan tahunan majemuk) adalah imbal hasil tahunan yang tetap, yang membawa modal awal ke nilai akhir yang sama. Pakai angka ini untuk membandingkan periode yang panjangnya berbeda.",
+   "Selisih antara dua garis di grafik adalah sumbangan dividen."
+  ],
+  "limits": [
+   "Pajak dividen dan pajak atas keuntungan penjualan, serta komisi broker.",
+   "Spin-off dan dividen khusus, yang tidak selalu tercakup.",
+   "Kurs rupiah: hasil dihitung dalam dolar AS. Bila rupiah melemah, hasil dalam rupiah lebih besar; bila menguat, lebih kecil.",
+   "Kinerja masa lalu tidak menjamin hasil di masa depan."
+  ],
+  "faq": [
+   [
+    "Bagaimana menghitung imbal hasil total saham jika dividennya diinvestasikan ulang?",
+    "Mulai dari jumlah saham yang dibeli, tambahkan saham yang bisa dibeli setiap dividen pada harga bulan itu, lalu kalikan jumlah saham di akhir dengan harga terakhir dan bandingkan dengan modal yang disetor. Kalkulator ini melakukannya bulan demi bulan untuk periode hingga 10 tahun."
+   ],
+   [
+    "Apa bedanya imbal hasil harga dan imbal hasil total?",
+    "Imbal hasil harga hanya melihat perubahan harga saham. Imbal hasil total menambahkan dividen; pada banyak perusahaan besar AS, dividen menyumbang sekitar 1 sampai 4 poin persentase per tahun."
+   ],
+   [
+    "Apa itu CAGR?",
+    "Laju pertumbuhan tahunan yang tetap, yang mengubah modal awal menjadi nilai akhir dalam jumlah tahun yang sama. Angka ini meratakan tahun naik dan tahun turun menjadi satu angka."
+   ],
+   [
+    "Apakah harga sudah disesuaikan dengan stock split?",
+    "Sudah. Pemecahan saham tidak muncul sebagai kerugian di grafik maupun di hasil."
+   ]
+  ],
+  "related": [
+   "div",
+   "ci",
+   "avg",
+   "inf"
+  ]
+ },
+ "div": {
+  "how": [
+   "Ketik kode saham agar harga dan dividen 12 bulan terakhir terisi otomatis, atau masukkan sendiri imbal hasil dividennya.",
+   "Isi jumlah uang yang ingin ditanam, atau jumlah lembar saham yang sudah Anda punya.",
+   "Lihat pendapatan per tahun, per kuartal dan per bulan. Nyalakan investasi ulang untuk melihat bagaimana pendapatan itu bertambah dari tahun ke tahun."
+  ],
+  "formula": "Imbal hasil dividen = dividen tahunan per saham ÷ harga saham<br>Pendapatan tahunan = jumlah saham × dividen tahunan per saham = uang yang ditanam × imbal hasil dividen",
+  "example": [
+   "Per {div_asof}, saham Coca-Cola (KO) diperdagangkan di {div_px} dan dalam 12 bulan terakhir membagikan dividen {div_dps} per saham. Artinya imbal hasil dividennya {div_yld}.",
+   "Dengan $10.000 Anda mendapat kira-kira {div_sh} lembar saham. Sebelum pajak, saham itu menghasilkan sekitar {div_inc} setahun atau rata-rata {div_mo} sebulan, yang dibayar Coca-Cola dalam empat termin, setiap kuartal."
+  ],
+  "read": [
+   "<b>Imbal hasil</b> bergerak berlawanan dengan harga: bila harga turun sementara dividen tetap, imbal hasil naik.",
+   "<b>Dividen 12 bulan terakhir</b> adalah uang yang benar-benar sudah dibayar; dividen 12 bulan ke depan bisa berbeda.",
+   "Kalau Anda berencana hidup dari dividen, bandingkan angka bulanan setelah pajak dengan pengeluaran bulanan Anda."
+  ],
+  "limits": [
+   "Pajak di AS: berdasarkan perjanjian pajak (P3B) Indonesia–AS, potongan pajak dividen di AS turun dari 30% menjadi 15% bila formulir W-8BEN sudah diisi di broker.",
+   "Pajak di Indonesia: dividen dari luar negeri wajib dilaporkan di SPT Tahunan. Untuk saham yang diperdagangkan di bursa luar negeri, dividen dikecualikan dari PPh sebesar bagian yang diinvestasikan kembali di Indonesia dalam jangka waktu yang ditentukan; bagian yang tidak diinvestasikan dikenai PPh dengan tarif umum, dan pajak yang sudah dipotong di AS dapat dikreditkan sesuai aturan kredit pajak luar negeri. Tanyakan kepada konsultan pajak untuk kasus Anda.",
+   "Kurs rupiah terhadap dolar, yang mengubah nilai dividen dalam rupiah.",
+   "Perusahaan bisa memangkas atau menghentikan dividen kapan saja."
+  ],
+  "faq": [
+   [
+    "Berapa modal yang dibutuhkan untuk dividen $1.000 sebulan?",
+    "Bagi kebutuhan setahun, $12.000, dengan imbal hasil dividennya. Pada imbal hasil 3% butuh $400.000; pada 4% butuh $300.000, belum dipotong pajak. Kalkulator di atas menghitungnya untuk saham dan imbal hasil apa pun."
+   ],
+   [
+    "Bagaimana cara menghitung pendapatan dividen?",
+    "Kalikan jumlah saham dengan dividen per saham. Pakai dividen setahun untuk angka tahunan, lalu bagi 12 untuk rata-rata bulanan."
+   ],
+   [
+    "Apakah saham AS membayar dividen setiap bulan?",
+    "Sebagian besar perusahaan AS membayar setiap kuartal. Beberapa REIT dan ETF membayar bulanan, ada yang dua kali setahun, dan banyak perusahaan pertumbuhan tidak membayar sama sekali."
+   ],
+   [
+    "Berapa imbal hasil dividen yang wajar?",
+    "Untuk perusahaan besar AS biasanya antara 1% dan 4%. Imbal hasil yang jauh lebih tinggi sering menandakan pasar meragukan dividen itu bisa bertahan; cek rasio pembayaran dividen dan arus kasnya."
+   ]
+  ],
+  "related": [
+   "sret",
+   "sy",
+   "fire",
+   "ci"
+  ]
+ },
+ "ci": {
+  "how": [
+   "Isi modal awal dan jumlah yang akan Anda tambahkan setiap bulan.",
+   "Masukkan suku bunga atau imbal hasil tahunan yang Anda harapkan, serta lama investasi dalam tahun.",
+   "Lihat saldo akhir dan pembagiannya: berapa yang berasal dari setoran Anda sendiri dan berapa dari bunga. Grafiknya menunjukkan keduanya per tahun."
+  ],
+  "formula": "Nilai akhir = M × (1 + r)<sup>n</sup> + S × ((1 + r)<sup>n</sup> − 1) ÷ r",
+  "formula_p": [
+   "M adalah modal awal, S setoran bulanan, r bunga per bulan (bunga tahunan ÷ 12) dan n jumlah bulan. Bagian pertama menumbuhkan modal awal; bagian kedua menjumlahkan setiap setoran bulanan beserta bunga yang dihasilkannya sampai akhir periode."
+  ],
+  "example": [
+   "Modal awal $10.000 ditambah setoran $500 per bulan, dengan imbal hasil 7% setahun yang dimajemukkan bulanan, menjadi sekitar {ci_fv} setelah 20 tahun. Dari jumlah itu, uang Anda sendiri {ci_in}; sisanya, sekitar {ci_gain}, adalah hasil bunga, lebih besar dari total setoran Anda."
+  ],
+  "read": [
+   "Makin lama jangka waktunya, makin besar porsi bunga dibandingkan porsi setoran.",
+   "Selisih bunga yang kecil berdampak besar dalam jangka panjang: coba bandingkan 5%, 7% dan 9%.",
+   "Gunakan imbal hasil setelah biaya. Biaya pengelolaan 1% per tahun bisa memakan sebagian besar pertumbuhan dalam 30 tahun."
+  ],
+  "limits": [
+   "Inflasi: saldo 20 tahun lagi tidak bisa membeli sebanyak jumlah yang sama hari ini (lihat kalkulator inflasi).",
+   "Pajak atas bunga dan keuntungan investasi, misalnya PPh final atas bunga deposito.",
+   "Imbal hasil di dunia nyata tidak tetap; ada tahun-tahun ketika pasar saham turun."
+  ],
+  "faq": [
+   [
+    "Bagaimana bunga majemuk bekerja?",
+    "Bunga dihitung bukan hanya dari uang yang disetor, tetapi juga dari bunga yang sudah didapat sebelumnya. Setiap periode, bunga masuk ke saldo, lalu periode berikutnya bunga dihitung dari saldo yang lebih besar."
+   ],
+   [
+    "Berapa hasil menabung $500 sebulan selama 20 tahun?",
+    "Dengan imbal hasil 7% setahun yang dimajemukkan bulanan, setoran bulanannya saja menjadi sekitar $260.000; dengan modal awal $10.000, sekitar {ci_fv}."
+   ],
+   [
+    "Apa itu aturan 72?",
+    "Cara cepat memperkirakan kapan uang menjadi dua kali lipat: bagi 72 dengan bunga tahunan. Pada 8%, kira-kira 9 tahun."
+   ],
+   [
+    "Apa bedanya majemuk bulanan dan tahunan?",
+    "Perbedaannya kecil. Dengan bunga nominal yang sama, pemajemukan bulanan menghasilkan sedikit lebih banyak, dan selisihnya membesar bila bunga dan jangka waktunya bertambah."
+   ]
+  ],
+  "related": [
+   "goal",
+   "fire",
+   "sret",
+   "inf"
+  ]
+ },
+ "inf": {
+  "how": [
+   "Pilih bulan awal dan bulan akhir.",
+   "Ketik jumlah rupiah pada bulan awal.",
+   "Lihat nilainya dalam rupiah bulan akhir dan total inflasi selama periode itu."
+  ],
+  "formula": "Nilai sekarang = jumlah × indeks (bulan akhir) ÷ indeks (bulan awal)",
+  "formula_p": [
+   "Indeks harga konsumen (IHK) mengukur setiap bulan biaya sekeranjang barang dan jasa yang biasa dibeli rumah tangga. Untuk Indonesia, kalkulator memakai IHK nasional bulanan seperti yang dihimpun OECD dari data Badan Pusat Statistik (BPS), dengan data sejak 1970."
+  ],
+  "read": [
+   "Bila tabungan atau gaji Anda tumbuh lebih lambat dari angka ini, daya beli Anda turun.",
+   "Untuk menghitung imbal hasil riil sebuah investasi, keluarkan inflasi periode yang sama: (1 + imbal hasil) ÷ (1 + inflasi) − 1."
+  ],
+  "limits": [
+   "Pengeluaran pribadi Anda: indeks mengikuti keranjang rata-rata, padahal biaya sekolah, sewa atau makanan bisa naik lebih cepat.",
+   "Bulan-bulan yang angkanya belum diterbitkan.",
+   "Lonjakan inflasi saat krisis 1997–1998 membuat perbandingan yang melewati periode itu terlihat sangat besar; itu memang yang terjadi pada daya beli rupiah."
+  ],
+  "faq": [
+   [
+    "Bagaimana menghitung inflasi di antara dua tanggal?",
+    "Bagi indeks bulan akhir dengan indeks bulan awal, lalu kurangi 1. Untuk menyesuaikan suatu jumlah, kalikan jumlah itu dengan rasio tersebut."
+   ],
+   [
+    "Indeks apa yang dipakai kalkulator ini?",
+    "IHK nasional Indonesia per bulan, dari seri OECD yang bersumber dari BPS. Angka bulanan yang diumumkan BPS bisa berbeda sedikit karena pembulatan dan perubahan tahun dasar."
+   ]
+  ],
+  "related": [
+   "ci",
+   "sret",
+   "goal",
+   "fire"
+  ]
+ },
+ "sy": {
+  "how": [
+   "Urutkan tabel menurut imbal hasil dividen, pembelian kembali saham (buyback), atau imbal hasil total untuk pemegang saham.",
+   "Saring menurut sektor agar yang dibandingkan adalah perusahaan dengan bisnis serupa.",
+   "Buka halaman sebuah perusahaan untuk melihat dividen dan buyback-nya tahun demi tahun."
+  ],
+  "formula": "Imbal hasil pemegang saham = (dividen yang dibayar + dana untuk buyback) ÷ kapitalisasi pasar",
+  "formula_p": [
+   "Angka dividen dan buyback diambil dari laporan arus kas tahun buku terakhir yang dilaporkan setiap perusahaan ke SEC; kapitalisasi pasar dihitung dari harga terakhir."
+  ],
+  "read": [
+   "Banyak perusahaan AS mengembalikan uang lewat buyback, bukan dividen. Kalau hanya melihat imbal hasil dividen, sebagian besar gambarannya terlewat.",
+   "Buyback yang terlihat sangat besar setelah harga saham jatuh bisa jadi hanya terjadi satu tahun; lihat beberapa tahun sekaligus."
+  ],
+  "limits": [
+   "Saham untuk karyawan: angka buyback adalah dana kotor yang dibelanjakan, jadi perusahaan yang membeli kembali saham terutama untuk menutup saham karyawan bisa tampak murah hati padahal jumlah sahamnya hampir tidak turun.",
+   "Utang yang dipakai untuk membiayai buyback."
+  ],
+  "faq": [
+   [
+    "Apa itu shareholder yield?",
+    "Persentase dari kapitalisasi pasar yang dikembalikan perusahaan kepada pemegang saham dalam tahun buku terakhir, lewat dividen dan pembelian kembali saham."
+   ],
+   [
+    "Apakah lebih baik daripada imbal hasil dividen?",
+    "Lebih lengkap, karena banyak perusahaan AS membagikan lebih banyak uang lewat buyback daripada lewat dividen."
+   ],
+   [
+    "Dari mana datanya?",
+    "Dari laporan arus kas dalam laporan tahunan terbaru (10-K) yang diserahkan ke SEC dan dari harga saham terakhir."
+   ]
+  ],
+  "related": [
+   "div",
+   "sret",
+   "ci"
+  ]
+ },
+ "fire": {
+  "how": [
+   "Isi tabungan Anda saat ini, setoran bulanan dan imbal hasil tahunan yang diharapkan.",
+   "Masukkan pengeluaran tahunan yang Anda bayangkan saat pensiun dan tingkat penarikannya (bawaan 4%).",
+   "Lihat dana yang dibutuhkan dan pada usia berapa tabungan Anda mencapainya."
+  ],
+  "formula": "Dana yang dibutuhkan = pengeluaran tahunan ÷ tingkat penarikan",
+  "formula_p": [
+   "Dengan penarikan 4%, dibutuhkan 25 kali pengeluaran tahunan. Aturan 4% berasal dari Studi Trinity (1998) atas saham dan obligasi AS: menarik 4% dana pada tahun pertama lalu menaikkan jumlah itu setiap tahun mengikuti inflasi bertahan 30 tahun pada sebagian besar periode sejarah."
+  ],
+  "example": [
+   "Untuk pengeluaran {fire_spend} per tahun, tingkat penarikan 4% berarti butuh dana investasi sekitar {fire_need}."
+  ],
+  "read": [
+   "Tingkat penarikan yang lebih rendah, sekitar 3% sampai 3,5%, memberi ruang lebih untuk masa pensiun yang lebih panjang dari 30 tahun.",
+   "Bila pengeluaran diisi dengan nilai uang hari ini, gunakan imbal hasil setelah dikurangi inflasi."
+  ],
+  "limits": [
+   "Jaminan hari tua dan jaminan pensiun dari BPJS Ketenagakerjaan, serta dana pensiun dari kantor, yang mengurangi jumlah yang harus ditanggung tabungan Anda.",
+   "Pajak atas imbal hasil dan penarikan.",
+   "Kejatuhan pasar pada tahun-tahun pertama pensiun, yang dampaknya lebih berat daripada kejatuhan di kemudian hari."
+  ],
+  "faq": [
+   [
+    "Berapa uang yang dibutuhkan untuk pensiun?",
+    "Menurut aturan 4%, kira-kira 25 kali pengeluaran tahunan Anda: untuk {fire_spend} setahun, sekitar {fire_need}."
+   ],
+   [
+    "Apa itu aturan 4%?",
+    "Patokan praktis: pada tahun pertama pensiun tarik 4% dana, lalu naikkan jumlah itu setiap tahun mengikuti inflasi. Dalam sejarah pasar AS, cara ini bertahan 30 tahun pada sebagian besar periode."
+   ],
+   [
+    "Apa arti FIRE?",
+    "Financial Independence, Retire Early: menabung sebagian besar penghasilan supaya hasil investasi bisa menutup biaya hidup bertahun-tahun sebelum usia pensiun pada umumnya."
+   ]
+  ],
+  "related": [
+   "ci",
+   "goal",
+   "div",
+   "inf"
+  ]
+ },
+ "avg": {
+  "how": [
+   "Isi setiap pembelian: jumlah lembar dan harga per lembar. Tambahkan baris untuk setiap pembelian.",
+   "Ketik kode saham untuk mengisi harga terbaru, atau tulis harganya sendiri.",
+   "Opsional: isi harga beli yang mungkin Anda dapat sekarang dan harga rata-rata yang ingin dicapai, untuk melihat berapa lembar yang perlu dibeli."
+  ],
+  "formula": "Harga rata-rata = total biaya ÷ total lembar = Σ(lembar × harga) ÷ Σ lembar",
+  "example": [
+   "Membeli 50 lembar di $182,40, 30 lembar di $141,10 dan 20 lembar di $118,75 berarti membayar {avg_cost} untuk 100 lembar, atau rata-rata {avg_avg} per lembar. Rata-rata biasa dari tiga harga itu adalah $147,42, tetapi angka itu keliru karena jumlah lembar setiap pembelian berbeda."
+  ],
+  "read": [
+   "Titik impas Anda adalah harga rata-rata (belum termasuk komisi).",
+   "Membeli saat harga turun (averaging down) menurunkan harga rata-rata, tetapi juga menambah uang di posisi yang sedang rugi; cari tahu dulu mengapa harganya turun.",
+   "Imbal hasil yang ditampilkan dihitung dari total biaya Anda, bukan dari tiap pembelian."
+  ],
+  "limits": [
+   "Komisi broker; Anda bisa menambahkannya ke harga setiap pembelian.",
+   "Pajak di Indonesia: keuntungan menjual saham AS termasuk penghasilan yang dilaporkan di SPT Tahunan dan dikenai tarif progresif PPh orang pribadi; AS sendiri umumnya tidak memungut pajak atas keuntungan penjualan saham oleh bukan penduduk."
+  ],
+  "faq": [
+   [
+    "Bagaimana menghitung harga rata-rata saham?",
+    "Kalikan jumlah lembar di setiap pembelian dengan harganya, jumlahkan hasilnya, lalu bagi dengan total lembar."
+   ],
+   [
+    "Berapa lembar yang harus dibeli untuk menurunkan harga rata-rata?",
+    "Masukkan harga beli yang tersedia dan harga rata-rata yang dituju. Kalkulator mencari jumlahnya dengan rumus: (target × lembar sekarang − total biaya sekarang) ÷ (harga beli − target)."
+   ]
+  ],
+  "related": [
+   "cgt",
+   "sret",
+   "div"
+  ]
+ },
+ "goal": {
+  "how": [
+   "Tulis jumlah yang ingin dikumpulkan dan kapan Anda membutuhkannya.",
+   "Isi tabungan yang sudah ada dan imbal hasil atau bunga per tahun.",
+   "Lihat setoran bulanan yang diperlukan, atau ganti mode untuk melihat berapa lama waktu yang dibutuhkan dengan setoran bulanan tetap."
+  ],
+  "formula": "Setoran bulanan = (target − T × (1 + r)<sup>n</sup>) × r ÷ ((1 + r)<sup>n</sup> − 1)",
+  "formula_p": [
+   "T adalah tabungan yang sudah ada, r bunga per bulan dan n jumlah bulan sampai tanggal target."
+  ],
+  "example": [
+   "Untuk mengumpulkan $20.000 dalam 3 tahun dari nol, dengan imbal hasil 4% setahun, sisihkan sekitar {goal_mo} sebulan. Tanpa bunga sama sekali, Anda perlu {goal_mo0} sebulan."
+  ],
+  "read": [
+   "Makin panjang waktunya, makin besar bagian yang dikerjakan bunga untuk Anda.",
+   "Untuk target kurang dari 3 sampai 5 tahun, tempat yang tidak berisiko kehilangan pokok, misalnya deposito berjangka, biasanya lebih cocok daripada saham yang bisa sedang turun tepat saat uangnya dibutuhkan."
+  ],
+  "limits": [
+   "Pajak atas bunga, misalnya PPh final atas bunga deposito.",
+   "Inflasi: target yang dinyatakan dalam uang masa depan bisa membeli lebih sedikit (lihat kalkulator inflasi)."
+  ],
+  "faq": [
+   [
+    "Berapa yang harus ditabung setiap bulan untuk mencapai target?",
+    "Bagi kekurangannya dengan jumlah bulan yang tersisa, lalu kurangi bagian yang akan ditambahkan bunga. Untuk $20.000 dalam 3 tahun dengan 4% setahun, sekitar {goal_mo} per bulan."
+   ]
+  ],
+  "related": [
+   "ci",
+   "fire",
+   "inf",
+   "mtg"
+  ]
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "_how": "Dùng công cụ này thế nào",
+ "_formula": "Công thức tính",
+ "_example": "Một ví dụ cụ thể",
+ "_read": "Hiểu kết quả ra sao",
+ "_limits": "Những gì công cụ chưa tính",
+ "_faq": "Câu hỏi thường gặp",
+ "_related": "Công cụ liên quan",
+ "_home": "Trang chủ",
+ "_updated": "Cập nhật {date} · Nhóm phân tích Cổ Phiếu Đại Bàng biên soạn và kiểm tra · Mọi phép tính chạy ngay trên trình duyệt của bạn; chúng tôi không lưu số liệu bạn nhập.",
+ "sret": {
+  "how": [
+   "Nhập mã một cổ phiếu Mỹ, chẳng hạn PG hoặc V, rồi chọn tháng mua. Công cụ lùi lại được tối đa 10 năm.",
+   "Nhập số tiền: mua một lần ngay từ đầu, hoặc góp thêm đều đặn mỗi tháng.",
+   "So sánh hai kết quả, có tái đầu tư cổ tức và không tái đầu tư, cùng với tốc độ tăng trưởng kép hằng năm (CAGR) và mức sụt giảm sâu nhất trong giai đoạn đó."
+  ],
+  "formula": "Tổng lợi nhuận = (giá trị cuối − tiền đã bỏ ra) ÷ tiền đã bỏ ra<br>CAGR = (giá trị cuối ÷ tiền đã bỏ ra)<sup>1 ÷ số năm</sup> − 1",
+  "formula_p": [
+   "Khi chọn tái đầu tư, mỗi khoản cổ tức được dùng để mua thêm cổ phiếu theo giá đóng cửa của tháng đó. Số cổ phiếu mua thêm lại nhận cổ tức ở các kỳ sau, nên càng về sau đường có tái đầu tư càng tách xa đường chỉ tính giá.",
+   "Giá dùng trong công cụ là giá đóng cửa hằng tháng đã điều chỉnh theo chia tách cổ phiếu, nên một lần chia 1 thành 4 không hiện ra như cú sập 75%. Cổ tức được ước tính từ cổ tức trên mỗi cổ phiếu của từng năm tài chính và chia thành bốn kỳ trả bằng nhau mỗi quý."
+  ],
+  "example": [
+   "Giả sử một cổ phiếu tăng từ 40 lên 60 USD trong 10 năm và trả cổ tức khoảng 3% mỗi năm. Chỉ tính giá thì bạn lãi 50%. Nếu cổ tức được dùng mua thêm cổ phiếu, sau 10 năm số cổ phiếu tăng thêm khoảng một phần ba và tổng mức lãi tiến gần tới 100%. Hãy nhập một mã thật ở trên để có con số chính xác."
+  ],
+  "read": [
+   "<b>Tổng lợi nhuận</b> là toàn bộ phần lời trên số tiền của bạn, đã gồm cổ tức.",
+   "<b>CAGR</b> là mức lợi nhuận cố định mỗi năm đưa số tiền ban đầu tới đúng giá trị cuối. Dùng chỉ số này khi so sánh các giai đoạn dài ngắn khác nhau.",
+   "Khoảng cách giữa hai đường trên biểu đồ chính là phần đóng góp của cổ tức."
+  ],
+  "limits": [
+   "Thuế đánh vào cổ tức và tiền lãi khi bán, cùng phí giao dịch của công ty chứng khoán.",
+   "Các vụ tách công ty (spin-off) và cổ tức đặc biệt, không phải lúc nào cũng được tính.",
+   "Tỷ giá USD/VND: kết quả tính bằng đô la Mỹ; quy ra đồng thì còn tùy tỷ giá lúc mua và lúc bán.",
+   "Kết quả trong quá khứ không bảo đảm cho tương lai."
+  ],
+  "faq": [
+   [
+    "Tính tổng lợi nhuận của cổ phiếu khi tái đầu tư cổ tức như thế nào?",
+    "Lấy số cổ phiếu đã mua, cộng thêm số cổ phiếu mà mỗi kỳ cổ tức mua được theo giá tháng đó, rồi nhân tổng số cổ phiếu cuối kỳ với giá hiện tại và so với số tiền đã bỏ ra. Công cụ làm việc này từng tháng một, cho giai đoạn tối đa 10 năm."
+   ],
+   [
+    "Lợi nhuận theo giá khác tổng lợi nhuận ở điểm nào?",
+    "Lợi nhuận theo giá chỉ nhìn vào biến động giá. Tổng lợi nhuận cộng thêm cổ tức; với nhiều công ty lớn của Mỹ, cổ tức đóng góp khoảng 1 đến 4 điểm phần trăm mỗi năm."
+   ],
+   [
+    "CAGR là gì?",
+    "Tốc độ tăng trưởng kép hằng năm: mức lợi nhuận đều đặn mỗi năm biến số tiền ban đầu thành số tiền cuối trong cùng khoảng thời gian, gộp năm lên và năm xuống thành một con số."
+   ],
+   [
+    "Giá có được điều chỉnh theo chia tách cổ phiếu không?",
+    "Có. Việc chia tách cổ phiếu không hiện ra như một khoản lỗ trên biểu đồ hay trong kết quả."
+   ]
+  ],
+  "related": [
+   "div",
+   "ci",
+   "avg",
+   "inf"
+  ]
+ },
+ "div": {
+  "how": [
+   "Nhập mã cổ phiếu để công cụ tự điền giá và cổ tức 12 tháng gần nhất, hoặc tự gõ tỷ suất cổ tức.",
+   "Nhập số tiền định đầu tư hoặc số cổ phiếu bạn đang nắm giữ.",
+   "Xem thu nhập theo năm, theo quý và theo tháng; bật tái đầu tư để thấy khoản thu nhập ấy lớn dần qua các năm."
+  ],
+  "formula": "Tỷ suất cổ tức = cổ tức mỗi năm trên một cổ phiếu ÷ giá cổ phiếu<br>Thu nhập mỗi năm = số cổ phiếu × cổ tức mỗi năm trên một cổ phiếu = số tiền đầu tư × tỷ suất cổ tức",
+  "example": [
+   "Vào {div_asof}, cổ phiếu Coca-Cola (KO) có giá {div_px} và trong 12 tháng qua đã trả {div_dps} cổ tức cho mỗi cổ phiếu, tức tỷ suất cổ tức {div_yld}.",
+   "Với 10.000 USD, bạn mua được khoảng {div_sh} cổ phiếu, đem lại chừng {div_inc} mỗi năm trước thuế, bình quân {div_mo} mỗi tháng. Coca-Cola chia cổ tức theo quý, nên tiền về tài khoản bốn lần một năm."
+  ],
+  "read": [
+   "<b>Tỷ suất</b> đi ngược chiều với giá: giá giảm mà cổ tức giữ nguyên thì tỷ suất tăng.",
+   "<b>Cổ tức 12 tháng qua</b> là số tiền công ty thật sự đã trả; 12 tháng tới có thể khác.",
+   "Nếu muốn sống bằng cổ tức, hãy so con số mỗi tháng sau thuế với chi tiêu hằng tháng của bạn."
+  ],
+  "limits": [
+   "Thuế ở Mỹ: Việt Nam và Mỹ đã ký hiệp định tránh đánh thuế hai lần năm 2015 nhưng hiệp định chưa có hiệu lực, nên cổ tức Mỹ trả cho người cư trú Việt Nam thường bị khấu trừ 30%. Bạn vẫn cần nộp mẫu W-8BEN cho công ty chứng khoán để được coi là nhà đầu tư nước ngoài, nhưng mẫu này không giảm được mức 30%.",
+   "Thuế ở Việt Nam: cá nhân cư trú chịu thuế thu nhập cá nhân trên thu nhập phát sinh cả trong và ngoài nước; cổ tức là thu nhập từ đầu tư vốn với thuế suất 5%. Số thuế đã nộp ở nước ngoài được trừ, nhưng không vượt quá số thuế phải nộp tại Việt Nam, nên với mức khấu trừ 30% ở Mỹ thường không phải nộp thêm. Hỏi cơ quan thuế hoặc chuyên gia về trường hợp của bạn.",
+   "Tỷ giá USD/VND, làm thay đổi giá trị cổ tức khi quy ra đồng.",
+   "Công ty có thể cắt hoặc ngừng trả cổ tức bất cứ lúc nào."
+  ],
+  "faq": [
+   [
+    "Cần bao nhiêu tiền để có 1.000 USD cổ tức mỗi tháng?",
+    "Lấy 12.000 USD một năm chia cho tỷ suất cổ tức. Ở mức 3% cần 400.000 USD, ở mức 4% cần 300.000 USD, chưa trừ thuế. Với khoản khấu trừ 30% ở Mỹ, số vốn cần thiết còn cao hơn. Công cụ ở trên tính được cho mọi mã và mọi tỷ suất."
+   ],
+   [
+    "Tính thu nhập cổ tức thế nào?",
+    "Nhân số cổ phiếu với cổ tức trên một cổ phiếu. Dùng cổ tức cả năm để ra con số năm, rồi chia 12 để ra mức bình quân mỗi tháng."
+   ],
+   [
+    "Cổ phiếu Mỹ có trả cổ tức hằng tháng không?",
+    "Đa số công ty Mỹ trả theo quý. Một số quỹ đầu tư bất động sản (REIT) và quỹ ETF trả hằng tháng, có công ty trả nửa năm một lần, và nhiều công ty tăng trưởng không trả cổ tức."
+   ],
+   [
+    "Tỷ suất cổ tức bao nhiêu là hợp lý?",
+    "Với các công ty lớn của Mỹ thường từ 1% đến 4%. Tỷ suất cao hơn hẳn có khi là dấu hiệu thị trường lo cổ tức sắp bị cắt; hãy xem thêm tỷ lệ chi trả và dòng tiền."
+   ]
+  ],
+  "related": [
+   "sret",
+   "sy",
+   "fire",
+   "ci"
+  ]
+ },
+ "ci": {
+  "how": [
+   "Nhập số vốn ban đầu và số tiền góp thêm mỗi tháng.",
+   "Nhập lãi suất hoặc mức lợi nhuận kỳ vọng mỗi năm, cùng số năm đầu tư.",
+   "Xem số dư cuối kỳ, bao nhiêu là tiền bạn góp và bao nhiêu là tiền lãi; biểu đồ cho thấy hai phần này qua từng năm."
+  ],
+  "formula": "Giá trị cuối = V × (1 + r)<sup>n</sup> + G × ((1 + r)<sup>n</sup> − 1) ÷ r",
+  "formula_p": [
+   "V là vốn ban đầu, G số tiền góp mỗi tháng, r lãi suất mỗi tháng (lãi suất năm ÷ 12) và n số tháng. Vế đầu cho thấy vốn ban đầu lớn lên; vế sau cộng dồn từng khoản góp hằng tháng cùng tiền lãi nó sinh ra tới cuối kỳ."
+  ],
+  "example": [
+   "Bỏ vào 10.000 USD ban đầu và góp thêm 500 USD mỗi tháng, với lợi nhuận 7% một năm, ghép lãi hằng tháng, sau 20 năm bạn có khoảng {ci_fv}. Tiền bạn tự góp là {ci_in}; tiền lãi đóng góp chừng {ci_gain}, nhiều hơn cả phần bạn bỏ ra."
+  ],
+  "read": [
+   "Thời gian càng dài, phần lãi càng lấn át phần tiền góp.",
+   "Chênh lệch lãi suất nhỏ tạo khác biệt lớn sau nhiều năm: hãy thử so 5%, 7% và 9%.",
+   "Dùng mức lợi nhuận đã trừ phí. Phí quản lý 1% mỗi năm có thể lấy đi một phần lớn mức tăng trưởng sau 30 năm."
+  ],
+  "limits": [
+   "Lạm phát: số dư sau 20 năm sẽ mua được ít hơn so với cùng số tiền ấy hôm nay (xem công cụ tính lạm phát).",
+   "Thuế đánh vào lợi nhuận đầu tư.",
+   "Lợi nhuận thực tế không đều; có những năm thị trường chứng khoán đi xuống."
+  ],
+  "faq": [
+   [
+    "Lãi kép hoạt động ra sao?",
+    "Bạn được trả lãi không chỉ trên tiền gốc mà cả trên phần lãi đã nhận trước đó. Lãi mỗi kỳ cộng vào số dư, và kỳ sau tiền lãi được tính trên số dư lớn hơn."
+   ],
+   [
+    "Góp 500 USD mỗi tháng trong 20 năm thì được bao nhiêu?",
+    "Với lợi nhuận 7% một năm, ghép lãi hằng tháng, riêng phần góp hằng tháng thành khoảng 260.000 USD; nếu thêm 10.000 USD vốn ban đầu thì khoảng {ci_fv}."
+   ],
+   [
+    "Quy tắc 72 là gì?",
+    "Cách ước nhanh số năm để tiền tăng gấp đôi: lấy 72 chia cho lãi suất năm. Với 8%, mất khoảng 9 năm."
+   ],
+   [
+    "Ghép lãi theo tháng và theo năm khác nhau thế nào?",
+    "Khác không nhiều. Cùng một lãi suất danh nghĩa, ghép lãi theo tháng cho kết quả nhỉnh hơn một chút, và khoảng cách rộng dần khi lãi suất và thời gian tăng."
+   ]
+  ],
+  "related": [
+   "goal",
+   "fire",
+   "sret",
+   "inf"
+  ]
+ },
+ "inf": {
+  "how": [
+   "Chọn năm bắt đầu và năm kết thúc.",
+   "Nhập một số tiền tính bằng đồng của năm bắt đầu.",
+   "Xem số tiền đó tương đương bao nhiêu đồng ở năm kết thúc và tổng mức lạm phát của cả giai đoạn."
+  ],
+  "formula": "Giá trị quy đổi = số tiền × chỉ số (năm kết thúc) ÷ chỉ số (năm bắt đầu)",
+  "formula_p": [
+   "Chỉ số giá tiêu dùng (CPI) đo chi phí của một giỏ hàng hóa và dịch vụ quen thuộc của các hộ gia đình. Với Việt Nam, công cụ dùng chỉ số giá tiêu dùng theo năm do Ngân hàng Thế giới công bố, có số liệu từ năm 1995, nên các mốc thời gian là năm chứ không phải tháng."
+  ],
+  "read": [
+   "Nếu tiền tiết kiệm hay tiền lương của bạn tăng chậm hơn con số này, sức mua của bạn đã giảm.",
+   "Muốn biết lợi nhuận thực của một khoản đầu tư, hãy loại lạm phát cùng giai đoạn: (1 + lợi nhuận) ÷ (1 + lạm phát) − 1."
+  ],
+  "limits": [
+   "Chi tiêu riêng của bạn: chỉ số theo dõi một giỏ bình quân, còn học phí, tiền nhà hay thực phẩm có thể tăng nhanh hơn.",
+   "Năm gần nhất chưa có số liệu: chuỗi theo năm thường được công bố chậm vài tháng.",
+   "Số liệu theo năm không cho thấy biến động trong năm; cơ quan thống kê quốc gia công bố CPI hằng tháng nếu bạn cần mốc thời gian chi tiết hơn."
+  ],
+  "faq": [
+   [
+    "Tính lạm phát giữa hai năm thế nào?",
+    "Lấy chỉ số năm kết thúc chia cho chỉ số năm bắt đầu rồi trừ 1. Muốn quy đổi một số tiền, nhân nó với tỷ lệ đó."
+   ],
+   [
+    "Công cụ dùng chỉ số nào?",
+    "Chỉ số giá tiêu dùng của Việt Nam theo năm, từ cơ sở dữ liệu của Ngân hàng Thế giới. Con số có thể lệch chút ít so với CPI do cơ quan thống kê quốc gia công bố vì cách tính bình quân và năm gốc khác nhau."
+   ]
+  ],
+  "related": [
+   "ci",
+   "sret",
+   "goal",
+   "fire"
+  ]
+ },
+ "sy": {
+  "how": [
+   "Sắp xếp bảng theo tỷ suất cổ tức, mua lại cổ phiếu hoặc tổng tỷ suất hoàn vốn cho cổ đông.",
+   "Lọc theo ngành để so các công ty có mô hình kinh doanh giống nhau.",
+   "Mở trang của từng công ty để xem cổ tức và mua lại cổ phiếu qua từng năm."
+  ],
+  "formula": "Tỷ suất hoàn vốn cho cổ đông = (cổ tức đã trả + tiền chi mua lại cổ phiếu) ÷ vốn hóa thị trường",
+  "formula_p": [
+   "Cổ tức và tiền mua lại cổ phiếu lấy từ báo cáo lưu chuyển tiền tệ của năm tài chính gần nhất mà mỗi công ty nộp cho SEC; vốn hóa thị trường tính theo giá mới nhất."
+  ],
+  "read": [
+   "Nhiều công ty Mỹ trả tiền cho cổ đông bằng cách mua lại cổ phiếu thay vì chia cổ tức, nên chỉ nhìn tỷ suất cổ tức sẽ bỏ sót phần lớn bức tranh.",
+   "Một tỷ suất mua lại rất cao sau khi giá cổ phiếu lao dốc có thể chỉ là chuyện của một năm; hãy xem nhiều năm."
+  ],
+  "limits": [
+   "Cổ phiếu thưởng cho nhân viên: tiền mua lại là số chi ra trước khi bù trừ, nên một công ty chủ yếu mua lại để bù phần phát hành cho nhân viên có thể trông rất hào phóng dù số cổ phiếu gần như không giảm.",
+   "Nợ vay dùng để mua lại cổ phiếu."
+  ],
+  "faq": [
+   [
+    "Shareholder yield là gì?",
+    "Tỷ lệ trên vốn hóa thị trường mà công ty trả lại cho cổ đông trong năm tài chính gần nhất, qua cổ tức và mua lại cổ phiếu."
+   ],
+   [
+    "Chỉ số này tốt hơn tỷ suất cổ tức không?",
+    "Nó đầy đủ hơn, vì nhiều công ty Mỹ trả lại cho cổ đông qua mua lại cổ phiếu nhiều hơn qua cổ tức."
+   ],
+   [
+    "Số liệu lấy từ đâu?",
+    "Từ báo cáo lưu chuyển tiền tệ trong báo cáo thường niên mới nhất (10-K) nộp cho SEC và từ giá cổ phiếu mới nhất."
+   ]
+  ],
+  "related": [
+   "div",
+   "sret",
+   "ci"
+  ]
+ },
+ "fire": {
+  "how": [
+   "Nhập số tiền tiết kiệm hiện có, số tiền góp mỗi tháng và mức lợi nhuận kỳ vọng mỗi năm.",
+   "Nhập chi tiêu mỗi năm khi nghỉ hưu và tỷ lệ rút tiền (mặc định 4%).",
+   "Xem số vốn cần có và tuổi mà khoản tiết kiệm của bạn đạt tới con số đó."
+  ],
+  "formula": "Số vốn cần có = chi tiêu mỗi năm ÷ tỷ lệ rút",
+  "formula_p": [
+   "Với tỷ lệ rút 4%, bạn cần gấp 25 lần chi tiêu một năm. Quy tắc 4% đến từ nghiên cứu Trinity (1998) về cổ phiếu và trái phiếu Mỹ: rút 4% số vốn trong năm đầu, rồi mỗi năm tăng khoản rút theo lạm phát, thì trong phần lớn các giai đoạn lịch sử tiền vẫn đủ dùng 30 năm."
+  ],
+  "example": [
+   "Muốn chi {fire_spend} mỗi năm, với tỷ lệ rút 4% bạn cần khoảng {fire_need} vốn đầu tư."
+  ],
+  "read": [
+   "Tỷ lệ rút thấp hơn, khoảng 3% đến 3,5%, an toàn hơn cho thời gian nghỉ hưu dài hơn 30 năm.",
+   "Nếu nhập chi tiêu theo giá trị đồng tiền hôm nay, hãy dùng mức lợi nhuận đã trừ lạm phát."
+  ],
+  "limits": [
+   "Lương hưu từ bảo hiểm xã hội, giúp giảm phần mà khoản tiết kiệm phải gánh.",
+   "Thuế đánh vào lợi nhuận và các khoản rút.",
+   "Thị trường sụt mạnh trong những năm đầu nghỉ hưu, gây hậu quả nặng hơn so với một đợt sụt về sau."
+  ],
+  "faq": [
+   [
+    "Cần bao nhiêu tiền để nghỉ hưu?",
+    "Theo quy tắc 4%, khoảng 25 lần chi tiêu một năm của bạn: chi {fire_spend} một năm thì cần {fire_need}."
+   ],
+   [
+    "Quy tắc 4% là gì?",
+    "Một mẹo thực hành: năm đầu nghỉ hưu rút 4% số vốn, sau đó mỗi năm tăng khoản rút theo lạm phát. Trong lịch sử thị trường Mỹ, cách này giữ được 30 năm ở phần lớn các giai đoạn."
+   ],
+   [
+    "FIRE nghĩa là gì?",
+    "Financial Independence, Retire Early, tức độc lập tài chính để nghỉ hưu sớm: tiết kiệm phần lớn thu nhập để lợi nhuận đầu tư trang trải chi tiêu từ nhiều năm trước tuổi nghỉ hưu thông thường."
+   ]
+  ],
+  "related": [
+   "ci",
+   "goal",
+   "div",
+   "inf"
+  ]
+ },
+ "avg": {
+  "how": [
+   "Nhập từng lần mua: số cổ phiếu và giá mỗi cổ phiếu; mỗi lần mua một dòng.",
+   "Nhập mã cổ phiếu để lấy giá mới nhất, hoặc tự gõ giá.",
+   "Tùy chọn: nhập mức giá bạn có thể mua lúc này và giá vốn bình quân muốn đạt, để biết cần mua thêm bao nhiêu cổ phiếu."
+  ],
+  "formula": "Giá vốn bình quân = tổng tiền mua ÷ tổng số cổ phiếu = Σ(số cổ phiếu × giá) ÷ Σ số cổ phiếu",
+  "example": [
+   "Mua 50 cổ phiếu giá 182,40 USD, 30 cổ phiếu giá 141,10 USD và 20 cổ phiếu giá 118,75 USD, bạn trả tổng cộng {avg_cost} cho 100 cổ phiếu, tức giá vốn bình quân {avg_avg}. Trung bình cộng đơn giản của ba mức giá là 147,42 USD, nhưng con số này sai vì mỗi lần mua một số lượng khác nhau."
+  ],
+  "read": [
+   "Điểm hòa vốn của bạn là giá vốn bình quân (chưa tính phí giao dịch).",
+   "Mua thêm khi giá giảm (bình quân giá xuống) làm giá vốn thấp đi, nhưng cũng là dồn thêm tiền vào một vị thế đang lỗ; trước hết hãy tìm hiểu vì sao giá giảm.",
+   "Mức lời hay lỗ hiển thị tính trên tổng tiền mua của bạn, không phải trên từng lần mua."
+  ],
+  "limits": [
+   "Phí giao dịch; bạn có thể cộng phí vào giá của mỗi lần mua.",
+   "Thuế: Mỹ thường không đánh thuế tiền lãi bán cổ phiếu của nhà đầu tư không cư trú, còn tại Việt Nam thu nhập từ chuyển nhượng chứng khoán có thể phải chịu thuế thu nhập cá nhân; hãy hỏi cơ quan thuế hoặc chuyên gia về cách kê khai."
+  ],
+  "faq": [
+   [
+    "Tính giá vốn bình quân của cổ phiếu thế nào?",
+    "Nhân số cổ phiếu của mỗi lần mua với giá mua, cộng các kết quả lại rồi chia cho tổng số cổ phiếu."
+   ],
+   [
+    "Cần mua thêm bao nhiêu cổ phiếu để hạ giá vốn?",
+    "Nhập giá có thể mua và giá vốn mục tiêu; công cụ tính số lượng theo công thức: (giá mục tiêu × số cổ phiếu hiện có − tổng tiền đã mua) ÷ (giá mua − giá mục tiêu)."
+   ]
+  ],
+  "related": [
+   "cgt",
+   "sret",
+   "div"
+  ]
+ },
+ "goal": {
+  "how": [
+   "Nhập số tiền muốn có và thời điểm cần đến nó.",
+   "Nhập số tiền đã để dành và lãi suất hoặc lợi nhuận mỗi năm.",
+   "Xem cần để dành bao nhiêu mỗi tháng, hoặc đổi chế độ để biết với một số tiền cố định mỗi tháng thì mất bao lâu."
+  ],
+  "formula": "Tiền để dành mỗi tháng = (mục tiêu − D × (1 + r)<sup>n</sup>) × r ÷ ((1 + r)<sup>n</sup> − 1)",
+  "formula_p": [
+   "D là số tiền đã để dành, r lãi suất mỗi tháng và n số tháng còn lại tới ngày mục tiêu."
+  ],
+  "example": [
+   "Muốn có 20.000 USD sau 3 năm, bắt đầu từ con số 0 và với lợi nhuận 4% một năm, mỗi tháng bạn cần để dành khoảng {goal_mo}. Nếu không có đồng lãi nào, bạn cần {goal_mo0} mỗi tháng."
+  ],
+  "read": [
+   "Thời gian càng dài, tiền lãi càng gánh giúp bạn nhiều hơn.",
+   "Với mục tiêu dưới 3 đến 5 năm, một kênh không có rủi ro mất vốn như gửi tiết kiệm có kỳ hạn thường hợp hơn cổ phiếu, vì thị trường có thể đang giảm đúng lúc bạn cần tiền."
+  ],
+  "limits": [
+   "Thuế trên lợi nhuận đầu tư; lãi tiền gửi ngân hàng hiện được miễn thuế thu nhập cá nhân tại Việt Nam.",
+   "Lạm phát: mục tiêu tính bằng tiền tương lai sẽ mua được ít hơn (xem công cụ tính lạm phát)."
+  ],
+  "faq": [
+   [
+    "Mỗi tháng cần để dành bao nhiêu để đạt mục tiêu?",
+    "Lấy phần còn thiếu chia cho số tháng còn lại, rồi trừ đi phần tiền lãi sẽ bù vào. Để có 20.000 USD sau 3 năm với lợi nhuận 4% một năm, mỗi tháng cần khoảng {goal_mo}."
+   ]
+  ],
+  "related": [
+   "ci",
+   "fire",
+   "inf",
+   "mtg"
+  ]
+ }
+}

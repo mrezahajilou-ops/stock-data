@@ -442,6 +442,7 @@ def quarterly(facts, tags, n=12, unit="USD"):
         if unit not in units:
             continue
         direct, cum = {}, {}
+        q_first = {}  # quarter end -> earliest filed 3-month value
         cum_all = defaultdict(set)  # (start, end) -> every value filed for that span (restated comparatives too)
         for f in units[unit]:
             st, en = f.get("start"), f.get("end")
@@ -452,6 +453,10 @@ def quarterly(facts, tags, n=12, unit="USD"):
             if 80 <= k <= 115:  # 12- and 16-week quarters too (PepsiCo)
                 if en not in direct or fd >= direct[en][1]:
                     direct[en] = (f["val"], fd)
+                if f.get("val") is not None:
+                    q_first.setdefault(en, (f["val"], fd))
+                    if fd < q_first[en][1]:
+                        q_first[en] = (f["val"], fd)
             if k >= 350 and not f.get("form", "").startswith("10-K"):
                 continue  # a full year inside a 10-Q is a tagging error (Comfort Systems), not a YTD figure
             if 80 <= k <= 115 or 165 <= k <= 200 or 245 <= k <= 290 or 350 <= k <= 380:
@@ -517,6 +522,26 @@ def quarterly(facts, tags, n=12, unit="USD"):
             elif en in annual_ends and annual_ends[en] and abs(q[en] / annual_ends[en] - 1) < 0.03:
                 q[en] = v  # a full year tagged as the 4th quarter (L3Harris 2025)
         if q and max(q) >= (dt.date.today() - dt.timedelta(days=400)).isoformat():
+            # 18 Dec 2026: two quarter ends a few days apart are one quarter after a calendar change (fuboTV:
+            # 2025-06-28 and 2025-06-30); keep the one filed later
+            for k1, k2 in zip(sorted(q), sorted(q)[1:]):
+                if k1 in q and k2 in q and days(k1, k2) <= 15:
+                    f1, f2 = (direct.get(k1) or (None, ""))[1], (direct.get(k2) or (None, ""))[1]
+                    q.pop(k1 if f1 <= f2 else k2)
+            # 18 Dec 2026: a new reporting entity (reverse merger: Katapult with Aaron's and CCFI, Aug 2026). The
+            # newest 10-Q restates the prior-year quarter as a different company (CCFI: 443M against Katapult's 74M).
+            # Quarters that filing did not restate belong to the old company: drop them rather than mix the two.
+            e_new = max(direct) if direct else None
+            if e_new:
+                f_new = direct[e_new][1]
+                yago = [e for e in direct if 350 <= days(e, e_new) <= 380]
+                if yago:
+                    e0 = yago[0]
+                    v_now, f_now = direct[e0]
+                    v_old, f_old = q_first.get(e0, (None, ""))
+                    if f_now >= f_new and f_old < f_new and v_now and v_old and v_now > 0 and v_old > 0 \
+                            and max(v_now / v_old, v_old / v_now) > 3:
+                        q = {k: v for k, v in q.items() if k in direct and direct[k][1] >= f_new}
             ks = sorted(q)[-n:]
             out = {k: q[k] for k in ks}
             # a full year tagged as one quarter with no way to derive it: several times both neighbours

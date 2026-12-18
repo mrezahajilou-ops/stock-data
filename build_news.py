@@ -1957,6 +1957,41 @@ def micron_results_dec_2026_article():
                     ('سهم مایکرون پس از گزارش چه کرد؟', 'پس از رشد ۷٫۲۴ درصدی در جلسه‌ی عادی، در معاملات پس از بازار ۵٫۳۲ درصد افت کرد.')],
                 links=[('/pages/stocks/mu', 'تحلیل سهام مایکرون'), ('/blogs/news/micron-earnings-preview-december-2026', 'پیش‌نمایش گزارش مایکرون'), ('/blogs/news/oracle-earnings-results-december-2026', 'نتایج فصلی اوراکل')])
 
+def nike_results_dec_2026_article():
+    """Nike fiscal Q2 2027 results (Farsi, 18 Dec 2026). Facts: Nike 8-K of 17 Dec 2026; estimates from LSEG via CNBC."""
+    rows = [('درآمد', '۱۱٫۰۲ میلیارد دلار', '۱۱ درصد کمتر از ۱۲٫۴۳ میلیارد دلار یک سال پیش'),
+            ('فروش مستقیم نایکی', '۴٫۲ میلیارد دلار', '۹ درصد کاهش'),
+            ('حاشیه‌ی سود ناخالص', '۴۰٫۸ درصد', '۰٫۲ واحد درصد بیشتر'),
+            ('هزینه‌های فروش و اداری', '۳٫۷ میلیارد دلار', '۹ درصد کاهش'),
+            ('سود عملیاتی', '۸۲۰ میلیون دلار', '۱۸ درصد کاهش'),
+            ('سود خالص', '۵۴۳ میلیون دلار', '۳۱ درصد کاهش'),
+            ('سود هر سهم', '۰٫۳۷ دلار', '۰٫۵۳ دلار یک سال پیش')]
+    tb = ('<table><thead><tr><th>بند</th><th>فصل دوم سال مالی ۲۰۲۷</th><th>مقایسه با یک سال پیش</th></tr></thead><tbody>'
+          + ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>' % r for r in rows) + '</tbody></table>')
+    body = ('<p class="upd">۲۷ آذر ۱۴۰۵ (۱۸ دسامبر ۲۰۲۶)</p>'
+     '<p><b>فروش <a href="/pages/stocks/nke">نایکی</a> در سه ماهی که ۳۰ نوامبر ۲۰۲۶ تمام شد ۱۱ درصد کم شد و به ۱۱٫۰۲ میلیارد دلار رسید؛ سود خالص هم نزدیک یک‌سوم پایین آمد.</b> '
+     'نایکی این نتایج را پنجشنبه ۱۷ دسامبر پس از بسته شدن بازار آمریکا منتشر کرد. تحلیلگرانی که مؤسسه‌ی ال‌اس‌ئی‌جی نظرشان را جمع کرده بود، حدود ۱۱٫۱ میلیارد دلار درآمد و ۰٫۳۸ دلار سود برای هر سهم انتظار داشتند؛ نایکی ۰٫۳۷ دلار سود ثبت کرد.</p>'
+     '<h2>عددهای اصلی</h2>' + tb +
+     '<h2>چه چیزی کم شد و چه چیزی دوام آورد</h2>'
+     '<p>کاهش ۱۱ درصدی فروش با حذف اثر نرخ ارز هم همان ۱۱ درصد بود؛ یعنی دلیلش تغییر نرخ ارز نبود. به گزارش شبکه‌ی سی‌ان‌بی‌سی، فروش در همه‌ی بازارهای اصلی نایکی پایین آمد. '
+     'در مقابل، شرکت هزینه‌های فروش و اداری را ۹ درصد کم کرد و حاشیه‌ی سود ناخالص کمی بالا رفت؛ به همین دلیل سود عملیاتی ۱۸ درصد افت کرد، کمتر از آنچه افت فروش نشان می‌داد.</p>'
+     '<h2>پیش‌بینی سالانه تغییر نکرد</h2>'
+     '<p>نایکی برای سال مالی‌ای که اردیبهشت ۱۴۰۶ (مه ۲۰۲۷) تمام می‌شود همچنان کاهش فروش در حد چند درصد بالای تک‌رقمی و سود تعدیل‌شده‌ی ۱٫۱۵ تا ۱٫۳۵ دلار برای هر سهم پیش‌بینی می‌کند. '
+     'الیوت هیل، مدیرعامل نایکی، گفت پیشرفت برنامه‌ای که آبان معرفی شد زمان می‌برد تا در نتایج کلی دیده شود. سهم نایکی پنجشنبه روی ۳۴٫۰۱ دلار بسته شد و در معاملات پس از بازار پایین آمد. این سهم در یک سال گذشته حدود نیمی از ارزشش را از دست داده است.</p>'
+     '<p>همه‌ی عددها، ارزش‌گذاری و روند فصلی نایکی را در <a href="/pages/stocks/nke">صفحه‌ی تحلیل سهم نایکی</a> ببینید.</p>'
+     '<p class="dis">این مطلب فقط برای اطلاع‌رسانی است و توصیه‌ی خرید یا فروش نیست.</p>')
+    return dict(handle='nike-earnings-results-december-2026', date='2026-12-18T10:50:00Z', tags=['نایکی', 'گزارش فصلی', 'خبر'],
+                title='نتایج فصلی نایکی: فروش ۱۱ درصد و سود ۳۱ درصد کم شد، پیش‌بینی سالانه سر جایش ماند',
+                seo_title='نتایج فصلی نایکی | افت ۱۱ درصدی فروش و ۳۱ درصدی سود',
+                seo_desc='فروش نایکی در فصل دوم سال مالی ۲۰۲۷ با ۱۱ درصد کاهش به ۱۱٫۰۲ میلیارد دلار رسید و سود هر سهم ۰٫۳۷ دلار شد. پیش‌بینی سالانه تغییر نکرد. همه‌ی عددها.',
+                body=body,
+                src=[('سی‌ان‌بی‌سی: نتایج فصلی نایکی کمتر از انتظار بود', 'https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html'),
+                     ('نایکی: گزارش نتایج فصل دوم سال مالی ۲۰۲۷ به سازمان بورس آمریکا', 'https://last10k.com/sec-filings/nke/0000320187-26-000222.htm')],
+                qa=[('فروش نایکی در فصل دوم سال مالی ۲۰۲۷ چقدر بود؟', '۱۱٫۰۲ میلیارد دلار در سه ماهی که ۳۰ نوامبر ۲۰۲۶ تمام شد؛ ۱۱ درصد کمتر از ۱۲٫۴۳ میلیارد دلار یک سال پیش.'),
+                    ('آیا نایکی پیش‌بینی سالانه‌اش را پایین آورد؟', 'نه. نایکی همچنان کاهش فروش در حد چند درصد بالای تک‌رقمی و سود تعدیل‌شده‌ی ۱٫۱۵ تا ۱٫۳۵ دلار برای هر سهم را پیش‌بینی می‌کند.')],
+                links=[('/pages/stocks/nke', 'تحلیل سهام نایکی'), ('/blogs/news/micron-earnings-results-december-2026', 'نتایج فصلی مایکرون')])
+
+
 def grail_galleri_dec_2026_article():
     """GRAIL Galleri FDA approval (Farsi, written 16 Dec 2026). Facts as in /home/claude/work/news/galleri_1216.py (8-K accepted 15 Dec 16:40:59 ET)."""
     rows = [('پژوهش‌ها', 'بیش از ۲۵ هزار و ۴۰۰ و بیش از ۷۰ هزار نفر', 'پژوهش پث‌فایندر ۲ در آمریکا و دور نخست پژوهش ان‌اچ‌اس‌گالری در انگلستان'),
@@ -2098,7 +2133,7 @@ def best_stocks_2027_article():
 
 def main():
     arts = []
-    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article(), grail_galleri_dec_2026_article(), best_stocks_2027_article(), xenon_x_nova2_dec_2026_article(), micron_results_dec_2026_article()) if x]:
+    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article(), grail_galleri_dec_2026_article(), best_stocks_2027_article(), xenon_x_nova2_dec_2026_article(), micron_results_dec_2026_article(), nike_results_dec_2026_article()) if x]:
         src = ''
         if a['src']:
             src = '<h2>منابع</h2><ul>' + ''.join('<li><a href="%s" rel="noopener nofollow" target="_blank">%s</a></li>' % (u, t) for t, u in a['src']) + '</ul>'

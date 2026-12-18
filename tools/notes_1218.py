@@ -4,7 +4,24 @@ import sys, os, json, io
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mover_note as M, earnings_note as E
 
-#MOVERS#
+M.day('2026-12-17')
+M.mv('NVDA', 'Nvidia jumps 11.75% after a report that Anthropic is seeking about $17 billion of loans to buy its chips',
+ 'Nvidia rose 11.75% to $137.77 on Thursday, leading a second day of gains in chip stocks, after Bloomberg reported late on Wednesday that Anthropic is in talks with lenders to raise about $17 billion to buy Nvidia chips.',
+ ['According to the Bloomberg report of 16 December, which cited people familiar with the matter, Goldman Sachs, Apollo and Blackstone are discussing the financing, and it would be the first deal under the $500 billion partnership framework Nvidia announced earlier in 2026. The people said the talks are continuing and that the size and structure could still change, so the figure is not a settled commitment.',
+  'Other chip stocks rose with Nvidia: AMD gained 11.60% and Arm 12.77%, and the Nasdaq Composite closed 4.14% higher, its best day since 23 November according to Bloomberg. Commerce Secretary Howard Lutnick also testified before the Senate on chips that reached China on the same day. Nvidia had closed at $123.28 on Wednesday.'],
+ src=[{'title': 'Let’s Data Science, Anthropic reportedly in talks for $17B Nvidia chip debt, Bloomberg says, 16 Dec 2026', 'url': 'https://letsdatascience.com/news/anthropic-reportedly-in-talks-for-17b-nvidia-chip-debt-bloom-0bc44f4d'},
+      {'title': 'JBizNews, Dow jumps 1,057 points as Nasdaq surges on chip rally, 17 Dec 2026', 'url': 'https://jbiznews.com/dow-jumps-1057-points-as-nasdaq-surges-on-chip-rally/'}],
+ kind='news')
+
+M.mv('KMX', 'CarMax climbs 13.9% after third-quarter profit beats forecasts and used-car sales rise 14%',
+ 'CarMax rose 13.9% to $56.29 on Thursday after reporting before the open adjusted earnings of $0.76 a share for its fiscal third quarter, against analyst estimates of about $0.40 to $0.42, as retail used-vehicle sales rose 14.4%.',
+ ['Revenue rose 15.3% from a year earlier to $6.68 billion, retail used units rose 14.4% to 193,935 and comparable-store used unit sales grew 13.5%, which the company put down mainly to more competitive pricing and more vehicles available to sell. Net earnings rose to $82.4 million, or $0.58 a diluted share, from $62.2 million, or $0.43; CarMax Auto Finance income fell 17.7% to $143.8 million.',
+  'CarMax also resumed share repurchases, buying 1.0 million shares for $53.7 million, with about $1.25 billion left under its authorization at 30 November. The shares were up 7.5% before the open, rose more than 16% at one point during the session and closed at $56.29 against $49.42 on Wednesday.'],
+ src=[{'title': 'Investing.com, CarMax stock surges 6% on strong Q3 earnings beat, 17 Dec 2026', 'url': 'https://www.investing.com/news/earnings/carmax-stock-surges-6-on-strong-q3-earnings-beat-93CH-5092087'},
+      {'title': '24/7 Wall St., CarMax surged 14% after an earnings beat, 17 Dec 2026', 'url': 'https://247wallst.com/investing/etf/2026/12/17/carmax-surged-14-after-an-earnings-beat-the-stock-makes-up-about-1-of-the-spdr-sp-retail-etf/'},
+      {'title': 'MLQ.ai, CarMax jumps 6% as used-car sales rise 14% and Q3 profit tops forecasts, 17 Dec 2026', 'url': 'https://mlq.ai/news/carmax-jumps-6-as-used-car-sales-rise-14-and-q3-profit-tops-forecasts/'}],
+ kind='news')
+
 
 E.note('MU', '2026-12-17', 'Q1 FY2027',
  'Micron posts record revenue of $63.61 billion and guides to about $68 billion for the next quarter',

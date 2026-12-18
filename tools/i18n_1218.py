@@ -5,10 +5,29 @@ no buy/sell words (إيرادات for sales)."""
 import json, io, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from i18n_1201 import fa_num, check
-DAYS = {}
-PX = {}
+DAYS = {'NVDA': '2026-12-17', 'KMX': '2026-12-17'}
+PX = {'NVDA': ('11.75', '137.77'), 'KMX': ('13.9', '56.29')}
 MOVE = {}
-#MOVERS#
+MOVE['NVDA'] = {
+ 'fa': ('سهم انویدیا پس از گزارش وام 17 میلیارد دلاری آنتروپیک برای خرید تراشه 11.75٪ جهش کرد',
+        'سهم انویدیا پنجشنبه 11.75٪ بالا رفت و به 137.77 دلار رسید و روز دوم صعود سهام تراشه را رهبری کرد. بلومبرگ چهارشنبه‌شب گزارش داده بود که آنتروپیک با وام‌دهندگان درباره‌ی گرفتن حدود 17 میلیارد دلار برای خرید تراشه‌های انویدیا مذاکره می‌کند؛ به گفته‌ی منابع بلومبرگ، رقم و ساختار این وام هنوز ممکن است تغییر کند.'),
+ 'es': ('Nvidia sube un 11,75% tras conocerse que Anthropic busca unos 17.000 millones en préstamos para comprar sus chips',
+        'Nvidia ganó un 11,75% el jueves, hasta 137,77 dólares, y encabezó la segunda jornada de subidas de los fabricantes de chips. Bloomberg informó la noche del miércoles de que Anthropic negocia con prestamistas, entre ellos Goldman Sachs, Apollo y Blackstone, unos 17.000 millones de dólares para adquirir chips de Nvidia; la cifra y la estructura aún pueden cambiar.'),
+ 'tr': ('Nvidia, Anthropic’in çip almak için yaklaşık 17 milyar dolar borç aradığı haberiyle %11,75 yükseldi',
+        'Nvidia perşembe günü %11,75 artışla 137,77 dolara çıktı ve çip hisselerindeki ikinci günlük yükselişe öncülük etti. Bloomberg çarşamba akşamı, Anthropic’in Nvidia çipleri için kredi verenlerle yaklaşık 17 milyar dolarlık finansman görüştüğünü yazmıştı; habere göre tutar ve yapı henüz değişebilir.'),
+ 'ar': ('سهم إنفيديا يقفز 11.75% بعد تقرير عن سعي أنثروبيك إلى اقتراض نحو 17 مليار دولار للحصول على رقائقها',
+        'ارتفع سهم إنفيديا 11.75% إلى 137.77 دولار يوم الخميس، متصدراً اليوم الثاني من صعود أسهم الرقائق، بعد أن ذكرت بلومبرغ مساء الأربعاء أن أنثروبيك تتفاوض مع جهات إقراض لجمع نحو 17 مليار دولار للحصول على رقائق إنفيديا. وبحسب مصادر بلومبرغ فإن حجم التمويل وهيكله قد يتغيران.'),
+}
+MOVE['KMX'] = {
+ 'fa': ('سهم کارمکس پس از سود بالاتر از انتظار و رشد 14 درصدی خودروهای دست‌دوم 13.9٪ بالا رفت',
+        'سهم کارمکس پنجشنبه 13.9٪ بالا رفت و به 56.29 دلار رسید. این خرده‌فروش خودروی دست‌دوم پیش از گشایش بازار سود تعدیل‌شده‌ی 0.76 دلار برای هر سهم را در فصل سوم مالی اعلام کرد، در حالی که تحلیلگران حدود 0.40 تا 0.42 دلار انتظار داشتند. تعداد خودروهای دست‌دوم خرده‌فروشی‌شده 14.4٪ بیشتر شد و درآمد 15.3٪ به 6.68 میلیارد دلار رسید.'),
+ 'es': ('CarMax se dispara un 13,9% tras superar las previsiones de beneficio con un alza del 14% en coches usados',
+        'CarMax subió un 13,9% el jueves, hasta 56,29 dólares, después de publicar antes de la apertura un beneficio ajustado de 0,76 dólares por acción en su tercer trimestre fiscal, frente a los 0,40-0,42 que esperaban los analistas. Sus unidades de usados al por menor crecieron un 14,4% y los ingresos un 15,3%, hasta 6.680 millones de dólares; además, retomó la recompra de acciones.'),
+ 'tr': ('CarMax, üçüncü çeyrek kârı beklentileri aşınca %13,9 yükseldi',
+        'CarMax perşembe günü %13,9 artışla 56,29 dolara çıktı. İkinci el otomobil perakendecisi açılıştan önce mali üçüncü çeyrekte hisse başına 0,76 dolar düzeltilmiş kâr açıkladı; analistler yaklaşık 0,40-0,42 dolar bekliyordu. Perakende ikinci el araç satış adedi %14,4, gelir ise %15,3 artarak 6,68 milyar dolara ulaştı.'),
+ 'ar': ('سهم كارماكس يرتفع 13.9% بعد أرباح فصلية فاقت التوقعات وزيادة 14% في السيارات المستعملة المسلمة للأفراد',
+        'ارتفع سهم كارماكس 13.9% إلى 56.29 دولار يوم الخميس، بعد أن أعلنت الشركة قبل افتتاح السوق ربحية معدلة قدرها 0.76 دولار للسهم في الربع الثالث من سنتها المالية، مقابل نحو 0.40 إلى 0.42 دولار توقعها المحللون. وزاد عدد السيارات المستعملة المسلمة لعملاء التجزئة 14.4%، وارتفعت الإيرادات 15.3% إلى 6.68 مليار دولار.'),
+}
 EARN = {}
 EARN['MU'] = ('2026-12-17', {
  'fa': ('درآمد مایکرون به رکورد 63.61 میلیارد دلار رسید و شرکت برای فصل بعد حدود 68 میلیارد دلار پیش‌بینی کرد',

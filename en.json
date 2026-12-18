@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "asia-open-fri-dec18",
+   "t": "2026-12-18T00:30:00Z",
+   "text": "Asia open: Nikkei 225 up 0.87%, Kospi down 0.39%; Nasdaq-100 futures slide as $MU sells off after its post-earnings forecast",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+  },
+  {
+   "id": "japan-core-cpi-nov-dec18",
+   "t": "2026-12-17T23:30:00Z",
+   "text": "Japan core CPI rises 2.6% in November from a year earlier, the fastest increase in a year, ahead of a widely expected Bank of Japan rate hike Friday",
+   "src": "Reuters",
+   "url": "https://finance.yahoo.com/economy/policy/articles/japans-core-consumer-inflation-jumps-001213560.html"
+  },
+  {
    "id": "nke-q2-fy27-dec17",
    "t": "2026-12-17T21:20:00Z",
    "text": "$NKE Q2: revenue falls 11% to $11.02B vs $11.10B expected; EPS $0.37 vs $0.53 a year earlier; sales fall in all four regions; full-year outlook kept; shares down 2.2% to $33.27 after hours",
@@ -4012,5 +4026,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-17T23:00:36Z"
+ "updated": "2026-12-18T01:00:32Z"
 }

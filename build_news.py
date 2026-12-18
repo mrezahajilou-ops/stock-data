@@ -1925,6 +1925,38 @@ def micron_preview_dec_2026_article():
                     ('تحلیلگران چه انتظاری دارند؟', 'به‌طور میانگین درآمدی حدود ۶۲ میلیارد دلار و سود تعدیل‌شده‌ی حدود ۳۸٫۳۰ دلار برای هر سهم.')],
                 links=[('/pages/stocks/mu', 'تحلیل سهام مایکرون'), ('/blogs/news/oracle-earnings-results-december-2026', 'نتایج فصلی اوراکل'), ('/blogs/news/cloudflare-ai-deal-december-2026', 'قرارداد هوش مصنوعی کلودفلر')])
 
+def micron_results_dec_2026_article():
+    """Micron FQ1 2027 results (Farsi, 18 Dec 2026). Facts: Micron 8-K exhibit 99.1 of 17 Dec 2026; share moves from JBizNews (17 Dec)."""
+    rows = [('درآمد', '۶۳٫۶۱ میلیارد دلار', '۵۴٫۲۳ میلیارد در فصل قبل و ۱۳٫۶۴ میلیارد یک سال پیش'),
+            ('سود تعدیل‌شده‌ی هر سهم', '۳۹٫۹۳ دلار', '۴٫۷۷ دلار یک سال پیش'),
+            ('سود خالص حسابداری', '۴۷٫۲۱ میلیارد دلار', '۴۱٫۱۹ دلار برای هر سهم'),
+            ('حاشیه‌ی سود ناخالص تعدیل‌شده', '۸۷ درصد', 'برابر فصل قبل؛ ۵۶٫۸ درصد یک سال پیش'),
+            ('جریان نقد آزاد تعدیل‌شده', '۳۶٫۵۲ میلیارد دلار', 'پس از ۱۱٫۷۳ میلیارد دلار هزینه‌ی سرمایه‌ای'),
+            ('نقد و سرمایه‌گذاری‌های قابل فروش', '۱۱۹٫۱۵ میلیارد دلار', 'پایان فصل')]
+    tb = ('<table><thead><tr><th>بند</th><th>فصل اول سال مالی ۲۰۲۷</th><th>مقایسه</th></tr></thead><tbody>'
+          + ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>' % r for r in rows) + '</tbody></table>')
+    body = ('<p class="upd">۲۷ آذر ۱۴۰۵ (۱۸ دسامبر ۲۰۲۶)</p>'
+     '<p><b><a href="/pages/stocks/mu">مایکرون</a> پنجشنبه ۱۷ دسامبر پس از بسته شدن بازار آمریکا نتایج فصل اول سال مالی ۲۰۲۷ را منتشر کرد؛ فصلی که ۳ دسامبر ۲۰۲۶ تمام شد. درآمد به رکورد ۶۳٫۶۱ میلیارد دلار رسید و هم درآمد و هم سود هر سهم از سقف پیش‌بینی خود شرکت بالاتر بود.</b> '
+     'سهم مایکرون که در جلسه‌ی عادی پنجشنبه ۷٫۲۴ درصد بالا رفته و به ۸۵۹٫۸۱ دلار رسیده بود، ساعت چهار و یازده دقیقه‌ی بعدازظهر به وقت نیویورک در معاملات پس از بازار ۵٫۳۲ درصد پایین‌تر و ۸۱۴٫۰۹ دلار بود.</p>'
+     '<h2>عددهای اصلی</h2>' + tb +
+     '<h2>هر چهار بخش رشد کردند</h2>'
+     '<p>درآمد بخش حافظه‌ی ابری ۲۰٫۹۱ میلیارد دلار، مراکز داده ۲۰٫۸۹ میلیارد دلار، موبایل و رایانه ۱۳٫۴۹ میلیارد دلار و خودرو و سامانه‌های تعبیه‌شده ۸٫۳۲ میلیارد دلار بود و هر چهار بخش از فصل قبل بیشتر فروختند. حاشیه‌ی سود عملیاتی این بخش‌ها بین ۷۸ تا ۸۹ درصد بود؛ یک سال پیش این رقم بین ۳۶ تا ۵۵ درصد بود.</p>'
+     '<h2>پیش‌بینی فصل دوم</h2>'
+     '<p>مایکرون برای فصل دوم درآمد ۶۸ میلیارد دلار با ۱٫۵ میلیارد بیشتر یا کمتر، حاشیه‌ی سود ناخالص حدود ۸۷ درصد و سود تعدیل‌شده‌ی ۴۳٫۵۰ دلار برای هر سهم با ۱ دلار بیشتر یا کمتر پیش‌بینی کرده است. این یعنی رشد حدود ۷ درصدی نسبت به فصل اول، در حالی که رشد این فصل نسبت به فصل قبل ۱۷ درصد بود.</p>'
+     '<p>هیئت مدیره سقف بازخرید سهام را ۳۶ میلیارد دلار بالا برد، اما شرکت در فصل اول در این برنامه سهمی بازخرید نکرد. سود نقدی فصلی همچنان ۰٫۱۵ دلار برای هر سهم است و ۱۳ ژانویه‌ی ۲۰۲۷ پرداخت می‌شود.</p>'
+     '<p class="dis">این مطلب فقط برای اطلاع‌رسانی است و توصیه‌ی خرید یا فروش نیست.</p>')
+    return dict(handle='micron-earnings-results-december-2026', date='2026-12-18T08:20:00Z', tags=['مایکرون', 'گزارش فصلی', 'خبر'],
+                title='نتایج فصلی مایکرون: درآمد رکورد ۶۳٫۶۱ میلیارد دلار و پیش‌بینی ۶۸ میلیارد دلار برای فصل بعد',
+                seo_title='نتایج فصلی مایکرون | درآمد رکورد ۶۳٫۶ میلیارد دلار',
+                seo_desc='درآمد مایکرون در فصل اول سال مالی ۲۰۲۷ به رکورد ۶۳٫۶۱ میلیارد دلار رسید و شرکت حدود ۶۸ میلیارد دلار برای فصل بعد پیش‌بینی کرد. سهم پس از بازار ۵٫۳ درصد افت کرد.',
+                body=body,
+                src=[('مایکرون: گزارش نتایج فصل اول سال مالی ۲۰۲۷ به سازمان بورس آمریکا', 'https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm'),
+                     ('جی‌بیزنیوز: جهش داوجونز و نزدک با صعود سهام تراشه', 'https://jbiznews.com/dow-jumps-1057-points-as-nasdaq-surges-on-chip-rally/')],
+                qa=[('درآمد مایکرون در فصل اول سال مالی ۲۰۲۷ چقدر بود؟', 'رکورد ۶۳٫۶۱ میلیارد دلار، در مقایسه با ۵۴٫۲۳ میلیارد دلار در فصل قبل و ۱۳٫۶۴ میلیارد دلار یک سال پیش.'),
+                    ('پیش‌بینی مایکرون برای فصل بعد چیست؟', 'درآمد حدود ۶۸ میلیارد دلار، حاشیه‌ی سود ناخالص حدود ۸۷ درصد و سود تعدیل‌شده‌ی ۴۳٫۵۰ دلار برای هر سهم.'),
+                    ('سهم مایکرون پس از گزارش چه کرد؟', 'پس از رشد ۷٫۲۴ درصدی در جلسه‌ی عادی، در معاملات پس از بازار ۵٫۳۲ درصد افت کرد.')],
+                links=[('/pages/stocks/mu', 'تحلیل سهام مایکرون'), ('/blogs/news/micron-earnings-preview-december-2026', 'پیش‌نمایش گزارش مایکرون'), ('/blogs/news/oracle-earnings-results-december-2026', 'نتایج فصلی اوراکل')])
+
 def grail_galleri_dec_2026_article():
     """GRAIL Galleri FDA approval (Farsi, written 16 Dec 2026). Facts as in /home/claude/work/news/galleri_1216.py (8-K accepted 15 Dec 16:40:59 ET)."""
     rows = [('پژوهش‌ها', 'بیش از ۲۵ هزار و ۴۰۰ و بیش از ۷۰ هزار نفر', 'پژوهش پث‌فایندر ۲ در آمریکا و دور نخست پژوهش ان‌اچ‌اس‌گالری در انگلستان'),
@@ -2066,7 +2098,7 @@ def best_stocks_2027_article():
 
 def main():
     arts = []
-    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article(), grail_galleri_dec_2026_article(), best_stocks_2027_article(), xenon_x_nova2_dec_2026_article()) if x]:
+    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article(), grail_galleri_dec_2026_article(), best_stocks_2027_article(), xenon_x_nova2_dec_2026_article(), micron_results_dec_2026_article()) if x]:
         src = ''
         if a['src']:
             src = '<h2>منابع</h2><ul>' + ''.join('<li><a href="%s" rel="noopener nofollow" target="_blank">%s</a></li>' % (u, t) for t, u in a['src']) + '</ul>'

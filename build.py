@@ -1087,7 +1087,7 @@ def build_company(cik, entry, facts):
             "payables": g("payables"), "retained": g("retained"), "debt_issued": g("debt_issued"), "debt_repaid": g("debt_repaid"),
             "rnd": g("rnd"), "da": da, "ebitda": ebitda, "interest_exp": ie,
             "assets": g("assets"), "liabilities": liab, "equity": equity,
-            "cash": cash or None, "debt": debt if debt_known else None, "net_debt": (debt - cash) if (debt or cash) else None,
+            "cash": cash or None, "debt": debt if debt_known else None, "net_debt": (debt - (cash or 0)) if debt_known else None,  # unknown debt is not zero debt (fake "net cash" for AVGO, DIS, banks)
             "goodwill": g("goodwill"), "intangibles": g("intangibles"),
             "current_assets": ca, "current_liabilities": cl,
             # ratios

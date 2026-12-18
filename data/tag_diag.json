@@ -229,22 +229,6 @@
 "eps_diluted"
 ]
 },
-"AFJKR": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"AFJKU": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "AFJRF": {
 "candidates": {},
 "fy": 2025,
@@ -4354,13 +4338,6 @@
 "eps_diluted"
 ]
 },
-"HDLB": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "HELP": {
 "candidates": {},
 "fy": 2025,
@@ -6453,6 +6430,13 @@
 "revenue"
 ]
 },
+"OTLK": {
+"candidates": {},
+"fy": 2026,
+"missing": [
+"revenue"
+]
+},
 "OUNZ": {
 "candidates": {},
 "fy": 2026,
@@ -6609,13 +6593,6 @@
 ]
 },
 "PFAI": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
-"PFFL": {
 "candidates": {},
 "fy": 2025,
 "missing": [
@@ -7799,13 +7776,6 @@
 "fy": 2025,
 "missing": [
 "revenue"
-]
-},
-"SMHB": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"eps_diluted"
 ]
 },
 "SMMT": {

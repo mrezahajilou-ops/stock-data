@@ -1,32 +1,48 @@
 {
  "t": "ULCC",
- "what": "Frontier Group owns Frontier Airlines, an ultra low-cost airline based in Denver that flies across the US and to nearby international destinations, with a fleet of 176 Airbus A320-family aircraft at the end of 2025.",
- "customers": "Price-sensitive leisure travelers.",
+ "what": "Frontier Group owns Frontier Airlines, a US ultra-low-cost carrier based in Denver. It flies a young fleet of Airbus A320neo-family jets on domestic and nearby international leisure routes, selling cheap base fares and charging separately for bags, seats and extras, and it is adding first-class seats and a bigger loyalty programme.",
+ "customers": "Price-sensitive leisure travellers and people visiting friends and family, plus members of its paid fare clubs and holders of its co-branded credit card.",
  "money": [
   [
-   "Passenger",
-   "nearly all",
-   "Base fares plus fees for bags, seats and extras"
+   "Revenue",
+   "$1.355 billion",
+   "Third quarter of 2026, a record, up 53%"
   ],
   [
-   "Revenue",
-   "$3.72 billion",
-   "Year 2025; net loss $137 million"
+   "GAAP net loss",
+   "$104 million",
+   "Third quarter of 2026"
+  ],
+  [
+   "Total liquidity",
+   "$1.18 billion",
+   "September 30, 2026"
   ]
  ],
- "moat": "One of the lowest cost structures among US airlines.",
+ "moat": "Frontier’s edge is its low cost per seat: a dense, fuel-efficient fleet and lean operations let it sell very low fares. That model leaves little cushion when fuel prices rise, and larger airlines now sell basic-economy fares that compete directly with it.",
  "rivals": [
-  "Southwest Airlines|LUV",
-  "JetBlue|JBLU",
-  "Allegiant|ALGT",
-  "Spirit Airlines"
+  "JetBlue Airways|JBLU",
+  "Allegiant Travel|ALGT",
+  "Southwest Airlines|LUV"
  ],
  "risks": [
-  "Fare competition",
-  "Fuel costs",
-  "Engine problems grounding aircraft",
-  "Debt and aircraft leases"
+  "Fuel cost $425 million in the third quarter, against $234 million a year earlier",
+  "The company still posted a GAAP loss despite record revenue",
+  "Lease obligations are large and shareholders’ equity is very small",
+  "Fourth-quarter guidance ranges from an adjusted loss to a small profit"
  ],
- "watch": "Unit revenue, costs, capacity and liquidity.",
- "updated": "2026-12"
+ "opportunities": [
+  "Revenue per seat mile rose 30%",
+  "First-class seating installations begin, with sales from late in the first quarter of 2027",
+  "Larger A321neo jets will replace 13 earlier-returned A320neos"
+ ],
+ "watch": "How fourth-quarter results land against a guidance range built on $4.75-a-gallon fuel and how first-class seats sell in 2027.",
+ "updated": "2026-12",
+ "view": [
+  "Frontier reported record third-quarter 2026 revenue of $1.355 billion on October 28, up 53% from a year earlier, as revenue per available seat mile rose 30% to 11.87 cents on 18% more capacity. Adjusted net income was $40 million, or $0.18 a share, against an adjusted loss of $77 million a year earlier and well above analyst estimates.",
+  "Fuel was the main drag: it cost $425 million, up from $234 million, at an average of $3.96 a gallon. Including fleet-related charges, Frontier posted a GAAP net loss of $104 million. It ended September with $1.18 billion of liquidity and expects fourth-quarter adjusted results between a loss of $0.15 and a profit of $0.05 a share, assuming fuel at about $4.75 a gallon, with revenue per seat mile up more than 20%.",
+  "Mid-December 2026 found the shares near $8.21, a market value of about $1.9 billion. Losses mean there is no trailing P/E, while on expected earnings it is about 26.5. Including about $5 billion of debt and leases, enterprise value is about $6.0 billion, and the shares trade at about 0.4 times sales. Shareholders’ equity is so small, $37 million, that price-to-book is above 50 and says little; there is no dividend."
+ ],
+ "bull": "Strong fares continue, fuel prices ease and the premium seats and loyalty programme lift profits.",
+ "bear": "High fuel prices and fare competition return the company to losses and strain its thin equity."
 }

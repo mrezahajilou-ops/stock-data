@@ -1,37 +1,47 @@
 {
  "t": "SDGR",
- "what": "Schrödinger sells physics-based computational software that predicts how molecules behave, used to design drugs and materials, and develops its own drug candidates and partnered programs.",
- "customers": "Pharmaceutical and biotech companies, materials companies, universities and government labs.",
+ "what": "Schrödinger sells physics-based and machine-learning software that predicts how molecules behave, used to design drugs and new materials on computers before they are made in the lab. It also runs its own and partnered drug discovery programmes, earning milestones and royalties when partners’ drugs advance.",
+ "customers": "Pharmaceutical and biotech companies, materials and chemical makers and universities licensing its software, and drug-development partners paying for discovery work and milestones.",
  "money": [
   [
-   "Software",
-   "the largest part",
-   "Licenses for its computational platform"
+   "Annual contract value",
+   "$44.7 million",
+   "Third quarter of 2026, up 17%"
   ],
   [
-   "Drug discovery",
-   "smaller",
-   "Collaboration and milestone payments"
+   "Drug discovery revenue",
+   "$24.2 million",
+   "Third quarter of 2026, mostly a Structure Therapeutics milestone"
   ],
   [
-   "Revenue",
-   "$256 million",
-   "Year 2025, up from $208 million in 2024; net loss $103 million"
+   "Cash and securities",
+   "$373 million",
+   "September 30, 2026, including restricted cash"
   ]
  ],
- "moat": "Decades of physics-based modeling technology that is hard to replicate.",
+ "moat": "Schrödinger’s edge is decades of physics-based modelling that few software rivals match, plus proof from its own drug programmes that the platform works. The software market is small, though, and new AI-first drug discovery firms are competing for the same budgets.",
  "rivals": [
   "Certara|CERT",
-  "Recursion|RXRX",
-  "Dassault Systèmes",
-  "AbCellera|ABCL"
+  "Recursion Pharmaceuticals|RXRX"
  ],
  "risks": [
-  "Drug programs may fail",
-  "Software sales cycles",
-  "Losses",
-  "AI competitors"
+  "The company still loses money: the net loss was $37.7 million in the third quarter",
+  "Drug discovery revenue depends on lumpy milestone payments",
+  "Changes in the value of its equity stakes swing reported results",
+  "AI-native competitors are targeting the same customers"
  ],
- "watch": "Software growth, partner milestones and reduced internal drug spending.",
- "updated": "2026-12"
+ "opportunities": [
+  "The company raised its full-year ACV guidance to $222 million to $232 million",
+  "Hosted software reached 45% of software revenue, up from 32%",
+  "Royalties and milestones from partnered drugs such as zasocitinib could add income"
+ ],
+ "watch": "Whether software contract growth stays in the teens and how partnered programmes advance in 2027.",
+ "updated": "2026-12",
+ "view": [
+  "Schrödinger reported third-quarter 2026 results on November 4. Annual contract value, the company’s main software measure, grew 17% to $44.7 million and reached $214 million over the past four quarters. Drug discovery revenue rose to $24.2 million from $13 million, mainly because of a milestone payment from Structure Therapeutics, and hosted software rose to 45% of software revenue.",
+  "The operating loss narrowed, but the net loss widened to $37.7 million from $32.8 million because of falls in the value of its stakes in public companies. Schrödinger raised its 2026 guidance for annual contract value to $222 million to $232 million and for drug discovery revenue to $75 million to $85 million, and said operating expenses will be lower than in 2025. It ended September with $373 million of cash, cash equivalents, restricted cash and marketable securities.",
+  "Mid-December 2026 found the shares near $23.56, a market value of about $1.8 billion. Losses mean there is no meaningful P/E. Net of cash, enterprise value is about $1.5 billion. The shares trade at about 6.6 times trailing revenue and 5.9 times book value, and there is no dividend."
+ ],
+ "bull": "Software demand keeps growing, partnered drugs pay milestones and losses shrink toward breakeven.",
+ "bear": "Software growth slows, milestones dry up and AI-first rivals win drug-discovery budgets."
 }

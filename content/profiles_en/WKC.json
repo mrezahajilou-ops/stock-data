@@ -1,42 +1,47 @@
 {
  "t": "WKC",
- "what": "World Kinect is a global fuel distribution and energy management company that sells and delivers aviation, marine and land fuels, natural gas and power, and sustainability products such as renewable fuels and carbon credits.",
- "customers": "Airlines, shipping companies, trucking fleets, businesses and governments.",
+ "what": "World Kinect, which trades as World Fuel, is one of the largest fuel distributors in the world. It buys and resells jet fuel for airlines and private aircraft, marine fuel for ships at ports around the globe, and fuel, lubricants and energy services for land customers, and it arranges trip support, logistics and payment services around those deliveries.",
+ "customers": "Commercial and cargo airlines, business-jet operators and governments; shipping companies buying bunker fuel; and trucking fleets, industrial and commercial businesses buying fuel and energy on land.",
  "money": [
   [
-   "Aviation",
-   "the largest part",
-   "Jet fuel supply and services"
-  ],
-  [
-   "Land",
-   "large",
-   "Fuel and energy for land transport and businesses"
-  ],
-  [
-   "Marine",
-   "smaller",
-   "Ship fuel"
-  ],
-  [
    "Revenue",
-   "$36.92 billion",
-   "Year 2025; net loss $614 million, mostly from write-downs"
+   "$13.27 billion",
+   "Third quarter of 2026, up 41% on higher fuel prices"
+  ],
+  [
+   "GAAP net income",
+   "$38 million",
+   "Third quarter of 2026, or $0.70 a diluted share"
+  ],
+  [
+   "Free cash flow",
+   "$164 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "A global supply network and credit relationships with many customers.",
+ "moat": "World Kinect’s edge is its global network of supply contracts, credit lines and logistics, which lets it deliver fuel almost anywhere at short notice and earn a margin on each gallon. Margins per gallon are very thin, however, and the business depends on managing credit risk and price swings well.",
  "rivals": [
-  "Valero|VLO",
-  "Shell|SHEL",
-  "BP|BP",
+  "Global Partners|GLP",
   "Sunoco|SUN"
  ],
  "risks": [
-  "Very thin margins on fuel sales",
-  "Fuel price swings affect working capital",
-  "Customer credit risk",
-  "Restructuring of land business"
+  "Margins are a fraction of a cent per dollar of sales, so small mistakes matter",
+  "Large price swings hurt its physical inventory business in the third quarter",
+  "Fuel volume fell 6% from a year earlier",
+  "Losses in the second and fourth quarters of 2025 still weigh on trailing results"
  ],
- "watch": "Gross profit, operating margins, restructuring and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Marine gross profit more than doubled, up 131% to $59 million",
+  "Aviation gross profit rose 4% with the trip-support business bought in late 2025",
+  "The company raised its 2026 adjusted EPS guidance to $3.52 to $3.62"
+ ],
+ "watch": "Whether the strong marine margins last as bunker volumes recover and whether the land business keeps improving after its restructuring.",
+ "updated": "2026-12",
+ "view": [
+  "World Kinect reported third-quarter 2026 revenue of $13.27 billion on October 29, up 41% from a year earlier, mostly because fuel prices were higher, even though volume fell 6% to about 4.0 billion gallons. GAAP net income was $38 million, or $0.70 a share, and adjusted earnings were $0.99 a share. Adjusted EBITDA reached $127 million, above analyst estimates.",
+  "Marine was the standout: gross profit jumped 131% to $59 million and marine operating income reached its highest level since 2022 as bunker volumes recovered from a weak second quarter. Aviation gross profit rose 4% to $148 million, and the land business kept improving. Free cash flow was $164 million, and the company raised its full-year adjusted EPS guidance to $3.52 to $3.62 from $3.20 to $3.40. The shares fell after the report.",
+  "Mid-December 2026 found the shares near $34.79, a market value of about $1.8 billion. Losses in the second and fourth quarters of 2025 mean the trailing P/E has no meaning, while on expected earnings it is about 14. The shares trade at about 1.4 times book value and 21.7 times trailing free cash flow, and the dividend yields about 2.6%. Price-to-sales is tiny because revenue is mostly passed-through fuel cost, and we leave out EV/EBITDA because our trailing EBITDA sits far below the adjusted EBITDA the company reports."
+ ],
+ "bull": "Marine margins hold, land keeps improving and steady cash flow funds buybacks and dividends.",
+ "bear": "Fuel price swings hurt inventory results, marine margins fade and thin margins leave little room for error."
 }

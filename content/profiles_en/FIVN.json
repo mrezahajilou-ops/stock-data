@@ -1,32 +1,48 @@
 {
  "t": "FIVN",
- "what": "Five9 sells cloud contact center software that companies use to run customer service through phone, chat, email and social media, with AI tools such as virtual agents and agent assist.",
- "customers": "Mid-sized and large enterprises running contact centers.",
+ "what": "Five9 sells cloud software for customer-service contact centres. Its Genius CX platform routes calls, chats and messages to agents, adds AI agents and agent-assist tools, and records and analyses conversations. In November 2026 it bought Level AI, whose AI applications it sells on their own as well as inside its platform.",
+ "customers": "Large and mid-sized companies running customer-service operations, especially in financial services, health care, retail and travel, plus outsourcers that run contact centres for others; it had more than 4,000 customers.",
  "money": [
   [
-   "Subscriptions and usage",
-   "nearly all",
-   "Cloud software fees"
+   "Revenue",
+   "$323.3 million",
+   "Third quarter of 2026, up 13%"
   ],
   [
-   "Revenue",
-   "$1.15 billion",
-   "Year 2025, up from $1.04 billion in 2024; net income $39 million"
+   "GAAP net income",
+   "$14.5 million",
+   "Third quarter of 2026"
+  ],
+  [
+   "Remaining performance obligations",
+   "$1.6 billion",
+   "September 30, 2026"
   ]
  ],
- "moat": "A leading cloud contact center platform with deep enterprise integrations.",
+ "moat": "Five9’s edge is its large base of enterprise customers whose contact centres run on its platform, which makes switching slow and costly, and a growing AI business sold into that base. The market is crowded, however, and AI could reduce the number of human agents that pay per seat.",
  "rivals": [
   "NICE|NICE",
-  "Genesys",
-  "RingCentral|RNG",
-  "Twilio|TWLO"
+  "Twilio|TWLO",
+  "RingCentral|RNG"
  ],
  "risks": [
-  "AI could reduce the number of agent seats",
-  "Competition",
-  "Large deal timing",
-  "Leadership changes"
+  "GAAP gross margin fell to 53.4% from 55.0% on higher cloud and partner costs",
+  "Management lowered full-year adjusted EPS guidance",
+  "AI agents could reduce the number of paid human-agent seats",
+  "The stock fell about 20% after the third-quarter report"
  ],
- "watch": "Enterprise revenue growth, AI product adoption and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "Subscription revenue grew 16%, faster than the total",
+  "AI revenue rose about 91% to roughly $45 million",
+  "Level AI adds standalone AI products that customers can use with any contact-centre system"
+ ],
+ "watch": "How quickly Level AI adds revenue in 2027 and whether subscription growth stays above the total.",
+ "updated": "2026-12",
+ "view": [
+  "Five9 reported third-quarter 2026 revenue of $323.3 million on November 5, up 13% from a year earlier, with subscription revenue up 16% and AI revenue up about 91% to roughly $45 million. GAAP net income was $14.5 million, or $0.19 a share, and non-GAAP earnings were $0.82 a share. Adjusted EBITDA reached $81.2 million, or 25.1% of revenue, and remaining performance obligations rose to about $1.6 billion after a long commitment from a major customer.",
+  "The company guided fourth-quarter revenue of $328 million to $334 million and lowered its full-year adjusted EPS outlook, and the shares fell about 20% after the report. On the same day it agreed to buy Level AI for $325 million in cash and closed the deal on November 24. Level AI’s applications are sold both on their own and within Five9’s Genius CX platform.",
+  "Mid-December 2026 found the shares near $24.87, a market value of about $1.9 billion. On trailing GAAP earnings the P/E is about 35, while on expected adjusted earnings it is about 7. The shares trade at about 1.5 times sales, 8.8 times free cash flow and 2.2 times book value, and there is no dividend. We leave out EV/EBITDA, because our trailing EBITDA is far below the adjusted EBITDA the company reports and our enterprise value predates the $325 million cash payment for Level AI."
+ ],
+ "bull": "AI products and Level AI speed up subscription growth and cash flow keeps rising.",
+ "bear": "AI shrinks seat counts, competition presses prices and the Level AI purchase adds little."
 }

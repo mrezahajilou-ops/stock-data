@@ -1,36 +1,48 @@
 {
  "t": "VIR",
- "what": "Vir Biotechnology is a clinical-stage biotech developing medicines for infectious diseases and cancer. Its monthly combination of elebsiran and tobevibart for chronic hepatitis delta met its main goal in the Phase 3 ECLIPSE 1 trial in November 2026; it also develops T-cell engagers for solid tumors.",
- "customers": "No approved products currently.",
+ "what": "Vir Biotechnology is a clinical-stage biotech company. Its lead programme combines two drugs, elebsiran and tobevibart, to treat chronic hepatitis delta, the most severe form of viral hepatitis, and it is also developing masked T-cell engagers for prostate and other cancers.",
+ "customers": "There are no product customers yet. If its hepatitis delta treatment is approved, buyers would be liver specialists, hospitals and health insurers; partners such as Gilead, Astellas and Norgine pay upfront fees and share costs.",
  "money": [
   [
-   "Revenue",
-   "$69 million",
-   "Year 2025, from grants and collaborations"
+   "Primary endpoint response",
+   "44%",
+   "ECLIPSE 1 Phase 3, undetectable virus plus normal liver enzymes at week 48, against 0%"
   ],
   [
-   "Net loss",
-   "$438 million",
-   "Year 2025"
+   "R&D spending",
+   "$80.0 million",
+   "Third quarter of 2026, down from $151.5 million"
+  ],
+  [
+   "Cash and investments",
+   "$901.3 million",
+   "September 30, 2026, before $90 million from Gilead"
   ]
  ],
- "moat": "Antibody engineering expertise and a cancer program licensed from Sanofi.",
+ "moat": "Vir’s advantage is a monthly injectable combination that has now met all endpoints in a pivotal trial for a disease with few treatment options in the US. Its cancer platform has drawn partnerships from larger drug makers. The edge still depends on approval and on how doctors compare it with existing treatments abroad.",
  "rivals": [
-  "Gilead|GILD",
-  "Moderna|MRNA",
+  "Gilead Sciences|GILD",
+  "Janux Therapeutics|JANX",
   "Amgen|AMGN"
  ],
  "risks": [
-  "Two more Phase 3 trials and FDA approval are still needed",
-  "Large losses",
-  "Competition: Gilead’s Hepcludex is approved and Mirum has reported Phase 3 success with its own drug",
-  "Hepatitis delta is a small market"
+  "The hepatitis delta treatment is not yet approved, and two more Phase 3 trials report in early 2027",
+  "The company still loses money, with a third-quarter loss of $0.57 a share",
+  "Revenue is small and lumpy, coming mainly from collaboration payments",
+  "Cancer programmes are early, and many rivals work on similar T-cell engagers"
  ],
- "watch": "ECLIPSE 2 and 3 results, the planned FDA filing, oncology data and cash.",
- "updated": "2026-12",
  "opportunities": [
-  "Results from the ECLIPSE 2 and ECLIPSE 3 trials expected in the first quarter of 2027",
-  "A US filing planned for mid-2027",
-  "Cancer programs licensed from Sanofi"
- ]
+  "ECLIPSE 1 met all endpoints, with 79% of treated patients reaching undetectable virus",
+  "VIR-5500 received FDA Fast Track status, with pivotal trials planned for 2027",
+  "Cash runway reaches into the second half of 2028"
+ ],
+ "watch": "ECLIPSE 2 and ECLIPSE 3 results in the first quarter of 2027 and the planned filing for approval.",
+ "updated": "2026-12",
+ "view": [
+  "Vir reported third-quarter 2026 results on November 4: a loss of $0.57 a share, smaller than analysts expected, as research spending fell to $80.0 million from $151.5 million, which had included a one-time $75 million milestone. The company signed a deal with Gilead to develop three new T-cell engager candidates and ended September with $901.3 million of cash and investments, before Gilead’s $90 million upfront payment.",
+  "On November 9 Vir said its pivotal ECLIPSE 1 trial in chronic hepatitis delta met all endpoints. Of the 124 patients, 44% of those on monthly elebsiran and tobevibart had undetectable virus and normal liver enzymes at week 48, against none in the delayed-treatment group, and 79% reached undetectable virus. No patients stopped treatment. Results from ECLIPSE 2 and ECLIPSE 3 are expected in the first quarter of 2027, and Vir plans to use all three for a global filing.",
+  "Mid-December 2026 found the shares near $9.58, a market value of about $1.8 billion. With losses and collaboration revenue that comes and goes, P/E and price-to-sales are not meaningful. The shares trade at about 2 times book value, and there is no dividend. We leave out enterprise value, because our cash figure includes only part of the $901.3 million of cash and investments the company reports."
+ ],
+ "bull": "The other two Phase 3 trials confirm ECLIPSE 1, the treatment is approved and the cancer programmes show results.",
+ "bear": "Later trials or regulators raise doubts, uptake is slow and losses continue without a product."
 }

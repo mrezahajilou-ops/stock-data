@@ -1,32 +1,49 @@
 {
  "t": "NVTS",
- "what": "Navitas Semiconductor designs power chips made of gallium nitride (GaN) and silicon carbide (SiC), used in fast chargers, AI data center power supplies, energy and grid equipment and industrial electrification.",
- "customers": "Makers of power supplies, chargers, data center equipment and industrial and automotive systems.",
+ "what": "Navitas Semiconductor designs power chips made from gallium nitride and silicon carbide, which switch power more efficiently than ordinary silicon. Under its Navitas 2.0 plan it is moving from phone chargers to high-power uses such as AI data-centre power supplies, the electric grid and industrial equipment, and in October 2026 it bought Claros, which makes voltage regulators that sit next to AI processors.",
+ "customers": "Makers of power supplies for AI data centres and servers, grid and energy-storage equipment makers, industrial and electric-vehicle suppliers, and the remaining consumer-charger customers.",
  "money": [
   [
-   "Power semiconductors",
-   "all",
-   "GaN ICs and SiC devices"
+   "Revenue",
+   "$14.0 million",
+   "Third quarter of 2026, up 38% from a year earlier"
   ],
   [
-   "Revenue",
-   "$46 million",
-   "Year 2025, down from $83 million in 2024; net loss $117 million"
+   "Non-GAAP operating loss",
+   "$10.9 million",
+   "Third quarter of 2026"
+  ],
+  [
+   "Cash",
+   "$531.5 million",
+   "September 30, 2026, with no debt"
   ]
  ],
- "moat": "Early leadership in GaN power ICs and a partnership on Nvidia's 800V data center power architecture.",
+ "moat": "Navitas has long experience with gallium nitride and high-voltage silicon carbide, and with Claros it can now offer parts for each step from the grid to the processor. The edge is unproven at scale: revenue is still small, larger chipmakers make the same materials, and design wins take years to become steady sales.",
  "rivals": [
-  "Power Integrations|POWI",
-  "Infineon",
   "Wolfspeed|WOLF",
-  "ON Semiconductor|ON"
+  "Power Integrations|POWI",
+  "onsemi|ON",
+  "Texas Instruments|TXN"
  ],
  "risks": [
-  "Revenue is small and falling",
-  "Large losses",
-  "Shift away from mobile chargers",
-  "Competition"
+  "Revenue is still tiny compared with the company’s spending and value",
+  "Quarterly losses continue, and the company expects them to persist",
+  "Larger rivals sell competing gallium nitride and silicon carbide chips",
+  "The shift away from the mobile market cut revenue sharply in 2025"
  ],
- "watch": "Data center design wins, revenue recovery and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "Book-to-bill reached 2 in the third quarter, with backlog into mid-2027",
+  "AI infrastructure is expected to exceed 40% of fourth-quarter sales",
+  "Adjusted gross margin improved for a third quarter in a row, to 40.0%"
+ ],
+ "watch": "Whether high-power sales keep rising fast enough in 2027 and when customers qualify its new 8-inch gallium nitride chips.",
+ "updated": "2026-12",
+ "view": [
+  "Navitas reported third-quarter 2026 revenue of $14.0 million on November 3, up 33% from the second quarter and 38% from a year earlier, its first year-on-year growth since 2024, as sales to AI data centres and grid customers rose quickly. Adjusted gross margin reached 40.0%, up for a third quarter in a row, and GAAP gross margin rose to 21.5% as some acquired technology finished being amortized.",
+  "The non-GAAP operating loss was $10.9 million and the adjusted loss was $0.03 a share. Management said book-to-bill was about 2 and the backlog reaches into mid-2027, and it expects AI infrastructure to make up more than 40% of fourth-quarter sales. Navitas ended September with $531.5 million of cash and no debt, then closed the Claros purchase on October 6 for about $126 million in cash plus shares.",
+  "Mid-December 2026 found the shares near $6.90, a market value of about $1.9 billion. With losses and very small revenue, P/E is not meaningful and the shares trade at about 46 times trailing sales. Because the company held a lot of cash at the end of September, enterprise value was about $1.3 billion before the Claros cash payment. The shares trade at about 2.4 times book value, and there is no dividend."
+ ],
+ "bull": "AI data-centre and grid orders turn into fast revenue growth and margins rise toward profit.",
+ "bear": "High-power design wins ramp slowly, larger rivals win key sockets and losses keep eating into cash."
 }

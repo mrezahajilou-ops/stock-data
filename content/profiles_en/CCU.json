@@ -1,42 +1,48 @@
 {
  "t": "CCU",
- "what": "Compañía Cervecerías Unidas (CCU) is a Chilean beverage company that brews beer (Cristal, Escudo, Heineken under license), makes soft drinks, water, juices, wine through Viña San Pedro Tarapacá, and pisco, in Chile, Argentina and other South American countries.",
- "customers": "Retailers, bars and restaurants in Chile, Argentina, Uruguay, Paraguay, Bolivia and Colombia.",
+ "what": "Compañía Cervecerías Unidas is a Chilean drinks group. It brews and sells beer, makes soft drinks, bottled water, juices, wine and spirits, and distributes international brands, with operations mainly in Chile, Argentina, Bolivia, Paraguay, Uruguay and Colombia.",
+ "customers": "Supermarkets, convenience stores, bars, restaurants and small corner shops across South America, and wine importers and distributors abroad.",
  "money": [
   [
-   "Chile",
-   "the largest part",
-   "Beer, non-alcoholic drinks and spirits"
+   "Net sales",
+   "CLP 760.4 billion",
+   "Third quarter of 2026, up 15.5%"
   ],
   [
-   "International business",
-   "large",
-   "Argentina and other countries"
+   "Net income",
+   "CLP 16.3 billion",
+   "Third quarter of 2026, up 5%"
   ],
   [
-   "Wine",
-   "smaller",
-   "Viña San Pedro Tarapacá"
-  ],
-  [
-   "Revenue",
-   "$2.82 billion",
-   "Year 2025; net income $113 million"
+   "Net income, nine months",
+   "CLP 49.4 billion",
+   "2026, down 20.4%"
   ]
  ],
- "moat": "Leading market shares and distribution networks in Chile.",
+ "moat": "CCU’s edge lies in its leading positions in Chilean beer and soft drinks, long licensing deals for global brands and dense distribution to small shops. That position is strong at home but weaker in Argentina, where inflation and currency swings hit results, and in wine, where demand is falling.",
  "rivals": [
-  "Anheuser-Busch InBev|BUD",
   "Ambev|ABEV",
-  "Coca-Cola Andina",
-  "Heineken"
+  "Coca-Cola FEMSA|KOF",
+  "Anheuser-Busch InBev|BUD"
  ],
  "risks": [
-  "Argentine economy and peso",
-  "Chilean consumer demand",
-  "Raw material costs",
-  "Competition from AB InBev"
+  "Wine segment EBITDA fell 35.5% in the third quarter",
+  "Nine-month net income was still 20.4% lower than a year earlier",
+  "Hyperinflation accounting in Argentina can swing results from quarter to quarter",
+  "Restructuring costs reached CLP 9.7 billion in the quarter"
  ],
- "watch": "Volumes, margins in Argentina, Chilean peso and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Consolidated volumes rose 4.4% in the third quarter",
+  "Water, flavoured drinks and low-alcohol products are growing",
+  "Cash from operations rose 60.3% over the first nine months"
+ ],
+ "watch": "Whether the third-quarter recovery carries into the busy fourth quarter and whether the wine business stabilizes.",
+ "updated": "2026-12",
+ "view": [
+  "CCU reported third-quarter 2026 net sales of CLP 760.4 billion on November 3, up 15.5% from a year earlier, as volumes rose 4.4% to 8.44 million hectolitres and prices rose in Argentina. Net income increased 5% to CLP 16.3 billion, a recovery after a loss in the second quarter.",
+  "The wine segment remained weak, with EBITDA down 35.5% amid poor industry conditions and restructuring costs; even without those costs it fell 11%. Restructuring expenses across the group totalled CLP 9.7 billion in the quarter as the company pushed its plan to focus on water, flavoured drinks and low-alcohol products. Over nine months, net income was down 20.4% at CLP 49.4 billion, while cash from operations rose 60.3%.",
+  "Mid-December 2026 found the US-listed shares near $9.67, a market value of about $1.8 billion. On trailing earnings the P/E is about 15.6, and on expected earnings about 13. Including net debt, enterprise value is about $2.7 billion, or about 11.8 times EBITDA. The shares trade at about 0.6 times sales and 1.2 times book value, and the dividend yields about 3.1%."
+ ],
+ "bull": "Chilean volumes keep growing, Argentina steadies and the wine restructuring brings margins back up.",
+ "bear": "Wine keeps shrinking, Argentina swings results and restructuring costs drag on profit."
 }

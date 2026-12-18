@@ -1,37 +1,48 @@
 {
  "t": "EXK",
- "what": "Endeavour Silver is a silver and gold producer with mines in Mexico, including Guanaceví, Bolañitos and the new Terronera mine, and it expanded into Peru by acquiring Kolpa in 2025.",
- "customers": "Silver and gold buyers and smelters.",
+ "what": "Endeavour Silver is a Canadian silver and gold miner with mines in Mexico and Peru. Its main operations are the new Terronera mine in Jalisco, the Guanaceví mine in Durango and the Kolpa mine in Peru, and it is developing the large Pitarrilla silver project in Mexico.",
+ "customers": "Smelters, refiners and metal traders that buy its concentrates and doré bars; its results follow the market prices of silver and gold.",
  "money": [
   [
-   "Silver",
-   "large",
-   "Silver from Mexican and Peruvian mines"
-  ],
-  [
-   "Gold and base metals",
-   "large",
-   "Gold and other metals"
-  ],
-  [
    "Revenue",
-   "$468 million",
-   "Year 2025, up from $218 million in 2024; net loss $119 million"
+   "$184.5 million",
+   "Third quarter of 2026"
+  ],
+  [
+   "Net earnings",
+   "$26.4 million",
+   "Third quarter of 2026, against a $42.0 million loss"
+  ],
+  [
+   "All-in sustaining cost",
+   "$29.54 per ounce",
+   "Third quarter of 2026, against a realized silver price of $62.42"
   ]
  ],
- "moat": "A growing silver production base in Mexico and Peru.",
+ "moat": "Endeavour’s edge is a growing set of silver mines with lower costs than a year ago and a large development project in Pitarrilla. Like all miners it has no control over metal prices, and its mines face operational and local-community risks.",
  "rivals": [
-  "First Majestic|AG",
+  "First Majestic Silver|AG",
   "Pan American Silver|PAAS",
-  "Hecla Mining|HL",
-  "Fortuna Mining|FSM"
+  "Hecla Mining|HL"
  ],
  "risks": [
-  "Silver and gold prices",
-  "Ramp-up of the Terronera mine",
-  "Mexican and Peruvian mining policy",
-  "Costs"
+  "Terronera stopped for 12 days in August over local community concerns",
+  "A cracked trunnion cut Guanaceví capacity late in the quarter",
+  "The company lowered its 2026 silver production guidance to 7.8 to 8.1 million ounces",
+  "Earnings depend heavily on silver and gold prices"
  ],
- "watch": "Production, Terronera ramp-up, costs and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Mine operating cash flow rose 139% to $94.7 million",
+  "Cash costs and all-in sustaining costs fell from a year earlier",
+  "The Kolpa expansion beat expectations and Terronera reached its target processing rate"
+ ],
+ "watch": "Whether Guanaceví makes up lost output in the fourth quarter and how the Pitarrilla project advances.",
+ "updated": "2026-12",
+ "view": [
+  "Endeavour Silver reported third-quarter 2026 results on November 9. It produced 2.1 million ounces of silver and 10,126 ounces of gold, up 19% and 39% from a year earlier. Revenue was $184.5 million, below analyst estimates because of shipment timing and the January sale of its Bolañitos mine. A realized silver price of $62.42 an ounce, up 62%, turned a $42.0 million loss a year earlier into net earnings of $26.4 million.",
+  "Mine operating cash flow before taxes rose 139% to $94.7 million, and cash costs fell to $16.55 an ounce while all-in sustaining costs fell to $29.54. The quarter had setbacks: Terronera stopped for 12 days in August while the company dealt with local community concerns, and a crack in a trunnion cut Guanaceví capacity for the last nine days of September. Endeavour lowered its 2026 silver guidance to 7.8 to 8.1 million ounces and narrowed its gold range to 42,000 to 43,500 ounces.",
+  "Mid-December 2026 found the shares near $7.79, a market value of about $2.3 billion. On trailing earnings the P/E is about 18.5, and on expected earnings about 10.7. Enterprise value is about $2.3 billion, or about 6.8 times EBITDA. The shares trade at about 3 times sales and 3.1 times book value, and there is no dividend."
+ ],
+ "bull": "Silver prices stay high, Terronera runs smoothly and Pitarrilla moves toward construction.",
+ "bear": "Metal prices fall, operational and community problems return and costs rise."
 }

@@ -1957,6 +1957,41 @@ def micron_results_dec_2026_article():
                     ('سهم مایکرون پس از گزارش چه کرد؟', 'پس از رشد ۷٫۲۴ درصدی در جلسه‌ی عادی، در معاملات پس از بازار ۵٫۳۲ درصد افت کرد.')],
                 links=[('/pages/stocks/mu', 'تحلیل سهام مایکرون'), ('/blogs/news/micron-earnings-preview-december-2026', 'پیش‌نمایش گزارش مایکرون'), ('/blogs/news/oracle-earnings-results-december-2026', 'نتایج فصلی اوراکل')])
 
+def lockheed_martin_explainer_dec_2026_article():
+    """Lockheed Martin explainer (Farsi, 18 Dec 2026; query «سهام لاکهید مارتین»). Numbers: data/stocks/LMT.json, close 17 Dec 2026."""
+    rows = [('درآمد دوازده ماه گذشته', '۷۹٫۱۲ میلیارد دلار', 'تا ۲۷ سپتامبر ۲۰۲۶'),
+            ('درآمد سال ۲۰۲۵', '۷۵٫۰۵ میلیارد دلار', '۷۱٫۰۴ میلیارد در ۲۰۲۴ و ۶۷٫۵۷ میلیارد در ۲۰۲۳'),
+            ('سود خالص دوازده ماه گذشته', '۶٫۵۱ میلیارد دلار', ''),
+            ('قیمت سهم', '۵۷۷٫۸۴ دلار', 'پایان معاملات ۱۷ دسامبر ۲۰۲۶'),
+            ('ارزش بازار', '۱۳۳٫۶ میلیارد دلار', ''),
+            ('نسبت قیمت به سود', '۲۰٫۵', 'بر پایه‌ی سود پیش‌بینی‌شده حدود ۱۸'),
+            ('سود نقدی سالانه‌ی هر سهم', '۱۳٫۸۰ دلار', 'بازده حدود ۲٫۵ درصد')]
+    tb = ('<table><thead><tr><th>شاخص</th><th>مقدار</th><th>توضیح</th></tr></thead><tbody>'
+          + ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>' % r for r in rows) + '</tbody></table>')
+    body = ('<p class="upd">۲۷ آذر ۱۴۰۵ (۱۸ دسامبر ۲۰۲۶)</p>'
+     '<p><b><a href="/pages/stocks/lmt">لاکهید مارتین</a> بزرگ‌ترین پیمانکار نظامی جهان از نظر درآمد است و بیشتر پولش را از دولت آمریکا می‌گیرد.</b> '
+     'سهم این شرکت در بورس نیویورک معامله می‌شود و یکی از شناخته‌شده‌ترین سهام صنایع دفاعی آمریکاست. این مطلب توضیح می‌دهد لاکهید چه می‌فروشد، درآمدش از کجا می‌آید و سهمش امروز با چه عددهایی معامله می‌شود.</p>'
+     '<h2>لاکهید مارتین چه می‌سازد؟</h2>'
+     '<p>شرکت چهار بخش اصلی دارد. بخش هوانوردی جنگنده‌های اف‌۳۵ و اف‌۱۶ را می‌سازد؛ اف‌۳۵ بزرگ‌ترین برنامه‌ی تسلیحاتی تاریخ آمریکاست و بزرگ‌ترین منبع درآمد شرکت. بخش موشک و کنترل آتش، موشک‌ها و سامانه‌های پدافندی می‌سازد. بخش سامانه‌های بالگرد و مأموریت، بالگردهای سیکورسکی از جمله بلک‌هاوک را تولید می‌کند. بخش فضا هم ماهواره، موشک‌های راهبردی و فضاپیمای اوریون را برای سازمان فضایی آمریکا می‌سازد.</p>'
+     '<h2>عددهای اصلی</h2>' + tb +
+     '<h2>درآمد از کجا می‌آید؟</h2>'
+     '<p>بیشتر درآمد لاکهید از قراردادهای دولت آمریکا، به‌ویژه وزارت دفاع، است و بخش دیگر از فروش به کشورهای متحد آمریکا. به همین دلیل بودجه‌ی نظامی آمریکا و تصمیم‌های کنگره درباره‌ی آن، مهم‌ترین عامل برای درآمد شرکت است. قراردادهای دفاعی معمولاً چندساله‌اند؛ برای همین درآمد لاکهید کمتر از بیشتر شرکت‌ها با رکود اقتصادی تغییر می‌کند.</p>'
+     '<h2>چه چیزی روی سهم اثر می‌گذارد؟</h2>'
+     '<p>تأخیر یا افزایش هزینه در برنامه‌های بزرگ می‌تواند سود را پایین بیاورد، چون در بعضی قراردادها شرکت هزینه‌ی اضافه را خودش می‌پردازد. در مقابل، قراردادهای بزرگ تازه و سفارش‌های کشورهای دیگر برای جنگنده و موشک، درآمد سال‌های بعد را مشخص می‌کنند. لاکهید بخش بزرگی از جریان نقدش را صرف سود نقدی و بازخرید سهام می‌کند.</p>'
+     '<p>همه‌ی عددها، ارزش‌گذاری و روند فصلی را در <a href="/pages/stocks/lmt">صفحه‌ی تحلیل سهم لاکهید مارتین</a> ببینید.</p>'
+     '<p class="dis">این مطلب فقط برای اطلاع‌رسانی است و توصیه‌ی خرید یا فروش نیست.</p>')
+    return dict(handle='lockheed-martin-stock-explained', date='2026-12-18T12:22:00Z', tags=['لاکهید مارتین', 'صنایع دفاعی', 'آموزش'],
+                title='سهام لاکهید مارتین: بزرگ‌ترین پیمانکار نظامی جهان چه می‌فروشد و سهمش با چه عددهایی معامله می‌شود؟',
+                seo_title='سهام لاکهید مارتین | درآمد، سود نقدی و بخش‌های شرکت',
+                seo_desc='لاکهید مارتین سازنده‌ی جنگنده‌ی اف‌۳۵ و بالگردهای سیکورسکی است. درآمد ۷۹٫۱ میلیارد دلاری، سود نقدی، نسبت قیمت به سود و آنچه روی سهم اثر می‌گذارد.',
+                body=body,
+                src=[('لاکهید مارتین: گزارش‌های سالانه و فصلی به سازمان بورس آمریکا', 'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000936468')],
+                qa=[('لاکهید مارتین چه می‌سازد؟', 'جنگنده‌های اف‌۳۵ و اف‌۱۶، موشک و سامانه‌های پدافندی، بالگردهای سیکورسکی و ماهواره و فضاپیما.'),
+                    ('درآمد لاکهید مارتین چقدر است؟', 'در دوازده ماهی که ۲۷ سپتامبر ۲۰۲۶ تمام شد حدود ۷۹٫۱۲ میلیارد دلار و در سال ۲۰۲۵ حدود ۷۵٫۰۵ میلیارد دلار.'),
+                    ('سهم لاکهید مارتین سود نقدی می‌دهد؟', 'بله. سود نقدی دوازده ماه گذشته ۱۳٫۸۰ دلار برای هر سهم بوده که با قیمت ۱۷ دسامبر حدود ۲٫۵ درصد بازده می‌دهد.')],
+                links=[('/pages/stocks/lmt', 'تحلیل سهام لاکهید مارتین'), ('/blogs/news/nike-earnings-results-december-2026', 'نتایج فصلی نایکی')])
+
+
 def nike_results_dec_2026_article():
     """Nike fiscal Q2 2027 results (Farsi, 18 Dec 2026). Facts: Nike 8-K of 17 Dec 2026; estimates from LSEG via CNBC."""
     rows = [('درآمد', '۱۱٫۰۲ میلیارد دلار', '۱۱ درصد کمتر از ۱۲٫۴۳ میلیارد دلار یک سال پیش'),
@@ -2133,7 +2168,7 @@ def best_stocks_2027_article():
 
 def main():
     arts = []
-    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article(), grail_galleri_dec_2026_article(), best_stocks_2027_article(), xenon_x_nova2_dec_2026_article(), micron_results_dec_2026_article(), nike_results_dec_2026_article()) if x]:
+    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article(), grail_galleri_dec_2026_article(), best_stocks_2027_article(), xenon_x_nova2_dec_2026_article(), micron_results_dec_2026_article(), nike_results_dec_2026_article(), lockheed_martin_explainer_dec_2026_article()) if x]:
         src = ''
         if a['src']:
             src = '<h2>منابع</h2><ul>' + ''.join('<li><a href="%s" rel="noopener nofollow" target="_blank">%s</a></li>' % (u, t) for t, u in a['src']) + '</ul>'

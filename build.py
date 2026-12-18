@@ -427,6 +427,15 @@ def quarterly(facts, tags, n=12, unit="USD"):
     """{quarter_end: value} for the last n fiscal quarters (USD filers).
     3-month values are taken directly when tagged, otherwise derived from the year-to-date figures
     (cash-flow items are only reported YTD): Q2 = 6M - 3M, Q3 = 9M - 6M, Q4 = 12M - 9M."""
+    # 9-month values filed under ANY of the tags (VSee filed its original 2025 nine months under another revenue tag
+    # than the restated one): candidates for the same-basis Q4 check below, never used otherwise
+    cum_any = defaultdict(set)
+    for tag in tags:
+        ns, name = tag.split(":")
+        for f in ((facts.get(ns, {}).get(name) or {}).get("units", {}) or {}).get(unit) or []:
+            st, en = f.get("start"), f.get("end")
+            if st and en and f.get("form") in QFORMS and f.get("val") is not None and 245 <= days(st, en) <= 290:
+                cum_any[(st, en)].add(f["val"])
     for tag in tags:
         ns, name = tag.split(":")
         units = (facts.get(ns, {}).get(name) or {}).get("units", {})
@@ -451,6 +460,31 @@ def quarterly(facts, tags, n=12, unit="USD"):
                     cum_all[key].add(f["val"])
                 if key not in cum or fd >= cum[key][1]:
                     cum[key] = (f["val"], fd)
+        # 18 Dec 2026: values filed in thousands against a USD unit inside one fiscal year. Plexus tags its 10-Q
+        # quarters as 980,170 (thousands) while the 10-K year is 4,032,966,000; Tigo Energy did the reverse with its
+        # 10-K year (103.5 billion on quarters of about 25 million). Within a fiscal year the year must be about
+        # 4/3 of its own nine months, and a quarter about a quarter of its year: where only a factor of 1,000 fixes
+        # that, the unit was the error.
+        _yrs = {k: cv for k, (cv, _) in cum.items() if 350 <= days(*k) <= 380 and cv and cv > 0}
+        for (st, en), (v, fd) in list(cum.items()):
+            if not (350 <= days(st, en) <= 380) or not v or v <= 0:
+                continue
+            others = [ov for k, ov in _yrs.items() if k != (st, en)]
+            if not others:
+                continue  # one year alone cannot tell which side carries the wrong unit
+            if any(ov < 0.01 * v for ov in others):
+                # another year of the same company is on the small scale: this year is the outlier (Tigo)
+                n9 = [cv for (s2, e2), (cv, _) in cum.items() if s2 == st and 245 <= days(s2, e2) <= 290 and cv and cv > 0]
+                if n9 and v / n9[0] > 300 and 1.0 <= v / 1000.0 / n9[0] <= 1.7:
+                    cum[(st, en)] = (v / 1000.0, fd)
+                continue
+            for (s2, e2), (cv, f2) in list(cum.items()):
+                k = days(s2, e2)
+                if s2 == st and k < 300 and cv and 0 < cv < 0.01 * v and 0.5 * k / 365 <= cv * 1000.0 / v <= 2 * k / 365:
+                    cum[(s2, e2)] = (cv * 1000.0, f2)
+            for e2, (cv, f2) in list(direct.items()):
+                if st < e2 < en and cv and 0 < cv < 0.01 * v and 0.125 <= cv * 1000.0 / v <= 0.5:
+                    direct[e2] = (cv * 1000.0, f2)
         q = {en: v for en, (v, _) in direct.items()}
         annual_ends = {}
         by_start = defaultdict(list)
@@ -463,7 +497,8 @@ def quarterly(facts, tags, n=12, unit="USD"):
             rows.sort()
             for (e0, v0), (e1, v1) in zip(rows, rows[1:]):
                 if 80 <= days(e0, e1) <= 115:
-                    if days(st, e1) >= 350 and v1 and v1 > 0 and len(cum_all[(st, e0)]) > 1:
+                    cands = cum_all[(st, e0)] | cum_any[(st, e0)]
+                    if days(st, e1) >= 350 and v1 and v1 > 0 and len(cands) > 1:
                         # Q4 = full year - 9 months. A later 10-Q can restate the prior-year 9 months (discontinued
                         # operations: Broadwind, VSee 2025) while the 10-K full year is still on the old basis; the
                         # newest 9-month figure then leaves a Q4 several times the other quarters. Use the 9-month
@@ -474,7 +509,7 @@ def quarterly(facts, tags, n=12, unit="USD"):
                                 return 99.0
                             return abs(math.log(q4 / (y9 / 3)))
                         if _gap(v0) > 0.9:  # newest Q4 more than ~2.5x (or under ~0.4x) its average quarter
-                            v0 = min(sorted(cum_all[(st, e0)]), key=_gap)
+                            v0 = min(sorted(cands), key=_gap)
                     derived[e1] = v1 - v0
         for en, v in derived.items():
             if en not in q:
@@ -680,11 +715,13 @@ def ttm_ytd(facts, tag, unit="USD"):
     filing that reports that period (so restated comparatives - spin-offs, corrections - are used). Independent of
     quarterly(), which differences year-to-date values from different filings."""
     ns, nm = tag.split(":")
-    D = {}
+    D, first = {}, {}
     for r in ((facts.get(ns, {}).get(nm) or {}).get("units", {}) or {}).get(unit) or []:
         if not r.get("start") or r.get("form") not in ("10-Q", "10-K", "10-Q/A", "10-K/A") or r.get("val") is None:
             continue
         k = (r["start"], r["end"])
+        if k not in first or r["filed"] < first[k][1]:
+            first[k] = (r["val"], r["filed"])
         if k in D and days(*k) >= 350 and D[k][2].startswith("10-K") != r["form"].startswith("10-K"):
             if r["form"].startswith("10-K"):
                 D[k] = (r["val"], r["filed"], r["form"])
@@ -706,6 +743,12 @@ def ttm_ytd(facts, tag, unit="USD"):
         return None, None
     prior = [k for k in D if abs(days(k[1], end) - 365) <= 12 and abs(days(*k) - L) <= 12 and k[0] == fy[0][0]]
     pv = D[prior[0]][0] if prior else None
+    if prior and D[prior[0]][1] > D[fy[0]][1]:
+        # the prior-year YTD was restated after the 10-K (discontinued operations: Broadwind 2026) while the full year
+        # is still on the old basis: full year + YTD - restated prior YTD mixes the two bases, so give no figure
+        ov = first.get(prior[0], (None, ""))
+        if ov[1] < D[fy[0]][1] and ov[0] and abs(pv - ov[0]) > 0.1 * abs(ov[0]):
+            return None, None
     if pv is None:
         for lk in D:
             if lk[0] == fy[0][0] and 70 <= days(*lk) - L <= 110:
@@ -959,6 +1002,14 @@ def build_company(cik, entry, facts):
             if series["revenue"][e]:
                 series["revenue"][e] = series["revenue"][e] / 1000.0
         meta["revenue_scaled"] = True
+    elif _ra and any(v / A < 12 for v, A in _ra):
+        # 18 Dec 2026: only some years carry the unit error (Tigo Energy 2024-2025 at 54 and 103 billion, earlier
+        # years right): scale just those years, when other years of the same company show a normal ratio
+        for e, v in list(series["revenue"].items()):
+            A = nearest(series["assets"], e)
+            if v and A and A > 0 and v / A > 100 and v / 1000 / A < 12:
+                series["revenue"][e] = v / 1000.0
+                meta["revenue_scaled"] = True
 
     # Operating cash flow of essentially zero in a year the company earned a solid profit is not a
     # result, it is a fact we failed to read: Centene showed $154M against $8.0B the year before.

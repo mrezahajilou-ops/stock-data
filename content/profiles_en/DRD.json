@@ -1,32 +1,48 @@
 {
  "t": "DRD",
- "what": "DRDGOLD is a South African gold producer that recovers gold by re-processing old mine tailings (waste dumps) around Johannesburg (Ergo) and the West Rand (Far West Gold Recoveries). It is majority owned by Sibanye-Stillwater.",
- "customers": "Gold refiners.",
+ "what": "DRDGOLD is a South African gold producer that recovers gold from old surface tailings dumps left by a century of mining around Johannesburg. Its two operations are Ergo, east of the city, and Far West Gold Recoveries near Carletonville. Sibanye-Stillwater holds a majority stake.",
+ "customers": "Its gold is refined and sold at the market price, so its real customers are the gold market itself; its shares trade in Johannesburg and as American depositary shares in New York.",
  "money": [
   [
-   "Gold from tailings",
-   "all",
-   "Gold recovered from old mine waste"
+   "Revenue",
+   "R11.16 billion",
+   "Fiscal year to June 2026, up 42%"
   ],
   [
-   "Revenue",
-   "$640 million",
-   "Fiscal year to June 2026, up from $443 million; net income $244 million"
+   "Gold produced",
+   "4,839 kg",
+   "Fiscal 2026, above guidance"
+  ],
+  [
+   "Cash",
+   "R2.8 billion",
+   "June 30, 2026, with no debt"
   ]
  ],
- "moat": "Large tailings resources and low-risk surface operations.",
+ "moat": "DRDGOLD’s edge is its skill at processing very low-grade tailings at scale and at low cost, an unusual niche with few direct peers. It also owns a large solar plant that supplies much of Ergo’s power. Its fortunes, though, rest almost entirely on the gold price in rand.",
  "rivals": [
   "Sibanye-Stillwater|SBSW",
   "Gold Fields|GFI",
-  "Harmony Gold|HMY",
-  "AngloGold Ashanti|AU"
+  "Harmony Gold|HMY"
  ],
  "risks": [
-  "Gold price and rand exchange rate",
-  "Power supply problems in South Africa",
-  "Labor relations",
-  "Water and environmental rules"
+  "Earnings move closely with the gold price and the rand",
+  "Grades of around 0.2 grams per tonne leave little room for cost overruns",
+  "Large spending on the Vision 2028 expansion projects must come in on time",
+  "South African power, water and labor costs keep rising"
  ],
- "watch": "Gold production, costs, expansion projects and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Operating profit rose 83% to R6.45 billion in fiscal 2026",
+  "The final dividend of R1.20 a share was 200% higher than a year earlier",
+  "Daggafontein, Witkop and other Vision 2028 projects add processing capacity"
+ ],
+ "watch": "Progress on commissioning the Vision 2028 projects and the half-year results due in early 2027.",
+ "updated": "2026-12",
+ "view": [
+  "DRDGOLD reported results for the year to June 2026 on August 19, 2026. Revenue rose 42% to R11.16 billion as the gold price climbed about 40%, and operating profit increased 83% to R6.45 billion. Headline earnings rose 89% to R4.25 billion, or 492.1 cents a share. Gold production was 4,839 kilograms, above the top end of guidance, at an average yield of just under 0.2 grams per tonne.",
+  "Cash operating costs stayed under R1 million a kilogram, up 7%, and free cash flow rose 85% to about R2.3 billion even as the company spent heavily on its Vision 2028 growth projects. Cash reached R2.8 billion with no debt. The board declared a final dividend of R1.20 a share, after an interim dividend of R0.50, extending the company’s record of paying dividends to 19 straight years.",
+  "Mid-December 2026 found the New York shares near $21.79, a market value of about $1.9 billion. The stock trades at about 7.5 times trailing earnings, 3 times sales, 15.6 times free cash flow and 5.2 times EBITDA, and the dividend yields about 4.7%. We leave out the forward P/E because it rests on a single analyst estimate that does not match the trailing figures."
+ ],
+ "bull": "Gold stays high, new plants lift output and the cash keeps flowing to dividends.",
+ "bear": "A falling gold price or stronger rand squeezes thin margins on low-grade material."
 }

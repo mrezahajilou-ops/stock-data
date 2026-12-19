@@ -1,42 +1,48 @@
 {
  "t": "IDT",
- "what": "IDT provides fintech and communications services for under-served markets: National Retail Solutions (point-of-sale terminals for independent stores), BOSS Money remittances, net2phone cloud business phones, and traditional calling services such as BOSS Revolution.",
- "customers": "Immigrant communities, independent convenience stores and small businesses.",
+ "what": "IDT runs a group of fintech and communications businesses: National Retail Solutions, a point-of-sale and payments network for independent stores; BOSS Money, an international money transfer service; net2phone, cloud phone and contact-center software; and IDT Digital Services, which includes the BOSS Revolution calling app and the Zendit mobile top-up platform, alongside an older wholesale calling business.",
+ "customers": "Immigrant households sending money and mobile credit abroad, independent convenience stores and bodegas in the US, small and mid-sized businesses buying cloud phone systems, and carriers that use its wholesale network.",
  "money": [
   [
-   "Traditional communications",
-   "the largest part",
-   "International calling and carrier services"
-  ],
-  [
-   "Fintech and NRS",
-   "growing",
-   "Remittances and point-of-sale platform"
-  ],
-  [
-   "net2phone",
-   "smaller",
-   "Cloud phone systems"
-  ],
-  [
    "Revenue",
-   "$1.30 billion",
-   "Fiscal year to July 2026; net income $87 million"
+   "$347.6 million",
+   "Fiscal first quarter to October 2026, up 8%"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$45.4 million",
+   "Fiscal first quarter, a record, up 20%"
+  ],
+  [
+   "Cash and liquid securities",
+   "$268 million",
+   "October 31, 2026, with no debt"
   ]
  ],
- "moat": "Strong relationships with immigrant communities and thousands of independent retailers.",
+ "moat": "IDT’s advantage is its reach into immigrant communities and the small stores that serve them, built over decades of selling calling cards. NRS has thousands of terminals in independent shops, and BOSS uses that network and its app to sell transfers. Each business, though, faces larger or more specialized rivals.",
  "rivals": [
   "Western Union|WU",
   "Remitly|RELY",
-  "Intermex|IMXI",
-  "Toast|TOST"
+  "RingCentral|RNG"
  ],
  "risks": [
-  "Traditional calling is declining",
-  "Remittance competition",
-  "Immigration policy",
-  "Controlled by its founder"
+  "Management flagged rising competition from smaller private point-of-sale providers",
+  "Direct sales of net2phone’s AI services have been harder than expected",
+  "The traditional calling business keeps shrinking",
+  "Money transfer pricing is competitive and exposed to remittance rules"
  ],
- "watch": "NRS and fintech growth, calling decline and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "NRS revenue grew 27% to $47.1 million in the quarter",
+  "Gross margin widened 270 basis points to 39.3% on a better business mix",
+  "The new white-label eSIM store on Zendit opens a business-to-business channel"
+ ],
+ "watch": "Whether results track toward the top of the fiscal 2027 ranges as management said, and whether NRS terminal growth holds up against new competitors.",
+ "updated": "2026-12",
+ "view": [
+  "IDT reported fiscal first-quarter revenue of $347.6 million on December 3, 2026, up 8% from a year earlier and its fastest growth since fiscal 2022. Gross profit rose 16% to a record $136.6 million, income from operations increased 20% to $37.2 million and adjusted EBITDA reached a record $45.4 million. Net income attributable to IDT rose 24% to $27.7 million, or $1.11 a diluted share.",
+  "NRS revenue grew 27% to $47.1 million, BOSS Money 10% to $44.0 million, IDT Digital Services 12% to $117.4 million and net2phone 8% to $25.2 million, whose annualized revenue passed $100 million for the first time. IDT kept its fiscal 2027 targets of $545 million to $555 million in gross profit and $176 million to $180 million in adjusted EBITDA, said results should trend toward the top, and declared a $0.07 quarterly dividend.",
+  "Mid-December 2026 found the shares near $77.46, a market value of about $1.9 billion. The stock trades at about 21 times trailing earnings and 17 times expected earnings, 1.5 times sales, 18.1 times free cash flow and 11.2 times EBITDA, and 4.8 times book value. The dividend yields about 0.4%."
+ ],
+ "bull": "The higher-margin businesses keep growing and lift profits while the old calling business fades slowly.",
+ "bear": "New POS rivals slow NRS and money transfer prices fall."
 }

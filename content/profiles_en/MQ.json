@@ -1,32 +1,48 @@
 {
  "t": "MQ",
- "what": "Marqeta runs a modern card-issuing platform. Companies use its software and APIs to launch and manage their own debit, prepaid and credit card programs, controlling in real time how cards can be used, with built-in risk management and rewards; its platform processes the card transactions behind many fintech and commerce apps.",
- "customers": "Fintechs, buy-now-pay-later firms, delivery and expense-management companies, and banks.",
+ "what": "Marqeta runs a cloud platform that lets companies issue and manage their own payment cards, handling card processing, spending controls, tokenization and, for many clients, full program management. Its customers include fintechs, lenders, delivery and expense-management companies and large technology firms.",
+ "customers": "Fintechs and neobanks, buy-now-pay-later lenders, on-demand delivery apps, corporate expense platforms and big technology companies that want branded debit, credit or prepaid cards.",
  "money": [
   [
-   "Platform services",
-   "nearly all",
-   "Fees based on payment volume processed through its platform"
+   "Total processing volume",
+   "$126 billion",
+   "Third quarter of 2026, up 29%"
   ],
   [
-   "Revenue",
-   "$625 million",
-   "2025; net loss $14 million"
+   "Net revenue",
+   "$176 million",
+   "Third quarter of 2026, up 8%"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$39 million",
+   "Third quarter of 2026, up 28%, 22% margin"
   ]
  ],
- "moat": "Flexible, cloud-native issuing technology and integration into the payment flows of large customers, which are hard to switch.",
+ "moat": "Marqeta’s advantage is a modern, flexible issuing platform that is hard to replace once a card program is built on it, plus scale with some of the largest card programs in fintech. Revenue grows more slowly than volume, though, because large clients get lower rates, and a few customers make up much of the business.",
  "rivals": [
-  "Galileo (SoFi)|SOFI",
   "Fiserv|FISV",
-  "Adyen",
-  "Stripe"
+  "Global Payments|GPN",
+  "SoFi Technologies|SOFI"
  ],
  "risks": [
-  "Dependence on a few large customers such as Block",
-  "Pricing pressure on renewals",
-  "Regulation of partner banks and fintech programs",
-  "Competition from larger processors"
+  "Revenue grew 8% while processing volume grew 29%, as mix moved to lower-fee processing",
+  "Full-year 2026 revenue guidance was lowered in November",
+  "A small number of large customers account for a big share of revenue",
+  "Card issuing faces price pressure from banks and processors"
  ],
- "watch": "Watch total processing volume, customer concentration and profitability.",
- "updated": "2026-12"
+ "opportunities": [
+  "Adjusted EBITDA margin reached a record 22% of net revenue",
+  "Square moved card accounts onto Marqeta, its first program on the American Express network",
+  "Annualized processing volume passed $500 billion for the first time"
+ ],
+ "watch": "Fourth-quarter revenue against the lowered guidance and whether new programs lift revenue growth closer to volume growth.",
+ "updated": "2026-12",
+ "view": [
+  "Marqeta reported third-quarter results on November 3, 2026. Total processing volume rose 29% to $126 billion, net revenue increased 8% to $176 million and gross profit 7% to $122 million, a 69% gross margin. Revenue grew more slowly than volume because card programs where Marqeta only processes, with little or no program management, grew fastest. Adjusted EBITDA rose 28% to $39 million, a record 22% margin.",
+  "Net income was $115 million, or $1.09 a share, including a one-time $107 million tax benefit from releasing a valuation allowance on deferred tax assets; operating income was $6.3 million against a loss a year earlier. The company lowered its 2026 revenue guidance to about $694 million to $700 million and guided to about 4% revenue growth in the fourth quarter. New programs included Square’s move onto Marqeta and a Google Wallet offering for children.",
+  "Mid-December 2026 found the shares near $15.64, a market value of about $1.6 billion and an enterprise value near $0.9 billion after cash. The trailing P/E of about 12 is lifted by the one-time tax benefit; on expected earnings it is about 35. The shares trade at about 2.35 times sales, 11.8 times free cash flow and 1.9 times book value. We leave out EV/EBITDA, because our trailing EBITDA is far below the adjusted EBITDA the company reports."
+ ],
+ "bull": "Processing volume keeps growing fast and margins keep widening as costs fall.",
+ "bear": "Revenue lags volume, big clients press on price and guidance keeps slipping."
 }

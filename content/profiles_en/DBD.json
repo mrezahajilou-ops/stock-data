@@ -1,37 +1,48 @@
 {
  "t": "DBD",
- "what": "Diebold Nixdorf makes ATMs and banking self-service machines and retail point-of-sale and self-checkout systems, with software and services, after emerging from bankruptcy restructuring in 2023.",
- "customers": "Banks and retailers worldwide.",
+ "what": "Diebold Nixdorf makes and services ATMs, branch automation equipment and point-of-sale and self-checkout systems for banks and retailers in more than 100 countries. More than half of its revenue comes from services, software and maintenance on the machines it has installed.",
+ "customers": "Banks and credit unions running ATM and branch networks, and grocery, convenience and other retail chains buying checkout systems, kiosks and the software and maintenance behind them.",
  "money": [
   [
-   "Banking",
-   "the largest part",
-   "ATMs, software and services"
-  ],
-  [
-   "Retail",
-   "smaller",
-   "Checkout systems and services"
-  ],
-  [
    "Revenue",
-   "$3.81 billion",
-   "Year 2025; net income $95 million"
+   "$994.3 million",
+   "Third quarter of 2026, up 5%; services $565.0 million"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$127.8 million",
+   "Third quarter of 2026, up 5%"
+  ],
+  [
+   "2026 outlook",
+   "$490–510 million",
+   "Adjusted EBITDA, cut from $510–535 million in October"
   ]
  ],
- "moat": "A large installed base of ATMs and long service contracts.",
+ "moat": "Diebold’s advantage is its very large installed base of ATMs and checkout machines and the field-service network that maintains them, which makes switching costly for banks and retailers. The weakness is the hardware side, where orders are lumpy, prices are competitive and margins depend on mix and component costs.",
  "rivals": [
   "NCR Atleos|NATL",
-  "NCR Voyix",
-  "Hyosung",
-  "Fujitsu"
+  "NCR Voyix|VYX",
+  "Crane NXT|CXT"
  ],
  "risks": [
-  "Cash use is falling",
-  "Debt",
-  "Retail technology competition",
-  "Execution of cost cuts"
+  "Product gross margin fell 530 basis points to 22.1% in the third quarter on mix",
+  "Memory and raw-material costs weighed on the 2026 outlook",
+  "Free cash flow was a $45.9 million outflow in the third quarter, excluding tax payments",
+  "Cash use in banking depends on how long banks keep investing in ATM fleets"
  ],
- "watch": "Free cash flow, margins, debt and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Retail revenue grew 16.1%, a fourth straight quarter of double-digit growth",
+  "A new $250 million share buyback was authorized",
+  "Wins included a deal for 1,450 ATMs for a customer in Asia"
+ ],
+ "watch": "Whether fourth-quarter cash flow lands within the cut guidance and whether product margins recover from the third quarter.",
+ "updated": "2026-12",
+ "view": [
+  "Diebold Nixdorf reported third-quarter revenue of $994.3 million on October 28, 2026, up 5% from a year earlier, led by a 16.1% rise in retail sales. Adjusted EBITDA rose 5% to $127.8 million and adjusted earnings per share were $1.34, but net income attributable to shareholders fell to $6.6 million from $41.1 million, or $0.19 a share against $1.11, as operating profit roughly halved and product gross margin fell 530 basis points on mix.",
+  "The company cut its 2026 outlook for adjusted EBITDA to $490 million to $510 million, from $510 million to $535 million, and for free cash flow to $190 million to $210 million, citing revenue mix and raw-material costs, and narrowed revenue guidance to $3.86 billion to $3.90 billion. The board approved a new $250 million share repurchase program. The shares fell about 13% on the day of the report.",
+  "Mid-December 2026 found the shares near $47.10, a market value of about $1.6 billion. On trailing GAAP earnings the P/E is about 22, while on expected adjusted earnings it is about 8. The shares trade at about 0.4 times sales, 9.8 times free cash flow, 7.5 times EBITDA on an enterprise value of about $2.5 billion and 1.7 times book value, and there is no dividend."
+ ],
+ "bull": "Retail growth continues, product margins recover and the buyback shrinks the share count.",
+ "bear": "Hardware margins stay under pressure and cash flow keeps missing targets."
 }

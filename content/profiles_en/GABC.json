@@ -1,36 +1,48 @@
 {
  "t": "GABC",
- "what": "German American Bancorp is a bank holding company based in Jasper, Indiana. Its German American Bank runs about 94 offices across southern and central Indiana, Kentucky and Ohio, where in Columbus and Greater Cincinnati it does business as Heartland Bank. It offers deposits, business and farm lending, mortgages, wealth management, brokerage and insurance.",
- "customers": "Families, small and mid-sized businesses, farms and local institutions in its Indiana, Kentucky and Ohio markets.",
+ "what": "German American Bancorp is the holding company for German American Bank, a community bank based in Jasper, Indiana, with branches across southern Indiana and Kentucky and, since the Heartland purchase in 2025, central Ohio. Besides loans and deposits it runs wealth management, trust and brokerage services.",
+ "customers": "Small and mid-sized businesses, farmers, commercial real estate owners and households in its towns and cities, plus families and businesses that use its trust, investment and retirement services.",
  "money": [
   [
-   "Net interest income",
-   "largest",
-   "Interest on loans and securities minus interest paid on deposits"
+   "Net income",
+   "$38.6 million",
+   "Third quarter of 2026, a record, $1.03 a share"
   ],
   [
-   "Fees",
-   "smaller",
-   "Wealth management, insurance, card and deposit service fees"
+   "Net interest margin",
+   "4.42%",
+   "Third quarter of 2026, up 12 basis points from the second quarter"
   ],
   [
-   "Revenue",
-   "$361 million",
-   "2025; net income $113 million"
+   "Deposits",
+   "$6.94 billion",
+   "September 30, 2026, about 28% of them non-interest-bearing"
   ]
  ],
- "moat": "Strong local deposit franchise in smaller Midwest communities and a long record of conservative lending.",
+ "moat": "German American’s advantage is a dense local branch network in smaller markets where it competes with few large banks, which gives it cheap, loyal deposits. Credit has been strong for years. Its scale is modest, though, and commercial real estate is the largest part of the loan book.",
  "rivals": [
-  "First Merchants|FRME",
   "Old National|ONB",
-  "Stock Yards Bancorp|SYBT"
+  "First Merchants|FRME",
+  "Horizon Bancorp|HBNC"
  ],
  "risks": [
-  "Interest-rate changes squeezing lending margins",
-  "Commercial real estate and agricultural loan credit",
-  "Integration of acquired banks",
-  "Competition for deposits"
+  "Commercial real estate makes up about 54% of the loan portfolio",
+  "Deposits fell $59.3 million in the third quarter while loans grew",
+  "Funding costs could rise faster than loan yields if competition for deposits sharpens",
+  "Non-interest expense rose 7% from a year earlier in the third quarter"
  ],
- "watch": "Watch net interest margin, deposit costs and credit quality after its Ohio expansion.",
- "updated": "2026-12"
+ "opportunities": [
+  "Net charge-offs were only 0.04% of loans, annualized, in the third quarter",
+  "Return on average assets reached a record 1.83%",
+  "The Heartland deal widened the footprint into the Columbus, Ohio market"
+ ],
+ "watch": "Whether deposits grow again alongside loans and how far the net interest margin holds near its current level.",
+ "updated": "2026-12",
+ "view": [
+  "German American Bancorp reported record third-quarter net income of $38.6 million, or $1.03 a share, on October 26, 2026, up from $35.1 million, or $0.94, a year earlier. Net interest income rose 10% to $83.5 million as the net interest margin widened to 4.42%, and a lower credit-loss provision added to the gain. Return on average assets was 1.83% and return on tangible common equity 19.29%.",
+  "Credit stayed clean: annualized net charge-offs were 0.04% of loans and non-performing assets 0.29% of total assets. Deposits ended the quarter at $6.94 billion, $59.3 million lower than in June, and the bank said its loan pipeline entering the fourth quarter was encouraging. For the first nine months, net income was $110.0 million, or $2.93 a share, and the board kept the quarterly dividend at $0.31.",
+  "Mid-December 2026 found the shares near $41.63, a market value of about $1.6 billion. The stock trades at about 10.7 times trailing earnings and 10.2 times expected earnings, at 1.36 times book value and about 4 times revenue, and the dividend yields about 3.0%. We leave out enterprise-value multiples, which mean little for a bank whose deposits are its raw material."
+ ],
+ "bull": "Margins hold, loans keep growing and credit stays as clean as it has been.",
+ "bear": "Deposit outflows push up funding costs and commercial real estate losses appear."
 }

@@ -1,37 +1,48 @@
 {
  "t": "MRVI",
- "what": "Maravai LifeSciences makes nucleic acid products such as mRNA, CleanCap mRNA capping technology and oligonucleotides, plus specialty enzymes, used by drug and vaccine developers.",
- "customers": "Biopharmaceutical companies, researchers and diagnostics makers.",
+ "what": "Maravai LifeSciences supplies key materials for making drugs, vaccines and diagnostics. Its TriLink unit sells mRNA building blocks, including CleanCap capping reagents and custom mRNA, and its Cygnus unit sells kits that detect impurities left over from biologic drug production.",
+ "customers": "Biotech and pharmaceutical companies developing mRNA and gene therapies, contract manufacturers, academic labs and makers of biologic drugs that must test for host-cell proteins.",
  "money": [
   [
-   "Nucleic acid production",
-   "the largest part",
-   "mRNA, capping reagents and oligonucleotides"
-  ],
-  [
-   "Biologics safety testing",
-   "smaller",
-   "Testing kits"
-  ],
-  [
    "Revenue",
-   "$186 million",
-   "Year 2025, down from $259 million in 2024; net loss $131 million"
+   "$45.9 million",
+   "Third quarter of 2026, up 10%"
+  ],
+  [
+   "Net loss",
+   "$24.0 million",
+   "Third quarter of 2026, narrower than $45.1 million a year earlier"
+  ],
+  [
+   "2026 outlook",
+   "$212–216 million",
+   "Revenue guidance, raised in November"
   ]
  ],
- "moat": "Patented CleanCap technology widely used in mRNA medicines.",
+ "moat": "Maravai’s advantage lies in patented CleanCap technology and long experience making mRNA ingredients to clinical and commercial standards, plus Cygnus kits that are widely used in drug quality testing. The business shrank sharply after pandemic vaccine demand ended, and orders from clinical customers remain uneven.",
  "rivals": [
-  "Thermo Fisher|TMO",
+  "Thermo Fisher Scientific|TMO",
   "Danaher|DHR",
-  "TriLink",
-  "Charles River|CRL"
+  "Repligen|RGEN"
  ],
  "risks": [
-  "Demand fell sharply after COVID vaccines",
-  "Customer concentration",
-  "Losses",
-  "Biotech funding"
+  "Sales fell from the second quarter as COVID-related CleanCap revenue rolled off",
+  "Orders for clinical-grade materials are lumpy",
+  "The company is still losing money on a GAAP basis",
+  "Much demand depends on biotech funding for mRNA programs"
  ],
- "watch": "Revenue recovery, new customers and cost cuts.",
- "updated": "2026-12"
+ "opportunities": [
+  "mRNA revenue rose 28% from a year earlier",
+  "Four Discovery mRNA customers moved to clinical-grade supply in the quarter",
+  "Full-year adjusted EBITDA guidance was raised to $40 million to $42 million"
+ ],
+ "watch": "Fourth-quarter revenue against the raised guidance and how many early-stage customers move into clinical supply.",
+ "updated": "2026-12",
+ "view": [
+  "Maravai LifeSciences reported third-quarter revenue of $45.9 million on November 4, 2026, up 10% from a year earlier. TriLink sales rose 11.8% to $28.4 million, led by 28% growth in mRNA products, and Cygnus sales rose 7.5% to $17.5 million. GAAP gross margin improved to 35.3% from 13.6%, the net loss narrowed to $24.0 million from $45.1 million, and adjusted EBITDA turned positive at $5.8 million.",
+  "The company added 70 new Discovery mRNA customers and four new clinical-grade customers in the quarter, and four existing Discovery customers moved to clinical-stage supply. It raised its 2026 guidance for the fourth time, to revenue of $212 million to $216 million and adjusted EBITDA of $40 million to $42 million. Sales were lower than in the second quarter as pandemic-related CleanCap revenue faded.",
+  "Mid-December 2026 found the shares near $7.51, a market value of about $2.0 billion and an enterprise value near $2.1 billion. There is no P/E because of losses, and analysts expect a small loss again next year. The shares trade at about 9.2 times trailing sales and about 10 times book value."
+ ],
+ "bull": "mRNA customers move into clinical and commercial supply and push sales and margins higher.",
+ "bear": "Orders stay lumpy, losses continue and growth fails to justify the sales multiple."
 }

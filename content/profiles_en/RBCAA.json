@@ -1,36 +1,48 @@
 {
  "t": "RBCAA",
- "what": "Republic Bancorp is the Louisville, Kentucky-based holding company of Republic Bank & Trust Company. Beyond traditional banking through branches in Kentucky and nearby states, it runs national specialty businesses: tax refund products offered through tax preparers, prepaid card programs and short-term consumer credit products.",
- "customers": "Individuals and businesses in its branch markets, plus tax preparers, prepaid card managers and consumers nationwide.",
+ "what": "Republic Bancorp is the holding company for Republic Bank & Trust, based in Louisville, Kentucky, with branches in Kentucky, Indiana, Florida, Ohio and Tennessee. Beside traditional banking and warehouse lending to mortgage companies, it runs national tax-refund products through tax preparers, prepaid card programs and a consumer lending unit.",
+ "customers": "Households and businesses in its branch markets, mortgage lenders using its warehouse lines, and taxpayers across the US who receive refund advances and refund transfers through tax preparers.",
  "money": [
   [
-   "Traditional banking",
-   "largest",
-   "Loans, deposits and mortgage banking through its branch network"
+   "Net income",
+   "$31.1 million",
+   "Third quarter of 2026, $1.59 a Class A share"
   ],
   [
-   "Specialty segments",
-   "smaller, seasonal",
-   "Tax refund solutions, payment solutions and consumer credit products"
+   "Net interest margin",
+   "5.08%",
+   "Third quarter of 2026, up 43 basis points"
   ],
   [
-   "Revenue",
-   "$417 million",
-   "2025; net income $131 million"
+   "Core Banking net income",
+   "$22.8 million",
+   "Third quarter of 2026, up 15%"
   ]
  ],
- "moat": "Strong capital, a stable Louisville deposit base and niche national businesses that are hard for regular community banks to copy.",
+ "moat": "Republic’s edge is a mix of a steady regional bank and niche national businesses, above all its tax-refund products, which few banks offer and which bring cheap seasonal funding and fees. Those niches carry regulatory and partner risk, and much of the tax business lands in the first quarter.",
  "rivals": [
   "Stock Yards Bancorp|SYBT",
-  "Fifth Third|FITB",
-  "PNC Financial|PNC"
+  "Community Trust Bancorp|CTBI",
+  "Green Dot|GDOT"
  ],
  "risks": [
-  "Regulation of tax refund and short-term consumer credit products",
-  "Interest-rate changes squeezing margins",
-  "Seasonality of tax-season income",
-  "Commercial real estate credit"
+  "The credit-loss provision rose to $10.5 million from $2.0 million in the third quarter",
+  "Nine-month net income fell 2% from a year earlier",
+  "Tax and prepaid programs depend on partners and on consumer finance rules",
+  "Earnings swing with the tax season, concentrated in the first quarter"
  ],
- "watch": "Watch tax-season volumes, net interest margin and credit quality.",
- "updated": "2026-12"
+ "opportunities": [
+  "Core Banking net interest income rose 8% to $66.1 million",
+  "A new Republic Payment Solutions program began adding results in the third quarter",
+  "Return on average assets was 1.74%"
+ ],
+ "watch": "The size of the 2027 tax season for the refund products and the trend in loan-loss provisions.",
+ "updated": "2026-12",
+ "view": [
+  "Republic Bancorp reported third-quarter net income of $31.1 million, or $1.59 a diluted Class A share, up from $29.7 million and $1.52 a year earlier. Net interest income rose 11% to $85.7 million and the net interest margin widened 43 basis points to 5.08%, while the provision for credit losses rose to $10.5 million from $2.0 million. Return on average assets was 1.74% and return on equity 10.48%.",
+  "Core Banking net income rose 15% to $22.8 million, driven by margin expansion and organic loan growth, although comparisons were hurt by the sale of about $82 million of loans in the first quarter. The company said a new Republic Payment Solutions program launched late in the second quarter began contributing. For the first nine months, net income was $106.5 million, down 2%, or $5.44 a share.",
+  "Mid-December 2026 found the Class A shares near $76.29, a market value of about $1.5 billion. The stock trades at about 11.7 times trailing earnings and 10.4 times expected earnings, 1.29 times book value and about 3.6 times revenue, and the dividend yields about 2.6%. We leave out enterprise-value multiples, which mean little for a bank."
+ ],
+ "bull": "Core banking margins hold and the niche tax and payments businesses keep adding fees.",
+ "bear": "Credit costs keep climbing or a partner or rule change hurts the tax-refund business."
 }

@@ -1,32 +1,48 @@
 {
  "t": "STUB",
- "what": "StubHub Holdings runs StubHub and viagogo, which it describes as the largest global secondary ticketing marketplace, where fans buy and sell tickets for sports, concerts and theater. It went public in 2025.",
- "customers": "Fans buying tickets and individual and professional sellers.",
+ "what": "StubHub runs one of the world’s largest marketplaces for reselling tickets to concerts, sports, theater and other live events, through StubHub in North America and viagogo internationally. It earns fees from buyers and sellers on each sale and does not own the tickets it lists.",
+ "customers": "Fans buying tickets to live events, and individuals, brokers, teams and promoters selling tickets on its platform.",
  "money": [
   [
-   "Marketplace fees",
-   "nearly all",
-   "Fees from buyers and sellers"
+   "Gross merchandise sales",
+   "$2.6 billion",
+   "Third quarter of 2026, up 7%"
   ],
   [
-   "Revenue",
-   "$1.75 billion",
-   "Year 2025; net loss $1.91 billion, including large one-off charges around its IPO"
+   "Adjusted EBITDA",
+   "$124.1 million",
+   "Third quarter of 2026, up 84%, 25% margin"
+  ],
+  [
+   "2026 outlook",
+   "$10.175–10.375 billion",
+   "Gross merchandise sales, raised in November"
   ]
  ],
- "moat": "A large marketplace with strong brand recognition and network effects between buyers and sellers.",
+ "moat": "StubHub’s advantage is scale: with the most buyers and sellers, its marketplace offers the widest choice, which draws in more of both, and its brand is well known. That edge is limited by primary sellers such as Ticketmaster moving into resale, by regulation of ticket fees and by heavy spending on search advertising.",
  "rivals": [
-  "Live Nation (Ticketmaster)|LYV",
+  "Live Nation|LYV",
   "Vivid Seats|SEAT",
-  "TKO|TKO",
-  "SeatGeek"
+  "eBay|EBAY"
  ],
  "risks": [
-  "Regulation of ticket resale and pricing",
-  "Competition from primary ticket sellers",
-  "Depends on major events",
-  "Debt"
+  "Growth in gross merchandise sales slowed to 7% from 34% in the second quarter",
+  "Litigation reserves rose to $19.0 million in the third quarter",
+  "Laws on ticket pricing, fee disclosure and resale caps could cut fees",
+  "Debt still stood at about $1.3 billion"
  ],
- "watch": "Gross merchandise sales, take rate, regulation and profitability.",
- "updated": "2026-12"
+ "opportunities": [
+  "Marketing spending fell as a share of revenue, lifting margins",
+  "Net leverage fell to 2.5 times EBITDA from 4.5 times at the end of 2025",
+  "Gross margin rose 2 points to 85%"
+ ],
+ "watch": "Fourth-quarter sales growth after the World Cup boost and whether margins hold near 25%.",
+ "updated": "2026-12",
+ "view": [
+  "StubHub reported third-quarter results on November 10, 2026. Gross merchandise sales rose 7% to $2.6 billion, helped by the World Cup in North America, and revenue increased 7% to $502.0 million. Adjusted EBITDA rose 84% to $124.1 million as marketing spending fell, and the margin reached 25%. Net income was $33.6 million, against a $1.295 billion loss a year earlier that included $1.405 billion of stock-based compensation.",
+  "Revenue and GAAP earnings came in below analyst estimates, weighed down by stock compensation, a litigation reserve and debt-refinancing costs. The company raised its 2026 outlook for gross merchandise sales to $10.175 billion to $10.375 billion, kept adjusted EBITDA guidance at $400 million to $420 million, extended debt maturities at lower rates and named a new chief financial officer from Tripadvisor to start in January.",
+  "Mid-December 2026 found the shares near $4.34, a market value of about $1.7 billion. There is no trailing P/E because of last year’s losses; on expected earnings the P/E is about 8. The shares trade at about 0.85 times sales, 7.2 times free cash flow and about book value. We leave out EV/EBITDA, because our trailing EBITDA is far below the adjusted EBITDA the company reports."
+ ],
+ "bull": "Live-event spending stays strong, marketing efficiency holds and debt keeps falling.",
+ "bear": "Sales growth fades, fee regulation tightens and primary sellers take more of resale."
 }

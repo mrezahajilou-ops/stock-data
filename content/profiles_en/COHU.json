@@ -1,32 +1,48 @@
 {
  "t": "COHU",
- "what": "Cohu makes equipment and supplies for semiconductor testing: test handlers, automated test equipment, interface products such as contactors and probe cards, and inspection and metrology systems.",
- "customers": "Chipmakers and outsourced test companies serving automotive, industrial, computing and mobile markets.",
+ "what": "Cohu makes equipment used to test and handle semiconductors at the end of the production line, including test handlers, thermal systems, automated test equipment, contactors and inspection and metrology tools. A large part of its sales comes from recurring spare parts, consumables, services and software.",
+ "customers": "Chip makers and outsourced assembly and test companies serving automotive, industrial, mobile, consumer and, increasingly, high-performance computing and AI chip markets.",
  "money": [
   [
-   "Semiconductor test",
-   "the largest part",
-   "Handlers, testers and interface products"
+   "Net sales",
+   "$173.0 million",
+   "Third quarter of 2026, up 37%"
   ],
   [
-   "Revenue",
-   "$453 million",
-   "Year 2025, up from $402 million in 2024; net loss $74 million"
+   "Bookings growth",
+   "126%",
+   "Third quarter of 2026 from a year earlier; systems up 318%"
+  ],
+  [
+   "Cash and investments",
+   "$507.9 million",
+   "End of the third quarter of 2026"
   ]
  ],
- "moat": "A large installed base that buys recurring consumables and spares.",
+ "moat": "Cohu’s advantage is a broad lineup of back-end test equipment and a large installed base that produces steady recurring revenue, plus new Eclipse thermal systems for hot-running AI chips. It is small next to the biggest test equipment makers, and orders swing sharply with the chip cycle.",
  "rivals": [
   "Teradyne|TER",
-  "Advantest",
   "FormFactor|FORM",
-  "Kulicke & Soffa|KLIC"
+  "Aehr Test Systems|AEHR"
  ],
  "risks": [
-  "Chip test spending is cyclical",
-  "Weak automotive and industrial chip demand",
-  "Losses",
-  "Competition"
+  "Results swing with chip makers’ capital spending",
+  "Much of the growth relies on winning high-performance computing customers",
+  "The trailing twelve months still show a net loss",
+  "Fourth-quarter adjusted EBITDA margin is guided lower, to about 14%"
  ],
- "watch": "Orders, recurring revenue, gross margin and the return to profit.",
- "updated": "2026-12"
+ "opportunities": [
+  "Bookings more than doubled from a year earlier",
+  "Its pipeline of AI-related compute opportunities grew to about $1.0 billion a year",
+  "Test cell utilization rose to an estimated 82%"
+ ],
+ "watch": "Fourth-quarter sales against the $178 million guidance and conversion of the AI-chip pipeline into orders.",
+ "updated": "2026-12",
+ "view": [
+  "Cohu reported third-quarter net sales of $173.0 million on October 28, 2026, up 37% from a year earlier, and GAAP net income of $12.1 million, or $0.22 a share, against a loss of $4.1 million. Gross margin was 45.5%. Bookings rose 126%, with systems orders up 318% and recurring orders up 36%, helped by customer adoption of its Eclipse thermal systems for high-performance computing chips.",
+  "The company guided fourth-quarter sales to $178 million, plus or minus $7 million, up about 46% from a year earlier, and gave a preliminary outlook of 30% to 40% revenue growth for 2027. It raised its 2026 high-performance computing revenue outlook to about $120 million. Cohu ended the quarter with $507.9 million of cash and investments and did not buy back shares during the quarter.",
+  "Mid-December 2026 found the shares near $41.27, a market value of about $2.0 billion and an enterprise value near $1.8 billion. There is no trailing P/E because of losses earlier in the period; on expected earnings it is about 21. The shares trade at about 3.4 times sales, 35 times free cash flow and 2.5 times book value, and at about 63 times trailing EBITDA, a figure inflated by weak results earlier in the period."
+ ],
+ "bull": "AI-chip test demand turns the pipeline into orders while core markets recover.",
+ "bear": "The chip cycle turns down and AI wins stay small."
 }

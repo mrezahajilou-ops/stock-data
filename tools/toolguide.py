@@ -72,6 +72,8 @@ def _d(s, loc, day=True):
             return ("%d %s %d" % (int(s[8:10]), mn, y)) if day and len(s) >= 10 else "%s %d" % (mn, y)
         if loc.startswith("vi"):   # ngày 18 tháng 12 năm 2026 / tháng 12 năm 2026
             return ("ngày %d tháng %d năm %d" % (int(s[8:10]), m, y)) if day and len(s) >= 10 else "tháng %d năm %d" % (m, y)
+        if loc.startswith("ja"):   # 2026年12月17日 / 2026年12月
+            return ("%d年%d月%d日" % (y, m, int(s[8:10]))) if day and len(s) >= 10 else "%d年%d月" % (y, m)
         if loc.startswith("tr"):
             mn = MONTHS_TR[m - 1]
             return ("%d %s %d" % (int(s[8:10]), mn, y)) if day and len(s) >= 10 else "%s %d" % (mn, y)

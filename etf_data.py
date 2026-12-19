@@ -51,7 +51,27 @@ def _alarm(signum, frame):
     raise _Slow('wall-clock limit')
 
 
+_HOST_FAILS = {}
+
+
 def fetch(url, hdr=None, timeout=90, tries=3, rng=None):
+    # 19 Dec 2026: every price source failed for every fund, and trying each of them in full for all 150 funds
+    # took about 4 minutes a fund, so only 23 funds fit in the run. A host that has failed 4 times in a run
+    # (the SEC excepted) is skipped for the rest of it.
+    host = urllib.parse.urlsplit(url).netloc
+    if hdr is not SEC_HDR and _HOST_FAILS.get(host, 0) >= 4:
+        return None
+    body = _fetch(url, hdr, timeout, tries, rng)
+    if body is None and hdr is not SEC_HDR:
+        _HOST_FAILS[host] = _HOST_FAILS.get(host, 0) + 1
+        if _HOST_FAILS[host] == 4:
+            print('      %s failed 4 times; skipped for the rest of the run' % host)
+    elif body is not None:
+        _HOST_FAILS[host] = 0
+    return body
+
+
+def _fetch(url, hdr=None, timeout=90, tries=3, rng=None):
     h = dict(hdr or {'User-Agent': UA, 'Accept': '*/*'})
     if rng:
         h['Range'] = 'bytes=0-%d' % rng

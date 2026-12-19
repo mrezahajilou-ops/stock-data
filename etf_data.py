@@ -15,7 +15,7 @@ to the page for that company.
 
 Output: data/etfs/<TICKER>.json and data/etfs/index.json.
 """
-import json, os, re, sys, time, io, zipfile, html as _html, datetime as dt
+import json, os, re, sys, time, io, zipfile, signal, html as _html, datetime as dt
 import urllib.request, urllib.error, urllib.parse
 
 import etf_list
@@ -43,6 +43,14 @@ def days(a, b):
         return 10 ** 6
 
 
+class _Slow(Exception):
+    pass
+
+
+def _alarm(signum, frame):
+    raise _Slow('wall-clock limit')
+
+
 def fetch(url, hdr=None, timeout=90, tries=3, rng=None):
     h = dict(hdr or {'User-Agent': UA, 'Accept': '*/*'})
     if rng:
@@ -54,12 +62,21 @@ def fetch(url, hdr=None, timeout=90, tries=3, rng=None):
                 time.sleep(0.15 - gap)
             _last_sec[0] = time.time()
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout) as r:
-                body = r.read()
-                if r.headers.get('Content-Encoding') == 'gzip':
-                    import gzip
-                    body = gzip.decompress(body)
-                return body
+            # 19 Dec 2026: a server that sends its answer a few bytes at a time never trips the socket timeout
+            # (it applies to each read), and one such response held the 17-19 Dec runs for over an hour on a
+            # single fund. A wall-clock alarm caps each attempt.
+            signal.signal(signal.SIGALRM, _alarm)
+            signal.alarm(int(timeout) + 15)
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout) as r:
+                    body = r.read()
+                    enc = r.headers.get('Content-Encoding')
+            finally:
+                signal.alarm(0)
+            if enc == 'gzip':
+                import gzip
+                body = gzip.decompress(body)
+            return body
         except urllib.error.HTTPError as ex:
             if ex.code in (403, 404):
                 return None
@@ -545,6 +562,10 @@ def weighted(holdings, by_name, by_ticker):
 def build_one(e, by_ticker, by_name, cache=None):
     t = e['t']
     hist = history(t)
+    try:
+        prev = json.load(open(os.path.join(OUT, t + '.json')))
+    except Exception:
+        prev = {}
     as_of, holds, src = (None, [], None)
     if t == 'SPY' or e['issuer'] == 'State Street':
         as_of, holds, src = ssga_holdings(t)
@@ -570,6 +591,13 @@ def build_one(e, by_ticker, by_name, cache=None):
         holdings_as_of=as_of, holdings_source=src,
         built=TODAY.isoformat(),
     )
+    if not hist and prev.get('price'):
+        # every price source failed (19 Dec 2026: VOO and IVV came back with no price): keep the last good
+        # price, chart and returns instead of publishing a fund page without them
+        for k in ('price', 'price_date', 'chart', 'returns', 'cagr', 'cagr_years'):
+            if prev.get(k) is not None:
+                rec[k] = prev[k]
+        print('      no price history; kept the last price of %s' % prev.get('price_date'))
     if hist:
         jan = [x for x in hist if x[0] >= '%d-01-01' % TODAY.year]
         prev = [x for x in hist if x[0] < '%d-01-01' % TODAY.year]

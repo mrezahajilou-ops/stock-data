@@ -29,14 +29,15 @@ def num(s):
 
 
 def day(d):
+    """rows for one date; None when Nasdaq did not answer (so main() can stop early instead of hanging)"""
     url = 'https://api.nasdaq.com/api/calendar/earnings?date=' + d
-    for a in range(4):
+    for a in range(3):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=HDR), timeout=30) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=HDR), timeout=15) as r:
                 return ((json.loads(r.read()).get('data') or {}).get('rows')) or []
         except Exception:
-            time.sleep(3 * (a + 1))
-    return []
+            time.sleep(2 * (a + 1))
+    return None
 
 
 def score(t):
@@ -49,12 +50,20 @@ def score(t):
 def main():
     today = dt.date.today()
     days = {}
+    t0, fails, got = time.time(), 0, 0
     for k in range(-7, 29):
         d = today + dt.timedelta(days=k)
         if d.weekday() >= 5:
             continue
         rows = []
-        for r in day(d.isoformat()):
+        if fails >= 3 or time.time() - t0 > 480:
+            break  # Nasdaq is not answering: stop instead of burning the job's 15 minutes
+        got_rows = day(d.isoformat())
+        if got_rows is None:
+            fails += 1
+            continue
+        fails, got = 0, got + 1
+        for r in got_rows:
             t = (r.get('symbol') or '').strip().upper().replace('.', '-').replace('/', '-')
             mc = num(r.get('marketCap'))
             if not t or not mc or mc < 3e8:  # skip micro caps
@@ -65,6 +74,9 @@ def main():
         rows.sort(key=lambda x: -x['mcap'])
         days[d.isoformat()] = rows[:200]
         time.sleep(0.4)
+    if not got:
+        print('Nasdaq calendar API did not answer; keeping the previous earnings.json')
+        return
     # Nasdaq posts reported EPS a day late; our earnings feed (branch `earnings`, Yahoo fallback) has it within hours.
     # Fill today's / yesterday's gaps from there (workflow clones that branch into ./earnings_prev).
     EP = os.path.join(ROOT, 'earnings_prev', 'e')

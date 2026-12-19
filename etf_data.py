@@ -324,7 +324,7 @@ def history(sym, years=6):
     for cls in ('etf', 'stocks'):          # a few listings answer only for one of the two
         url = ('https://api.nasdaq.com/api/quote/%s/historical?assetclass=%s&fromdate=%s&todate=%s&limit=9999'
                % (sym, cls, frm, TODAY.isoformat()))
-        b = fetch(url, NASDAQ_HDR)
+        b = fetch(url, NASDAQ_HDR, timeout=30, tries=2)
         if not b:
             continue
         try:
@@ -362,7 +362,7 @@ def history_alt(sym, years=6):
 def history_yahoo(sym, years=6):
     url = ('https://query1.finance.yahoo.com/v8/finance/chart/%s?range=%dy&interval=1d'
            % (urllib.parse.quote(sym), max(1, int(years))))
-    b = fetch(url, {'User-Agent': UA, 'Accept': 'application/json'})
+    b = fetch(url, {'User-Agent': UA, 'Accept': 'application/json'}, timeout=30, tries=2)
     if not b:
         return []
     try:
@@ -390,7 +390,7 @@ def history_stooq(sym, years=6):
     frm = (TODAY - dt.timedelta(days=int(365.25 * years)))
     url = ('https://stooq.com/q/d/l/?s=%s.us&d1=%s&d2=%s&i=d'
            % (sym.lower(), frm.strftime('%Y%m%d'), TODAY.strftime('%Y%m%d')))
-    b = fetch(url)
+    b = fetch(url, timeout=30, tries=2)
     if not b:
         return []
     out = []
@@ -408,7 +408,7 @@ def history_stooq(sym, years=6):
 def last_price(sym):
     """Just the latest price, for a listing whose history endpoint returns nothing (SPYM, formerly SPLG)."""
     for cls in ('etf', 'stocks'):
-        b = fetch('https://api.nasdaq.com/api/quote/%s/info?assetclass=%s' % (sym, cls), NASDAQ_HDR)
+        b = fetch('https://api.nasdaq.com/api/quote/%s/info?assetclass=%s' % (sym, cls), NASDAQ_HDR, timeout=30, tries=2)
         if not b:
             continue
         try:
@@ -630,8 +630,15 @@ def main():
 
     cache = _cache()
     index, failed = [], []
+    stop = time.time() + 60 * float(os.environ.get('ETF_RUN_MINUTES', '100'))
+    late = []
     for e in etf_list.ETFS:
         if only and e['t'] not in only:
+            continue
+        if time.time() > stop:
+            # the workflow is cancelled at 150 minutes and then commits nothing: stop in time, keep the
+            # remaining funds' files and index rows from the last build, and say which were skipped
+            late.append(e['t'])
             continue
         e = dict(e, **(mf.get(e['t']) or {}))
         try:
@@ -657,7 +664,9 @@ def main():
                           pe_avg=rec.get('pe_avg'), pe_n=rec.get('pe_history_n'), pe_since=rec.get('pe_since'),
                           holdings_n=(rec.get('weighted') or {}).get('holdings_n')))
     json.dump(cache, open(CACHE, 'w'), separators=(',', ':'))
-    if only:
+    if late:
+        print('TIME BUDGET used up, kept the last build for:', ' '.join(late))
+    if only or late:
         # a partial run (new funds, a retry) keeps every other fund's row from the last full build
         try:
             old = {r['t']: r for r in json.load(open(os.path.join(OUT, 'index.json'))).get('etfs') or []}

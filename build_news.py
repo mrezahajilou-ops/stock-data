@@ -1992,6 +1992,39 @@ def lockheed_martin_explainer_dec_2026_article():
                 links=[('/pages/stocks/lmt', 'تحلیل سهام لاکهید مارتین'), ('/blogs/news/nike-earnings-results-december-2026', 'نتایج فصلی نایکی')])
 
 
+def darden_results_dec_2026_article():
+    """Darden fiscal Q2 2027 results (Farsi, 19 Dec 2026). Facts: Darden 8-K exhibit 99.1 of 18 Dec 2026; premarket move from GuruFocus."""
+    rows = [('درآمد کل', '۳٫۲۹ میلیارد دلار', '۶ درصد بیشتر از ۳٫۱۰ میلیارد دلار یک سال پیش'),
+            ('فروش رستوران‌های مشابه', '۳ درصد رشد', 'هشت برند از نه برند رشد کردند'),
+            ('سود بخش اولیو گاردن', '۳۱۶ میلیون دلار', '۲۹۷٫۳ میلیون دلار یک سال پیش'),
+            ('سود خالص', '۲۵۰٫۵ میلیون دلار', '۲۳۷٫۲ میلیون دلار یک سال پیش'),
+            ('سود هر سهم', '۲٫۲۱ دلار', '۲٫۰۳ دلار یک سال پیش'),
+            ('تعداد رستوران‌ها', '۲ هزار و ۲۳۳', '۲ هزار و ۱۸۲ یک سال پیش')]
+    tb = ('<table><thead><tr><th>بند</th><th>فصل دوم سال مالی ۲۰۲۷</th><th>مقایسه</th></tr></thead><tbody>'
+          + ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>' % r for r in rows) + '</tbody></table>')
+    body = ('<p class="upd">۲۸ آذر ۱۴۰۵ (۱۹ دسامبر ۲۰۲۶)</p>'
+     '<p><b>درآمد <a href="/pages/stocks/dri">داردن</a>، صاحب زنجیره‌ی رستوران‌های اولیو گاردن و لانگ‌هورن، در سه ماهی که ۲۹ نوامبر ۲۰۲۶ تمام شد ۶ درصد بیشتر شد و به ۳٫۲۹ میلیارد دلار رسید.</b> '
+     'شرکت این نتایج را جمعه ۱۸ دسامبر پیش از باز شدن بازار آمریکا منتشر کرد و سود هر سهم از فعالیت‌های ادامه‌دار ۲٫۲۱ دلار شد. سهم پیش از شروع معاملات بیش از ۵ درصد بالا رفت.</p>'
+     '<h2>عددهای اصلی</h2>' + tb +
+     '<h2>اولیو گاردن بار اصلی را کشید</h2>'
+     '<p>اولیو گاردن، بزرگ‌ترین زنجیره‌ی گروه با ۱٫۴۵ میلیارد دلار درآمد در این فصل، فروش رستوران‌های مشابهش را ۳٫۷ درصد بالا برد. فروش مشابه لانگ‌هورن ۱٫۹ درصد بیشتر شد. '
+     'در رستوران‌های گران‌قیمت گروه، فروش طبق تقویم مالی ۲٫۲ درصد رشد کرد اما با تقویم قابل مقایسه ۰٫۶ درصد کم شد. ریک کاردناس، مدیرعامل، گفت هشت برند از نه برند گروه رشد داشتند.</p>'
+     '<h2>سود نقدی و پیش‌بینی سال</h2>'
+     '<p>داردن اول فوریه ۲۰۲۷ برای هر سهم ۱٫۶۲ دلار سود نقدی فصلی می‌پردازد. شرکت برای کل سال مالی ۲۰۲۷ درآمدی حدود ۱۳٫۷۵ میلیارد دلار، رشد حدود ۳٫۵ درصدی فروش رستوران‌های مشابه، افتتاح ۷۵ تا ۸۰ رستوران تازه و سود هر سهم ۱۱٫۲۰ تا ۱۱٫۳۵ دلار پیش‌بینی کرده است.</p>'
+     '<p>همه‌ی عددها، ارزش‌گذاری و روند فصلی داردن را در <a href="/pages/stocks/dri">صفحه‌ی تحلیل سهم داردن</a> ببینید.</p>'
+     '<p class="dis">این مطلب فقط برای اطلاع‌رسانی است و توصیه‌ی خرید یا فروش نیست.</p>')
+    return dict(handle='darden-earnings-results-december-2026', date='2026-12-19T07:40:00Z', tags=['داردن', 'گزارش فصلی', 'خبر'],
+                title='نتایج فصلی داردن: درآمد صاحب اولیو گاردن ۶ درصد بیشتر شد و سود هر سهم به ۲٫۲۱ دلار رسید',
+                seo_title='نتایج فصلی داردن | رشد ۶ درصدی درآمد و سود ۲٫۲۱ دلاری هر سهم',
+                seo_desc='درآمد داردن، صاحب اولیو گاردن، در فصل دوم سال مالی ۲۰۲۷ با ۶ درصد رشد به ۳٫۲۹ میلیارد دلار رسید. عددهای اصلی، سود نقدی و پیش‌بینی سال.',
+                body=body,
+                src=[('داردن: گزارش نتایج فصل دوم سال مالی ۲۰۲۷ به سازمان بورس آمریکا', 'https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exhibit991-q2fy27.htm'),
+                     ('گورو فوکوس: چرا سهم داردن پیش از بازار بالا رفت', 'https://www.gurufocus.com/news/9264002/why-is-darden-dri-stock-up-in-premarket-trading-today-q2-revenue-beat')],
+                qa=[('درآمد داردن در فصل دوم سال مالی ۲۰۲۷ چقدر بود؟', '۳٫۲۹ میلیارد دلار در سه ماهی که ۲۹ نوامبر ۲۰۲۶ تمام شد؛ ۶ درصد بیشتر از یک سال پیش.'),
+                    ('سود نقدی داردن چقدر است؟', '۱٫۶۲ دلار برای هر سهم در هر فصل که اول فوریه ۲۰۲۷ پرداخت می‌شود.')],
+                links=[('/pages/stocks/dri', 'تحلیل سهام داردن'), ('/blogs/news/nike-earnings-results-december-2026', 'نتایج فصلی نایکی')])
+
+
 def nike_results_dec_2026_article():
     """Nike fiscal Q2 2027 results (Farsi, 18 Dec 2026). Facts: Nike 8-K of 17 Dec 2026; estimates from LSEG via CNBC."""
     rows = [('درآمد', '۱۱٫۰۲ میلیارد دلار', '۱۱ درصد کمتر از ۱۲٫۴۳ میلیارد دلار یک سال پیش'),
@@ -2168,7 +2201,7 @@ def best_stocks_2027_article():
 
 def main():
     arts = []
-    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article(), grail_galleri_dec_2026_article(), best_stocks_2027_article(), xenon_x_nova2_dec_2026_article(), micron_results_dec_2026_article(), nike_results_dec_2026_article(), lockheed_martin_explainer_dec_2026_article()) if x]:
+    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article(), grail_galleri_dec_2026_article(), best_stocks_2027_article(), xenon_x_nova2_dec_2026_article(), micron_results_dec_2026_article(), nike_results_dec_2026_article(), lockheed_martin_explainer_dec_2026_article(), darden_results_dec_2026_article()) if x]:
         src = ''
         if a['src']:
             src = '<h2>منابع</h2><ul>' + ''.join('<li><a href="%s" rel="noopener nofollow" target="_blank">%s</a></li>' % (u, t) for t, u in a['src']) + '</ul>'

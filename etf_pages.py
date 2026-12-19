@@ -654,7 +654,14 @@ def holders(recs):
     for f, r in recs.items():
         for h in r.get('holdings') or []:
             if h.get('t') and h.get('pct'):
-                out.setdefault(h['t'], [h['name'], []])[1].append((f, h['pct']))
+                L = out.setdefault(h['t'], [h['name'], []])[1]
+                # one company on two holding lines of the same fund (VTV lists Berkshire Hathaway at 2.95% and
+                # 0.52%, both mapped to BRK-B): one row per fund with the summed weight, counted once
+                i = next((k for k, (ff, _) in enumerate(L) if ff == f), None)
+                if i is None:
+                    L.append((f, h['pct']))
+                else:
+                    L[i] = (f, round(L[i][1] + h['pct'], 4))
     # ETF_MIN_HOLDERS: an edition short on room (Cloudflare's per-deploy file limit) can keep only the companies more funds hold
     least = max(2, int(os.environ.get('ETF_MIN_HOLDERS', '2')))
     return {t: (n, sorted(L, key=lambda x: -x[1])) for t, (n, L) in out.items() if len(L) >= least}

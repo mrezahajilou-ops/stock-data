@@ -995,6 +995,67 @@ def funds_change(cfs, end):
     return None
 
 
+def _kilo_fix(qr, rows):
+    """Revenue filed 1000x too large (a value in thousands tagged as USD) in one quarter or in 10-K years.
+    Tigo: Q3 2025 30.6 billion between quarters of 24-30 million; 10-K years 54 and 103.5 billion against four
+    quarters of about 25 million. A quarter of a billion or more and 300x or more above the median (at least 1 million) of the others is scaled down when the
+    result fits the others, otherwise dropped; a 10-K year about 1000x the sum of its four quarters is scaled down
+    (margins recomputed)."""
+    vals = sorted(v for v in qr.values() if v and v > 0)
+    if len(vals) >= 4:
+        for k, v in list(qr.items()):
+            if not v or v <= 0:
+                continue
+            others = sorted(x for kk, x in qr.items() if kk != k and x and x > 0)
+            med = others[len(others) // 2] if others else None
+            if med and med >= 1e6 and v >= 1e9 and v >= 300 * med:
+                qr[k] = v / 1000 if 0.2 <= v / 1000 / med <= 5 else None
+    for r in rows or []:
+        end, rev = r.get("fy_end"), r.get("revenue")
+        if not end or not rev or rev <= 0:
+            continue
+        qs = [v for k, v in qr.items() if 0 <= days(k, end) < 340]
+        if len(qs) != 4 or any(not v or v <= 0 for v in qs):
+            continue
+        if 900 <= rev / sum(qs) <= 1100:
+            r["revenue"] = rev / 1000
+            for mk, num_k in (("gross_margin", "gross_profit"), ("op_margin", "op_income"),
+                              ("net_margin", "net_income"), ("fcf_margin", "fcf")):
+                if mk in r:
+                    r[mk] = r4(safe_div(r.get(num_k), r["revenue"]))
+    yrs = [r for r in rows or [] if r.get("revenue") and r["revenue"] > 0]
+    for r in yrs:
+        others = sorted(x["revenue"] for x in yrs if x is not r)
+        med = others[len(others) // 2] if len(others) >= 2 else None
+        if med and med >= 1e6 and r["revenue"] >= 1e9 and r["revenue"] >= 300 * med and 0.2 <= r["revenue"] / 1000 / med <= 5:
+            r["revenue"] = r["revenue"] / 1000
+            for mk, num_k in (("gross_margin", "gross_profit"), ("op_margin", "op_income"),
+                              ("net_margin", "net_income"), ("fcf_margin", "fcf")):
+                if mk in r:
+                    r[mk] = r4(safe_div(r.get(num_k), r["revenue"]))
+
+
+def _basis_break(qr):
+    """Reverse merger: the latest quarter and its prior-year comparative are on the new (accounting acquirer's)
+    basis, the three quarters between are still the old company's. Katapult: Q3 2026 753.9M and Q3 2025 443.3M
+    (CCFI) around 72-77M Katapult quarters. Both at least 3x the largest quarter between, and the quarter two years
+    back not on that level (a seasonal business repeats it): drop the three and give no trailing revenue."""
+    ks = sorted(qr)
+    if len(ks) < 5:
+        return False
+    last, yago, mid = qr.get(ks[-1]), qr.get(ks[-5]), [qr.get(k) for k in ks[-4:-1]]
+    if not last or not yago or any(not v or v <= 0 for v in mid) or not (300 <= days(ks[-5], ks[-1]) <= 380):
+        return False
+    if min(last, yago) < 3 * max(mid):
+        return False
+    two = qr.get(ks[-9]) if len(ks) >= 9 and 650 <= days(ks[-9], ks[-1]) <= 750 else None
+    if two and two >= last / 3:
+        return False
+    for k in ks[-4:-1]:
+        qr[k] = None
+    return True
+
+
 def build_company(cik, entry, facts):
     series, filed, hist = {}, {}, {}
     meta = {}
@@ -1321,6 +1382,8 @@ def build_company(cik, entry, facts):
             k = next((x for x in qr if abs(days(x, e)) <= 10), e)
             qr[k] = max(v, (q_alts[0] or {}).get(e) or 0)
         qr = dict(sorted(qr.items())[-12:])
+        _kilo_fix(qr, rows)
+        _mixed = _basis_break(qr)
         qn = quarterly(facts, CONCEPTS["net_income"][1])
         _qs = q_direct(facts, ["us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
                                "us-gaap:WeightedAverageNumberOfShareOutstandingBasicAndDiluted"], "shares")
@@ -1331,7 +1394,7 @@ def build_company(cik, entry, facts):
             qrows.append([k, qr.get(k), nearest(qn, k, 10) if qn else None])
         # trailing twelve months (what most sites use for P/E, P/S, P/FCF, EV/EBITDA)
         t_rev, e_rev = ttm(qr)
-        if t_rev is None:
+        if t_rev is None and not _mixed:
             t_rev, e_rev = ttm_tags(facts, CONCEPTS["revenue"][1])
         t_ni, e_ni = ttm(qn)
         if t_ni is None:

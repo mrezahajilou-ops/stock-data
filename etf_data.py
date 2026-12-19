@@ -397,9 +397,12 @@ def history_alt(sym, years=6):
 
 
 def history_yahoo(sym, years=6):
-    url = ('https://query1.finance.yahoo.com/v8/finance/chart/%s?range=%dy&interval=1d'
-           % (urllib.parse.quote(sym), max(1, int(years))))
-    b = fetch(url, {'User-Agent': UA, 'Accept': 'application/json'}, timeout=30, tries=2)
+    # 19 Dec 2026: query1 with the Linux user agent stopped answering from the runners while prices.py, on query2
+    # with a Windows Chrome user agent, kept working; use the same request here
+    url = ('https://query2.finance.yahoo.com/v8/finance/chart/%s?range=%dy&interval=1d&includeAdjustedClose=false'
+           % (urllib.parse.quote(sym.replace('.', '-')), max(1, int(years))))
+    b = fetch(url, {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) '
+                                  'Chrome/126.0 Safari/537.36', 'Accept': 'application/json'}, timeout=30, tries=2)
     if not b:
         return []
     try:

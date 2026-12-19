@@ -29,7 +29,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Build ETF data
-        run: python3 etf_data.py ${{ inputs.only }}
+        run: python3 -u etf_data.py ${{ inputs.only }}
       - name: Persian pages (same builder as the other editions)
         run: python3 etf_fa_web.py
       - name: Commit

@@ -30,6 +30,10 @@ NASDAQ_HDR = {'User-Agent': UA, 'Accept': 'application/json, text/plain, */*',
               'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'}
 TODAY = dt.date.today()
 _last_sec = [0.0]
+# 19 Dec 2026: the runs of 17 and 18 Dec were cancelled at the 150-minute limit. When the SEC series feed comes back
+# empty, every fund falls back to reading up to 400 filing headers of its trust; that walk now has a budget for the
+# whole run, and a fund whose holdings cannot be fetched keeps the holdings of its last good build.
+_SCAN_DEADLINE = [time.time() + 60 * float(os.environ.get('ETF_SCAN_MINUTES', '45'))]
 
 
 def days(a, b):
@@ -172,6 +176,9 @@ def series_accessions(cik, series, want=4, cache=None):
     cands = [rec['accessionNumber'][i] for i in range(len(forms)) if forms[i].startswith('NPORT-P')]
     out = []
     for acc in cands[:400]:
+        if time.time() > _SCAN_DEADLINE[0]:
+            print('      scan budget used up; keeping the last holdings')
+            break
         head = fetch('https://www.sec.gov/Archives/edgar/data/%d/%s/%s-index-headers.html'
                      % (int(cik), acc.replace('-', ''), acc), SEC_HDR, rng=6000)
         if head and series.encode() in head:
@@ -543,6 +550,14 @@ def build_one(e, by_ticker, by_name, cache=None):
         as_of, holds, src = ssga_holdings(t)
     if not holds and e.get('cik') and e.get('series'):
         as_of, holds, src = nport_holdings(e['cik'], e['series'], cache)
+    if not holds:
+        try:
+            old = json.load(open(os.path.join(OUT, t + '.json')))
+            if old.get('holdings'):
+                as_of, holds, src = old.get('holdings_as_of'), old['holdings'], old.get('holdings_source')
+                print('      no new holdings; kept those of %s' % as_of)
+        except Exception:
+            pass
     rec = dict(
         t=t, name=e['name'], issuer=e['issuer'], index=e['index'], since=e['since'],
         cls=e['cls'], focus=e['focus'], idea=e['idea'], strategy=e['strategy'], ucits=e['ucits'],
@@ -632,6 +647,7 @@ def main():
         if not rec['holdings'] and e['cls'] not in ('commodity', 'crypto'):
             failed.append(e['t'])
         json.dump(rec, open(os.path.join(OUT, e['t'] + '.json'), 'w'), separators=(',', ':'))
+        json.dump(cache, open(CACHE, 'w'), separators=(',', ':'))   # a cancelled run keeps what it found
         index.append(dict(t=e['t'], name=e['name'], issuer=e['issuer'], cls=e['cls'],
                           focus=e['focus'], idea=e['idea'], price=rec['price'],
                           y1=rec['returns']['y1'], y3=rec['returns']['y3'], ytd=rec['returns']['ytd'],

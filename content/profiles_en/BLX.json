@@ -1,37 +1,48 @@
 {
  "t": "BLX",
- "what": "Bladex (Banco Latinoamericano de Comercio Exterior) is a Panama-based multinational bank created by Latin American central banks that finances foreign trade and provides corporate loans across Latin America.",
- "customers": "Banks and large companies in Latin America involved in trade.",
+ "what": "Bladex, the Banco Latinoamericano de Comercio Exterior, is a Panama-based bank founded by the central banks of Latin American and Caribbean countries to finance foreign trade in the region. It lends short-term trade finance and medium-term loans to banks, companies and governments across Latin America, and earns fees from syndicated loans and letters of credit.",
+ "customers": "Banks, large corporations and state-owned companies in Latin America, including exporters and importers, plus sovereign borrowers; its depositors include central banks and other institutions in the region.",
  "money": [
   [
-   "Commercial lending",
-   "nearly all",
-   "Short-term trade finance and loans"
+   "Net income",
+   "$63.2 million",
+   "Third quarter of 2026, up 15%"
   ],
   [
-   "Treasury",
-   "small",
-   "Investments and liquidity management"
+   "Net interest income",
+   "$79.8 million",
+   "Third quarter of 2026, a record, up 18%"
   ],
   [
-   "Revenue",
-   "$316 million",
-   "Year 2025; net income $227 million"
+   "Net interest margin",
+   "2.30%",
+   "Third quarter of 2026, up 6 basis points from the second quarter"
   ]
  ],
- "moat": "Ownership links with central banks across the region and a strong credit record.",
+ "moat": "Bladex’s advantage is its unusual shareholder base of regional central banks, deep knowledge of Latin American trade flows and a funding base built on deposits from those institutions. Credit losses have been very low. Its lending spreads are thin, though, and competition from bond markets and other banks keeps pressure on margins.",
  "rivals": [
-  "Itaú Unibanco|ITUB",
-  "Banco Bradesco|BBD",
-  "Santander",
-  "JPMorgan|JPM"
+  "Banco de Chile|BCH",
+  "Credicorp|BAP",
+  "Bancolombia|CIB"
  ],
  "risks": [
-  "Latin American political and economic risk",
-  "Concentration in a few countries and clients",
-  "Interest rate changes",
-  "Credit losses"
+  "Competitive lending spreads across Latin America keep margins tight",
+  "A large $1 billion loan to Panama concentrates exposure",
+  "Net fees and commissions fell 30% from the second quarter",
+  "Exposure to regional political and currency shocks"
  ],
- "watch": "Loan growth, margins, asset quality and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "The commercial portfolio reached a record $15 billion",
+  "Average deposits rose 22% from a year earlier",
+  "Stage 2 exposures fell to 0.5% of the credit portfolio from 1.1%"
+ ],
+ "watch": "How far the low-margin Panama loan dilutes the net interest margin in the fourth quarter, and whether fee income recovers.",
+ "updated": "2026-12",
+ "view": [
+  "Bladex reported third-quarter 2026 net income of $63.2 million on October 26, up 15% from a year earlier but down 5% from the second quarter’s $66.5 million. Net interest income rose 18% to a record $79.8 million and the net interest margin widened 6 basis points from the second quarter to 2.30%. Adjusted return on equity was 15% for the quarter. For the first nine months, net income was $186.0 million, up 9%.",
+  "The commercial portfolio reached a record $15 billion, helped by a one-year $1 billion loan to the Republic of Panama that closed in the second half of September. Net fees and commissions fell 30% from the second quarter, to $16.3 million. Management expects the net interest margin to end 2026 around 2.25% as the full-quarter effect of the lower-margin Panama loan comes through, and kept its full-year adjusted return-on-equity guidance of 14% to 15%.",
+  "Mid-December 2026 found the shares near $48.28, a market value of about $1.8 billion. The shares trade at about 1.0 times book value and 6.7 times expected earnings. We leave out the trailing P/E and dividend yield in our data, which rest on a third-quarter profit figure that does not match the reported $63.2 million, and enterprise-value multiples, which mean little for a bank."
+ ],
+ "bull": "Portfolio growth continues, credit stays clean and fees pick up again.",
+ "bear": "Margins shrink further and a regional crisis brings credit losses."
 }

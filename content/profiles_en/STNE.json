@@ -1,31 +1,48 @@
 {
  "t": "STNE",
- "what": "StoneCo is a Brazilian financial technology company. It provides card-payment terminals, online payments, digital bank accounts, credit and working-capital products to small and mid-sized Brazilian merchants; it has been selling its software businesses to focus on financial services.",
- "customers": "Small and medium-sized businesses across Brazil.",
+ "what": "StoneCo is a Brazilian financial technology company that provides card payment processing, digital banking accounts and credit to small and medium-sized merchants. It sold its software business Linx, which is reported as discontinued operations, to focus on financial services.",
+ "customers": "Small and medium-sized businesses across Brazil, from shops and restaurants to service providers, that use its card machines, payment accounts and working-capital loans.",
  "money": [
   [
-   "Financial services",
-   "nearly all",
-   "Payment fees, prepayment of receivables, banking and credit"
+   "Revenue",
+   "R$3.69 billion",
+   "Third quarter of 2026, continuing operations, up about 3%"
   ],
   [
-   "Net result",
-   "$406 million net income",
-   "2025, after a 2024 loss from software write-downs; revenue about $2.35 billion"
+   "Adjusted net income",
+   "R$542.1 million",
+   "Third quarter of 2026, down 15.5%"
+  ],
+  [
+   "Loans 90+ days overdue",
+   "9.92%",
+   "Third quarter of 2026, up from 8.60% in the second quarter"
   ]
  ],
- "moat": "Local hub-based sales and service network that reaches small merchants outside big cities, plus integrated banking.",
+ "moat": "StoneCo’s advantage is a large merchant base and a well-known brand among Brazilian small businesses, served by local sales hubs, and a banking platform that lets it offer accounts and credit alongside payments. Competition in Brazilian payments is fierce, though, and its credit business has brought rising losses.",
  "rivals": [
   "PagSeguro|PAGS",
   "Nu Holdings|NU",
-  "Mercado Pago (MercadoLibre)|MELI"
+  "Inter&Co|INTR"
  ],
  "risks": [
-  "Brazilian interest rates raising funding costs",
-  "Credit losses in its lending book",
-  "Competition from banks and Pix instant payments",
-  "Currency swings"
+  "Loans more than 90 days overdue rose to 9.92% from 5.03% a year earlier",
+  "Allowances for credit losses more than doubled since the end of 2025",
+  "Adjusted gross margin fell to 40.0% from 45.0%",
+  "Results are reported in reais and move with the exchange rate"
  ],
- "watch": "Watch payment volume, deposit growth and credit portfolio quality.",
- "updated": "2026-12"
+ "opportunities": [
+  "Payment volume growth accelerated",
+  "Weighted basic shares fell 13.9% from a year earlier through buybacks",
+  "Newer credit cohorts performed better"
+ ],
+ "watch": "Credit quality in its merchant loan book and whether payment volume growth keeps accelerating.",
+ "updated": "2026-12",
+ "view": [
+  "StoneCo reported third-quarter 2026 revenue from continuing operations of R$3.69 billion on November 12, up about 3% from a year earlier, but adjusted net income fell 15.5% to R$542.1 million as higher provisions for loan losses and operating costs weighed on profit. IFRS net income was R$530.7 million, down 20.6%. Adjusted basic earnings per share fell only 2.5% to R$2.33 because the weighted share count was 13.9% lower.",
+  "Credit was the main pressure: loans more than 90 days overdue rose to 9.92% from 8.60% in the second quarter and 5.03% a year earlier, and allowances for expected credit losses reached R$794 million, more than double the end of 2025. Adjusted gross margin fell to 40.0% from 45.0%. The company said payment volume growth accelerated and newer credit cohorts performed better, and capital returns and tax payments cut adjusted net cash to R$421 million from R$1.4 billion.",
+  "Mid-December 2026 found the shares near $7.29, a market value of about $1.6 billion. The shares trade at about 0.7 times sales, 1.0 times book value, 4.6 times free cash flow and 3.5 times EBITDA. We leave out the P/E ratios in our data, because trailing profit includes a deferred tax benefit of about R$1.24 billion from the first quarter, and there is no regular dividend."
+ ],
+ "bull": "Credit losses peak, payment volumes keep growing and buybacks keep shrinking the share count.",
+ "bear": "Defaults keep rising, competition squeezes payment margins and the real weakens."
 }

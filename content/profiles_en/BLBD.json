@@ -1,35 +1,48 @@
 {
  "t": "BLBD",
- "what": "Blue Bird, founded in 1927, is the leading independent designer and maker of school buses in North America, having sold more than 630,000 buses. It builds Type C and Type D school buses in Fort Valley, Georgia, in diesel, propane, gasoline and electric versions, and sells parts through its dealer network.",
- "customers": "School districts and bus contractors.",
+ "what": "Blue Bird designs and builds school buses in Fort Valley, Georgia, including diesel, propane, gasoline and electric models, and sells replacement parts. In 2026 it completed the purchase of Micro Bird, a maker of smaller buses based in Quebec, and announced a collaboration with Ford on stripped chassis.",
+ "customers": "School districts and private bus contractors across the United States and Canada, buying through Blue Bird’s dealer network, with electric buses often funded by the EPA Clean School Bus program.",
  "money": [
   [
-   "Buses",
-   "nearly all",
-   "School bus sales"
-  ],
-  [
-   "Parts",
-   "small",
-   "Replacement parts"
-  ],
-  [
-   "Revenue",
+   "Net sales",
    "$1.81 billion",
-   "Fiscal year to September 2026; net income $294 million"
+   "Fiscal year to October 3, 2026, a record"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$252 million",
+   "Fiscal 2026, a record, 14.0% margin"
+  ],
+  [
+   "Buses sold",
+   "11,724",
+   "Fiscal 2026; 3,916 in the fourth quarter"
   ]
  ],
- "moat": "Leading market share, a long-established dealer network and an early lead in electric and propane school buses.",
+ "moat": "Blue Bird’s advantage is its long-established brand, its large share of a market with few competitors and its lead in electric and low-emission school buses. Parts revenue from an aging fleet adds steady income. Its sales depend on school budgets and government funding for electric buses, and it is exposed to tariffs on imported parts.",
  "rivals": [
-  "Thomas Built (Daimler)",
-  "IC Bus (Traton)"
+  "PACCAR|PCAR",
+  "Oshkosh|OSK",
+  "Federal Signal|FSS"
  ],
  "risks": [
-  "School budgets",
-  "EV subsidy changes",
-  "Supply chain",
-  "Labor"
+  "Rules for Round 4 of the EPA Clean School Bus program have not been announced",
+  "Tariffs on imported parts and on smaller buses brought in from Canada",
+  "New EPA emission rules add about $5,000 to the cost of each diesel bus from January 2027",
+  "Planned one-time investments of $80 million in fiscal 2027"
  ],
- "watch": "Watch order backlog, electric bus demand and margins.",
- "updated": "2026-12"
+ "opportunities": [
+  "The average school bus is 11 years old, supporting replacement demand",
+  "Order share reached 35% in 2026, the highest in more than 10 years",
+  "Micro Bird opens up the commercial shuttle bus segment"
+ ],
+ "watch": "How electric bus funding develops and whether margins hold as diesel costs rise.",
+ "updated": "2026-12",
+ "view": [
+  "Blue Bird reported record fiscal fourth-quarter net sales of $603.0 million on December 2, 2026, up 47.3% from $409.4 million a year earlier, with Micro Bird contributing $125.2 million. Adjusted EBITDA reached $80 million, the best quarter in the company’s history. Sales of legacy Blue Bird buses rose 16.8% on a 9.4% increase in units and a 6.7% increase in average price.",
+  "For the fiscal year, net sales reached a record $1.81 billion, GAAP net income $294 million and adjusted EBITDA a record $252 million, and Blue Bird sold 11,724 buses. Chief executive John Wyskiel said the company beat its guidance for a 16th straight quarter and that its 2026 order share reached 35%. The backlog of electric buses was 531 units at year end; management expects Round 4 of the EPA Clean School Bus program to push related deliveries into fiscal 2028.",
+  "Mid-December 2026 found the shares near $36.79, a market value of about $1.2 billion. The shares trade at about 0.6 times sales, 6.8 times free cash flow, 4.6 times EBITDA and 1.7 times book value. We leave out the trailing P/E, which rests on fiscal 2026 net income lifted by an unusually large third-quarter profit that is far above the company’s normal run rate, and the forward P/E, whose estimates clash with the trailing figures; there is no dividend."
+ ],
+ "bull": "Replacement demand stays strong, Micro Bird and the Ford chassis add growth and margins hold.",
+ "bear": "School funding tightens, tariffs and emission rules raise costs and electric bus orders slip."
 }

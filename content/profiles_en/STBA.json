@@ -1,36 +1,48 @@
 {
  "t": "STBA",
- "what": "S&T Bancorp, headquartered in Indiana, Pennsylvania, is the holding company of S&T Bank, a community bank founded in 1902. It operates branches mainly across western and central Pennsylvania and in Ohio, offering deposits, commercial and consumer lending, mortgages and wealth management.",
- "customers": "Businesses, families and individuals in Pennsylvania and Ohio.",
+ "what": "S&T Bancorp is the holding company for S&T Bank, a community bank founded in 1902 and based in Indiana, Pennsylvania, with branches in western and central Pennsylvania and Ohio. It provides business and consumer loans and deposits, wealth management and insurance, and had about $9.9 billion of assets in late 2026.",
+ "customers": "Small and mid-sized businesses, commercial real estate owners and households in Pennsylvania and Ohio, plus clients of its wealth management and insurance services.",
  "money": [
   [
-   "Net interest income",
-   "largest",
-   "Interest on loans and securities minus interest paid on deposits"
+   "Net income",
+   "$38.6 million",
+   "Third quarter of 2026, $1.09 a share, a record"
   ],
   [
-   "Fees",
-   "smaller",
-   "Wealth management, debit and credit card, deposit and mortgage fees"
+   "Net interest margin",
+   "4.06%",
+   "Third quarter of 2026, up 7 basis points"
   ],
   [
-   "Revenue",
-   "$402 million",
-   "2025; net income $134 million"
+   "Nonperforming assets",
+   "0.45%",
+   "September 30, 2026, of loans plus foreclosed real estate"
   ]
  ],
- "moat": "Long-standing community presence and a low-cost deposit base in its home markets.",
+ "moat": "S&T’s advantage is a long-established deposit base in its home markets and a net interest margin above 4%, which is high for a bank of its size. Credit quality is solid. Its markets grow slowly, though, and competition for deposits and loans from larger regional banks is strong.",
  "rivals": [
-  "First Commonwealth Financial|FCF",
-  "F.N.B. Corp|FNB",
-  "PNC Financial|PNC"
+  "F.N.B.|FNB",
+  "First Commonwealth|FCF",
+  "Northwest Bancshares|NWBI"
  ],
  "risks": [
-  "Interest-rate changes squeezing margins",
-  "Commercial real estate loan credit",
-  "Slow population growth in its markets",
-  "Competition for deposits"
+  "Noninterest-bearing deposits fell $32.6 million in the third quarter",
+  "Net charge-offs rose to 0.10% of average loans from 0.05%",
+  "Slow economic growth in parts of western Pennsylvania",
+  "Margins could narrow if interest rates fall"
  ],
- "watch": "Watch net interest margin, deposit growth and credit quality in commercial real estate.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record earnings per share in the third quarter",
+  "Shares outstanding cut 8.3% since September 2025",
+  "Return on average tangible equity of 14.81%"
+ ],
+ "watch": "Whether loan and deposit growth pick up and whether the net interest margin holds above 4%.",
+ "updated": "2026-12",
+ "view": [
+  "S&T Bancorp reported record third-quarter 2026 earnings per share of $1.09 on October 22, up 19.8% from $0.91 a year earlier, on net income of $38.6 million against $35.0 million. Net interest income rose to $93.1 million from $90.4 million in the second quarter as asset yields rose, and the net interest margin widened 7 basis points to 4.06%. Return on average assets was 1.55%.",
+  "Credit stayed sound: nonperforming assets fell $3.7 million to $36.5 million, or 0.45% of loans plus foreclosed real estate, and net charge-offs were 0.10% of average loans. The allowance for credit losses was unchanged at 1.16% of loans. The bank has repurchased 8.3% of its shares since the third quarter of 2025, though it bought back none in the third quarter, and total borrowings fell $60.0 million to $215.3 million.",
+  "Mid-December 2026 found the shares near $43.88, a market value of about $1.5 billion. The stock trades at about 11.1 times trailing earnings and 10.5 times expected earnings, 1.1 times book value and 3.7 times revenue, and the dividend yields about 3.5%. We leave out enterprise-value multiples, which mean little for a bank."
+ ],
+ "bull": "Margins hold above 4%, credit stays clean and buybacks keep lifting earnings per share.",
+ "bear": "Deposits keep leaving, rates fall and credit costs rise."
 }

@@ -1,31 +1,48 @@
 {
  "t": "AMR",
- "what": "Alpha Metallurgical Resources mines metallurgical coal for steelmaking in Virginia and West Virginia, with 14 underground mines, 5 surface mines and port capacity for exports.",
- "customers": "Steelmakers in the US, Europe, India and Asia.",
+ "what": "Alpha Metallurgical Resources mines metallurgical coal, the kind used to make steel, in Virginia and West Virginia. It is one of the largest U.S. producers of this coal and owns a stake in Dominion Terminal Associates, a coal export terminal in Newport News, Virginia, through which much of its output is shipped abroad.",
+ "customers": "Steelmakers in Asia, Europe, South America and the United States that run blast furnaces and need coking coal, under export contracts and domestic supply agreements.",
  "money": [
   [
-   "Metallurgical coal",
-   "nearly all",
-   "Coking coal for steel"
+   "Revenue",
+   "$562.2 million",
+   "Third quarter of 2026, up 6.7%"
   ],
   [
-   "Revenue",
-   "$2.13 billion",
-   "Year 2025, down from $2.96 billion in 2024; net loss $62 million"
+   "Net loss",
+   "$9.3 million",
+   "Third quarter of 2026, $0.73 a share"
+  ],
+  [
+   "Coal sold",
+   "3.9 million tons",
+   "Third quarter of 2026, level with a year earlier"
   ]
  ],
- "moat": "Large, high-quality met coal reserves and export port access.",
+ "moat": "Alpha’s advantage is a large base of high-quality metallurgical coal reserves and its own access to export port capacity, which lets it reach steelmakers worldwide. It has almost no debt. But its earnings depend on global steel demand and coking-coal prices, which have been weak, and its mining costs have been rising.",
  "rivals": [
   "Warrior Met Coal|HCC",
   "Core Natural Resources|CNR",
-  "Peabody|BTU"
+  "Ramaco Resources|METC"
  ],
  "risks": [
-  "Steel demand and coal prices",
-  "Mining accidents and costs",
-  "Environmental rules",
-  "Export market changes"
+  "Net losses in every quarter of 2026 so far",
+  "Net realized price for metallurgical coal was only about $121 a ton in the third quarter",
+  "A June storm damaged a stacker reclaimer at the Dominion Terminal export terminal",
+  "Cost pressure continued to weigh on results"
  ],
- "watch": "Coal prices, costs, liquidity and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "Total debt was only $10.6 million at September 30, 2026",
+  "Sales commitments to domestic customers for 2027 were announced",
+  "The share count has been cut to about 12.7 million through buybacks"
+ ],
+ "watch": "Coking-coal prices, mining costs per ton and the insurance outcome for the damaged terminal equipment.",
+ "updated": "2026-12",
+ "view": [
+  "Alpha Metallurgical Resources reported a third-quarter 2026 net loss of $9.3 million, or $0.73 a share, on November 6, compared with a loss of $12.3 million in the second quarter and $5.5 million a year earlier. Adjusted EBITDA improved to $29.4 million from $25.6 million in the second quarter but was below $41.7 million a year earlier. The company sold 3.9 million tons of coal, up from 3.5 million in the second quarter, at a net realized price of $121.09 a ton for its metallurgical segment.",
+  "Chief executive Andy Eidson said volumes improved from the first half but cost pressure continued. Operating cash flow was $46.9 million and capital spending $33.8 million in the quarter. Alpha issued 2027 operating guidance and announced sales commitments to domestic customers for 2027. Under its $1.5 billion buyback program it has bought about 7.1 million shares since inception at an average of about $166, leaving 12.66 million shares outstanding at October 31.",
+  "Mid-December 2026 found the shares near $132.00, a market value of about $1.7 billion. With a trailing loss there is no meaningful P/E; on the few available estimates for next year the shares trade at about 17 times expected earnings. They trade at about 0.8 times sales, 1.1 times book value and 13 times trailing EBITDA on an enterprise value of about $1.3 billion, which is below the market value because of the cash on hand. There is no regular dividend."
+ ],
+ "bull": "Coking-coal prices recover, volumes stay at the third-quarter pace and costs per ton fall.",
+ "bear": "Weak steel demand keeps prices low and losses continue."
 }

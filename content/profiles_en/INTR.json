@@ -1,37 +1,48 @@
 {
  "t": "INTR",
- "what": "Inter & Co runs Banco Inter, a Brazilian digital bank and 'super app' offering banking, credit, investments, insurance, payments and an online shopping marketplace, with about 36 million clients in 2024 and growing operations in the US.",
- "customers": "Brazilian consumers and small businesses, and Latin Americans using its US accounts.",
+ "what": "Inter&Co is a Brazilian digital bank and financial super app. Through one app it offers checking accounts, credit cards, payroll and mortgage loans, investments, insurance and an online shopping marketplace, and it also serves customers in the United States through Inter&Co’s global account.",
+ "customers": "Mainly Brazilian consumers and small businesses who bank through its app, plus a growing number of customers outside Brazil; it says it serves more than 46 million customers.",
  "money": [
   [
-   "Net interest income",
-   "the largest part",
-   "Loans and credit cards"
+   "Net income",
+   "R$425 million",
+   "Third quarter of 2026, a record, up 26%; about $76.1 million"
   ],
   [
-   "Fees and services",
-   "large",
-   "Card, investment and shopping fees"
+   "Customers",
+   "46 million+",
+   "November 2026"
   ],
   [
-   "Revenue",
-   "$1.48 billion",
-   "Year 2025, up from $1.04 billion in 2024; net income $231 million"
+   "NIM 2.0",
+   "About 10%",
+   "Third quarter of 2026, up about 70 basis points from a year earlier"
   ]
  ],
- "moat": "A large digital client base with low acquisition costs and many products in one app.",
+ "moat": "Inter’s advantage is a low-cost digital model that has grown to tens of millions of customers and an app that combines banking, investing and shopping, which brings in more revenue per customer over time. It competes against larger digital rivals and Brazil’s big banks, and its earnings are tied to Brazilian interest rates and inflation.",
  "rivals": [
   "Nu Holdings|NU",
-  "PagSeguro|PAGS",
-  "Itaú Unibanco|ITUB",
-  "SoFi|SOFI"
+  "StoneCo|STNE",
+  "PagSeguro|PAGS"
  ],
  "risks": [
-  "High Brazilian interest rates",
-  "Credit losses",
-  "Competition",
-  "Brazilian real moves"
+  "Earnings are reported in reais, so dollar results move with the exchange rate",
+  "Lower inflation reduces income from its inflation-linked assets",
+  "Competition from Nubank and Brazil’s large banks",
+  "Credit losses could rise if Brazil’s economy weakens"
  ],
- "watch": "Client growth, return on equity, credit quality and US expansion.",
- "updated": "2026-12"
+ "opportunities": [
+  "Net income has grown for 14 consecutive quarters",
+  "A U.S. branch license was secured to support expansion",
+  "Higher revenue per customer as clients use more products"
+ ],
+ "watch": "Loan growth, credit quality and return on equity in Brazil’s high-interest-rate environment.",
+ "updated": "2026-12",
+ "view": [
+  "Inter&Co reported record third-quarter 2026 net income of R$425 million, about $76.1 million, on November 12, up 26% from R$336 million a year earlier and its 14th consecutive quarter of growth. The company said the result came from a larger and more engaged customer base, and that its NIM 2.0 margin reached about 10%, up around 70 basis points from a year earlier, even though lower inflation in the quarter cut income from its inflation-linked assets.",
+  "Inter says it serves more than 46 million customers through its app. In 2025 it earned net income of R$1.3 billion, with net revenues up 31%, and it later secured a U.S. branch license to support its international business. Its long-term targets are 60 million clients, a 30% efficiency ratio and a 30% return on equity, though management has said high Brazilian interest rates may affect the timing.",
+  "Mid-December 2026 found the shares near $4.00, a market value of about $1.7 billion. The shares trade at about 0.9 times book value and 4.9 times expected earnings. We leave out the trailing P/E and dividend yield in our data, which still rest on figures through June 2026 before the record third quarter, and enterprise-value multiples, which mean little for a bank."
+ ],
+ "bull": "Customer growth continues, revenue per client rises and returns on equity climb toward the targets.",
+ "bear": "Brazilian credit worsens, competition squeezes margins and the real weakens."
 }

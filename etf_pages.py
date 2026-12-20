@@ -664,7 +664,17 @@ def holders(recs):
                     L[i] = (f, round(L[i][1] + h['pct'], 4))
     # ETF_MIN_HOLDERS: an edition short on room (Cloudflare's per-deploy file limit) can keep only the companies more funds hold
     least = max(2, int(os.environ.get('ETF_MIN_HOLDERS', '2')))
-    return {t: (n, sorted(L, key=lambda x: -x[1])) for t, (n, L) in out.items() if len(L) >= least}
+    # sticky pages: a company that already had a page keeps it while at least one fund still lists it, so a
+    # routine holdings refresh does not delete indexed URLs (content/seo/etf_hold_keep.txt; refresh it from time to time)
+    keep = set()
+    try:
+        here = os.path.dirname(os.path.abspath(__file__))
+        with open(os.path.join(here, 'content', 'seo', 'etf_hold_keep.txt')) as fh:
+            keep = {x.strip().upper() for x in fh if x.strip() and not x.startswith('#')}
+    except OSError:
+        pass
+    return {t: (n, sorted(L, key=lambda x: -x[1])) for t, (n, L) in out.items()
+            if len(L) >= least or (L and t.upper() in keep)}
 
 
 def hold_url(p, t):

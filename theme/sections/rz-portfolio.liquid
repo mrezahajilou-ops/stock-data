@@ -1,6 +1,6 @@
 {%- comment -%}
-  Reza's portfolio. Holdings/trades are rendered into the HTML ONLY for subscribers (server-side check).
-  Visitors see the header stats, portfolio value and performance chart; holdings, trades and posts are subscribers only. Page code: web/portfolio.html in GitHub.
+  Reza's portfolio. EVERYTHING about the portfolio (stats, value, chart history, holdings, trades, posts) is rendered into the HTML ONLY for subscribers (server-side check).
+  Visitors get only the paywall. Page code: web/portfolio.html in GitHub.
   Trades: Shopify admin -> Content -> Metaobjects -> "Portfolio trade". Notes: blog "portfolio".
 {%- endcomment -%}
 {%- capture rzp_acc -%}{%- render 'rz-portfolio-access' -%}{%- endcapture -%}
@@ -17,15 +17,15 @@
 window.RZP = {
   access: {{ rzp_access | json }},
   logged: {% if customer %}true{% else %}false{% endif %},
+  sub: '/products/portfolio-pro',
+  login: '/account/login?return_url=%2Fpages%2Fportfolio'
+  {%- if rzp_access %},
   email: {{ customer.email | json }},
   alerts: { on: {{ al_on | json }}, to: {{ al_to | json }} },
-  sub: '/products/portfolio-pro',
-  login: '/account/login?return_url=%2Fpages%2Fportfolio',
   meta: {{ pm.meta.value | json }},
   hist: {{ pm.history.value | json }},
   live: {{ pm.live.value | json }},
   vlast: {{ pm.values.value | last | last | json }},
-  {%- if rzp_access %}
   posts: [{%- for a in blogs.portfolio.articles limit: 30 -%}{"h":{{ a.title | json }},"u":{{ a.url | json }},"d":{{ a.published_at | date: '%Y-%m-%d' | json }},"c":{{ a.comments_count | default: 0 }}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}],
   trades: [{%- paginate metaobjects.rz_trade.values by 250 -%}{%- for t in metaobjects.rz_trade.values -%}{"d":{{ t.date.value | date: '%s' | plus: 0 }},"a":{{ t.action.value | json }},"t":{{ t.ticker.value | json }},"n":{{ t.shares.value | json }},"p":{{ t.price.value | json }},"m":{{ t.amount.value | json }},"x":{{ t.note.value | json }},"h":{{ t.history_only.value | json }}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}{%- endpaginate -%}]
   {%- endif %}

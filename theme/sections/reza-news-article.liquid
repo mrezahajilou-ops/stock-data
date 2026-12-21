@@ -16,6 +16,22 @@
     {%- endif -%}
 
     <div class="rza-body">{{ article.content }}</div>
+    {%- comment -%} Stock Pro article (Dec 2026): the full text lives in the article metafield custom.private_body (no storefront API access) and is printed only for Stock Pro / portfolio subscribers, see snippets/rz-pro-access.liquid. {%- endcomment -%}
+    {%- assign rz_pb = article.metafields.custom.private_body -%}
+    {%- if rz_pb != blank -%}
+      {%- capture rz_pacc -%}{%- render 'rz-pro-access' -%}{%- endcapture -%}
+      {%- if rz_pacc contains '1' -%}
+        <div class="rza-body rza-private">{{ rz_pb | metafield_tag }}</div>
+      {%- else -%}
+        <div class="rza-lock" style="text-align:center;padding:26px 18px;margin:22px 0;border:1.5px solid #C9A961;border-radius:18px;background:linear-gradient(160deg,#16314f,#0f2238);color:#eef3f9">
+          <h3 style="color:#fff;margin:0 0 8px;font-size:20px">🔒 متن کامل این مقاله فقط برای مشترکین استاک پرو و پورتفو</h3>
+          <p style="color:#c7d3e1;font-size:15px;line-height:1.9;margin:0 0 14px">همه‌ی سهم‌های پرتفو و دلیل نگه داشتن هر کدام، با آخرین ارقام.</p>
+          <a href="/products/stock-data-pro-yearly" style="display:inline-block;background:#C9A961;color:#0b1726;font-weight:900;padding:11px 22px;border-radius:12px;text-decoration:none;margin:4px">اشتراک استاک پرو</a>
+          <a href="/products/portfolio-pro" style="display:inline-block;border:1.5px solid #C9A961;color:#fff;font-weight:800;padding:10px 22px;border-radius:12px;text-decoration:none;margin:4px">اشتراک پورتفو</a>
+          {%- unless customer -%}<p style="color:#93a7bf;font-size:13.5px;margin:12px 0 0">قبلاً مشترک شدی؟ <a href="/account/login?return_url={{ article.url | url_encode }}" style="color:#2ec4b6">وارد شو</a></p>{%- endunless -%}
+        </div>
+      {%- endif -%}
+    {%- endif -%}
 
     {%- if p -%}{%- render 'reza-book-card', product: p, style: 'wide' -%}{%- endif -%}
 

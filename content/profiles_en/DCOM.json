@@ -1,36 +1,48 @@
 {
  "t": "DCOM",
- "what": "Dime Commercial Bancshares, called Dime Community Bancshares until June 2026, is the holding company of Dime Commercial Bank, based in Hauppauge, New York. It operates branches on Long Island, in New York City and, since 2026, in New Jersey, focusing on business lending, commercial real estate and deposits from businesses and local households.",
- "customers": "Small and mid-sized businesses, real estate investors and households in the New York metro area.",
+ "what": "Dime Commercial Bancshares, formerly Dime Community Bancshares, is the holding company of Dime Commercial Bank, a New York commercial bank headquartered in Hauppauge on Long Island. It takes deposits and makes business, commercial real estate and multifamily loans through branches on Long Island and in New York City.",
+ "customers": "Small and mid-sized businesses, property owners and investors, nonprofits and consumers in the New York metropolitan area.",
  "money": [
   [
    "Net interest income",
-   "largest",
-   "Interest on loans and securities minus interest paid on deposits"
+   "$121.2 million",
+   "Third quarter of 2026, up from $103.4 million"
   ],
   [
-   "Fees",
-   "smaller",
-   "Deposit, title and other banking fees"
+   "Net interest margin",
+   "3.35%",
+   "Third quarter of 2026, up from 3.01%"
   ],
   [
-   "Revenue",
-   "$453 million",
-   "2025; net income $111 million"
+   "Diluted EPS",
+   "$0.90",
+   "Third quarter of 2026, up from $0.59"
   ]
  ],
- "moat": "Long local history and a growing base of business deposits in a dense, wealthy market.",
+ "moat": "Dime’s advantage is a deep local deposit base in New York, including a large share of non-interest-bearing business deposits, and a growing team of commercial bankers. Its weakness is a legacy book of multifamily and commercial real estate loans, where credit costs may stay elevated for several quarters.",
  "rivals": [
   "Valley National|VLY",
-  "OceanFirst Financial|OCFC",
-  "Flushing Financial"
+  "OceanFirst|OCFC",
+  "Provident Financial Services|PFS"
  ],
  "risks": [
-  "Exposure to New York rent-regulated multifamily loans",
-  "Interest-rate changes squeezing margins",
-  "Competition for deposits",
-  "Commercial real estate credit"
+  "Net charge-offs of $9.7 million in the third quarter",
+  "Management said credit costs may stay elevated as legacy multifamily and business loans are worked through",
+  "A large exposure to New York commercial real estate and rent-regulated multifamily housing",
+  "Merger integration risk from the Empire State Bank deal"
  ],
- "watch": "Watch deposit growth, net interest margin and multifamily loan credit.",
- "updated": "2026-12"
+ "opportunities": [
+  "Net interest margin rose for the tenth straight quarter",
+  "Business loans grew $346.6 million from the second quarter",
+  "The Empire deal would give Dime ground-level branches in all five New York City boroughs"
+ ],
+ "watch": "Credit costs on legacy real estate loans, further margin gains and the closing of the Empire deal.",
+ "updated": "2026-12",
+ "view": [
+  "Dime Commercial Bancshares reported third-quarter 2026 net income available to common shareholders of $39.7 million on October 20, or $0.90 a diluted share, up from $25.8 million, or $0.59, a year earlier. Net interest income rose to $121.2 million from $103.4 million, and the net interest margin widened to 3.35% from 3.01%, its tenth consecutive quarterly increase. Record quarterly revenue of about $135 million and an efficiency ratio of 48.4% lifted return on average assets to 1.10%.",
+  "Growth came from business lending and deposits: business loans rose $346.6 million from the second quarter, and non-interest-bearing deposits made up 32.1% of average deposits. Net charge-offs were $9.7 million. The same day, Dime agreed to buy ES Bancshares, parent of Staten Island-based Empire State Bank, for about $58 million in stock and cash, adding about $596 million of assets and five branches in Staten Island and Brooklyn.",
+  "Late December 2026 found the shares near $33.57, a market value of about $1.5 billion. The stock trades at about 10.8 times trailing earnings, 8.2 times forward earnings, 2.9 times revenue and 0.96 times book value, and the dividend yields about 3.0%. As with other banks, enterprise-value multiples are not meaningful, so we leave them out."
+ ],
+ "bull": "Margins keep widening, business lending grows and credit costs fade.",
+ "bear": "Losses on legacy real estate loans rise and deposit competition squeezes margins."
 }

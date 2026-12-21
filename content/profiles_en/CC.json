@@ -1,42 +1,48 @@
 {
  "t": "CC",
- "what": "Chemours makes performance chemicals: refrigerants (Opteon), titanium dioxide pigment (Ti-Pure), and fluoropolymers such as Teflon used in electronics, cars and industry. It was spun off from DuPont in 2015.",
- "customers": "Air conditioning and refrigeration makers, paint and coatings companies, and industrial manufacturers.",
+ "what": "Chemours is a chemical company spun off from DuPont in 2015. It makes titanium dioxide white pigment under the Ti-Pure brand, Opteon and Freon refrigerants, and Teflon and other fluoropolymers and performance materials used in semiconductors, data centers, batteries and industrial equipment.",
+ "customers": "Paint, coatings, plastics and paper makers, air-conditioning and refrigeration manufacturers and service contractors, car makers, and semiconductor, electronics and industrial customers worldwide.",
  "money": [
   [
-   "Titanium technologies",
-   "large",
-   "Ti-Pure titanium dioxide pigment"
+   "Net sales",
+   "$1.54 billion",
+   "Third quarter of 2026, up 3%"
   ],
   [
-   "Thermal and specialized solutions",
-   "large",
-   "Refrigerants and foam blowing agents"
+   "Adjusted EBITDA",
+   "$200 million",
+   "Third quarter of 2026, up from $189 million"
   ],
   [
-   "Advanced performance materials",
-   "smaller",
-   "Fluoropolymers"
-  ],
-  [
-   "Revenue",
-   "$5.81 billion",
-   "Year 2025; net loss $386 million"
+   "Net income",
+   "$196 million",
+   "Third quarter of 2026, including $150 million of insurance proceeds"
   ]
  ],
- "moat": "Leading technology in low-global-warming refrigerants and scale in titanium dioxide.",
+ "moat": "Chemours’s advantage is leading global positions in titanium dioxide and low-global-warming refrigerants, protected by large plants and patents on its Opteon products. Its weakness is heavy debt, cyclical pigment demand and large legal liabilities over PFAS chemicals, which have cost billions in settlements.",
  "rivals": [
   "Tronox|TROX",
-  "Kronos|KRO",
-  "Honeywell|HON",
-  "Daikin"
+  "Kronos Worldwide|KRO",
+  "Honeywell|HON"
  ],
  "risks": [
-  "PFAS contamination lawsuits",
-  "Titanium dioxide prices",
-  "High debt",
-  "Plant outages"
+  "PFAS litigation and settlements remain a large financial burden",
+  "About $4.1 billion of debt against very small shareholders’ equity",
+  "Refrigerant volumes fell 9% as aftermarket demand for Opteon blends dropped",
+  "Fourth-quarter revenue guidance came in below analyst estimates"
  ],
- "watch": "Opteon growth, TiO2 demand, PFAS liabilities and debt.",
- "updated": "2026-12"
+ "opportunities": [
+  "Titanium dioxide prices rose about 10% from a year earlier",
+  "Performance Solutions sales grew 26%, helped by data-center and semiconductor demand",
+  "A liquid cooling product for data centers was formally launched"
+ ],
+ "watch": "Titanium dioxide pricing, refrigerant demand in 2027 and progress on PFAS settlements and debt.",
+ "updated": "2026-12",
+ "view": [
+  "Chemours reported third-quarter 2026 net sales of $1.54 billion on November 2, up about 3% from a year earlier, as titanium dioxide prices rose about 10% and Performance Solutions sales grew 26%. Net income attributable to Chemours was $196 million, or $1.29 a share, against $46 million, but that included $150 million of PFAS insurance proceeds tied to its settlement with New Jersey and a gain on land. Adjusted net income was $31 million, or $0.21 a share, and adjusted EBITDA rose to $200 million from $189 million.",
+  "Refrigerants were the weak spot: Thermal & Specialized Solutions sales fell 9% to $510 million because of lower North American aftermarket demand for Opteon blends against an elevated prior year. Advanced Performance Materials sales rose 8% to $337 million. During the quarter Chemours settled PFAS litigation with North Carolina and 11 local entities, and it guided fourth-quarter revenue of $1.196 billion to $1.263 billion, below analyst estimates.",
+  "Late December 2026 found the shares near $10.93, a market value of about $1.6 billion. The stock trades at about 7.3 times forward earnings, 0.3 times sales and 7.8 times free cash flow, and at 7.0 times EBITDA on an enterprise value of about $5.1 billion, which includes about $4.1 billion of debt. Price-to-book is about 10.6 only because shareholders’ equity is so small, there is no trailing P/E because of the loss over the past year, and the dividend yields about 3.1%."
+ ],
+ "bull": "Pigment prices keep rising, data-center demand lifts Performance Solutions and PFAS costs become clearer.",
+ "bear": "Pigment demand weakens, refrigerant sales keep falling and legal costs and debt squeeze the company."
 }

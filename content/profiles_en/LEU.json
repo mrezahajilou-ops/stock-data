@@ -1,36 +1,48 @@
 {
  "t": "LEU",
- "what": "Centrus Energy supplies nuclear fuel components and enrichment services. Its LEU segment sells low-enriched uranium, the fissile part of reactor fuel, to utilities, sourced mainly from its global supplier network. Its Technical Solutions segment runs a centrifuge enrichment plant in Piketon, Ohio, producing high-assay low-enriched uranium (HALEU) for the US Department of Energy, and provides engineering and manufacturing services.",
- "customers": "Nuclear power utilities in the US and abroad, the US Department of Energy and developers of advanced reactors.",
+ "what": "Centrus Energy supplies enriched uranium for nuclear power plants and is building U.S. enrichment capacity with its own centrifuge technology at Piketon, Ohio, where it already produces high-assay low-enriched uranium, or HALEU, for advanced reactors. Its Technical Solutions segment does engineering and operations work, largely for the U.S. Department of Energy.",
+ "customers": "Utilities that run nuclear reactors in the United States and abroad, developers of advanced reactors that need HALEU, and the Department of Energy.",
  "money": [
   [
-   "LEU",
-   "most of revenue",
-   "Sales of enriched uranium and separative work units to utilities"
-  ],
-  [
-   "Technical Solutions",
-   "smaller",
-   "HALEU production and engineering services for the US government and others"
-  ],
-  [
    "Revenue",
-   "$449 million",
-   "2025; net income $78 million"
+   "$55.5 million",
+   "Third quarter of 2026, down 26%"
+  ],
+  [
+   "Contingent enrichment backlog",
+   "$5.4 billion",
+   "LEU and HALEU, as of the third quarter of 2026"
+  ],
+  [
+   "Adjusted net loss",
+   "$9.4 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "The only US-owned enrichment technology with an operating plant, licensed by the US Nuclear Regulatory Commission, at a time when the US is trying to rebuild domestic fuel supply.",
+ "moat": "Centrus’s advantage is its own U.S.-developed centrifuge technology, a working HALEU cascade and a growing contract backlog as the United States moves away from Russian enriched uranium. Its weakness is that commercial-scale production is still years away and current revenue swings with the timing of uranium deliveries.",
  "rivals": [
-  "Urenco",
-  "Orano",
-  "Global Laser Enrichment"
+  "Cameco|CCJ",
+  "BWX Technologies|BWXT",
+  "ASP Isotopes|ASPI"
  ],
  "risks": [
-  "Reliance on Russian-sourced uranium under US import restrictions",
-  "Execution and funding of a large enrichment expansion",
-  "Dependence on government contracts",
-  "Lumpy, contract-timed revenue"
+  "Revenue fell 26% in the third quarter on lower uranium sales volumes",
+  "The proposed Department of Energy budget for fiscal 2027 does not fund further HALEU cascade operation",
+  "The Department of Energy does not plan to exercise further options under the HALEU operation contract",
+  "Building commercial-scale enrichment needs large spending over many years"
  ],
- "watch": "Watch progress on expanding enrichment capacity in Piketon, new DOE contracts and Russian supply waivers.",
- "updated": "2026-12"
+ "opportunities": [
+  "A contingent LEU and HALEU backlog of $5.4 billion",
+  "It began shipping new centrifuges from Oak Ridge, Tennessee, ahead of its year-end target",
+  "About $2.2 billion of cash at September 30, 2026"
+ ],
+ "watch": "Progress on the Piketon expansion, new enrichment contracts and the future of HALEU funding from the Department of Energy.",
+ "updated": "2026-12",
+ "view": [
+  "Centrus Energy reported third-quarter 2026 revenue of $55.5 million on November 4, down 26% from $74.9 million a year earlier, as lower uranium sales volumes cut LEU segment revenue by 29% to $31.8 million. Gross loss widened to $10.6 million. GAAP net income rose to $31.6 million from $3.9 million on a non-operating gain, while the company’s adjusted figure was a net loss of $9.4 million, or $0.46 a share.",
+  "Centrus said it had grown its contingent LEU and HALEU enrichment backlog to $5.4 billion, finished manufacturing and began shipping centrifuges from Oak Ridge, Tennessee, to Piketon ahead of its year-end target and signed contracts with all critical suppliers. It also disclosed that the Department of Energy’s proposed fiscal 2027 budget has no further money for running the HALEU cascade, about $0.8 billion of its Technical Solutions backlog. Centrus kept its 2026 revenue guidance of $450 million to $500 million.",
+  "Late December 2026 found the shares near $79.69, a market value of about $1.6 billion. The stock trades at about 3.6 times sales and 1.5 times book value. We leave out the P/E ratios, because trailing profit is lifted by a non-operating gain while adjusted results show a loss, and the EV/EBITDA ratio, because EBITDA is close to zero. The company held about $2.2 billion of cash against about $1.2 billion of debt at September 30, and there is no dividend."
+ ],
+ "bull": "The enrichment expansion runs on schedule, new contracts fill the backlog and HALEU demand grows.",
+ "bear": "Construction costs and delays mount, government funding falls away and the losses widen."
 }

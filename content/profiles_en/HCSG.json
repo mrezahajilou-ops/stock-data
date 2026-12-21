@@ -1,36 +1,48 @@
 {
  "t": "HCSG",
- "what": "Healthcare Services Group provides housekeeping, laundry, linen, facility maintenance and dietary (food service) services to nursing homes, retirement communities and hospitals.",
- "customers": "Nursing homes, assisted living facilities and hospitals in the US.",
+ "what": "Healthcare Services Group provides outsourced housekeeping, laundry, linen, facility maintenance and dining services to nursing homes, hospitals, senior living communities and other health-care facilities in the United States. In October 2026 it bought NEXDINE Hospitality, a dining and hospitality management company focused on senior living.",
+ "customers": "Skilled nursing and long-term care operators, retirement and senior living communities, hospitals and, through NEXDINE, other hospitality-focused care providers, many of them paid largely by Medicare and Medicaid.",
  "money": [
   [
-   "Dietary services",
-   "about half",
-   "Food service management"
-  ],
-  [
-   "Housekeeping and laundry",
-   "about half",
-   "Cleaning and linen services"
-  ],
-  [
    "Revenue",
-   "$1.84 billion",
-   "Year 2025, up from $1.72 billion in 2024; net income $59 million"
+   "$479.6 million",
+   "Third quarter of 2026, up 3.3%"
+  ],
+  [
+   "Net income",
+   "$24.9 million",
+   "Third quarter of 2026, $0.36 a share"
+  ],
+  [
+   "Share buybacks",
+   "$56.6 million",
+   "Year to date through the third quarter of 2026"
   ]
  ],
- "moat": "Long relationships with nursing home operators and scale in a fragmented market.",
+ "moat": "Healthcare Services Group’s advantage is its scale and decades of experience running housekeeping and dining inside care facilities, which lets operators cut costs without managing those staff themselves. Its weakness is thin margins and customers that depend on government reimbursement, which has led to unpaid bills and bad-debt charges in the past.",
  "rivals": [
   "Aramark|ARMK",
-  "Sodexo",
-  "Compass Group"
+  "ABM Industries|ABM",
+  "Cintas|CTAS"
  ],
  "risks": [
-  "Clients' financial health and payment delays",
-  "Labor costs",
-  "Medicaid funding for nursing homes",
-  "Thin margins"
+  "Many customers depend on Medicare and Medicaid payments",
+  "Bad debt has been a recurring problem in past years",
+  "Thin margins, with dietary services earning an 8.7% margin",
+  "Integration risk from the NEXDINE acquisition"
  ],
- "watch": "Revenue growth, collections, margins and buybacks.",
- "updated": "2026-12"
+ "opportunities": [
+  "NEXDINE is expected to add more than $150 million of annual revenue",
+  "2027 revenue growth outlook raised to low double digits",
+  "Steady share buybacks under a $75 million program"
+ ],
+ "watch": "Fourth-quarter revenue against the $535 million to $545 million guide, collections from customers and NEXDINE’s contribution.",
+ "updated": "2026-12",
+ "view": [
+  "Healthcare Services Group reported third-quarter 2026 revenue of $479.6 million on October 21, up about 3.3% from a year earlier, and net income of $24.9 million, or $0.36 a diluted share, well above analyst estimates. Environmental Services revenue was $217.2 million at a 13.3% margin and Dietary Services $262.4 million at an 8.7% margin. Profit was helped by a net bad-debt benefit of $3.6 million from a recovery, and cash flow from operations was $30.2 million.",
+  "On October 6 the company bought NEXDINE Hospitality for $93.5 million upfront in cash, with possible further payments if targets are met, and expects it to add more than $150 million of annual revenue. Management guided fourth-quarter revenue of $535 million to $545 million and raised its 2027 revenue growth outlook to low double digits from mid single digits. It bought back $11.7 million of stock in the quarter and $56.6 million in the first nine months.",
+  "Late December 2026 found the shares near $25.39, a market value of about $1.7 billion. The stock trades at about 17 times trailing earnings, 21 times forward earnings, 0.9 times sales, 16 times free cash flow and 3.2 times book value. We leave out the EV/EBITDA ratio, because the $93.5 million NEXDINE purchase was paid after the last balance sheet date, so the enterprise value in our data is out of date. There is no dividend."
+ ],
+ "bull": "NEXDINE adds profitable growth, organic growth speeds up and buybacks continue.",
+ "bear": "Customers struggle to pay, bad debt returns and thin margins leave little room for error."
 }

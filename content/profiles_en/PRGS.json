@@ -1,36 +1,48 @@
 {
  "t": "PRGS",
- "what": "Progress Software sells software that helps companies build, deploy and manage applications and digital experiences. Its products include the OpenEdge development platform, Chef automation, Sitefinity, MOVEit file transfer, Telerik developer tools, and, after recent acquisitions, ShareFile document sharing and Nuclia AI search.",
- "customers": "Businesses, software developers and independent software vendors worldwide.",
+ "what": "Progress Software sells infrastructure software that businesses use to build, run, secure and connect their applications and data. Its portfolio includes the OpenEdge application platform, MarkLogic data platform, MOVEit managed file transfer, ShareFile document sharing, Chef automation, Kemp load balancing and Telerik developer tools, and since September 2026 the Domo AI and data platform.",
+ "customers": "Software developers, IT departments and independent software vendors at companies of every size, plus partners that embed Progress technology in their own products; most revenue comes from recurring licenses, maintenance and subscriptions.",
  "money": [
   [
-   "Software licenses and subscriptions",
-   "most",
-   "Annual recurring revenue across its product portfolio"
-  ],
-  [
-   "Services",
-   "smaller",
-   "Maintenance and professional services"
-  ],
-  [
    "Revenue",
-   "$978 million",
-   "2025; net income $73 million"
+   "about $288 million",
+   "Fourth quarter of fiscal 2026 (preliminary), below guidance of $297 million to $305 million"
+  ],
+  [
+   "Annual recurring revenue",
+   "about $1.152 billion",
+   "November 30, 2026, including Domo"
+  ],
+  [
+   "Fiscal 2026 revenue",
+   "about $1.035 billion",
+   "Preliminary, against guidance of $1.044 billion to $1.052 billion"
   ]
  ],
- "moat": "Large base of loyal customers on mature products with high switching costs, plus a strategy of buying and integrating software businesses.",
+ "moat": "Progress’s advantage is a wide set of mature software products that customers have built deeply into their systems, which keeps retention high and cash flow strong. Its model depends on buying software businesses with debt and running them efficiently, so growth relies on acquisitions, and organic growth across the customer base is close to flat.",
  "rivals": [
   "OpenText|OTEX",
-  "Oracle|ORCL",
-  "Kiteworks"
+  "Box|BOX",
+  "Dropbox|DBX"
  ],
  "risks": [
-  "Slow organic growth",
-  "Debt from acquisitions",
-  "Cybersecurity incidents, such as the 2023 MOVEit breach",
-  "Integrating acquired companies"
+  "Fourth-quarter revenue fell short of guidance and some deals slipped into fiscal 2027",
+  "Close rates on certain products were lower than expected late in the quarter",
+  "About $1.27 billion of debt at the end of August, before the Domo purchase was paid partly with the credit line",
+  "Net retention was about 99% excluding Domo, so existing customers are spending little more"
  ],
- "watch": "Watch annual recurring revenue, retention and debt reduction.",
- "updated": "2026-12"
+ "opportunities": [
+  "Domo revenue was in line with plan and its integration is ahead of schedule",
+  "Annual recurring revenue reached about $1.15 billion with Domo",
+  "Strong free cash flow gives room to pay down debt and buy back shares"
+ ],
+ "watch": "The full fourth-quarter report and fiscal 2027 outlook on January 19, 2027, and whether the slipped deals close.",
+ "updated": "2026-12",
+ "view": [
+  "Progress Software surprised investors on December 17 with a preliminary update for its fourth quarter ended November 30, 2026. It expects revenue of about $288 million, below its guidance of $297 million to $305 million, and fiscal 2026 revenue of about $1.035 billion against guidance of $1.044 billion to $1.052 billion. The company blamed deals that slipped into fiscal 2027 late in the quarter, a lower than expected in-quarter close rate on certain products and meaningful foreign-exchange headwinds.",
+  "It estimated a GAAP diluted loss of about $0.74 a share for the quarter and GAAP earnings of about $0.85 a share for the year, while saying profit measures came in above plan. Annual recurring revenue was about $1.152 billion including Domo, the AI and data platform it bought for $400 million in September with cash and its revolving credit line; Domo performed in line and did not contribute to the shortfall. The shares fell about 18% in after-hours trading, and full results come on January 19, 2027.",
+  "Late December 2026 found the shares near $29.16 after that drop, a market value of about $1.2 billion. We leave out the valuation ratios in our data, because the trailing figures end in August, before the Domo purchase and the preliminary fourth-quarter loss, so they no longer describe the company as it stands. Debt was about $1.27 billion at the end of August, and Progress pays no dividend."
+ ],
+ "bull": "Slipped deals close in early fiscal 2027, Domo adds growth and strong cash flow cuts debt.",
+ "bear": "Sales keep missing, retention slips and debt from acquisitions weighs on the shares."
 }

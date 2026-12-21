@@ -1,37 +1,48 @@
 {
  "t": "NYAX",
- "what": "Nayax provides cashless payment devices, software and a payments platform for unattended retail, such as vending machines, EV chargers, car washes, laundromats and kiosks, plus loyalty and management tools.",
- "customers": "Operators of vending machines and other unattended points of sale worldwide.",
+ "what": "Nayax makes payment and management systems for unattended retail, such as vending machines, laundromats, car washes, EV chargers, amusement machines and, since October 2026, parking meters through IPS Group. It sells card readers and other hardware, earns monthly software fees and takes a cut of the payments processed through its devices.",
+ "customers": "Vending and micro-market operators, laundromat and car-wash owners, EV-charging companies, cities and parking operators and other merchants in many countries that need cashless payments without staff on site.",
  "money": [
   [
-   "Payments processing",
-   "the largest part",
-   "Fees on transactions"
-  ],
-  [
-   "SaaS and hardware",
-   "large",
-   "Management software and payment devices"
-  ],
-  [
    "Revenue",
-   "$400 million",
-   "Year 2025, up from $314 million in 2024; net income $36 million"
+   "$128.0 million",
+   "Third quarter of 2026, up 23%"
+  ],
+  [
+   "Recurring revenue",
+   "$93.5 million",
+   "Third quarter of 2026, 73% of the total"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$24.2 million",
+   "Third quarter of 2026, up 33%, a 19% margin"
   ]
  ],
- "moat": "A large installed base of devices and an integrated hardware-software-payments platform.",
+ "moat": "Nayax’s advantage is a large installed base of connected devices whose owners pay monthly fees and process every sale through its platform, which makes revenue sticky and grows with each machine. Its weakness is thin profit under international accounting rules once stock pay and acquisition costs are counted, and organic growth has been slowing.",
  "rivals": [
-  "Cantaloupe",
-  "Global Payments|GPN",
-  "Block|XYZ",
-  "PayPal|PYPL"
+  "Fiserv|FISV",
+  "Shift4|FOUR",
+  "Global Payments|GPN"
  ],
  "risks": [
-  "Competition in payments",
-  "Currency moves",
-  "Acquisition integration",
-  "Hardware supply"
+  "A net loss of $1.1 million in the third quarter under IFRS",
+  "Revenue missed analyst estimates by about 4.5%",
+  "Stock-based compensation rose to $6.2 million from $2.6 million",
+  "The $350 million cash purchase of IPS Group adds integration risk"
  ],
- "watch": "Processing volume, recurring revenue, margins and acquisitions.",
- "updated": "2026-12"
+ "opportunities": [
+  "Recurring revenue made up 73% of the total",
+  "Adjusted EBITDA margin improved to 19%",
+  "IPS Group opens the parking market and is expected to add about $20 million of fourth-quarter revenue"
+ ],
+ "watch": "How much IPS contributes in the fourth quarter and whether organic growth picks back up.",
+ "updated": "2026-12",
+ "view": [
+  "Nayax reported third-quarter 2026 revenue of $128.0 million on November 11, up 23% from $104.3 million a year earlier, although that was about 4.5% below analyst estimates. Recurring revenue from software fees and payment processing reached $93.5 million, or 73% of the total. Adjusted EBITDA rose 33% to $24.2 million, a margin of 19%, and adjusted net income was $14.1 million, but under international accounting rules Nayax had a net loss of $1.1 million as stock-based pay rose to $6.2 million.",
+  "Operating income fell to $3.7 million from $7.8 million, while free cash flow turned positive at about $10 million. On October 1 Nayax closed its $350 million cash purchase of IPS Group, which takes it into parking payments. The company kept its 2026 outlook of $510 million to $520 million in revenue excluding IPS and now expects $530 million to $540 million in revenue and about $90 million to $95 million in adjusted EBITDA including IPS.",
+  "Late December 2026 found the shares near $50.89, a market value of about $1.9 billion. The stock trades at about 24 times forward earnings, 4.0 times sales and 7.4 times book value. We leave out the trailing P/E, because profit under international rules was close to zero, and the EV/EBITDA ratio, because reported EBITDA is far below the company’s adjusted figure and the enterprise value predates the IPS purchase. There is no dividend."
+ ],
+ "bull": "Recurring revenue keeps compounding, IPS adds growth and margins keep widening.",
+ "bear": "Growth keeps slowing, the IPS deal disappoints and stock pay keeps IFRS profit near zero."
 }

@@ -1,37 +1,48 @@
 {
  "t": "NGL",
- "what": "NGL Energy Partners is a midstream partnership. Its main business handles produced water from oil and gas wells in the Permian Basin through pipelines and disposal wells, and it also markets crude oil and liquids and runs terminals.",
- "customers": "Oil and gas producers in the Permian and other basins.",
+ "what": "NGL Energy Partners is a master limited partnership that collects, transports and disposes of produced water from oil and gas wells in the Permian Basin, its main business, through pipelines and disposal wells. It also runs crude oil logistics, including the Grand Mesa pipeline, and liquids logistics.",
+ "customers": "Oil and gas producers in the Delaware and Midland basins under long-term water contracts and acreage dedications, plus crude oil shippers, refiners and buyers of propane, butane and other liquids.",
  "money": [
   [
-   "Water solutions",
-   "the most profit",
-   "Disposal and recycling of produced water"
-  ],
-  [
-   "Crude oil and liquids logistics",
-   "large",
-   "Marketing, terminals and transport"
-  ],
-  [
    "Revenue",
-   "$3.16 billion",
-   "Fiscal year to March 2026; net loss $142 million"
+   "$986.6 million",
+   "Fiscal second quarter of 2027 (to September)"
+  ],
+  [
+   "Adjusted EBITDA",
+   "$192.4 million",
+   "Continuing operations, up 15%"
+  ],
+  [
+   "Produced water disposed",
+   "3.45 million barrels a day",
+   "Fiscal second quarter of 2027, up 22.9%"
   ]
  ],
- "moat": "One of the largest produced water pipeline networks in the Delaware Basin.",
+ "moat": "NGL’s advantage is one of the largest produced-water pipeline and disposal networks in the Delaware Basin, with long-term contracts that link its volumes to drilling activity rather than oil prices. Its weakness is about $3.5 billion of debt, expensive preferred units ranking ahead of common unitholders and a shrinking crude oil business.",
  "rivals": [
-  "WaterBridge|WBI",
-  "Aris Water",
-  "Select Water|WTTR",
-  "MPLX|MPLX"
+  "Western Midstream|WES",
+  "Plains All American|PAA",
+  "Enterprise Products|EPD"
  ],
  "risks": [
-  "High debt",
-  "Permian drilling activity",
-  "Water disposal regulation",
-  "Customer concentration"
+  "A $58.1 million impairment led to a net loss from continuing operations in the second quarter",
+  "Crude Oil Logistics weakened, with Grand Mesa volumes down to about 64,000 barrels a day",
+  "About $3.5 billion of debt and Class D preferred units",
+  "No distributions are paid on common units"
  ],
- "watch": "Water volumes, debt reduction and distributions.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record produced-water volumes and lower operating cost per barrel",
+  "Fiscal 2027 adjusted EBITDA guidance raised to $735 million to $745 million",
+  "The LEX II pipeline extension and new disposal capacity add growth"
+ ],
+ "watch": "Water volumes, leverage falling toward about four times EBITDA, redemption of preferred units and any return of common distributions.",
+ "updated": "2026-12",
+ "view": [
+  "NGL Energy Partners reported fiscal second-quarter 2027 results on November 5. Revenue was $986.6 million, and adjusted EBITDA from continuing operations rose 15% to $192.4 million, but the partnership posted a loss from continuing operations of $42.6 million because of a $58.1 million impairment charge, against income of $29.8 million a year earlier. Water Solutions carried the quarter, with a record 3.45 million barrels a day of produced water disposed, up 22.9%.",
+  "Operating cost in water fell to $0.20 a barrel, and permitted injection capacity rose by about 255,000 barrels a day during the quarter. Crude Oil Logistics weakened, with Grand Mesa volumes down to about 64,000 barrels a day. NGL raised fiscal 2027 adjusted EBITDA guidance for the second time to $735 million to $745 million, lifted growth spending to $250 million to $270 million and said its LEX II water pipeline extension would enter service around year-end.",
+  "Late December 2026 found the common units near $16.19, a market value of about $2.0 billion. The units trade at about 0.5 times sales and 29 times free cash flow. There is no P/E because NGL lost money over the past year, and we leave out EV/EBITDA, because the EBITDA in our data is far below the company’s own adjusted EBITDA guidance; our data also has no usable book value. Common units pay no distribution."
+ ],
+ "bull": "Water volumes keep growing, leverage falls and distributions return.",
+ "bear": "Permian drilling slows, the crude business shrinks further and debt and preferred units weigh on common units."
 }

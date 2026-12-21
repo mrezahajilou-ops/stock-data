@@ -424,14 +424,17 @@ def fy_of(end):
 QFORMS = {"10-Q", "10-Q/A", "10-K", "10-K/A", "10-KT"}
 
 
-def quarterly(facts, tags, n=12, unit="USD"):
+def quarterly(facts, tags, n=12, unit="USD", cand_tags=None):
     """{quarter_end: value} for the last n fiscal quarters (USD filers).
     3-month values are taken directly when tagged, otherwise derived from the year-to-date figures
     (cash-flow items are only reported YTD): Q2 = 6M - 3M, Q3 = 9M - 6M, Q4 = 12M - 9M."""
     # 9-month values filed under ANY of the tags (VSee filed its original 2025 nine months under another revenue tag
     # than the restated one): candidates for the same-basis Q4 check below, never used otherwise
+    # 21 Dec 2026: revenue is built one tag at a time (q_alts), so the other tags are passed in as cand_tags; with only
+    # the tag itself the old-basis nine months under the other tag was never seen and VSee's Q4 2025 stayed 10.0M
+    # (FY 14.62M less the restated nine months of 4.57M; the 10-Q nine months on the 10-K basis was 10.69M)
     cum_any = defaultdict(set)
-    for tag in tags:
+    for tag in (cand_tags or tags):
         ns, name = tag.split(":")
         for f in ((facts.get(ns, {}).get(name) or {}).get("units", {}) or {}).get(unit) or []:
             st, en = f.get("start"), f.get("end")
@@ -1365,7 +1368,7 @@ def build_company(cik, entry, facts):
             if bs["debt"] is not None and near(e_ls) and ls:
                 bs["debt"] += ls
         qr = quarterly(facts, CONCEPTS["revenue"][1])
-        q_alts = [quarterly(facts, [tg]) for tg in REV_TOTAL]
+        q_alts = [quarterly(facts, [tg], cand_tags=REV_TOTAL) for tg in REV_TOTAL]
         q_nii, q_non = quarterly(facts, [BANK_NII]), quarterly(facts, [BANK_NONII])
         q_bank = {e: v + q_non[e] for e, v in q_nii.items() if v is not None and q_non.get(e) is not None}
         _qgp, _qcg = quarterly(facts, CONCEPTS["gross_profit"][1]), quarterly(facts, CONCEPTS["cogs"][1])

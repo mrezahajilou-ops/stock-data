@@ -1,11 +1,46 @@
 {
  "items": [
   {
+   "id": "ant-nasdaq100-dec21",
+   "t": "2026-12-21T11:05:00Z",
+   "text": "$ANT Anthropic joins the Nasdaq-100 effective before today's open, alongside new members $GM General Motors, $HLT Hilton, $KMB Kimberly-Clark and Medline.",
+   "src": "Reuters",
+   "url": "https://www.businesstoday.com.my/2026/12/12/anthropic-to-join-tech-heavyweights-nasdaq-100-index-on-dec-21/"
+  },
+  {
+   "id": "europe-open-dec21",
+   "t": "2026-12-21T08:10:00Z",
+   "text": "European shares open slightly higher: STOXX 600 +0.12% to 644.52 by 0810 GMT, with defense stocks up 1.7% led by MTU Aero Engines (+5%).",
+   "src": "Reuters",
+   "url": "https://www.globalbankingandfinance.com/european-shares-edge-up-strength-defence-tech/"
+  },
+  {
+   "id": "asia-close-dec21",
+   "t": "2026-12-21T07:00:00Z",
+   "text": "Asian stocks start the week higher after Wall Street's three-day rally: Japan's Nikkei 225 +1.6% to 61,438.76 on tech and defense buying; SoftBank Group jumps 8.8%.",
+   "src": "AP",
+   "url": "https://www.clickorlando.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
+  },
+  {
+   "id": "china-lpr-hold-dec21",
+   "t": "2026-12-21T01:30:00Z",
+   "text": "China holds its loan prime rates for a 19th straight month; a senior official pledges more proactive fiscal policy in 2027.",
+   "src": "investingLive",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/"
+  },
+  {
    "id": "us-close-dec18",
    "t": "2026-12-18T21:00:00Z",
    "text": "US close: S&P 500 +104.73 (1.5%) to 7,301.33, its best three-day stretch since April 2025; Dow +600.84 (1.2%) to 49,574.63; Nasdaq +468 (1.9%) to 24,888.18. Week: S&P +3.3%, Dow +1.2%, Nasdaq +5.5%",
    "src": "AP",
    "url": "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-friday-12-18-2026-22588292.php"
+  },
+  {
+   "id": "oil-weekly-gain-dec18",
+   "t": "2026-12-18T20:33:00Z",
+   "text": "Oil posts its biggest weekly gain in two months as traders weigh resilient Gulf exports against tanker attacks: Brent adds 36 cents to settle at $90.02, WTI settles near $81",
+   "src": "Bloomberg (via Rigzone)",
+   "url": "https://www.rigzone.com/news/oil_posts_biggest_weekly_gain_in_two_months-18-dec-2026-185357-article"
   },
   {
    "id": "bb-q3-qnx-dec18",
@@ -69,13 +104,6 @@
    "text": "$CCL Q4: adjusted EPS $0.24, 20% above its September guidance; net income $257M; record full-year revenue of $27.7B; quarterly dividend raised 33%",
    "src": "Carnival (PR Newswire)",
    "url": "https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html"
-  },
-  {
-   "id": "oil-weekly-gain-dec18",
-   "t": "2026-12-18T20:33:00Z",
-   "text": "Oil posts its biggest weekly gain in two months as traders weigh resilient Gulf exports against tanker attacks: Brent adds 36 cents to settle at $90.02, WTI settles near $81",
-   "src": "Bloomberg (via Rigzone)",
-   "url": "https://www.rigzone.com/news/oil_posts_biggest_weekly_gain_in_two_months-18-dec-2026-185357-article"
   },
   {
    "id": "w-keybanc-upgrade-dec18",
@@ -4166,5 +4194,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-18T22:00:59Z"
+ "updated": "2026-12-21T11:00:54Z"
 }

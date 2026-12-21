@@ -213,14 +213,6 @@
 "revenue"
 ]
 },
-"AFJK": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "AFJKF": {
 "candidates": {},
 "fy": 2025,
@@ -790,31 +782,7 @@
 "eps_diluted"
 ]
 },
-"ASPC": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "ASPCF": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"ASPCR": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"ASPCU": {
 "candidates": {},
 "fy": 2025,
 "missing": [
@@ -1226,20 +1194,6 @@
 "fy": 2025,
 "missing": [
 "revenue",
-"eps_diluted"
-]
-},
-"BDCX": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
-"BDCZ": {
-"candidates": {},
-"fy": 2025,
-"missing": [
 "eps_diluted"
 ]
 },
@@ -1907,13 +1861,6 @@
 "fy": 2025,
 "missing": [
 "revenue"
-]
-},
-"CEFD": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"eps_diluted"
 ]
 },
 "CELC": {
@@ -2662,6 +2609,13 @@
 "revenue"
 ]
 },
+"CUENW": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue"
+]
+},
 "CURX": {
 "candidates": {},
 "fy": 2025,
@@ -3394,13 +3348,6 @@
 "revenue"
 ]
 },
-"EVTWF": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
 "EWTX": {
 "candidates": {},
 "fy": 2025,
@@ -3703,6 +3650,13 @@
 "fy": 2025,
 "missing": [
 "eps_diluted"
+]
+},
+"GAHC": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue"
 ]
 },
 "GAIN": {
@@ -4593,13 +4547,6 @@
 ]
 },
 "IEP": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
-"IFED": {
 "candidates": {},
 "fy": 2025,
 "missing": [
@@ -5510,14 +5457,21 @@
 "revenue"
 ]
 },
-"MLPB": {
+"MITT-PD": {
 "candidates": {},
 "fy": 2025,
 "missing": [
-"eps_diluted"
+"revenue"
 ]
 },
-"MLPR": {
+"MITT-PE": {
+"candidates": {},
+"fy": 2025,
+"missing": [
+"revenue"
+]
+},
+"MLPB": {
 "candidates": {},
 "fy": 2025,
 "missing": [
@@ -5656,13 +5610,6 @@
 "fy": 2025,
 "missing": [
 "revenue"
-]
-},
-"MVRL": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"eps_diluted"
 ]
 },
 "NA": {
@@ -6230,13 +6177,6 @@
 "fy": 2026,
 "missing": [
 "eps_diluted"
-]
-},
-"OCEA": {
-"candidates": {},
-"fy": 2024,
-"missing": [
-"revenue"
 ]
 },
 "OCGN": {
@@ -7031,13 +6971,6 @@
 ]
 },
 "RAPP": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"RBOT": {
 "candidates": {},
 "fy": 2025,
 "missing": [
@@ -8430,13 +8363,6 @@
 "fy": 2025,
 "missing": [
 "revenue"
-]
-},
-"UCIB": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"eps_diluted"
 ]
 },
 "UCO": {

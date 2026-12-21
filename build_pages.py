@@ -52,7 +52,11 @@ def about(t):
             'moat': iso(p.get('moat')), 'rivals': rv, 'risks': [iso(x) for x in p.get('risks') or []],
             # a written line quoting a figure (growth, margin, upside) goes stale; keep the qualitative ones
             'opportunities': [iso(x) for x in p.get('opportunities') or [] if not re.search(r'[0-9۰-۹٪%]', x)], 'watch': iso(p.get('watch')),
-            'updated_fa': month_fa(p.get('updated'))}
+            'updated_fa': month_fa(p.get('updated')),
+            # 21 Dec 2026: hand-written analysis and extra questions for single pages (content/profiles/<T>.json "deep": [[heading, paragraph]], "faq": [[q, a]])
+            'deep': [{'h': iso(x[0]), 'p': iso(x[1])} for x in p.get('deep') or [] if len(x) == 2],
+            'faq': [{'q': iso(x[0]), 'a': iso(x[1])} for x in p.get('faq') or [] if len(x) == 2],
+            'deep_fa': month_fa(p.get('deep_updated')) if p.get('deep_updated') else None}
 
 
 def trading_day(d):

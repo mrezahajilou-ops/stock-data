@@ -235,6 +235,14 @@
   </div>
   {%- endif -%}
 
+  {%- if d.about.deep.size > 0 -%}
+  <div class="card ab">
+    <h2>تحلیل ما از {{ label | escape }}</h2>
+    {%- for x in d.about.deep -%}<h3>{{ x.h | escape }}</h3><p>{{ x.p | escape }}</p>{%- endfor -%}
+    <p class="meta" style="margin:12px 0 0">نوشته‌ی تیم سهام آنالیز بر پایه‌ی گزارش‌های رسمی شرکت{% if d.about.deep_fa %} · {{ d.about.deep_fa }}{% endif %}. این تحلیل آموزشی است و توصیه‌ی خرید یا فروش نیست.</p>
+  </div>
+  {%- endif -%}
+
   <div class="card faq">
     <h2>سؤال‌های رایج درباره‌ی سهم {{ label | escape }}</h2>
     {%- if d.about -%}<details open><summary>شرکت {{ label | escape }} چه کاری انجام می‌دهد؟</summary>
@@ -245,6 +253,7 @@
       <p>امتیاز سلامت مالی {{ d.scores.health | default: '—' }} از ۵ است؛ این امتیاز بدهی، نقدینگی، پوشش بهره و جریان نقد آزاد را می‌سنجد.</p></details>
     <details><summary>آیا {{ label | escape }} سود نقدی می‌دهد؟</summary>
       <p>{% if d.yields.div_yield and d.yields.div_yield > 0 %}بله؛ بازده سود نقدی فعلی حدود {{ d.yields.div_yield | times: 100 | round: 2 }}٪ است.{% else %}در آخرین سال مالی سود نقدی پرداخت نکرده است.{% endif %}</p></details>
+    {%- for q in d.about.faq -%}<details><summary>{{ q.q | escape }}</summary><p>{{ q.a | escape }}</p></details>{%- endfor -%}
   </div>
 
   {%- if d.related.size > 0 -%}
@@ -302,6 +311,9 @@
       {"@type": "Question", "name": {{ 'شرکت ' | append: label | append: ' چه کاری انجام می‌دهد؟' | json }},
        "acceptedAnswer": {"@type": "Answer", "text": {{ d.about.what | json }}}},
       {%- endif %}
+      {%- for q in d.about.faq %}
+      {"@type": "Question", "name": {{ q.q | json }}, "acceptedAnswer": {"@type": "Answer", "text": {{ q.a | json }}}},
+      {%- endfor %}
       {"@type": "Question", "name": {{ 'آیا سهم ' | append: label | append: ' ارزان است؟' | json }},
        "acceptedAnswer": {"@type": "Answer", "text": {{ 'امتیاز ارزش این سهم ' | append: d.scores.value | append: ' از ۵ و امتیاز کلی آن ' | append: tot | append: ' از ۵ است.' | json }}}}]}
   ]

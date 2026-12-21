@@ -41,6 +41,7 @@ MONTHS_PT = "janeiro fevereiro março abril maio junho julho agosto setembro out
 MONTHS_FR = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 MONTHS_IT = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
 MONTHS_ID = "Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember".split()
+MONTHS_AR = "يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر".split()
 MONTHS_TR = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
 
 
@@ -76,6 +77,9 @@ def _d(s, loc, day=True):
             return ("%d년 %d월 %d일" % (y, m, int(s[8:10]))) if day and len(s) >= 10 else "%d년 %d월" % (y, m)
         if loc.startswith("ja"):   # 2026年12月17日 / 2026年12月
             return ("%d年%d月%d日" % (y, m, int(s[8:10]))) if day and len(s) >= 10 else "%d年%d月" % (y, m)
+        if loc.startswith("ar"):   # 21 ديسمبر 2026 / ديسمبر 2026 (Gregorian month names as saqrmarkets.com writes them)
+            mn = MONTHS_AR[m - 1]
+            return ("%d %s %d" % (int(s[8:10]), mn, y)) if day and len(s) >= 10 else "%s %d" % (mn, y)
         if loc.startswith("tr"):
             mn = MONTHS_TR[m - 1]
             return ("%d %s %d" % (int(s[8:10]), mn, y)) if day and len(s) >= 10 else "%s %d" % (mn, y)
@@ -91,8 +95,9 @@ def examples(sd, ctx, loc):
     # ("93,25 $", "%2,61"); "$93,25" would be split by numloc into "93 $,25"
     # Vietnamese (18 Dec 2026): "93,25 USD" as cophieudaibang.com's numloc writes amounts; "$93,25" would be split into "93 USD,25".
     # Indonesian keeps "$93,25": sahamelang.com's numloc turns it into "US$93,25" and leaves local thousands (10.000) alone.
+    # Arabic (21 Dec 2026): "93.25 دولار", the way saqrmarkets.com writes amounts in its own text (no Latin "$" in the guide)
     money = lambda v, d=0: ("$" + _num(v, d, loc) if loc.split("-")[0] in ("en", "ja", "ko", "pt", "es", "id")
-                            else _num(v, d, loc) + ("\u00a0USD" if loc.startswith("vi") else "\u00a0$"))
+                            else _num(v, d, loc) + ("\u00a0USD" if loc.startswith("vi") else "\u00a0دولار" if loc.startswith("ar") else "\u00a0$"))
     pct = lambda v, d=2: ("%" + _num(v * 100, d, loc)) if loc.startswith("tr") else _num(v * 100, d, loc) + ("\u00a0%" if loc.split("-")[0] in ("de", "fr") else "%")
     num = lambda v, d=0: _num(v, d, loc)
     # mortgage: $400,000 home, 20% down, 30 years at the latest US 30-year rate

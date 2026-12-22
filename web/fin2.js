@@ -375,7 +375,7 @@
       ['Net income growth', ser(gp('net_income'), tgx('NetIncome', 2, 1)), 'g'],
       ['Shares outstanding (diluted)', ser(function (a) { return a.shares_diluted ? shr(a.shares_diluted) : D; }, tv('_sh', shr)), ''],
       ['Shares change', ser(g('shares_diluted'), tg('_sh') !== D ? tg('_sh') : kqy('DilutedAverageShares')), 'g'],
-      ['EPS (basic)', ser(ka('BasicEPS', eps), tv('BasicEPS', eps)), ''],
+      ['EPS (basic)', ser(ka('BasicEPS', eps, 'eps_basic'), tv('BasicEPS', eps)), ''],
       ['EPS (diluted)', ser(v('eps_diluted', eps), tv('DilutedEPS', eps)), 'b'],
       ['EPS growth', ser(gp('eps_diluted'), (!nn(Tt.DilutedEPS) && !nn(P.DilutedEPS)) ? gpv(Tt.DilutedEPS, P.DilutedEPS) : lqk('DilutedEPS')), 'g'],
       ['Margins', [], 'sec'],

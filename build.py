@@ -81,6 +81,8 @@ CONCEPTS = {
                                "us-gaap:WeightedAverageNumberOfShareOutstandingBasicAndDiluted",
                                "ifrs-full:WeightedAverageNumberOfDilutedSharesOutstanding",
                                "ifrs-full:AdjustedWeightedAverageShares"]),
+    "eps_basic": ("dur", ["us-gaap:EarningsPerShareBasic", "us-gaap:EarningsPerShareBasicAndDiluted",
+                          "ifrs-full:BasicEarningsLossPerShare", "ifrs-full:BasicAndDilutedEarningsLossPerShare"]),
     "shares_basic": ("dur", ["us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
                              "ifrs-full:WeightedAverageShares"]),
     "cfo": ("dur", ["us-gaap:NetCashProvidedByUsedInOperatingActivities",
@@ -1068,7 +1070,7 @@ def build_company(cik, entry, facts):
     splits = split_factors(hist["shares_diluted"]) or split_factors(hist["shares_basic"]) \
         or [(fd, 1 / r) for fd, r in split_factors(hist["eps_diluted"])]
     if splits:
-        for key, mult in (("shares_diluted", 1), ("shares_basic", 1), ("shares_out", 1), ("eps_diluted", -1)):
+        for key, mult in (("shares_diluted", 1), ("shares_basic", 1), ("shares_out", 1), ("eps_diluted", -1), ("eps_basic", -1)):
             for end in list(series[key]):
                 f = 1.0
                 for fd, r in splits:
@@ -1192,6 +1194,19 @@ def build_company(cik, entry, facts):
             sh_d = abs(ni / eps)
         if eps is None and ni is not None and sh_d:
             eps = ni / sh_d
+        # basic EPS as filed, for the income table's "EPS (basic)" row in years the key-stats feed does not cover.
+        # Only for US-dollar domestic filers: 20-F/40-F per-share values need the ADS-ratio and currency work that
+        # eps_diluted gets further down. A filed value that disagrees with net income in sign, or sits far from
+        # the diluted figure, is dropped rather than shown.
+        eps_b = None
+        if not ((meta.get("forms") or set()) & {"20-F", "20-F/A", "40-F", "40-F/A"}):
+            eps_b = g("eps_basic")
+            if eps_b is None and ni is not None and g("shares_basic"):
+                eps_b = ni / g("shares_basic")
+            if eps_b is not None and ni is not None and abs(ni) > 1e5 and (eps_b > 0) != (ni > 0):
+                eps_b = None
+            if eps_b is not None and eps is not None and abs(eps) > 0.05 and not (0.8 <= eps_b / eps <= 1.5):
+                eps_b = None
         liab = g("liabilities")
         if liab is None and g("liab_eq") is not None:
             eqt = g("equity_total") if g("equity_total") is not None else equity
@@ -1221,7 +1236,7 @@ def build_company(cik, entry, facts):
             "fy": fy_of(end),
             "filed": fdate,   # date the 10-K / 20-F was filed (when this year's figures became public)
             "revenue": rev, "gross_profit": gp, "op_income": op, "net_income": ni,
-            "eps_diluted": eps, "shares_diluted": sh_d, "shares_out": g("shares_out"),
+            "eps_diluted": eps, "eps_basic": eps_b, "shares_diluted": sh_d, "shares_out": g("shares_out"),
             "cfo": cfo, "capex": None if capex is None else abs(capex), "fcf": fcf,
             "sbc": g("sbc"), "dividends": g("dividends") if pays_div else (0.0 if ni is not None else None), "buybacks": g("buybacks"), "icf": g("icf"), "fincf": g("fincf"), "acq": g("acq"),
             "pretax": g("pretax_income"), "tax": g("tax"), "ppe": g("ppe"), "st_inv": g("st_investments"), "recv": g("recv"), "inventory": g("inventory"),

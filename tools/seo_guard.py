@@ -110,7 +110,9 @@ def main():
     peak = max(peak, len(old) if old else 0)
     if peak and len(indexable) < 0.95 * peak:
         problems.append('only %d indexable pages, more than 5%% below this site\'s peak of %d' % (len(indexable), peak))
-    new_peak = max(peak, len(indexable))
+    # a deliberate change approved by the owner (SEO_GUARD_ALLOW=1, e.g. the 22 Dec 2026 pruning of pages with no impressions)
+    # becomes the new baseline, so later builds compare against it instead of failing on the old peak forever
+    new_peak = len(indexable) if allow else max(peak, len(indexable))
 
     # 2. protect list
     prot = []

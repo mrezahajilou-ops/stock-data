@@ -1,36 +1,48 @@
 {
  "t": "ATS",
- "what": "ATS Corporation, based in Cambridge, Ontario, designs and builds custom automation systems and automated production lines. Its systems assemble, test and package products for life sciences (such as medical devices, drug delivery and pharmaceuticals), food and beverage, consumer products, transportation including electric-vehicle batteries, and energy, and it supports installed systems with services and spare parts.",
- "customers": "Large manufacturers in pharmaceuticals and medical devices, food and beverage, consumer goods, automotive and energy.",
+ "what": "ATS Corporation designs and builds custom automation systems and equipment for manufacturers, from assembly and test lines for medical devices and drug delivery products to packaging, food processing, energy and transportation equipment. It also sells aftermarket parts, service and upgrades for the equipment it has installed.",
+ "customers": "Life sciences companies such as makers of injectable drug pens and medical devices, along with food and beverage processors, nuclear and energy companies, and electric vehicle and battery manufacturers, mainly in North America and Europe.",
  "money": [
   [
-   "Life sciences",
-   "largest",
-   "Automation for medical devices, drug delivery, pharmaceuticals and radiopharmaceuticals"
-  ],
-  [
-   "Food and beverage, consumer, transportation, energy",
-   "rest",
-   "Custom equipment, systems integration and after-sales service"
-  ],
-  [
    "Revenue",
-   "about $2.09 billion",
-   "Fiscal year to March 2026, converted to US dollars; the company reports in Canadian dollars"
+   "C$665.8 million",
+   "Second quarter of fiscal 2027 (to September 27, 2026), down 8.6% from a year earlier"
+  ],
+  [
+   "Order bookings",
+   "C$827 million",
+   "Second quarter of fiscal 2027, up 12.7% year on year"
+  ],
+  [
+   "Order backlog",
+   "C$2.009 billion",
+   "End of the second quarter of fiscal 2027"
   ]
  ],
- "moat": "Engineering expertise for complex, regulated production lines and a growing base of installed systems that generate recurring service work.",
+ "moat": "ATS’s advantage is engineering know-how in complex, regulated automation, especially for life sciences, plus a large installed base that feeds recurring aftermarket work. Its results swing with customers’ capital budgets, and a large share of recent growth came from a small number of drug-delivery programs.",
  "rivals": [
   "Rockwell Automation|ROK",
-  "Syntegon",
-  "Comau"
+  "Emerson Electric|EMR",
+  "Nordson|NDSN"
  ],
  "risks": [
-  "Lumpy orders tied to customers' capital spending",
-  "Fixed-price project overruns",
-  "Slowdown in electric-vehicle battery investment",
-  "Customer disputes over large contracts"
+  "Revenue fell 8.6% as activity tied to GLP-1 drug programs returned to a more normal level",
+  "Customers deferred capital decisions because of tariff uncertainty between Canada and the U.S.",
+  "Management withdrew its fiscal 2027 goals for modest revenue growth and margin expansion",
+  "Net loss of C$5.0 million in the quarter after a profit a year earlier"
  ],
- "watch": "Watch order bookings and backlog, especially in life sciences, and margins on large projects.",
- "updated": "2026-12"
+ "opportunities": [
+  "Order bookings rose 12.7% and the life sciences backlog reached a record",
+  "The U.S. eased tariffs on most of the affected products at the end of October",
+  "Free cash flow of C$62.5 million in the quarter and an ongoing share buyback"
+ ],
+ "watch": "Third-quarter fiscal 2027 results in early 2027, whether bookings turn into revenue growth, and progress on the fixed-cost program.",
+ "updated": "2026-12",
+ "view": [
+  "ATS reported second-quarter fiscal 2027 results on November 4, 2026. Revenue fell 8.6% to C$665.8 million and the company posted a net loss of C$5.0 million, against net income of C$33.6 million a year earlier. Adjusted EBITDA dropped to C$80.7 million from C$103.7 million. The company said GLP-1-related work had normalized from a very strong prior year and that tariff uncertainty led some customers, particularly for packaging equipment made in Canada and sold into the U.S., to delay orders.",
+  "Order bookings told a different story: they rose 12.7% to C$827 million, led by life sciences, and the backlog ended at C$2.009 billion. Management nonetheless withdrew its fiscal 2027 expectations for modest revenue growth and 50 to 75 basis points of margin expansion. Free cash flow was C$62.5 million, and ATS bought back about 2.2 million shares for about C$61.3 million during the quarter under its normal course issuer bid.",
+  "Late December 2026 found the U.S.-listed shares near $18.28, a market value of about $1.75 billion. The stock trades at about 0.9 times sales, 9.7 times free cash flow, 11.4 times EBITDA on an enterprise value of about $2.6 billion and 1.5 times book value. We leave out the trailing P/E, because earnings over the past year were close to zero, and the forward P/E, because it rests on an unclear estimate. ATS pays no dividend."
+ ],
+ "bull": "Strong bookings turn into revenue, tariff relief unlocks deferred orders and cost cuts lift margins.",
+ "bear": "Customers keep delaying projects, life sciences programs slow further and margins stay under pressure."
 }

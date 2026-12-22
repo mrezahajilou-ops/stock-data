@@ -1,31 +1,48 @@
 {
  "t": "TRIN",
- "what": "Trinity Capital is a business development company that lends to growth-stage companies backed by venture capital and private equity, through term loans, equipment financing and asset-based lending across technology, life sciences and other sectors.",
- "customers": "Venture-backed and growth-stage companies.",
+ "what": "Trinity Capital is a business development company and alternative asset manager that lends to growth-stage companies backed by venture capital and private equity. It offers term loans, equipment financing, asset-based lending and life sciences and technology loans, and it also manages outside funds that co-invest alongside it.",
+ "customers": "Venture-backed technology, life sciences and growth companies across the U.S. and abroad that borrow from Trinity; its own investors buy the shares mainly for the monthly dividend.",
  "money": [
   [
-   "Interest income",
-   "nearly all",
-   "Interest on loans and equipment financing"
+   "Net investment income",
+   "$49.9 million",
+   "Third quarter of 2026, or $0.52 a share, up 34.9% year on year"
   ],
   [
-   "Revenue",
-   "$280 million",
-   "Year 2025, up from $227 million in 2024; net income $136 million"
+   "Net asset value",
+   "$13.61 a share",
+   "September 30, 2026, up from $13.47 in June"
+  ],
+  [
+   "Monthly distribution",
+   "$0.17",
+   "October, November and December 2026"
   ]
  ],
- "moat": "Specialized venture lending with equipment finance expertise.",
+ "moat": "Trinity’s advantage is its long experience lending to venture-backed companies, with high yields on its loans and a growing asset-management arm. Its weakness is concentration in young, often unprofitable companies whose defaults can hit net asset value.",
  "rivals": [
   "Hercules Capital|HTGC",
-  "Ares Capital|ARCC",
-  "Main Street Capital|MAIN"
+  "Horizon Technology Finance|HRZN",
+  "Runway Growth Finance|RWAY"
  ],
  "risks": [
-  "Venture-backed borrowers can fail",
-  "Lower interest rates reduce income",
-  "Share issuance",
-  "Credit losses"
+  "Lending to young, cash-burning companies carries high default risk",
+  "Net realized losses of $7.5 million in the third quarter",
+  "Growth depends on issuing new shares, which raises the share count quickly",
+  "Lower interest rates would reduce yields on its floating-rate loans"
  ],
- "watch": "Non-accrual loans, net investment income, dividend coverage and net asset value.",
- "updated": "2026-12"
+ "opportunities": [
+  "Net investment income of $0.52 a share covered 103% of the dividend",
+  "Total net assets grew to a record $1.33 billion",
+  "Platform assets under management reached $3.4 billion with more managed funds"
+ ],
+ "watch": "Fourth-quarter results in early 2027, dividend coverage, credit losses and net asset value per share.",
+ "updated": "2026-12",
+ "view": [
+  "Trinity Capital reported third-quarter 2026 results on November 4. Total investment income rose 30.2% to $98.4 million and net investment income reached a record $49.9 million, or $0.52 a share, up 34.9% from a year earlier. Net asset value was $1.33 billion, or $13.61 a share, up from $13.47 at the end of June, helped mainly by shares issued above net asset value through its at-the-market program.",
+  "The company funded $614 million of investments, its portfolio was valued at about $2.9 billion across 198 companies, and the effective yield on its debt investments was 15.2%. Net realized losses of $7.5 million were partly offset by $4.5 million of unrealized gains. Trinity declared monthly distributions of $0.17 for October, November and December, its 28th straight quarter of a steady regular dividend.",
+  "Late December 2026 found the shares near $16.18, a market value of about $1.6 billion. The stock trades at about 8.7 times trailing earnings and 1.2 times book value, close to its reported net asset value per share, and the distribution yields about 12.5%. As a lender, Trinity is not measured on enterprise-value multiples."
+ ],
+ "bull": "Loan growth continues, credit stays clean and the dividend stays covered while the managed funds add fees.",
+ "bear": "Portfolio companies default as venture funding tightens, net asset value falls and the dividend comes under pressure."
 }

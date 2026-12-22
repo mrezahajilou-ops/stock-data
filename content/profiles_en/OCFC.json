@@ -1,41 +1,48 @@
 {
  "t": "OCFC",
- "what": "OceanFirst Financial is the holding company of OceanFirst Bank, based in New Jersey. In June 2026 it completed its merger with Flushing Financial, together with a $225 million investment from Warburg Pincus, creating a bank with 71 branches across New Jersey, New York, Long Island and the mid-Atlantic.",
- "customers": "Businesses, commercial real estate investors and households in the mid-Atlantic region.",
+ "what": "OceanFirst Financial is the holding company for OceanFirst Bank, a regional bank based in Red Bank, New Jersey. It takes deposits and makes commercial real estate, commercial and residential loans across New Jersey, the New York metro area, Philadelphia and parts of the Mid-Atlantic, and in 2026 it acquired Flushing Financial, adding branches in Queens, Brooklyn and Long Island.",
+ "customers": "Households, small and mid-sized businesses, real estate investors and commercial clients in the New York and Philadelphia regions.",
  "money": [
   [
-   "Net interest income",
-   "largest",
-   "Interest on loans and securities minus interest paid on deposits"
+   "Net income to common",
+   "$16.5 million",
+   "Third quarter of 2026, or $0.17 a diluted share"
   ],
   [
-   "Fees",
-   "smaller",
-   "Bank card, trust, wealth and deposit fees"
+   "Core EPS",
+   "$0.48",
+   "Third quarter of 2026, excluding merger costs"
   ],
   [
-   "Revenue",
-   "$405 million",
-   "2025; net income $71 million"
+   "Net interest margin",
+   "3.18%",
+   "Third quarter of 2026, up from 3.05% in the second quarter"
   ]
  ],
- "moat": "Large deposit base in New Jersey shore and suburban communities.",
+ "moat": "OceanFirst’s advantage is a dense branch and commercial banking network in wealthy New Jersey and New York markets, now larger after Flushing. Its weakness is a heavy commercial real estate book and returns that remain below its 1% return-on-assets goal.",
  "rivals": [
-  "Valley National|VLY",
-  "Fulton Financial|FULT",
-  "Dime Community|DCOM"
+  "Valley National Bancorp|VLY",
+  "Provident Financial Services|PFS",
+  "M&T Bank|MTB"
  ],
  "risks": [
-  "Commercial real estate credit",
-  "Interest-rate changes squeezing margins",
-  "Competition for deposits",
-  "Integration of the Flushing merger"
+  "Merger costs of $37.1 million cut third-quarter GAAP earnings to $0.17 a share",
+  "A large commercial real estate loan book in the New York area",
+  "Return on assets still well below the company’s 1% target",
+  "Integration of Flushing must keep deposits from leaving"
  ],
- "watch": "Net interest margin, merger integration, loan growth and credit quality.",
- "updated": "2026-12",
  "opportunities": [
-  "Cost savings and a larger New York presence after the Flushing merger",
-  "More capital from the Warburg Pincus investment",
-  "Selling its wider product set to Flushing's customers"
- ]
+  "Flushing’s core systems were converted in September, so merger costs should fall",
+  "Net interest margin widened to 3.18%",
+  "Commercial loan originations rose 15% from the second quarter"
+ ],
+ "watch": "Fourth-quarter results in January 2027, merger cost savings and progress toward a 1% return on assets.",
+ "updated": "2026-12",
+ "view": [
+  "OceanFirst reported third-quarter 2026 results on October 27, its first full quarter including Flushing Financial. Net income available to common stockholders was $16.5 million, or $0.17 a diluted share, after $37.1 million of merger-related expenses, or $0.30 a share after tax. Excluding those costs, core earnings were $0.48 a share, and the company had posted a net loss of $3.0 million in the second quarter when the deal closed.",
+  "Net interest income rose to $172.1 million from $120.7 million in the second quarter and the net interest margin widened to 3.18% from 3.05%. Commercial loan originations rose 15% to $734.8 million, deposits grew, and the Flushing core-system conversion was completed in September. The board declared a quarterly dividend of $0.20 a share, payable November 20, 2026.",
+  "Late December 2026 found the shares near $15.79, a market value of about $1.5 billion. The stock trades at about 23 times trailing earnings, a figure inflated by the one-time merger costs, about 7.3 times forward earnings and 0.6 times book value. The dividend yields about 4.9%, and as a bank OceanFirst is not measured on enterprise-value multiples."
+ ],
+ "bull": "Merger savings lift earnings, the margin keeps widening and the bank moves toward a 1% return on assets.",
+ "bear": "Commercial real estate losses rise, deposits leave after the merger and returns stay low."
 }

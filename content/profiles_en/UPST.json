@@ -1,36 +1,48 @@
 {
  "t": "UPST",
- "what": "Upstart runs an AI lending marketplace. Its models assess borrowers for personal loans, auto loans and home equity lines of credit; banks and credit unions fund the loans or buy them, and Upstart earns fees for referrals and platform services. It has also held some loans on its own balance sheet.",
- "customers": "Consumers seeking loans, and the banks, credit unions and institutional investors that fund them.",
+ "what": "Upstart runs an AI lending marketplace that matches borrowers with banks, credit unions and other lenders. Its models decide on and price personal loans, auto refinancing, home equity lines and small-dollar loans, and it earns fees from the lenders and investors that fund the loans, while also holding some loans on its own balance sheet.",
+ "customers": "Consumers seeking personal, auto and home equity loans, and more than a hundred banks and credit unions plus institutional investors that fund or buy the loans.",
  "money": [
   [
-   "Fees",
-   "most of revenue",
-   "Referral, platform and servicing fees from lending partners"
-  ],
-  [
-   "Interest and other",
-   "smaller",
-   "Interest on loans held and fair-value changes"
-  ],
-  [
    "Revenue",
-   "$1.04 billion",
-   "2025; net income $54 million"
+   "$370.5 million",
+   "Third quarter of 2026, up 34% year on year"
+  ],
+  [
+   "Loan originations",
+   "$4.1 billion",
+   "Third quarter of 2026, up 44%, with a record 574,089 loans"
+  ],
+  [
+   "Full-year 2026 revenue guidance",
+   "about $1.35 billion",
+   "Lowered from about $1.40 billion"
   ]
  ],
- "moat": "Large dataset of loan outcomes used to train its underwriting models, plus automated approval.",
+ "moat": "Upstart’s advantage is years of loan data and AI models that approve more borrowers at similar loss rates than traditional scoring. Its weakness is dependence on outside funding: when rates rise or investors pull back, loan volume and profits fall quickly.",
  "rivals": [
-  "LendingClub",
-  "SoFi|SOFI",
-  "Pagaya|PGY"
+  "Happen|HAPN",
+  "SoFi Technologies|SOFI",
+  "Pagaya Technologies|PGY"
  ],
  "risks": [
-  "Dependence on outside funding from banks and investors",
-  "Credit losses in a weak economy",
-  "Regulation of AI-based lending",
-  "Interest-rate changes reducing loan demand"
+  "Higher funding costs and weaker borrower conditions led to lower full-year guidance",
+  "Daily loan volume in October was 9% below September",
+  "Debt of about $2.1 billion used to fund loans and other needs",
+  "Loans kept on the balance sheet expose it to credit losses"
  ],
- "watch": "Watch loan volumes, funding commitments and conversion rates.",
- "updated": "2026-12"
+ "opportunities": [
+  "Fee revenue hit a record $364 million, up 41%",
+  "Secured loans reached a positive contribution margin a quarter early",
+  "Secured originations of $587 million grew 194% year on year"
+ ],
+ "watch": "Fourth-quarter results in early 2027, funding conditions and whether loan volume recovers from October’s dip.",
+ "updated": "2026-12",
+ "view": [
+  "Upstart reported third-quarter 2026 results on November 3. Originations rose 44% to $4.1 billion with a record 574,089 loans, total revenue rose 34% to $370.5 million and fee revenue reached a record $364 million, up 41%. Adjusted EBITDA rose 26% to $89.3 million, though the margin slipped to 24% from 26%, and secured products reached a positive contribution margin one quarter ahead of target.",
+  "The company raised its 2026 fee revenue outlook to about $1.32 billion but cut total revenue guidance to about $1.35 billion from $1.40 billion and adjusted EBITDA guidance to about $260 million from $294 million, citing higher funding costs and weaker consumer credit conditions. Management said October originations were about $1.25 billion, with daily volume 9% below September.",
+  "Late December 2026 found the shares near $18.49, a market value of about $1.8 billion. The stock trades at about 30 times trailing earnings, 7.0 times forward earnings, 1.4 times sales and 2.1 times book value. We leave out EV/EBITDA, because much of the debt in the enterprise value funds loans rather than the business itself, and Upstart pays no dividend."
+ ],
+ "bull": "Funding costs ease, loan volume rebounds and the fee business keeps growing at high margins.",
+ "bear": "Credit worsens, funding partners pull back and volume and profits fall again."
 }

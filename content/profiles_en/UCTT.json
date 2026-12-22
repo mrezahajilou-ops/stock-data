@@ -1,36 +1,48 @@
 {
  "t": "UCTT",
- "what": "Ultra Clean Holdings makes critical subsystems, components and parts for semiconductor equipment makers, and provides ultra-high-purity parts cleaning, coating and analytical services for chip factories.",
- "customers": "Semiconductor equipment makers such as Applied Materials and Lam Research, and chipmakers.",
+ "what": "Ultra Clean Holdings makes critical subsystems, components and parts for the machines that make semiconductors, such as gas and chemical delivery systems and frames, and it provides ultra-high-purity cleaning and analysis services for chip-equipment parts. It has factories in the U.S., Asia and Europe.",
+ "customers": "Semiconductor equipment makers such as Applied Materials and Lam Research, which build its subsystems into their tools, and chip factories that use its cleaning and analytics services.",
  "money": [
   [
-   "Products",
-   "the largest part",
-   "Gas delivery and other subsystems"
-  ],
-  [
-   "Services",
-   "smaller",
-   "Parts cleaning and analysis"
-  ],
-  [
    "Revenue",
-   "$2.05 billion",
-   "Year 2025; net loss $181 million, after write-downs"
+   "$759.0 million",
+   "Third quarter of 2026, a record, up 49% year on year"
+  ],
+  [
+   "Non-GAAP EPS",
+   "$1.15",
+   "Third quarter of 2026"
+  ],
+  [
+   "Fourth-quarter revenue guidance",
+   "$800 million to $860 million",
+   "Given October 27, 2026"
   ]
  ],
- "moat": "Qualified supplier positions with the largest equipment makers.",
+ "moat": "Ultra Clean’s advantage is its position as a qualified supplier inside the largest chip-equipment makers’ supply chains, where switching suppliers takes time. Its weakness is thin margins and dependence on a few customers and on the semiconductor spending cycle.",
  "rivals": [
   "Ichor Holdings|ICHR",
-  "MKS Instruments|MKSI",
-  "Applied Materials (in-house)|AMAT"
+  "MKS|MKSI",
+  "Advanced Energy Industries|AEIS"
  ],
  "risks": [
-  "Customer concentration",
-  "Chip equipment cycles",
-  "Export restrictions",
-  "Margin pressure"
+  "A few large equipment makers account for most revenue",
+  "Gross margins below 20% leave little room for error",
+  "Chip equipment spending is cyclical",
+  "Share sales through its at-the-market program add shares"
  ],
- "watch": "Orders, margins and customer demand.",
- "updated": "2026-12"
+ "opportunities": [
+  "Revenue grew 49% on rising demand tied to AI chips",
+  "New clean-room capacity in Malaysia came online ahead of schedule",
+  "Fourth-quarter guidance points to another record quarter"
+ ],
+ "watch": "Fourth-quarter results in February 2027 and whether margins improve as volume rises.",
+ "updated": "2026-12",
+ "view": [
+  "Ultra Clean reported third-quarter 2026 results on October 27. Revenue reached a record $759.0 million, up 18% from the second quarter and 49% from a year earlier, with products contributing $681.9 million and services $77.1 million. GAAP net income was $39.1 million, or $0.85 a share, and non-GAAP EPS was $1.15, ahead of forecasts. The non-GAAP gross margin was 17.3% and the non-GAAP operating margin widened to 9.0%.",
+  "The company said customer demand was accelerating as AI-driven industry expansion continued, and it brought 26,000 square feet of additional clean-room space online in Malaysia ahead of schedule. It raised about $34 million through its at-the-market share program in the quarter. For the fourth quarter it guided to revenue of $800 million to $860 million and non-GAAP EPS of $1.11 to $1.35.",
+  "Late December 2026 found the shares near $39.16, a market value of about $1.9 billion. The stock trades at about 69 times trailing earnings, a figure distorted by losses earlier in the year, and at about 6.7 times forward earnings, 0.8 times sales, 15.6 times EBITDA on an enterprise value of about $2.4 billion and 2.6 times book value. Ultra Clean pays no dividend."
+ ],
+ "bull": "AI-driven chip equipment spending keeps rising and higher volume lifts margins.",
+ "bear": "Equipment orders slow, a big customer cuts back and thin margins shrink further."
 }

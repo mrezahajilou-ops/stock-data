@@ -1,32 +1,48 @@
 {
  "t": "FORTY",
- "what": "Formula Systems is an Israeli holding company that controls IT services and software companies, mainly Matrix IT, Magic Software and other businesses. In 2025 it gained from the sale of its stake in Sapiens.",
- "customers": "Businesses and governments using IT services and software.",
+ "what": "Formula Systems is an Israeli holding company that controls and invests in software and IT services businesses. Its main holding is Matrix IT, Israel’s largest IT services group, which absorbed Magic Software in February 2026; it also owns stakes in Michpal, TSG IT Advanced Systems and other companies, and kept about 18.7% of Sapiens after selling control to Advent in December 2025.",
+ "customers": "Through its subsidiaries, companies and government agencies in Israel, the U.S., Europe and Asia that buy IT consulting, cloud, cybersecurity, data and software services and products.",
  "money": [
   [
-   "IT services and software",
-   "all",
-   "Revenue of its subsidiaries"
+   "Revenue",
+   "$850.9 million",
+   "Third quarter of 2026, up 22.1% year on year"
   ],
   [
-   "Revenue",
-   "$2.63 billion",
-   "Year 2025; net income $606 million, including the gain on Sapiens"
+   "Operating income",
+   "$74.9 million",
+   "Third quarter of 2026, up 37.2%"
+  ],
+  [
+   "Net income to shareholders",
+   "$27.2 million",
+   "Third quarter of 2026, or $1.71 a diluted share"
   ]
  ],
- "moat": "Leading IT services positions in Israel.",
+ "moat": "Formula’s advantage is control of Matrix, the leading IT services company in Israel, and a record of buying and growing software businesses. Its weakness is the holding structure: much of the profit belongs to minority holders of its partly owned subsidiaries, and results depend on Israel’s economy and the shekel.",
  "rivals": [
-  "CGI|GIB",
-  "Wipro|WIT",
-  "Infosys|INFY",
-  "Cognizant|CTSH"
+  "Accenture|ACN",
+  "EPAM Systems|EPAM",
+  "Amdocs|DOX"
  ],
  "risks": [
-  "Israeli economic and security risks",
-  "Holding company discount",
-  "IT spending cycles",
-  "Shekel moves"
+  "Formula owns less than half of Matrix, so much of the consolidated profit goes to minority holders",
+  "Results depend heavily on Israel’s economy and the shekel exchange rate",
+  "Earlier results included one-time gains from the Sapiens sale and TSG transactions",
+  "Integration of Magic Software into Matrix"
  ],
- "watch": "Subsidiaries' results, use of Sapiens proceeds and dividends.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record third-quarter revenue and operating income",
+  "Matrix revenue grew 14% in constant currency",
+  "A large cash position after the Sapiens sale"
+ ],
+ "watch": "Fourth-quarter and full-year 2026 results in March 2027, Matrix growth and any further dividends.",
+ "updated": "2026-12",
+ "view": [
+  "Formula Systems reported third-quarter 2026 results on November 25. Revenue rose 22.1% to a record $850.9 million and operating income rose 37.2% to $74.9 million. Net income attributable to Formula’s shareholders rose 57.2% to $27.2 million, or $1.71 a diluted share. For the first nine months, revenue was $2.37 billion and net income attributable to shareholders was $86.1 million, or $5.42 a diluted share, including a capital gain from a private placement at its affiliate TSG.",
+  "Matrix, its largest holding, reported record third-quarter revenue of NIS 2.36 billion, about $781 million, up 7.9% or 14.0% in constant currency, after completing its merger with Magic Software in February. Formula paid a special dividend of $13.045 a share, about $200 million in total, in June 2026 from the proceeds of Advent’s acquisition of Sapiens, in which Formula kept a stake of about 18.7%.",
+  "Late December 2026 found the shares near $129, a market value of about $2.0 billion. We leave out the valuation ratios in our data, because they mix consolidated revenue, cash and debt of partly owned subsidiaries with Formula’s own share count and include one-time gains from the Sapiens sale, and the dividend yield is distorted by the special payout."
+ ],
+ "bull": "Matrix keeps growing, the holdings rise in value and cash is returned to shareholders.",
+ "bear": "Israel’s economy slows, the shekel weakens and minority stakes limit what reaches Formula’s shareholders."
 }

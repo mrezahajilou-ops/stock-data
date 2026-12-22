@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "europe-close-dec22",
+   "t": "2026-12-22T16:35:00Z",
+   "text": "European stocks close higher, STOXX 600 +0.5%; tech lags as $ASML falls 3.3% after the House passed the chip bill containing the MATCH Act, while Reckitt drops 8% and weighs on the FTSE 100 (+0.5%).",
+   "src": "StockNow European Market Wrap",
+   "url": "https://stocknow.ai/en/breaking-news/tojfr3joc9afpuvjlu57a1c6/european-market-wrap-22nd-december-2026"
+  },
+  {
    "id": "richmond-fed-mfg-dec22",
    "t": "2026-12-22T15:01:00Z",
    "text": "Richmond Fed manufacturing index edges up to 4 in December from 3 in November; shipments rise to 7 from 2 and employment to 10 from 6.",
@@ -27,6 +34,13 @@
    "text": "$PAYX Paychex shares rise 4.09% to $111.85 in early trading after its quarterly results, from a previous close of $107.46.",
    "src": "TokenPost",
    "url": "https://www.tokenpost.com/news/investing/80508"
+  },
+  {
+   "id": "chips-amd-avgo-slide-dec22",
+   "t": "2026-12-22T14:35:00Z",
+   "text": "$AMD sinks 7.3%, $NVDA 4.5% and $AVGO 3.8% in early trading after the House passed a bill to keep the most advanced US chips out of China; Wall Street's 4-day winning streak at risk.",
+   "src": "AP via BNN Bloomberg",
+   "url": "https://bnnbloomberg.ca/business/international/2026/12/22/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak"
   },
   {
    "id": "oil-jump-mideast-dec22",
@@ -4439,5 +4453,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-22T16:01:00Z"
+ "updated": "2026-12-22T16:45:49Z"
 }

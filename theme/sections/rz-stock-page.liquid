@@ -310,6 +310,8 @@
       {"@type": "ListItem", "position": 1, "name": "خانه", "item": "{{ shop.url }}/"},
       {"@type": "ListItem", "position": 2, "name": "تحلیل سهام", "item": "{{ shop.url }}/pages/stock"},
       {"@type": "ListItem", "position": 3, "name": {{ t | json }}, "item": "{{ shop.url }}/pages/stocks/{{ tl }}"}]},
+    {"@type": "WebPage", "name": {{ label | append: " | سهام آنالیز" | json }}, "url": "{{ shop.url }}/pages/stocks/{{ tl }}", "inLanguage": "fa",
+     "about": {"@type": "Corporation", "name": {{ d.name | default: t | json }}, "tickerSymbol": {{ t | json }}}},
     {"@type": "FAQPage", "mainEntity": [
       {%- if d.about %}
       {"@type": "Question", "name": {{ 'شرکت ' | append: label | append: ' چه کاری انجام می‌دهد؟' | json }},

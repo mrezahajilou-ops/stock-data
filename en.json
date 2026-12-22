@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "us-futures-tue-dec22",
+   "t": "2026-12-22T11:00:00Z",
+   "text": "US futures mixed as the chip rally pauses: Dow futures +0.2%, S&P 500 -0.2%, Nasdaq-100 -1%; $NVDA down 4% premarket as chip stocks in the US and Asia pull back.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+  },
+  {
+   "id": "europe-open-dec22",
+   "t": "2026-12-22T08:15:00Z",
+   "text": "European shares open higher: STOXX 600 +0.62% to 651.14 by 0815 GMT on bank and defense gains, while tech slips 1.1% and chip-equipment makers $ASML, Aixtron and BE Semiconductor slide nearly 3% each after the US chip bill.",
+   "src": "Reuters",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-rise-banks-defence-082229086.html"
+  },
+  {
+   "id": "asia-close-dec22",
+   "t": "2026-12-22T07:00:00Z",
+   "text": "Asian stocks mostly fall after Congress passes US chip export curbs: Nikkei 225 -0.7% to 61,013.60, Kospi -2.2% to 5,173.41, Hang Seng +0.2% to 22,253.21.",
+   "src": "AFP",
+   "url": "https://www.france24.com/en/live-news/20261222-asian-stocks-take-a-pause-as-global-rebound-runs-out-of-steam"
+  },
+  {
    "id": "asia-open-tue-dec22",
    "t": "2026-12-22T00:05:00Z",
    "text": "Asia-Pacific markets open mostly lower Tuesday, bucking Wall Street's gains: Nikkei 225 -0.23%, Topix +0.45%, Kospi -0.61%, Kosdaq -0.91%.",
@@ -4355,5 +4376,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-22T01:00:53Z"
+ "updated": "2026-12-22T11:01:07Z"
 }

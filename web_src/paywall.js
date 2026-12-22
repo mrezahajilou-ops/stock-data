@@ -1,6 +1,6 @@
 /* Paywall for Reza's stock sites (Dec 2026) - shared by every site except sahamanaliz.com.
  * tools/paywall_inject.py writes /assets/rzpw.js = "var RZPW_CFG={...};" + this file, and adds it to every page.
- * 12 pages a day are free (counted by the rz-events worker, events/paywall.js); the home page, the tools overview and
+ * 20 pages a day are free (counted by the rz-events worker, events/paywall.js); the home page, the tools overview and
  * the membership page never count. Search engine crawlers never see the wall: the page HTML is complete, the wall is
  * drawn only in visitors' browsers after the count says the day's free pages are used up.
  * Sign-in is the sites' Google sign-in (same token as the account button, localStorage "rz_user"). */

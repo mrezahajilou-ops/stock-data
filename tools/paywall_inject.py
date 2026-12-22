@@ -7,7 +7,7 @@
 
 - writes /assets/rzpw.js: this site's words (web_src/paywall_i18n.json) + the shared script (web_src/paywall.js)
 - adds <script src="/assets/rzpw.js" defer> to every HTML page (once)
-- on pages that count toward the 12 free pages, adds Google's paywall markup (isAccessibleForFree=false on the page's
+- on pages that count toward the 20 free pages, adds Google's paywall markup (isAccessibleForFree=false on the page's
   main content), so Google knows the content behind the wall is the same one it crawls - not cloaking
 - writes /subscription/: plans, the visitor's membership (cancel/undo) and the membership terms in the site's language
   (built from the site's own 404 page, so it has the site's header and footer; noindex)
@@ -25,7 +25,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 API = 'https://auth.stockanaliz.com'
-LIMIT = 12
+LIMIT = 20   # free pages a day (12 until 22 Dec 2026, Reza: 'make paywall ... to 20 pages')
 SITES = {   # host: (language, brand, locale)
     'stockanaliz.com': ('en', 'Stock Analiz', 'en-US'), 'saqrmarkets.com': ('ar', 'صقر', 'ar'),
     'bolsacondor.com': ('es', 'Bolsa Cóndor', 'es'), 'borsakartal.com': ('tr', 'Borsa Kartal', 'tr-TR'),

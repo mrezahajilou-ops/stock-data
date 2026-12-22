@@ -21,8 +21,8 @@
  * membership whose paid period is ending, so renewals, failed payments and cancellations are picked up.
  * Privacy: page counts keep the browser id and a salted hash of the IP address for two days, then they are deleted.
  * ------------------------------------------------------------------------------------------------------------------ */
-const PW_LIMIT = 12;          // free pages a day per browser
-const PW_IP_LIMIT = 36;       // per IP address a day (a household or office shares one): stops a private window from resetting the count
+const PW_LIMIT = 20;          // free pages a day per browser (12 until 22 Dec 2026)
+const PW_IP_LIMIT = 60;       // per IP address a day (a household or office shares one): stops a private window from resetting the count
 const PW_GRACE = 3 * 86400;   // a membership keeps working this long after the paid period ends (renewal or card retry in progress)
 
 // amounts in Stripe's smallest unit (JPY, KRW and VND have none; IDR has two decimals)

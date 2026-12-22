@@ -392,9 +392,12 @@ def newlist_page(nl):
         kpis.append({'k': 'رشد درآمد نسبت به سال قبل', 'v': '%+.1f%%' % (yoy * 100)})
     if last.get('net_income') is not None:
         kpis.append({'k': 'سود خالص آخرین فصل', 'v': usd_s(last['net_income'])})
-    if cash[1] is not None:
+    # one box for cash and debt: six boxes fill the row on a desktop and make three even rows on a phone (seven left one alone)
+    if cash[1] is not None and debt[1] is not None:
+        kpis.append({'k': 'نقد / بدهی', 'v': usd_s(cash[1]) + ' / ' + usd_s(debt[1])})
+    elif cash[1] is not None:
         kpis.append({'k': 'نقد', 'v': usd_s(cash[1])})
-    if debt[1] is not None:
+    elif debt[1] is not None:
         kpis.append({'k': 'بدهی', 'v': usd_s(debt[1])})
     rows = [{'q': qm(x['end']) + ('*' if x.get('derived') else ''), 'rev': usd_s(x.get('revenue')), 'op': usd_s(x.get('op_income')), 'ni': usd_s(x.get('net_income')),
              'eps': ('%s$%.2f' % ('-' if x['eps'] < 0 else '', abs(x['eps']))) if x.get('eps') is not None else '—'} for x in reversed(Q)]

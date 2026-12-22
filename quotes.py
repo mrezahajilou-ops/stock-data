@@ -121,6 +121,12 @@ def main():
         print('quotes from the worker:', len(j['q']), j.get('as_of'), j.get('status'), flush=True)
         return
     tickers = sorted(f[:-5] for f in os.listdir(STOCKS) if f.endswith('.json'))
+    # recent listings (data/newlist) have a page too, and it showed a days-old price: quote them as well (22 Dec 2026)
+    try:
+        nld = os.path.join(os.path.dirname(STOCKS), 'newlist')
+        tickers = sorted(set(tickers) | {f[:-5] for f in os.listdir(nld) if f.endswith('.json')})
+    except OSError:
+        pass
     if len(sys.argv) > 1 and sys.argv[1]:
         tickers = tickers[:int(sys.argv[1])]
     batches = [tickers[i:i + BATCH] for i in range(0, len(tickers), BATCH)] + [ETFS[i:i + BATCH] for i in range(0, len(ETFS), BATCH)]

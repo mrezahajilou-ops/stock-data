@@ -73,5 +73,180 @@
   "end": "2026-09-30",
   "eps": 1.89,
   "src": "SEC EarningsPerShareDiluted (fy+ytd-prior): FY2025 1.01 + 9M2026 1.22 - 9M2025 0.34; NI/diluted shares 1.93; reviewed 5 Dec 2026 (was consensus 2.46)"
+ },
+ "MRNA": {
+  "end": "2026-09-30",
+  "eps": -7.04,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -7.04; was -6.486 (ni/shares)"
+ },
+ "RPRX": {
+  "end": "2026-09-30",
+  "eps": 1.53,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing 1.53; was 1.207 (ni/shares)"
+ },
+ "GKOS": {
+  "end": "2026-09-30",
+  "eps": -2.95,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -2.9; was -2.775 (ni/shares)"
+ },
+ "CDE": {
+  "end": "2026-09-30",
+  "eps": 0.86,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing 0.86; was 0.674 (ni/shares)"
+ },
+ "SM": {
+  "end": "2026-09-30",
+  "eps": 4.61,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing 4.58; was 4.12 (quarterly sum)"
+ },
+ "DFTX": {
+  "end": "2026-09-30",
+  "eps": -2.92,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -2.92; was -3.11 (quarterly sum)"
+ },
+ "FRSH": {
+  "end": "2026-09-30",
+  "eps": 0.72,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing 0.72; was 0.781 (ni/shares)"
+ },
+ "AXTI": {
+  "end": "2026-09-30",
+  "eps": 0.49,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing 0.49; was 0.45 (quarterly sum)"
+ },
+ "REPL": {
+  "end": "2026-09-30",
+  "eps": -2.79,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -2.79; was -2.577 (ni/shares)"
+ },
+ "FLOC": {
+  "end": "2026-09-30",
+  "eps": 1.36,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing 1.36; was 0.627 (ni/shares)"
+ },
+ "USAR": {
+  "end": "2026-09-30",
+  "eps": -1.72,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -1.75; was -0.89 (quarterly sum)"
+ },
+ "REAL": {
+  "end": "2026-09-30",
+  "eps": -0.5,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -0.5; was -0.086 (ni/shares)"
+ },
+ "NN": {
+  "end": "2026-09-30",
+  "eps": -0.83,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -0.83; was -0.89 (quarterly sum)"
+ },
+ "GNL": {
+  "end": "2026-09-30",
+  "eps": -0.27,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -0.28; was -0.241 (ni/shares)"
+ },
+ "IIPR": {
+  "end": "2026-09-30",
+  "eps": 4.44,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing 4.44; was 5.021 (ni/shares)"
+ },
+ "KOS": {
+  "end": "2026-09-30",
+  "eps": -0.94,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -0.94; was -0.774 (ni/shares)"
+ },
+ "INDP": {
+  "end": "2026-09-30",
+  "eps": -3.16,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -3.16; was -3.36 (quarterly sum)"
+ },
+ "RIGL": {
+  "end": "2026-09-30",
+  "eps": 16.07,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing 16.31; was 15.03 (ni/shares)"
+ },
+ "ALMS": {
+  "end": "2026-09-30",
+  "eps": -3.53,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -3.53; was -3.272 (ni/shares)"
+ },
+ "RGNX": {
+  "end": "2026-09-30",
+  "eps": -3.2,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -3.2; was -2.685 (ni/shares)"
+ },
+ "XMAX": {
+  "end": "2026-09-30",
+  "eps": 0.38,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing 0.38; was 0.35 (quarterly sum)"
+ },
+ "SSP": {
+  "end": "2026-09-30",
+  "eps": -13.24,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -13.11; was -11.661 (ni/shares)"
+ },
+ "NWFL": {
+  "end": "2026-09-30",
+  "eps": 3.08,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing 3.1; was 3.494 (ni/shares)"
+ },
+ "SLDP": {
+  "end": "2026-09-30",
+  "eps": -0.41,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -0.41; was -0.387 (ni/shares)"
+ },
+ "IPSC": {
+  "end": "2026-09-30",
+  "eps": -0.64,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -0.64; was -0.571 (ni/shares)"
+ },
+ "FBYD": {
+  "end": "2026-09-30",
+  "eps": -0.06,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -0.06; was -0.027 (ni/shares)"
+ },
+ "MEC": {
+  "end": "2026-09-30",
+  "eps": -0.65,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -0.65; was -0.55 (ni/shares)"
+ },
+ "KREF": {
+  "end": "2026-09-30",
+  "eps": -3.58,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -3.58; was -3.852 (ni/shares)"
+ },
+ "KWY": {
+  "end": "2026-09-30",
+  "eps": -0.3,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -0.31; was -0.239 (ni/shares)"
+ },
+ "IMRX": {
+  "end": "2026-09-30",
+  "eps": -0.92,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -0.92; was -1.028 (ni/shares)"
+ },
+ "HRZN": {
+  "end": "2026-09-30",
+  "eps": -0.83,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -0.83; was -0.72 (quarterly sum)"
+ },
+ "BYFC": {
+  "end": "2026-09-30",
+  "eps": 0.15,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing 0.14; was 0.484 (ni/shares)"
+ },
+ "TNYA": {
+  "end": "2026-09-30",
+  "eps": -0.48,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -0.48; was -0.45 (ni/shares)"
+ },
+ "DOMH": {
+  "end": "2026-09-30",
+  "eps": -12.4,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -12.52; was -7.996 (ni/shares)"
+ },
+ "AIM": {
+  "end": "2026-09-30",
+  "eps": -1.19,
+  "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -1.2; was -1.77 (quarterly sum)"
  }
 }

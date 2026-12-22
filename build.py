@@ -1600,15 +1600,19 @@ def load_market():
     # The screener's "lastsale" can lag several days. Overlay the near-live prices from the
     # quotes branch (quotes.py, every 15 min in market hours); market cap scales with price.
     try:
-        q = {}
+        # 22 Dec 2026: the worker's cached copy had stopped at 17 Dec while the quotes branch was current, and the build
+        # took the first source with enough rows, so 5,000 stocks showed a 16-17 Dec price. Read both and keep the one
+        # whose newest quote is the most recent.
+        q, q_best = {}, ""
         for url in ("https://rz-events.mreza-hajilou.workers.dev/c/quotes.json",
                     "https://raw.githubusercontent.com/" + os.environ.get("GITHUB_REPOSITORY", "mrezahajilou-ops/stock-data") + "/quotes/quotes.json"):
             try:
                 with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "stock-data-build"}), timeout=60) as r:
-                    q = json.loads(r.read()).get("q") or {}
-                if len(q) > 3000:
-                    log("live quotes from", url.split("/")[2])
-                    break
+                    qq = json.loads(r.read()).get("q") or {}
+                newest = max((str(v[3]) for v in qq.values() if v and len(v) > 3 and v[3]), default="")
+                log("quotes source", url.split("/")[2], "rows:", len(qq), "newest:", newest)
+                if len(qq) > 3000 and newest > q_best:
+                    q, q_best = qq, newest
             except Exception as e:
                 log("quotes source failed", url, e)
         n = 0

@@ -290,6 +290,146 @@ def page(d, related):
     return {'handle': t.lower(), 'fields': fields}
 
 
+# ---- recent listings without a first annual report (22 Dec 2026) ----
+# data/newlist/<T>.json (build.py) holds quarterly figures for companies that have no data/stocks file yet. Until today
+# the Persian site had no page for them at all (SpaceX, Anthropic, Bending Spoons). They get a reduced page: price,
+# quarterly results, cash and debt, no score and no fair value. The theme renders it with snippets/rz-stock-newlist.
+try:
+    NL_FA = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'content', 'newlist_fa.json'), encoding='utf-8'))
+except Exception:
+    NL_FA = {}
+
+
+def usd_s(v, d=1):
+    """$780M / $29.1B: for left-to-right cells (tables, figures)."""
+    if v is None:
+        return '—'
+    a, sg = abs(v), ('-' if v < 0 else '')
+    if a >= 1e12:
+        return sg + '$%.2fT' % (a / 1e12)
+    if a >= 1e9:
+        return sg + ('$%.' + str(d) + 'fB') % (a / 1e9)
+    return sg + '$%.0fM' % (a / 1e6)
+
+
+def _profit_fa(v):
+    """سود خالص ۹۰ میلیون دلار / زیان خالص ۳۸ میلیون دلار."""
+    return ('سود خالص ' if v >= 0 else 'زیان خالص ') + big_fa(abs(v))
+
+
+def _nl_quarters(nl):
+    """Quarter rows; a missing quarter is worked out from a year-to-date figure (first half minus the second quarter)."""
+    q = {x['end']: dict(x) for x in nl.get('q') or [] if x.get('end')}
+    for y in nl.get('ytd') or []:
+        last = q.get(y.get('end'))
+        if not last or not last.get('start'):
+            continue
+        end = (dt.date.fromisoformat(last['start']) - dt.timedelta(days=1)).isoformat()
+        span = (dt.date.fromisoformat(end) - dt.date.fromisoformat(y['start'])).days
+        if 80 <= span <= 100 and end not in q and y.get('revenue') is not None and last.get('revenue') is not None:
+            row = {'start': y['start'], 'end': end, 'derived': True}
+            for k in ('revenue', 'op_income', 'net_income'):
+                if y.get(k) is not None and last.get(k) is not None:
+                    row[k] = y[k] - last[k]
+            q[end] = row
+    return [q[k] for k in sorted(q)]
+
+
+def newlist_page(nl):
+    t = nl['ticker']
+    info = NL_FA.get(t) or {}
+    m = nl.get('market') or {}
+    nm_en = re.sub(r'\s+', ' ', (nl.get('name') or t)).strip()
+    nm = info.get('fa')
+    label = (nm + ' (' + t + ')') if nm else (nm_en + ' (' + t + ')')
+    sector_fa = FA_SECTOR.get(m.get('sector') or '', m.get('sector') or '')
+    price, mcap = m.get('price'), nl.get('mcap') or m.get('mcap')
+    Q = _nl_quarters(nl)
+    last = Q[-1]
+    day = lambda a, b: abs(abs((dt.date.fromisoformat(a) - dt.date.fromisoformat(b)).days) - 365) <= 10
+    ya = next((x for x in Q if day(x['end'], last['end'])), None)
+    yoy = (last['revenue'] / ya['revenue'] - 1) if (ya and ya.get('revenue') and last.get('revenue')) else None
+    ytd = sorted(nl.get('ytd') or [], key=lambda x: (x['end'], x['start']))
+    cur = ytd[-1] if ytd else None
+    span = lambda y: (dt.date.fromisoformat(y['end']) - dt.date.fromisoformat(y['start'])).days
+    prev = next((y for y in ytd if cur and day(y['end'], cur['end']) and abs(span(y) - span(cur)) <= 10), None)
+    inst = nl.get('inst') or {}
+    cash, debt = (inst.get('cash') or [None, None]), (inst.get('debt') or [None, None])
+    form = nl.get('annual_form') or '10-K'
+    qm = lambda e_: month_fa(e_[:7]) or fa(e_[:7])
+
+    note = ('%s تازه وارد بورس آمریکا شده و هنوز اولین گزارش سالانه‌اش (%s) را منتشر نکرده است. امتیاز، ارزش ذاتی و تاریخچه‌ی ۱۰ ساله '
+            'بعد از انتشار آن گزارش به این صفحه اضافه می‌شود. اعداد این صفحه از گزارش‌های فصلی و امیدنامه‌ی خود شرکت است.' % (label, form))
+    ps = []
+    if last.get('revenue') is not None:
+        p = 'در آخرین فصل (منتهی به %s) درآمد %s %s بود' % (qm(last['end']), label, big_fa(last['revenue']))
+        if last.get('net_income') is not None:
+            p += ' و شرکت %s ثبت کرد' % _profit_fa(last['net_income'])
+        p += '.'
+        if yoy is not None:
+            p += ' درآمد نسبت به همان فصل سال قبل %s %s.' % (pct(abs(yoy)), 'بیشتر شد' if yoy >= 0 else 'کمتر شد')
+        ps.append(p)
+    if cur and prev and cur.get('revenue') and prev.get('revenue'):
+        months = round(span(cur) / 30.4)
+        p = ('در %s ماه اول سال %s درآمد شرکت %s بود، در برابر %s در مدت مشابه سال قبل.' % (fa(months), fa(cur['end'][:4]), big_fa(cur['revenue']), big_fa(prev['revenue'])))
+        if cur.get('net_income') is not None:
+            p += ' نتیجه‌ی این دوره %s بود.' % _profit_fa(cur['net_income'])
+        if cur.get('cfo') is not None and cur.get('capex') is not None:
+            p += ' جریان نقد عملیاتی %s و هزینه‌ی سرمایه‌ای %s بود.' % (big_fa(cur['cfo']), big_fa(cur['capex']))
+        ps.append(p)
+    if cash[1] is not None and debt[1] is not None:
+        ps.append('در پایان %s شرکت %s نقد و %s بدهی داشت.' % (qm(cash[0]), big_fa(cash[1]), big_fa(debt[1])))
+    if info.get('extra'):
+        ps.append(info['extra'])
+    summary = '\n\n'.join(iso(x) for x in ps)
+
+    kpis = [{'k': 'ارزش بازار', 'v': usd_s(mcap), 'id': 'rzx-m'}]
+    if info.get('ipo_price'):
+        kpis.append({'k': 'قیمت عرضه‌ی اولیه', 'v': '$%.2f' % info['ipo_price']})
+    if last.get('revenue') is not None:
+        kpis.append({'k': 'درآمد آخرین فصل', 'v': usd_s(last['revenue'])})
+    if yoy is not None:
+        kpis.append({'k': 'رشد درآمد نسبت به سال قبل', 'v': '%+.1f%%' % (yoy * 100)})
+    if last.get('net_income') is not None:
+        kpis.append({'k': 'سود خالص آخرین فصل', 'v': usd_s(last['net_income'])})
+    if cash[1] is not None:
+        kpis.append({'k': 'نقد', 'v': usd_s(cash[1])})
+    if debt[1] is not None:
+        kpis.append({'k': 'بدهی', 'v': usd_s(debt[1])})
+    rows = [{'q': qm(x['end']) + ('*' if x.get('derived') else ''), 'rev': usd_s(x.get('revenue')), 'op': usd_s(x.get('op_income')), 'ni': usd_s(x.get('net_income')),
+             'eps': ('%s$%.2f' % ('-' if x['eps'] < 0 else '', abs(x['eps']))) if x.get('eps') is not None else '—'} for x in reversed(Q)]
+    listed = info.get('listed')
+    ex = info.get('exchange')
+    faq = [('آیا سهام %s در بورس آمریکا معامله می‌شود؟' % label,
+            'بله. این سهم با نماد %s%s%s معامله می‌شود.' % (t, (' در ' + ex) if ex else ' در بورس آمریکا', (' از ' + _d_fa(listed)) if listed else ''))]
+    if info.get('ipo_price'):
+        faq.append(('قیمت عرضه‌ی اولیه‌ی %s چقدر بود؟' % label, 'هر سهم در عرضه‌ی اولیه %s دلار قیمت‌گذاری شد.' % fa('%.2f' % info['ipo_price'])))
+    if last.get('net_income') is not None:
+        faq.append(('آیا %s سودده است؟' % label, 'در آخرین فصل (منتهی به %s) شرکت %s ثبت کرد.' % (qm(last['end']), _profit_fa(last['net_income']))))
+    faq.append(('چرا این صفحه امتیاز و ارزش ذاتی ندارد؟',
+                'چون شرکت هنوز اولین گزارش سالانه‌اش (%s) را منتشر نکرده است. تحلیل کامل بعد از انتشار آن گزارش اضافه می‌شود.' % form))
+
+    title = 'سهام %s | قیمت، نتایج فصلی و ارزش بازار' % label
+    desc = ('سهم %s در بورس آمریکا: قیمت، ارزش بازار، درآمد و سود هر فصل از گزارش‌های رسمی شرکت، و نقد و بدهی.' % label)
+    if info.get('about'):
+        desc = info['about'].split('. ')[0].rstrip('.') + '. ' + desc
+        if len(desc) > 300:
+            desc = desc[:300].rsplit(' ', 1)[0] + '…'
+    # iso() starts a Latin run at a letter, so "20-F" would be split after the digits: keep the form name in one run
+    _form = lambda x: x.replace(form[:-1] + '\u2068' + form[-1] + '\u2069', '\u2068' + form + '\u2069')
+    data = {'t': t, 'name': nm_en, 'fa': nm, 'newlist': True, 'sector': m.get('sector'), 'sector_fa': sector_fa,
+            'industry': m.get('industry'), 'industry_fa': IND_FA.get(m.get('industry') or ''),
+            'price': price, 'mcap': mcap, 'as_of': trading_day(m['px_date']) if m.get('px_date') else '',
+            'listed_fa': (('در %s از %s' % (ex or 'بورس آمریکا', _d_fa(listed))) if listed else 'عرضه‌ی تازه'),
+            'note': _form(iso(note)), 'kpis': kpis, 'rows': rows, 'derived': any(x.get('derived') for x in Q),
+            'about_text': iso(info.get('about')) if info.get('about') else None,
+            'faq': [{'q': iso(q_), 'a': _form(iso(a_))} for q_, a_ in faq]}
+    fields = {'ticker': t, 'name': nm_en, 'sector': sector_fa or '', 'seo_title': iso(title)[:255], 'seo_description': iso(desc),
+              'summary': summary, 'data': json.dumps(data, ensure_ascii=False, separators=(',', ':')),
+              'updated': dt.date.today().isoformat()}
+    return {'handle': t.lower(), 'fields': fields}
+
+
 def main():
     docs = []
     for f in sorted(glob.glob(os.path.join(SRC, '*.json'))):
@@ -312,6 +452,21 @@ def main():
             related = [{'t': x['ticker'], 'n': FA_NAME.get(x['ticker']) or x.get('name'), 's': (x.get('scores') or {}).get('total')} for x in peers]
             out.write(json.dumps(page(d, related), ensure_ascii=False) + '\n')
             n += 1
+        # recent listings (reduced page); one bad file must never stop the stock pages
+        have, nn = {d['ticker'] for d in docs}, 0
+        for f in sorted(glob.glob(os.path.join(ROOT, 'data', 'newlist', '*.json'))):
+            try:
+                nl = json.load(open(f, encoding='utf-8'))
+                nl.setdefault('ticker', os.path.basename(f)[:-5])
+                if nl['ticker'] in have:
+                    continue
+                line = json.dumps(newlist_page(nl), ensure_ascii=False)
+            except Exception as ex:
+                print('newlist page skipped', f, repr(ex)[:200])
+                continue
+            out.write(line + '\n')
+            nn += 1
+        print('new-listing pages', nn)
     print('pages', n)
 
 

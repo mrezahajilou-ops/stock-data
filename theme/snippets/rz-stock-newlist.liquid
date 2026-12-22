@@ -1,0 +1,123 @@
+{%- comment -%}
+  Reduced stock page for a recent listing that has no first annual report yet (data.newlist = true).
+  Rendered from sections/rz-stock-page.liquid; all figures arrive as ready-made text from build_pages.py
+  (newlist_page), so there is no number formatting here. The full page takes over by itself once the company
+  appears in data/stocks. Added 22 Dec 2026.
+{%- endcomment -%}
+<div class="rzx" id="rzx" data-t="{{ t | escape }}">
+  <nav class="crumb"><a href="/">خانه</a> › <a href="/pages/stock">تحلیل سهام</a> › <span dir="ltr">{{ t | escape }}</span></nav>
+  <div class="top">
+    <div>
+      <h1>سهام {{ label | escape }}: قیمت و نتایج فصلی</h1>
+      <div class="meta">
+        {%- if d.sector_fa != blank -%}بخش {{ d.sector_fa | escape }} · {% endif -%}
+        {{ d.listed_fa | escape }} · <bdi dir="ltr">{{ d.name | escape }}</bdi>
+      </div>
+    </div>
+    <div class="px">
+      <b id="rzx-p">{% if d.price %}${{ d.price | round: 2 }}{% endif %}</b><span class="ch" id="rzx-c"></span>
+      <small id="rzx-w">قیمت پایانی{% if d.as_of != blank %} {{ d.as_of }}{% endif %}</small>
+    </div>
+  </div>
+
+  <div class="card sum">
+    <h2>عرضه‌ی تازه در بورس آمریکا</h2>
+    <p>{{ d.note | escape }}</p>
+  </div>
+
+  <div class="card">
+    <h2>اعداد کلیدی {{ label | escape }}</h2>
+    <div class="kpis">
+      {%- for k in d.kpis -%}
+        <div class="kpi"><span>{{ k.k | escape }}</span><b{% if k.id != blank %} id="{{ k.id | escape }}"{% endif %}>{{ k.v | escape }}</b></div>
+      {%- endfor -%}
+    </div>
+  </div>
+
+  {%- if summary != blank -%}
+  <div class="card sum">
+    <h2>نتایج تا امروز</h2>
+    {%- assign paras = summary | split: '
+
+' -%}
+    {%- for p in paras -%}<p>{{ p | escape }}</p>{%- endfor -%}
+  </div>
+  {%- endif -%}
+
+  <div class="card">
+    <h2>نتایج فصل به فصل</h2>
+    <div class="tw">
+      <table>
+        <thead><tr><th>فصل منتهی به</th><th>درآمد</th><th>سود عملیاتی</th><th>سود خالص</th><th>سود هر سهم</th></tr></thead>
+        <tbody>
+          {%- for r in d.rows -%}
+            <tr><td>{{ r.q | escape }}</td><td>{{ r.rev | escape }}</td><td>{{ r.op | escape }}</td><td>{{ r.ni | escape }}</td><td>{{ r.eps | escape }}</td></tr>
+          {%- endfor -%}
+        </tbody>
+      </table>
+    </div>
+    {%- if d.derived -%}<p class="note">* از تفاضل ارقام تجمعی گزارش بعدی به دست آمده است.</p>{%- endif -%}
+    <p class="note">«—» یعنی شرکت آن عدد را برای آن فصل جداگانه اعلام نکرده است.</p>
+  </div>
+
+  {%- if d.about_text != blank -%}
+  <div class="card sum">
+    <h2>{{ label | escape }} چه کار می‌کند؟</h2>
+    <p>{{ d.about_text | escape }}</p>
+  </div>
+  {%- endif -%}
+
+  <div class="card faq">
+    <h2>پرسش‌های پرتکرار</h2>
+    {%- for q in d.faq -%}
+      <details><summary>{{ q.q | escape }}</summary><p>{{ q.a | escape }}</p></details>
+    {%- endfor -%}
+  </div>
+
+  <div class="card">
+    <h2>ادامه در سهام آنالیز</h2>
+    <div class="lk"><a href="/">صفحه‌ی اصلی</a><a href="/pages/stock">ابزار تحلیل سهام</a><a href="/pages/contest-portfolio">مسابقه‌ی پورتفو</a></div>
+  </div>
+
+  <div class="card book">
+    <div><h2 style="margin:0">این اعداد را خودت بخوان و تحلیل کن</h2>
+      <p>خواندن صورت‌های مالی و ارزش‌گذاری سهام را با مثال‌های واقعی در کتاب «از اولین سهم تا انتخاب حرفه‌ای‌ها» یاد بگیر.</p></div>
+    <a class="btn" href="{{ book_url }}">مشاهده‌ی کتاب ←</a>
+  </div>
+
+  <p class="note">آخرین به‌روزرسانی داده‌ها: {{ updated }} · داده‌ها: گزارش‌های رسمی شرکت نزد SEC · قیمت: با حدود ۱۵ تا ۳۰ دقیقه تأخیر در ساعات بازار. این صفحه آموزشی است و توصیه‌ی خرید یا فروش نیست.</p>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type": "BreadcrumbList", "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "خانه", "item": "{{ shop_url }}/"},
+      {"@type": "ListItem", "position": 2, "name": "تحلیل سهام", "item": "{{ shop_url }}/pages/stock"},
+      {"@type": "ListItem", "position": 3, "name": {{ t | json }}, "item": "{{ shop_url }}/pages/stocks/{{ tl }}"}]},
+    {"@type": "FAQPage", "mainEntity": [
+      {%- for q in d.faq %}
+      {"@type": "Question", "name": {{ q.q | json }}, "acceptedAnswer": {"@type": "Answer", "text": {{ q.a | json }}}}{% unless forloop.last %},{% endunless %}
+      {%- endfor %}]}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var box=document.getElementById('rzx'); if(!box||!window.fetch) return;
+  var t=box.getAttribute('data-t'), base={{ d.price | default: 0 | json }}, mc={{ d.mcap | default: 0 | json }};
+  var ST={'Open':'قیمت لحظه‌ای','Pre Market':'پیش‌بازار','After Hours':'پس از بسته‌شدن بازار','Closed':'قیمت پایانی'};
+  fetch('https://raw.githubusercontent.com/mrezahajilou-ops/stock-data/quotes/quotes.json?v='+Math.floor(Date.now()/120000))
+    .then(function(r){return r.ok?r.json():null}).then(function(j){
+      var Q=j&&j.q&&j.q[t]; if(!Q||!(Q[0]>0)) return;
+      document.getElementById('rzx-p').textContent='$'+Q[0].toFixed(2);
+      if(Q[1]!=null){var c=document.getElementById('rzx-c');c.textContent=(Q[1]>=0?'+':'')+Q[1].toFixed(2)+'%';c.className='ch '+(Q[1]>=0?'up':'dn')}
+      var when=''; try{when=new Date(Q[3]||j.as_of).toLocaleString('fa-IR-u-ca-gregory',{timeZone:'America/New_York',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',hour12:false})+' به وقت نیویورک'}catch(e){}
+      document.getElementById('rzx-w').textContent=(ST[j.status]||'آخرین قیمت')+(when?' · '+when:'');
+      var m=document.getElementById('rzx-m');
+      if(m&&base>0&&mc>0){var nm=mc*Q[0]/base;m.textContent=nm>=1e12?'$'+(nm/1e12).toFixed(2)+'T':'$'+(nm/1e9).toFixed(1)+'B'}
+    }).catch(function(){});
+})();
+</script>

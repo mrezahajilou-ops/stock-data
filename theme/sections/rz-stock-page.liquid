@@ -97,6 +97,10 @@
   .rzx .lk a:hover{border-color:var(--ac)}
 </style>
 
+{%- comment -%} A recent listing without a first annual report gets the reduced page (22 Dec 2026). {%- endcomment -%}
+{%- if d.newlist -%}
+  {%- render 'rz-stock-newlist', d: d, t: t, tl: tl, label: label, summary: metaobject.summary.value, updated: metaobject.updated.value, book_url: book_url, shop_url: shop.url -%}
+{%- else -%}
 <div class="rzx" id="rzx" data-t="{{ t | escape }}">
   <nav class="crumb"><a href="/">خانه</a> › <a href="/pages/stock">تحلیل سهام</a> › <span dir="ltr">{{ t | escape }}</span></nav>
   <div class="top">
@@ -337,6 +341,7 @@
     }).catch(function(){});
 })();
 </script>
+{%- endif -%}
 
 {% schema %}
 {

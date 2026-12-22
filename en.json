@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "richmond-fed-mfg-dec22",
+   "t": "2026-12-22T15:01:00Z",
+   "text": "Richmond Fed manufacturing index edges up to 4 in December from 3 in November; shipments rise to 7 from 2 and employment to 10 from 6.",
+   "src": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4685639-richmond-fed-manufacturing-index-stays-mostly-flat-in-december"
+  },
+  {
    "id": "conf-board-confidence-dec22",
    "t": "2026-12-22T15:00:00Z",
    "text": "US consumer confidence drops 10.2 points to 92.2 in December from 102.4 in November; the Expectations Index falls 9.2 points to 73.8 and the Present Situation Index 11.4 points to 119.9.",
@@ -13,6 +20,13 @@
    "text": "Wall Street opens mixed as chip stocks slide after the export-control bill: by 9:36 a.m. ET, Dow +17.52 (0.04%) to 49,817.35, S&P 500 -36.45 (0.50%) to 7,312.71, Nasdaq -256.30 (1.02%) to 24,760.98; $NVDA -3.93% to $135.88.",
    "src": "JBizNews",
    "url": "https://jbiznews.com/nasdaq-slides-at-the-open-as-chip-stocks-fall/"
+  },
+  {
+   "id": "payx-shares-rise-dec22",
+   "t": "2026-12-22T14:35:00Z",
+   "text": "$PAYX Paychex shares rise 4.09% to $111.85 in early trading after its quarterly results, from a previous close of $107.46.",
+   "src": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/80508"
   },
   {
    "id": "payx-q2-fy27-dec22",
@@ -4418,5 +4432,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-22T15:06:16Z"
+ "updated": "2026-12-22T15:30:49Z"
 }

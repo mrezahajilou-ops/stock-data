@@ -2889,6 +2889,11 @@ def finish(recs, market):
     IND_FIX.update({t: ("Industrials", _AERO) for t in ("GE", "HWM", "WWD", "HXL", "CAE", "VSEC")})
     IND_FIX.update({t: (None, _TRAV) for t in ("BKNG", "EXPE", "MMYT", "RCL", "CCL", "NCLH", "VIK")})
     IND_FIX["CL"] = ("Consumer Staples", None)
+    # the largest-companies lists showed Walmart, Costco, Procter & Gamble, Visa and Mastercard as consumer discretionary,
+    # Tesla as industrial and Cisco as telecom
+    IND_FIX.update({t: ("Consumer Staples", None) for t in ("WMT", "COST", "PG")})
+    IND_FIX.update({t: ("Finance", None) for t in ("V", "MA")})
+    IND_FIX.update({"TSLA": ("Consumer Discretionary", None), "CSCO": ("Technology", None)})
     for t, (sec, ind) in IND_FIX.items():
         if t in market:
             if sec:

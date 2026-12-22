@@ -439,7 +439,8 @@ def guru_pages(have_page, names):
         for i, x in enumerate(hold[:40]):
             ch = ACT.get(x.get('a') or '', '—')
             if x.get('a') in ('add', 'cut') and x.get('c'):
-                ch += ' ' + signed(x['c'])
+                # 22 Dec 2026: the change is a size, so a cut printed "کاهش +۱۶٪"; the sign now follows the action
+                ch += ' ' + signed(-abs(x['c']) if x.get('a') == 'cut' else abs(x['c']))
             rows.append([fa(i + 1), tk(x.get('t'), x.get('n')), pct(x.get('w'), 1), short_usd(x.get('v')), ch])
         sold = d.get('sold') or []
         sold_html = ''
@@ -506,6 +507,44 @@ def hub(pages):
                      % (date_fa(TODAY), body, chips(TOOLS[:4] + [('/pages/market-movers', 'بیشترین رشد و افت امروز'), ('/pages/all-stocks', 'فهرست همه‌ی سهام')]), DIS))
 
 
+def fa_extra(pages):
+    """22 Dec 2026: hand-written Persian sections for single pages that are close to page one of Google.
+    content/seo/fa_extra/<handle>.json = {"until": "YYYY-MM-DD", "html": "<h2>..</h2><p>..</p>", "qa": [[q, a], ..]}.
+    The html goes in front of the page's FAQ, the questions join that FAQ and its FAQPage data. Past "until"
+    (dated facts) the file is ignored, so an old quarter never stays on the page."""
+    d = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'content', 'seo', 'fa_extra')
+    if not os.path.isdir(d):
+        return
+    mark = '<h2>پرسش‌های رایج</h2><div class="faq">'
+    for p in pages:
+        f = os.path.join(d, p.get('handle', '') + '.json')
+        if not os.path.exists(f):
+            continue
+        try:
+            x = json.load(open(f))
+            if x.get('until') and x['until'] < TODAY.isoformat():
+                continue
+            h, add = p['html'], x.get('html') or ''
+            qa = [q for q in (x.get('qa') or []) if len(q) == 2]
+            i = h.find(mark)
+            if i < 0:
+                print('fa_extra: no FAQ block on', p['handle'], '- skipped')
+                continue
+            j = h.find('</div><script type="application/ld+json">', i)
+            if j < 0:
+                print('fa_extra: FAQ block without FAQPage data on', p['handle'], '- skipped')
+                continue
+            k = h.find('</script>', j)
+            ld = json.loads(h[j + len('</div><script type="application/ld+json">'):k])
+            ld['mainEntity'] += [{'@type': 'Question', 'name': strip(q), 'acceptedAnswer': {'@type': 'Answer', 'text': strip(a)}} for q, a in qa]
+            body = ''.join('<h3>%s</h3><p>%s</p>' % (q, a) for q, a in qa)
+            p['html'] = (h[:i] + add + h[i:j] + body + '</div><script type="application/ld+json">'
+                         + json.dumps(ld, ensure_ascii=False) + h[k:])
+            print('fa_extra: added to', p['handle'], len(add), 'chars,', len(qa), 'questions')
+        except Exception as ex:   # a bad hand-written file must never stop the guides
+            print('fa_extra failed for', p.get('handle'), ex)
+
+
 def main():
     U = load()
     have_page = {x['t'].lower() for x in U}
@@ -519,6 +558,7 @@ def main():
         import traceback
         traceback.print_exc()
         print('extra SEO pages skipped:', ex)
+    fa_extra(pages)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(pages, open(OUT, 'w'), ensure_ascii=False)
     for p in pages:

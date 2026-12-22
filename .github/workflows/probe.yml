@@ -5,6 +5,7 @@ on:
       urls: {description: 'URLs, space separated', required: true}
       post: {description: 'optional: one URL to POST JSON to', required: false, default: ''}
       body: {description: 'JSON body for the POST', required: false, default: '{}'}
+      find: {description: 'optional: strings separated by | ; prints how often each occurs in every page instead of the first 2500 bytes', required: false, default: ''}
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -14,11 +15,17 @@ jobs:
           URLS: ${{ inputs.urls }}
           POST: ${{ inputs.post }}
           BODY: ${{ inputs.body }}
+          FIND: ${{ inputs.find }}
         run: |
           for u in $URLS; do
             echo "=== $u"
             curl -sS -m 40 -L -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0 Safari/537.36' -o /tmp/b -w 'HTTP %{http_code} %{size_download} bytes %{content_type}\n' "$u" || true
-            head -c 2500 /tmp/b | tr -d '\0' ; echo
+            if [ -n "$FIND" ]; then
+              IFS='|' read -ra PATS <<< "$FIND"
+              for p in "${PATS[@]}"; do c=$(grep -o -F -- "$p" /tmp/b | wc -l); [ "$c" != "0" ] && echo "FIND $c :: $p"; done
+            else
+              head -c 2500 /tmp/b | tr -d '\0' ; echo
+            fi
           done
           if [ -n "$POST" ]; then
             echo "=== POST $POST"

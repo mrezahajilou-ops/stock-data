@@ -32,7 +32,8 @@ PREDECESSOR = {2115436: 34088,    # ExxonMobil Holdings Corp (2026) <- Exxon Mob
                2012383: 1364742,  # BlackRock, Inc. (2024 holding company) <- BlackRock Finance, Inc. (the old BlackRock Inc.)
                1996862: 1144519,  # Bunge Global SA (2023, Switzerland) <- Bunge Ltd
                2011641: 1832433,  # Ferguson Enterprises (2024, US) <- Ferguson plc
-               2134688: 96021}    # Sysco Holdings Corp (Dec 2026, Jetro deal) <- Sysco Corp
+               2134688: 96021,    # Sysco Holdings Corp (Dec 2026, Jetro deal) <- Sysco Corp
+               2161815: 1001085}  # Brookfield Corporation Ltd (BN since 3 Dec 2026, corporate simplification) <- Brookfield Corp /ON/
 #  # for testing: process only N companies
 
 # ---- concept fallbacks: first tag with data wins (per fiscal year) ----

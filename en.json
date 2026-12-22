@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "us-midday-dec22",
+   "t": "2026-12-22T17:12:00Z",
+   "text": "Midday: S&P 500 -0.6% and Nasdaq -1.2% while the Dow hovers just below flat as the chip rally fades; $NVDA down about 4% and $AMD down 7%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+  },
+  {
    "id": "europe-close-dec22",
    "t": "2026-12-22T16:35:00Z",
    "text": "European stocks close higher, STOXX 600 +0.5%; tech lags as $ASML falls 3.3% after the House passed the chip bill containing the MATCH Act, while Reckitt drops 8% and weighs on the FTSE 100 (+0.5%).",
@@ -4453,5 +4460,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-22T16:45:49Z"
+ "updated": "2026-12-22T17:30:48Z"
 }

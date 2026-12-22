@@ -607,6 +607,10 @@ function nf0(t){$('rzs-main').innerHTML='<div class="card empty">برای '+esc(
 /* a large new listing without a first annual report: a reduced card from data/newlist/<T>.json (quarterly figures) */
 function notFound(t){fetch(API+'/newlist/'+encodeURIComponent(t)+'.json').then(function(r){return r.ok?r.json():null}).then(function(n){
   if(!n||!n.q||!n.q.length){nf0(t);return}
+  /* 22 Dec 2026: the Persian site has a full page for every recent listing (/pages/stocks/<t>: price, key numbers, quarterly
+     table, company intro, FAQ). Send the visitor there instead of this bare card; other editions can set RZS_NEWLIST_URL. */
+  var nlu=window.RZS_NEWLIST_URL||((window.RZS_LANG||'fa')==='fa'&&/^\/pages\//.test(location.pathname)?'/pages/stocks/{t}':'');
+  if(nlu){location.replace(nlu.replace('{t}',encodeURIComponent(String(t).toLowerCase())));return}
   var m=n.market||{},Q=n.q.slice(-6).reverse(),gap=false;
   function c(v){if(v==null){gap=true;return '—'}return big(v)}
   var rows=Q.map(function(x){return '<tr><td><bdi dir="ltr">'+esc(x.end)+'</bdi></td><td>'+c(x.revenue)+'</td><td>'+c(x.op_income)+'</td><td>'+c(x.net_income)+'</td></tr>'}).join('');

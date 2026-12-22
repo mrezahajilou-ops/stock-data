@@ -31,9 +31,12 @@ def _num(v, dec, loc):
         s = s.replace(",", "\0").replace(".", ",").replace("\0", ".")
     elif lg == "fr":
         s = s.replace(",", " ").replace(".", ",")
+    elif lg == "fa":   # Persian digits and separators, as sahamanaliz.com's own usd() writes them (22 Dec 2026)
+        s = s.translate(str.maketrans("0123456789,.", "۰۱۲۳۴۵۶۷۸۹٬٫"))
     return s
 
 
+MONTHS_FA = "ژانویه فوریه مارس آوریل مه ژوئن ژوئیه اوت سپتامبر اکتبر نوامبر دسامبر".split()
 MONTHS_DE = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
 MONTHS_ES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 MONTHS_EN = "January February March April May June July August September October November December".split()
@@ -77,6 +80,10 @@ def _d(s, loc, day=True):
             return ("%d년 %d월 %d일" % (y, m, int(s[8:10]))) if day and len(s) >= 10 else "%d년 %d월" % (y, m)
         if loc.startswith("ja"):   # 2026年12月17日 / 2026年12月
             return ("%d年%d月%d日" % (y, m, int(s[8:10]))) if day and len(s) >= 10 else "%d年%d月" % (y, m)
+        if loc.startswith("fa"):   # ۲۲ دسامبر ۲۰۲۶ / نوامبر ۲۰۲۶ (Gregorian, Persian digits, as Intl fa-u-ca-gregory writes it)
+            fd = lambda x: str(x).translate(str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹"))
+            mn = MONTHS_FA[m - 1]
+            return ("%s %s %s" % (fd(int(s[8:10])), mn, fd(y))) if day and len(s) >= 10 else "%s %s" % (mn, fd(y))
         if loc.startswith("ar"):   # 21 ديسمبر 2026 / ديسمبر 2026 (Gregorian month names as saqrmarkets.com writes them)
             mn = MONTHS_AR[m - 1]
             return ("%d %s %d" % (int(s[8:10]), mn, y)) if day and len(s) >= 10 else "%s %d" % (mn, y)
@@ -96,9 +103,9 @@ def examples(sd, ctx, loc):
     # Vietnamese (18 Dec 2026): "93,25 USD" as cophieudaibang.com's numloc writes amounts; "$93,25" would be split into "93 USD,25".
     # Indonesian keeps "$93,25": sahamelang.com's numloc turns it into "US$93,25" and leaves local thousands (10.000) alone.
     # Arabic (21 Dec 2026): "93.25 دولار", the way saqrmarkets.com writes amounts in its own text (no Latin "$" in the guide)
-    money = lambda v, d=0: ("$" + _num(v, d, loc) if loc.split("-")[0] in ("en", "ja", "ko", "pt", "es", "id")
+    money = lambda v, d=0: ("$" + _num(v, d, loc) if loc.split("-")[0] in ("en", "ja", "ko", "pt", "es", "id", "fa")
                             else _num(v, d, loc) + ("\u00a0USD" if loc.startswith("vi") else "\u00a0دولار" if loc.startswith("ar") else "\u00a0$"))
-    pct = lambda v, d=2: ("%" + _num(v * 100, d, loc)) if loc.startswith("tr") else _num(v * 100, d, loc) + ("\u00a0%" if loc.split("-")[0] in ("de", "fr") else "%")
+    pct = lambda v, d=2: ("%" + _num(v * 100, d, loc)) if loc.startswith("tr") else _num(v * 100, d, loc) + ("\u00a0%" if loc.split("-")[0] in ("de", "fr") else "٪" if loc.startswith("fa") else "%")
     num = lambda v, d=0: _num(v, d, loc)
     # mortgage: $400,000 home, 20% down, 30 years at the latest US 30-year rate
     r30 = float(ctx["mr"]["r30"]); L0 = 320000.0; r = r30 / 1200; n = 360

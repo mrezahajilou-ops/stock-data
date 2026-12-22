@@ -865,6 +865,8 @@ def nice_name(n):
 
 
 NEWLIST = {}
+# 22 Dec 2026: foreign listings file F-1 / 20-F / 6-K instead of S-1 / 10-K / 10-Q (Bending Spoons had no page for six months)
+NL_FORMS = ("10-Q", "10-Q/A", "10-K", "S-1", "S-1/A", "10-KT", "F-1", "F-1/A", "424B4", "424B1", "20-F", "40-F", "6-K")
 NL_DUR = {"revenue": ["RevenueFromContractWithCustomerExcludingAssessedTax", "Revenues", "SalesRevenueNet", "RevenueFromContractWithCustomerIncludingAssessedTax"],
           "op_income": ["OperatingIncomeLoss"], "net_income": ["NetIncomeLoss", "ProfitLoss"],
           "eps": ["EarningsPerShareDiluted", "EarningsPerShareBasicAndDiluted", "EarningsPerShareBasic"],
@@ -891,7 +893,7 @@ def newlist_extract(cik, entry, facts):
             continue
         latest = {}
         for f in arr:
-            if not f.get("start") or not f.get("end") or f.get("form") not in ("10-Q", "10-Q/A", "10-K", "S-1", "S-1/A", "10-KT"):
+            if not f.get("start") or not f.get("end") or f.get("form") not in NL_FORMS:
                 continue
             key = (f["start"], f["end"])
             if key not in latest or f.get("filed", "") > latest[key].get("filed", ""):
@@ -3483,21 +3485,42 @@ def main():
     nd = os.path.join(OUT, "newlist")
     os.makedirs(nd, exist_ok=True)
     keep = set()
-    for m_ in miss:
-        nl = NEWLIST.get(m_["t"])
-        if not nl:
-            # a listing with no 10-Q yet (only the prospectus): hand-checked figures from data/newlist_seed/<T>.json
-            sp = os.path.join(OUT, "newlist_seed", m_["t"] + ".json")
-            if os.path.exists(sp):
+    # Who gets a reduced page (22 Dec 2026): until today only companies worth $5B+ from the missing list did, so 38 of the
+    # 53 IPOs on the 2026 IPO page had no stock page at all. Now: every skipped company worth $2B+, and every listing of
+    # this year or last year worth $300M+ (blank-check shells excluded), as long as it has quarterly figures or a seed.
+    seed_dir = os.path.join(OUT, "newlist_seed")
+    seeds = {fn[:-5] for fn in (os.listdir(seed_dir) if os.path.isdir(seed_dir) else []) if fn.endswith(".json")}
+    this_year = dt.datetime.now(dt.timezone.utc).year
+    for t_ in sorted((set(NEWLIST) | seeds) - built):
+        try:
+            mk_ = market.get(t_) or {}
+            cap = mk_.get("mcap") or 0
+            try:
+                recent = int(str(mk_.get("ipo") or 0)[:4]) >= this_year - 1
+            except ValueError:
+                recent = False
+            nl = NEWLIST.get(t_)
+            shell = "blank check" in (mk_.get("industry") or "").lower() or "acquisition corp" in ((nl or {}).get("name") or "").lower()
+            if not (cap >= 2e9 or (recent and cap >= 3e8 and not shell)):
+                continue
+            # hand-checked figures from data/newlist_seed/<T>.json: used when the filings give no quarters (only a
+            # prospectus, or a foreign company whose 6-K results carry no XBRL) or when the seed is more recent
+            if t_ in seeds:
                 try:
-                    nl = json.load(open(sp))
+                    sd_ = json.load(open(os.path.join(seed_dir, t_ + ".json")))
+                    last_q = lambda x: max((q.get("end", "") for q in (x or {}).get("q") or []), default="")
+                    if not nl or last_q(sd_) > last_q(nl):
+                        nl = sd_
                 except Exception as e:
-                    log("newlist seed unreadable", m_["t"], e)
-        if nl and m_["mcap"] >= 5e9:
-            nl = dict(nl, ticker=m_["t"], market=market.get(m_["t"]) or {}, mcap=m_["mcap"])
-            with open(os.path.join(nd, m_["t"] + ".json"), "w") as f:
+                    log("newlist seed unreadable", t_, e)
+            if not nl:
+                continue
+            nl = dict(nl, ticker=t_, market=mk_, mcap=round(cap))
+            with open(os.path.join(nd, t_ + ".json"), "w") as f:
                 json.dump(nl, f, separators=(",", ":"))
-            keep.add(m_["t"] + ".json")
+            keep.add(t_ + ".json")
+        except Exception as e:
+            log("newlist write failed", t_, repr(e)[:120])
     for fn in os.listdir(nd):
         if fn not in keep:
             os.remove(os.path.join(nd, fn))

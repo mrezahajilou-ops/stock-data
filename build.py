@@ -3528,6 +3528,16 @@ def main():
     for fn in os.listdir(nd):
         if fn not in keep:
             os.remove(os.path.join(nd, fn))
+    # search list for the tools (web/stock.html): recent listings are not in index.json, so a search for them found nothing
+    try:
+        nli = []
+        for fn in keep:
+            j = json.load(open(os.path.join(nd, fn)))
+            nli.append((-(j.get("mcap") or 0), {"t": j["ticker"], "n": re.sub(r"\s+", " ", j.get("name") or j["ticker"]).strip()}))
+        with open(os.path.join(OUT, "newlist_index.json"), "w") as f:
+            json.dump([x for _, x in sorted(nli, key=lambda x: x[0])], f, ensure_ascii=False, separators=(",", ":"))
+    except Exception as e:
+        log("newlist index failed", repr(e)[:120])
     log("new listings (quarterly only):", sorted(keep))
     log("large companies missing:", len(miss), [(m["t"], m["why"]) for m in miss[:30]])
     finish(recs, market)

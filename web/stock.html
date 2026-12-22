@@ -583,7 +583,8 @@ function recent(add){var r=[];try{r=JSON.parse(localStorage.getItem('rzs_recent'
   $('rzs-recent').innerHTML=r.length?'اخیراً: '+r.map(function(t){return '<a href="#'+esc(t)+'" data-t="'+esc(t)+'" style="color:var(--ac);direction:ltr;display:inline-block;margin-right:6px;text-decoration:none">'+esc(t)+'</a>'}).join(''):''}
 
 /* ---- load ---- */
-function loadIndex(){if(INDEX)return;INDEX=[];fetch(API+'/index.json').then(function(r){return r.json()}).then(function(j){INDEX=j;if(q.value)q.dispatchEvent(new Event('input'))}).catch(function(){INDEX=null})}
+/* 22 Dec 2026: recent listings (data/newlist_index.json) are searchable too; they open the reduced card in notFound() */
+function loadIndex(){if(INDEX)return;INDEX=[];Promise.all([fetch(API+'/index.json').then(function(r){return r.json()}),fetch((window.RZS_RAW||'https://raw.githubusercontent.com/mrezahajilou-ops/stock-data')+'/main/data/newlist_index.json?v='+Math.floor(Date.now()/900000)).then(function(r){return r.ok?r.json():[]}).catch(function(){return []})]).then(function(a){var j=a[0],h={};j.forEach(function(x){h[x.t]=1});(a[1]||[]).forEach(function(x){if(x&&x.t&&!h[x.t])j.push(x)});INDEX=j;if(q.value)q.dispatchEvent(new Event('input'))}).catch(function(){INDEX=null})}
 function loadSectors(){if(SECT)return;SECT={};fetch(API+'/sectors.json').then(function(r){return r.ok?r.json():{}}).then(function(j){SECT=j||{};if(cur)fillSector()}).catch(function(){})}
 var ALIAS=null;
 var SRC='link';   /* how the visitor got to this stock: search | rel | recent | pop | link */

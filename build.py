@@ -2873,6 +2873,28 @@ def fix_mcap(recs, market):
 
 def finish(recs, market):
     fix_mcap(recs, market)
+    # 22 Dec 2026: reviewed corrections to the screener's sector / industry labels, applied always (None = keep).
+    # The labels put engineering and construction firms in "Military/Government/Technical" and airport operators in
+    # "Aerospace" (Sterling Infrastructure ranked first among "defense and aerospace stocks"), General Dynamics and
+    # Huntington Ingalls in "Marine Transportation", Northrop and L3Harris in industrial machinery, GE Aerospace in
+    # consumer electronics, Booking and Expedia in transportation and Colgate in consumer discretionary. Only labels
+    # that already exist are used, so every site's translations and lists keep working.
+    _EC, _DEF, _AERO, _TS, _TRAV = ("Engineering & Construction", "Military/Government/Technical", "Aerospace",
+                                    "Transportation Services", "Hotels/Resorts")
+    IND_FIX = {}
+    IND_FIX.update({t: ("Industrials", _EC) for t in ("J", "ACM", "STN", "TTEK", "STRL", "FLR", "GVA", "ROAD", "FER")})
+    IND_FIX.update({t: ("Industrials", _TS) for t in ("PAC", "ASR", "OMAB", "CAAP")})
+    IND_FIX.update({t: ("Industrials", _DEF) for t in ("GD", "NOC", "LHX", "HII", "BWXT", "CW", "BAH")})
+    IND_FIX.update({t: (None, _DEF) for t in ("LDOS", "CACI", "SAIC", "PSN", "MRCY")})
+    IND_FIX.update({t: ("Industrials", _AERO) for t in ("GE", "HWM", "WWD", "HXL", "CAE", "VSEC")})
+    IND_FIX.update({t: (None, _TRAV) for t in ("BKNG", "EXPE", "MMYT", "RCL", "CCL", "NCLH", "VIK")})
+    IND_FIX["CL"] = ("Consumer Staples", None)
+    for t, (sec, ind) in IND_FIX.items():
+        if t in market:
+            if sec:
+                market[t]["sector"] = sec
+            if ind:
+                market[t]["industry"] = ind
     # sector median P/E (positive earners with a market cap)
     by_sector = defaultdict(list)
     for r in recs:

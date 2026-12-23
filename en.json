@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "gdp-q3-third-dec23",
+   "t": "2026-12-23T13:30:02Z",
+   "text": "US Q3 GDP growth unrevised at a 4.3% annual rate in the third estimate, the fastest in three years; real gross domestic income revised up to 4.6%.",
+   "src": "BEA",
+   "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+  },
+  {
+   "id": "pce-income-spending-nov-dec23",
+   "t": "2026-12-23T13:30:01Z",
+   "text": "November PCE prices rise 0.1% m/m and 3.8% y/y (core +0.2% m/m, 3.4% y/y); personal income +0.3% ($94.3 billion) and consumer spending +0.4% ($89.2 billion), BEA reports.",
+   "src": "BEA via GSM News",
+   "url": "https://gsmglobalnews.com/article/d20261223-gap0527-pcenov1.html"
+  },
+  {
    "id": "core-pce-nov-dec23",
    "t": "2026-12-23T13:30:00Z",
    "text": "November core PCE price index rises 0.2% m/m (prior 0.3%) and 3.4% y/y (prior 3.3%), both in line with consensus, BEA data show.",
@@ -4586,5 +4600,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-23T13:42:12Z"
+ "updated": "2026-12-23T14:35:55Z"
 }

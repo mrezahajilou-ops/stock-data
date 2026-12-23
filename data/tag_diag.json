@@ -41030,31 +41030,6 @@
 ]
 },
 "_debt_tags": {
-"ifrs-full:AssetbackedDebtInstrumentsHeld": {
-"ex": [
-"LLDTF",
-"LLOBF",
-"LYG",
-"PUK",
-"PUKPF"
-],
-"n": 5
-},
-"ifrs-full:BankBorrowingsUndiscountedCashFlows": {
-"ex": [
-"IPHA",
-"IPHYF",
-"SLMT"
-],
-"n": 3
-},
-"ifrs-full:BankDebtInstrumentsHeld": {
-"ex": [
-"BSBR",
-"SUPV"
-],
-"n": 2
-},
 "ifrs-full:Borrowings": {
 "ex": [
 "WF"
@@ -41073,18 +41048,6 @@
 "KLAR"
 ],
 "n": 8
-},
-"ifrs-full:CorporateDebtInstrumentsHeld": {
-"ex": [
-"BCH",
-"LLDTF",
-"LLOBF",
-"LYG",
-"PUK",
-"PUKPF",
-"SUPV"
-],
-"n": 7
 },
 "ifrs-full:CurrentDebtInstrumentsIssued": {
 "ex": [
@@ -41110,38 +41073,6 @@
 ],
 "n": 9
 },
-"ifrs-full:CurrentPortionOfLongtermBorrowings": {
-"ex": [
-"CEPU",
-"ELVA",
-"GRPFF",
-"KMDA",
-"TV"
-],
-"n": 5
-},
-"ifrs-full:DebtInstrumentsHeld": {
-"ex": [
-"BBAR",
-"BSBR",
-"ELVA",
-"LLDTF",
-"LLOBF",
-"LYG",
-"NVNIF",
-"NVNWF"
-],
-"n": 13
-},
-"ifrs-full:GovernmentDebtInstrumentsHeld": {
-"ex": [
-"BSBR",
-"PUK",
-"PUKPF",
-"SUPV"
-],
-"n": 4
-},
 "ifrs-full:LoansPayableInDefault": {
 "ex": [
 "BETRF",
@@ -41149,19 +41080,6 @@
 "SLMT"
 ],
 "n": 3
-},
-"ifrs-full:NetDebt": {
-"ex": [
-"AKO-A",
-"AKO-B",
-"ARQQ",
-"BCH",
-"BILPF",
-"BIPF-PA",
-"BIPF-PB",
-"BIPH"
-],
-"n": 16
 },
 "ifrs-full:NoncurrentDebtInstrumentsIssued": {
 "ex": [
@@ -41179,12 +41097,6 @@
 "CMCL"
 ],
 "n": 2
-},
-"ifrs-full:NoncurrentPortionOfOtherNoncurrentBorrowings": {
-"ex": [
-"CEPU"
-],
-"n": 1
 },
 "ifrs-full:NotesAndDebenturesIssued": {
 "ex": [
@@ -41206,48 +41118,9 @@
 ],
 "n": 2
 },
-"ifrs-full:OtherCurrentBorrowingsAndCurrentPortionOfOtherNoncurrentBorrowings": {
-"ex": [
-"CEPU"
-],
-"n": 1
-},
-"ifrs-full:OtherDebtInstrumentsHeld": {
-"ex": [
-"BCH",
-"BSBR",
-"SUPV"
-],
-"n": 3
-},
-"ifrs-full:ProvisionsForDoubtfulDebtsRelatedToOutstandingBalancesOfRelatedPartyTransaction": {
-"ex": [
-"BAP"
-],
-"n": 1
-},
 "ifrs-full:ShorttermBorrowings": {
 "ex": [
 "SIM"
-],
-"n": 1
-},
-"ifrs-full:UndrawnBorrowingFacilities": {
-"ex": [
-"ARGX",
-"BILPF",
-"BIPF-PA",
-"BIPF-PB",
-"BIPH",
-"BIPI",
-"BIPJ",
-"BRIPF"
-],
-"n": 12
-},
-"us-gaap:BadDebtReserveForTaxPurposesOfQualifiedLender": {
-"ex": [
-"MSBB"
 ],
 "n": 1
 },
@@ -41256,121 +41129,6 @@
 "MNTR"
 ],
 "n": 1
-},
-"us-gaap:ConvertibleDebt": {
-"ex": [
-"ACOG",
-"BBLR",
-"CPMV",
-"LCU",
-"RAKR"
-],
-"n": 5
-},
-"us-gaap:ConvertibleDebtCurrent": {
-"ex": [
-"BIOM",
-"DCM",
-"DROR",
-"GEDC",
-"GXXM",
-"LCU",
-"NGHI",
-"PRPH"
-],
-"n": 10
-},
-"us-gaap:ConvertibleLongTermNotesPayable": {
-"ex": [
-"BTCS",
-"HRTX",
-"MGTI",
-"PVIT",
-"URG"
-],
-"n": 5
-},
-"us-gaap:ConvertibleSubordinatedDebtCurrent": {
-"ex": [
-"MDCE"
-],
-"n": 1
-},
-"us-gaap:ConvertibleSubordinatedDebtNoncurrent": {
-"ex": [
-"MDCE"
-],
-"n": 1
-},
-"us-gaap:DebtInstrumentCollateralAmount": {
-"ex": [
-"BNO",
-"HBT",
-"LARK",
-"UGA",
-"UNL"
-],
-"n": 5
-},
-"us-gaap:DebtInstrumentConvertibleConversionPrice1": {
-"ex": [
-"AFJKF",
-"AFJRF",
-"AFJUF",
-"CLCS",
-"GEDC",
-"GXXM"
-],
-"n": 6
-},
-"us-gaap:DebtInstrumentFaceAmount": {
-"ex": [
-"BBLR",
-"INKT",
-"MCAG",
-"MCAGR",
-"MCAGU",
-"OXSQ",
-"OXSQG",
-"OXSQH"
-],
-"n": 9
-},
-"us-gaap:DebtInstrumentRepurchaseAmount": {
-"ex": [
-"TELO"
-],
-"n": 1
-},
-"us-gaap:DebtInstrumentRepurchasedFaceAmount": {
-"ex": [
-"BTCS"
-],
-"n": 1
-},
-"us-gaap:DeferredTaxLiabilityNotRecognizedAmountOfUnrecognizedDeferredTaxLiabilityBadDebtReserveForTaxPurposesOfQualifiedLender": {
-"ex": [
-"FDSB",
-"MSBB",
-"SBMW",
-"TCRT"
-],
-"n": 4
-},
-"us-gaap:EmployeeStockOwnershipPlanESOPDebtStructureEmployerLoanGuarantee": {
-"ex": [
-"SNNF"
-],
-"n": 1
-},
-"us-gaap:FederalHomeLoanBankAdvancesGeneralDebtObligationsDisclosuresCollateralPledged1": {
-"ex": [
-"FDSB",
-"HBT",
-"MSBB",
-"SBMW"
-],
-"n": 4
 },
 "us-gaap:JuniorSubordinatedDebentureOwedToUnconsolidatedSubsidiaryTrust": {
 "ex": [
@@ -41382,105 +41140,7 @@
 },
 "us-gaap:LiabilitiesOtherThanLongtermDebtNoncurrent": {
 "ex": [
-"LIVG",
 "SPND"
-],
-"n": 2
-},
-"us-gaap:LineOfCredit": {
-"ex": [
-"ALDS",
-"FREVS",
-"KFFB",
-"PNNT",
-"TAYD",
-"TRC"
-],
-"n": 6
-},
-"us-gaap:LoansPayable": {
-"ex": [
-"AEAE",
-"AEAEU",
-"AEAEW",
-"AOMC",
-"BDAI",
-"FREVS",
-"FRMM",
-"GWSO"
-],
-"n": 10
-},
-"us-gaap:LoansPayableCurrent": {
-"ex": [
-"AOMC",
-"AVX",
-"BTCS",
-"CPMV",
-"FRMM",
-"GITS",
-"GLNS",
-"HFUS"
-],
-"n": 18
-},
-"us-gaap:LoansPayableToBank": {
-"ex": [
-"PLAG"
-],
-"n": 1
-},
-"us-gaap:LoansPayableToBankCurrent": {
-"ex": [
-"BAOS",
-"CDTG"
-],
-"n": 2
-},
-"us-gaap:LongTermLoansPayable": {
-"ex": [
-"AOMC",
-"BBLR",
-"FFLO",
-"FRMM",
-"HSCT",
-"MDCE",
-"PLAG",
-"QPRC"
-],
-"n": 9
-},
-"us-gaap:NotesAndLoansPayable": {
-"ex": [
-"AOMC",
-"CUEN",
-"CUENW",
-"FREVS",
-"NICH"
-],
-"n": 5
-},
-"us-gaap:NotesAndLoansPayableCurrent": {
-"ex": [
-"CUEN",
-"CUENW",
-"NICH",
-"NOMA"
-],
-"n": 4
-},
-"us-gaap:NotesPayableRelatedPartiesClassifiedCurrent": {
-"ex": [
-"AHII",
-"BIOM",
-"SLTN",
-"THRC"
-],
-"n": 4
-},
-"us-gaap:NotesPayableToBankCurrent": {
-"ex": [
-"GTEC"
 ],
 "n": 1
 },
@@ -41494,73 +41154,18 @@
 },
 "us-gaap:OtherLoansPayable": {
 "ex": [
-"DGXX",
-"FRMM"
-],
-"n": 2
-},
-"us-gaap:OtherLoansPayableCurrent": {
-"ex": [
-"EOCN"
+"DGXX"
 ],
 "n": 1
-},
-"us-gaap:OtherLoansPayableLongTerm": {
-"ex": [
-"NOMA"
-],
-"n": 1
-},
-"us-gaap:OtherLongTermDebt": {
-"ex": [
-"AGNC",
-"AGNCL",
-"AGNCM",
-"AGNCN",
-"AGNCO",
-"AGNCP",
-"AGNCZ",
-"BENF"
-],
-"n": 10
-},
-"us-gaap:OtherLongTermNotesPayable": {
-"ex": [
-"MVCO",
-"PVIT"
-],
-"n": 2
 },
 "us-gaap:OtherNotesPayable": {
 "ex": [
-"ALDS",
-"EOCN",
 "INTG",
 "MRCL",
+"SUIG",
 "ZLME"
 ],
-"n": 5
-},
-"us-gaap:OtherNotesPayableCurrent": {
-"ex": [
-"ACAT",
-"ALDS",
-"KVACF",
-"KVAUF",
-"KVAWF",
-"OZVN",
-"PRSI",
-"TANAF"
-],
-"n": 8
-},
-"us-gaap:OtherShortTermBorrowings": {
-"ex": [
-"AFJKF",
-"AFJRF",
-"AFJUF"
-],
-"n": 3
+"n": 4
 },
 "us-gaap:SecuredBorrowingsGrossIncludingNotSubjectToMasterNettingArrangement": {
 "ex": [
@@ -41570,29 +41175,13 @@
 },
 "us-gaap:SecuredDebt": {
 "ex": [
-"FREVS",
 "GPMT",
 "GPMTP",
 "INTG",
 "KRC",
 "SGST"
 ],
-"n": 6
-},
-"us-gaap:SecuredDebtCurrent": {
-"ex": [
-"AVX"
-],
-"n": 1
-},
-"us-gaap:ShortTermBankLoansAndNotesPayable": {
-"ex": [
-"GGBY",
-"IFBD",
-"LIVG",
-"NXMH"
-],
-"n": 4
+"n": 5
 },
 "us-gaap:ShortTermBorrowings": {
 "ex": [
@@ -41600,19 +41189,12 @@
 ],
 "n": 1
 },
-"us-gaap:ShortTermNonBankLoansAndNotesPayable": {
-"ex": [
-"GITS"
-],
-"n": 1
-},
 "us-gaap:SubordinatedDebt": {
 "ex": [
 "LARK",
-"UBCP",
-"WTBA"
+"UBCP"
 ],
-"n": 3
+"n": 2
 },
 "us-gaap:SubordinatedDebtCurrent": {
 "ex": [
@@ -41630,13 +41212,12 @@
 },
 "us-gaap:UnsecuredDebt": {
 "ex": [
-"BIOM",
 "DTSQ",
 "DTSQR",
 "DTSQU",
 "KRC"
 ],
-"n": 5
+"n": 4
 }
 }
 }

@@ -98,6 +98,7 @@ def nasdaq(t, assetclass='stocks'):
 
 
 LOG = []
+FILL = {'n': 0}  # closes taken from the chart meta (see yahoo())
 
 
 def yahoo(t):
@@ -114,6 +115,30 @@ def yahoo(t):
         if c is not None:
             rows.append([dt.datetime.utcfromtimestamp(a).date().isoformat(), round(float(c), 4)])
     rows.sort()
+    # 23 Dec 2026: Yahoo's 10y daily series still carried the 22 Dec bar with a null close the next morning (open, high, low
+    # and volume were there) for ~6,000 tickers, so every price file stopped at 21 Dec. Once the last regular session is
+    # over, its close is meta.regularMarketPrice (regularMarketTime is the New York close), so add it for that day. Never
+    # during a session: then regularMarketTime falls inside the current regular period and the price is intraday.
+    try:
+        m = r.get('meta') or {}
+        p, rt = m.get('regularMarketPrice'), int(m.get('regularMarketTime') or 0)
+        reg = (m.get('currentTradingPeriod') or {}).get('regular') or {}
+        st, en = int(reg.get('start') or 0), int(reg.get('end') or 0)
+        if p and p > 0 and rt and st and en and (rt < st or rt >= en - 60):
+            off = int(m.get('gmtoffset') or 0)
+            day = dt.datetime.utcfromtimestamp(rt + off).date().isoformat()
+            if rows and day > rows[-1][0]:
+                q = (((r.get('indicators') or {}).get('quote') or [{}])[0])
+                hi, lo = q.get('high') or [], q.get('low') or []
+                ok = True
+                for a, h, l in zip(ts, hi, lo):
+                    if dt.datetime.utcfromtimestamp(a).date().isoformat() == day and h and l:
+                        ok = l * 0.995 <= p <= h * 1.005
+                if ok:
+                    rows.append([day, round(float(p), 4)])
+                    FILL['n'] += 1
+    except Exception as e:
+        LOG.append('%s meta close %s' % (t, repr(e)[:60]))
     return rows
 
 
@@ -193,9 +218,9 @@ def main():
                 fail += 1
             if i % 100 == 0:
                 print('%d/%d ok=%s fail=%d %.0fs' % (i, len(missing), ok, fail, time.time() - t0), flush=True)
-    json.dump({'as_of': TODAY.isoformat(), 'ok': ok, 'fail': fail, 'tickers': len(tickers), 'log': LOG[-60:]},
+    json.dump({'as_of': TODAY.isoformat(), 'ok': ok, 'fail': fail, 'tickers': len(tickers), 'meta_close': FILL['n'], 'log': LOG[-60:]},
               open(os.path.join(OUT, 'meta.json'), 'w'))
-    print('done', ok, 'fail', fail)
+    print('done', ok, 'fail', fail, 'meta closes', FILL['n'])
 
 
 if __name__ == '__main__':

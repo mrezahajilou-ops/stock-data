@@ -2154,6 +2154,51 @@ def _snap_shares(t, key):
     return (_SNAP["m"].get(t) or {}).get(key)
 
 
+# 23 Dec 2026: industries where Yahoo's "total debt" or "cash and short-term investments" counts things that are not
+# corporate debt or spare cash in our sense (deposits, repo, consolidated funds' notes, captive-finance books, floorplan,
+# insurers' investment portfolios). Berkshire Hathaway is a conglomerate and is treated like any company.
+_YFIX_SKIP_IND = ("bank", "savings", "broker", "investment manager", "finance", "financial", "real estate investment trust",
+                  "insur", "auto manufacturing", "auto dealer", "trust")
+_YFIX_SKIP_T = {"F", "GM", "PCAR", "DE", "CNH", "CAT", "HOG", "AGCO"}
+
+
+def bs_from_yahoo(rec, e, mk):
+    """Debt or cash far below Yahoo's figure for the same quarter: the filing uses tags the reader does not know.
+    Berkshire Hathaway showed $6.3B of debt (Yahoo $130.8B: BNSF, BHE and the insurance group's notes) and $41.7B of
+    cash (Yahoo $377B: the Treasury bills are not tagged as short-term investments); LKQ $1.4B of debt (Yahoo $5.1B),
+    Textron $0.4B (only its finance group; Yahoo $3.8B), KLA $1.5B of cash (Yahoo $4.7B with marketable securities).
+    Use Yahoo's figure when ours is below 40% of it, for the same balance-sheet date (+-10 days)."""
+    t = rec.get("ticker") or ""
+    ind = ((mk or {}).get("industry") or "").lower()
+    sec_ = ((mk or {}).get("sector") or "").lower()
+    if t in _YFIX_SKIP_T or (t not in ("BRK-A", "BRK-B") and (any(k in ind for k in _YFIX_SKIP_IND) or sec_ in ("finance", "financials", "financial services"))):
+        return
+    if rec.get("foreign") or (rec.get("reported_currency") or "USD") != "USD":
+        return
+    ts = (e or {}).get("ts") or {}
+    last = rec["annual"][-1] if rec.get("annual") else {}
+    sb = rec.get("bs") or {}
+    end = sb.get("end") or last.get("fy_end")
+    if not end:
+        return
+    liab = sb.get("liabilities") or last.get("liabilities")
+    assets = sb.get("assets") or last.get("assets")
+    for key, yk, lim in (("debt", "quarterlyTotalDebt", liab), ("cash", "quarterlyCashCashEquivalentsAndShortTermInvestments", assets)):
+        dd, yv = _yv(ts, yk, FX_LATEST)
+        if not dd or not yv or yv <= 0 or abs(days(end, dd)) > 10 or (lim and yv > lim):
+            continue
+        cur = sb.get(key) if sb.get(key) is not None else last.get(key)
+        if cur is not None and (cur >= 0.4 * yv or yv - cur < 5e7):
+            continue
+        if not rec.get("bs"):
+            rec["bs"] = {"end": end, "src": "annual+yahoo"}
+            for k in ("equity", "cash", "debt", "assets", "liabilities"):
+                rec["bs"][k] = last.get(k)
+            sb = rec["bs"]
+        sb[key] = yv
+        sb[key + "_src"] = "yahoo"
+
+
 def fill_from_yahoo(rec, e):
     """Foreign filers (20-F/40-F) have no quarterly XBRL at SEC, and SEC's feed sometimes lags a whole 10-K.
     Then the 10-year table and charts would stop a year early. Fill: (1) a trailing-12-month row and (2) missing fiscal
@@ -2767,6 +2812,7 @@ def roll_ttm_quarters(rec):
 def score(rec, mk, sector_pe):
     """Five 0-5 scores. Also returns the individual checks (as 1/0) so the site can explain WHY."""
     fill_from_yahoo(rec, EST.get(rec["ticker"]))
+    bs_from_yahoo(rec, EST.get(rec["ticker"]), mk)
     roll_from_yahoo(rec, EST.get(rec["ticker"]))
     fill_from_press(rec)
     roll_ttm_quarters(rec)

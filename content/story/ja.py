@@ -53,7 +53,9 @@ class F:
 def qdate(s):
     try:
         d = datetime.date.fromisoformat(str(s)[:10])
-        return '%d年%d月期の四半期' % (d.year, d.month)
+        # 23 Dec 2026: 「2026年9月期」 reads as a fiscal year ending in September; a quarter is named by its months
+        m0 = (d.month - 3) % 12 + 1
+        return ('%d年%d〜%d月期' % (d.year, m0, d.month)) if m0 < d.month else ('%d年%d月〜%d年%d月期' % (d.year - 1, m0, d.year, d.month))
     except Exception:
         return '直近の四半期'
 
@@ -110,7 +112,7 @@ T = {
     'size_alone': ['{name}の時価総額は{mcap}です。', '市場は{name}を{mcap}と評価しています。', '{name}の株式市場での価値は{mcap}です。'],
     'hist_cagr_up': ['売上高は{fy0}年度の{r0}から{fy1}年度の{r1}へ、{n}年間で年率約{g}伸びました。',
                      '{n}年間で売上高は{r0}({fy0}年度)から{r1}({fy1}年度)に増えました。年率に直すと約{g}です。',
-                     '売上高は{fy0}年度以降、年率{g}で伸びており、{fy1}年度には{r0}から{r1}になりました。'],
+                     '売上高は{fy0}年度以降、年率{g}で伸びており、{fy0}年度の{r0}から{fy1}年度には{r1}になりました。'],
     'hist_cagr_flat': ['売上高は{n}年間ほとんど変わっていません。{fy0}年度は{r0}、{fy1}年度は{r1}です。',
                        '売上高は{n}年前と同じ水準にあります。{fy1}年度は{r1}、{fy0}年度は{r0}でした。',
                        '{fy1}年度の売上高{r1}は、{fy0}年度の{r0}とほぼ同じです。'],

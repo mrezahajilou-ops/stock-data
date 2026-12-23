@@ -3048,6 +3048,14 @@ def finish(recs, market):
     IND_FIX.update({t: ("Consumer Staples", None) for t in ("WMT", "COST", "PG")})
     IND_FIX.update({t: ("Finance", None) for t in ("V", "MA")})
     IND_FIX.update({"TSLA": ("Consumer Discretionary", None), "CSCO": ("Technology", None)})
+    # 23 Dec 2026: more large companies the screener files under consumer discretionary: Unilever and Kimberly-Clark
+    # (household goods), Ecolab and Sherwin-Williams (chemicals and coatings), Fastenal, United Rentals, FedEx, Delta,
+    # RELX and Thomson Reuters (industrial services), Baker Hughes (oilfield equipment), Accenture and Fair Isaac
+    # (software and IT services; FICO was compared with Visa and Mastercard) and MSCI (financial data)
+    IND_FIX.update({t: ("Consumer Staples", None) for t in ("UL", "KMB")})
+    IND_FIX.update({t: ("Basic Materials", None) for t in ("ECL", "SHW")})
+    IND_FIX.update({t: ("Industrials", None) for t in ("FAST", "URI", "FDX", "DAL", "RELX", "TRI")})
+    IND_FIX.update({"BKR": ("Energy", None), "ACN": ("Technology", None), "FICO": ("Technology", None), "MSCI": ("Finance", None)})
     for t, (sec, ind) in IND_FIX.items():
         if t in market:
             if sec:

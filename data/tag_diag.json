@@ -53,6 +53,34 @@
 "revenue"
 ]
 },
+"AATD": {
+"candidates": {
+"us-gaap:CommonStockParOrStatedValuePerShare": [
+"2025-12-31",
+0.0001,
+"USD/shares"
+],
+"us-gaap:EarningsPerShareBasic": [
+"2025-12-31",
+-2.6,
+"USD/shares"
+],
+"us-gaap:EarningsPerShareDiluted": [
+"2025-12-31",
+-2.6,
+"USD/shares"
+],
+"us-gaap:PreferredStockParOrStatedValuePerShare": [
+"2025-12-31",
+0.0001,
+"USD/shares"
+]
+},
+"fy": 2025,
+"missing": [
+"revenue"
+]
+},
 "AB": {
 "candidates": {},
 "fy": 2025,
@@ -11440,44 +11468,6 @@
 ]
 },
 "CYTOD": {
-"candidates": {
-"ifrs-full:BasicEarningsLossPerShare": [
-"2024-12-31",
--2.99,
-"USD/shares"
-],
-"ifrs-full:BasicEarningsLossPerShareFromContinuingOperations": [
-"2024-12-31",
--2.99,
-"USD/shares"
-],
-"ifrs-full:DilutedEarningsLossPerShare": [
-"2024-12-31",
--2.99,
-"USD/shares"
-],
-"ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations": [
-"2024-12-31",
--2.99,
-"USD/shares"
-],
-"ifrs-full:ParValuePerShare": [
-"2024-12-31",
-0.72,
-"USD/shares"
-],
-"ifrs-full:RevenueFromInterest": [
-"2024-12-31",
-3327,
-"USD"
-]
-},
-"fy": 2024,
-"missing": [
-"revenue"
-]
-},
-"CYTOF": {
 "candidates": {
 "ifrs-full:BasicEarningsLossPerShare": [
 "2024-12-31",

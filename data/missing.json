@@ -66,6 +66,12 @@
 "cik": null
 },
 {
+"t": "BEP",
+"mcap": 24287560691,
+"why": "no usable annual data",
+"cik": 2154631
+},
+{
 "t": "ARXS",
 "mcap": 23273264800,
 "why": "no usable annual data",
@@ -244,6 +250,12 @@
 "mcap": 4804891526,
 "why": "no companyfacts file",
 "cik": 1569650
+},
+{
+"t": "WTM",
+"mcap": 4772702404,
+"why": "not in SEC ticker map",
+"cik": null
 },
 {
 "t": "MDA",

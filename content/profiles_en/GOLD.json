@@ -1,12 +1,22 @@
 {
  "t": "GOLD",
- "what": "Gold.com, founded in 1965 as A-Mark Precious Metals, is an integrated precious metals company. It trades gold, silver, platinum and palladium bullion and coins wholesale, sells direct to consumers through online brands such as JM Bullion, and offers storage, logistics and secured lending.",
+ "what": "Gold.com, founded in 1965 as A-Mark Precious Metals, is an integrated precious metals company based in Costa Mesa, California. It trades gold, silver, platinum and palladium bullion and coins wholesale, mints coins in its own facilities, sells direct to consumers through online brands such as JM Bullion and Monex, and offers storage, logistics and secured lending. Revenue counts the full value of the metal sold, so gross profit is the better yardstick: in the quarter to 30 September 2026 revenue fell 11% to $3.27 billion while gross profit rose 23% to $89.6 million, and net income was $1.6 million.",
  "customers": "Coin dealers, mints, banks and individual investors.",
  "money": [
   [
-   "Trading",
-   "most",
-   "Bullion sales"
+   "Wholesale trading and minting",
+   "most of revenue",
+   "Bullion and coin sales to dealers and institutions, including coins from its own mints"
+  ],
+  [
+   "Direct-to-consumer",
+   "a smaller share of revenue, at higher margins",
+   "Online brands such as JM Bullion and Monex"
+  ],
+  [
+   "Secured lending",
+   "small",
+   "Interest on loans backed by precious metals"
   ],
   [
    "Net result",
@@ -20,11 +30,17 @@
   "Kitco"
  ],
  "risks": [
-  "Metal price swings and demand cycles",
+  "Calm markets cut volumes and the premiums buyers pay over the metal price",
   "Thin margins",
   "Credit risk in lending",
-  "Competition"
+  "Integrating the businesses it has bought"
  ],
  "watch": "Watch trading volumes, direct-to-consumer margins and demand.",
- "updated": "2026-12"
+ "updated": "2026-12",
+ "opportunities": [
+  "Safe-haven demand for gold and silver in uncertain times",
+  "Growth in direct-to-consumer sales, where margins are higher",
+  "Its own mints give it control over supply",
+  "Storage and secured lending services"
+ ]
 }

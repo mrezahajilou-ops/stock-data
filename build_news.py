@@ -2199,9 +2199,59 @@ def best_stocks_2027_article():
                 links=[('/pages/stocks/aph', 'تحلیل سهام امفنول'), ('/pages/stocks/fico', 'تحلیل سهام فیر آیزاک'), ('/blogs/news/top-5-highest-rated-us-stocks', 'پنج سهم آمریکایی با بالاترین امتیاز')])
 
 
+def us_chip_export_bill_dec_2026_article():
+    """US chip export bill (Farsi, 23 Dec 2026). Facts: ABC News, CNBC, Yahoo Finance, Manufacturing Dive (22 Dec 2026), the 22 Dec
+    closes (StockTitan and our price data), S&P Global's rating action on Nvidia (via StockTitan), China's response
+    (FinancialMarkets.com), the Commerce data-center rule (Bloomberg Law). Written on its own for sahamanaliz (BIG CHANGE)."""
+    rows = [('انویدیا', '۱۳۴٫۹۳ دلار', '۴٫۶۰ درصد افت'),
+            ('کیدنس دیزاین سیستمز', '۲۷۷٫۷۱ دلار', '۱۳٫۸۶ درصد افت'),
+            ('سیناپسیس', '۴۲۲٫۱۰ دلار', '۱۰٫۶۸ درصد افت'),
+            ('کوهرنت', '۲۴۸٫۶۳ دلار', '۱۲٫۶۲ درصد افت'),
+            ('ام‌پی متریالز', '۴۰٫۸۳ دلار', '۱۳٫۹۵ درصد رشد')]
+    tb = ('<table><thead><tr><th>سهم</th><th>قیمت پایانی ۲۲ دسامبر</th><th>تغییر روزانه</th></tr></thead><tbody>'
+          + ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>' % r for r in rows) + '</tbody></table>')
+    body = ('<p class="upd">۲ دی ۱۴۰۵ (۲۳ دسامبر ۲۰۲۶)</p>'
+     '<p><b>کنگره‌ی آمریکا قانونی را تصویب کرده که صدور مجوز صادرات قوی‌ترین تراشه‌های هوش مصنوعی به چین را ممنوع می‌کند.</b> '
+     'سنا این قانون را یکشنبه ۲۰ دسامبر بدون هیچ مخالفتی تصویب کرد و مجلس نمایندگان دوشنبه ۲۱ دسامبر، بعد از بسته شدن بازار، با ۳۳۱ رأی موافق و بدون حتی یک رأی مخالف آن را تأیید کرد. '
+     'نام رسمی آن «قانون نوسازی کنترل صادرات» است و حالا روی میز دونالد ترامپ است.</p>'
+     '<h2>قانون دقیقاً چه می‌گوید؟</h2>'
+     '<p>این قانون پنج طرح جداگانه را یکجا کرده و تراشه‌های هوش مصنوعی را با معیارهای عملکردی که کنگره تعیین کرده به دو رده تقسیم می‌کند:</p>'
+     '<ul><li><b>رده‌ی بالا:</b> تراشه‌های هم‌سطح خانواده‌ی بلک‌ول <a href="/pages/stocks/nvda">انویدیا</a> و مشابه آن‌ها؛ برای چین و کشورهایی که زیر تحریم تسلیحاتی آمریکا هستند هیچ مجوز صادراتی صادر نمی‌شود.</li>'
+     '<li><b>رده‌ی پایین‌تر:</b> تراشه‌هایی مثل اچ ۲۰۰ همچنان می‌توانند مجوز بگیرند، اما وزارت بازرگانی آمریکا باید دست‌کم ۱۵ روز پیش از تأیید به کنگره خبر بدهد و حجم محموله‌ها به چین و ماکائو نباید از نصف حجم مشابه در خود آمریکا بیشتر شود.</li>'
+     '<li><b>دسترسی از راه دور:</b> ظرف ۶۰ روز باید برای شرکت‌های چینی که از طریق خدمات ابری از توان پردازشی آمریکا استفاده می‌کنند قاعده نوشته شود.</li>'
+     '<li><b>ماشین‌های ساخت تراشه:</b> دولت ۱۵۰ روز فرصت دارد با متحدانی مثل ژاپن و هلند به محدودیت‌های مشترک برسد؛ وگرنه کنترل‌های آمریکا به ماشین‌های ساخت خارج هم می‌رسد.</li>'
+     '<li><b>جریمه‌ها:</b> جریمه‌ی مدنی تا ۱٫۲ میلیون دلار یا چهار برابر ارزش معامله.</li></ul>'
+     '<h2>واکنش بازار در نخستین روز</h2>' + tb +
+     '<p>سه‌شنبه ۲۲ دسامبر صندوق قابل معامله‌ی نیمه‌رساناها ۴٫۷۴ درصد افت کرد. بیشترین ضرر را دو شرکت نرم‌افزار طراحی تراشه دیدند که اصلاً در متن قانون نامی از آن‌ها نیست: '
+     '<a href="/pages/stocks/cdns">کیدنس</a> ۱۳٫۸۶ درصد پایین آمد که بدترین روزش از دسامبر ۲۰۰۸ بود و سیناپسیس ۱۰٫۶۸ درصد افت کرد. '
+     'انویدیا همان روز با کاهش رتبه‌ی اعتباری از سوی مؤسسه‌ی اس‌اندپی گلوبال هم روبه‌رو شد؛ این مؤسسه رتبه را یک پله پایین آورد، چشم‌انداز را منفی کرد و به ضعف‌های جدی در کنترل‌های داخلی و ریسک تحقیقات مربوط به صادرات اشاره کرد، هرچند این تحقیقات تاکنون تخلفی را ثابت نکرده‌اند. '
+     'شاخص اس‌اندپی ۵۰۰ با ۰٫۴۲ درصد افت در ۷ هزار و ۳۱۸٫۰۷ واحد و نزدک با ۱٫۰۸ درصد افت بسته شد.</p>'
+     '<h2>چرا سهام عناصر کمیاب بالا رفت؟</h2>'
+     '<p>وزارت بازرگانی چین گفت اقدام متقابل انجام می‌دهد، بی‌آنکه بگوید چه اقدامی و بی‌آنکه از عناصر کمیاب نام ببرد. همین کافی بود تا سهام شرکت‌هایی که جایگزین عرضه‌ی چین به حساب می‌آیند بالا برود: '
+     '<a href="/pages/stocks/mp">ام‌پی متریالز</a> که معدن مانتین پس در کالیفرنیا را اداره می‌کند ۱۳٫۹۵ درصد و یونایتد استیتس آنتیمونی ۳۶٫۲۴ درصد رشد کردند.</p>'
+     '<h2>ترامپ امضا می‌کند؟</h2>'
+     '<p>هنوز معلوم نیست. ترامپ سه‌شنبه وقتی از او پرسیدند قانون را امضا می‌کند یا نه، فقط گفت: «خواهیم دید، دارم بررسی‌اش می‌کنم.» او از زمان دریافت رسمی متن، ده روز بدون حساب یکشنبه‌ها فرصت دارد. '
+     'قانون می‌تواند بدون امضا هم اجرایی شود، اما تعطیلی کنگره این راه را پیچیده می‌کند. جدا از این قانون، وزارت بازرگانی آمریکا در حال نهایی کردن قاعده‌ای است که استفاده‌ی شرکت‌های چینی از توان پردازشی هوش مصنوعی در مراکز داده‌ی داخل آمریکا را ممنوع می‌کند.</p>'
+     '<p>همه‌ی عددها و ارزش‌گذاری انویدیا را در <a href="/pages/stocks/nvda">صفحه‌ی تحلیل سهم انویدیا</a> ببینید.</p>')
+    return dict(handle='us-chip-export-bill-december-2026', date='2026-12-23T09:00:00Z', tags=['انویدیا', 'تراشه', 'خبر'],
+                title='قانون صادرات تراشه‌ی آمریکا: چه چیزی ممنوع می‌شود، کدام سهم‌ها افت کردند و ترامپ چه می‌کند',
+                seo_title='قانون صادرات تراشه‌ی آمریکا به چین | متن قانون و واکنش سهام',
+                seo_desc='کنگره با ۳۳۱ رأی در برابر صفر صادرات قوی‌ترین تراشه‌های هوش مصنوعی به چین را ممنوع کرد. متن قانون، افت انویدیا و کیدنس، رشد ام‌پی متریالز و مهلت ترامپ.',
+                body=body,
+                src=[('ای‌بی‌سی نیوز: ترامپ درباره‌ی امضای قانون کنترل صادرات تراشه موضع روشنی نگرفت', 'https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170'),
+                     ('سی‌ان‌بی‌سی: ترامپ امضای قانون کنترل صادرات تراشه را باز گذاشت', 'https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html'),
+                     ('یاهو فایننس: قانون صادرات تراشه چه می‌گوید', 'https://finance.yahoo.com/technology/ai/articles/chip-export-bill-stands-lose-185030128.html'),
+                     ('استاک‌تایتان: بازار سهام در ۲۲ دسامبر ۲۰۲۶', 'https://stocktitan.net/articles/stock-market-today-live-december-22-2026'),
+                     ('فایننشال مارکتس: صعود سهام عناصر کمیاب پس از هشدار پکن', 'https://www.financialmarkets.com/article/rare-earth-stocks-surged-after-beijing-threatened-to-answer-the-chip-bill-china')],
+                qa=[('قانون جدید صادرات تراشه‌ی آمریکا چه چیزی را ممنوع می‌کند؟', 'صدور مجوز صادرات رده‌ی بالای تراشه‌های هوش مصنوعی، یعنی هم‌سطح بلک‌ول و مشابه آن، به چین و کشورهای زیر تحریم تسلیحاتی آمریکا.'),
+                    ('آیا این قانون اجرایی شده است؟', 'نه هنوز. کنگره آن را تصویب کرده و حالا نزد ترامپ است که تا سه‌شنبه ۲۲ دسامبر نگفته بود امضا می‌کند یا نه.'),
+                    ('سهم انویدیا چه واکنشی نشان داد؟', 'روز ۲۲ دسامبر ۴٫۶۰ درصد افت کرد و به ۱۳۴٫۹۳ دلار رسید؛ همان روز رتبه‌ی اعتباری آن هم یک پله کاهش یافت.')],
+                links=[('/pages/stocks/nvda', 'تحلیل سهام انویدیا'), ('/blogs/news/nvidia-stock-after-huang-return', 'سهم انویدیا پس از بازگشت هوانگ'), ('/blogs/news/micron-earnings-results-december-2026', 'نتایج فصلی مایکرون')])
+
+
 def main():
     arts = []
-    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article(), grail_galleri_dec_2026_article(), best_stocks_2027_article(), xenon_x_nova2_dec_2026_article(), micron_results_dec_2026_article(), nike_results_dec_2026_article(), lockheed_martin_explainer_dec_2026_article(), darden_results_dec_2026_article()) if x]:
+    for a in A + [x for x in (top5_article(), superinvestors_q_article(), ai_stocks_article(), invest_abroad_article(), why_us_article(), crash_week_article(), anthropic_article(), rebound_article(), nvda_after_huang_article(), fed_december_article(), crwd_zs_article(), housing_us_article(), housing_de_article(), housing_ca_article(), buffett_death_article(), buffett_last_buys_article(), buffett_howto_article(), bitcoin_51k_article(), cyber_stocks_article(), tesla_spacex_merger_article(), h23_trading_article(), broadcom_q4_2026_article(), us_cpi_nov_2026_article(), nasdaq100_dec_2026_article(), week_ahead_dec14_2026_article(), anthropic_lockup_dec15_2026_article(), oracle_preview_dec_2026_article(), most_searched_dec14_2026_article(), oracle_results_dec_2026_article(), cloudflare_deal_dec_2026_article(), anthropic_price_targets_dec_2026_article(), micron_preview_dec_2026_article(), grail_galleri_dec_2026_article(), best_stocks_2027_article(), xenon_x_nova2_dec_2026_article(), micron_results_dec_2026_article(), nike_results_dec_2026_article(), lockheed_martin_explainer_dec_2026_article(), darden_results_dec_2026_article(), us_chip_export_bill_dec_2026_article()) if x]:
         src = ''
         if a['src']:
             src = '<h2>منابع</h2><ul>' + ''.join('<li><a href="%s" rel="noopener nofollow" target="_blank">%s</a></li>' % (u, t) for t, u in a['src']) + '</ul>'

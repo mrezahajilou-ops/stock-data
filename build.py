@@ -2426,7 +2426,7 @@ def fill_from_yahoo(rec, e):
 
 # spin-offs completed after the newest filed quarter, parent keeps the ticker: ticker -> distribution date. The
 # multiples stay empty while the trailing figures end before that date (see score()).
-SPIN_AFTER = {"CTVA": "2026-10-01"}
+SPIN_AFTER = {"CTVA": "2026-10-01", "IP": "2026-12-07"}
 
 # confirmed stock splits not yet in the filings, from the company's own announcement: ticker -> ratio
 try:

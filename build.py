@@ -2868,6 +2868,11 @@ def score(rec, mk, sector_pe):
     ps = mcap / rev if (mcap and rev and rev > 0) else None
     if ps and ps > 1000:
         ps = None  # revenue near zero after a business sale/wind-down (GPGI: P/S 186,383) — shown as a dash
+    if 'revenue' in (t.get('mixed') or ()):
+        # 23 Dec 2026: the trailing revenue mixes two bases after a business sale (ZD, CERT, HON; _derived_mix and
+        # _spinoff_break leave it empty), and the annual figure used instead still includes the sold business
+        # (ZD: P/S 1.14 against about 1.4 on continuing revenue) - no price-to-sales until the filings line up
+        ps = None
     b = rec.get("bs") or {}
     equity_now = b.get("equity") if b.get("equity") is not None else last.get("equity")
     pb = mcap / equity_now if (mcap and equity_now and equity_now > 0) else None
@@ -2879,6 +2884,8 @@ def score(rec, mk, sector_pe):
     cash = (b["cash"] if b.get("cash") is not None else last.get("cash")) or 0
     ev = (mcap + debt - cash) if mcap else None
     ev_ebitda = ev / ebitda if (ev and ebitda and ebitda > 0) else None
+    if 'ebitda' in (t.get('mixed') or ()):
+        ev_ebitda = None  # same reason as P/S above: the fallback annual EBITDA includes the sold business
     fcf_yield = fcf / mcap if (mcap and fcf is not None and not client_money) else None
     earn_yield = ni / mcap if (mcap and ni is not None) else None
 

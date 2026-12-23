@@ -2271,6 +2271,10 @@ def fill_from_yahoo(rec, e):
                 if k in (t.get("mixed") or ()):
                     continue   # left empty on purpose: a sold business makes the trailing sum mix two bases (_spinoff_break/_derived_mix)
                 if t.get(k) is None and yt.get(k) is not None and (k != "revenue" or not rev0 or 0.3 < yt[k] / rev0 < 5.0):
+                    # 23 Dec 2026: EBITDA is operating income plus depreciation, so it cannot be below the operating income
+                    # of the same twelve months (Carvana: Yahoo's trailing EBITDA $460M against $2.4B operating income).
+                    if k == "ebitda" and (t.get("op_income") or 0) > 0 and yt[k] < t["op_income"]:
+                        continue
                     t[k] = yt[k]
                     t.setdefault("filled", []).append(k)
             if t.get("fcf") is None and t.get("cfo") is not None and t.get("capex") is not None:
@@ -2312,7 +2316,8 @@ def fill_from_yahoo(rec, e):
     if t and t.get("ebitda") is None and isinstance(ref.get("ebitda"), (int, float)) and ref["ebitda"]:
         cur = (e or {}).get("cur") or "USD"
         rate = 1.0 if cur == "USD" else FX_LATEST.get(cur)
-        if rate and t.get("revenue") and -0.5 < ref["ebitda"] / rate / t["revenue"] < 1.0:
+        if rate and t.get("revenue") and -0.5 < ref["ebitda"] / rate / t["revenue"] < 1.0 \
+                and not ((t.get("op_income") or 0) > 0 and ref["ebitda"] / rate < t["op_income"]):
             t["ebitda"] = ref["ebitda"] / rate
             t.setdefault("filled", []).append("ebitda")
     # latest balance sheet

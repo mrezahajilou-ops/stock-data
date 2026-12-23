@@ -3018,6 +3018,16 @@ def score(rec, mk, sector_pe):
         pe = price / fy_eps
     elif isinstance(ref.get("teps"), (int, float)) and price and (stale or t.get("eps") is None):
         pe = price / ref["teps"] if ref["teps"] > 0 else None
+    # 23 Dec 2026: a loss leaves no P/E. When our trailing EPS is empty, the independent trailing EPS can stay positive
+    # on a stale or split-mixed share basis while the net income the multiples use is a loss: 27 loss-making companies
+    # showed a P/E below 1 (APVO 0.02 beside a $25M loss, GNPX, SRXH, PARA). And a P/E below 1 that is more than
+    # 5x away from market value / net income is a per-share basis error (JTAI 0.0005 against 0.84 after a reverse
+    # split): market value / net income needs no per-share figure, so it decides (US filers only: an ADR's market
+    # value can carry the share-count error instead).
+    if pe is not None and isinstance(ni, (int, float)) and ni <= 0:
+        pe = None
+    elif pe is not None and pe < 1 and pe_ni and pe_ni / pe > 5 and not rec.get("foreign"):
+        pe = pe_ni
     pfcf = mcap / fcf if (mcap and fcf and fcf > 0) else None
     _A, _L = last.get("assets"), last.get("liabilities")
     if pfcf and _A and _L and _L / _A > 0.85 and ni and ni > 0 and fcf > 3 * ni \

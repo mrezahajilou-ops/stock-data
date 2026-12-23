@@ -2155,11 +2155,13 @@ def _snap_shares(t, key):
 
 
 # 23 Dec 2026: industries where Yahoo's "total debt" or "cash and short-term investments" counts things that are not
-# corporate debt or spare cash in our sense (deposits, repo, consolidated funds' notes, captive-finance books, floorplan,
+# corporate debt or spare cash in our sense (deposits, repo, consolidated funds' notes, floorplan,
 # insurers' investment portfolios). Berkshire Hathaway is a conglomerate and is treated like any company.
 _YFIX_SKIP_IND = ("bank", "savings", "broker", "investment manager", "finance", "financial", "real estate investment trust",
-                  "insur", "auto manufacturing", "auto dealer", "trust")
-_YFIX_SKIP_T = {"F", "GM", "PCAR", "DE", "CNH", "CAT", "HOG", "AGCO"}
+                  "insur", "auto dealer", "trust")
+# Captive-finance groups are not skipped: General Motors and Caterpillar already carry their finance arms' debt (as Yahoo
+# and stockanalysis do), and Ford ($2.4B), PACCAR ($0.06B) and CNH ($1.6B) were the odd ones out.
+_YFIX_SKIP_T = set()
 # payment and payroll companies: Yahoo's cash can include the money they hold for customers
 _YFIX_CASH_SKIP = {"XYZ", "INTU", "WU", "PYPL", "ADP", "PAYX", "FI", "GPN", "FIS", "PAYO", "TOST", "AFRM", "COIN", "HOOD",
                    "SOFI", "MQ", "FOUR", "RELY", "MA", "V", "AXP", "EEFT", "PAYS", "PAYC", "PCTY", "WEX", "FLYW", "DLO", "SHOP"}

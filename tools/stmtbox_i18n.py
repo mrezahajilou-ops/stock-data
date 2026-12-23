@@ -32,7 +32,7 @@ T = {
             z_skip='Kein Altman-Z-Score: Die Formel wurde für Industrieunternehmen entwickelt und liest die Bilanzen von Banken, Versicherern und Immobilienunternehmen falsch.',
             q_f='Wie hoch ist der Piotroski-F-Score von {nm}?', a_f='{s} von 9 Punkten im Geschäftsjahr {fy} gegenüber {fy0}.',
             a_fp='{s} der {m} Tests, die sich aus den Berichten berechnen lassen, sind im Geschäftsjahr {fy} gegenüber {fy0} erfüllt.',
-            q_z='Wie hoch ist der Altman-Z-Score von {nm}?', a_z='{z}, in der {zone}, mit Zahlen des Geschäftsjahres {fy} und dem heutigen Börsenwert.',
+            q_z='Wie hoch ist der Altman-Z-Score von {nm}?', a_z='{z}; Einstufung: {zone}. Berechnet mit Zahlen des Geschäftsjahres {fy} und dem heutigen Börsenwert.',
             k10='10-K', f20='20-F', yes='✓', no='✗'),
  'pt': dict(h='Fonte, tendência de 5 anos e indicadores de saúde financeira',
             src='Dados do {form} da {nm} referente ao exercício fiscal de {fy} (encerrado em {end}, entregue em {filed}).',

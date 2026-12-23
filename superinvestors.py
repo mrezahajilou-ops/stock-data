@@ -543,8 +543,17 @@ def main(MANAGERS=MANAGERS, tag='', nq=NQ, top_map=None):
         k = s.upper().strip()
         if k in SHORT_FIX:
             return SHORT_FIX[k]
-        return ' '.join(w if (len(w) <= 3 and w.isupper() and w not in ('INC', 'COM', 'NEW', 'THE', 'CO')) or ('&' in w and len(w) <= 5)
-                        else ('A/S' if w.upper() == 'A/S' else w.capitalize()) for w in (s or '').split())
+        # 23 Dec 2026: share-class tails ("ECHOSTAR CORP-A", "BERKSHIRE HATHAWAY INC-CL B") are shown by the ticker
+        # anyway, and hyphenated names were cased as "Coca-cola"; "COS" (companies) stayed upper case ("Lowe's COS Inc")
+        s = re.sub(r'\s*-\s*(?:CL(?:ASS)?\s*)?[A-C]$', '', s, flags=re.I)
+
+        def cap(w):
+            if (len(w) <= 3 and w.isupper() and w not in ('INC', 'COM', 'NEW', 'THE', 'CO', 'COS')) or ('&' in w and len(w) <= 5):
+                return w
+            if w.upper() == 'A/S':
+                return 'A/S'
+            return '-'.join(p_.capitalize() for p_ in w.split('-'))
+        return ' '.join(cap(w) for w in (s or '').split())
 
     # Corporate reorganisations that swap the CUSIP of the same listed share (holders keep their shares).
     # Without this, every holder shows a fake "sold" of the old CUSIP and a fake "new" buy of the new one.

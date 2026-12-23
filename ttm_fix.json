@@ -248,5 +248,10 @@
   "end": "2026-09-30",
   "eps": -1.19,
   "src": "SEC EarningsPerShareDiluted (fy+ytd-prior); Yahoo trailing -1.2; was -1.77 (quarterly sum)"
+ },
+ "CQP": {
+  "end": "2026-09-30",
+  "eps": 5.72,
+  "src": "Net income per common unit, Cheniere Partners releases: FY2025 5.17 + 9M 2026 3.34 - 9M 2025 2.79 (Q4 2025 2.38 checks); was 6.81 (net income / units, which counts the general partner's incentive share)"
  }
 }

@@ -49,6 +49,29 @@ def q_label(q):
         return q, q.replace('/', '-').lower()
 
 
+_MON3 = {m: i + 1 for i, m in enumerate(['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'])}
+
+
+def fill_rev(qs, st):
+    """23 Dec 2026: the earnings history sometimes lacks a quarter's revenue (SMCI, Sep 2026: 19.9 billion dollars), so the
+    article left the revenue sentence out and the table showed a dash. Fill only what is missing, from the stock file's
+    quarterly revenue in dollars, matched by quarter month."""
+    qv = {str(r[0])[:7]: r[1] for r in (st.get('quarterly') or []) if r and r[0] and len(r) > 1 and r[1]}
+    for x in qs:
+        if x.get('rev') and x.get('revly'):
+            continue
+        try:
+            m, y = str(x.get('q') or '').split('/')
+            y, mo = int(y), _MON3[m[:3]]
+        except Exception:
+            continue
+        if not x.get('rev') and qv.get('%04d-%02d' % (y, mo)):
+            x['rev'] = qv['%04d-%02d' % (y, mo)]
+        if not x.get('revly') and qv.get('%04d-%02d' % (y - 1, mo)):
+            x['revly'] = qv['%04d-%02d' % (y - 1, mo)]
+    return qs
+
+
 def money_q(v):
     return big_fa(v) if v is not None else '—'
 
@@ -168,6 +191,7 @@ def main():
         # earnings per share must be in dollars: foreign filers report EPS in won, euro, yuan...
         if (st.get('reported_currency') or 'USD') != 'USD' or ((st.get('analyst') or {}).get('cur') or 'USD') != 'USD':
             continue
+        qs = fill_rev(qs, st)
         arts.append(article(t, qs[0], qs, st, upcoming.get(t)))
     arts.sort(key=lambda a: a['date'], reverse=True)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

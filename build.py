@@ -3115,6 +3115,20 @@ def fix_mcap(recs, market):
             if sd and recent and abs(sh_ref / sd - 1) < 0.01 and sh_ours / sd - 1 > 0.04:
                 mk["mcap"] = mk["price"] * sh_ref
                 fixed.append((t, round(sh_ours / sh_ref, 3)))
+                continue
+        # 23 Dec 2026: either direction, with or without a filed count, when Yahoo's count and the diluted share count
+        # of the last reported quarter agree within 1.5% and the screener is more than 4% away from both. AMD: screener
+        # 1,569m, Yahoo 1,655m, diluted 1,661m (market cap 5% too low); GE Vernova, NXP, Robinhood, TSMC's ADS count.
+        tt = r.get("ttm") or {}
+        sd, end = tt.get("shares_diluted"), str(tt.get("end") or "")[:10]
+        try:
+            recent = len(end) == 10 and (dt.date.today() - dt.date.fromisoformat(end)).days < 200
+        except ValueError:
+            recent = False
+        if sd and recent and abs(sh_ref / sd - 1) < 0.015 and abs(sh_ours / sh_ref - 1) > 0.04 and abs(sh_ours / sd - 1) > 0.04 \
+                and abs(mk["mcap"] - mk["price"] * sh_ref) > 1:
+            mk["mcap"] = mk["price"] * sh_ref
+            fixed.append((t, round(sh_ours / sh_ref, 3)))
     log("market caps corrected:", len(fixed), fixed[:30])
 
 

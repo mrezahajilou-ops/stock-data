@@ -2986,6 +2986,17 @@ def fix_mcap(recs, market):
         if abs(sh_ours / sh_ref - 1) > 0.08:
             mk["mcap"] = mk["price"] * sh_ref
             fixed.append((t, round(sh_ours / sh_ref, 2)))
+            continue
+        # 23 Dec 2026: smaller gaps where two independent sources agree and the screener does not. The screener's
+        # count was 3-6% short for Microsoft, Broadcom, Applied Materials, Lam Research and others, while Yahoo's
+        # count and the share count filed on the company's last 10-K/10-Q cover agreed within 1.5%. Use Yahoo's count
+        # then. Filed counts we filled from the screener itself (shares_out_src "market") are not independent.
+        la = r.get("latest") or {}
+        so = la.get("shares_out") if la.get("shares_out_src") != "market" else None
+        fresh = bool(la.get("fy_end")) and (dt.date.today() - dt.date.fromisoformat(la["fy_end"])).days < 460
+        if so and fresh and abs(sh_ref / so - 1) < 0.015 and abs(sh_ours / so - 1) > 0.02 and abs(sh_ours / sh_ref - 1) > 0.02:
+            mk["mcap"] = mk["price"] * sh_ref
+            fixed.append((t, round(sh_ours / sh_ref, 3)))
     log("market caps corrected:", len(fixed), fixed[:30])
 
 

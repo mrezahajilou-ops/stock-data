@@ -2160,6 +2160,9 @@ def _snap_shares(t, key):
 _YFIX_SKIP_IND = ("bank", "savings", "broker", "investment manager", "finance", "financial", "real estate investment trust",
                   "insur", "auto manufacturing", "auto dealer", "trust")
 _YFIX_SKIP_T = {"F", "GM", "PCAR", "DE", "CNH", "CAT", "HOG", "AGCO"}
+# payment and payroll companies: Yahoo's cash can include the money they hold for customers
+_YFIX_CASH_SKIP = {"XYZ", "INTU", "WU", "PYPL", "ADP", "PAYX", "FI", "GPN", "FIS", "PAYO", "TOST", "AFRM", "COIN", "HOOD",
+                   "SOFI", "MQ", "FOUR", "RELY", "MA", "V", "AXP", "EEFT", "PAYS", "PAYC", "PCTY", "WEX", "FLYW", "DLO", "SHOP"}
 
 
 def bs_from_yahoo(rec, e, mk):
@@ -2167,7 +2170,7 @@ def bs_from_yahoo(rec, e, mk):
     Berkshire Hathaway showed $6.3B of debt (Yahoo $130.8B: BNSF, BHE and the insurance group's notes) and $41.7B of
     cash (Yahoo $377B: the Treasury bills are not tagged as short-term investments); LKQ $1.4B of debt (Yahoo $5.1B),
     Textron $0.4B (only its finance group; Yahoo $3.8B), KLA $1.5B of cash (Yahoo $4.7B with marketable securities).
-    Use Yahoo's figure when ours is below 40% of it, for the same balance-sheet date (+-10 days)."""
+    Use Yahoo's figure when ours is below 75% (debt) / 40% (cash) of it, for the same balance-sheet date (+-10 days)."""
     t = rec.get("ticker") or ""
     ind = ((mk or {}).get("industry") or "").lower()
     sec_ = ((mk or {}).get("sector") or "").lower()
@@ -2183,12 +2186,17 @@ def bs_from_yahoo(rec, e, mk):
         return
     liab = sb.get("liabilities") or last.get("liabilities")
     assets = sb.get("assets") or last.get("assets")
-    for key, yk, lim in (("debt", "quarterlyTotalDebt", liab), ("cash", "quarterlyCashCashEquivalentsAndShortTermInvestments", assets)):
+    # debt: Yahoo's quarterly total debt includes finance leases and lease financing obligations, which the filing tags we
+    # read leave out (Caesars' VICI leases, Super Micro's revolver), so a gap of a quarter or more is ours to close
+    for key, yk, lim, rat in (("debt", "quarterlyTotalDebt", liab, 0.75),
+                              ("cash", "quarterlyCashCashEquivalentsAndShortTermInvestments", assets, 0.4)):
+        if key == "cash" and t in _YFIX_CASH_SKIP:
+            continue
         dd, yv = _yv(ts, yk, FX_LATEST)
         if not dd or not yv or yv <= 0 or abs(days(end, dd)) > 10 or (lim and yv > lim):
             continue
         cur = sb.get(key) if sb.get(key) is not None else last.get(key)
-        if cur is not None and (cur >= 0.4 * yv or yv - cur < 5e7):
+        if cur is not None and (cur >= rat * yv or yv - cur < 5e7):
             continue
         if not rec.get("bs"):
             rec["bs"] = {"end": end, "src": "annual+yahoo"}
@@ -2415,6 +2423,10 @@ def fill_from_yahoo(rec, e):
             if da_ == d0 and assets:
                 rec["bs"]["assets"] = assets
 
+
+# spin-offs completed after the newest filed quarter, parent keeps the ticker: ticker -> distribution date. The
+# multiples stay empty while the trailing figures end before that date (see score()).
+SPIN_AFTER = {"CTVA": "2026-10-01"}
 
 # confirmed stock splits not yet in the filings, from the company's own announcement: ticker -> ratio
 try:
@@ -2955,6 +2967,16 @@ def score(rec, mk, sector_pe):
     fcf_yield = fcf / mcap if (mcap and fcf is not None and not client_money) else None
     earn_yield = ni / mcap if (mcap and ni is not None) else None
 
+    _spin = SPIN_AFTER.get(rec.get("ticker"))
+    if _spin and ((t.get("end") or last.get("fy_end") or "")[:10]) < _spin:
+        # 23 Dec 2026: a spin-off completed after the newest filed quarter (Corteva -> Vylor on 1 Oct 2026; the price fell
+        # from $77.65 to about $12 the same day). The price is the remaining business, the filed figures still include the
+        # business that left, so P/E 6 and P/S 0.28 were artefacts. No multiples and no fair value until a filing covers
+        # the company as it is now.
+        pe = pfcf = ps = ev_ebitda = peg = fair = None
+        fcf_yield = earn_yield = None
+        rec.pop("dcf", None)
+        rec["spin_pending"] = _spin
     v_checks = [pe is not None and pe < 25,
                 pe is not None and spe is not None and pe < spe,
                 pfcf is not None and pfcf < 20,

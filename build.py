@@ -1963,11 +1963,78 @@ def _eps_season_year(rec, e, m, qeps, rev):
     return None
 
 
+def _est_fix(rec, e):
+    """23 Dec 2026: Yahoo rolls its estimate periods unevenly after a report. Two weeks after Broadcom reported
+    fiscal 2026 (year to 1 Nov 2026, adjusted EPS 11.72) its "current year" still carried the end date 31 Oct 2026
+    while the EPS figure (19.75, +68.5%) was already fiscal 2027's, and its "current quarter" was still the reported
+    quarter to October with the estimate from before the report. The forward figures then counted a reported
+    quarter among the next four (forward P/E 16.3 instead of about 18), and the pages labelled fiscal 2027's
+    estimate as fiscal 2026's. Synopsys, Ciena and Toll Brothers had rolled EPS but not yet rolled revenue.
+    Returns e itself, or a copy with
+      - the two estimated quarters left out when q0 is already reported (the analysts' own earnings history has
+        its result, or our quarterly figures reach it): the forward figures then use the day-weighted annual
+        estimates, the documented fallback;
+      - when fy0 is the fiscal year of our latest annual report: EPS counts as rolled when e0 is far from what
+        that year came in at on the analysts' basis (its quarters in the earnings history, both the results and
+        the consensus just before the last report; outside 0.85-1.15x, 0.75-1.33x from two or three quarters),
+        revenue when r0 is more than 5% away from the reported revenue. If either has rolled, fy0 / fy1 move a
+        year on; a series that has not rolled moves one slot up (its fy0 figure is the finished year) so that
+        both series fit the new dates."""
+    if not e:
+        return e
+    def _d(s):
+        try:
+            return dt.date.fromisoformat(str(s)[:10])
+        except Exception:
+            return None
+    out = e
+    eh = [x for x in (e.get("eh") or []) if isinstance(x, (list, tuple)) and len(x) > 1 and isinstance(x[1], (int, float)) and _d(x[0])]
+    q0 = _d(e.get("q0"))
+    if q0:
+        qd = [_d(r[0]) for r in (rec.get("quarterly") or []) if isinstance(r, (list, tuple)) and r and _d(r[0])]
+        if any(abs((_d(x[0]) - q0).days) <= 20 for x in eh) or any(x >= q0 - dt.timedelta(days=20) for x in qd):
+            out = dict(out, qe0=None, qe1=None, qr0=None, qr1=None)
+    fy0, fy1 = _d(e.get("fy0")), _d(e.get("fy1"))
+    an = rec.get("annual") or []
+    la = an[-1] if an else {}
+    aend = _d(la.get("fy_end"))
+    if not (fy0 and aend and abs((aend - fy0).days) <= 20):
+        return out
+    e0, r0, rv = e.get("e0"), e.get("r0"), la.get("revenue")
+    yr = [x for x in eh if fy0 - dt.timedelta(days=350) < _d(x[0]) <= fy0 + dt.timedelta(days=20)]
+    e_roll = False
+    if isinstance(e0, (int, float)) and e0 > 0:
+        if len(yr) >= 4:
+            yr = yr[-4:]
+            act = sum(x[1] for x in yr)
+            pre = act - yr[-1][1] + yr[-1][2] if (len(yr[-1]) > 2 and isinstance(yr[-1][2], (int, float))) else act
+            e_roll = act > 0 and pre > 0 and not 0.85 <= e0 / act <= 1.15 and not 0.85 <= e0 / pre <= 1.15
+        elif len(yr) >= 2:
+            act = sum(x[1] for x in yr) * 4 / len(yr)
+            e_roll = act > 0 and not 0.75 <= e0 / act <= 1.33
+    r_roll = isinstance(r0, (int, float)) and isinstance(rv, (int, float)) and rv > 0 and not 0.95 <= r0 / rv <= 1.05
+    if not (e_roll or r_roll):
+        return out
+    def _plus1(x):
+        try:
+            return x.replace(year=x.year + 1)
+        except ValueError:
+            return x + dt.timedelta(days=365)
+    n0 = fy1 if (fy1 and 300 <= (fy1 - fy0).days <= 430) else _plus1(fy0)
+    out = dict(out, fy0=n0.isoformat(), fy1=_plus1(n0).isoformat())
+    if e_roll and not r_roll:
+        out.update(r0=e.get("r1"), r1=None)
+    elif r_roll and not e_roll:
+        out.update(e0=e.get("e1"), e1=None)
+    return out
+
+
 def forward(rec, mk):
     """Forward multiples on the next twelve months (NTM) of analyst consensus. With quarterly estimates: the next
     four quarters (see below). Without them: the current and next fiscal year estimates weighted by how much of the
     current fiscal year is still ahead (FactSet/stockanalysis style)."""
-    e = EST.get(rec["ticker"]) or {}
+    e_all = EST.get(rec["ticker"]) or {}
+    e = _est_fix(rec, e_all)
     out = {}
     mcap, price = (mk or {}).get("mcap"), (mk or {}).get("price")
     if not e or not mcap or not price:
@@ -2043,7 +2110,10 @@ def forward(rec, mk):
         if fm and fm > 0 and rec.get("ticker") not in dcf_model.CLIENT_MONEY:
             out["fwd_pfcf"] = mcap / (revn / fx * fm)
     if e.get("tgt"):
-        rec["analyst"] = {k: e.get(k) for k in ("tgt", "tlo", "thi", "nt", "rec", "rm", "n", "fy0", "fy1", "e0", "e1", "r0", "r1", "cur",
+        # quarter fields as published (the pages check q0 against the last reported quarter themselves); fiscal
+        # years and the annual figures as corrected by _est_fix
+        src_ = dict(e_all, **{k: e.get(k) for k in ("fy0", "fy1", "e0", "e1", "r0", "r1")})
+        rec["analyst"] = {k: src_.get(k) for k in ("tgt", "tlo", "thi", "nt", "rec", "rm", "n", "fy0", "fy1", "e0", "e1", "r0", "r1", "cur",
                                                  "q0", "q1", "qe0", "qe1", "qr0", "qr1", "ge0", "ge1", "gq0", "gq1", "rt", "rev30", "feps")}
         rec["analyst"]["fx"] = fx   # home-currency units per USD (1 for USD)
         # per-ADS scale: Yahoo's forward EPS (USD per listed share) vs the home-currency estimate of the same year

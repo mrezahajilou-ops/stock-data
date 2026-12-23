@@ -604,7 +604,7 @@ T.update({
  'SPYV': ('La mitad de valor del S&P 500, barata: bancos, salud, energía e industriales.',
           'Tiene las empresas del S&P 500 que salen baratas por valor contable, beneficios y ventas. Berkshire Hathaway, JPMorgan y Exxon son posiciones típicas, y se queda atrás cuando unos pocos gigantes tecnológicos tiran del mercado.'),
  'VOE': ('Medianas empresas de EE. UU. con valoración baja: aseguradoras, eléctricas, proveedores industriales.',
-         'Toma la mitad de valor del mercado de medianas según CRSP. Estas empresas rara vez salen en las noticias, y por eso históricamente han estado baratas.'),
+         'Toma la mitad de valor del mercado de medianas según Morningstar. Estas empresas rara vez salen en las noticias, y por eso históricamente han estado baratas.'),
  'VBR': ('Pequeñas empresas baratas de EE. UU.: el rincón donde se midió por primera vez la prima de valor.',
          'Tiene unas 850 pequeñas empresas baratas según varias medidas. Es amplio y barato, pero no excluye a las que pierden dinero, y esa es la gran diferencia con AVUV.'),
  'AVUV': ('Pequeñas empresas de EE. UU. baratas y rentables, elegidas con reglas y no con apuestas.',

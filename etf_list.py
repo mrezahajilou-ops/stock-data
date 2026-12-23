@@ -44,8 +44,8 @@ ETFS = [
                   'which is why traders use it and buy-and-hold investors usually should not.',
          ucits=dict(ticker='CSPX / VUAA', name='iShares Core S&P 500 UCITS ETF',
                     note='No European fund replicates SPY’s trust structure, and none needs to.')),
-    dict(t='VTI', name='Vanguard Total Stock Market ETF', issuer='Vanguard',
-         index='CRSP US Total Market', since=2001, cls='equity', focus='US total market',
+    dict(t='VTI', name='Vanguard Morningstar Total Stock Market ETF', issuer='Vanguard',
+         index='Morningstar US Total Market', since=2001, cls='equity', focus='US total market',
          idea='Every investable public company in America, in one holding.',
          strategy='Holds thousands of companies, from the largest down to small caps, weighted by '
                   'market value. In practice it behaves almost identically to an S&P 500 fund, '
@@ -64,7 +64,7 @@ ETFS = [
                   'top ten holdings are typically close to half the fund.',
          ucits=dict(ticker='EQQQ / CNDX', name='Invesco EQQQ Nasdaq-100 UCITS ETF, or iShares Nasdaq 100 UCITS ETF',
                     note='Both track the same index; CNDX accumulates, EQQQ distributes.')),
-    dict(t='VUG', name='Vanguard Growth ETF', issuer='Vanguard', index='CRSP US Large Cap Growth',
+    dict(t='VUG', name='Vanguard Morningstar Growth ETF', issuer='Vanguard', index='Morningstar US Large Cap Growth',
          since=2004, cls='equity', focus='US large cap growth',
          idea='The faster-growing half of large American companies, by a rules-based definition of growth.',
          strategy='Splits the large-cap US market into growth and value using measures such as '
@@ -74,7 +74,7 @@ ETFS = [
                   'name suggests.',
          ucits=dict(name='A UCITS ETF tracking a US large-cap growth index',
                     note='Several providers offer one; there is no single obvious equivalent.')),
-    dict(t='VTV', name='Vanguard Value ETF', issuer='Vanguard', index='CRSP US Large Cap Value',
+    dict(t='VTV', name='Vanguard Morningstar Value ETF', issuer='Vanguard', index='Morningstar US Large Cap Value',
          since=2004, cls='equity', focus='US large cap value',
          idea='The cheaper half of large American companies, which means banks, healthcare and industrials.',
          strategy='The other half of the same split that produces VUG. It holds large US companies '
@@ -161,14 +161,14 @@ ETFS = [
                   'the two small-cap indices have diverged over long periods despite covering the '
                   'same part of the market.',
          ucits=dict(name='A UCITS ETF tracking the S&P SmallCap 600')),
-    dict(t='VO', name='Vanguard Mid-Cap ETF', issuer='Vanguard', index='CRSP US Mid Cap',
+    dict(t='VO', name='Vanguard Morningstar Mid-Cap ETF', issuer='Vanguard', index='Morningstar US Mid Cap',
          since=2004, cls='equity', focus='US mid cap',
          idea='Mid-sized American companies, defined by where they fall in total market value.',
          strategy='Takes the slice of the US market between roughly the 70th and 85th percentile of '
                   'cumulative market value. No profitability screen, unlike the S&P mid-cap index, '
                   'so it holds a broader and slightly lower-quality set of companies at a lower cost.',
          ucits=dict(name='A UCITS ETF tracking a US mid-cap index')),
-    dict(t='VB', name='Vanguard Small-Cap ETF', issuer='Vanguard', index='CRSP US Small Cap',
+    dict(t='VB', name='Vanguard Morningstar Small-Cap ETF', issuer='Vanguard', index='Morningstar US Small Cap',
          since=2004, cls='equity', focus='US small cap',
          idea='Small American companies, with no screen on whether they make money.',
          strategy='Covers the bottom slice of the US market by cumulative value, holding well over '
@@ -200,15 +200,15 @@ ETFS = [
                   'become an accidental sector bet. Quality has historically held up better than '
                   'the market in downturns and lagged in sharp recoveries.',
          ucits=dict(ticker='QDVB / IUQA', name='iShares Edge MSCI USA Quality Factor UCITS ETF')),
-    dict(t='MGK', name='Vanguard Mega Cap Growth ETF', issuer='Vanguard',
-         index='CRSP US Mega Cap Growth', since=2007, cls='equity', focus='US mega cap growth',
+    dict(t='MGK', name='Vanguard Morningstar Mega Cap Growth ETF', issuer='Vanguard',
+         index='Morningstar US Mega Cap Growth', since=2007, cls='equity', focus='US mega cap growth',
          idea='Only the very largest American growth companies — the most concentrated way to own them.',
          strategy='Restricts itself to the mega-cap end of the growth universe, which means a few '
                   'dozen holdings and extreme concentration in the largest technology companies. '
                   'More concentrated than QQQ and far more than VUG. Suitable only for someone who '
                   'has deliberately decided they want that exposure.',
          ucits=dict(name='A UCITS ETF tracking a US mega-cap growth index')),
-    dict(t='VV', name='Vanguard Large-Cap ETF', issuer='Vanguard', index='CRSP US Large Cap',
+    dict(t='VV', name='Vanguard Morningstar Large-Cap ETF', issuer='Vanguard', index='Morningstar US Large Cap',
          since=2004, cls='equity', focus='US large cap',
          idea='The large-cap part of the US market, defined by size rather than by a committee.',
          strategy='Covers the top 85% of the US market by cumulative value, so it holds more '

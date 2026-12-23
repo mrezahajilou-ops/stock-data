@@ -546,7 +546,7 @@ T.update({
  'SPYV': ('S&P 500’ün değer yarısı, ucuza: bankalar, sağlık, enerji ve sanayi.',
           'Defter değeri, kâr ve satışa göre ucuz görünen S&P 500 şirketlerini tutuyor. Berkshire Hathaway, JPMorgan ve Exxon tipik büyük pozisyonlar; birkaç teknoloji devi piyasayı taşıdığında geride kalıyor.'),
  'VOE': ('Değerlemesi düşük orta ölçekli ABD şirketleri: sigortacılar, elektrik şirketleri, sanayi tedarikçileri.',
-         'CRSP ölçütlerine göre orta ölçekli piyasanın değer yarısını alıyor. Bu şirketler nadiren manşete çıkıyor; tarihsel olarak ucuz kalmalarının bir nedeni de bu.'),
+         'Morningstar ölçütlerine göre orta ölçekli piyasanın değer yarısını alıyor. Bu şirketler nadiren manşete çıkıyor; tarihsel olarak ucuz kalmalarının bir nedeni de bu.'),
  'VBR': ('Ucuz küçük ABD şirketleri: değer priminin ilk ölçüldüğü köşe.',
          'Birkaç ölçüte göre ucuz görünen 850 kadar küçük şirketi tutuyor. Geniş ve ucuz ama zarar eden şirketleri elemiyor; AVUV ile asıl fark bu.'),
  'AVUV': ('Hisse seçimiyle değil kurallarla seçilmiş küçük, ucuz ve kârlı ABD şirketleri.',

@@ -568,7 +568,7 @@ T.update({
  'SPYV': ('Die günstige Value-Hälfte des S&P 500: Banken, Gesundheit, Energie und Industrie.',
           'Hält die S&P-500-Unternehmen, die nach Buchwert, Gewinn und Umsatz günstig sind. Berkshire Hathaway, JPMorgan und Exxon sind typische Positionen, und er bleibt zurück, wenn wenige Tech-Giganten den Markt ziehen.'),
  'VOE': ('Mittelgroße US-Unternehmen mit niedriger Bewertung: Versicherer, Versorger, Industriezulieferer.',
-         'Nimmt die Value-Hälfte des Midcap-Marktes nach CRSP. Diese Unternehmen tauchen selten in den Nachrichten auf, und deshalb waren sie historisch günstig.'),
+         'Nimmt die Value-Hälfte des Midcap-Marktes nach Morningstar. Diese Unternehmen tauchen selten in den Nachrichten auf, und deshalb waren sie historisch günstig.'),
  'VBR': ('Günstige kleine US-Unternehmen: die Ecke, in der die Value-Prämie zuerst gemessen wurde.',
          'Hält rund 850 kleine Unternehmen, die nach mehreren Maßstäben günstig sind. Breit und günstig, schließt aber Verlustbringer nicht aus, und das ist der große Unterschied zu AVUV.'),
  'AVUV': ('Günstige und profitable kleine US-Unternehmen, nach Regeln statt nach Wetten ausgewählt.',

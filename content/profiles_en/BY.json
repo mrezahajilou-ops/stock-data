@@ -1,36 +1,48 @@
 {
  "t": "BY",
- "what": "Byline Bancorp is the holding company of Byline Bank, a commercial bank with 44 branches in the Chicago area and one in Wauwatosa, Wisconsin. It lends to small and mid-sized businesses, commercial real estate and private-equity-backed companies, and is a large lender under US Small Business Administration programs.",
- "customers": "Small and mid-sized businesses, real estate investors, financial sponsors and households in Chicago and nationwide for SBA lending.",
+ "what": "Byline Bancorp is the holding company for Byline Bank, a commercial bank based in Chicago. It takes deposits and makes commercial, commercial real estate and consumer loans through branches in the Chicago and Milwaukee areas, and it is a large lender of government-guaranteed small business loans and an equipment leasing provider across the U.S.",
+ "customers": "Small and mid-sized businesses, real estate investors, households and nonprofits in the Chicago and Milwaukee regions, plus small businesses nationwide that borrow through government-guaranteed loan programs.",
  "money": [
   [
-   "Net interest income",
-   "largest",
-   "Interest on loans and securities minus interest paid on deposits"
+   "Net income",
+   "$41.8 million",
+   "Third quarter of 2026, or $0.94 a diluted share"
   ],
   [
-   "Fees",
-   "smaller",
-   "Gains on SBA loan sales, deposit and other fees"
+   "Net interest margin",
+   "4.33%",
+   "Third quarter of 2026, up five basis points from the second quarter"
   ],
   [
-   "Revenue",
-   "$446 million",
-   "2025; net income $130 million"
+   "Return on average assets",
+   "1.67%",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "Strong SBA lending franchise and local relationships in the Chicago market.",
+ "moat": "Byline’s advantage is a high-margin commercial banking franchise in Chicago with strong returns and a specialty in government-guaranteed small business lending. Its weakness is a loan book with little growth and a rise in nonperforming loans.",
  "rivals": [
   "Wintrust Financial|WTFC",
-  "Old Second Bancorp",
-  "First Busey|BUSE"
+  "First Busey|BUSE",
+  "Old Second Bancorp|OSBC"
  ],
  "risks": [
-  "Commercial real estate credit",
-  "Interest-rate changes squeezing margins",
-  "Changes to SBA programs",
-  "Competition for deposits"
+  "Loan balances were roughly flat in the third quarter",
+  "Nonperforming loans and net charge-offs rose from the second quarter",
+  "A large commercial real estate book in the Chicago area",
+  "Integration of the planned Illinois State Bancorp acquisition"
  ],
- "watch": "Watch net interest margin, SBA loan sales and credit quality.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record net interest income of $103.7 million in the third quarter",
+  "The quarterly dividend was raised 16.7% earlier in 2026",
+  "The deal for the parent of First Nations Bank and The Bank of Bourbonnais adds deposits and branches"
+ ],
+ "watch": "Fourth-quarter 2026 results in January 2027, net interest income against guidance of $103 million to $105 million, credit trends and the acquisition closing.",
+ "updated": "2026-12",
+ "view": [
+  "Byline Bancorp reported third-quarter 2026 results on October 22. Net income rose to $41.8 million, or $0.94 a diluted share, from $40.2 million in the second quarter and $37.2 million a year earlier. Total revenue was a record $121.0 million, up 2.8% from the second quarter and 4.6% from a year earlier, as net interest income reached a record $103.7 million and the net interest margin widened five basis points to 4.33% even as funding costs rose across the industry.",
+  "Return on average assets was 1.67% and return on average tangible common equity 14.78%. Deposits grew to $8.04 billion and total assets were about $9.9 billion. The provision for credit losses was $6.7 million, and nonperforming loans rose during the quarter. Byline also announced an agreement to buy Illinois State Bancorp, the parent of First Nations Bank and The Bank of Bourbonnais, and guided fourth-quarter net interest income to $103 million to $105 million.",
+  "Late December 2026 found the shares near $33.03, a market value of about $1.5 billion. The stock trades at about 9.6 times trailing earnings, 9.5 times forward estimates and 1.1 times book value. We leave out price-to-sales and EV/EBITDA, which do not suit a bank whose business is lending out deposits. The quarterly dividend of $0.14 yields about 1.7%."
+ ],
+ "bull": "Margins hold up, the acquisition adds cheap deposits and credit losses stay contained.",
+ "bear": "Loan growth stays flat, problem loans keep rising and the margin narrows as funding costs climb."
 }

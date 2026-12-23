@@ -1,30 +1,48 @@
 {
  "t": "PGEN",
- "what": "Precigen is a biotech focused on gene and cell therapies. In 2025 it won US approval for Papzimeos (zopapogene imadenovec, PRGN-2012), a gene-based immunotherapy for adults with recurrent respiratory papillomatosis, a rare disease in which HPV causes growths in the airway. It is developing further candidates in immuno-oncology and autoimmune disease.",
- "customers": "Ear-nose-and-throat specialists and hospitals treating respiratory papillomatosis patients; payment comes from insurers.",
+ "what": "Precigen is a biopharmaceutical company that develops gene and cell therapies. Its first approved product, PAPZIMEOS, is the first FDA-approved therapy for adults with recurrent respiratory papillomatosis (RRP), a rare disease in which a virus causes growths in the airway, and it is built on the company’s AdenoVerse gorilla adenovirus platform.",
+ "customers": "Adults with RRP and the ear, nose and throat specialists and hospital centers that treat them in the United States, paid for by commercial insurers and government health plans.",
  "money": [
   [
-   "Papzimeos product sales",
-   "main source",
-   "Sales of its first approved therapy after the 2025 launch"
+   "PAPZIMEOS net revenue",
+   "$72.9 million",
+   "Third quarter of 2026, up 37% from the second quarter"
   ],
   [
-   "Net result",
-   "$251 million net loss",
-   "2025, on revenue of $10 million"
+   "Net income",
+   "$35.8 million",
+   "Third quarter of 2026, or $0.08 a diluted share"
+  ],
+  [
+   "Operating cash flow",
+   "$11.9 million",
+   "Third quarter of 2026, the first positive quarter, a quarter ahead of guidance"
   ]
  ],
- "moat": "First approved therapy for recurrent respiratory papillomatosis, where the alternative has been repeated surgery.",
+ "moat": "Precigen’s advantage is a first-to-market, fully approved therapy for a rare disease that until now was treated mostly with repeated surgery, plus a platform the FDA has given a Platform Technology Designation. Its weakness is dependence on a single product and a newly approved second RRP treatment.",
  "rivals": [
-  "Repeat surgical removal (standard of care)",
-  "Iovance|IOVA"
+  "Inovio Pharmaceuticals|INO",
+  "Krystal Biotech|KRYS",
+  "Regenxbio|RGNX"
  ],
  "risks": [
-  "Slow launch uptake",
-  "Need for more funding",
-  "Small patient population",
-  "Pipeline setbacks"
+  "Almost all revenue comes from one product in one rare disease",
+  "A second RRP treatment has received conditional FDA approval",
+  "Product costs may rise as a share of revenue once pre-launch inventory is used up",
+  "No revenue guidance for the fourth quarter"
  ],
- "watch": "Watch Papzimeos sales, insurance coverage and cash runway.",
- "updated": "2026-12"
+ "opportunities": [
+  "Well over 500 patients have started treatment since the August 2025 approval",
+  "Full FDA approval without the need for a confirmatory trial",
+  "Redosing, pediatric and international expansion work, including a European review"
+ ],
+ "watch": "Fourth-quarter PAPZIMEOS sales, the European regulatory review, redosing data and the next AdenoVerse programs such as PRGN-2009.",
+ "updated": "2026-12",
+ "view": [
+  "Precigen reported third-quarter 2026 results on November 4. Total revenue reached $74.1 million, against $2.9 million a year earlier, and PAPZIMEOS net revenue grew 37% from the second quarter to $72.9 million, bringing net product revenue since the launch to about $151 million. Net income was $35.8 million, or $0.08 a diluted share, the company’s second profitable quarter in a row, and operating cash flow turned positive at $11.9 million, a full quarter ahead of its year-end goal.",
+  "The company said well over 500 patients had begun treatment and about 300 had completed it, and that insurance coverage had grown to more than 315 million U.S. lives. PAPZIMEOS has full FDA approval without a confirmatory trial, and in September 2026 the FDA granted Platform Technology Designation to AdenoVerse. Management expects U.S. gross margins in the high 80% to low 90% range and gave no revenue guidance for the fourth quarter.",
+  "Late December 2026 found the shares near $4.43, a market value of about $1.6 billion. The stock trades at about 10 times trailing sales; on third-quarter revenue alone, annualized, the multiple is closer to 5.4 times. We leave out the trailing P/E, because the past four quarters include two loss-making quarters from early in the launch, and the forward P/E, because estimates for a young launch are unsettled. Book value is small after years of losses, and Precigen pays no dividend."
+ ],
+ "bull": "PAPZIMEOS keeps adding patients, Europe and children widen the market and the platform yields new products.",
+ "bear": "Sales growth slows, the rival treatment takes share and the company stays dependent on one product."
 }

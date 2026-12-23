@@ -1,41 +1,48 @@
 {
  "t": "AAT",
- "what": "American Assets Trust is a San Diego-based REIT that owns and develops office, retail, multifamily and mixed-use properties in high-barrier West Coast and Hawaii markets, including Southern and Northern California, Washington, Oregon, Texas and Honolulu, where it owns the Embassy Suites Waikiki hotel and adjacent retail.",
- "customers": "Office tenants such as technology and professional-services firms, retail tenants, apartment residents and hotel guests.",
+ "what": "American Assets Trust is a real estate investment trust based in San Diego that owns office buildings, shopping centers, apartment communities and a mixed-use hotel and retail property in Waikiki. Its properties are concentrated in Southern California, the Seattle area, Portland, Oregon, and Hawaii.",
+ "customers": "Office tenants such as technology, life science and professional services firms, retailers and restaurants in its shopping centers, apartment renters, and hotel guests in Waikiki.",
  "money": [
   [
-   "Office",
-   "largest",
-   "Office rents in San Diego, Bellevue, Portland and San Francisco"
+   "FFO per share",
+   "$0.56",
+   "Third quarter of 2026, up from $0.49 a year earlier; $0.53 excluding one-time items"
   ],
   [
-   "Retail and multifamily",
-   "significant",
-   "Shopping center rents and apartment rents"
+   "Same-store cash NOI",
+   "+8.3%",
+   "Third quarter of 2026 versus a year earlier"
   ],
   [
-   "Mixed-use",
-   "rest",
-   "Waikiki hotel and retail"
-  ],
-  [
-   "Revenue",
-   "$436 million",
-   "2025; net income $56 million"
+   "2026 FFO guidance",
+   "$2.04 to $2.10 a share",
+   "Raised in October 2026, midpoint up $0.04 to $2.07"
   ]
  ],
- "moat": "Well-located properties in supply-constrained coastal markets, many held for decades.",
+ "moat": "American Assets Trust’s advantage is high-quality properties in coastal markets with limited new supply and a mix of property types that spreads risk. Its weakness is a large office portfolio at a time of weak office demand and refinancing costs on upcoming debt.",
  "rivals": [
   "Kilroy Realty|KRC",
-  "Hudson Pacific|HPP",
-  "BXP|BXP"
+  "Hudson Pacific Properties|HPP",
+  "Essex Property Trust|ESS"
  ],
  "risks": [
-  "Weak office demand and remote work",
-  "Interest rates and refinancing",
-  "Tourism swings in Hawaii",
-  "Tenant concentration"
+  "Office leasing demand remains soft in several of its markets",
+  "Refinancing upcoming debt maturities at higher interest rates",
+  "About $0.03 of third-quarter FFO came from one-time items",
+  "Concentration in a handful of West Coast and Hawaii markets"
  ],
- "watch": "Watch office occupancy, leasing spreads and debt maturities.",
- "updated": "2026-12"
+ "opportunities": [
+  "Record average rents in its retail and multifamily properties",
+  "Retail space 98.3% leased with cash rents up 7.4% on comparable leases",
+  "FFO guidance raised for the first time in 2026"
+ ],
+ "watch": "Fourth-quarter 2026 results in early 2027, 2027 guidance, office leasing and the terms of upcoming refinancings.",
+ "updated": "2026-12",
+ "view": [
+  "American Assets Trust reported third-quarter 2026 results on October 27. Revenue rose about 4% to $114.3 million and net income available to common stockholders was $7.7 million, or $0.13 a diluted share. Funds from operations were $42.8 million, or $0.56 a share, against $0.49 a year earlier; excluding property tax refunds and the collection of a previously reserved office receivable, FFO was $0.53. Same-store cash net operating income rose 8.3%, or 5.1% excluding one-time items.",
+  "The company signed 43 office and retail leases covering about 231,800 square feet and 635 apartment leases during the quarter, and it reached record average rents in retail and multifamily. Comparable retail leases rose 7.4% on a cash basis and office leases 2.1%. It raised its 2026 FFO guidance to $2.04 to $2.10 a share, while management pointed to higher long-term interest rates and the cost of refinancing upcoming debt as risks.",
+  "Late December 2026 found the shares near $19.38, a market value of about $1.5 billion. The stock trades at about 9.4 times the midpoint of 2026 FFO guidance, 3.4 times revenue and 1.4 times book value. We leave out the P/E, which depreciation makes a poor guide for a property owner, and EV/EBITDA, because the debt figure in our data for the trust is incomplete. The quarterly dividend of $0.34 yields about 7.0%."
+ ],
+ "bull": "Retail and apartment rents keep rising, office leasing recovers and refinancing costs stay manageable.",
+ "bear": "Office vacancies rise, refinancing at higher rates cuts FFO and the dividend becomes harder to cover."
 }

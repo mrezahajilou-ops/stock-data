@@ -1,36 +1,48 @@
 {
  "t": "CERT",
- "what": "Certara provides biosimulation software and consulting used in model-informed drug development. Its tools, such as the Simcyp simulator and Phoenix, model how drugs behave in the body, helping drug companies choose doses, design trials and support regulatory submissions; it also offers regulatory writing and market-access services.",
- "customers": "Pharmaceutical and biotech companies, plus regulators and academic institutions.",
+ "what": "Certara provides biosimulation software and consulting that help drug makers predict how a medicine will behave in the body, choose doses and design clinical trials with fewer patients. Its tools, such as the Simcyp simulator and Phoenix, are widely used in submissions to regulators, and in 2026 it sold its regulatory and medical writing business.",
+ "customers": "Pharmaceutical and biotechnology companies of all sizes, along with academic groups and regulators; drug developers use its software and services from early research through regulatory approval.",
  "money": [
   [
-   "Software",
-   "about two-fifths",
-   "Biosimulation software licenses and subscriptions"
+   "Revenue",
+   "$94.9 million",
+   "Third quarter of 2026, continuing operations, up 4% from a year earlier"
   ],
   [
-   "Services",
-   "about three-fifths",
-   "Modeling, simulation, regulatory and market-access consulting"
+   "Software revenue",
+   "$48.8 million",
+   "Third quarter of 2026, up 11%"
   ],
   [
-   "Net result",
-   "$2 million net loss",
-   "2025, on revenue of $419 million"
+   "Adjusted EBITDA margin",
+   "31.8%",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "Widely used software and models that regulators recognize, plus deep scientific expertise built over many years.",
+ "moat": "Certara’s advantage is software that has become a standard in model-informed drug development and is accepted by regulators. Its weakness is slow growth in its services business, dependence on drug makers’ research budgets and a net loss on a GAAP basis.",
  "rivals": [
-  "Simulations Plus",
   "Schrödinger|SDGR",
-  "Dassault Systèmes (BIOVIA)"
+  "Dassault Systèmes|DASTY",
+  "IQVIA|IQV"
  ],
  "risks": [
-  "Biotech funding downturns reducing spending",
-  "Competition from in-house teams and AI tools",
-  "Pressure on services pricing",
-  "Integration of acquisitions"
+  "Services revenue fell 2% in the third quarter",
+  "Full-year revenue growth guidance is only 2% to 3%",
+  "Drug makers’ budget cuts can delay software and consulting orders",
+  "A GAAP net loss from continuing operations so far in 2026"
  ],
- "watch": "Watch software bookings, services growth and adoption of its AI-enabled tools.",
- "updated": "2026-12"
+ "opportunities": [
+  "Software revenue grew 11%, the first double-digit quarter in two years",
+  "Software bookings rose 15% from a year earlier",
+  "New AI capabilities and expansion in Asia-Pacific"
+ ],
+ "watch": "Fourth-quarter 2026 results in early 2027, the first 2027 guidance, software bookings and the new product leadership’s plans.",
+ "updated": "2026-12",
+ "view": [
+  "Certara reported third-quarter 2026 results on November 5. Revenue from continuing operations rose 4% to $94.9 million, as software revenue grew 11% to $48.8 million, the first double-digit quarter in two years, and services revenue slipped 2% to $46.1 million. Adjusted EBITDA rose 6% to $30.2 million, a margin of 31.8%, and adjusted diluted EPS was $0.09, while the GAAP loss per share from continuing operations narrowed to $0.02 from $0.03.",
+  "Total bookings rose 4% to $92.5 million, and software bookings rose 15%. The company narrowed its 2026 revenue growth range to 2% to 3%, with software expected to grow faster than that and services at or below the low end. Certara reports its former regulatory and medical writing business as a discontinued operation after selling it, completed a $100 million buyback earlier in the year and named Grant Peterson as Chief Product Officer.",
+  "Late December 2026 found the shares near $10.76, a market value of about $1.6 billion. The stock trades at about 28 times forward earnings estimates, which rest on adjusted profit, 21 times trailing free cash flow and 1.7 times book value. There is no trailing P/E because of the GAAP losses. We leave out price-to-sales and EV/EBITDA, because our trailing revenue and EBITDA still include the regulatory and medical writing business that Certara sold. Certara pays no dividend."
+ ],
+ "bull": "Software growth stays in double digits, services stabilize and margins keep improving.",
+ "bear": "Drug makers cut research budgets, services keep shrinking and growth stays in the low single digits."
 }

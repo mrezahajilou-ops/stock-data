@@ -1,36 +1,48 @@
 {
  "t": "RUN",
- "what": "Sunrun is the largest US provider of home solar and battery systems sold as a subscription. Homeowners typically pay a monthly lease or power-purchase fee with no upfront cost, while Sunrun owns, installs and maintains the panels and batteries; it also sells systems outright and links home batteries into virtual power plants that supply the grid.",
- "customers": "US homeowners, plus utilities and grid operators that pay for power from its networked home batteries.",
+ "what": "Sunrun is the largest U.S. provider of home solar and battery storage. It installs systems on homes mostly under long-term leases and power purchase agreements, so customers pay monthly for the electricity and backup power, and it links home batteries into virtual power plants that supply utilities and grid operators.",
+ "customers": "Homeowners across the United States and Puerto Rico, especially in states with high power prices such as California, along with utilities and grid operators that pay for battery capacity; it had about 1.06 million subscribers at the end of September 2026.",
  "money": [
   [
-   "Customer agreements",
-   "most of revenue",
-   "Monthly lease and power-purchase payments over 20 to 25 years"
+   "Revenue",
+   "$1.10 billion",
+   "Third quarter of 2026, up 52% from a year earlier"
   ],
   [
-   "Solar and battery sales",
-   "smaller",
-   "Systems sold for cash or with loans"
+   "Cash Generation",
+   "$56 million",
+   "Third quarter of 2026, excluding $50 million of equipment safe-harbor spending"
   ],
   [
-   "Net result",
-   "$450 million net income",
-   "2025, after a $2.8 billion net loss in 2024"
+   "Storage attachment rate",
+   "75%",
+   "Third quarter of 2026, a record"
   ]
  ],
- "moat": "Large installed base of subscribers, scale in financing via tax-equity and asset-backed debt, and a growing home-battery fleet for grid services.",
+ "moat": "Sunrun’s advantage is scale: more than one million subscribers on long contracts and a fleet of networked home batteries with about 5 gigawatt-hours of capacity. Its weakness is very heavy debt and dependence on tax credits and capital markets to fund new systems.",
  "rivals": [
-  "Tesla Energy|TSLA",
-  "Freedom Forever",
-  "Palmetto"
+  "Tesla|TSLA",
+  "NextEra Energy|NEE",
+  "Enphase Energy|ENPH"
  ],
  "risks": [
-  "Changes to US clean-energy tax credits",
-  "High interest rates raising funding costs",
-  "State net-metering rule changes",
-  "Heavy debt and complex financing structures"
+  "About $15 billion of debt, mostly tied to its solar assets",
+  "Higher interest rates reduce the value of each new subscriber",
+  "Subscriber additions fell 24% from a year earlier in the third quarter",
+  "Full-year Cash Generation guidance was cut to the low end of its range"
  ],
- "watch": "Watch cash generation, subscriber value created per new customer, and the effect of tax-credit changes.",
- "updated": "2026-12"
+ "opportunities": [
+  "Direct installations returned to growth, up 9% from a year earlier",
+  "Storage attachment reached a record 75%",
+  "Networked storage capacity of about 5.0 gigawatt-hours for virtual power plants"
+ ],
+ "watch": "Fourth-quarter results in early 2027, Cash Generation against the roughly $200 million goal, interest rates and changes to solar tax credits.",
+ "updated": "2026-12",
+ "view": [
+  "Sunrun reported third-quarter 2026 results on November 4. Revenue rose 52% to $1.10 billion, as customer agreements and incentives revenue grew 13% to $553.5 million and sales of energy systems and products jumped 134% to $546.0 million. Net income attributable to common stockholders was $153.2 million, or $0.56 a diluted share, helped by derivative gains. Subscriber additions fell 24% to 22,957, while total subscribers grew 9% to 1,057,695.",
+  "Net cash from operating activities was $301 million, and Cash Generation, the company’s own measure of cash after financing its systems, was $6 million, or $56 million excluding $50 million of equipment bought to secure tax credits. Citing higher interest rates and slightly weaker sales onboarding, Sunrun lowered its full-year Cash Generation guidance to about $200 million from a range of $200 million to $375 million. Storage was attached to a record 75% of new systems.",
+  "Late December 2026 found the shares near $7.92, a market value of about $1.9 billion. The stock trades at about 0.5 times sales and 0.5 times book value, and at about 16 times EBITDA on an enterprise value of about $16 billion, most of it debt. We leave out the P/E, because Sunrun’s GAAP profit is shaped by derivative gains and by how income is split with its tax-equity partners, and price-to-free-cash-flow, because its systems are paid for largely with tax equity and asset-backed debt. Sunrun pays no dividend."
+ ],
+ "bull": "Battery demand and virtual power plants lift the value of each home, and Cash Generation grows.",
+ "bear": "High rates and tax-credit changes cut subscriber value, growth slows and the debt load becomes a burden."
 }

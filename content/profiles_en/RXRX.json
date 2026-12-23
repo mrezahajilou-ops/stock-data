@@ -1,32 +1,48 @@
 {
  "t": "RXRX",
- "what": "Recursion Pharmaceuticals uses AI and automated biology experiments to discover drugs. Its Recursion OS platform generates large biological and chemical data sets, and it has a pipeline of drug candidates in oncology and rare diseases plus partnerships with Roche, Sanofi and others.",
- "customers": "No approved products; partners pay for discovery work.",
+ "what": "Recursion Pharmaceuticals uses automated labs, large biological data sets and artificial intelligence to discover and develop medicines. Its pipeline includes REC-4881 for familial adenomatous polyposis (FAP), a rare inherited disease that causes polyps in the gut, and cancer drugs such as REC-1245, and it has partnerships with Sanofi and Roche.",
+ "customers": "Patients with rare diseases and cancers its drugs target, and large drug makers such as Sanofi and Roche that pay upfront fees and milestones for drug candidates found with its platform.",
  "money": [
   [
-   "Collaboration revenue",
-   "all",
-   "Payments from partners"
+   "Revenue",
+   "$18.6 million",
+   "Third quarter of 2026, up from $5.2 million a year earlier"
   ],
   [
-   "Revenue",
-   "$75 million",
-   "Year 2025; net loss $645 million"
+   "Net loss",
+   "$119.0 million",
+   "Third quarter of 2026, or $0.22 a share"
+  ],
+  [
+   "Cash",
+   "$561.5 million",
+   "September 30, 2026, before a $187.2 million net share sale in October"
   ]
  ],
- "moat": "One of the largest proprietary biological data sets and AI drug discovery platforms.",
+ "moat": "Recursion’s advantage is one of the largest proprietary biology and chemistry data sets in the industry, over 50 petabytes, and partnerships with large drug makers. Its weakness is that it has no approved drug, large losses and repeated share sales.",
  "rivals": [
   "Schrödinger|SDGR",
-  "AbCellera|ABCL",
-  "Absci|ABSI",
-  "Insilico Medicine"
+  "AbCellera Biologics|ABCL",
+  "Relay Therapeutics|RLAY"
  ],
  "risks": [
-  "Large losses and funding needs",
-  "Early clinical results have been mixed",
-  "AI drug discovery is still unproven",
-  "Depends on partner decisions"
+  "No approved products and losses of more than $100 million a quarter",
+  "Share sales, such as the October 2026 offering, dilute existing holders",
+  "Clinical trials may fail or take longer than planned",
+  "Partnership revenue is lumpy and depends on milestones"
  ],
- "watch": "Clinical data, partnership milestones and cash runway.",
- "updated": "2026-12"
+ "opportunities": [
+  "New REC-4881 data showed deep, lasting polyp reductions in FAP",
+  "A registrational trial for REC-4881 is planned for the second half of 2027",
+  "Cash runway expected to last into 2029"
+ ],
+ "watch": "Fourth-quarter results in early 2027, FDA talks on the REC-4881 registrational trial, REC-1245 data and partnership milestones.",
+ "updated": "2026-12",
+ "view": [
+  "Recursion reported third-quarter 2026 results on November 2. Revenue rose to $18.6 million from $5.2 million a year earlier, mainly from its Sanofi collaboration, which included a $10 million milestone during the quarter. The net loss narrowed to $119.0 million, or $0.22 a share, from $162.3 million, as spending fell. Cash, cash equivalents and restricted cash were $561.5 million at the end of September, and an October share sale raised $200 million gross, or about $187.2 million net.",
+  "New Phase 2 data for REC-4881 in FAP showed that after 12 weeks of treatment, 87% of evaluable patients had lower total polyp burden, with a median reduction of 47%, and the reductions persisted off treatment; the company plans a registrational trial in the second half of 2027. Recursion expects cash operating expenses below $375 million in 2026 and below $360 million in 2027, and a cash runway into 2029. Fred Hassan became chair of the board.",
+  "Late December 2026 found the shares near $2.96, a market value of about $1.8 billion. The stock trades at about 27 times trailing sales and 2.0 times book value; there is no P/E because of the losses. Cash after the October offering was about $749 million on a pro forma basis, roughly 40% of the market value. Recursion pays no dividend."
+ ],
+ "bull": "REC-4881 moves into a registrational trial, partners pay more milestones and the platform proves its value.",
+ "bear": "Trials disappoint, losses continue and more share sales dilute holders before any drug reaches the market."
 }

@@ -1,31 +1,48 @@
 {
  "t": "SFL",
- "what": "SFL Corp owns ships and offshore drilling rigs and charters them out, mostly on long-term contracts. At the end of 2025 its fleet included 17 tankers, two dry bulk carriers, 21 container ships, seven car carriers and two drilling rigs, with five dual-fuel container ships due in 2028.",
- "customers": "Shipping lines, energy and oil companies, car carriers and drilling contractors that charter its vessels.",
+ "what": "SFL Corporation is a ship-owning and leasing company based in Bermuda. It owns container ships, tankers, dry bulk carriers, car carriers and two offshore drilling rigs, and it charters them out on mostly long-term, fixed-rate contracts; it is now also adding ammonia carriers.",
+ "customers": "Container lines such as Hapag-Lloyd and Maersk, oil traders and tanker operators, car makers and logistics companies that charter car carriers, and offshore drilling contractors and oil companies that use its rigs.",
  "money": [
   [
-   "Charter hire",
-   "nearly all",
-   "Fixed and variable payments from long-term ship and rig charters"
+   "Operating revenue",
+   "$201.6 million",
+   "Third quarter of 2026"
   ],
   [
-   "Revenue",
-   "$733 million",
-   "2025; net loss $26 million"
+   "Net income",
+   "$37.4 million",
+   "Third quarter of 2026, or $0.26 a share"
+  ],
+  [
+   "Fixed-rate backlog",
+   "About $5 billion",
+   "After the third quarter, with an average term of about seven years"
   ]
  ],
- "moat": "Diversified fleet on long contracts with large operators, which smooths income compared with spot-market ship owners.",
+ "moat": "SFL’s advantage is a large backlog of long-term charters with strong counterparties, which gives it steady cash flow and has supported 91 quarterly dividends in a row. Its weakness is high debt and the difficulty of rechartering older ships and rigs at good rates.",
  "rivals": [
   "Danaos|DAC",
   "Global Ship Lease|GSL",
   "Costamare|CMRE"
  ],
  "risks": [
-  "Re-chartering drilling rigs and older ships at lower rates",
-  "Customer credit risk",
-  "Shipping market cycles",
-  "High debt"
+  "About $2.3 billion of debt",
+  "Reported earnings include non-cash gains on derivatives and investments",
+  "Drilling rigs and older vessels face uncertain rechartering",
+  "Spending on newbuildings requires more borrowing"
  ],
- "watch": "Watch contract backlog, rig utilization and dividend coverage.",
- "updated": "2026-12"
+ "opportunities": [
+  "A seven-year charter extension for six 15,400 TEU container ships",
+  "The sale of seven tankers with an expected book gain of about $175 million",
+  "New ammonia carrier and container ship orders backed by long charters"
+ ],
+ "watch": "Fourth-quarter results in February 2027, completion of the tanker sale, rig contracts and new charters.",
+ "updated": "2026-12",
+ "view": [
+  "SFL reported third-quarter 2026 results on November 4. Total operating revenue was $201.6 million, about flat with the second quarter, of which vessel charters brought $178 million and the drilling rigs $23 million. Adjusted EBITDA was $122 million, including $8 million from associated companies, down from $130 million in the second quarter, while net income rose to $37.4 million, or $0.26 a share, from $33.8 million, helped by non-cash mark-to-market gains.",
+  "During the quarter SFL extended the charters of six 15,400 TEU container ships with Hapag-Lloyd by seven years, adding about $750 million to its backlog, which now stands near $5 billion. It also ordered very large ammonia carriers backed by long charters, agreed to buy two 8,800 TEU container ship newbuildings with charters attached, and agreed to sell four LR2 and three Suezmax tankers for an expected book gain of about $175 million. The board declared a $0.22 dividend, its 91st in a row.",
+  "Late December 2026 found the shares near $11.45, a market value of about $1.8 billion. The stock trades at about 17 times trailing earnings, 2.4 times sales, 9.4 times free cash flow, 8.6 times EBITDA on an enterprise value of about $4.0 billion and 1.6 times book value. We leave out the forward P/E, because the estimate behind it is unclear. The quarterly dividend of $0.22 yields about 7.7%."
+ ],
+ "bull": "Long charters keep cash flowing, the tanker sale cuts debt and new ships add to the backlog.",
+ "bear": "Rigs and older ships sit idle or recharter at low rates, debt rises with newbuildings and the dividend is cut."
 }

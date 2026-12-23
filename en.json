@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "us-midday-dec23",
+   "t": "2026-12-23T17:05:00Z",
+   "text": "Midday: Dow and S&P 500 up 0.1%, Nasdaq +0.4% as chip stocks stabilize after Tuesday's selloff; investors digest hotter-than-expected PCE inflation.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  },
+  {
+   "id": "europe-close-dec23",
+   "t": "2026-12-23T16:35:00Z",
+   "text": "European stocks close higher for a fifth straight day: STOXX 600 +1.00% to 657.07, DAX +1.41% to 26,305.62, FTSE 100 +0.97% to 10,907.42; Imperial Brands jumps 6.7%.",
+   "src": "MLQ",
+   "url": "https://mlq.ai/news/imperial-brands-jumps-67-as-stoxx-600-gains-1-before-christmas/"
+  },
+  {
    "id": "ant-rebound-dec23",
    "t": "2026-12-23T15:25:00Z",
    "text": "$ANT Anthropic rises 9% in morning trading, rebounding after two straight declines; still up 38% month to date since its IPO.",
@@ -4649,5 +4663,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-23T16:01:00Z"
+ "updated": "2026-12-23T17:31:01Z"
 }

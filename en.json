@@ -1,11 +1,25 @@
 {
  "items": [
   {
+   "id": "new-home-sales-nov-dec23",
+   "t": "2026-12-23T15:00:00Z",
+   "text": "US new home sales fall 11.1% in November to a 562,000 annual rate, 25.8% below a year earlier; October revised down to 632,000 from 701,000. $DHI $LEN $KBH",
+   "src": "MLQ (Census/HUD data)",
+   "url": "https://mlq.ai/news/new-home-sales-fall-111-to-562000-pace-in-november-down-258-on-year/"
+  },
+  {
    "id": "us-open-dec23",
    "t": "2026-12-23T14:33:00Z",
    "text": "Wall Street opens muted after the inflation data: Dow +58.9 (0.12%) to 49,840.13, S&P 500 -1.1 (0.02%) to 7,316.93, Nasdaq -24.2 (0.10%) to 24,721.83.",
    "src": "Reuters",
    "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-subdued-after-inflation-data-ai-worries-linger-5102520"
+  },
+  {
+   "id": "jobless-claims-dec23",
+   "t": "2026-12-23T13:30:04Z",
+   "text": "US initial jobless claims unchanged at 181,000 for the week ended Dec. 19 vs 190,000 expected; continuing claims fall 19,000 to 1.652 million. Release moved up a day for Christmas.",
+   "src": "Reuters",
+   "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-unchanged-135102556.html"
   },
   {
    "id": "durable-goods-nov-dec23",
@@ -4614,5 +4628,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-23T15:05:59Z"
+ "updated": "2026-12-23T15:30:43Z"
 }

@@ -17,6 +17,24 @@ import etf_country
 _LAT = re.compile(r"[A-Za-z0-9][A-Za-z0-9&.,'’\-/%+]*(?:\s+[A-Za-z0-9][A-Za-z0-9&.,'’\-/%+]*)*")
 
 
+_DANGLE = {'und', 'oder', 'and', 'or', 'y', 'o', 'e', 'ou', 'et', 've', 'veya', 'dan', 'atau', 'và', 'hoặc', 'و', 'یا', 'أو'}
+
+
+def _tcut(s, n=62):
+    """23 Dec 2026: page titles were cut at a fixed length, mid-word ("GDX vs. GLD: ... Rendite, KGV und Überschn"). Cut after
+    the last whole word instead, and drop a comma or a connecting word left dangling at the end. Text without spaces
+    (Japanese) keeps the old fixed cut."""
+    if len(s) <= n:
+        return s
+    i = s[:n + 1].rfind(' ')
+    if i < n // 2:
+        return s[:n]
+    w = s[:i].rstrip(' ,;:·|–-')
+    while ' ' in w and w.rsplit(' ', 1)[1].lower() in _DANGLE:
+        w = w.rsplit(' ', 1)[0].rstrip(' ,;:·|–-')
+    return w
+
+
 def make_iso():
     """Isolate Latin runs inside right-to-left prose.
 
@@ -311,13 +329,26 @@ def sectors(sd, holds, p, labels=None):
                        % (e(lab.get(s, s)), min(100.0, v / tot * 100), _pct(v / 100, 1)) for s, v in rows)))
 
 
+# US funds whose European alternative (etf_list.py, ucits=) tracks exactly the same index (checked 23 Dec 2026)
+_SAME_IDX = {'VOO', 'IVV', 'SPY', 'SPYM', 'QQQ', 'IEMG', 'RSP'}
+
+
+def _wkey(c, same, p):
+    k = 'w_' + c
+    return k if (same or (k + '_sim') not in p.ui) else k + '_sim'
+
+
 def where(rec, p):
     u = rec.get('ucits') or {}
     tr = p.ucits
     alt = u.get('ticker')
     nm = tr.get(u.get('name') or '', u.get('name') or '')
     note = tr.get(u.get('note') or '', u.get('note') or '')
-    body = '<p>%s</p>' % p.L('priips', fund=ltr(rec['t'], p))
+    # 23 Dec 2026: the texts said the European alternative 'follows the same index' on every page, which is wrong for most
+    # (VT -> VWCE follows the FTSE All-World, VEA -> IWDA includes the US, GLD -> a gold ETC is no fund at all). Editions
+    # that make the claim keep it only where it is true and use their neutral *_sim wording elsewhere.
+    same = bool(u.get('same')) or rec.get('t') in _SAME_IDX
+    body = '<p>%s</p>' % p.L('priips' if (same or 'priips_sim' not in p.ui) else 'priips_sim', fund=ltr(rec['t'], p))
     if (alt or nm) and not p.ui.get('skip_ucits'):
         # the ticker is Latin and must not reorder the line; the description is in the page's own
         # language and must not be forced into a Latin run, which is what broke the Arabic layout
@@ -337,7 +368,7 @@ def where(rec, p):
                     % (e(p.L('c_' + c, ) if ('c_' + c) in p.ui else c), cls,
                        e(p.L('s_' + info['status']) if ('s_' + info['status']) in p.ui
                          else etf_country.LABEL[info['status']]),
-                       e(p.L('w_' + c) if ('w_' + c) in p.ui else info['why'])))
+                       e(p.L(_wkey(c, same, p)) if ('w_' + c) in p.ui else info['why'])))
     if rows:
         body += ('<div class="tw"><table class="ctry"><tbody>%s</tbody></table></div>'
                  '<p class="note">%s</p>' % (''.join(rows), e(p.L('note_ctry'))))
@@ -439,7 +470,7 @@ def detail(sd, rec, spy, p, sector_labels=None):
         {'@type': 'ListItem', 'position': 1, 'name': p.L('home'), 'item': p.site + '/'},
         {'@type': 'ListItem', 'position': 2, 'name': p.L('etfs'), 'item': p.site + p.u()},
         {'@type': 'ListItem', 'position': 3, 'name': '%s (%s)' % (nm, t), 'item': p.site + p.u(t)}]}]
-    return dict(url=p.u(t), title=p.L('d_title', t=t)[:62],
+    return dict(url=p.u(t), title=_tcut(p.L('d_title', t=t)),
                 desc=p.L('d_desc', name=nm, t=t, idea=idea)[:300],
                 html=body, ld=ld)
 
@@ -544,7 +575,7 @@ def index_page(idx, recs, p):
         {'@context': 'https://schema.org', '@type': 'ItemList',
          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': '%s (%s)' % (r['name'], r['t']),
                               'url': p.site + p.u(r['t'])} for i, r in enumerate(rows)]}]
-    return dict(url=p.u(), title=p.L('i_title')[:62], desc=p.L('i_desc')[:300], html=body, ld=ld)
+    return dict(url=p.u(), title=_tcut(p.L('i_title')), desc=p.L('i_desc')[:300], html=body, ld=ld)
 
 
 # ---------------------------------------------------------------- comparisons and "which ETFs hold X"
@@ -645,7 +676,7 @@ def compare_page(a, b, recs, p):
         {'@type': 'ListItem', 'position': 1, 'name': p.L('home'), 'item': p.site + '/'},
         {'@type': 'ListItem', 'position': 2, 'name': p.L('etfs'), 'item': p.site + p.u()},
         {'@type': 'ListItem', 'position': 3, 'name': p.L('c_crumb', a=a, b=b), 'item': p.site + url}]}]
-    return dict(url=url, title=p.L('c_title', a=a, b=b)[:62], desc=(' '.join(say) or (p.L('c_h1', a=a, b=b) + ': ' + p.L('c_sub')))[:300], html=body, ld=ld)
+    return dict(url=url, title=_tcut(p.L('c_title', a=a, b=b)), desc=(' '.join(say) or (p.L('c_h1', a=a, b=b) + ': ' + p.L('c_sub')))[:300], html=body, ld=ld)
 
 
 def holders(recs):
@@ -702,7 +733,7 @@ def holders_page(t, name, rows, recs, p):
         {'@type': 'ListItem', 'position': 1, 'name': p.L('home'), 'item': p.site + '/'},
         {'@type': 'ListItem', 'position': 2, 'name': p.L('etfs'), 'item': p.site + p.u()},
         {'@type': 'ListItem', 'position': 3, 'name': p.L('h_h1', name=name, t=t), 'item': p.site + url}]}]
-    return dict(url=url, title=p.L('h_title', name=name, t=t)[:62],
+    return dict(url=url, title=_tcut(p.L('h_title', name=name, t=t)),
                 desc=(p.L('h_lead', n=len(rows), N=n_all, name=name) + ' ' + say)[:300], html=body, ld=ld)
 
 

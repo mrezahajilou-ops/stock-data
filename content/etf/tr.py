@@ -616,3 +616,11 @@ T.update({
  'VGSH': ('Bir ile üç yıl vadeli Hazine tahvilleri: SHY’nin ucuz ikizi.',
           'Kısa vadeli devlet tahvilleri tuttuğu için fiyatı faizle çok az oynuyor. Bir iki yıl içinde gerekebilecek para için nakdin bir adım ötesi.'),
 })
+
+# 23 Dec 2026: neutral wording for funds whose European alternative does not track the very same index
+# (stock-data/etf_pages.py where(), _SAME_IDX)
+UI.update({
+ "w_Germany_sim": "Avrupa kuralları, paketlenmiş bir ürünün bireysel yatırımcıya satılabilmesi için resmî bir AB dilinde temel bilgi belgesi istiyor. ABD fon şirketleri bunu hazırlamıyor, dolayısıyla emir reddediliyor — sizin aracı kurumunuza özel bir durum değil. Yukarıda adı geçen Avrupa alternatifi bu belgeyle satılıyor. Almanya’daki Türkiyeli yatırımcıların karşılaştığı durum budur.",
+ "w_Netherlands_sim": "Aynı Avrupa belge kuralı geçerli: emir reddediliyor. Yukarıdaki Avrupa alternatifi bu belgeyle satılıyor.",
+ "w_Austria_sim": "Aynı Avrupa belge kuralı geçerli: emir reddediliyor. Yukarıdaki Avrupa alternatifi bu belgeyle satılıyor."
+})

@@ -643,3 +643,9 @@ T.update({
  'VGSH': ('Treasuries de um a três anos, o gêmeo barato do SHY.',
           'Tem títulos públicos curtos, então o preço quase não se mexe com os juros. É um passo além do caixa para dinheiro que pode ser necessário em um ou dois anos.'),
 })
+
+# 23 Dec 2026: neutral wording for funds whose European alternative does not track the very same index
+# (stock-data/etf_pages.py where(), _SAME_IDX)
+UI.update({
+ "w_Portugal_sim": "A regra europeia exige um documento de informações fundamentais numa língua oficial da UE antes de vender um produto empacotado a um investidor de retalho. As gestoras americanas não o produzem, então a ordem é recusada: em qualquer corretora, não só na sua. A alternativa europeia indicada acima é vendida com esse documento."
+})

@@ -638,3 +638,10 @@ T.update({
  'VGSH': ('US-Staatsanleihen mit einem bis drei Jahren, der günstige Zwilling von SHY.',
           'Hält kurze Staatsanleihen, der Kurs bewegt sich also kaum mit den Zinsen. Ein Schritt über Bargeld hinaus für Geld, das in ein oder zwei Jahren gebraucht werden könnte.'),
 })
+
+# 23 Dec 2026: neutral wording for funds whose European alternative does not track the very same index
+# (stock-data/etf_pages.py where(), _SAME_IDX)
+UI.update({
+ "priips_sim": "%(fund)s hat seinen Sitz in den USA. US-Fonds veröffentlichen nicht das Basisinformationsblatt, das die EU-Regeln (PRIIPs) vorschreiben, deshalb können Privatanleger in der EU, also auch in Deutschland und Österreich, ihn nicht kaufen: Die Order wird bei jedem Broker abgelehnt, ob Trade Republic, Scalable Capital, comdirect oder ING. In der Schweiz gilt diese EU-Regel nicht, und viele Broker wie Swissquote bieten US-ETFs an. Für Anleger in der EU ist das unten genannte europäische Gegenstück der übliche Weg.",
+ "w_Germany_sim": "Die EU-Regel (PRIIPs) verlangt ein Basisinformationsblatt auf Deutsch, bevor ein verpacktes Anlageprodukt an Privatanleger verkauft werden darf. US-Fondsgesellschaften erstellen es nicht, deshalb wird die Order abgelehnt, bei Trade Republic, Scalable Capital, comdirect, ING, flatex und jedem anderen Broker. Das oben genannte europäische Gegenstück hat dieses Dokument, ist an Xetra, Tradegate oder Lang & Schwarz handelbar und oft auch als Sparplan verfügbar."
+})

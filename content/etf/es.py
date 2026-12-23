@@ -674,3 +674,9 @@ T.update({
  'VGSH': ('Bonos del Tesoro a uno a tres años, el gemelo barato de SHY.',
           'Tiene bonos públicos cortos, así que su precio apenas se mueve con los tipos. Es un paso más allá de la liquidez para dinero que se puede necesitar en uno o dos años.'),
 })
+
+# 23 Dec 2026: neutral wording for funds whose European alternative does not track the very same index
+# (stock-data/etf_pages.py where(), _SAME_IDX)
+UI.update({
+ "w_Spain_sim": "La norma europea exige un documento de datos fundamentales en una lengua oficial de la UE antes de vender un producto empaquetado a un minorista. Las gestoras estadounidenses no lo elaboran, así que la orden se rechaza: con cualquier bróker, no solo con el tuyo. La alternativa europea que se indica arriba sí se vende con ese documento."
+})

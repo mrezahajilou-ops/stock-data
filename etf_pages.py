@@ -330,7 +330,7 @@ def sectors(sd, holds, p, labels=None):
 
 
 # US funds whose European alternative (etf_list.py, ucits=) tracks exactly the same index (checked 23 Dec 2026)
-_SAME_IDX = {'VOO', 'IVV', 'SPY', 'SPYM', 'QQQ', 'IEMG', 'RSP'}
+_SAME_IDX = {'VOO', 'IVV', 'SPY', 'SPYM', 'QQQ', 'IEMG', 'RSP', 'IWM', 'QUAL'}
 
 
 def _wkey(c, same, p):

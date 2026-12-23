@@ -144,7 +144,7 @@ ETFS = [
                   'share of the index is unprofitable, which is why it behaves very differently '
                   'from large-cap indices: it is more sensitive to interest rates and to the '
                   'domestic economy, and far more volatile.',
-         ucits=dict(ticker='IDP6 / RTWO', name='A UCITS ETF tracking the Russell 2000')),
+         ucits=dict(ticker='ZPRR / R2US', name='A UCITS ETF tracking the Russell 2000')),
     dict(t='IJH', name='iShares Core S&P Mid-Cap ETF', issuer='BlackRock', index='S&P MidCap 400',
          since=2000, cls='equity', focus='US mid cap',
          idea='The 400 mid-sized American companies that sit between the S&P 500 and small caps.',
@@ -199,7 +199,7 @@ ETFS = [
                   'debt to equity — and holds the best within each sector, so the fund does not '
                   'become an accidental sector bet. Quality has historically held up better than '
                   'the market in downturns and lagged in sharp recoveries.',
-         ucits=dict(ticker='IS3Q / QDVB', name='iShares Edge MSCI USA Quality Factor UCITS ETF')),
+         ucits=dict(ticker='QDVB / IUQA', name='iShares Edge MSCI USA Quality Factor UCITS ETF')),
     dict(t='MGK', name='Vanguard Mega Cap Growth ETF', issuer='Vanguard',
          index='CRSP US Mega Cap Growth', since=2007, cls='equity', focus='US mega cap growth',
          idea='Only the very largest American growth companies — the most concentrated way to own them.',

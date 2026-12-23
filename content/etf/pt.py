@@ -330,7 +330,7 @@ T = {
 UI.update({
     's_blocked': 'Não pode ser comprado',
     's_open': 'Pode ser comprado',
-    's_local': 'Pode ser comprado, e também é negociado localmente',
+    's_local': 'Pode ser comprado; os maiores ETFs também têm versão negociada na bolsa local',
     's_hard': 'Permitido, mas difícil na prática',
     's_sanctions': 'Inacessível',
     'c_Brazil': 'Brasil', 'c_Portugal': 'Portugal', 'c_United States': 'Estados Unidos',

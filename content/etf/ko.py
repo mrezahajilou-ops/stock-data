@@ -69,7 +69,7 @@ UI = dict(
             ['채권, 금, 가상자산', ['US investment grade bonds', 'international bonds', 'gold', 'bitcoin',
                               'US treasury bonds', 'US corporate bonds', 'high yield bonds',
                               'municipal bonds', 'silver', 'ether', 'emerging market bonds']]],
-    s_blocked='살 수 없음', s_open='살 수 있음', s_local='살 수 있음(같은 지수의 국내 상장 ETF도 있음)',
+    s_blocked='살 수 없음', s_open='살 수 있음', s_local='살 수 있음(주요 미국 지수를 따르는 국내 상장 ETF도 있음)',
     s_hard='허용되지만 실제로는 어려움', s_sanctions='이용 불가',
     **{'c_South Korea': '한국', 'c_United States': '미국',
        'w_South Korea': ('해외주식 계좌만 있으면 됩니다. 주요 증권사는 미국 ETF 수백 종을 실시간으로 거래하게 해 주고, '

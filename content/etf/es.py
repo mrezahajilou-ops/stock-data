@@ -338,7 +338,7 @@ T = {
 UI.update({
     's_blocked': 'No se puede comprar',
     's_open': 'Se puede comprar',
-    's_local': 'Se puede comprar, y además cotiza localmente',
+    's_local': 'Se puede comprar; los grandes ETF también cotizan en la bolsa local',
     's_hard': 'Permitido, pero difícil en la práctica',
     's_sanctions': 'No accesible',
     'c_Spain': 'España', 'c_Mexico': 'México', 'c_Argentina': 'Argentina', 'c_Chile': 'Chile',

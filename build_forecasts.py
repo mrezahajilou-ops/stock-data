@@ -127,6 +127,24 @@ FX = '''<style>
 </style>'''
 
 
+
+def fixed(est, t):
+    """The consensus for t with the fiscal years and annual figures as build.py corrected them (data/stocks
+    analyst, _est_fix in build.py, 23 Dec 2026): Yahoo can keep last year's end date on estimates that have
+    already rolled to the new fiscal year (Broadcom after its December report: fiscal 2027's EPS under
+    "year to Oct 2026")."""
+    s = dict(est[t])
+    for name in (t, t.replace('.', '-')):
+        try:
+            an = json.load(open(os.path.join(ROOT, 'data', 'stocks', name + '.json'), encoding='utf-8')).get('analyst') or {}
+        except Exception:
+            continue
+        if an.get('fy0') and an['fy0'] != s.get('fy0'):
+            s.update({k: an.get(k) for k in ('fy0', 'fy1', 'e0', 'e1', 'r0', 'r1')})
+        break
+    return s
+
+
 def main():
     est = (git_json(os.environ.get('EST_REF', 'origin/estimates'), 'est.json') or {}).get('est') or {}
     if not est:
@@ -139,7 +157,7 @@ def main():
     pages = []
     for x in rows:
         peers = [y for y in by_ind[x.get('industry') or x.get('sector')] if y['t'] != x['t']][:5]
-        pages.append(page(x, est[x['t']], peers))
+        pages.append(page(x, fixed(est, x['t']), peers))
     # hub
     tb = table(['#', 'شرکت', 'قیمت', 'میانگین قیمت هدف', 'فاصله', 'تعداد تحلیلگر'],
                [[fa(i + 1), '<a href="/pages/%s-forecast">%s</a>%s<span class="tk">%s</span>' % (e(x['t'].lower().replace('.', '-')), nm_html(x.get('fa'), x['en']), alt_html(x['t']), e(x['t'])),

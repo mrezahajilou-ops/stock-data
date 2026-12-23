@@ -2964,6 +2964,11 @@ def score(rec, mk, sector_pe):
     ev_ebitda = ev / ebitda if (ev and ebitda and ebitda > 0) else None
     if 'ebitda' in (t.get('mixed') or ()):
         ev_ebitda = None  # same reason as P/S above: the fallback annual EBITDA includes the sold business
+    _yev = ref.get("evebitda") if isinstance(ref.get("evebitda"), (int, float)) else None
+    if ev_ebitda and _yev and _yev > 0 and ev_ebitda > 60 and ev_ebitda > 5 * _yev:
+        # 23 Dec 2026: one-off charges inside operating income (Gilead's acquired research write-off: EBITDA $0.4B on $31B
+        # of revenue, EV/EBITDA 542.7 against 14.9 on the independent figure) - a multiple like that says nothing
+        ev_ebitda = None
     fcf_yield = fcf / mcap if (mcap and fcf is not None and not client_money) else None
     earn_yield = ni / mcap if (mcap and ni is not None) else None
 

@@ -1064,6 +1064,58 @@ def _basis_break(qr):
     return True
 
 
+
+def _restated_quarter(facts, tags, end, unit="USD"):
+    """(first reported, latest) value of the three-month period ending `end`, by filing date, from the first tag that
+    has the period in two or more filings."""
+    for tag in tags:
+        if ":" not in tag:
+            continue
+        ns, nm = tag.split(":", 1)
+        rows = [r for r in (((facts.get(ns, {}).get(nm) or {}).get("units", {}) or {}).get(unit) or [])
+                if r.get("start") and r.get("end") == end and r.get("val") is not None and r.get("filed")
+                and r.get("form") in ("10-Q", "10-K", "10-Q/A", "10-K/A") and 80 <= days(r["start"], r["end"]) <= 100]
+        if len(rows) >= 2:
+            rows.sort(key=lambda r: r["filed"])
+            return rows[0]["val"], rows[-1]["val"]
+    return None
+
+
+def _spinoff_break(qr, facts, tags):
+    """Spin-off or sale shown as discontinued operations (23 Dec 2026: Honeywell Aerospace, Aptiv EDS, IFF): the latest
+    10-Q restates its prior-year comparative quarter to the smaller continuing business while the quarters between
+    are still on the old, larger basis, so the four-quarter sum mixes the two (Honeywell 33.6B: three quarters with
+    Aerospace, one without; Aptiv 16.7B; IFF 9.2B). Pattern: the latest quarter and its comparative agree with each
+    other and with any newer-basis quarter between, at least one quarter between is 20% above them, and the filings
+    confirm it - the comparative quarter's latest value is more than 15% below the value first reported for it.
+    Then there is no trailing figure on one basis yet (the restated fourth quarter only comes with the next 10-K):
+    give none rather than a mixed one. The quarterly table keeps the values as reported."""
+    try:
+        ks = sorted(k for k, v in qr.items() if v is not None)
+        if len(ks) < 5:
+            return False
+        last, yago = qr[ks[-1]], qr[ks[-5]]
+        if not last or not yago or last <= 0 or yago <= 0 or not (300 <= days(ks[-5], ks[-1]) <= 380):
+            return False
+        if not 0.75 <= last / yago <= 1.33:
+            return False
+        mid = ks[-4:-1]
+        thr = 1.2 * max(last, yago)
+        old = [k for k in mid if qr[k] >= thr]
+        if not old or any(qr[k] <= 0 for k in mid):
+            return False
+        new = [last, yago] + [qr[k] for k in mid if k not in old]
+        if max(new) / min(new) > 1.35 or (len(old) > 1 and max(qr[k] for k in old) / min(qr[k] for k in old) > 1.35):
+            return False
+        rq = _restated_quarter(facts, tags, ks[-5])
+        if not rq or not rq[0] or rq[0] <= 0 or rq[1] >= 0.85 * rq[0]:
+            return False
+        log("spin-off basis break: no trailing revenue", ks[-5], rq[0], "->", rq[1])
+        return True
+    except Exception as e:
+        log("spin-off check failed", repr(e)[:80])
+        return False
+
 def build_company(cik, entry, facts):
     series, filed, hist = {}, {}, {}
     meta = {}
@@ -1405,6 +1457,7 @@ def build_company(cik, entry, facts):
         qr = dict(sorted(qr.items())[-12:])
         _kilo_fix(qr, rows)
         _mixed = _basis_break(qr)
+        _spin = (not _mixed) and _spinoff_break(qr, facts, list(dict.fromkeys(CONCEPTS["revenue"][1] + REV_TOTAL)))
         qn = quarterly(facts, CONCEPTS["net_income"][1])
         _qs = q_direct(facts, ["us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
                                "us-gaap:WeightedAverageNumberOfShareOutstandingBasicAndDiluted"], "shares")
@@ -1415,7 +1468,9 @@ def build_company(cik, entry, facts):
             qrows.append([k, qr.get(k), nearest(qn, k, 10) if qn else None])
         # trailing twelve months (what most sites use for P/E, P/S, P/FCF, EV/EBITDA)
         t_rev, e_rev = ttm(qr)
-        if t_rev is None and not _mixed:
+        if _spin:
+            t_rev, e_rev = None, None
+        if t_rev is None and not (_mixed or _spin):
             t_rev, e_rev = ttm_tags(facts, CONCEPTS["revenue"][1])
         t_ni, e_ni = ttm(qn)
         if t_ni is None:
@@ -1430,11 +1485,14 @@ def build_company(cik, entry, facts):
             if t_pt is not None:
                 t_op, e_op = t_pt + (t_ie or 0), e_pt
         t_da, e_da = ttm_tags(facts, CONCEPTS["da"][1])
-        t_rev, e_rev = newer_ytd((t_rev, e_rev), facts, CONCEPTS["revenue"][1])
+        if not _spin:
+            t_rev, e_rev = newer_ytd((t_rev, e_rev), facts, CONCEPTS["revenue"][1])
         t_ni, e_ni = newer_ytd((t_ni, e_ni), facts, CONCEPTS["net_income"][1])
         t_cfo, e_cfo = newer_ytd((t_cfo, e_cfo), facts, CONCEPTS["cfo"][1])
         t_cap, e_cap = newer_ytd((t_cap, e_cap), facts, CONCEPTS["capex"][1])
         t_op, e_op = newer_ytd((t_op, e_op), facts, CONCEPTS["op_income"][1])
+        if _spin:
+            t_op, e_op = None, None     # operating income is on the same two bases as revenue
         t_da, e_da = newer_ytd((t_da, e_da), facts, CONCEPTS["da"][1])
         t_div, e_div = newer_ytd(ttm_tags(facts, CONCEPTS["dividends"][1]), facts, CONCEPTS["dividends"][1])
         t_dps, e_dps = None, None
@@ -1468,8 +1526,8 @@ def build_company(cik, entry, facts):
                        "dps": t_dps}
             # every revenue tag's own trailing sum (one tag per window, never mixed per quarter); reconcile_per_share
             # picks the one the independent trailing revenue confirms when the per-quarter max mixed two definitions
-            for key, tags in (("rev_alts", list(dict.fromkeys(CONCEPTS["revenue"][1] + REV_TOTAL))),
-                              ("ni_alts", CONCEPTS["net_income"][1])):
+            for key, tags in ((("rev_alts", list(dict.fromkeys(CONCEPTS["revenue"][1] + REV_TOTAL))),) if not _spin else ()) + \
+                             (("ni_alts", CONCEPTS["net_income"][1]),):
                 alts = {}
                 for tg in tags:
                     if not tg.startswith("us-gaap:"):
@@ -1487,6 +1545,8 @@ def build_company(cik, entry, facts):
             for tk in ("gross_profit", "cogs", "rnd", "sbc", "buybacks", "interest_exp", "pretax_income", "tax"):
                 tv, te = newer_ytd(ttm_tags(facts, CONCEPTS[tk][1]), facts, CONCEPTS[tk][1])
                 ttm_rec[tk] = (abs(tv) if tk in ("buybacks",) else tv) if (tv is not None and same(te)) else None
+                if _spin and tk in ("gross_profit", "cogs", "rnd", "interest_exp", "pretax_income", "tax"):
+                    ttm_rec[tk] = None   # continuing-operations lines: same mixed bases as revenue
             if ttm_rec["gross_profit"] is None and ttm_rec["cogs"] is not None and ttm_rec["revenue"] is not None:
                 ttm_rec["gross_profit"] = ttm_rec["revenue"] - ttm_rec["cogs"]
             ttm_rec.pop("cogs", None)

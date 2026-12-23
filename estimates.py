@@ -131,7 +131,7 @@ def one(t):
             # reference values for the nightly data check (verify_all.py); not shown on the site
             o['ref'] = {k: v for k, v in {
                 'mcap': raw(sd.get('marketCap')), 'pe': raw(sd.get('trailingPE')), 'fpe': raw(sd.get('forwardPE')),
-                'ps': raw(sd.get('priceToSalesTrailing12Months')), 'divy': raw(sd.get('dividendYield')),
+                'ps': raw(sd.get('priceToSalesTrailing12Months')), 'divy': raw(sd.get('dividendYield')), 'divr': raw(sd.get('dividendRate')),
                 'pb': raw(ks.get('priceToBook')), 'evebitda': raw(ks.get('enterpriseToEbitda')), 'ev': raw(ks.get('enterpriseValue')),
                 'sh': raw(ks.get('sharesOutstanding')), 'rev': raw(fd.get('totalRevenue')), 'ebitda': raw(fd.get('ebitda')),
                 'fcf': raw(fd.get('freeCashflow')), 'cfo': raw(fd.get('operatingCashflow')), 'debt': raw(fd.get('totalDebt')),

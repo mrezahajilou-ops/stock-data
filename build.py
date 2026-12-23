@@ -2933,7 +2933,15 @@ def score(rec, mk, sector_pe):
     parts = [x for x in (value, future, past, health, capital) if x is not None]
     total = round(sum(parts) / len(parts), 1) if parts else None
     div_t = t.get("dividends") if t.get("dividends") is not None else last.get("dividends")
-    divy = div_yield(ref.get("divy"), t.get("dps"), price, div_t, mcap, bool(rec.get("foreign")))
+    ref_y = ref.get("divy")
+    # 23 Dec 2026: Yahoo's yield field is computed at an older price than ours (Microsoft 0.89% on 22 Dec, i.e. the
+    # declared $0.98 x 4 over about $440, against today's $458.91). Its forward annual rate (estimates.py "divr", which
+    # includes raises declared after the last filing) over today's price is the same measure, up to date.
+    if isinstance(ref.get("divr"), (int, float)) and ref["divr"] > 0 and price and not rec.get("foreign"):
+        _ry = ref["divr"] / price
+        if not ref_y or 0.5 <= _ry / ref_y <= 2.0:
+            ref_y = _ry
+    divy = div_yield(ref_y, t.get("dps"), price, div_t, mcap, bool(rec.get("foreign")))
     buyback_y = (last.get("buybacks") or 0) / mcap if mcap else None
     checks = {"value": [int(bool(c)) for c in v_checks] if v_checks else None,
               "future": [int(bool(c)) for c in f_checks], "past": [int(bool(c)) for c in p_checks],

@@ -3048,6 +3048,12 @@ def score(rec, mk, sector_pe):
               "buyback_yield": buyback_y, "shareholder_yield": (divy or 0) + (buyback_y or 0) if mcap else None,
               "ev": ev, "ev_ebitda": ev_ebitda, "fcf_yield": fcf_yield, "earnings_yield": earn_yield,
               "sector_pe": spe}
+    if rec.get("spin_pending"):
+        # the balance sheet, dividends and buybacks are also the pre-spin company's (Corteva: P/B 0.2, dividend yield 7.5%,
+        # shareholder yield 28.9% against the crop-protection price) - empty until a filing covers the company as it is now
+        for _k in ("pb", "div_yield", "buyback_yield", "shareholder_yield", "fcf_yield", "earnings_yield", "ev", "ev_ebitda"):
+            if _k in ratios:
+                ratios[_k] = None
     return scores, ratios, checks
 
 

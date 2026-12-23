@@ -1569,6 +1569,10 @@ def build_company(cik, entry, facts):
                        "dividends": abs(t_div) if same(e_div) else None,
                        "eps": t_eps if same(e_eps) else None,
                        "dps": t_dps}
+            if _spin:
+                # 23 Dec 2026: Yahoo's trailing sums carry the same two bases (Ziff Davis 1.42B, Certara 0.43B came back
+                # through the Yahoo fill), so these lines stay empty instead of being filled from Yahoo
+                ttm_rec["mixed"] = ["revenue", "gross_profit", "op_income", "rnd", "ebitda"]
             # every revenue tag's own trailing sum (one tag per window, never mixed per quarter); reconcile_per_share
             # picks the one the independent trailing revenue confirms when the per-quarter max mixed two definitions
             for key, tags in ((("rev_alts", list(dict.fromkeys(CONCEPTS["revenue"][1] + REV_TOTAL))),) if not _spin else ()) + \
@@ -2264,6 +2268,8 @@ def fill_from_yahoo(rec, e):
             for k in ("revenue", "net_income", "cfo", "capex", "fcf", "dividends", "shares_diluted", "eps", "gross_profit", "op_income", "rnd", "ebitda"):
                 if k == "dividends" and last.get("dividends") == 0:
                     continue   # Yahoo's dividends-paid line also counts payouts to minority partners (Intel: Mobileye/fab JVs) - not a dividend to shareholders
+                if k in (t.get("mixed") or ()):
+                    continue   # left empty on purpose: a sold business makes the trailing sum mix two bases (_spinoff_break/_derived_mix)
                 if t.get(k) is None and yt.get(k) is not None and (k != "revenue" or not rev0 or 0.3 < yt[k] / rev0 < 5.0):
                     t[k] = yt[k]
                     t.setdefault("filled", []).append(k)

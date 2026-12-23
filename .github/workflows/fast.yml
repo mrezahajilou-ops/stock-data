@@ -73,7 +73,14 @@ jobs:
           git add -A data
           git commit -m "data: fast lane $(date -u +%FT%H:%MZ)" || echo "no changes"
           for i in 1 2 3 4 5; do
-            git pull --rebase -X theirs -q origin main || { git rebase --abort 2>/dev/null; sleep $((i*5)); continue; }
+            if ! git pull --rebase -X theirs -q origin main; then
+              # 23 Dec 2026: a run queued behind another starts from the commit it was dispatched on, so a file this full
+              # rebuild removes (or brings back) can clash with the newer data commit (modify/delete), which -X theirs does
+              # not settle. The rebuild is the complete data set, so its removal or its file stands.
+              git status --porcelain | awk '$1=="UD"{print $2}' | xargs -r git rm -q --
+              git status --porcelain | awk '$1=="DU"||$1=="AU"||$1=="UA"{print $2}' | xargs -r git add --
+              GIT_EDITOR=true git rebase --continue || { git rebase --abort 2>/dev/null; sleep $((i*5)); continue; }
+            fi
             git push && exit 0
             sleep $((i*5))
           done

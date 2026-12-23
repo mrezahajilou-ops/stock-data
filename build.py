@@ -156,17 +156,30 @@ CONCEPTS = {
                          "us-gaap:LongTermNotesPayable", "us-gaap:SeniorLongTermNotes", "us-gaap:ConvertibleDebtNoncurrent",
                          "us-gaap:UnsecuredLongTermDebt", "us-gaap:SecuredLongTermDebt", "us-gaap:OtherLongTermDebtNoncurrent",
                          "us-gaap:LongTermLineOfCredit", "ifrs-full:LongtermBorrowings",
-                         "ifrs-full:NoncurrentPortionOfNoncurrentBorrowings"]),
+                         "ifrs-full:NoncurrentPortionOfNoncurrentBorrowings",
+                         # 23 Dec 2026, from tag_diag.json "_debt_tags" (companies whose latest year had no debt figure):
+                         "us-gaap:LongTermLoansPayable", "us-gaap:ConvertibleLongTermNotesPayable", "us-gaap:OtherLongTermNotesPayable",
+                         "us-gaap:OtherLoansPayableLongTerm", "us-gaap:ConvertibleSubordinatedDebtNoncurrent"]),
     # total debt tags (already include the current portion)
     "debt_total": ("inst", ["us-gaap:DebtLongtermAndShorttermCombinedAmount",
                             "us-gaap:LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities", "us-gaap:LongTermDebt",
                             "ifrs-full:Borrowings", "ifrs-full:NoncurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings",
                             "us-gaap:SeniorNotes", "us-gaap:NotesPayable", "us-gaap:ConvertibleNotesPayable",
-                            "us-gaap:DebtInstrumentCarryingAmount"]),
+                            "us-gaap:DebtInstrumentCarryingAmount",
+                            # 23 Dec 2026 (tag_diag "_debt_tags"): totals only - partial lines such as SecuredDebt or
+                            # UnsecuredDebt alone would understate debt when the company has both
+                            "us-gaap:LoansPayable", "us-gaap:NotesAndLoansPayable", "us-gaap:ConvertibleDebt", "us-gaap:LineOfCredit",
+                            "us-gaap:LoansPayableToBank", "us-gaap:OtherLongTermDebt"]),
     "debt_st": ("inst", ["us-gaap:LongTermDebtCurrent", "us-gaap:DebtCurrent", "us-gaap:ShortTermBorrowings",
                          "us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent", "ifrs-full:ShorttermBorrowings",
                          "ifrs-full:CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings", "us-gaap:CommercialPaper",
-                         "us-gaap:NotesPayableCurrent", "us-gaap:ConvertibleNotesPayableCurrent", "us-gaap:LinesOfCreditCurrent"]),
+                         "us-gaap:NotesPayableCurrent", "us-gaap:ConvertibleNotesPayableCurrent", "us-gaap:LinesOfCreditCurrent",
+                         # 23 Dec 2026 (tag_diag "_debt_tags")
+                         "us-gaap:LoansPayableCurrent", "us-gaap:ConvertibleDebtCurrent", "us-gaap:NotesAndLoansPayableCurrent",
+                         "us-gaap:ShortTermBankLoansAndNotesPayable", "us-gaap:LoansPayableToBankCurrent", "us-gaap:NotesPayableToBankCurrent",
+                         "us-gaap:OtherNotesPayableCurrent", "us-gaap:OtherLoansPayableCurrent", "us-gaap:NotesPayableRelatedPartiesClassifiedCurrent",
+                         "us-gaap:ShortTermNonBankLoansAndNotesPayable", "us-gaap:OtherShortTermBorrowings", "us-gaap:ConvertibleSubordinatedDebtCurrent",
+                         "ifrs-full:CurrentPortionOfLongtermBorrowings"]),
     "goodwill": ("inst", ["us-gaap:Goodwill", "ifrs-full:Goodwill"]),
     "intangibles": ("inst", ["us-gaap:IntangibleAssetsNetExcludingGoodwill",
                              "ifrs-full:IntangibleAssetsOtherThanGoodwill"]),
@@ -3485,7 +3498,8 @@ def _debt_diag(t, rec, facts):
                 if not re.search(r"Debt|Borrowing|NotesPayable|LoansPayable|LineOfCredit|CommercialPaper|Debenture|SeniorNotes|ConvertibleNotes", name):
                     continue
                 if re.search(r"Securit|Investment|Receivable|Proceeds|Repayment|Payment|Issuance|Interest|Amortiz|Extinguish|Gain|Loss|Expense"
-                             r"|FairValue|Maturit|Weighted|Rate|Covenant|Percent|Increase|Decrease|Number|Discount|Premium|Cost|Fee|Available|Capacity", name):
+                             r"|FairValue|Maturit|Weighted|Rate|Covenant|Percent|Increase|Decrease|Number|Discount|Premium|Cost|Fee|Available|Capacity"
+                             r"|Held|Undrawn|Undiscounted|Provision|Doubtful|BadDebt|Reserve|Collateral|FaceAmount|ConversionPrice|Repurchase|NetDebt", name):
                     continue
                 for u, arr in (c.get("units") or {}).items():
                     if any(x.get("end") == end and not x.get("start") and x.get("val")

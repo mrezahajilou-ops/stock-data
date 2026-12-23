@@ -5,7 +5,7 @@ Public market data -> orphan branch `bench` (bench/bench.json: {"SPY": [[date, c
 Source: Nasdaq's historical API, with Yahoo's chart API as fallback. Since 18 Dec 2026 the Nasdaq API no longer answers
 GitHub runners (every call runs into its timeout), so the benchmark history stopped updating; Yahoo gives the same daily
 closes (split-adjusted, not dividend-adjusted)."""
-import json, os, datetime as dt, urllib.request
+import json, os, time, datetime as dt, urllib.request, urllib.error
 
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'
 HDR = {'User-Agent': UA, 'Accept': 'application/json, text/plain, */*', 'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'}
@@ -27,10 +27,21 @@ def nasdaq(sym):
 def yahoo(sym):
     p1 = int(dt.datetime(2025, 1, 1, tzinfo=dt.timezone.utc).timestamp())
     p2 = int(dt.datetime.now(dt.timezone.utc).timestamp())
-    url = ('https://query2.finance.yahoo.com/v8/finance/chart/%s?period1=%d&period2=%d&interval=1d&includeAdjustedClose=false'
-           % (sym, p1, p2))
-    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/json'}), timeout=60) as r:
-        res = ((json.loads(r.read()).get('chart') or {}).get('result') or [None])[0] or {}
+    res, err = None, None
+    # Yahoo answers 429 for a while after a big run from the same runner pool (prices.yml): retry on both hosts
+    for attempt, host in enumerate(['query2', 'query1', 'query2', 'query1']):
+        url = ('https://%s.finance.yahoo.com/v8/finance/chart/%s?period1=%d&period2=%d&interval=1d&includeAdjustedClose=false'
+               % (host, sym, p1, p2))
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/json'}), timeout=60) as r:
+                res = ((json.loads(r.read()).get('chart') or {}).get('result') or [None])[0] or {}
+            break
+        except urllib.error.HTTPError as e:
+            err = e
+            print(sym, host, 'HTTP', e.code)
+            time.sleep(20 * (attempt + 1))
+    if res is None:
+        raise err
     ts = res.get('timestamp') or []
     q = (((res.get('indicators') or {}).get('quote') or [{}])[0])
     out = [[dt.datetime.utcfromtimestamp(a).date().isoformat(), round(float(c), 4)]

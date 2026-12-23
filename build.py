@@ -2378,8 +2378,7 @@ def fill_from_yahoo(rec, e):
     # 23 Dec 2026: an incomplete debt tag in the newest 10-Q. American Assets Trust showed $92M of debt against $1.72B a
     # quarter earlier (Yahoo: $1.71B), Oracle $52B against $160B, Equity LifeStyle $138M against $3.37B, so pages said
     # "more cash than debt", enterprise values and fair values were far off. Debt cannot halve while total liabilities
-    # and equity stay where they were; then take Yahoo's total debt for the same quarter, or else none (the page falls
-    # back to the last annual balance sheet). Real paydowns (Rocket Lab's converted notes) lower liabilities or raise equity.
+    # and equity stay where they were; then take Yahoo's total debt for the same quarter, or else the last annual one. Real paydowns (Rocket Lab's converted notes) lower liabilities or raise equity.
     if sb and sb.get("src") != "yahoo" and sb.get("debt") is not None:
         _ld, _ll, _bl = last.get("debt"), last.get("liabilities"), sb.get("liabilities")
         _bd, _be, _le = sb["debt"], sb.get("equity"), last.get("equity")
@@ -2389,7 +2388,8 @@ def fill_from_yahoo(rec, e):
             if _dd and _yd and sb.get("end") and abs(days(sb["end"], _dd)) <= 10 and _yd <= _bl:
                 sb["debt"], sb["debt_src"] = _yd, "yahoo"
             else:
-                sb["debt"] = None
+                # the last annual figure, written here so that every reader (EV, DCF, the page texts) uses the same one
+                sb["debt"], sb["debt_src"] = _ld, "annual"
     if sb and sb.get("src") != "yahoo":
         # SEC balance sheet with gaps: REITs and other co-registrants (UE, HIW) tag debt with entity-specific
         # concepts and sometimes stop tagging plain StockholdersEquity, leaving debt=None and a quarters-old

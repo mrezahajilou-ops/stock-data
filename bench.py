@@ -10,6 +10,7 @@ import json, os, time, datetime as dt, urllib.request, urllib.error
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'
 HDR = {'User-Agent': UA, 'Accept': 'application/json, text/plain, */*', 'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'}
 START = '2025-01-01'
+YUA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'
 
 
 def nasdaq(sym):
@@ -25,15 +26,14 @@ def nasdaq(sym):
 
 
 def yahoo(sym):
-    p1 = int(dt.datetime(2025, 1, 1, tzinfo=dt.timezone.utc).timestamp())
-    p2 = int(dt.datetime.now(dt.timezone.utc).timestamp())
     res, err = None, None
     # Yahoo answers 429 for a while after a big run from the same runner pool (prices.yml): retry on both hosts
     for attempt, host in enumerate(['query2', 'query1', 'query2', 'query1']):
-        url = ('https://%s.finance.yahoo.com/v8/finance/chart/%s?period1=%d&period2=%d&interval=1d&includeAdjustedClose=false'
-               % (host, sym, p1, p2))
+        # same request as prices.py's yahoo(), which Yahoo answers for ~6,000 tickers a run (a Linux UA and period1/period2
+        # got HTTP 429 on every try on 23 Dec 2026)
+        url = ('https://%s.finance.yahoo.com/v8/finance/chart/%s?range=2y&interval=1d&includeAdjustedClose=false' % (host, sym))
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/json'}), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={'Accept': 'application/json', 'User-Agent': YUA}), timeout=60) as r:
                 res = ((json.loads(r.read()).get('chart') or {}).get('result') or [None])[0] or {}
             break
         except urllib.error.HTTPError as e:

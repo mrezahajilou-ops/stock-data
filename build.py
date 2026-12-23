@@ -3439,6 +3439,7 @@ def write_related(recs, market, screener, ci):
 
 
 TAG_DIAG = {}
+DEBT_DIAG = {}   # debt-like balance-sheet tag -> tickers whose latest annual row has no debt figure (see _debt_diag)
 
 
 def _tag_diag(t, rec, facts):
@@ -3450,7 +3451,7 @@ def _tag_diag(t, rec, facts):
     if not need:
         return
     out = {}
-    for ns, concepts in (facts.get("facts") or {}).items():
+    for ns, concepts in ((facts.get("facts") if isinstance(facts.get("facts"), dict) else facts) or {}).items():   # build passes doc["facts"]
         if ns == "dei":
             continue
         for name, c in concepts.items():
@@ -3464,8 +3465,35 @@ def _tag_diag(t, rec, facts):
                             best = (x["end"], x.get("val"), u)
             if best:
                 out[ns + ":" + name] = best
-    TAG_DIAG[t] = {"missing": need, "fy": L.get("fy"), "candidates": dict(sorted(out.items())[:40])}
+    TAG_DIAG[t] = {"missing": need, "fy": L.get("fy"), "candidates": dict(sorted(out.items())[:20])}
 
+
+def _debt_diag(t, rec, facts):
+    """23 Dec 2026: about 9,100 annual rows in about 3,300 companies have no debt figure. For a company whose latest
+    annual row has none (and does report liabilities), record the balance-sheet concepts its annual report carries at
+    that year end whose names look like borrowings, so the tags that are really missing from CONCEPTS["debt_*"] can be
+    added with evidence: tag_diag.json key "_debt_tags" (tag -> count and example tickers). Diagnostics only."""
+    try:
+        L = rec["annual"][-1]
+        if L.get("debt") is not None or not L.get("fy_end") or not L.get("liabilities"):
+            return
+        end = L["fy_end"]
+        for ns, concepts in ((facts.get("facts") if isinstance(facts.get("facts"), dict) else facts) or {}).items():   # build passes doc["facts"]
+            if ns in ("dei", "srt"):
+                continue
+            for name, c in concepts.items():
+                if not re.search(r"Debt|Borrowing|NotesPayable|LoansPayable|LineOfCredit|CommercialPaper|Debenture|SeniorNotes|ConvertibleNotes", name):
+                    continue
+                if re.search(r"Securit|Investment|Receivable|Proceeds|Repayment|Payment|Issuance|Interest|Amortiz|Extinguish|Gain|Loss|Expense"
+                             r"|FairValue|Maturit|Weighted|Rate|Covenant|Percent|Increase|Decrease|Number|Discount|Premium|Cost|Fee|Available|Capacity", name):
+                    continue
+                for u, arr in (c.get("units") or {}).items():
+                    if any(x.get("end") == end and not x.get("start") and x.get("val")
+                           and x.get("form") in ("10-K", "10-K/A", "20-F", "20-F/A", "40-F", "40-F/A") for x in arr):
+                        DEBT_DIAG.setdefault(ns + ":" + name, []).append(t)
+                        break
+    except Exception as e:
+        log("debt diag failed", t, repr(e)[:80])
 
 def main():
     os.makedirs(os.path.join(OUT, "stocks"), exist_ok=True)
@@ -3540,6 +3568,7 @@ def main():
                 rec = build_company(cik, entry, facts)
                 if rec and rec.get("annual"):
                     _tag_diag(entry["ticker"], rec, facts)
+                    _debt_diag(entry["ticker"], rec, facts)
             except Exception as e:
                 log("build error", entry["ticker"], repr(e)[:200])
                 why[entry["ticker"]] = "error: " + repr(e)[:120]
@@ -3629,6 +3658,8 @@ def main():
     log("new listings (quarterly only):", sorted(keep))
     log("large companies missing:", len(miss), [(m["t"], m["why"]) for m in miss[:30]])
     finish(recs, market)
+    TAG_DIAG["_debt_tags"] = {k: {"n": len(v), "ex": sorted(set(v))[:8]}
+                              for k, v in sorted(DEBT_DIAG.items(), key=lambda kv: -len(kv[1]))[:80]}
     with open(os.path.join(OUT, "tag_diag.json"), "w") as f:
         json.dump(TAG_DIAG, f, indent=0, sort_keys=True)
     with open(os.path.join(OUT, "meta.json"), "w") as f:

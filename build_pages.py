@@ -276,6 +276,12 @@ def page(d, related):
         'hist': hist, 'related': related,
     }
     ab = about(t)
+    try:   # 23 Dec 2026: the questions people search, answered with this company's numbers (qa_fa below)
+        q_ = qa_fa(d, label, ab)
+        if q_:
+            data['qa'] = q_
+    except Exception as ex:
+        print('qa_fa: skip', t, ex)
     if ab:
         data['about'] = ab
         # the meta description leads with what the company does (what searchers ask first), then the numbers
@@ -288,6 +294,122 @@ def page(d, related):
     if tot is not None:
         fields['score_total'] = str(tot)
     return {'handle': t.lower(), 'fields': fields}
+
+
+def qa_fa(d, label, ab):
+    """پرسش‌های سهام آنالیز برای هر سهم، از جمله شرکت‌های کوچک (۲۳ دسامبر ۲۰۲۶): درآمد سالانه، سود هر سهم، رشد،
+    منبع درآمد، سودده بودن، گزارش بعدی، پیش‌بینی تحلیلگران و تعداد سهام. عددها از stock-data/tools/narr_facts.py
+    (qa_facts) می‌آیند؛ انتخاب، ترتیب و متن پرسش‌ها مال همین سایت است."""
+    if os.path.join(ROOT, 'tools') not in _sys.path:
+        _sys.path.append(os.path.join(ROOT, 'tools'))
+    import narr_facts as _NF
+    F = _NF.facts(d, qa=(None, None))
+    Q = F.get('qa') or {}
+    lb = iso(label)
+    A = {}
+
+    def dl(v):   # dollars per share, Persian digits
+        return fa('%.2f' % abs(v)) + ' دلار'
+
+    def sdl(v):
+        return ('منفی ' if v < 0 else '') + dl(v)
+
+    def sm(y, end):
+        return ('سال مالی %s' % fa(y)) if str(end or '')[5:7] == '12' else ('سال مالی منتهی به %s' % _d_fa(end))
+
+    def sp(v, d_=1):
+        return ('+' if v >= 0 else '−') + pct(abs(v), d_)
+
+    def cnt(v):
+        return (fa('%.2f' % (v / 1e9)) + ' میلیارد') if v >= 1e9 else (fa('%.1f' % (v / 1e6)) + ' میلیون')
+
+    rv = Q.get('rev_fy') or []
+    if Q.get('rev_ok') and rv:
+        y, end, r1 = rv[-1][0], rv[-1][1], rv[-1][2]
+        a = 'درآمد شرکت در %s به %s رسید' % (sm(y, end), big_fa(r1))
+        if len(rv) == 2 and rv[0][2]:
+            ch = r1 / rv[0][2] - 1
+            a += '؛ یعنی %s %s نسبت به %s (%s)' % (pct(abs(ch), 1), 'رشد' if ch >= 0 else 'کاهش', sm(rv[0][0], rv[0][1]), big_fa(rv[0][2]))
+        a += '.'
+        if F.get('period') == 'ttm' and F.get('rev') and str(F.get('period_end') or '') > str(end or ''):
+            a += ' در ۱۲ ماه منتهی به %s درآمد %s بوده است.' % (_d_fa(F['period_end']), big_fa(F['rev']))
+        A['rev'] = ('درآمد سالانه‌ی %s چقدر است؟' % lb, a)
+    fe = Q.get('eps_fy') or []
+    if Q.get('eps_ttm') is not None or fe:
+        a, v = [], Q.get('eps_ttm')
+        same = bool(fe) and str(fe[-1][1]) == str(Q.get('eps_ttm_end'))
+        if v is not None and not same:
+            a.append(('در ۱۲ ماه منتهی به %s، سود رقیق‌شده‌ی هر سهم %s بوده است.' % (_d_fa(Q['eps_ttm_end']), dl(v))) if v >= 0 else
+                     ('در ۱۲ ماه منتهی به %s، شرکت به ازای هر سهم %s زیان داده است.' % (_d_fa(Q['eps_ttm_end']), dl(v))))
+        if len(fe) == 2:
+            a.append('در %s، سود هر سهم %s بود، در برابر %s در %s.' % (sm(fe[1][0], fe[1][1]), sdl(fe[1][2]), sdl(fe[0][2]), sm(fe[0][0], fe[0][1])))
+        elif fe:
+            a.append('در %s، سود هر سهم %s بود.' % (sm(fe[0][0], fe[0][1]), sdl(fe[0][2])))
+        if Q.get('eps_q'):
+            a.append(('در آخرین فصل (منتهی به %s) این عدد %s بود%s.' if Q.get('eps_q_latest') else 'در فصل منتهی به %s این عدد %s بود%s.') % (
+                _d_fa(Q['eps_q'][0]), sdl(Q['eps_q'][1]), ('، در برابر %s در همان فصل سال قبل' % sdl(Q['eps_q0'][1])) if Q.get('eps_q0') else ''))
+        if Q.get('ttm_one_off'):
+            a.append('سود ۱۲ ماهه به یک فصل قبلی تکیه دارد و هر سه فصل اخیر با زیان بسته شده‌اند.')
+        if a:
+            A['eps'] = ('سود هر سهم (%s) %s چقدر است؟' % (iso('EPS'), lb), ' '.join(a))
+    g, gf, lq = Q.get('g1'), Q.get('gfy'), Q.get('lq') or {}
+    if g is not None or gf is not None or lq.get('g') is not None:
+        a, x = [], g if g is not None else gf
+        if x is not None:
+            a.append(('بله. ' if x >= 0.03 else 'تقریباً نه. ' if x >= -0.01 else 'نه. ') + (
+                ('درآمد ۱۲ ماه اخیر %s %s از ۱۲ ماه قبل از آن است.' % (pct(abs(g), 1), 'بیشتر' if g >= 0 else 'کمتر')) if g is not None else
+                ('درآمد %s %s %s از سال قبل بود.' % (sm(rv[-1][0], rv[-1][1]), pct(abs(gf), 1), 'بیشتر' if gf >= 0 else 'کمتر'))))
+        if lq.get('g') is not None:
+            a.append('در فصل منتهی به %s درآمد %s بود؛ %s نسبت به همان فصل سال قبل.' % (_d_fa(lq['end']), big_fa(lq['rev']), sp(lq['g'])))
+        if Q.get('g3') is not None:
+            a.append('میانگین رشد سه سال مالی اخیر %s در سال است.' % sp(Q['g3']))
+        A['growth'] = ('آیا درآمد %s رشد می‌کند؟' % lb, ' '.join(a))
+    rows = [m for m in ((ab or {}).get('money') or []) if m.get('s') and m.get('h') and not re.search(r'[0-9۰-۹].*(دلار|میلیون|میلیارد)', m.get('w') or '')]
+    if rows:
+        A['money'] = ('%s از کجا پول درمی‌آورد؟' % lb, 'ترکیب کسب‌وکار شرکت: %s.' % '؛ '.join(
+            ('%s (%s): %s' % (m['s'], m['w'], m['h'].rstrip('.'))) if m.get('w') and m['w'] not in m['s'] else ('%s: %s' % (m['s'], m['h'].rstrip('.'))) for m in rows[:4]))
+    if F.get('ni') is not None:
+        if Q.get('ttm_one_off'):
+            a = 'فقط روی کاغذ: ۱۲ ماه اخیر %s سود نشان می‌دهد، اما این سود از یک فصل قبلی آمده و هر سه فصل اخیر با زیان بسته شده‌اند.' % big_fa(F['ni'])
+        elif F['ni'] >= 0 and F.get('nm') is not None:
+            a = 'بله؛ حاشیه‌ی سود خالص در دوره‌ی اخیر %s بوده است' % pct(F['nm'], 1)
+        elif F['ni'] >= 0:
+            a = 'بله؛ سود خالص دوره‌ی اخیر %s بوده است' % big_fa(F['ni'])
+        else:
+            a = 'نه؛ شرکت در دوره‌ی اخیر %s زیان داده است' % big_fa(-F['ni'])
+        if not Q.get('ttm_one_off'):
+            if F.get('profit_years') is not None and F.get('years'):
+                a += ('؛ در %s سال از %s سالی که دنبال می‌کنیم سودده بوده است.' % (fa(F['profit_years']), fa(F['years']))) if F['profit_years'] else \
+                     ('؛ در هیچ‌کدام از %s سالی که دنبال می‌کنیم سودده نبوده است.' % fa(F['years']))
+            else:
+                a += '.'
+        A['profit'] = ('آیا %s سودده است؟' % lb, a)
+    if Q.get('next'):
+        A['next'] = ('گزارش مالی بعدی %s کی منتشر می‌شود؟' % lb, ('طبق تقویم گزارش‌ها، %s.' % _d_fa(Q['next'])) if Q.get('next_exact') else
+                     ('حدود %s، بر اساس روال همیشگی شرکت؛ تاریخ هنوز قطعی نشده است.' % _d_fa(Q['next'])))
+    elif Q.get('last_annual'):
+        A['next'] = ('گزارش مالی بعدی %s کی منتشر می‌شود؟' % lb, 'گزارش بعدی، گزارش سالانه است و هنوز تاریخی برایش اعلام نشده. سال گذشته شرکت گزارش سالانه‌ی سال مالی %s را در %s به کمیسیون بورس آمریکا (%s) تحویل داد.' % (
+                     fa(Q['last_annual'][0]), _d_fa(Q['last_annual'][1]), iso('SEC')))
+    es = Q.get('est')
+    if es:
+        bits = []
+        if es.get('e0') is not None:
+            bits.append(('سود %s به ازای هر سهم' % dl(es['e0'])) if es['e0'] >= 0 else ('زیان %s به ازای هر سهم' % dl(es['e0'])))
+        if es.get('r0') and es['r0'] >= 1e6:
+            bits.append('درآمد %s' % big_fa(es['r0']))
+        if bits:
+            a = 'برای سال مالی منتهی به %s، میانگین پیش‌بینی %s تحلیلگر در داده‌های ما %s است.' % (_d_fa(es['fy0']), fa(es['n']), ' و '.join(bits))
+            if es.get('e1') is not None and es.get('fy1'):
+                a += ' برای سال بعد از آن، میانگین پیش‌بینی %s به ازای هر سهم است.' % sdl(es['e1'])
+            a += ' تحلیلگران معمولاً عددهای تعدیل‌شده را پیش‌بینی می‌کنند که ممکن است با نتایج رسمی فرق داشته باشد.'
+            A['est'] = ('تحلیلگران برای %s چه پیش‌بینی می‌کنند؟' % lb, a)
+    if Q.get('shares') and F.get('price') and F.get('mcap'):
+        a = 'حدود %s سهم؛ با قیمت %s برای هر سهم، ارزش بازار شرکت %s می‌شود.' % (cnt(Q['shares']), dl(F['price']), big_fa(F['mcap']))
+        if Q.get('sh3') is not None and abs(Q['sh3']) >= 0.03:
+            a += ' تعداد سهام رقیق‌شده نسبت به سه سال مالی پیش %s %s یافته است%s.' % (pct(abs(Q['sh3'])), 'افزایش' if Q['sh3'] > 0 else 'کاهش',
+                                                                                    '، یعنی سهم هر سهامدار کوچک‌تر شده' if Q['sh3'] > 0 else '، به لطف بازخرید سهام')
+        A['shares'] = ('%s چند سهم دارد؟' % lb, a)
+    return [{'q': q, 'a': a} for q, a in (A[k] for k in ('rev', 'eps', 'growth', 'money', 'profit', 'next', 'est', 'shares') if k in A)]
 
 
 # ---- recent listings without a first annual report (22 Dec 2026) ----

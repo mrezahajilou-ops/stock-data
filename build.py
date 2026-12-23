@@ -736,7 +736,8 @@ def ytd_tags(facts, tags, unit="USD"):
 
 def newer_ytd(cur, facts, tags, unit="USD"):
     """Keep the quarterly TTM unless it is missing or stale next to the YTD-based one (irregular quarters after a
-    fiscal-year change, e.g. FedEx's four-month transition period, break the four-consecutive-quarters rule)."""
+    fiscal-year change, e.g. FedEx's four-month transition period, break the four-consecutive-quarters rule;
+    ttm_ytd itself gives nothing while the YTD window mixes the old and the new calendar)."""
     v, e = cur
     yv, ye = ytd_tags(facts, tags, unit)
     if yv is not None and (e is None or days(e, ye) > 20):
@@ -785,6 +786,18 @@ def ttm_ytd(facts, tag, unit="USD"):
         return None, None
     fy = [k for k in D if 350 <= days(*k) <= 380 and 0 <= days(k[1], ytd[0]) <= 12]
     if not fy:
+        return None, None
+    # 23 Dec 2026: fiscal-year change (FedEx moved from May to December years on 1 Jun 2026). Its first 10-Q on the
+    # new calendar reports the four months Jun-Sep 2026, while the full year is the old May year with FedEx Freight
+    # still in it and the prior-year comparative is a recast Jun-Sep 2025. Full year + YTD - prior YTD then mixes two
+    # calendars and two bases (FedEx: net income 8.6B against 4.4B for the year, a P/E of 8.5). The year's own 10-Qs,
+    # filed before its 10-K, show the year-to-date lengths of the old calendar (3/6/9 months; 16/28/40 weeks at
+    # Kroger, 12/24/36 at Costco). A window that matches none of them and is no 3, 6 or 9 month window either
+    # (FedEx: 4 months) gives no figure; the full year and the independent trailing figures stay the basis until
+    # four quarters on the new calendar exist.
+    _f10k = first.get(fy[0], (None, ""))[1]
+    _old_l = [days(*k) for k, (_v, _f) in first.items() if k[0] == fy[0][0] and 80 <= days(*k) <= 300 and _f and _f10k and _f < _f10k]
+    if _old_l and min(abs(L - x) for x in (91, 182, 273)) > 25 and not any(abs(x - L) <= 20 for x in _old_l):
         return None, None
     prior = [k for k in D if abs(days(k[1], end) - 365) <= 12 and abs(days(*k) - L) <= 12 and k[0] == fy[0][0]]
     pv = D[prior[0]][0] if prior else None

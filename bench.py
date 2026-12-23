@@ -1,16 +1,21 @@
 #!/usr/bin/env python3
 """Daily closes of the benchmarks (SPY, QQQ) since 2025-01-01, for the portfolio chart.
-Public market data -> orphan branch `bench` (bench/bench.json: {"SPY": [[date, close], ...], ...})."""
+Public market data -> orphan branch `bench` (bench/bench.json: {"SPY": [[date, close], ...], ...}).
+
+Source: Nasdaq's historical API, with Yahoo's chart API as fallback. Since 18 Dec 2026 the Nasdaq API no longer answers
+GitHub runners (every call runs into its timeout), so the benchmark history stopped updating; Yahoo gives the same daily
+closes (split-adjusted, not dividend-adjusted)."""
 import json, os, datetime as dt, urllib.request
 
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'
 HDR = {'User-Agent': UA, 'Accept': 'application/json, text/plain, */*', 'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'}
+START = '2025-01-01'
 
 
-def hist(sym):
+def nasdaq(sym):
     to = dt.date.today().isoformat()
-    url = ('https://api.nasdaq.com/api/quote/%s/historical?assetclass=etf&fromdate=2025-01-01&todate=%s&limit=9999' % (sym, to))
-    with urllib.request.urlopen(urllib.request.Request(url, headers=HDR), timeout=60) as r:
+    url = ('https://api.nasdaq.com/api/quote/%s/historical?assetclass=etf&fromdate=%s&todate=%s&limit=9999' % (sym, START, to))
+    with urllib.request.urlopen(urllib.request.Request(url, headers=HDR), timeout=25) as r:
         rows = (((json.loads(r.read()).get('data') or {}).get('tradesTable') or {}).get('rows')) or []
     out = []
     for x in rows:
@@ -19,9 +24,49 @@ def hist(sym):
     return sorted(out)
 
 
+def yahoo(sym):
+    p1 = int(dt.datetime(2025, 1, 1, tzinfo=dt.timezone.utc).timestamp())
+    p2 = int(dt.datetime.now(dt.timezone.utc).timestamp())
+    url = ('https://query2.finance.yahoo.com/v8/finance/chart/%s?period1=%d&period2=%d&interval=1d&includeAdjustedClose=false'
+           % (sym, p1, p2))
+    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/json'}), timeout=60) as r:
+        res = ((json.loads(r.read()).get('chart') or {}).get('result') or [None])[0] or {}
+    ts = res.get('timestamp') or []
+    q = (((res.get('indicators') or {}).get('quote') or [{}])[0])
+    out = [[dt.datetime.utcfromtimestamp(a).date().isoformat(), round(float(c), 4)]
+           for a, c in zip(ts, q.get('close') or []) if c is not None]
+    out = sorted(x for x in out if x[0] >= START)
+    # the newest bar's close can stay null for hours after the session (23 Dec 2026); once the regular session is over,
+    # meta.regularMarketPrice is that day's close (same rule as prices.py)
+    m = res.get('meta') or {}
+    p, rt = m.get('regularMarketPrice'), int(m.get('regularMarketTime') or 0)
+    reg = (m.get('currentTradingPeriod') or {}).get('regular') or {}
+    st, en = int(reg.get('start') or 0), int(reg.get('end') or 0)
+    if p and rt and st and en and (rt < st or rt >= en - 60):
+        day = dt.datetime.utcfromtimestamp(rt + int(m.get('gmtoffset') or 0)).date().isoformat()
+        if out and day > out[-1][0]:
+            out.append([day, round(float(p), 4)])
+    return out
+
+
+def hist(sym):
+    try:
+        rows = nasdaq(sym)
+        if len(rows) > 100:
+            return rows, 'nasdaq'
+        print(sym, 'nasdaq rows', len(rows))
+    except Exception as e:
+        print(sym, 'nasdaq failed:', repr(e)[:120])
+    return yahoo(sym), 'yahoo'
+
+
 def main():
-    res = {s: hist(s) for s in ('SPY', 'QQQ')}
-    print({k: len(v) for k, v in res.items()})
+    res, src = {}, {}
+    for s in ('SPY', 'QQQ'):
+        res[s], src[s] = hist(s)
+    print({k: (len(v), src[k], v[-1] if v else None) for k, v in res.items()})
+    if any(len(v) < 100 for v in res.values()):
+        raise SystemExit('benchmark history too short; keeping the previous file')
     os.makedirs('bench', exist_ok=True)
     json.dump(res, open('bench/bench.json', 'w'), separators=(',', ':'))
 

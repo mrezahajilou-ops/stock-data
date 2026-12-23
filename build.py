@@ -1129,6 +1129,37 @@ def _spinoff_break(qr, facts, tags):
         log("spin-off check failed", repr(e)[:80])
         return False
 
+
+def _derived_mix(qr, facts, tags):
+    """A business sold or spun off and shown as discontinued operations, where only the derived fourth quarter mixes
+    the bases (23 Dec 2026: Ziff Davis after the Connectivity sale, Certara after selling regulatory writing). The
+    latest 10-Q restates the prior-year comparative quarter more than 10% down, while the fourth quarter is derived
+    as the 10-K full year (old basis, with the sold business) minus the restated nine months (new basis), so it carries
+    the sold business's nine months on top of its own quarter (Ziff Davis 577 against about 290 a quarter; Certara 144
+    against about 97) and the four-quarter sum overstates revenue (Ziff Davis 1.42B against 1.19B continuing).
+    Pattern: the comparative quarter's latest value is more than 10% below the value first reported for it, and a
+    quarter between it and the latest is at least 1.3 times the average of the other four. Then there is no trailing
+    figure on one basis yet (it comes with the next 10-K): give none rather than a mixed one."""
+    try:
+        ks = sorted(k for k, v in qr.items() if v is not None)
+        if len(ks) < 5:
+            return False
+        last, yago = qr[ks[-1]], qr[ks[-5]]
+        if not last or not yago or last <= 0 or yago <= 0 or not (300 <= days(ks[-5], ks[-1]) <= 380):
+            return False
+        rq = _restated_quarter(facts, tags, ks[-5])
+        if not rq or not rq[0] or rq[0] <= 0 or rq[1] >= 0.9 * rq[0]:
+            return False
+        for k in ks[-4:-1]:
+            others = [qr[j] for j in ks[-5:] if j != k and qr[j] and qr[j] > 0]
+            if qr[k] and len(others) == 4 and qr[k] >= 1.3 * sum(others) / 4:
+                log("restated comparative and a bumped quarter between: no trailing revenue", ks[-5], rq[0], "->", rq[1], k, qr[k])
+                return True
+        return False
+    except Exception as e:
+        log("derived-mix check failed", repr(e)[:80])
+        return False
+
 def build_company(cik, entry, facts):
     series, filed, hist = {}, {}, {}
     meta = {}
@@ -1470,7 +1501,8 @@ def build_company(cik, entry, facts):
         qr = dict(sorted(qr.items())[-12:])
         _kilo_fix(qr, rows)
         _mixed = _basis_break(qr)
-        _spin = (not _mixed) and _spinoff_break(qr, facts, list(dict.fromkeys(CONCEPTS["revenue"][1] + REV_TOTAL)))
+        _spin = (not _mixed) and (_spinoff_break(qr, facts, list(dict.fromkeys(CONCEPTS["revenue"][1] + REV_TOTAL)))
+                                  or _derived_mix(qr, facts, list(dict.fromkeys(CONCEPTS["revenue"][1] + REV_TOTAL))))
         qn = quarterly(facts, CONCEPTS["net_income"][1])
         _qs = q_direct(facts, ["us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
                                "us-gaap:WeightedAverageNumberOfShareOutstandingBasicAndDiluted"], "shares")

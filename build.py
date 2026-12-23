@@ -33,7 +33,12 @@ PREDECESSOR = {2115436: 34088,    # ExxonMobil Holdings Corp (2026) <- Exxon Mob
                1996862: 1144519,  # Bunge Global SA (2023, Switzerland) <- Bunge Ltd
                2011641: 1832433,  # Ferguson Enterprises (2024, US) <- Ferguson plc
                2134688: 96021,    # Sysco Holdings Corp (Dec 2026, Jetro deal) <- Sysco Corp
-               2161815: 1001085}  # Brookfield Corporation Ltd (BN since 3 Dec 2026, corporate simplification) <- Brookfield Corp /ON/
+               2161815: 1001085,  # Brookfield Corporation Ltd (BN since 3 Dec 2026, corporate simplification) <- Brookfield Corp /ON/
+               2154631: 1533232}  # Brookfield Renewable Partners Inc. (BEP Inc., BEP and BEPC combined 22 Dec 2026) <- Brookfield Renewable Partners L.P.
+# predecessor CIKs that SEC's ticker map leaves with only notes once the successor holds the common ticker: build nothing
+# for them (23 Dec 2026: Brookfield Renewable's BEPH and BEPI notes became company pages with BEP's history while BEP moved
+# to BEP Inc.). Brookfield Corp's old CIK (BNH, BNJ, live since 3 Dec) is not in this set.
+PRED_NOTES_ONLY = {1533232}
 #  # for testing: process only N companies
 
 # ---- concept fallbacks: first tag with data wins (per fiscal year) ----
@@ -3833,6 +3838,18 @@ def main():
     os.makedirs(os.path.join(OUT, "stocks"), exist_ok=True)
     load_fx()
     market = load_market()
+    # 23 Dec 2026: SEC's ticker map listed White Mountains only as WTM.BH (its Bermuda line), so WTM lost its page. A
+    # suffixed SEC ticker whose base ticker trades here, while the base is missing from the map and the suffixed one has
+    # no market data, goes back to the base ticker.
+    _sec_t = {e["ticker"] for es in by_cik.values() for e in es}
+    for es in by_cik.values():
+        for e in es:
+            _t = e["ticker"]
+            _b = _t.split(".")[0] if "." in _t else None
+            if _b and _b not in _sec_t and _t not in market and _b in market:
+                log("suffixed SEC ticker back to its listing:", _t, "->", _b)
+                e["ticker"] = _b
+                _sec_t.add(_b)
     load_estimates()
     recs, done, skipped = [], 0, 0
     seen_cik, why = set(), {}
@@ -3841,7 +3858,7 @@ def main():
         if not m:
             continue
         cik = int(m.group(1))
-        if cik not in by_cik:
+        if cik not in by_cik or cik in PRED_NOTES_ONLY:
             continue
         if LIMIT and done >= LIMIT:
             break

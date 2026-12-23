@@ -10952,39 +10952,6 @@
 "revenue"
 ]
 },
-"CTOR": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-09-30",
-0.0001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-09-30",
--0.34,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-09-30",
--0.34,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-09-30",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-09-10",
-1.75,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
 "CTRVP": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -11118,44 +11085,6 @@
 ]
 },
 "fy": 2024,
-"missing": [
-"revenue"
-]
-},
-"CTXR": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-09-30",
-0.001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-09-30",
--3.38,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-09-30",
--3.38,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-09-30",
-0.001,
-"USD/shares"
-],
-"us-gaap:RevenueRemainingPerformanceObligationPercentage": [
-"2025-07-15",
-0.02,
-"pure"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-09-10",
-1.75,
-"USD/shares"
-]
-},
-"fy": 2025,
 "missing": [
 "revenue"
 ]

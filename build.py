@@ -2993,10 +2993,27 @@ def fix_mcap(recs, market):
         # then. Filed counts we filled from the screener itself (shares_out_src "market") are not independent.
         la = r.get("latest") or {}
         so = la.get("shares_out") if la.get("shares_out_src") != "market" else None
-        fresh = bool(la.get("fy_end")) and (dt.date.today() - dt.date.fromisoformat(la["fy_end"])).days < 460
+        try:
+            fresh = bool(la.get("fy_end")) and (dt.date.today() - dt.date.fromisoformat(str(la["fy_end"])[:10])).days < 460
+        except ValueError:
+            fresh = False
         if so and fresh and abs(sh_ref / so - 1) < 0.015 and abs(sh_ours / so - 1) > 0.02 and abs(sh_ours / sh_ref - 1) > 0.02:
             mk["mcap"] = mk["price"] * sh_ref
             fixed.append((t, round(sh_ours / sh_ref, 3)))
+        if not so:
+            # No readable cover-page count (filed per share class): check against the diluted share count of the last
+            # reported quarter instead. A screener count more than 4% above it while Yahoo agrees with it within 1% is
+            # the screener's error (Eli Lilly: 943.5m against 893.4m diluted and 890.7m at Yahoo, so its market cap
+            # was 5.9% too high). Only this direction: a count below the diluted one is normal (options, RSUs).
+            tt = r.get("ttm") or {}
+            sd, end = tt.get("shares_diluted"), str(tt.get("end") or "")[:10]
+            try:
+                recent = len(end) == 10 and (dt.date.today() - dt.date.fromisoformat(end)).days < 200
+            except ValueError:
+                recent = False
+            if sd and recent and abs(sh_ref / sd - 1) < 0.01 and sh_ours / sd - 1 > 0.04:
+                mk["mcap"] = mk["price"] * sh_ref
+                fixed.append((t, round(sh_ours / sh_ref, 3)))
     log("market caps corrected:", len(fixed), fixed[:30])
 
 

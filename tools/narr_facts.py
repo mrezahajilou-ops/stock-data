@@ -91,7 +91,8 @@ def size_class(mcap):
     return 'mega' if mcap >= 2e11 else 'large' if mcap >= 1e10 else 'mid' if mcap >= 2e9 else 'small' if mcap >= 3e8 else 'micro'
 
 
-def facts(d, peers=None, today=None):
+def facts(d, peers=None, today=None, qa=None):
+    """qa: (next calendar entry, expected date) to add the question-and-answer numbers as F['qa'] (qa_facts below)."""
     a = [x for x in (d.get('annual') or []) if isinstance(x, dict)]
     L = a[-1] if a else {}
     s, r, m = d.get('summary') or {}, d.get('ratios') or {}, d.get('market') or {}
@@ -242,7 +243,120 @@ def facts(d, peers=None, today=None):
     # not when it lands absurdly far from the price (cyclical peaks, loss-makers) - same rule as Saqr's fair_ok()
     if F['gap'] is not None and (F['fin'] or not -0.7 <= F['gap'] <= 1.5):
         F['gap'] = None
+    if qa is not None:
+        try:
+            F['qa'] = qa_facts(d, F, qa[0], qa[1])
+        except Exception:
+            F['qa'] = {}
     return F
+
+
+def qa_facts(d, F=None, nx=None, nxe=None, today=None):
+    """Numbers for the question-and-answer block on the stock pages (23 Dec 2026): the questions people search most about
+    smaller companies - earnings per share, revenue and growth, how the money comes in, the next report, what analysts
+    expect, shares, cash. Numbers and dates only; every site asks and answers in its own words (voice_<lang>.py faq()).
+    nx: the calendar entry of the next report (dict with 'd'), nxe: (date, exact?) when the calendar has no date yet."""
+    import datetime as _dt
+    F = F if F is not None else facts(d)
+    today = today or _dt.date.today()
+    a = [x for x in (d.get('annual') or []) if isinstance(x, dict) and isinstance(x.get('fy'), int)]
+    tt, m = d.get('ttm') or {}, d.get('market') or {}
+    Q = {}
+
+    def eps_of(x):
+        v = _num(x.get('eps_diluted'))
+        return v if v is not None else _num(x.get('eps_basic'))
+    # earnings per share: the last twelve months, the last two fiscal years, the latest quarter against a year earlier
+    Q['eps_ttm'] = _num(tt.get('eps')) if str(tt.get('end') or '') >= str((a[-1] if a else {}).get('fy_end') or '') else None
+    Q['eps_ttm_end'] = tt.get('end') if Q['eps_ttm'] is not None else None
+    fy = [(x['fy'], x.get('fy_end'), eps_of(x)) for x in a if eps_of(x) is not None][-2:]
+    if len(fy) == 2 and (fy[1][0] - fy[0][0] != 1 or (fy[0][2] and fy[1][2] and abs(fy[1][2] / fy[0][2]) > 25)):
+        fy = fy[-1:]   # a share consolidation between the two years makes the older figure meaningless next to the new one
+    Q['eps_fy'] = fy or None
+    qs = sorted((k, _num((v or {}).get('eps'))) for k, v in (d.get('q_sec') or {}).items() if _num((v or {}).get('eps')) is not None)
+    Q['eps_q'] = Q['eps_q0'] = None
+    Q['eps_q_latest'] = False
+    if qs:
+        end, v = qs[-1]
+        try:
+            e = _dt.date.fromisoformat(end)
+            fresh = not tt.get('end') or (_dt.date.fromisoformat(str(tt['end'])[:10]) - e).days <= 100
+        except Exception:
+            e, fresh = None, False
+        if e and fresh:
+            Q['eps_q'] = (end, v)
+            ql = [x[0] for x in (d.get('quarterly') or []) if isinstance(x, list) and x]
+            Q['eps_q_latest'] = (not ql) or str(max(ql))[:10] <= end
+            for k0, v0 in qs[:-1]:
+                try:
+                    if 340 <= (e - _dt.date.fromisoformat(k0)).days <= 390:
+                        Q['eps_q0'] = (k0, v0)
+                except Exception:
+                    pass
+        # the twelve-month figure can rest on one quarter (an asset sale, a tax gain): flag it when the three latest
+        # quarters all closed with a loss but the twelve months show a profit
+        last3 = [v for _, v in qs[-3:]]
+        Q['ttm_one_off'] = bool(Q['eps_ttm'] and Q['eps_ttm'] > 0 and len(last3) == 3 and all(x < 0 for x in last3))
+    else:
+        Q['ttm_one_off'] = False
+    # revenue: the last two fiscal years and the latest quarter; a revenue line the company stopped reporting is no answer
+    q = [x for x in (d.get('quarterly') or []) if isinstance(x, list) and len(x) > 1]
+    stale = len(q) >= 2 and all(_num(x[1]) is None for x in q[-2:])
+    rv = [(x['fy'], x.get('fy_end'), _num(x.get('revenue')), _num(x.get('net_income'))) for x in a if _num(x.get('revenue')) and x['revenue'] > 0][-2:]
+    if len(rv) == 2 and rv[1][0] - rv[0][0] != 1:
+        rv = rv[-1:]   # years apart (no revenue in between) are no comparison
+    Q['rev_fy'] = rv or None
+    Q['rev_ok'] = bool(F.get('rev')) and F['rev'] > 0 and not stale and 'no_revenue' not in F.get('flags', [])
+    g1 = _ttm_growth(d)   # true trailing twelve months only (F['g1'] falls back to the fiscal-year rate)
+    Q['g1'] = g1 if (g1 is not None and abs(g1) <= 5 and Q['rev_ok']) else None
+    Q['gfy'] = None
+    if Q['rev_ok'] and len(rv) == 2 and rv[0][2]:
+        gf = rv[1][2] / rv[0][2] - 1
+        Q['gfy'] = gf if abs(gf) <= 5 else None
+    lq = F.get('lq') or {}
+    Q['lq'] = lq if (lq.get('rev') and lq['rev'] > 0 and Q['rev_ok']) else None
+    if Q['lq'] and Q['lq'].get('g') is not None and abs(Q['lq']['g']) > 5:
+        Q['lq'] = dict(Q['lq'], g=None)
+    Q['g3'] = F.get('g3') if (F.get('g3') is not None and abs(F['g3']) <= 3 and Q['rev_ok']) else None
+    # next report: calendar date first, else the company's own schedule or the usual rhythm (approximate)
+    Q['next'], Q['next_exact'] = None, False
+    try:
+        if nx and nx.get('d') and str(nx['d'])[:10] >= today.isoformat():
+            Q['next'], Q['next_exact'] = str(nx['d'])[:10], True
+        elif nxe and nxe[0] and str(nxe[0])[:10] >= today.isoformat():
+            Q['next'], Q['next_exact'] = str(nxe[0])[:10], bool(nxe[1])
+    except Exception:
+        pass
+    # no date yet and the next report is the annual one: when the company filed last year's annual report (10-K/20-F)
+    Q['last_annual'] = None
+    if not Q['next'] and a and a[-1].get('filed'):
+        try:
+            fe = _dt.date.fromisoformat(str(a[-1]['fy_end'])[:10])
+            lastq = max([x[0] for x in q] + [k for k, _ in qs]) if (q or qs) else None
+            lq_end = _dt.date.fromisoformat(str(lastq)[:10]) if lastq else None
+            filed = _dt.date.fromisoformat(str(a[-1]['filed'])[:10])
+            # the latest quarter is the third of the fiscal year (fiscal year end + 9 months), so the annual report is next
+            if lq_end and 255 <= (lq_end - fe).days <= 285 and filed.replace(year=filed.year + 1) > today:
+                Q['last_annual'] = (a[-1]['fy'], str(a[-1]['filed'])[:10])
+        except Exception:
+            pass
+    # analysts (consensus in US dollars only; usually adjusted figures, so the voices say so)
+    an = d.get('analyst') or {}
+    Q['est'] = None
+    if (an.get('cur') or 'USD') == 'USD' and d.get('reported_currency', 'USD') in (None, 'USD'):
+        ok0 = bool(an.get('fy0')) and str(an['fy0'])[:10] >= today.isoformat()
+        e0, r0 = (_num(an.get('e0')), _num(an.get('r0'))) if ok0 else (None, None)
+        e1, r1 = (_num(an.get('e1')), _num(an.get('r1'))) if (an.get('fy1') and str(an['fy1'])[:10] >= today.isoformat()) else (None, None)
+        n = an.get('n') if isinstance(an.get('n'), int) else (an.get('nt') if isinstance(an.get('nt'), int) else None)
+        if (e0 is not None or r0) and n and n >= 2:   # one analyst is not a consensus
+            Q['est'] = dict(n=n, fy0=str(an['fy0'])[:10], e0=e0, r0=r0 if (r0 and r0 > 0) else None,
+                            fy1=str(an.get('fy1') or '')[:10] or None, e1=e1, r1=r1 if (r1 and r1 > 0) else None)
+    # shares: the count behind the market value on the page, and the change over three fiscal years
+    Q['shares'] = (F['mcap'] / F['price']) if (F.get('mcap') and F.get('price')) else None
+    Q['sh3'] = F.get('sh3')
+    # no cash runway here on purpose: the balance-sheet cash line often leaves out short-term securities (VNDA, SLDP),
+    # so cash divided by the yearly outflow would understate how long the money lasts
+    return Q
 
 
 def tab_facts(d, kind, F=None, today=None):

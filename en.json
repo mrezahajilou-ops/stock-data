@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "us-futures-dec24",
+   "t": "2026-12-24T10:30:00Z",
+   "text": "US futures rise ahead of the 1 p.m. ET early close: Dow +0.3%, S&P 500 +0.3%, Nasdaq-100 +0.4% after the US-China trade truce extension.",
+   "src": "IC Markets",
+   "url": "https://www.ic.com/blog/u-s-futures-rise-as-trade-truce-boosts-stocks-24th-december-2026-ic/"
+  },
+  {
+   "id": "asia-close-dec24",
+   "t": "2026-12-24T08:22:00Z",
+   "text": "Asia rises on the US-China truce extension, which China's Commerce Ministry confirmed: Nikkei 225 +0.7% to 60,615.39, Hang Seng 22,697.41 in half-day trading, Taiwan's Taiex +2.1% as $TSM jumps 2.7%.",
+   "src": "AP",
+   "url": "https://www.ksat.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+  },
+  {
+   "id": "europe-open-dec24",
+   "t": "2026-12-24T08:10:00Z",
+   "text": "European shares rise in a holiday-shortened session: STOXX 600 +0.21% to 658.42, highest since Nov. 17, on the US-China truce and lower oil; Frankfurt, Milan and Zurich closed.",
+   "src": "Reuters",
+   "url": "https://money.usnews.com/investing/news/articles/2026-12-24/european-shares-gain-on-us-china-trade-truce-optimism-lower-oil"
+  },
+  {
    "id": "asia-open-dec24",
    "t": "2026-12-24T00:01:00Z",
    "text": "Asia opens higher after the US-China truce extension: Nikkei 225 +553.45 (0.92%) to 60,750.08, Kospi +69.88 (1.34%) to 5,293.32; Hong Kong and Australia close early for Christmas Eve.",
@@ -150,9 +171,9 @@
   {
    "id": "asia-close-dec23",
    "t": "2026-12-23T07:16:00Z",
-   "text": "Asia close: Nikkei 225 -1.3% to 60,196.63 as Advantest slumps 6% and Tokyo Electron 2.5%; Kospi +1% to 5,223.44, Hang Seng +2% to 22,671.09, Taiwan's Taiex falls after $TSM shares drop.",
-   "src": "AP",
-   "url": "https://www.wsls.com/business/2026/12/23/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street/"
+   "text": "Asia close: Nikkei 225 -1.34% to 60,196.63 as Advantest slumps 6% and Tokyo Electron 2.5%; Taiwan's Taiex -3.61% to 37,271.13, Shanghai -0.68% to 3,578.63, while Hang Seng +1.63% to 22,593.49 and Kospi gains.",
+   "src": "Nexus Technology Morning Report",
+   "url": "https://nexusresearchreports.substack.com/p/nexus-technology-morning-report-757"
   },
   {
    "id": "trump-chip-bill-wellsee-dec22",
@@ -4698,5 +4719,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-24T00:30:54Z"
+ "updated": "2026-12-24T11:01:13Z"
 }

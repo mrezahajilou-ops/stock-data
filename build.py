@@ -2320,12 +2320,73 @@ def bs_from_yahoo(rec, e, mk):
         sb[key + "_src"] = "yahoo"
 
 
+_YPREV = {}
+
+
+def _carry_yahoo(rec, ts):
+    """24 Dec 2026: Yahoo's fundamentals series comes and goes between fetches, and a fast-lane rebuild can run without
+    it. When that happened to Hafnia on 24 Dec, the 2025 fiscal year, the trailing twelve months and the quarterly table
+    (all filled from Yahoo) left every page, and the statements tab left ten sites. The parts the previous build had
+    filled from Yahoo are kept unchanged for as long as today's fetch has nothing to put in their place and SEC still
+    lacks the period. 177 companies have their latest fiscal year from Yahoo (TSMC, Toyota, BHP, Sony). Returns what was kept."""
+    kept = []
+    try:
+        import subprocess
+        t = rec.get("ticker")
+        last_end = rec["annual"][-1].get("fy_end") or ""
+        today = dt.date.today().isoformat()
+        has_year = any(d and d > last_end for d, v, cur in (ts.get("annualTotalRevenue") or []))
+        has_ttm = bool(ts.get("trailingTotalRevenue") or ts.get("trailingNetIncomeCommonStockholders"))
+        has_q = bool(ts.get("quarterlyTotalRevenue"))
+        if not t or (has_year and has_ttm and has_q):
+            return kept
+        if "set" not in _YPREV:   # tickers whose previous record holds anything from Yahoo (one git call per build)
+            try:
+                out = subprocess.run(["git", "grep", "-l", '"yahoo"', "HEAD", "--", "data/stocks"], capture_output=True, timeout=120).stdout.decode()
+                _YPREV["set"] = {x.rsplit("/", 1)[-1][:-5] for x in out.split() if x.endswith(".json")} or None
+            except Exception:
+                _YPREV["set"] = None
+        if _YPREV["set"] is not None and t not in _YPREV["set"]:
+            return kept
+        try:
+            prev = json.loads(subprocess.run(["git", "show", "HEAD:data/stocks/%s.json" % t], capture_output=True, timeout=30, check=True).stdout)
+        except Exception:
+            return kept   # new ticker, or no git here: nothing to carry
+        if not has_year:
+            for a in prev.get("annual") or []:
+                if a.get("src") == "yahoo" and last_end < (a.get("fy_end") or "") <= today:
+                    row = {k: None for k in rec["annual"][-1]}
+                    row.update(a)
+                    rec["annual"].append(row)
+                    kept.append("fy%s" % a.get("fy"))
+            if kept:
+                rec["latest"] = {k: rec["annual"][-1].get(k) for k in rec["latest"]}
+                rec["fx_approx"] = True
+        pt = prev.get("ttm") or {}
+        if (not has_ttm and not rec.get("ttm") and pt.get("src") == "yahoo" and pt.get("end") and pt["end"] <= today
+                and days(rec["annual"][-1]["fy_end"], pt["end"]) >= 45):
+            rec["ttm"] = pt
+            kept.append("ttm")
+        if not has_q and not rec.get("quarterly") and prev.get("quarterly_src") == "yahoo" and prev.get("quarterly"):
+            rec["quarterly"] = prev["quarterly"]
+            rec["quarterly_src"] = "yahoo"
+            kept.append("quarterly")
+        if kept:
+            rec["yahoo_kept"] = kept
+    except Exception as ex:
+        print("carry_yahoo:", rec.get("ticker"), ex)
+    return kept
+
+
 def fill_from_yahoo(rec, e):
     """Foreign filers (20-F/40-F) have no quarterly XBRL at SEC, and SEC's feed sometimes lags a whole 10-K.
     Then the 10-year table and charts would stop a year early. Fill: (1) a trailing-12-month row and (2) missing fiscal
     years from Yahoo's fundamentals time series (same figures the DCF already uses), converted to USD, marked src=yahoo."""
     ts = (e or {}).get("ts") or {}
-    if not ts or not rec.get("annual"):
+    if not rec.get("annual"):
+        return
+    _carry_yahoo(rec, ts)   # parts the previous build filled from Yahoo stay while today's fetch has nothing for them
+    if not ts:
         return
     last = rec["annual"][-1]
     rev0 = last.get("revenue") or 0

@@ -9,7 +9,9 @@ UA = 'Mozilla/5.0 (compatible; seo-audit)'
 # Pages to look at by name on each run: (path, text that must be on the page or '').  Edit freely; it only prints.
 CHECK = {
  'stockanaliz.com': [('/news/broadcom-stock-forecast-2030/', '2030'), ('/news/netflix-stock-forecast-2030/', '2030'),
-                     ('/stocks/chd/', ''), ('/stocks/dov/', ''), ('/stocks/lscc/', ''), ('/stocks/on/', ''), ('/stocks/con/', '58,000 patient visits')],
+                     ('/stocks/chd/', ''), ('/stocks/dov/', ''), ('/stocks/lscc/', ''), ('/stocks/on/', ''), ('/stocks/con/', '58,000 patient visits'),
+                     ('/stocks/ge/financials/ratios/', 'Ratios and Metrics'), ('/stocks/aapl/financials/ratios/', 'Ratios and Metrics'), ('/stocks/ge/financials/', ''),
+                     ('/stocks/aapl/financials/income-statement/', 'Income Statement'), ('/stocks/bhp/financials/ratios/', 'Ratios and Metrics')],
  'aktienadler.com': [('/aktien/chd/', ''), ('/aktien/dov/', ''), ('/aktien/lscc/', ''), ('/aktien/on/', ''), ('/aktien/clne/', '')],
  'bolsacondor.com': [('/acciones/cgem/', ''), ('/acciones/lkq/', '3.320 millones'), ('/acciones/arco/', '1.330 millones')],
  'bolsagaviao.com': [('/acoes/cgem/', ''), ('/acoes/arco/', 'Quem pede um Big Mac'), ('/acoes/lkq/', 'maior distribuidora')],
@@ -22,6 +24,8 @@ CHECK = {
  'borsakartal.com': [('/hisseler/aos/', 'A. O. Smith (AOS)'), ('/hisseler/box/', 'Box (BOX)'), ('/hisseler/lkq/', 'alternatif yedek par\u00e7an\u0131n')],
 }
 
+FINAL = {}   # url asked for -> url answered (after redirects)
+
 def get(url):
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Encoding': 'gzip'})
     try:
@@ -29,6 +33,7 @@ def get(url):
             b = r.read()
             if r.headers.get('Content-Encoding') == 'gzip':
                 b = gzip.decompress(b)
+            FINAL[url] = r.geturl()
             return r.status, r.headers.get('X-Robots-Tag') or '', b.decode('utf-8', 'ignore')
     except urllib.error.HTTPError as e:
         return e.code, '', ''
@@ -77,7 +82,10 @@ for d in SITES:
         st, xr, html = get('https://%s%s' % (d, u))
         m = ROB.search(html[:30000])
         rob = 'noindex' if ('noindex' in xr.lower() or (m and 'noindex' in m.group(0).lower())) else 'index'
-        print('AUDIT %s check %s: http %s, %s, seo-index %s%s' % (d, u, st, rob, 'yes' if u in _in else 'no', (', text ' + ('found' if marker in html else 'MISSING')) if marker else ''))
+        _f = FINAL.get('https://%s%s' % (d, u)) or ''
+        _t = re.search(r'<title>([^<]*)</title>', html[:5000])
+        print('AUDIT %s check %s: http %s, %s, seo-index %s%s%s | %s' % (d, u, st, rob, 'yes' if u in _in else 'no', (', text ' + ('found' if marker in html else 'MISSING')) if marker else '',
+              (', REDIRECTED to ' + _f.split(d, 1)[-1]) if _f and not _f.endswith(d + u) else '', (_t.group(1)[:70] if _t else '')))
     _c = sorted(u for u in urls if '/cgem/' in u)
     if _c:
         print('AUDIT %s cgem pages in seo-index: %d %s' % (d, len(_c), ' '.join(_c[:8])))

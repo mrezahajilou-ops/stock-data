@@ -1,32 +1,48 @@
 {
  "t": "LUNR",
- "what": "Intuitive Machines is a space company that builds lunar landers and spacecraft, provides lunar data relay and navigation services, and works on NASA contracts such as the Lunar Terrain Vehicle and Near Space Network.",
- "customers": "NASA, the US Department of Defense and commercial space customers.",
+ "what": "Intuitive Machines is a space technology and infrastructure company. It builds lunar landers and lunar data-relay satellites, provides communications, navigation and engineering services for NASA, and since buying Lanteris, formerly Maxar Space Systems, in January 2026 it also builds commercial and government satellites.",
+ "customers": "NASA, through Commercial Lunar Payload Services task orders, engineering services and Near Space Network contracts, other government agencies, and commercial satellite operators that buy spacecraft built by Lanteris.",
  "money": [
   [
-   "Space systems and services",
-   "all",
-   "Lunar missions, data services and engineering"
+   "Revenue",
+   "$269.3 million",
+   "Third quarter of 2026, more than five times a year earlier and up 31% from the second quarter"
   ],
   [
-   "Revenue",
-   "$210 million",
-   "Year 2025; net loss $83 million"
+   "Backlog",
+   "$1.87 billion",
+   "September 30, 2026, up from $213 million at the end of 2025"
+  ],
+  [
+   "Free cash flow",
+   "$33.5 million",
+   "Third quarter of 2026"
   ]
  ],
- "moat": "One of the few companies to land on the Moon, and NASA contracts.",
+ "moat": "Intuitive Machines’ advantage is a rare mix of lunar landing experience, NASA lunar contracts and, through Lanteris, an established spacecraft factory. Its weakness is continuing GAAP losses and dependence on a small number of large government programs.",
  "rivals": [
-  "Firefly Aerospace|FLY",
   "Rocket Lab|RKLB",
-  "Redwire|RDW",
-  "Astrobotic"
+  "Firefly Aerospace|FLY",
+  "Redwire|RDW"
  ],
  "risks": [
-  "Lunar landings have had problems",
-  "Depends on NASA budgets",
-  "Fixed-price contract risk",
-  "Losses"
+  "An operating loss of $34.2 million in the third quarter despite positive adjusted EBITDA",
+  "Dependence on NASA budgets and program decisions, such as the descoped Power and Propulsion Element work",
+  "Execution risk on fixed-price spacecraft and lander programs",
+  "Capital spending stays high while Altus satellites are built"
  ],
- "watch": "Mission results, contract awards, backlog and cash.",
- "updated": "2026-12"
+ "opportunities": [
+  "Backlog of $1.87 billion, with 40% to 45% expected to become revenue in 2027",
+  "Full-year 2026 revenue guidance of $920 million to $950 million with positive adjusted EBITDA",
+  "IM-3 and the first Altus-1 lunar satellite, with a launch planned for March or April 2027"
+ ],
+ "watch": "Fourth-quarter results and the 2027 outlook in early 2027, the conversion of backlog into revenue, and the planned IM-3 and Altus-1 launch.",
+ "updated": "2026-12",
+ "view": [
+  "Intuitive Machines reported third-quarter 2026 results on November 12. Revenue rose to $269.3 million from $52.4 million a year earlier and was up 31% from the second quarter, driven mainly by Lanteris, the satellite maker it bought in January, which contributed $215.1 million. Adjusted EBITDA turned positive at $8.3 million against a loss of $13.2 million a year earlier, while the operating loss was $34.2 million and the net loss $3.4 million.",
+  "Operating cash flow was $66.2 million and free cash flow $33.5 million, and the company ended September with $463.8 million of cash. Backlog reached $1.87 billion, including $612.8 million acquired with Lanteris, $31.7 million from the Goonhilly acquisition in August and $1.77 billion of new awards this year, partly offset by adjustments that included descoping the remaining Power and Propulsion Element work. Management expects 13% to 15% of that backlog to become revenue in the rest of 2026 and 40% to 45% in 2027, and kept its 2026 guidance of $920 million to $950 million of revenue with positive adjusted EBITDA.",
+  "Late December 2026 found the shares near $10.11, a market value of about $1.8 billion. The stock trades at about 2.5 times trailing sales, which include Lanteris only from mid-January, about 1.9 times the midpoint of the company’s 2026 revenue guidance and 7.6 times book value. There is no P/E, because the company lost money over the past four quarters. Intuitive Machines pays no dividend."
+ ],
+ "bull": "Backlog turns into steady revenue, Lanteris stays profitable and lunar services scale up.",
+ "bear": "Program delays or cost overruns hit margins, NASA budgets tighten and losses persist."
 }

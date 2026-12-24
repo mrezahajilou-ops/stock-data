@@ -1,37 +1,48 @@
 {
  "t": "DNN",
- "what": "Denison Mines is a Canadian uranium company building the Phoenix in-situ recovery (ISR) uranium mine at its Wheeler River project in Saskatchewan's Athabasca Basin, Canada's first new large-scale uranium mine in more than 20 years. It received its federal construction licence and made its final investment decision in early 2026, targeting first production by mid-2028. It also owns a stake in the McClean Lake uranium mill.",
- "customers": "No production yet; future nuclear utilities.",
+ "what": "Denison Mines is a uranium exploration and development company focused on the Athabasca Basin in northern Saskatchewan, Canada. Its main project is the Phoenix in-situ recovery (ISR) uranium mine at Wheeler River, which is under construction, and it holds interests in several joint ventures and deposits in the region, including the McClean Lake joint venture.",
+ "customers": "Nuclear power utilities, the eventual buyers of its uranium under long-term and spot contracts; Denison has almost no revenue until Phoenix starts producing.",
  "money": [
   [
-   "Revenue",
-   "$4 million",
-   "Year 2025, from management fees and other income"
+   "Phoenix completion",
+   "24%",
+   "September 30, 2026, after the first quarter of full-scale construction"
   ],
   [
-   "Net loss",
-   "$159 million",
-   "Year 2025"
+   "Phoenix spending",
+   "C$161.1 million",
+   "First nine months of 2026, against a full-year forecast of C$278.6 million"
+  ],
+  [
+   "First production target",
+   "Second half of 2028",
+   "About two years after full-scale construction began in July 2026"
   ]
  ],
- "moat": "High-grade uranium deposits in one of the world's best uranium regions.",
+ "moat": "Denison’s advantage is Phoenix, a high-grade deposit it plans to mine by in-situ recovery, pumping solutions through the ore instead of digging it out, which is designed to keep costs low. Its weakness is that it has no production yet, so it depends on financing and on building the mine on time and on budget.",
  "rivals": [
-  "Cameco|CCJ",
   "NexGen Energy|NXE",
-  "Uranium Energy|UEC",
+  "Cameco|CCJ",
   "Energy Fuels|UUUU"
  ],
  "risks": [
-  "Construction delays or cost overruns at Phoenix",
-  "Uranium prices",
-  "Funding needs during construction",
-  "First use of ISR mining in Canada"
+  "No revenue from uranium until Phoenix starts production, targeted for the second half of 2028",
+  "Construction cost overruns or delays at a remote northern site",
+  "Uranium prices could fall before production starts",
+  "The freeze wall and in-situ recovery method are new at commercial scale in the basin"
  ],
- "watch": "Phoenix construction progress and costs, financing and uranium prices.",
- "updated": "2026-12",
  "opportunities": [
-  "First production from Phoenix targeted for mid-2028",
-  "One of the few large new uranium supplies expected before 2030",
-  "The Gryphon deposit and other projects in the Athabasca Basin"
- ]
+  "Phoenix reached 24% completion after one quarter of full-scale construction",
+  "New mineralization at Phoenix North, inside the mine site’s surface footprint",
+  "Growing use of nuclear power and long-term contracting by utilities"
+ ],
+ "watch": "Fourth-quarter 2026 results in early 2027, construction progress and spending against the C$278.6 million forecast for 2026, and freeze-wall work at Phoenix.",
+ "updated": "2026-12",
+ "view": [
+  "Denison reported third-quarter 2026 results on November 4. The company said Phoenix was about 24% complete at the end of September, after its first quarter of full-scale construction, which began in July following federal approval of the environmental assessment and the construction licence in February 2026. Spending on Phoenix reached C$161.1 million in the first nine months, against a full-year forecast of C$278.6 million, and first production remains targeted for the second half of 2028.",
+  "By the end of October nearly half of the site civil work was done, including the main access road from Highway 914, and the concrete work needed to keep building the process plant through the winter was substantially complete. Engineering, project management and owner’s costs were 32% complete at the end of the quarter, as were equipment and materials, while construction and indirect costs were 20% complete. Drilling at Phoenix North, inside the mine site’s footprint, intersected 0.39% eU3O8 over 4.7 metres in hole WR-857D1.",
+  "Late December 2026 found the shares near $2.02, a market value of about $1.8 billion. Because Denison has no mine in production yet, the usual earnings, sales and cash flow multiples do not apply; its value rests on Phoenix and its other Athabasca Basin projects. Denison pays no dividend."
+ ],
+ "bull": "Phoenix is built on time and on budget, uranium prices stay firm and production starts in 2028.",
+ "bear": "Costs rise or the schedule slips, uranium prices fall and more financing dilutes shareholders."
 }

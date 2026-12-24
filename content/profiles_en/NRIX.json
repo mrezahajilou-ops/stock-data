@@ -1,31 +1,48 @@
 {
  "t": "NRIX",
- "what": "Nurix Therapeutics is a clinical-stage biotech developing targeted protein degradation drugs, small molecules that tag disease-causing proteins for destruction by the cell's own machinery. Its lead drug bexobrutideg (NX-5948) degrades the BTK protein and is in trials for chronic lymphocytic leukemia and other blood cancers, with programs also in inflammatory diseases.",
- "customers": "No products on the market yet; revenue comes from research partners.",
+ "what": "Nurix Therapeutics is a clinical-stage biotech company that develops targeted protein degraders, drugs designed to remove disease-causing proteins from cells. Its lead drug, bexobrutideg, degrades the BTK protein and is in a Phase 3 trial in chronic lymphocytic leukemia, co-developed with Roche since 2026.",
+ "customers": "It has no approved products yet: its revenue comes from partners Roche, Gilead, Sanofi and Pfizer, which pay license fees, milestones and research funding. Future patients would include people with blood cancers and autoimmune diseases.",
  "money": [
   [
-   "Collaboration revenue",
-   "all revenue",
-   "Payments from drug-discovery partnerships with larger pharmaceutical companies"
+   "Revenue",
+   "$673.1 million",
+   "Fiscal third quarter of 2026 (to August 31), including $653.2 million of license revenue from Roche"
   ],
   [
-   "Net result",
-   "$264 million net loss",
-   "2025, on collaboration revenue of $84 million"
+   "Net income",
+   "$549.8 million",
+   "Fiscal third quarter of 2026, or $4.73 a diluted share"
+  ],
+  [
+   "Cash and investments",
+   "$1.1 billion",
+   "August 31, 2026"
   ]
  ],
- "moat": "Deep know-how in E3 ligases and an AI-assisted discovery engine for degraders, plus partnerships with large drugmakers.",
+ "moat": "Nurix’s advantage is a protein-degradation platform with a lead drug in Phase 3 and a global partner, Roche, that pays 60% of development costs and shares U.S. profits equally. Its weakness is that it has no approved product and relies on one-off partner payments for revenue.",
  "rivals": [
-  "Arvinas|ARVN",
   "Kymera Therapeutics|KYMR",
-  "BeiGene (BeOne) BTK degrader"
+  "Arvinas|ARVN",
+  "BeOne Medicines|ONC"
  ],
  "risks": [
-  "Clinical trial failures or safety issues",
-  "Competition from established BTK inhibitors and other degraders",
-  "Need for more funding",
-  "Dependence on partners"
+  "No approved products; the large Roche payment does not repeat",
+  "Phase 3 results are years away and could disappoint",
+  "Competition from approved BTK inhibitors such as pirtobrutinib",
+  "Spending rises with Phase 3 and combination studies"
  ],
- "watch": "Watch data and the start of pivotal trials for bexobrutideg.",
- "updated": "2026-12"
+ "opportunities": [
+  "First patient dosed in the Phase 3 DAYBreak CLL-306 trial against pirtobrutinib, with about 620 patients",
+  "A 92.9% response rate in Phase 1b patients previously treated with a BTK inhibitor but not a BCL2 inhibitor",
+  "Development with Roche across blood cancers, immunology and neurology"
+ ],
+ "watch": "Fiscal fourth-quarter results in early 2027, enrolment in DAYBreak CLL-306, new combination data and progress in the Roche collaboration.",
+ "updated": "2026-12",
+ "view": [
+  "Nurix reported results for its fiscal third quarter, which ended August 31, on October 12. Revenue jumped to $673.1 million from $7.9 million a year earlier, including $653.2 million of license revenue from its new collaboration with Roche on bexobrutideg and a $10.0 million development milestone from Sanofi. Net income was $549.8 million, or $4.73 a diluted share, against a loss of $86.4 million a year earlier, and cash, equivalents and marketable securities reached $1.1 billion.",
+  "Under the Roche deal the two companies co-develop and co-commercialize bexobrutideg across blood cancers, immunology and neurology; Roche pays 60% of development costs, U.S. profits and losses are split equally and Nurix earns tiered royalties outside the U.S. The first patient was dosed in DAYBreak CLL-306, a Phase 3 trial comparing bexobrutideg with pirtobrutinib in about 620 patients with relapsed or refractory CLL. Nurix also stopped developing NX-2127 to focus its own portfolio.",
+  "Late December 2026 found the shares near $15.82, a market value of about $1.7 billion, of which the $1.1 billion of cash and investments is about two-thirds. We leave out the P/E, price-to-sales and cash flow multiples, which the one-time Roche payment distorts; without it Nurix would have reported a loss, as in its earlier quarters. Nurix pays no dividend."
+ ],
+ "bull": "Bexobrutideg succeeds in Phase 3, Roche helps it reach several diseases and the platform yields more drugs.",
+ "bear": "Trials disappoint, approved BTK drugs keep the market and the cash runs down."
 }

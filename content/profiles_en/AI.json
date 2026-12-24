@@ -1,36 +1,48 @@
 {
  "t": "AI",
- "what": "C3.ai sells enterprise AI software. In fiscal 2027 it rebuilt its business around C3 Code, an enterprise AI application builder that bundles its agentic AI platform and ready-made applications for uses such as predictive maintenance, supply chain and fraud detection; customers can sign up from $1,000 a month. Founder Thomas Siebel is chairman and CEO.",
- "customers": "Large companies in energy, manufacturing, finance and utilities, and US government agencies including defense.",
+ "what": "C3.ai is an enterprise AI software company. Its product is now C3 Code, an AI application builder that designs, builds, tests and deploys enterprise applications from a description, with C3’s platform, data models, machine-learning models and agents built in; it sells mainly to industrial companies and government agencies.",
+ "customers": "Large industrial companies and U.S. federal agencies, including defense customers; C3 Code is also sold through a click-through agreement starting at $1,000 a month.",
  "money": [
   [
-   "Subscriptions",
-   "most",
-   "Software subscriptions"
-  ],
-  [
-   "Professional services",
-   "rest",
-   "Implementation and pilots"
-  ],
-  [
    "Revenue",
-   "$250 million",
-   "Fiscal year to April 2026; net loss $470 million"
+   "$53.2 million",
+   "Fiscal second quarter of 2027 (to October 31, 2026), down 29% from a year earlier"
+  ],
+  [
+   "Subscription revenue",
+   "$50.7 million",
+   "Fiscal second quarter of 2027, 95% of the total"
+  ],
+  [
+   "Non-GAAP loss per share",
+   "$0.17",
+   "Fiscal second quarter of 2027"
   ]
  ],
- "moat": "An early enterprise AI platform with long-running deployments at some large customers.",
+ "moat": "C3.ai’s advantage is years of enterprise AI work for industrial and defense customers, with ready data models and applications now built into one product. Its weakness is shrinking revenue, heavy losses and fierce competition from much larger cloud and data software companies.",
  "rivals": [
   "Palantir|PLTR",
-  "Salesforce|CRM",
-  "Snowflake|SNOW"
+  "Snowflake|SNOW",
+  "BigBear.ai|BBAI"
  ],
  "risks": [
-  "Falling revenue and withdrawn full-year guidance",
-  "Large losses",
-  "Competition from bigger AI platforms",
-  "Execution of the C3 Code model change"
+  "Revenue fell 29% from a year earlier",
+  "Full-year fiscal 2027 guidance was withdrawn during the shift to C3 Code",
+  "Large operating losses continue",
+  "Competition from Palantir, cloud providers and AI start-ups"
  ],
- "watch": "Watch C3 Code adoption, revenue trend and cash burn.",
- "updated": "2026-12"
+ "opportunities": [
+  "C3 Code launched with click-through sign-up from $1,000 a month",
+  "The restructuring is complete",
+  "Existing customers move to C3 Code on pricing meant to be revenue neutral"
+ ],
+ "watch": "Fiscal third-quarter 2027 results in early 2027, new guidance, and early C3 Code sign-ups and revenue.",
+ "updated": "2026-12",
+ "view": [
+  "C3.ai reported results for its fiscal second quarter of 2027, which ended October 31, 2026, on December 2. Revenue was $53.2 million, within its guidance of $51 million to $55 million but down 29% from a year earlier, and subscription revenue was $50.7 million, or 95% of the total. The non-GAAP loss was $0.17 a share, narrower than analysts expected, and the company said it had completed its restructuring.",
+  "Management called the move to C3 Code the most important change to its business model since the company was founded: C3 Code, which builds enterprise AI applications from a description, is now the product, and the C3 Agentic AI Platform and applications are no longer sold separately. Customers can sign up from $1,000 a month, and existing customers are being moved to C3 Code on pricing meant to be revenue neutral. Because the transition makes the near term harder to predict, C3.ai withdrew its full-year fiscal 2027 guidance and plans to give new guidance with third-quarter results.",
+  "Late December 2026 found the shares near $4.85, a market value of about $0.8 billion. The stock trades at about 3.8 times trailing sales and 1.2 times book value; with about $0.6 billion of cash on the balance sheet, the enterprise value is about $0.2 billion, roughly one times sales. There is no P/E, because C3.ai lost money over the past year. It pays no dividend."
+ ],
+ "bull": "C3 Code wins customers quickly, revenue returns to growth and losses narrow.",
+ "bear": "Revenue keeps falling during the transition, losses drain cash and larger rivals win AI budgets."
 }

@@ -1,36 +1,48 @@
 {
  "t": "NBHC",
- "what": "National Bank Holdings, based in Greenwood Village, Colorado, is the holding company of NBH Bank, which operates more than 90 banking centers mainly in Colorado and the greater Kansas City area, plus other western markets. It is also building 2UniFi, a digital platform for small business banking. In January 2026 it completed its acquisition of Vista Bancshares, adding Dallas-Fort Worth, Austin, Lubbock and Palm Beach, Florida, and lifting total assets to about $12.6 billion; it is adopting the Vista Bank name across the bank.",
- "customers": "Businesses and households in its markets.",
+ "what": "National Bank Holdings is the holding company for NBH Bank, a regional bank based in Denver. It operates community banking brands in Colorado, Texas and other states, including Vista Bank, which it acquired in 2026, and runs 2UniFi, a digital banking platform for small businesses.",
+ "customers": "Businesses, real estate borrowers and households in its markets in Colorado, Texas and other western and midwestern states, plus small businesses that use its digital platform.",
  "money": [
   [
+   "Net loss",
+   "$8.8 million",
+   "Third quarter of 2026, or $0.20 a diluted share"
+  ],
+  [
+   "Provision for credit losses",
+   "$40.6 million",
+   "Third quarter of 2026, tied to specifically identified loans"
+  ],
+  [
    "Net interest income",
-   "largest",
-   "Interest on loans and securities minus deposit costs"
-  ],
-  [
-   "Fees",
-   "smaller",
-   "Service charges, mortgage and trust fees"
-  ],
-  [
-   "Revenue",
-   "$416 million",
-   "2025; net income $110 million"
+   "$112.9 million",
+   "Third quarter of 2026, up from $109.3 million in the second quarter"
   ]
  ],
- "moat": "Strong deposit base and relationships in growing western markets.",
+ "moat": "National Bank Holdings’ advantage is a commercial banking franchise in growing western markets, widened by Vista Bank in Texas, plus a digital platform for small businesses. Its weakness is the credit losses in its specialty lending that turned the third quarter into a loss.",
  "rivals": [
-  "UMB Financial|UMBF",
   "Glacier Bancorp|GBCI",
-  "Western Alliance|WAL"
+  "First Interstate BancSystem|FIBK",
+  "Zions Bancorporation|ZION"
  ],
  "risks": [
-  "Commercial real estate credit",
-  "Interest-rate changes",
-  "2UniFi investment costs",
-  "Deposit competition"
+  "Credit losses in its specialty banking group",
+  "Acquisition and restructuring costs of $15.2 million in the third quarter",
+  "An impairment on a fintech partnership investment",
+  "Commercial real estate exposure"
  ],
- "watch": "Watch loan growth and progress of 2UniFi.",
- "updated": "2026-12"
+ "opportunities": [
+  "Net interest income of $112.9 million, up 28% from a year earlier",
+  "Loans grew $119.4 million in the quarter to $9.9 billion",
+  "Completed a share repurchase program of 949,526 shares for $39.15 million"
+ ],
+ "watch": "Fourth-quarter 2026 results in January 2027, credit costs in the specialty banking group and the payoff from the Vista Bank acquisition.",
+ "updated": "2026-12",
+ "view": [
+  "National Bank Holdings reported third-quarter 2026 results on October 27. It posted a net loss of $8.8 million, or $0.20 a diluted share, against net income of $26.5 million, or $0.58 a share, in the second quarter, after a $40.6 million provision for credit losses tied to specifically identified loans, $15.2 million of acquisition and restructuring costs and a $4.0 million impairment on a fintech partnership investment. Chief executive Tim Laney called it a deeply disappointing quarter.",
+  "Excluding the acquisition and restructuring costs, adjusted net income was $2.9 million, or $0.06 a share. Net interest income rose to $112.9 million from $109.3 million in the second quarter, while non-interest income fell to $13.5 million from $19.8 million. Loans grew $119.4 million to $9.9 billion and average deposits rose $96.0 million to $10.3 billion. The company also completed a share repurchase program of 949,526 shares for $39.15 million.",
+  "Late December 2026 found the shares near $30.50, a market value of about $1.3 billion. The stock trades at about 24 times trailing earnings, which the third-quarter loss holds down, about 8 times forward estimates and 0.8 times book value. We leave out price-to-sales and EV/EBITDA, which do not suit a bank whose business is lending out deposits. The dividend yields about 4.3%."
+ ],
+ "bull": "Credit costs fall back, Vista adds growth and earnings return to their earlier level.",
+ "bear": "More problem loans surface, costs stay high and the loss proves more than a one-off."
 }

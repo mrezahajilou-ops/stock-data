@@ -1,36 +1,48 @@
 {
  "t": "BL",
- "what": "BlackLine sells cloud software that automates accounting close work. Its products reconcile accounts, match transactions, manage intercompany accounting and invoice-to-cash processes for finance teams.",
- "customers": "Finance and accounting departments of large and mid-sized companies worldwide.",
+ "what": "BlackLine is a software company that automates the financial close, accounting and accounts receivable work of finance departments. Its cloud platform handles account reconciliations, journal entries, intercompany accounting and invoice-to-cash processes, and it now offers AI agents for these tasks.",
+ "customers": "Accounting and finance teams at mid-sized and large companies around the world, including many of the largest global enterprises; it had 4,316 customers at the end of September 2026.",
  "money": [
   [
-   "Subscriptions",
-   "nearly all",
-   "Software subscriptions"
-  ],
-  [
-   "Services",
-   "small",
-   "Implementation services"
-  ],
-  [
    "Revenue",
-   "$700 million",
-   "2025; net income $25 million"
+   "$193.4 million",
+   "Third quarter of 2026, up 8.5%"
+  ],
+  [
+   "Free cash flow",
+   "$57.5 million",
+   "Third quarter of 2026, a 30% margin"
+  ],
+  [
+   "Remaining performance obligation",
+   "$1.1 billion",
+   "September 30, 2026, up 14.3% from a year earlier"
   ]
  ],
- "moat": "Strong position in financial close software and a partnership with SAP.",
+ "moat": "BlackLine’s advantage is its position as a specialist in the financial close, with deep links into large ERP systems and customers who sign long multi-year contracts. Its weakness is slower growth as ERP vendors bundle similar tools and customers take longer to decide.",
  "rivals": [
   "Workiva|WK",
   "Oracle|ORCL",
-  "SAP"
+  "SAP|SAP"
  ],
  "risks": [
-  "Slower customer growth",
-  "Competition from ERP vendors",
-  "Changes to the SAP partnership",
-  "Pricing pressure"
+  "Full-year 2026 revenue guidance was lowered to $759.5 million to $761.5 million",
+  "The customer count fell to 4,316 from 4,424 a year earlier",
+  "Large ERP vendors offer overlapping close and reconciliation tools",
+  "Slower growth in professional services"
  ],
- "watch": "Watch net revenue retention and large-customer growth.",
- "updated": "2026-12"
+ "opportunities": [
+  "Non-GAAP operating margin rose to 25.9% from 21.4%",
+  "Platform pricing already covers 23% of eligible annual recurring revenue",
+  "A $100 million increase to the share buyback program"
+ ],
+ "watch": "Fourth-quarter 2026 results in early 2027, against guidance of $195 million to $197 million of revenue, and the take-up of its AI agents.",
+ "updated": "2026-12",
+ "view": [
+  "BlackLine reported third-quarter 2026 results on November 5. Revenue rose 8.5% to $193.4 million, with subscription revenue up 9% to $183.1 million and professional services up 2% to $10.3 million. GAAP net income attributable to BlackLine was $10.6 million, or $0.18 a diluted share, against $5.3 million a year earlier, and non-GAAP net income was $44.7 million, or $0.64 a share. The non-GAAP operating margin widened to 25.9% from 21.4%.",
+  "Operating cash flow was $67.1 million and free cash flow $57.5 million. Billings grew 5.7% to $170.9 million and remaining performance obligations rose 14.3% to $1.1 billion, as customers made larger and longer commitments. Citing the timing of customer decisions and slower services growth, BlackLine cut its 2026 revenue guidance to $759.5 million to $761.5 million from $765 million to $769 million and guided fourth-quarter revenue to $195 million to $197 million. It also added $100 million to its buyback program.",
+  "Late December 2026 found the shares near $26.09, a market value of about $1.5 billion. The stock trades at about 40 times trailing GAAP earnings and about 10 times forward estimates, which are on an adjusted basis that leaves out stock-based pay, 2.0 times sales, 8 times free cash flow, 18 times EBITDA and 4.8 times book value. BlackLine pays no dividend."
+ ],
+ "bull": "AI agents and platform pricing lift growth while margins and buybacks raise earnings per share.",
+ "bear": "ERP vendors bundle similar tools, customer decisions keep slipping and growth slows further."
 }

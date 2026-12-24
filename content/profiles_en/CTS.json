@@ -1,37 +1,48 @@
 {
  "t": "CTS",
- "what": "CTS Corporation, founded in 1896 and based in Lisle, Illinois, designs and makes sensors, actuators and electronic components. Its products include piezoelectric ceramics, temperature and pressure sensors, EMI filters, frequency-control devices and pedal and position sensors.",
- "customers": "Manufacturers and tier-one suppliers in aerospace and defense, industrial, medical and transportation markets.",
+ "what": "CTS designs and manufactures sensors, actuators and electronic components, products it describes as helping customers sense, connect and move. They go into aerospace and defense systems, industrial equipment, medical devices and vehicles, and the company has plants in North America, Europe and Asia.",
+ "customers": "Makers of aerospace and defense systems, industrial equipment, medical devices and vehicles; diversified end markets, everything outside transportation, now account for 60% of sales.",
  "money": [
   [
-   "Aerospace, defense, industrial and medical",
-   "majority",
-   "Sensors, piezo components and filters for diversified markets"
+   "Sales",
+   "$149.6 million",
+   "Third quarter of 2026, up 5%"
   ],
   [
-   "Transportation",
-   "smaller",
-   "Pedal, position and other sensors for vehicles"
+   "Adjusted diluted EPS",
+   "$0.77",
+   "Third quarter of 2026, up from $0.60"
   ],
   [
-   "Revenue",
-   "$541 million",
-   "2025; net income $65 million"
+   "Operating cash flow",
+   "$43.5 million",
+   "Third quarter of 2026, up from $29.0 million"
   ]
  ],
- "moat": "Specialized materials and design expertise in piezoelectric ceramics and sensors, and long qualification cycles that make customers slow to switch.",
+ "moat": "CTS’s advantage is engineered components designed into long-life products such as medical devices and defense systems, which makes customers slow to switch. Its weakness is its small size against large component makers and a remaining dependence on the cyclical vehicle market.",
  "rivals": [
-  "Sensata|ST",
-  "TE Connectivity|TE",
-  "Littelfuse|LFUS",
+  "TE Connectivity|TEL",
+  "Sensata Technologies|ST",
   "Amphenol|APH"
  ],
  "risks": [
-  "Auto and industrial production cycles",
-  "Customer concentration",
-  "Integration of acquisitions",
-  "Trade tariffs on a global manufacturing footprint"
+  "Transportation sales, about 40% of the total, grew only 2%",
+  "Tariffs and trade rules affecting its plants and customers",
+  "Integration of the Millar acquisition",
+  "Competition from much larger component makers"
  ],
- "watch": "Watch growth in medical and defense sales as it reduces reliance on transportation.",
- "updated": "2026-12"
+ "opportunities": [
+  "Diversified end-market sales grew 7% and reached 60% of the total",
+  "Adjusted gross margin rose to 42.2% from 38.9%",
+  "Millar adds medical pressure-sensing products with about $30 million of annual revenue"
+ ],
+ "watch": "Fourth-quarter 2026 results in early 2027 against the raised guidance, the integration of Millar and margins.",
+ "updated": "2026-12",
+ "view": [
+  "CTS reported third-quarter 2026 results on October 27. Sales rose 5% to $149.6 million, with diversified end markets, which include industrial, aerospace and defense and medical, up 7% to 60% of the total and transportation up 2%. Net income rose to $17.8 million, or 11.9% of sales, from $13.7 million, and diluted EPS increased to $0.61 from $0.46; adjusted diluted EPS was $0.77, against $0.60.",
+  "Adjusted gross margin improved to 42.2% from 38.9%, operating cash flow rose to $43.5 million from $29.0 million and free cash flow was $41.1 million. CTS raised its 2026 guidance to sales of $580 million to $590 million and adjusted diluted EPS of $2.78 to $2.88. On October 23 it completed the purchase of Millar Holdings, a maker of pressure-sensing technologies for medical devices, life sciences and industrial uses, for $50 million, with up to $20 million more tied to performance targets.",
+  "Late December 2026 found the shares near $60.74, a market value of about $1.7 billion. The stock trades at about 24 times trailing earnings and 21 times forward estimates, 3.0 times sales, 16 times free cash flow, 13 times EBITDA and 3.0 times book value. The small quarterly dividend yields about 0.3%."
+ ],
+ "bull": "Medical, defense and industrial sales keep growing, margins stay at records and Millar adds growth.",
+ "bear": "Vehicle demand weakens, tariffs raise costs and growth in diversified markets slows."
 }

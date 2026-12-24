@@ -973,6 +973,11 @@ def dr_ratio(facts):
 
 
 
+# Depositary ratios of ADRs that do not tag NumberOfSharesRepresentedByOneDepositaryReceipt, when the share-count
+# guess fails. 24 Dec 2026: Toyota (1 ADS = 10 shares) has about 10% fewer shares today than its FY2026 weighted
+# count, so the ADS count today / the FY2026 share count (0.090) was snapped to 1/11 and every earlier year came out
+# per 11 shares: FY2025 EPS $25.97 per ADS against about $23.6 (JPY 359.56 x 10).
+DR_FIX = {"TM": 10.0}
 DPS_TAGS = ("CommonStockDividendsPerShareDeclared", "CommonStockDividendsPerShareCashPaid")
 
 
@@ -3376,7 +3381,8 @@ def finish(recs, market):
         # the depositary ratio the company tags itself wins over the guess from share counts, when the latest ordinary
         # shares outstanding / that ratio agree with the market's ADS count (share issuance since the year end cannot
         # then pose as a different ratio - Kazia, see dr_ratio())
-        _dr, _so = r.get("dr_ratio") if r.get("foreign") else None, (r.get("bs") or {}).get("shares_out") or last.get("shares_out")
+        _dr = (r.get("dr_ratio") or DR_FIX.get(r["ticker"])) if r.get("foreign") else None
+        _so = (r.get("bs") or {}).get("shares_out") or last.get("shares_out") or (sh if r["ticker"] in DR_FIX else None)
         if _dr and _so and 0.6 < implied / (_so / _dr) < 1.6:
             n, r["_dr"] = 1.0 / _dr, True
         if not r.get("foreign") and n not in (1000, 1e6):

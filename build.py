@@ -164,7 +164,9 @@ CONCEPTS = {
                          "ifrs-full:NoncurrentPortionOfNoncurrentBorrowings",
                          # 23 Dec 2026, from tag_diag.json "_debt_tags" (companies whose latest year had no debt figure):
                          "us-gaap:LongTermLoansPayable", "us-gaap:ConvertibleLongTermNotesPayable", "us-gaap:OtherLongTermNotesPayable",
-                         "us-gaap:OtherLoansPayableLongTerm", "us-gaap:ConvertibleSubordinatedDebtNoncurrent"]),
+                         "us-gaap:OtherLoansPayableLongTerm", "us-gaap:ConvertibleSubordinatedDebtNoncurrent",
+                         # 24 Dec 2026 (tag_diag "_debt_tags"): IFRS non-current notes and debt securities issued
+                         "ifrs-full:NoncurrentPortionOfNoncurrentNotesAndDebenturesIssued", "ifrs-full:NoncurrentDebtInstrumentsIssued"]),
     # total debt tags (already include the current portion)
     "debt_total": ("inst", ["us-gaap:DebtLongtermAndShorttermCombinedAmount",
                             "us-gaap:LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities", "us-gaap:LongTermDebt",
@@ -174,7 +176,9 @@ CONCEPTS = {
                             # 23 Dec 2026 (tag_diag "_debt_tags"): totals only - partial lines such as SecuredDebt or
                             # UnsecuredDebt alone would understate debt when the company has both
                             "us-gaap:LoansPayable", "us-gaap:NotesAndLoansPayable", "us-gaap:ConvertibleDebt", "us-gaap:LineOfCredit",
-                            "us-gaap:LoansPayableToBank", "us-gaap:OtherLongTermDebt"]),
+                            "us-gaap:LoansPayableToBank", "us-gaap:OtherLongTermDebt",
+                            # 24 Dec 2026 (tag_diag "_debt_tags" after the full build): IFRS total of notes and debentures
+                            "ifrs-full:NotesAndDebenturesIssued"]),
     "debt_st": ("inst", ["us-gaap:LongTermDebtCurrent", "us-gaap:DebtCurrent", "us-gaap:ShortTermBorrowings",
                          "us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent", "ifrs-full:ShorttermBorrowings",
                          "ifrs-full:CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings", "us-gaap:CommercialPaper",
@@ -184,7 +188,10 @@ CONCEPTS = {
                          "us-gaap:ShortTermBankLoansAndNotesPayable", "us-gaap:LoansPayableToBankCurrent", "us-gaap:NotesPayableToBankCurrent",
                          "us-gaap:OtherNotesPayableCurrent", "us-gaap:OtherLoansPayableCurrent", "us-gaap:NotesPayableRelatedPartiesClassifiedCurrent",
                          "us-gaap:ShortTermNonBankLoansAndNotesPayable", "us-gaap:OtherShortTermBorrowings", "us-gaap:ConvertibleSubordinatedDebtCurrent",
-                         "ifrs-full:CurrentPortionOfLongtermBorrowings"]),
+                         "ifrs-full:CurrentPortionOfLongtermBorrowings",
+                         # 24 Dec 2026 (tag_diag "_debt_tags"): IFRS current notes and debt securities issued
+                         "ifrs-full:CurrentNotesAndDebenturesIssuedAndCurrentPortionOfNoncurrentNotesAndDebenturesIssued",
+                         "ifrs-full:CurrentDebtInstrumentsIssued"]),
     "goodwill": ("inst", ["us-gaap:Goodwill", "ifrs-full:Goodwill"]),
     "intangibles": ("inst", ["us-gaap:IntangibleAssetsNetExcludingGoodwill",
                              "ifrs-full:IntangibleAssetsOtherThanGoodwill"]),

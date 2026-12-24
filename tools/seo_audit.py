@@ -6,6 +6,21 @@ SITES = ['stockanaliz.com', 'saqrmarkets.com', 'bolsacondor.com', 'borsakartal.c
 KEYS = {'stockanaliz.com': '61a76a36b324d9427077dc4022a95953', 'saqrmarkets.com': '9a0c26a7cc2c36c767ce39e3d5bd1cf3'}
 ROB = re.compile(r'<meta[^>]+name=["\']robots["\'][^>]*>', re.I)
 UA = 'Mozilla/5.0 (compatible; seo-audit)'
+# Pages to look at by name on each run: (path, text that must be on the page or '').  Edit freely; it only prints.
+CHECK = {
+ 'stockanaliz.com': [('/news/broadcom-stock-forecast-2030/', '2030'), ('/news/netflix-stock-forecast-2030/', '2030'),
+                     ('/stocks/chd/', ''), ('/stocks/dov/', ''), ('/stocks/lscc/', ''), ('/stocks/on/', ''), ('/stocks/con/', '58,000 patient visits')],
+ 'aktienadler.com': [('/aktien/chd/', ''), ('/aktien/dov/', ''), ('/aktien/lscc/', ''), ('/aktien/on/', ''), ('/aktien/clne/', '')],
+ 'bolsacondor.com': [('/acciones/cgem/', ''), ('/acciones/lkq/', '3.320 millones'), ('/acciones/arco/', '1.330 millones')],
+ 'bolsagaviao.com': [('/acoes/cgem/', ''), ('/acoes/arco/', 'Quem pede um Big Mac'), ('/acoes/lkq/', 'maior distribuidora')],
+ 'boursefaucon.com': [('/actions/cgem/', ''), ('/actions/lkq/', 'Nouveau directeur'), ('/actions/con/', 'Concentra soigne')],
+ 'borsafalco.com': [('/azioni/cgem/', ''), ('/azioni/ero/', 'Ero Copper ha sede a Vancouver'), ('/azioni/golf/', 'Fairhaven')],
+ 'kabutakajp.com': [('/stocks/cgem/', ''), ('/stocks/con/', '\u30b3\u30f3\u30bb\u30f3\u30c8\u30e9\u306f'), ('/stocks/dk/', '\u30c7\u30ec\u30afUS\u306f')],
+ 'jusikmae.com': [('/stocks/cgem/', ''), ('/stocks/golf/', '\ubbf8\uc2a4\ud1a0\ud640\ub529\uc2a4'), ('/stocks/arco/', '\uc544\ub974\ucf54\uc2a4 \ub3c4\ub77c\ub3c4\uc2a4\ub294')],
+ 'sahamelang.com': [('/saham/cgem/', ''), ('/saham/wen/', 'jaringan restoran hamburger'), ('/saham/cpa/', 'maskapai penerbangan Panama')],
+ 'cophieudaibang.com': [('/co-phieu/cgem/', ''), ('/co-phieu/dk/', 'Delek US l\u00e0 c\u00f4ng ty l\u1ecdc d\u1ea7u'), ('/co-phieu/ero/', 'Ero Copper l\u00e0 c\u00f4ng ty khai kho\u00e1ng')],
+ 'borsakartal.com': [('/hisseler/aos/', 'A. O. Smith (AOS)'), ('/hisseler/box/', 'Box (BOX)'), ('/hisseler/lkq/', 'alternatif yedek par\u00e7an\u0131n')],
+}
 
 def get(url):
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Encoding': 'gzip'})
@@ -57,6 +72,15 @@ for d in SITES:
         if st != 200 or 'noindex' in xr.lower() or (m and 'noindex' in m.group(0).lower()):
             bad.append('%s[%s %s %s]' % (u, st, xr, m.group(0)[:60] if m else ''))
     print('AUDIT %s sampled %d, problems %d %s' % (d, len(sample), len(bad), ' '.join(bad[:8])))
+    _in = set(urls)
+    for u, marker in CHECK.get(d, []):
+        st, xr, html = get('https://%s%s' % (d, u))
+        m = ROB.search(html[:30000])
+        rob = 'noindex' if ('noindex' in xr.lower() or (m and 'noindex' in m.group(0).lower())) else 'index'
+        print('AUDIT %s check %s: http %s, %s, seo-index %s%s' % (d, u, st, rob, 'yes' if u in _in else 'no', (', text ' + ('found' if marker in html else 'MISSING')) if marker else ''))
+    _c = sorted(u for u in urls if '/cgem/' in u)
+    if _c:
+        print('AUDIT %s cgem pages in seo-index: %d %s' % (d, len(_c), ' '.join(_c[:8])))
     if len(sys.argv) > 1 and sys.argv[1] == 'indexnow' and d in KEYS and urls:
         lst = ['https://%s%s' % (d, u) for u in urls if reopened(d, u)]
         for i in range(0, len(lst), 9000):

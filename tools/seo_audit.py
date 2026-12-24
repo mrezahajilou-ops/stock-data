@@ -8,12 +8,13 @@ ROB = re.compile(r'<meta[^>]+name=["\']robots["\'][^>]*>', re.I)
 UA = 'Mozilla/5.0 (compatible; seo-audit)'
 # Pages to look at by name on each run: (path, text that must be on the page or '').  Edit freely; it only prints.
 CHECK = {
- 'stockanaliz.com': [('/news/broadcom-stock-forecast-2030/', '2030'), ('/news/netflix-stock-forecast-2030/', '2030'),
-                     ('/stocks/chd/', ''), ('/stocks/dov/', ''), ('/stocks/lscc/', ''), ('/stocks/on/', ''), ('/stocks/con/', '58,000 patient visits'),
-                     ('/stocks/ge/financials/ratios/', 'Ratios and Metrics'), ('/stocks/aapl/financials/ratios/', 'Ratios and Metrics'), ('/stocks/ge/financials/', ''),
-                     ('/stocks/aapl/financials/income-statement/', 'Income Statement'), ('/stocks/bhp/financials/ratios/', 'Ratios and Metrics')],
- 'aktienadler.com': [('/aktien/chd/', ''), ('/aktien/dov/', ''), ('/aktien/lscc/', ''), ('/aktien/on/', ''), ('/aktien/clne/', '')],
- 'bolsacondor.com': [('/acciones/cgem/', ''), ('/acciones/lkq/', '3.320 millones'), ('/acciones/arco/', '1.330 millones')],
+ 'stockanaliz.com': [('/news/broadcom-stock-forecast-2030/', '2030'), ('/news/netflix-stock-forecast-2030/', '2030'), ('/news/eli-lilly-stock-forecast-2030/', 'Eli Lilly'),
+                     ('/stocks/chd/', ''), ('/stocks/dov/', ''), ('/stocks/lscc/', ''), ('/stocks/on/', ''),
+                     ('/stocks/ge/financials/ratios/', 'Ratios and Metrics'), ('/stocks/ge/financials/', ''), ('/stocks/aapl/financials/', ''),
+                     ('/stocks/aapl/financials/income-statement/', 'Income Statement')],
+ 'aktienadler.com': [('/aktien/chd/', ''), ('/aktien/dov/', ''), ('/aktien/lscc/', ''), ('/aktien/on/', ''), ('/aktien/ship/', 'Glyfada'), ('/aktien/tlry/', 'CC Pharma')],
+ 'bolsacondor.com': [('/acciones/cgem/', ''), ('/acciones/hafn/estados-financieros/', ''),
+                     ('/noticias/bolsa-hoy-23-diciembre-2026-cierre-dow-50000-chips/', '50.106,46'), ('/noticias/', 'vuelve a los 50.000')],
  'bolsagaviao.com': [('/acoes/cgem/', ''), ('/acoes/arco/', 'Quem pede um Big Mac'), ('/acoes/lkq/', 'maior distribuidora')],
  'boursefaucon.com': [('/actions/cgem/', ''), ('/actions/lkq/', 'Nouveau directeur'), ('/actions/con/', 'Concentra soigne')],
  'borsafalco.com': [('/azioni/cgem/', ''), ('/azioni/ero/', 'Ero Copper ha sede a Vancouver'), ('/azioni/golf/', 'Fairhaven')],

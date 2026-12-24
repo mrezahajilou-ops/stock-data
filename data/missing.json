@@ -66,12 +66,6 @@
 "cik": null
 },
 {
-"t": "BEP",
-"mcap": 24287560691,
-"why": "no usable annual data",
-"cik": 2154631
-},
-{
 "t": "ARXS",
 "mcap": 23273264800,
 "why": "no usable annual data",
@@ -198,6 +192,12 @@
 "cik": 2090312
 },
 {
+"t": "BEPJ",
+"mcap": 5990276849,
+"why": "no companyfacts file",
+"cik": 1533232
+},
+{
 "t": "JMKE",
 "mcap": 5889025206,
 "why": "no usable annual data",
@@ -252,12 +252,6 @@
 "cik": 1569650
 },
 {
-"t": "WTM",
-"mcap": 4772702404,
-"why": "not in SEC ticker map",
-"cik": null
-},
-{
 "t": "MDA",
 "mcap": 4754963582,
 "why": "no usable annual data",
@@ -306,6 +300,12 @@
 "cik": 71508
 },
 {
+"t": "BEPI",
+"mcap": 4054760481,
+"why": "no companyfacts file",
+"cik": 1533232
+},
+{
 "t": "GEF.B",
 "mcap": 4022428371,
 "why": "not in SEC ticker map",
@@ -316,6 +316,12 @@
 "mcap": 3848937814,
 "why": "no usable annual data",
 "cik": 1348952
+},
+{
+"t": "BEPH",
+"mcap": 3846709916,
+"why": "no companyfacts file",
+"cik": 1533232
 },
 {
 "t": "MSGR",

@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "asia-open-dec24",
+   "t": "2026-12-24T00:01:00Z",
+   "text": "Asia opens higher after the US-China truce extension: Nikkei 225 +553.45 (0.92%) to 60,750.08, Kospi +69.88 (1.34%) to 5,293.32; Hong Kong and Australia close early for Christmas Eve.",
+   "src": "MLQ (CNBC/Yonhap data)",
+   "url": "https://mlq.ai/news/nikkei-opens-09-higher-and-kospi-13-as-us-china-truce-lifts-asia/"
+  },
+  {
+   "id": "us-china-truce-extension-dec23",
+   "t": "2026-12-23T21:58:00Z",
+   "text": "US and China agree to extend their trade truce by six months to July 10, 2027, Treasury Secretary Bessent and USTR Greer announce; the deal, which lowered tariffs and eased export restrictions, was due to expire Jan. 10.",
+   "src": "AP",
+   "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+  },
+  {
    "id": "us-close-dec23",
    "t": "2026-12-23T21:00:00Z",
    "text": "US close: stocks rise in the last full session of the holiday week; S&P 500 +60.37 (0.8%) to 7,378.44, Dow +325.23 (0.7%) to 50,106.46, Nasdaq +282.98 (1.1%) to 25,028.96, Russell 2000 +11.91 (0.5%) to 2,688.78.",
@@ -4684,5 +4698,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-23T21:30:47Z"
+ "updated": "2026-12-24T00:30:54Z"
 }

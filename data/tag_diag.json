@@ -40957,40 +40957,9 @@
 },
 "ifrs-full:CommercialPapersIssued": {
 "ex": [
-"BILPF",
-"BIPF-PA",
-"BIPF-PB",
-"BIPH",
-"BIPI",
-"BIPJ",
-"BRIPF",
 "KLAR"
 ],
-"n": 8
-},
-"ifrs-full:CurrentDebtInstrumentsIssued": {
-"ex": [
-"AMUB",
-"MLPB",
-"UBS",
-"VRAX",
-"WBKCY",
-"WEBNF"
-],
-"n": 6
-},
-"ifrs-full:CurrentNotesAndDebenturesIssuedAndCurrentPortionOfNoncurrentNotesAndDebenturesIssued": {
-"ex": [
-"CMCL",
-"FNUC",
-"LZM",
-"LZM-WT",
-"NWG",
-"QNTM",
-"RBSPF",
-"TCMEF"
-],
-"n": 9
+"n": 1
 },
 "ifrs-full:LoansPayableInDefault": {
 "ex": [
@@ -41000,35 +40969,11 @@
 ],
 "n": 3
 },
-"ifrs-full:NoncurrentDebtInstrumentsIssued": {
-"ex": [
-"AMUB",
-"MLPB",
-"UBS",
-"WBKCY",
-"WEBNF"
-],
-"n": 5
-},
-"ifrs-full:NoncurrentPortionOfNoncurrentNotesAndDebenturesIssued": {
-"ex": [
-"BTE",
-"CMCL"
-],
-"n": 2
-},
 "ifrs-full:NotesAndDebenturesIssued": {
 "ex": [
-"BAP",
-"BSBR",
-"BTE",
-"ELPC",
-"LZM",
-"LZM-WT",
-"NVNIF",
-"NVNWF"
+"WF"
 ],
-"n": 16
+"n": 1
 },
 "ifrs-full:OtherBorrowings": {
 "ex": [

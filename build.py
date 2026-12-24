@@ -2888,7 +2888,24 @@ def roll_from_yahoo(rec, e):
     rate = 1.0 if cur == "USD" else FX_LATEST.get(cur)
     if not rate:
         return 0
-    rows = [[d, v / rate, (ni / rate) if ni is not None else None] for d, v, ni, *_ in fq if d and v]
+    # 24 Dec 2026: the earnings module can give a quarter's net income as exactly 0 while Yahoo's own quarterly
+    # statements have the figure (Huntsman 2Q/3Q 2026: 0 against -6M and -18M; TXNM Energy: 0 against 71M and 163M),
+    # and the quarterly table showed break-even quarters. A zero is read from the statements of the same quarter,
+    # else left empty (a company with revenue does not earn exactly nothing).
+    _qn = [x for x in (((e or {}).get("ts") or {}).get("quarterlyNetIncomeCommonStockholders") or [])
+           if x and x[0] and isinstance(x[1], (int, float)) and x[1] != 0]
+
+    def _fq_ni(d, ni):
+        if ni is None:
+            return None
+        if ni != 0:
+            return ni / rate
+        m = next((x for x in _qn if abs(days(str(x[0])[:10], str(d)[:10])) <= 10), None)
+        if not m:
+            return None
+        r2 = 1.0 if (m[2] if len(m) > 2 and m[2] else "USD").upper() == "USD" else FX_LATEST.get(str(m[2]).upper())
+        return m[1] / r2 if r2 else None
+    rows = [[d, v / rate, _fq_ni(d, ni)] for d, v, ni, *_ in fq if d and v]
     last = rec["quarterly"][-1]
     same = next((r for r in rows if abs(days(r[0], last[0])) <= 10), None)
     if not same or not last[1] or abs(same[1] / last[1] - 1) > 0.03:

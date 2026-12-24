@@ -2130,15 +2130,26 @@ def forward(rec, mk):
         elif feps and feps > 0 and ref_.get("price") and 0.5 < price / ref_["price"] < 2 and price / feps >= 1.5:
             out["fwd_pe"] = price / feps
             out["fwd_eps"] = feps
-    if revn and revn > 0 and fx:
-        out["fwd_ps"] = mcap / (revn / fx)
-        out["fwd_rev"] = revn / fx
+    # 24 Dec 2026: the currency label of foreign filers' revenue estimates is not reliable (fin2.js says the same).
+    # Yahoo labels Coca-Cola FEMSA's, Vale's, Embraer's, Telecom Argentina's and JinkoSolar's estimates MXN, BRL,
+    # ARS and CNY while they are in dollars (KOF: 16.6bn against $15.2bn of trailing revenue), and dividing them by
+    # the exchange rate gave a forward P/S of 23 for Coca-Cola FEMSA and 1,220 for Telecom Argentina. Read them as
+    # dollars when only that reading lands next to the reported revenue (0.5-2.2x; home-currency reading outside 0.4-3x).
+    rfx = fx
+    if revn and revn > 0 and fx and fx != 1.0:
+        _t, _l = rec.get("ttm") or {}, rec["annual"][-1]
+        _rr = _t.get("revenue") if (_t.get("revenue") or 0) > 0 else _l.get("revenue")
+        if isinstance(_rr, (int, float)) and _rr > 0 and 0.5 <= revn / _rr <= 2.2 and not 0.4 <= revn / fx / _rr <= 3:
+            rfx = 1.0
+    if revn and revn > 0 and rfx:
+        out["fwd_ps"] = mcap / (revn / rfx)
+        out["fwd_rev"] = revn / rfx
         # forward P/FCF: no consensus FCF is published, so analysts' revenue x the company's own FCF margin
         # (latest 12 months, else last fiscal year)
         t, last = rec.get("ttm") or {}, rec["annual"][-1]
         fm = (t["fcf"] / t["revenue"]) if (t.get("fcf") is not None and t.get("revenue")) else last.get("fcf_margin")
         if fm and fm > 0 and rec.get("ticker") not in dcf_model.CLIENT_MONEY:
-            out["fwd_pfcf"] = mcap / (revn / fx * fm)
+            out["fwd_pfcf"] = mcap / (revn / rfx * fm)
     if e.get("tgt"):
         # quarter fields as published (the pages check q0 against the last reported quarter themselves); fiscal
         # years and the annual figures as corrected by _est_fix
@@ -3194,8 +3205,23 @@ def fix_mcap(recs, market):
             cur = e_.get("cur") or "USD"
             fx = 1.0 if cur == "USD" else FX_LATEST.get(cur)
             if fx:
-                implied = ref["pe"] * ref["ni"] / fx
-                if not 0.6 < mk["mcap"] / implied < 1.6:
+                implied, band = ref["pe"] * ref["ni"] / fx, (0.6, 1.6)
+                # 24 Dec 2026: Yahoo's P/E converts the trailing EPS at an older exchange rate than the one our net
+                # income is converted at, so this product moves with the currency. The peso fell about 12% after
+                # Yahoo's rate and Coca-Cola FEMSA showed $20.9bn against 210.1m ADSs x $112.67 = $23.7bn (16,806.7m
+                # shares, 80 to an ADS). The newest saved diluted ADS count (Yahoo) needs no exchange rate: use it when
+                # it is recent and on the same basis (within a third of the old estimate), with the usual 8% tolerance.
+                _snap_shares(t, "")
+                _sv = _SNAP["m"].get(t) or {}
+                _k = max(_sv, key=lambda k_: k_.split(":")[-1], default=None)
+                sc = _sv.get(_k) if _k else None
+                try:
+                    _fresh = bool(_k) and (dt.date.today() - dt.date.fromisoformat(_k.split(":")[-1][:10])).days < 460
+                except ValueError:
+                    _fresh = False
+                if _fresh and isinstance(sc, (int, float)) and sc > 0 and 0.75 < mk["price"] * sc / implied < 1.33:
+                    implied, band = mk["price"] * sc, (0.92, 1.08)
+                if not band[0] < mk["mcap"] / implied < band[1]:
                     fixed.append((t, round(mk["mcap"] / implied, 2)))
                     mk["mcap"] = implied
             continue

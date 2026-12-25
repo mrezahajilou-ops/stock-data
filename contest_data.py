@@ -59,13 +59,20 @@ def mdy(s):
         return None
 
 
+NQ_DOWN = [0]   # consecutive Nasdaq failures; Nasdaq stalls GitHub runners (Dec 2026), so stop after 3 instead of hitting the 20-min job limit
+
+
 def nasdaq_events(t, start_day):
     """Dividends from Nasdaq (Yahoo answers GitHub runners with 429)."""
     ev = []
     for ac in ('stocks', 'etf'):
+        if NQ_DOWN[0] >= 3:
+            return ev
         try:
-            j = nq_json('https://api.nasdaq.com/api/quote/%s/dividends?assetclass=%s' % (t.replace('-', '.'), ac))
+            j = nq_json('https://api.nasdaq.com/api/quote/%s/dividends?assetclass=%s' % (t.replace('-', '.'), ac), timeout=10)
+            NQ_DOWN[0] = 0
         except Exception as x:
+            NQ_DOWN[0] += 1
             print('nasdaq div', t, ac, 'failed', x)
             continue
         rows = (((j or {}).get('data') or {}).get('dividends') or {}).get('rows') or []
@@ -85,8 +92,11 @@ def nasdaq_events(t, start_day):
 def nasdaq_splits(tickers, start_day):
     """Splits from Nasdaq's split calendar (recent + upcoming)."""
     ev, want = [], set(tickers)
+    if NQ_DOWN[0] >= 3:
+        print('nasdaq splits skipped (Nasdaq not answering)')
+        return ev, False
     try:
-        j = nq_json('https://api.nasdaq.com/api/calendar/splits')
+        j = nq_json('https://api.nasdaq.com/api/calendar/splits', timeout=10)
     except Exception as x:
         print('nasdaq splits failed', x)
         return ev, False
@@ -111,8 +121,11 @@ def corp_events(tickers):
     ev, end = [], int(time.time()) + 86400
     start = end - 22 * 86400
     start_day = dt.datetime.utcfromtimestamp(start).strftime('%Y-%m-%d')
-    failed = []
+    failed, y429 = [], 0
     for t in tickers:
+        if y429 >= 5:   # Yahoo is rate-limiting this runner: don't spend the job's time on the rest
+            failed.append(t)
+            continue
         url = ('https://query2.finance.yahoo.com/v8/finance/chart/%s?period1=%d&period2=%d&interval=1d&events=div%%7Csplit'
                % (t.replace('.', '-'), start, end))
         try:
@@ -120,8 +133,10 @@ def corp_events(tickers):
             e = ((j.get('chart') or {}).get('result') or [{}])[0].get('events') or {}
         except Exception as x:
             print('corp', t, 'yahoo failed', x)
+            y429 = y429 + 1 if '429' in str(x) else 0
             failed.append(t)
             continue
+        y429 = 0
         for d in (e.get('dividends') or {}).values():
             if d.get('amount'):
                 ev.append({'t': t, 'type': 'div', 'd': dt.datetime.utcfromtimestamp(d['date']).strftime('%Y-%m-%d'), 'v': round(d['amount'], 6)})
@@ -137,6 +152,16 @@ def corp_events(tickers):
         sp, ok = nasdaq_splits(failed, start_day)
         ev += sp
         print('nasdaq fallback for', len(failed), 'tickers; split calendar', 'ok' if ok else 'FAILED')
+    if failed:
+        # events are applied once by the worker (idempotent): keep the last published ones that are still inside the window,
+        # so a day when both sources refuse does not drop a dividend before it is credited
+        try:
+            prev = get_json('https://raw.githubusercontent.com/%s/contest-data/corp.json' % os.environ.get('GITHUB_REPOSITORY', 'mrezahajilou-ops/stock-data'), timeout=20)
+            keep = [e for e in prev.get('events') or [] if e.get('t') in set(failed) and str(e.get('d', '')) >= start_day]
+            ev += keep
+            print('kept', len(keep), 'previous events for tickers without fresh data')
+        except Exception as x:
+            print('previous corp events unavailable', x)
     seen, out = set(), []
     for e in ev:
         k = (e['t'], e['type'], e['d'])

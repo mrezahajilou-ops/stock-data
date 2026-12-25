@@ -9,20 +9,22 @@ UA = 'Mozilla/5.0 (compatible; seo-audit)'
 # Pages to look at by name on each run: (path, text that must be on the page or '').  Edit freely; it only prints.
 CHECK = {
  'stockanaliz.com': [('/news/broadcom-stock-forecast-2030/', '2030'), ('/news/netflix-stock-forecast-2030/', '2030'), ('/news/eli-lilly-stock-forecast-2030/', 'Eli Lilly'),
+                     ('/news/walmart-stock-forecast-2030/', 'Walmart Connect'), ('/news/', 'Walmart stock forecast 2030'),
                      ('/stocks/chd/', ''), ('/stocks/dov/', ''), ('/stocks/lscc/', ''), ('/stocks/on/', ''),
                      ('/stocks/ge/financials/ratios/', 'Ratios and Metrics'), ('/stocks/ge/financials/', ''), ('/stocks/aapl/financials/', ''),
                      ('/stocks/aapl/financials/income-statement/', 'Income Statement')],
- 'aktienadler.com': [('/aktien/chd/', ''), ('/aktien/dov/', ''), ('/aktien/lscc/', ''), ('/aktien/on/', ''), ('/aktien/ship/', 'Glyfada'), ('/aktien/tlry/', 'CC Pharma')],
- 'bolsacondor.com': [('/acciones/cgem/', ''), ('/acciones/hafn/estados-financieros/', ''),
+ 'aktienadler.com': [('/aktien/chd/', ''), ('/aktien/dov/', ''), ('/aktien/lscc/', ''), ('/aktien/on/', ''), ('/aktien/ship/', 'Glyfada'), ('/aktien/tlry/', 'CC Pharma'),
+                     ('/aktien/hkd/', 'SpiderNet'), ('/aktien/mbi/', 'PREPA'), ('/aktien/mnro/', 'Fairport'), ('/aktien/fvrr/', 'AutoDS')],
+ 'bolsacondor.com': [('/acciones/cgem/', ''), ('/acciones/angh/', ''), ('/acciones/hafn/estados-financieros/', ''),
                      ('/noticias/bolsa-hoy-23-diciembre-2026-cierre-dow-50000-chips/', '50.106,46'), ('/noticias/', 'vuelve a los 50.000')],
- 'bolsagaviao.com': [('/acoes/cgem/', ''), ('/acoes/arco/', 'Quem pede um Big Mac'), ('/acoes/lkq/', 'maior distribuidora')],
- 'boursefaucon.com': [('/actions/cgem/', ''), ('/actions/lkq/', 'Nouveau directeur'), ('/actions/con/', 'Concentra soigne')],
- 'borsafalco.com': [('/azioni/cgem/', ''), ('/azioni/ero/', 'Ero Copper ha sede a Vancouver'), ('/azioni/golf/', 'Fairhaven')],
- 'kabutakajp.com': [('/stocks/cgem/', ''), ('/stocks/con/', '\u30b3\u30f3\u30bb\u30f3\u30c8\u30e9\u306f'), ('/stocks/dk/', '\u30c7\u30ec\u30afUS\u306f')],
- 'jusikmae.com': [('/stocks/cgem/', ''), ('/stocks/golf/', '\ubbf8\uc2a4\ud1a0\ud640\ub529\uc2a4'), ('/stocks/arco/', '\uc544\ub974\ucf54\uc2a4 \ub3c4\ub77c\ub3c4\uc2a4\ub294')],
- 'sahamelang.com': [('/saham/cgem/', ''), ('/saham/wen/', 'jaringan restoran hamburger'), ('/saham/cpa/', 'maskapai penerbangan Panama')],
- 'cophieudaibang.com': [('/co-phieu/cgem/', ''), ('/co-phieu/dk/', 'Delek US l\u00e0 c\u00f4ng ty l\u1ecdc d\u1ea7u'), ('/co-phieu/ero/', 'Ero Copper l\u00e0 c\u00f4ng ty khai kho\u00e1ng')],
- 'borsakartal.com': [('/hisseler/aos/', 'A. O. Smith (AOS)'), ('/hisseler/box/', 'Box (BOX)'), ('/hisseler/lkq/', 'alternatif yedek par\u00e7an\u0131n')],
+ 'bolsagaviao.com': [('/acoes/cgem/', ''), ('/acoes/angh/', ''), ('/acoes/arco/', 'Quem pede um Big Mac'), ('/acoes/lkq/', 'maior distribuidora')],
+ 'boursefaucon.com': [('/actions/cgem/', ''), ('/actions/angh/', ''), ('/actions/lkq/', 'Nouveau directeur'), ('/actions/con/', 'Concentra soigne')],
+ 'borsafalco.com': [('/azioni/cgem/', ''), ('/azioni/angh/', ''), ('/azioni/ero/', 'Ero Copper ha sede a Vancouver'), ('/azioni/golf/', 'Fairhaven')],
+ 'kabutakajp.com': [('/stocks/cgem/', ''), ('/stocks/angh/', ''), ('/stocks/con/', '\u30b3\u30f3\u30bb\u30f3\u30c8\u30e9\u306f'), ('/stocks/dk/', '\u30c7\u30ec\u30afUS\u306f')],
+ 'jusikmae.com': [('/stocks/cgem/', ''), ('/stocks/angh/', ''), ('/stocks/golf/', '\ubbf8\uc2a4\ud1a0\ud640\ub529\uc2a4'), ('/stocks/arco/', '\uc544\ub974\ucf54\uc2a4 \ub3c4\ub77c\ub3c4\uc2a4\ub294')],
+ 'sahamelang.com': [('/saham/cgem/', ''), ('/saham/angh/', ''), ('/saham/wen/', 'jaringan restoran hamburger'), ('/saham/cpa/', 'maskapai penerbangan Panama')],
+ 'cophieudaibang.com': [('/co-phieu/cgem/', ''), ('/co-phieu/angh/', ''), ('/co-phieu/dk/', 'Delek US l\u00e0 c\u00f4ng ty l\u1ecdc d\u1ea7u'), ('/co-phieu/ero/', 'Ero Copper l\u00e0 c\u00f4ng ty khai kho\u00e1ng')],
+ 'borsakartal.com': [('/hisseler/angh/', ''), ('/hisseler/aos/', 'A. O. Smith (AOS)'), ('/hisseler/box/', 'Box (BOX)'), ('/hisseler/lkq/', 'alternatif yedek par\u00e7an\u0131n')],
 }
 
 FINAL = {}   # url asked for -> url answered (after redirects)

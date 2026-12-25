@@ -9,7 +9,7 @@ UA = 'Mozilla/5.0 (compatible; seo-audit)'
 # Pages to look at by name on each run: (path, text that must be on the page or '').  Edit freely; it only prints.
 CHECK = {
  'stockanaliz.com': [('/news/broadcom-stock-forecast-2030/', '2030'), ('/news/netflix-stock-forecast-2030/', '2030'), ('/news/eli-lilly-stock-forecast-2030/', 'Eli Lilly'),
-                     ('/news/walmart-stock-forecast-2030/', 'Walmart Connect'), ('/news/', 'Walmart stock forecast 2030'),
+                     ('/news/walmart-stock-forecast-2030/', 'Walmart Connect'), ('/news/nvidia-stock-forecast-2030/', '/news/walmart-stock-forecast-2030/'),
                      ('/stocks/chd/', ''), ('/stocks/dov/', ''), ('/stocks/lscc/', ''), ('/stocks/on/', ''),
                      ('/stocks/ge/financials/ratios/', 'Ratios and Metrics'), ('/stocks/ge/financials/', ''), ('/stocks/aapl/financials/', ''),
                      ('/stocks/aapl/financials/income-statement/', 'Income Statement')],

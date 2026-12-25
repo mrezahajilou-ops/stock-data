@@ -9,7 +9,7 @@ The worker credits each dividend / applies each split once (idempotent), so re-p
 
   python contest_data.py <screener.json> <outdir> [worker_url]
 """
-import json, os, sys, time, datetime as dt, urllib.request
+import json, os, sys, time, datetime as dt, urllib.request, http.cookiejar
 
 ETFS = {
     'SPY': 'S&P 500', 'VOO': 'S&P 500 (Vanguard)', 'QQQ': 'Nasdaq 100', 'DIA': 'Dow Jones', 'IWM': 'Russell 2000',
@@ -26,10 +26,41 @@ ETFS = {
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'
 
 
+OP = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+
+
 def get_json(url, timeout=30):
-    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/json'})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
+    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/json', 'Accept-Language': 'en-US,en;q=0.9'})
+    with OP.open(req, timeout=timeout) as r:
         return json.loads(r.read())
+
+
+def yahoo_session():
+    """Yahoo answers cookie-less requests from GitHub runners with 429; the dividends workflow gets through after
+    picking up Yahoo's cookies first (the same warm-up as estimates.crumb())."""
+    for u in ('https://fc.yahoo.com', 'https://finance.yahoo.com/quote/AAPL'):
+        try:
+            OP.open(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=15).read()
+        except Exception:
+            pass
+
+
+def branch_events(t, start_day):
+    """Last resort: the weekly full-history file on the "dividends" branch (dividends.py)."""
+    try:
+        j = get_json('https://raw.githubusercontent.com/%s/dividends/dividends/%s.json'
+                     % (os.environ.get('GITHUB_REPOSITORY', 'mrezahajilou-ops/stock-data'), t.replace('.', '-')), timeout=15)
+    except Exception:
+        return []
+    ev = [{'t': t, 'type': 'div', 'd': d, 'v': round(float(v), 6)} for d, v in j.get('pays') or [] if d >= start_day and v]
+    for d, r in j.get('splits') or []:
+        try:
+            a, b = [float(x) for x in str(r).split(':')[:2]]
+        except ValueError:
+            continue
+        if d >= start_day and a > 0 and b > 0 and a != b:
+            ev.append({'t': t, 'type': 'split', 'd': d, 'v': round(a / b, 6)})
+    return ev
 
 
 def universe(screener_path):
@@ -126,12 +157,17 @@ def corp_events(tickers):
         if y429 >= 5:   # Yahoo is refusing this runner (429 or timeouts): don't spend the job's time on the rest
             failed.append(t)
             continue
-        url = ('https://query2.finance.yahoo.com/v8/finance/chart/%s?period1=%d&period2=%d&interval=1d&events=div%%7Csplit'
-               % (t.replace('.', '-'), start, end))
-        try:
-            j = get_json(url, timeout=15)
-            e = ((j.get('chart') or {}).get('result') or [{}])[0].get('events') or {}
-        except Exception as x:
+        e, x = None, None
+        for host in ('query2', 'query1'):
+            url = ('https://%s.finance.yahoo.com/v8/finance/chart/%s?period1=%d&period2=%d&interval=1d&events=div%%7Csplit'
+                   % (host, t.replace('.', '-'), start, end))
+            try:
+                j = get_json(url, timeout=15)
+                e = ((j.get('chart') or {}).get('result') or [{}])[0].get('events') or {}
+                break
+            except Exception as err:
+                x = err
+        if e is None:
             print('corp', t, 'yahoo failed', x)
             y429 += 1   # 429s or timeouts in a row: Yahoo is refusing this runner
             failed.append(t)
@@ -146,6 +182,12 @@ def corp_events(tickers):
                 ev.append({'t': t, 'type': 'split', 'd': dt.datetime.utcfromtimestamp(s['date']).strftime('%Y-%m-%d'), 'v': round(num / den, 6)})
         time.sleep(0.3)
     if failed:
+        nb = 0
+        for t in failed:
+            b = branch_events(t, start_day)
+            nb += 1 if b else 0
+            ev += b
+        print('dividends-branch events for', nb, 'of', len(failed), 'tickers')
         for t in failed:
             ev += nasdaq_events(t, start_day)
             time.sleep(0.3)
@@ -193,6 +235,7 @@ def main():
             held = get_json(worker.rstrip('/') + '/c/tickers').get('t') or []
         except Exception as x:
             print('held tickers failed', x)
+    yahoo_session()
     ev = corp_events(held)
     json.dump({'as_of': now, 'events': ev}, open(os.path.join(out, 'corp.json'), 'w'), separators=(',', ':'))
     print('universe', len(u), 'held', len(held), 'corp events', len(ev))

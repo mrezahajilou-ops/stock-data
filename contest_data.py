@@ -123,17 +123,17 @@ def corp_events(tickers):
     start_day = dt.datetime.utcfromtimestamp(start).strftime('%Y-%m-%d')
     failed, y429 = [], 0
     for t in tickers:
-        if y429 >= 5:   # Yahoo is rate-limiting this runner: don't spend the job's time on the rest
+        if y429 >= 5:   # Yahoo is refusing this runner (429 or timeouts): don't spend the job's time on the rest
             failed.append(t)
             continue
         url = ('https://query2.finance.yahoo.com/v8/finance/chart/%s?period1=%d&period2=%d&interval=1d&events=div%%7Csplit'
                % (t.replace('.', '-'), start, end))
         try:
-            j = get_json(url)
+            j = get_json(url, timeout=15)
             e = ((j.get('chart') or {}).get('result') or [{}])[0].get('events') or {}
         except Exception as x:
             print('corp', t, 'yahoo failed', x)
-            y429 = y429 + 1 if '429' in str(x) else 0
+            y429 += 1   # 429s or timeouts in a row: Yahoo is refusing this runner
             failed.append(t)
             continue
         y429 = 0

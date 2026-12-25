@@ -48,7 +48,7 @@ def yahoo_session():
 def branch_events(t, start_day):
     """Last resort: the weekly full-history file on the "dividends" branch (dividends.py)."""
     try:
-        j = get_json('https://raw.githubusercontent.com/%s/dividends/dividends/%s.json'
+        j = get_json('https://raw.githubusercontent.com/%s/dividends/%s.json'
                      % (os.environ.get('GITHUB_REPOSITORY', 'mrezahajilou-ops/stock-data'), t.replace('.', '-')), timeout=15)
     except Exception:
         return []

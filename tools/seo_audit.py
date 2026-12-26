@@ -9,12 +9,12 @@ UA = 'Mozilla/5.0 (compatible; seo-audit)'
 # Pages to look at by name on each run: (path, text that must be on the page or '').  Edit freely; it only prints.
 CHECK = {
  'stockanaliz.com': [('/news/broadcom-stock-forecast-2030/', '2030'), ('/news/netflix-stock-forecast-2030/', '2030'), ('/news/eli-lilly-stock-forecast-2030/', 'Eli Lilly'),
-                     ('/news/walmart-stock-forecast-2030/', 'Walmart Connect'), ('/news/nvidia-stock-forecast-2030/', '/news/walmart-stock-forecast-2030/'),
+                     ('/news/walmart-stock-forecast-2030/', 'Walmart Connect'), ('/news/amd-stock-forecast-2030/', 'warrant liability'), ('/news/walmart-stock-forecast-2030/', '/news/amd-stock-forecast-2030/'), ('/news/nvidia-stock-forecast-2030/', '/news/walmart-stock-forecast-2030/'),
                      ('/stocks/chd/', ''), ('/stocks/dov/', ''), ('/stocks/lscc/', ''), ('/stocks/on/', ''),
                      ('/stocks/ge/financials/ratios/', 'Ratios and Metrics'), ('/stocks/ge/financials/', ''), ('/stocks/aapl/financials/', ''),
                      ('/stocks/aapl/financials/income-statement/', 'Income Statement')],
  'aktienadler.com': [('/aktien/chd/', ''), ('/aktien/dov/', ''), ('/aktien/lscc/', ''), ('/aktien/on/', ''), ('/aktien/ship/', 'Glyfada'), ('/aktien/tlry/', 'CC Pharma'),
-                     ('/aktien/hkd/', 'SpiderNet'), ('/aktien/mbi/', 'PREPA'), ('/aktien/mnro/', 'Fairport'), ('/aktien/fvrr/', 'AutoDS')],
+                     ('/aktien/hkd/', 'SpiderNet'), ('/aktien/mbi/', 'PREPA'), ('/aktien/mnro/', 'Fairport'), ('/aktien/fvrr/', 'AutoDS'), ('/aktien/shmd/', 'Freudenstadt'), ('/aktien/mgyr/', 'New Brunswick'), ('/aktien/smid/', 'J-J Hooks')],
  'bolsacondor.com': [('/acciones/cgem/', ''), ('/acciones/angh/', ''), ('/acciones/hafn/estados-financieros/', ''),
                      ('/noticias/bolsa-hoy-23-diciembre-2026-cierre-dow-50000-chips/', '50.106,46'), ('/noticias/', 'vuelve a los 50.000')],
  'bolsagaviao.com': [('/acoes/cgem/', ''), ('/acoes/angh/', ''), ('/acoes/arco/', 'Quem pede um Big Mac'), ('/acoes/lkq/', 'maior distribuidora')],

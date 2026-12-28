@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "asia-close-dec28",
+   "t": "2026-12-28T06:30:00Z",
+   "text": "Asia closes lower on US chip-curb law: Kospi -107.34 (-2.05%) to 5,139.09, ending a two-day winning streak; Nikkei 225 -297.77 (-0.49%) to 59,947.27, first close below 60,000 since Dec 17. Topix +0.14%.",
+   "src": "JBizNews",
+   "url": "https://jbiznews.com/seoul-kospi-tokyo-nikkei-close-chip-export-curbs-december-28/"
+  },
+  {
    "id": "asia-open-dec28",
    "t": "2026-12-28T00:30:00Z",
    "text": "Asia opens lower: Nikkei 225 -186.76 (-0.31%) at 60,058.28; Kospi -76.87 (-1.47%) at 5,169.56 as chipmakers slide — SK Hynix -2.8%, Samsung Electronics -1.9%. Australia closed for a holiday.",
@@ -20,6 +27,13 @@
    "text": "Oil reopens after Christmas: February WTI at $80.66, down $0.27 (-0.33%) from Thursday's $80.93 settle.",
    "src": "CME Group",
    "url": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude/quotes"
+  },
+  {
+   "id": "trump-chip-bill-law-dec28",
+   "t": "2026-12-27T22:00:00Z",
+   "text": "Trump says he will let the bill curbing China's access to advanced US AI chips become law without his signature; Asian chip stocks fall as the final trading week of 2026 begins.",
+   "src": "Reuters",
+   "url": "https://www.aol.com/articles/stocks-hesitant-us-bill-curb-010434000.html"
   },
   {
    "id": "week-ahead-fed-minutes-dec27",
@@ -4782,5 +4796,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-28T01:01:02Z"
+ "updated": "2026-12-28T07:31:03Z"
 }

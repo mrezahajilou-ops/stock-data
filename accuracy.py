@@ -195,9 +195,17 @@ def last_trading_day(now):
     # the official closes for day D are published by prices.yml a few hours after the close (the last nightly pass
     # finishes ~05:30 UTC), so day D's closes are only due from 06:00 UTC on D+1 - checking earlier raised false alarms
     d = (now - datetime.timedelta(hours=30)).date()
-    while d.weekday() >= 5:
+    while d.weekday() >= 5 or d.isoformat() in NYSE_HOLIDAYS:
         d -= datetime.timedelta(days=1)
     return d.isoformat()
+
+# full-day NYSE closures (no closes are published for them); without this the check wanted closes for 25 Dec 2026
+NYSE_HOLIDAYS = {
+    '2026-01-01', '2026-01-19', '2026-02-16', '2026-04-03', '2026-05-25', '2026-06-19', '2026-07-03', '2026-09-07',
+    '2026-11-26', '2026-12-25',
+    '2027-01-01', '2027-01-18', '2027-02-15', '2027-03-26', '2027-05-31', '2027-06-18', '2027-07-05', '2027-09-06',
+    '2027-11-25', '2027-12-24',
+}
 
 def main():
     os.makedirs(OUT, exist_ok=True)

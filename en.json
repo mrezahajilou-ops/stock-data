@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "us-futures-dec28",
+   "t": "2026-12-28T12:00:00Z",
+   "text": "US stock futures slip on the China chip-curb bill and US strikes on Cuba. Premarket: $NVDA -2.7%, $INTC -2.7%, $MU -3.3%. Reuters reports China is weighing rare-earth export curbs in retaliation.",
+   "src": "Reuters",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+  },
+  {
+   "id": "us-strikes-cuba-dec28",
+   "t": "2026-12-28T08:30:00Z",
+   "text": "Trump says the US launched military strikes on Cuba, hitting a military facility and naval shipyard in Havana's port that he said was used to build attack drones.",
+   "src": "AP",
+   "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+  },
+  {
+   "id": "europe-morning-dec28",
+   "t": "2026-12-28T08:19:00Z",
+   "text": "Europe little changed after Christmas break: STOXX 600 +0.09% to 659.18; energy +0.4% while $ASML falls 1.7% on the US chip-curb bill. London closed for the holiday.",
+   "src": "Reuters",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-energy-gains-082649144.html"
+  },
+  {
    "id": "asia-close-dec28",
    "t": "2026-12-28T06:30:00Z",
    "text": "Asia closes lower on US chip-curb law: Kospi -107.34 (-2.05%) to 5,139.09, ending a two-day winning streak; Nikkei 225 -297.77 (-0.49%) to 59,947.27, first close below 60,000 since Dec 17. Topix +0.14%.",
@@ -4796,5 +4817,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-28T07:31:03Z"
+ "updated": "2026-12-28T13:01:20Z"
 }

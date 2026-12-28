@@ -1,17 +1,17 @@
 {
  "t": "MRSH",
- "what": "Marsh is the world's largest insurance broker. It arranges insurance and reinsurance for companies, advises on risk, and through Mercer advises on pensions and benefits. It does not take insurance risk itself.",
+ "what": "Marsh, until 2026 branded Marsh McLennan, is the world's largest insurance broker. Since its 2026 brand change it works under the single Marsh name: it arranges insurance and reinsurance, advises companies on risk, advises employers on pensions, benefits and investments, and offers management consulting. It does not take insurance risk itself.",
  "customers": "Large and mid-sized companies, public bodies and insurers needing reinsurance.",
  "money": [
   [
    "Risk and Insurance Services",
-   "the larger part",
-   "insurance broking and reinsurance broking through Guy Carpenter"
+   "about 60% of revenue",
+   "insurance broking and reinsurance broking"
   ],
   [
    "Consulting",
-   "meaningful",
-   "pension and benefits advice through Mercer, and management consulting"
+   "about 40%",
+   "pensions, benefits and investments advice, and management consulting"
   ]
  ],
  "moat": "Client relationships that renew every year, data on pricing across the market, and scale that smaller brokers cannot match in complex risks.",
@@ -33,5 +33,22 @@
   "It takes no underwriting risk, so earnings are far steadier than an insurer's"
  ],
  "watch": "Underlying revenue growth, which strips out acquisitions and currency.",
- "updated": "2026-11"
+ "updated": "2026-12",
+ "view": [
+  "Marsh reported its third quarter on October 15. Revenue rose 8% to $6.9 billion, or 5% on an underlying basis that strips out acquisitions and currency moves. GAAP operating income rose 4% to $1.2 billion, adjusted operating income rose 6% to $1.5 billion, and adjusted earnings per share climbed 10% to $2.03 ($1.69 under GAAP).",
+  "The insurance side grew more slowly. Risk and Insurance Services revenue rose 7% to $4.2 billion but only 3% on an underlying basis, and its operating income slipped 1% to $745 million, as softer insurance and reinsurance pricing held back renewals and reinsurance revenue fell. Double-digit growth in management consulting made up the difference. Over the first nine months revenue reached $21.9 billion, up 5% on an underlying basis.",
+  "At the December 24 close of $214.29, Marsh was valued at about $103 billion: about 26 times trailing earnings and about 19 times forward estimates, 3.6 times sales and about 25 times free cash flow, with a dividend yield of about 1.9%. Brokers earn commissions on premiums, so the multiple rests on steady mid-single-digit growth whether insurance prices rise or fall."
+ ],
+ "bull": "Consulting keeps growing, insurance pricing stabilizes, and cost savings lift margins so earnings grow faster than revenue.",
+ "bear": "Insurance and reinsurance prices keep softening, cutting commission income, while competitors such as Aon and WTW fight harder for clients.",
+ "qa": [
+  [
+   "How fast is Marsh growing?",
+   "Marsh's revenue rose 8% to $6.9 billion in the third quarter of 2026, or 5% on an underlying basis that excludes acquisitions and currency moves."
+  ],
+  [
+   "Why did Marsh change its brand?",
+   "In 2026 the company moved its businesses under the single Marsh name, so results it used to report under Guy Carpenter now appear as Reinsurance."
+  ]
+ ]
 }

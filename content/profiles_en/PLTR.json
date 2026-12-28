@@ -4,14 +4,14 @@
  "customers": "US and allied defense and intelligence agencies, and large companies in manufacturing, healthcare, energy and finance.",
  "money": [
   [
-   "Government",
-   "about half",
-   "defense and intelligence contracts in the US and abroad"
+   "Commercial",
+   "just over half and growing faster",
+   "Foundry and AIP subscriptions for companies, mostly in the US"
   ],
   [
-   "Commercial",
-   "about half and growing faster",
-   "Foundry and AIP subscriptions for companies"
+   "Government",
+   "just under half",
+   "defense and intelligence contracts in the US and abroad"
   ]
  ],
  "moat": "Deep integration in sensitive government work, security clearances and software that becomes the operating layer of its customers.",
@@ -26,11 +26,28 @@
   "Dependence on government budgets",
   "Stock-based pay diluting shareholders"
  ],
- "updated": "2026-11",
+ "updated": "2026-12",
  "opportunities": [
   "Revenue grew about 56% last year and about 33% a year over three years",
   "Operating margin of 32% with cash of $10.6 billion and almost no debt",
   "US commercial customer count has been growing very quickly"
  ],
- "watch": "US commercial revenue growth and net new customer additions."
+ "watch": "US commercial revenue growth and net new customer additions.",
+ "view": [
+  "Palantir reported its third quarter on November 2. Revenue rose 96% to $2.313 billion, its first quarter above $2 billion and 20% more than the quarter before. For the first time, US commercial revenue overtook US government revenue: sales to American companies jumped 148% to $984 million, while US government revenue rose 96% to $953 million. Net income more than doubled to $1.13 billion from $476 million, or $0.44 a share on an adjusted basis.",
+  "Palantir raised its full-year 2026 revenue forecast for the third time, to $8.530 billion to $8.534 billion, growth of about 91%, and guided fourth-quarter revenue to about $2.65 billion. Outside the US the picture is weaker: international commercial revenue grew only 21% to $184 million. The company ended the quarter with $10.4 billion in cash and Treasury securities.",
+  "At the December 24 close of $208.16, Palantir was valued at about $500 billion: about 147 times trailing earnings, about 89 times forward estimates, nearly 69 times sales and about 124 times free cash flow. That is far above almost every other large US company. Even after revenue nearly doubled, the price assumes many more years of very fast growth."
+ ],
+ "bull": "AIP becomes the standard way companies put AI to work, US commercial revenue keeps doubling and margins stay above 50%.",
+ "bear": "Growth slows from triple digits, international demand stays weak, and the valuation has little support if the market cools on AI software.",
+ "qa": [
+  [
+   "Why did Palantir's US commercial revenue overtake government revenue?",
+   "In the third quarter of 2026 sales to US companies grew 148% to $984 million, faster than US government revenue, which grew 96% to $953 million."
+  ],
+  [
+   "What is Palantir's revenue forecast for 2026?",
+   "Palantir expects 2026 revenue of $8.530 billion to $8.534 billion, about 91% growth, after raising its forecast for the third time in November 2026."
+  ]
+ ]
 }

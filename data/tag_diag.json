@@ -14148,17 +14148,12 @@
 "EURK": {
 "candidates": {
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-09-30",
+"2026-09-30",
 0.0001,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-09-30",
-10,
 "USD/shares"
 ]
 },
-"fy": 2025,
+"fy": 2026,
 "missing": [
 "revenue",
 "eps_diluted"
@@ -14167,17 +14162,12 @@
 "EURKR": {
 "candidates": {
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-09-30",
+"2026-09-30",
 0.0001,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-09-30",
-10,
 "USD/shares"
 ]
 },
-"fy": 2025,
+"fy": 2026,
 "missing": [
 "revenue",
 "eps_diluted"
@@ -14186,17 +14176,12 @@
 "EURKU": {
 "candidates": {
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-09-30",
+"2026-09-30",
 0.0001,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-09-30",
-10,
 "USD/shares"
 ]
 },
-"fy": 2025,
+"fy": 2026,
 "missing": [
 "revenue",
 "eps_diluted"
@@ -38782,39 +38767,6 @@
 ]
 },
 "fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"VISM": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2026-06-30",
-0.0033,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2026-06-30",
-0.001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2026-06-30",
-0.001,
-"USD/shares"
-],
-"us-gaap:Revenues": [
-"2026-06-30",
-0,
-"USD"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2026-06-30",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2026,
 "missing": [
 "revenue"
 ]

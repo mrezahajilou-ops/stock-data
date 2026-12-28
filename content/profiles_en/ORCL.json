@@ -31,11 +31,29 @@
   "Dependence on a few huge AI contracts",
   "Competition from the bigger clouds"
  ],
- "updated": "2026-11",
+ "updated": "2026-12",
  "opportunities": [
   "Analysts see large upside, with a median target well above the current price",
   "Its remaining performance obligation backlog has grown enormously on AI cloud contracts",
   "Revenue grew about 17% last year with a 31% operating margin"
  ],
- "watch": "Cloud infrastructure revenue growth and capital spending against the contracted backlog."
+ "watch": "Cloud infrastructure revenue growth and capital spending against the contracted backlog.",
+ "view": [
+  "Oracle reported its fiscal second quarter, which ended November 30, on December 14. Revenue rose 38% to $22.1 billion, nearly $1 billion above the midpoint of its own guidance, as cloud infrastructure revenue jumped 146% to $10.0 billion and total cloud revenue rose 80% to $14.3 billion; cloud applications grew 10% to $4.3 billion while license software fell 4%. GAAP operating income rose 57% to $7.4 billion and non-GAAP EPS was $2.04.",
+  "Remaining performance obligations, contracted revenue not yet recognized, reached $638 billion, up $115 billion from a year earlier but down from $664 billion at the end of August, even though Oracle signed $42 billion of new cloud infrastructure contracts with Google, Meta and others in the quarter. It completed its gigawatt-scale AI data-center campus in Abilene, Texas, kept fiscal 2027 capital spending guidance at $90 billion to $95 billion and expects free cash flow of about negative $5 billion in the second half of the fiscal year.",
+  "At the December 24 close of $120.04, Oracle was valued at about $358 billion, about 20 times trailing earnings and 12 times forward estimates, 4.6 times sales and an EV/EBITDA of about 14, with a dividend yield near 1.7%. Free cash flow is deeply negative because of the data-center build, so a price-to-free-cash-flow multiple has no meaning for now, and debt has risen sharply to fund it."
+ ],
+ "bull": "The backlog turns into cloud revenue on schedule, capital spending peaks and free cash flow turns strongly positive.",
+ "bear": "AI customers renegotiate or cancel contracts, the backlog keeps shrinking and the debt taken on for data centers becomes a burden.",
+ "tam": "Oracle’s order book is its clearest market measure: remaining performance obligations of $638 billion at the end of November 2026, of which the company expects to recognize about 15% as revenue within twelve months.",
+ "qa": [
+  [
+   "Why did Oracle’s backlog fall in the quarter?",
+   "Remaining performance obligations fell to $638 billion from $664 billion at the end of August, even though Oracle signed $42 billion of new cloud infrastructure contracts. The company’s release does not give the full reason; on the call management said some contracts were removed and replaced by early December."
+  ],
+  [
+   "How much is Oracle spending on data centers?",
+   "Oracle expects capital expenditures of $90 billion to $95 billion in fiscal 2027, which ends in May 2027, and free cash flow of about negative $5 billion in the second half of that year."
+  ]
+ ]
 }

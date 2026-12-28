@@ -31,11 +31,29 @@
   "Privacy and antitrust rules, especially in Europe",
   "Total dependence on advertising, which falls in recessions"
  ],
- "updated": "2026-11",
+ "updated": "2026-12",
  "opportunities": [
   "Revenue grew about 22% last year with a 41% operating margin",
   "Advertising revenue per user keeps rising as its AI ranking improves targeting",
   "It reaches more than three billion people daily across its apps"
  ],
- "watch": "Advertising revenue growth and capital spending on AI infrastructure."
+ "watch": "Advertising revenue growth and capital spending on AI infrastructure.",
+ "view": [
+  "Meta reported its third quarter, which ended September 30, on October 21. Revenue rose 26% to $64.60 billion, as ad impressions grew 10% and the average price per ad 14%, and 3.64 billion people used at least one of its apps each day on average in September. GAAP operating income fell 37% to $12.99 billion and diluted EPS was $3.83, because the quarter carried a $9.89 billion charge for the agreement with 52 state attorneys general over teen mental health; without it, operating income would have been $22.88 billion and EPS $7.40.",
+  "The cost of Meta’s AI push dominates the cash flow. Capital expenditures, including finance-lease payments, reached $34.91 billion in the quarter, against $19.37 billion a year earlier, so free cash flow was negative $2.12 billion even though operating cash flow was $32.79 billion. Meta narrowed its 2026 capital spending range to $135 billion to $145 billion, guided fourth-quarter revenue to $73 billion to $76 billion and said it will keep investing aggressively in 2027. It launched Muse, its first frontier model, and announced a new non-voting Class C stock.",
+  "At the December 24 close of $736.89, Meta was valued at about $1.88 trillion, about 25 times trailing earnings and 22.5 times forward estimates, 7.8 times sales and an EV/EBITDA of about 18, with a dividend yield near 0.3%. On free cash flow the stock costs about 66 times, a measure that will stay distorted for as long as AI capital spending runs at this level."
+ ],
+ "bull": "Ad revenue keeps growing above 20% while Muse and Meta AI turn into new businesses that pay back the data-center spending.",
+ "bear": "Capital spending keeps rising faster than revenue, free cash flow stays near zero and legal costs keep coming.",
+ "tam": "Meta does not publish a market-size estimate. Its apps reached 3.64 billion daily users on average in September 2026, and its 2026 capital spending plan of $135 billion to $145 billion shows the scale of its bet on AI.",
+ "qa": [
+  [
+   "Why did Meta’s profit look weak in the third quarter of 2026?",
+   "Costs included a $9.89 billion charge for the agreement with 52 state attorneys general over teen mental health and social media. Without that charge, diluted EPS would have been $7.40 instead of $3.83."
+  ],
+  [
+   "How much does Meta spend on AI infrastructure?",
+   "Capital expenditures were $34.91 billion in the third quarter of 2026, and Meta expects $135 billion to $145 billion for the full year."
+  ]
+ ]
 }

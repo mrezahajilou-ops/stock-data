@@ -47,6 +47,72 @@ def score(t):
         return None
 
 
+def from_estimates(today):
+    """Fallback (28 Dec 2026) when Nasdaq does not answer: next report dates from the estimates feed (Yahoo
+    calendarEvents, est.json cloned into ./est_prev/est.json) for covered companies of at least $300M, plus the
+    last 7 days from the earnings feed (./earnings_prev/e). Same row format as day()."""
+    days = {}
+    ok = lambda d: d.weekday() < 5 and -7 <= (d - today).days <= 28
+    try:
+        est = json.load(open(os.path.join(ROOT, 'est_prev', 'est.json'))).get('est') or {}
+    except Exception as ex:
+        print('estimates fallback: no est.json', repr(ex)[:80])
+        est = {}
+    meta = {}
+    def info(t):
+        if t not in meta:
+            try:
+                d = json.load(open(os.path.join(STOCKS, t + '.json')))
+                meta[t] = (d.get('name') or t, (d.get('market') or {}).get('mcap') or 0, (d.get('scores') or {}).get('total'))
+            except Exception:
+                meta[t] = None
+        return meta[t]
+    for t, v in est.items():
+        ne = (v or {}).get('ne') or {}
+        try:
+            d = dt.date.fromisoformat(ne.get('d') or '')
+        except ValueError:
+            continue
+        if d < today or not ok(d):
+            continue
+        m = info(t)
+        if not m or m[1] < 3e8:
+            continue
+        days.setdefault(d.isoformat(), []).append({'t': t, 'n': m[0], 'time': 'na', 'mcap': m[1], 'q': None, 'f': ne.get('f'),
+                                                   'ly': None, 'act': None, 'sur': None, 's': m[2], 'src': 'est'})
+    EP = os.path.join(ROOT, 'earnings_prev', 'e')
+    if os.path.isdir(EP):
+        for f in os.listdir(EP):
+            if not f.endswith('.json'):
+                continue
+            t = f[:-5]
+            try:
+                q = json.load(open(os.path.join(EP, f))).get('q') or []
+            except Exception:
+                continue
+            for x in q[:2]:
+                try:
+                    d = dt.date.fromisoformat(x.get('d') or '')
+                except ValueError:
+                    continue
+                if d > today or not ok(d):
+                    continue
+                m = info(t)
+                if not m or m[1] < 3e8:
+                    continue
+                days.setdefault(d.isoformat(), []).append({'t': t, 'n': m[0], 'time': x.get('tm') if x.get('tm') in ('pre', 'after') else 'na',
+                                                           'mcap': m[1], 'q': None, 'f': x.get('f'), 'ly': None, 'act': x.get('act'),
+                                                           'sur': x.get('sur'), 's': m[2], 'src': 'yahoo'})
+                break
+    for d in list(days):
+        seen, rows = set(), []
+        for r in sorted(days[d], key=lambda x: -x['mcap']):
+            if r['t'] not in seen:
+                seen.add(r['t']); rows.append(r)
+        days[d] = rows[:200]
+    return dict(sorted(days.items()))
+
+
 def main():
     today = dt.date.today()
     days = {}
@@ -75,8 +141,11 @@ def main():
         days[d.isoformat()] = rows[:200]
         time.sleep(0.4)
     if not got:
-        print('Nasdaq calendar API did not answer; keeping the previous earnings.json')
-        return
+        days = from_estimates(today)
+        if not days:
+            print('Nasdaq calendar API did not answer and no estimates fallback; keeping the previous earnings.json')
+            return
+        print('Nasdaq calendar API did not answer; built from the estimates feed instead:', sum(len(v) for v in days.values()), 'events')
     # Nasdaq posts reported EPS a day late; our earnings feed (branch `earnings`, Yahoo fallback) has it within hours.
     # Fill today's / yesterday's gaps from there (workflow clones that branch into ./earnings_prev).
     EP = os.path.join(ROOT, 'earnings_prev', 'e')

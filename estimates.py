@@ -93,7 +93,7 @@ def series(t):
 
 def one(t):
     sym = t.replace('.', '-')
-    url = ('https://query2.finance.yahoo.com/v10/finance/quoteSummary/%s?modules=earningsTrend,financialData,defaultKeyStatistics,summaryDetail,earningsHistory,recommendationTrend,earnings&crumb=%s'
+    url = ('https://query2.finance.yahoo.com/v10/finance/quoteSummary/%s?modules=earningsTrend,financialData,defaultKeyStatistics,summaryDetail,earningsHistory,recommendationTrend,earnings,calendarEvents&crumb=%s'
            % (urllib.parse.quote(sym), urllib.parse.quote(CRUMB[0] or '')))
     for a in range(3):
         try:
@@ -156,6 +156,15 @@ def one(t):
                 ends = [e[0] for e in sorted(eh)]
                 o['fq'] = [[ends[len(ends) - len(fc) + i], raw(x.get('revenue')), raw(x.get('earnings')), x.get('date')]
                            for i, x in enumerate(fc) if len(ends) - len(fc) + i >= 0]
+            # next report date (28 Dec 2026): the earnings calendar falls back to this when Nasdaq's calendar API
+            # does not answer (blocked for GitHub runners since 9 Dec 2026). ne = {d, est (date not confirmed), f}
+            ce = (res.get('calendarEvents') or {}).get('earnings') or {}
+            nds = [raw(x) for x in (ce.get('earningsDate') or []) if isinstance(raw(x), (int, float))]
+            if nds:
+                # Yahoo gives a UTC timestamp; shifting by five hours puts it on the US (New York) calendar day
+                o['ne'] = {k: v for k, v in {
+                    'd': dt.datetime.utcfromtimestamp(min(nds) - 5 * 3600).strftime('%Y-%m-%d'),
+                    'est': bool(ce.get('isEarningsDateEstimate')), 'f': raw(ce.get('earningsAverage'))}.items() if v is not None}
             ts = series(t)
             if ts:
                 o['ts'] = ts

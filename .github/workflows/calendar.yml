@@ -28,6 +28,8 @@ jobs:
           python-version: '3.12'
       - name: Previous earnings feed (reported EPS arrives there within hours)
         run: git clone -q --depth 1 --branch earnings https://github.com/${{ github.repository }} earnings_prev || true
+      - name: Analyst estimates feed (next report dates; fallback when the Nasdaq calendar API does not answer)
+        run: git clone -q --depth 1 --branch estimates https://github.com/${{ github.repository }} est_prev || true
       - run: python calendar_build.py
       - name: Publish to branch "calendar"
         run: |

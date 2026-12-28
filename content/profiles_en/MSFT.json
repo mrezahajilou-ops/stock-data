@@ -31,11 +31,18 @@
   "Dependence on the OpenAI relationship",
   "Antitrust rules, especially in Europe"
  ],
- "updated": "2026-11",
+ "updated": "2026-12",
  "opportunities": [
   "Operating margin of 47% with revenue growing about 18% last year",
   "Azure is growing faster than the company as a whole and has AI demand it cannot yet meet",
   "Its software is embedded in almost every large organisation, which makes price increases easy to pass"
  ],
- "watch": "Azure revenue growth and capital spending on AI data centres."
+ "watch": "Azure revenue growth and capital spending on AI data centres.",
+ "view": [
+  "Microsoft reported its fiscal first quarter, which ended September 30, on October 28. Revenue rose 19% to $92.3 billion, operating income 21% to $45.9 billion and GAAP net income 32% to $36.6 billion, or $4.92 a share; excluding the effects of its OpenAI investment, EPS rose 18% to $4.89. Microsoft Cloud revenue grew 30% to $63.9 billion, and Azure, disclosed in dollars for the first time, grew 48% to $33.2 billion. Commercial remaining performance obligation climbed 73% to $677 billion.",
+  "From this fiscal year Microsoft reports two segments. Agents and Infra, which holds Azure, Microsoft 365 and GitHub, grew 25% to $76.8 billion, while Devices and Consumer slipped 3% to $15.5 billion as Windows OEM and devices revenue fell 22%. The cost of the AI buildout is visible in the cash flow: capital expenditures reached $45.2 billion in the quarter alone, as demand for AI capacity still exceeds what Microsoft can supply.",
+  "At the December 24 close of $466.63, Microsoft was valued at about $3.47 trillion, about 24 times trailing earnings and 22 times forward estimates, 10 times sales and an EV/EBITDA of about 17, with a dividend yield near 0.8%. On free cash flow the stock looks far more expensive, at about 58 times, because record capital spending absorbs most of the cash the business generates."
+ ],
+ "bull": "Azure keeps growing above 40%, the huge order backlog turns into revenue and capital spending starts to pay back in higher free cash flow.",
+ "bear": "AI capacity spending keeps outrunning revenue, free cash flow stays depressed and Office and Windows growth slows further."
 }

@@ -26,11 +26,18 @@
   "PC demand cycles",
   "Component cost swings"
  ],
- "updated": "2026-11",
+ "updated": "2026-12",
  "opportunities": [
   "Revenue grew about 19% last year with return on invested capital of 22%",
   "Analysts see large upside, with a median target well above the current price",
   "AI server orders have become a very large and growing backlog"
  ],
- "watch": "AI server shipments and backlog, and storage margins."
+ "watch": "AI server shipments and backlog, and storage margins.",
+ "view": [
+  "Dell Technologies reported its fiscal third quarter on November 24. Revenue doubled, up 103% to a record $54.9 billion, GAAP diluted EPS rose 287% to $8.82 and non-GAAP EPS 265% to $9.45. The Infrastructure Solutions Group grew 198% to $42.0 billion and earned a record $7.1 billion of operating income: AI-optimized servers brought in $22.0 billion, up 291%, traditional servers and networking $15.0 billion, up 235%, and storage $4.9 billion, up 24%. The PC business, Client Solutions Group, grew only 3% to $12.9 billion.",
+  "Dell booked $60.2 billion of AI server orders in the quarter and ended it with a record AI backlog of $132.3 billion. It raised its fiscal 2027 revenue guidance by $10 billion to $202 billion, up 78%, with AI-optimized server revenue of $78 billion and non-GAAP EPS of about $29.68, and guided fourth-quarter revenue to about $56.3 billion. The company returned a record $4.9 billion to shareholders through buybacks and dividends in the quarter.",
+  "At the December 24 close of $369.71, Dell was valued at about $214 billion, about 16 times trailing earnings and 12 times forward estimates, 1.2 times sales and 19 times free cash flow, with an EV/EBITDA of about 10.5. AI servers carry far lower margins than storage or software, so the low sales multiple reflects a business that turns huge revenue into modest profit per dollar."
+ ],
+ "bull": "The $132 billion backlog ships on time, traditional servers keep growing and operating leverage lifts margins further.",
+ "bear": "AI orders slow once the largest buyers finish their builds, server margins get squeezed and the PC business stays weak."
 }

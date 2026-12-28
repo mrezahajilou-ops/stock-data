@@ -39,5 +39,16 @@
   "At the December 24 close of $369.71, Dell was valued at about $214 billion, about 16 times trailing earnings and 12 times forward estimates, 1.2 times sales and 19 times free cash flow, with an EV/EBITDA of about 10.5. AI servers carry far lower margins than storage or software, so the low sales multiple reflects a business that turns huge revenue into modest profit per dollar."
  ],
  "bull": "The $132 billion backlog ships on time, traditional servers keep growing and operating leverage lifts margins further.",
- "bear": "AI orders slow once the largest buyers finish their builds, server margins get squeezed and the PC business stays weak."
+ "bear": "AI orders slow once the largest buyers finish their builds, server margins get squeezed and the PC business stays weak.",
+ "tam": "Dell does not publish a market-size estimate. Its AI server backlog, orders received but not yet shipped, reached a record $132.3 billion at the end of its fiscal third quarter of 2027.",
+ "qa": [
+  [
+   "What is Dell’s AI backlog?",
+   "$132.3 billion at the end of the fiscal third quarter of 2027, after $60.2 billion of AI server orders in that quarter."
+  ],
+  [
+   "How much of Dell’s revenue comes from PCs?",
+   "The Client Solutions Group, mostly PCs, had revenue of $12.9 billion of Dell’s $54.9 billion in the fiscal third quarter of 2027; the rest came from servers, storage and networking."
+  ]
+ ]
 }

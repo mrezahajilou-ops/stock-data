@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "us-open-dec28",
+   "t": "2026-12-28T14:38:00Z",
+   "text": "Wall Street opens lower on the Cuba strike and China chip curbs: Dow -0.3%, S&P 500 -0.5%, Nasdaq -0.8% in early trading.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+  },
+  {
+   "id": "rare-earths-premarket-dec28",
+   "t": "2026-12-28T13:05:00Z",
+   "text": "Rare-earth miners jump premarket after a report that China is weighing rare-earth export curbs in retaliation for the US chip bill: $CRML +13.6%, $USAR +8.5%, $MP +4%.",
+   "src": "Reuters",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-28/wall-st-set-lower-open-china-ai-chip-bill-cuba-strikes-rattle"
+  },
+  {
    "id": "us-futures-dec28",
    "t": "2026-12-28T12:00:00Z",
    "text": "US stock futures slip on the China chip-curb bill and US strikes on Cuba. Premarket: $NVDA -2.7%, $INTC -2.7%, $MU -3.3%. Reuters reports China is weighing rare-earth export curbs in retaliation.",
@@ -13,6 +27,13 @@
    "text": "Trump says the US launched military strikes on Cuba, hitting a military facility and naval shipyard in Havana's port that he said was used to build attack drones.",
    "src": "AP",
    "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+  },
+  {
+   "id": "oil-cuba-dec28",
+   "t": "2026-12-28T08:21:00Z",
+   "text": "Oil steadies after a brief spike on the US strike on Cuba: Brent +$0.07 to $90.87, WTI +$0.17 to $81.10. Analysts note Cuba is a net oil importer; focus stays on the Middle East and US-Iran talks.",
+   "src": "Reuters",
+   "url": "https://www.newsbreak.com/reuters-555486/5094313321501-brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks"
   },
   {
    "id": "europe-morning-dec28",
@@ -4817,5 +4838,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-28T13:01:20Z"
+ "updated": "2026-12-28T14:46:03Z"
 }

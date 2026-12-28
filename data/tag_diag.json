@@ -37941,6 +37941,34 @@
 "eps_diluted"
 ]
 },
+"UMEW": {
+"candidates": {
+"us-gaap:CommonStockParOrStatedValuePerShare": [
+"2026-09-30",
+0.0001,
+"USD/shares"
+],
+"us-gaap:DiscontinuedOperationIntraEntityAmountsDiscontinuedOperationAfterDisposalRevenue": [
+"2026-09-30",
+1780691,
+"USD"
+],
+"us-gaap:DisposalGroupIncludingDiscontinuedOperationRevenue": [
+"2026-09-30",
+1780691,
+"USD"
+],
+"us-gaap:EarningsPerShareBasic": [
+"2026-09-30",
+-0.0048,
+"USD/shares"
+]
+},
+"fy": 2026,
+"missing": [
+"revenue"
+]
+},
 "UNCY": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [

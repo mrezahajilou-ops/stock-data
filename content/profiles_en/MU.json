@@ -26,11 +26,28 @@
   "Very high capital spending",
   "HBM competition with SK Hynix and Samsung"
  ],
- "updated": "2026-11",
+ "updated": "2026-12",
  "opportunities": [
   "Revenue grew to $133 billion in the last financial year from $37 billion, an extraordinary memory upcycle",
   "Gross margin of 81% and operating margin of 75%, far above anything in its history",
   "Analysts see large upside, with memory supply expected to stay tight into 2028"
  ],
- "watch": "Memory pricing, which drives everything, and whether supply tightness persists."
+ "watch": "Memory pricing, which drives everything, and whether supply tightness persists.",
+ "view": [
+  "Micron reported its fiscal first quarter, which ended December 3, on December 17. Revenue rose 366% to $63.6 billion, up 17% from the previous quarter and above the top of its own guidance, as memory prices kept climbing. Gross margin reached 86.7% and net income rose to $47.2 billion, or $41.19 a share, from $5.24 billion a year earlier. Operating cash flow was $48.3 billion.",
+  "Micron guided fiscal second-quarter revenue to about $68 billion, plus or minus $1.5 billion, with gross margin near 87%. That is still growth, but slower: about 7% from the first quarter against 17% in the quarter just reported, and the shares slipped after the report. The company said its high-bandwidth memory is sold out for calendar 2027, and it ended the quarter with $119 billion in cash and investments.",
+  "At the December 24 close of $760.19, Micron was valued at about $860 billion. That is about 7 times trailing earnings and about 4 times forward estimates, 4.7 times sales and about 5 times EV/EBITDA. Such low multiples on record profits show that investors treat today's earnings as the peak of a memory cycle rather than a new normal."
+ ],
+ "bull": "AI keeps memory supply tight through 2028, prices hold and Micron converts its record profits into cash and buybacks.",
+ "bear": "New capacity from Samsung, SK Hynix and Micron itself catches up with demand, memory prices fall and margins collapse as in earlier cycles.",
+ "qa": [
+  [
+   "Why are Micron's earnings so high?",
+   "Memory prices have surged on AI demand: fiscal first-quarter 2027 revenue rose 366% to $63.6 billion and gross margin reached 86.7%."
+  ],
+  [
+   "Is Micron's high-bandwidth memory sold out?",
+   "Micron said in December 2026 that its high-bandwidth memory (HBM) is sold out for calendar 2027."
+  ]
+ ]
 }

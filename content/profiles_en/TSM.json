@@ -31,11 +31,28 @@
   "Concentration on a few large customers such as Apple and NVIDIA",
   "High cost of new fabs in the US and Japan"
  ],
- "updated": "2026-11",
+ "updated": "2026-12",
  "opportunities": [
   "Revenue grew about 31% last year with a 45% net margin",
   "Analysts see about 62% upside, with AI chip demand exceeding its capacity",
   "Cash of about $124 billion far exceeds its debt"
  ],
- "watch": "Advanced node revenue share and capital spending guidance."
+ "watch": "Advanced node revenue share and capital spending guidance.",
+ "view": [
+  "TSMC reported its third quarter on October 15. Revenue rose 50.9% in Taiwan dollars to NT$1.49 trillion, or $46.7 billion, up 41.2% in US dollars and above the top of its guidance. Net income rose 68.7% to NT$763 billion, about $23.6 billion, the sixth record quarter in a row. Gross margin was 66.4% and operating margin 58.7%, slightly below the second quarter as 2-nanometer production ramped up.",
+  "High-performance computing, which covers AI accelerators and data center processors, made up 68% of revenue. Chips made on 7-nanometer and finer processes produced 79% of wafer revenue, with 3-nanometer at 33% and the new 2-nanometer node already at 8%. For the fourth quarter TSMC guided revenue to $52.3 billion to $54.3 billion.",
+  "At the December 24 close of $348.11 per ADR, TSMC was valued at about $1.7 trillion. That is about 24 times trailing earnings and about 15 times forward estimates, 11.5 times sales and about 14 times EV/EBITDA, with a dividend yield of about 1.2%. For the company that makes nearly every leading AI chip, the forward multiple is modest; the discount reflects the geopolitical risk of having most production in Taiwan."
+ ],
+ "bull": "AI chip demand keeps outrunning supply, 2-nanometer ramps on schedule and TSMC holds margins above 60% while growing more than 30% a year.",
+ "bear": "AI spending slows, overseas factories in the US and Japan dilute margins, or tensions around Taiwan disrupt production.",
+ "qa": [
+  [
+   "How much of TSMC's revenue comes from AI and high-performance computing?",
+   "High-performance computing, which includes AI accelerators and data center processors, made up 68% of TSMC's revenue in the third quarter of 2026."
+  ],
+  [
+   "What is TSMC's fourth-quarter 2026 forecast?",
+   "TSMC guided fourth-quarter revenue to $52.3 billion to $54.3 billion."
+  ]
+ ]
 }

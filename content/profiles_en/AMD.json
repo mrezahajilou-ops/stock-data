@@ -5,18 +5,18 @@
  "money": [
   [
    "Data center",
-   "close to half of revenue",
+   "almost two thirds of revenue",
    "EPYC server CPUs and Instinct AI accelerators"
   ],
   [
-   "Client (PCs)",
-   "about a third",
-   "Ryzen processors"
+   "Client and gaming",
+   "a little over a quarter",
+   "Ryzen processors, Radeon graphics and console chips"
   ],
   [
-   "Gaming and embedded",
+   "Embedded",
    "smaller",
-   "console chips, graphics cards and Xilinx chips for industry and cars"
+   "Xilinx and embedded chips for industry and cars"
   ]
  ],
  "moat": "Competitive CPU designs that have taken server share from Intel, and the only serious alternative to NVIDIA in AI GPUs.",
@@ -31,11 +31,28 @@
   "Export limits to China",
   "Cyclical PC and gaming demand"
  ],
- "updated": "2026-11",
+ "updated": "2026-12",
  "opportunities": [
   "Revenue grew about 34% last year as data centre processors and AI accelerators scaled",
   "Cash of about $16 billion exceeds its debt",
   "It is the only credible alternative to Nvidia for AI accelerators, which customers want for negotiating leverage"
  ],
- "watch": "Data centre revenue growth and AI accelerator design wins."
+ "watch": "Data centre revenue growth and AI accelerator design wins.",
+ "view": [
+  "AMD reported its third quarter, which ended September 26, on November 3. Revenue rose 45% to a record $13.4 billion, above the top of its own guidance, and net income reached $2.43 billion, or $1.46 a share ($2.09 on an adjusted basis). Data Center revenue nearly doubled, up 97% to $8.5 billion, on EPYC server processors and the first Instinct MI450 accelerators, and it now makes up almost two thirds of sales. Client and Gaming fell 8%, as gaming revenue dropped 40%.",
+  "For the fourth quarter AMD guided to revenue of about $17 billion, plus or minus 3%, which would be growth of about 66%, with adjusted gross margin near 55%. Shipments of the next Venice server processor began in the third quarter. The build-up of inventory for data center demand weighs on cash flow: inventory rose to 169 days.",
+  "At the December 24 close of $481.10, AMD was valued at about $796 billion. That is about 105 times trailing earnings but about 32 times forward estimates, 17.5 times sales and about 73 times EV/EBITDA. The gap between the trailing and forward P/E shows how much profit growth the market expects from AI accelerators in 2027."
+ ],
+ "bull": "MI450 and Helios systems win large AI customers, Data Center revenue keeps compounding and earnings grow into the forward multiple.",
+ "bear": "Nvidia keeps most of the AI accelerator market, customers favor their own chips, and the high multiples leave no room for a slowdown.",
+ "qa": [
+  [
+   "How big is AMD's data center business?",
+   "Data Center revenue was $8.5 billion in the third quarter of 2026, up 97% from a year earlier and almost two thirds of AMD's total revenue."
+  ],
+  [
+   "What did AMD forecast for the fourth quarter of 2026?",
+   "Revenue of about $17 billion, plus or minus 3%, which would be about 66% growth from a year earlier, and an adjusted gross margin of about 55%."
+  ]
+ ]
 }

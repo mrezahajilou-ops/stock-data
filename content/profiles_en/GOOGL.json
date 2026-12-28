@@ -36,11 +36,28 @@
   "Antitrust cases in the US and Europe",
   "Heavy AI data-center spending"
  ],
- "updated": "2026-11",
+ "updated": "2026-12",
  "opportunities": [
   "Revenue grew about 15% last year with a 32% operating margin",
   "Google Cloud has become profitable and is growing faster than the company as a whole",
   "Analysts see about 38% upside from current levels"
  ],
- "watch": "Search revenue growth and Google Cloud operating margin."
+ "watch": "Search revenue growth and Google Cloud operating margin.",
+ "view": [
+  "Alphabet reported its third quarter on October 28. Revenue rose 25% to $127.6 billion, the 13th straight quarter of double-digit growth, and operating income rose 30% to $40.6 billion for a 31.8% operating margin. Google Cloud was the standout: revenue more than doubled, up 103% to $30.7 billion, and its operating income jumped to $11.1 billion from $3.6 billion on demand for AI infrastructure and TPU systems. Search and other revenue grew 12% to $63.4 billion.",
+  "Net income fell to $26.2 billion, or $2.12 a share, because an $8.7 billion loss on equity investments cut earnings by $0.55 a share. Capital spending reached $51.4 billion in the quarter, more than the business generated in operating cash, so free cash flow was negative $9.1 billion. The Gemini app passed one billion users, and Other Bets lost $2.0 billion.",
+  "At the December 24 close of $292.91, Alphabet was worth about $3.5 trillion. The trailing P/E of about 15 looks low only because the last four quarters include second-quarter net income of $112.1 billion, far above what the operating business earns; on forward estimates the multiple is about 21. The stock trades at 7.4 times sales and about 19 times EV/EBITDA, while heavy data center spending has pushed the price to more than 170 times trailing free cash flow."
+ ],
+ "bull": "Cloud keeps growing at triple digits with expanding margins, Gemini lifts Search usage, and capital spending starts to turn into cash.",
+ "bear": "AI answers erode Search advertising, capital spending stays above operating cash flow for years, and regulators force changes to the business.",
+ "qa": [
+  [
+   "How fast is Google Cloud growing?",
+   "Google Cloud revenue rose 103% to $30.7 billion in the third quarter of 2026, and its operating margin rose to about 36% from about 24% a year earlier."
+  ],
+  [
+   "Why was Alphabet's free cash flow negative in the third quarter of 2026?",
+   "Capital spending on data centers reached $51.4 billion in the quarter, more than the cash the business generated, leaving free cash flow at negative $9.1 billion."
+  ]
+ ]
 }

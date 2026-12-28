@@ -10,13 +10,13 @@
   ],
   [
    "Data center and AI",
-   "about a third",
+   "more than 40%",
    "Xeon server processors"
   ],
   [
    "Foundry and other",
-   "the rest",
-   "manufacturing services, Altera and Mobileye (partly sold or spun off)"
+   "mostly internal",
+   "manufacturing for Intel's own products and outside customers, plus Altera and Mobileye"
   ]
  ],
  "moat": "Large manufacturing capacity in the US and Europe, a huge installed base and government support for domestic chipmaking.",
@@ -31,11 +31,28 @@
   "Very heavy spending on new factories",
   "Uncertain foundry demand"
  ],
- "updated": "2026-11",
+ "updated": "2026-12",
  "opportunities": [
   "Analysts see large upside, with a median target well above the current price",
   "Cash of about $54 billion exceeds its debt",
   "Government funding and outside investment support its foundry build-out"
  ],
- "watch": "Foundry customer commitments and progress on its advanced process nodes."
+ "watch": "Foundry customer commitments and progress on its advanced process nodes.",
+ "view": [
+  "Intel reported its third quarter on October 29. Revenue rose 21% to $16.5 billion and gross margin widened to 43.0% from 38.2%. Data Center and AI revenue jumped 78% to $7.3 billion, its strongest growth in 15 years, while the PC group fell 5% to $8.1 billion. Intel Foundry revenue rose 58% to $6.7 billion including internal sales, but the unit still lost $1.85 billion. Net income was $3.3 billion, or $0.60 a share.",
+  "The outlook hit the stock. Intel guided fourth-quarter revenue to $15.0 billion to $16.0 billion and adjusted earnings of $0.25 a share, both below what analysts expected, and said the PC slowdown should last at least through the first half of 2027. The shares fell more than 28% the next day. In the quarter Intel raised $23 billion in a share sale at $95 and agreed to buy the quantum software company Classiq.",
+  "At the December 24 close of $57.07, Intel was valued at about $300 billion, down from a closing high of $140.94 on June 22. Over the last four quarters it lost about $12 billion, so there is no trailing P/E; on forward estimates the stock trades at about 40 times earnings, 5.1 times sales and about 22 times EV/EBITDA. The price now depends on whether server demand lasts and whether the foundry can win outside customers."
+ ],
+ "bull": "Xeon demand stays strong, supply catches up, the foundry signs large outside customers and losses there shrink year by year.",
+ "bear": "PC demand keeps falling, the foundry keeps losing billions without major customers, and new shares keep diluting existing holders.",
+ "qa": [
+  [
+   "Why did Intel stock fall after its third-quarter 2026 results?",
+   "Its fourth-quarter forecast of $15.0 billion to $16.0 billion in revenue and $0.25 adjusted earnings a share came in below analyst expectations, and the shares fell more than 28% on October 30."
+  ],
+  [
+   "Is Intel Foundry profitable?",
+   "Not yet. Intel Foundry had revenue of $6.7 billion in the third quarter of 2026, including sales to Intel itself, and an operating loss of $1.85 billion."
+  ]
+ ]
 }

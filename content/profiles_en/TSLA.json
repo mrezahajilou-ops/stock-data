@@ -31,11 +31,28 @@
   "A valuation that depends on robotaxis and Optimus succeeding",
   "Dependence on Elon Musk and self-driving regulation"
  ],
- "updated": "2026-11",
+ "updated": "2026-12",
  "opportunities": [
   "Cash of about $45 billion far exceeds its debt",
   "Energy storage deployments have been growing much faster than vehicles",
   "Its driver assistance software, if approved for unsupervised use, would change the economics entirely"
  ],
- "watch": "Vehicle deliveries, automotive gross margin, and energy storage deployments."
+ "watch": "Vehicle deliveries, automotive gross margin, and energy storage deployments.",
+ "view": [
+  "Tesla reported its third quarter on October 21. Revenue was flat at $28.05 billion, as 486,532 deliveries came in 2.1% below a year earlier, and net income fell 43% to $787 million, or $0.22 a share. Gross margin improved to 19.6% from 18.0%, but operating margin dropped to 2.6% because operating expenses rose 39% to $4.78 billion; research and development alone climbed 69% to $2.76 billion as spending on AI, robotaxis and Optimus grew faster than gross profit.",
+  "The other lines did not help much. Energy generation and storage revenue fell 15.6% to $2.88 billion on 13.7 GWh of deployments, and sales of regulatory credits to other carmakers dropped to $113 million from $417 million. Tesla ended the quarter with $45.4 billion in cash and investments. In December it started paid Cybercab rides in Miami and delivered the first Cybercab for personal ownership in Austin, but it also paused service in Round Rock, Texas, after a crash.",
+  "At the December 24 close of $393.52, Tesla was valued at about $1.5 trillion: roughly 430 times trailing earnings, about 190 times forward estimates, 14.5 times sales and more than 170 times EV/EBITDA. No carmaker trades anywhere near that. The price assumes that robotaxis, licensed self-driving software and Optimus will one day earn far more than the car business does today."
+ ],
+ "bull": "Unsupervised robotaxi service spreads to many cities, software and autonomy revenue scales and margins rise well above a carmaker's.",
+ "bear": "Deliveries keep shrinking, autonomy and Optimus take years longer than promised, and the valuation has to fall toward that of a car company.",
+ "qa": [
+  [
+   "Why did Tesla's profit fall in the third quarter of 2026?",
+   "Revenue stayed flat while operating expenses rose 39%, led by a 69% jump in research and development spending on AI, robotaxis and Optimus. Regulatory credit sales also fell 73%."
+  ],
+  [
+   "What is the Cybercab?",
+   "Tesla's two-seat robotaxi without a steering wheel or pedals. Paid Cybercab rides began in Miami on December 10, 2026, and the first unit for personal ownership was delivered in Austin in December."
+  ]
+ ]
 }

@@ -12484,39 +12484,6 @@
 "eps_diluted"
 ]
 },
-"DRMA": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-5445094,
-"shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
--8.16,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
--8.16,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
 "DRMAQ": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -18352,25 +18319,6 @@
 "eps_diluted"
 ]
 },
-"GTIC": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-05-31",
-477490,
-"shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-05-31",
-0.001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "GWSO": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
@@ -22203,39 +22151,6 @@
 "eps_diluted"
 ]
 },
-"LMMY": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-05-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:CostOfRevenue": [
-"2025-05-31",
-7251,
-"USD"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-05-31",
-0,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-05-31",
-0,
-"USD/shares"
-],
-"us-gaap:Revenues": [
-"2025-05-31",
-3750,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
 "LONA": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -24323,6 +24238,39 @@
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
 "2025-11-30",
 0.001,
+"USD/shares"
+]
+},
+"fy": 2025,
+"missing": [
+"revenue"
+]
+},
+"MTXL": {
+"candidates": {
+"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
+"2025-12-31",
+416446000,
+"shares"
+],
+"us-gaap:CommonStockParOrStatedValuePerShare": [
+"2025-12-31",
+0.0001,
+"USD/shares"
+],
+"us-gaap:EarningsPerShareBasic": [
+"2025-12-31",
+-1.41,
+"USD/shares"
+],
+"us-gaap:EarningsPerShareDiluted": [
+"2025-12-31",
+-1.41,
+"USD/shares"
+],
+"us-gaap:PreferredStockParOrStatedValuePerShare": [
+"2025-12-31",
+0.0001,
 "USD/shares"
 ]
 },
@@ -26654,44 +26602,6 @@
 "2025-12-31",
 -0.53,
 "CAD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"NXTC": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-848966,
-"shares"
-],
-"us-gaap:CommonStockDividendsPerShareDeclared": [
-"2025-12-31",
-0,
-"USD/shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
--19.65,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
--19.65,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.001,
-"USD/shares"
 ]
 },
 "fy": 2025,
@@ -34954,24 +34864,6 @@
 "eps_diluted"
 ]
 },
-"SNUS-PH": {
-"candidates": {
-"us-gaap:GainLossOnSalesOfConsumerLoans": [
-"2025-12-31",
--95655000,
-"USD"
-],
-"us-gaap:RevenueNotFromContractWithCustomer": [
-"2025-12-31",
-2296571000,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "SONM": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -39669,69 +39561,6 @@
 ]
 },
 "WHF": {
-"candidates": {
-"us-gaap:CommonStockDividendsPerShareCashPaid": [
-"2025-12-31",
-1.44,
-"USD/shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
-0.62,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
-0.62,
-"USD/shares"
-],
-"us-gaap:FairValueMeasurementWithUnobservableInputsReconciliationRecurringBasisAssetSales": [
-"2025-12-31",
--249727000,
-"USD"
-],
-"us-gaap:InvestmentCompanyDistributionToShareholdersPerShare": [
-"2025-12-31",
-1.44,
-"USD/shares"
-],
-"us-gaap:InvestmentCompanyInvestmentIncomeLossFromOperationsPerShare": [
-"2025-12-31",
-0.62,
-"USD/shares"
-],
-"us-gaap:InvestmentCompanyInvestmentIncomeLossPerShare": [
-"2025-12-31",
-1.13,
-"USD/shares"
-],
-"us-gaap:InvestmentCompanyRepurchaseOfSharesPerShare": [
-"2025-12-31",
-0.18,
-"USD/shares"
-],
-"us-gaap:NetAssetValuePerShare": [
-"2025-12-31",
-11.68,
-"USD/shares"
-],
-"us-gaap:TreasuryStockAcquiredAverageCostPerShare": [
-"2025-12-31",
-7.35,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"WHFCL": {
 "candidates": {
 "us-gaap:CommonStockDividendsPerShareCashPaid": [
 "2025-12-31",

@@ -15,7 +15,7 @@ CHECK = {
                      ('/stocks/aapl/financials/income-statement/', 'Income Statement')],
  'aktienadler.com': [('/aktien/chd/', ''), ('/aktien/dov/', ''), ('/aktien/lscc/', ''), ('/aktien/on/', ''), ('/aktien/ship/', 'Glyfada'), ('/aktien/tlry/', 'CC Pharma'),
                      ('/aktien/hkd/', 'SpiderNet'), ('/aktien/mbi/', 'PREPA'), ('/aktien/mnro/', 'Fairport'), ('/aktien/fvrr/', 'AutoDS'), ('/aktien/shmd/', 'Freudenstadt'), ('/aktien/mgyr/', 'New Brunswick'), ('/aktien/smid/', 'J-J Hooks'), ('/aktien/huma/', 'Symvess'), ('/aktien/anna/', 'Longanesi'), ('/aktien/ccld/', 'Somerset'), ('/aktien/lenz/', 'VIZZ'), ('/aktien/duot/', 'Jacksonville'), ('/aktien/ipha/', 'Marseille')],
- 'bolsacondor.com': [('/acciones/cgem/', ''), ('/acciones/angh/', ''), ('/acciones/hafn/estados-financieros/', ''),
+ 'bolsacondor.com': [('/noticias/wall-street-semana-21-24-diciembre-2026-balance/', '50.539,15'), ('/noticias/semana-en-wall-street-28-31-diciembre-2026-agenda/', 'SIFMA'), ('/noticias/bolsa-hoy-28-diciembre-2026-cierre-cuba-ley-chips/', '7.418,97'), ('/acciones/cgem/', ''), ('/acciones/angh/', ''), ('/acciones/hafn/estados-financieros/', ''),
                      ('/noticias/bolsa-hoy-23-diciembre-2026-cierre-dow-50000-chips/', '50.106,46'), ('/noticias/', 'vuelve a los 50.000')],
  'bolsagaviao.com': [('/acoes/cgem/', ''), ('/acoes/angh/', ''), ('/acoes/arco/', 'Quem pede um Big Mac'), ('/acoes/lkq/', 'maior distribuidora')],
  'boursefaucon.com': [('/actions/cgem/', ''), ('/actions/angh/', ''), ('/actions/lkq/', 'Nouveau directeur'), ('/actions/con/', 'Concentra soigne')],

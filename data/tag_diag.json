@@ -26929,27 +26929,27 @@
 "ODRS": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-09-30",
+"2026-09-30",
 0.001,
 "USD/shares"
 ],
 "us-gaap:CostOfRevenue": [
-"2025-09-30",
-28,
+"2026-09-30",
+13,
 "USD"
 ],
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-09-30",
+"2026-09-30",
 0.001,
 "USD/shares"
 ],
 "us-gaap:Revenues": [
-"2025-09-30",
-306,
+"2026-09-30",
+143,
 "USD"
 ]
 },
-"fy": 2025,
+"fy": 2026,
 "missing": [
 "eps_diluted"
 ]

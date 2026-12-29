@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "us-open-dec29",
+   "t": "2026-12-29T14:40:00Z",
+   "text": "Wall Street opens little changed as investors weigh the US-Cuba conflict, looming China chip curbs and a 10-year Treasury yield above 5%; Nasdaq -0.1% in early trading.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+  },
+  {
+   "id": "yields-dec29",
+   "t": "2026-12-29T13:09:00Z",
+   "text": "Treasury yields rise ahead of a $44 billion 7-year note auction and Wednesday's Fed minutes: 10-year +2 bps to 5.054%, 30-year 5.456%, 2-year 4.868%. Monday's 2- and 5-year auctions sold at higher-than-expected yields.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+  },
+  {
    "id": "us-futures-dec29",
    "t": "2026-12-29T11:30:00Z",
    "text": "US stock futures inch lower on looming China chip curbs, Cuba tensions and a jump in Treasury yields. Premarket: $INTC -1.1%, $AMD -0.6%, $AVGO -0.6%.",
@@ -4915,5 +4929,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-29T13:01:09Z"
+ "updated": "2026-12-29T14:52:13Z"
 }

@@ -31,7 +31,7 @@
   "US export limits on sales to China",
   "Customers designing their own chips, and competition from AMD"
  ],
- "updated": "2026-12",
+ "updated": "2026-12-29",
  "opportunities": [
   "Revenue grew about 65% last year and about 100% a year over three years",
   "Operating margin of 60% and return on invested capital of 66%",
@@ -40,7 +40,7 @@
  "watch": "Data centre revenue growth and whether supply constraints ease.",
  "view": [
   "Nvidia reported its fiscal third quarter, which ended October 25, on November 17. Revenue rose 103% from a year earlier and 20% from the previous quarter to $115.8 billion, ahead of the company’s own forecast. Data Center revenue, now about 93% of the total, grew 110% to $107.6 billion, and Edge Computing, the segment that covers PCs, gaming, automotive and robotics, brought in $8.2 billion, up 42%. Net income reached $65.3 billion, or $2.70 a diluted share, and gross margin stayed near 75%.",
-  "The quarter was the first with volume shipments of the Vera Rubin NVL72 platform. Within Data Center, sales to AI cloud providers and industrial and enterprise customers grew faster than sales to the largest hyperscalers. For the fourth quarter, which includes an extra week, Nvidia guided to revenue of $130 billion, plus or minus 3%, while assuming no Data Center compute revenue from China. It returned $28.1 billion to shareholders in the quarter and had about $227 billion left under its buyback authorization. Colette Kress, the chief financial officer, is also serving as interim chief executive.",
+  "The quarter was the first with volume shipments of the Vera Rubin NVL72 platform. Within Data Center, sales to AI cloud providers and industrial and enterprise customers grew faster than sales to the largest hyperscalers. For the fourth quarter, which includes an extra week, Nvidia guided to revenue of $130 billion, plus or minus 3%, while assuming no Data Center compute revenue from China. It returned $28.1 billion to shareholders in the quarter and had about $227 billion left under its buyback authorization. Jensen Huang, who resigned on November 12, was reinstated as chief executive on November 23. On December 9 Nvidia filed its delayed quarterly report, which disclosed four material weaknesses in internal controls tied to a board investigation, while stating that past financial statements were not misstated.",
   "At the December 24 close of $141.83, Nvidia was valued at about $3.4 trillion. That is about 15 times trailing earnings and roughly 10 times forward estimates, 9.4 times sales and 23 times free cash flow, with an EV/EBITDA of about 14. Those multiples are low for a company still doubling its revenue, which shows how much the market doubts that AI spending can keep growing at this pace."
  ],
  "bull": "AI data center spending keeps rising through 2027, Vera Rubin ramps smoothly and margins hold near 75%.",
@@ -49,11 +49,17 @@
  "qa": [
   [
    "Who runs Nvidia now?",
-   "Colette Kress, Nvidia’s chief financial officer, is also serving as interim chief executive."
+   "Jensen Huang. He resigned as chief executive on November 12, 2026 and the board reinstated him on November 23, 2026; chief financial officer Colette Kress was interim chief executive in between."
   ],
   [
    "What is Vera Rubin?",
    "Nvidia’s next-generation rack-scale computing platform for AI data centers. The Vera Rubin NVL72 system began shipping in the third quarter of fiscal 2027."
+  ],
+  [
+   "Why did Nvidia file its quarterly report late in December 2026?",
+   "A board investigation found four material weaknesses in internal controls, so Nvidia used a five-day extension and filed the report for the quarter to October 25 on December 9, 2026. It said earlier financial statements were not misstated."
   ]
- ]
+ ],
+ "written": "2026-12-29",
+ "q": "2026-10-25"
 }

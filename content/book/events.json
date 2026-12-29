@@ -1,0 +1,7 @@
+{
+ "note": "Facts that change a company's story without a new quarterly report (CEO change, merger, split, large deal, legal case, delayed filing). tools/book_check.py marks every chapter written before an event's date as stale, in every language. Add an entry when a news or movers run reports such an event: {\"t\": ticker, \"date\": \"YYYY-MM-DD\", \"what\": short English description, \"src\": source URL}.",
+ "events": [
+  {"t": "NVDA", "date": "2026-11-23", "what": "Jensen Huang reinstated as CEO (resigned 12 Nov; CFO Colette Kress interim in between)", "src": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"},
+  {"t": "NVDA", "date": "2026-12-09", "what": "Delayed 10-Q for the quarter to 25 Oct filed; four material weaknesses in internal control, no misstatement of past statements", "src": "https://news.bloombergtax.com/financial-accounting/nvidia-files-quarterly-report-with-sec-after-delay-bgov-ai"}
+ ]
+}

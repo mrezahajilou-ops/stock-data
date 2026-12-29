@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "us-futures-dec29",
+   "t": "2026-12-29T11:30:00Z",
+   "text": "US stock futures inch lower on looming China chip curbs, Cuba tensions and a jump in Treasury yields. Premarket: $INTC -1.1%, $AMD -0.6%, $AVGO -0.6%.",
+   "src": "Reuters",
+   "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892"
+  },
+  {
+   "id": "europe-morning-dec29",
+   "t": "2026-12-29T09:39:00Z",
+   "text": "Europe edges higher as London reopens: STOXX 600 +0.1% to 662.28. Travel and leisure -0.5%, the worst sector, as airlines suspend flights after the EU aviation regulator advised avoiding Havana airspace; energy leads gains.",
+   "src": "Reuters",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-climb-cuba-does-082102683.html"
+  },
+  {
    "id": "asia-close-dec29",
    "t": "2026-12-29T06:45:00Z",
    "text": "Asia rebounds as chipmakers recover: Nikkei 225 +1.4% to 60,755.81 (Tokyo Electron +2.9%, Advantest +3.3%); Kospi +1.9% to 5,238.44 as SK Hynix rises 2% after starting early mass production of HBM4E memory chips.",
@@ -20,6 +34,13 @@
    "text": "Asia opens higher Tuesday: Nikkei 225 +0.71%, Topix +0.42%, Kospi +0.87%, Kosdaq +0.67%. S&P 500 futures flat.",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+  },
+  {
+   "id": "cuba-severs-ties-dec29",
+   "t": "2026-12-28T23:00:00Z",
+   "text": "Cuba severs diplomatic ties with the US after American warplanes bombed military facilities in Havana; no military retaliation so far.",
+   "src": "Reuters",
+   "url": "https://wtaq.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/"
   },
   {
    "id": "us-close-dec28",
@@ -4894,5 +4915,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-29T08:22:08Z"
+ "updated": "2026-12-29T13:01:09Z"
 }

@@ -39,11 +39,23 @@
  "watch": "Net orders, gross margin, average selling price and buybacks.",
  "updated": "2026-12",
  "view": [
-  "KB Home is managing through a weak housing market. Revenue in the quarter to August 2026 fell 20% to $1.30 billion and EPS fell to $1.05, though that beat expectations. Gross margin was 16.5%, down from 18.2% a year earlier, and management lowered its expected selling price and margin for the fourth quarter.",
-  "The company has shifted back to mostly built-to-order homes, which reduces unsold inventory, and keeps buying back shares. Book value per share rose 4% to $62.56.",
-  "At about $45 a share and a market value near $2.7 billion, the stock trades at about 0.7 times book value and about 13 times trailing earnings. Its fiscal fourth-quarter results are due in December."
+  "KB Home reported its fiscal fourth quarter, which ended November 30, on December 22. Revenue fell 9% to $1.54 billion as deliveries dropped 10% to 3,240 homes, and net income fell to $65.5 million, or $1.07 a share, from $101.5 million, or $1.55. The housing gross margin narrowed to 14.1% from 17.0%, or to 15.3% from 17.8% before inventory charges, which the company attributed mainly to more pricing pressure and higher relative land costs.",
+  "Demand weakened during the quarter. Net orders fell 24% to 1,827 homes even though the company had 4% more communities open, each community took 2.2 orders a month against 3.0, and cancellations rose to 25% of gross orders from 18%. Executive chairman Jeffrey Mezger said rising mortgage rates, high inflation and geopolitical worries led more buyers to put purchases on hold. For the first quarter of fiscal 2027 KB Home guides to 2,000 to 2,100 deliveries and a housing gross margin of 11.2% to 12.8%, and chief executive Robert McGibney expects that quarter to be the low point of the year for revenue and profit.",
+  "At the December 28 close of $40.16, KB Home was valued at about $2.5 billion, about 13 times trailing earnings and 0.65 times book value, with a dividend yield near 2.5%. It bought back $205 million of stock during the fiscal year but only $30 million in the fourth quarter, while notes payable rose to $1.81 billion."
  ],
- "bull": "Mortgage rates fall and demand recovers, lifting margins and orders.",
- "bear": "Rates stay high and prices fall further, cutting margins.",
- "written": "2026-12-21"
+ "bull": "Mortgage rates fall, cancellations ease and the larger community count turns into orders, lifting margins from the first-quarter low.",
+ "bear": "Rates stay high and buyers keep waiting, so price cuts push the gross margin further down and the book value discount persists.",
+ "written": "2026-12-29",
+ "qa": [
+  [
+   "Why did KB Home’s profit fall in the fourth quarter of fiscal 2026?",
+   "Deliveries fell 10% and the housing gross margin dropped to 14.1% from 17.0% because of more pricing pressure and higher relative land costs. Net income fell to $65.5 million from $101.5 million."
+  ],
+  [
+   "What does KB Home expect for early 2027?",
+   "For the quarter ending February 2027 it guides to 2,000 to 2,100 deliveries and a housing gross margin of 11.2% to 12.8%, and its chief executive expects that quarter to be the low point of the year."
+  ]
+ ],
+ "tam": "KB Home ended fiscal 2026 with a backlog of 2,985 homes worth $1.34 billion, both 5% lower than a year earlier.",
+ "q": "2026-11-30"
 }

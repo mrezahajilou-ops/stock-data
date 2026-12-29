@@ -38973,27 +38973,27 @@
 "VPLM": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-09-30",
+"2026-09-30",
 0.001,
 "USD/shares"
 ],
 "us-gaap:EarningsPerShareBasic": [
-"2025-09-30",
+"2026-09-30",
 0,
 "USD/shares"
 ],
 "us-gaap:EarningsPerShareDiluted": [
-"2025-09-30",
+"2026-09-30",
 0,
 "USD/shares"
 ],
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-09-30",
+"2026-09-30",
 0.01,
 "USD/shares"
 ]
 },
-"fy": 2025,
+"fy": 2026,
 "missing": [
 "revenue"
 ]

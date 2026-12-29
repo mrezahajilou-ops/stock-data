@@ -13,7 +13,7 @@ Prices alone never make a chapter stale: the valuation paragraph names its own c
 
 Writes content/book/stale.json and prints a summary. The stock-book run rewrites the stale chapters first,
 in every language, each in its own words (BIG CHANGE).
-Usage: python3 tools/book_check.py [--root /home/claude]"""
+Usage: python3 tools/book_check.py [--root /home/claude] [--next N]"""
 import datetime as dt
 import glob
 import json
@@ -99,5 +99,25 @@ def main():
         print('  STALE %-14s %-6s written %s: %s' % (x['site'], x['t'], x['written'], '; '.join(x['why'])))
 
 
+def coverage(n):
+    """The next n tickers of the queue (content/book/queue.json) that still miss a chapter on some site, with those sites."""
+    have = {}
+    for site, t, _, _ in chapters():
+        have.setdefault(t, set()).add(site)
+    sites = ['stockanaliz', 'sahamanaliz', 'saqr'] + LANG
+    out = []
+    for t in (_j(os.path.join(SD, 'content', 'book', 'queue.json')) or {}).get('order') or []:
+        miss = [s for s in sites if s not in have.get(t, set())]
+        if miss:
+            out.append((t, miss))
+        if len(out) >= n:
+            break
+    for t, miss in out:
+        print('  NEXT %-6s missing %2d: %s' % (t, len(miss), ' '.join(miss)))
+    return out
+
+
 if __name__ == '__main__':
     main()
+    if '--next' in sys.argv:
+        coverage(int(sys.argv[sys.argv.index('--next') + 1]))

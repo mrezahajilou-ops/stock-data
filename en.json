@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "us-close-dec30",
+   "t": "2026-12-30T21:05:00Z",
+   "text": "US stocks fall for a third straight day: S&P 500 -0.8%, Dow -1%, Nasdaq -0.8%. Selling was widespread and led by tech; $NVDA -2.5%, $GOOGL -1.2%.",
+   "src": "AP",
+   "url": "https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/"
+  },
+  {
+   "id": "oil-settle-dec30",
+   "t": "2026-12-30T19:43:00Z",
+   "text": "Oil settles sharply lower after the EIA's biggest crude build since August: WTI (Feb) -$2.57 (-3.3%) to $76.36; Brent's expiring February contract -$2.34 (-2.6%) to $87.03.",
+   "src": "Bloomberg",
+   "url": "https://rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article"
+  },
+  {
    "id": "fed-minutes-dec30",
    "t": "2026-12-30T19:00:00Z",
    "text": "Fed minutes (Dec 8-9): almost all officials judged further rate hikes likely appropriate; most saw progress on inflation as stalled. A couple saw merit in a half-point hike and said moves above 25 bp could become appropriate. The 25 bp hike to 4.00%-4.25% passed 12-0.",
@@ -5041,5 +5055,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-30T19:12:13Z"
+ "updated": "2026-12-30T21:22:09Z"
 }

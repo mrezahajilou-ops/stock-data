@@ -3359,6 +3359,9 @@ def fix_mcap(recs, market):
     log("market caps corrected:", len(fixed), fixed[:30])
 
 
+PREV_STOCKS = set()   # filled in main() before the stocks folder is cleared
+
+
 def finish(recs, market):
     fix_mcap(recs, market)
     # 22 Dec 2026: reviewed corrections to the screener's sector / industry labels, applied always (None = keep).
@@ -3436,7 +3439,8 @@ def finish(recs, market):
             # main listing always stays; other classes only when their market cap matches it
             # (GOOG next to GOOGL). Notes / preferreds / warrants often carry a bogus screener
             # market cap (CCZ next to Comcast's CMCSA) and must not replace the common stock.
-            return r["ticker"] == first[r["cik"]] or 0.5 * ref <= mc(r["ticker"]) <= 1.5 * ref
+            lo, hi = (0.33, 3.0) if r["ticker"] in PREV_STOCKS else (0.5, 1.5)
+            return r["ticker"] == first[r["cik"]] or lo * ref <= mc(r["ticker"]) <= hi * ref
         m = mc(r["ticker"])
         return best[r["cik"]] == 0 or m >= 0.5 * best[r["cik"]]
 
@@ -3956,6 +3960,12 @@ def main():
     zf = zipfile.ZipFile(zpath)
 
     import shutil
+    # tickers that had a record in the previous build: finish() keeps a second share class of theirs inside a
+    # wider market-cap band, so a class near the edge (FOXA at 1.4x FOX, KELYB) does not flip in and out hourly
+    try:
+        PREV_STOCKS.update(fn[:-5] for fn in os.listdir(os.path.join(OUT, "stocks")) if fn.endswith(".json"))
+    except OSError:
+        pass
     shutil.rmtree(os.path.join(OUT, "stocks"), ignore_errors=True)
     os.makedirs(os.path.join(OUT, "stocks"), exist_ok=True)
     load_fx()

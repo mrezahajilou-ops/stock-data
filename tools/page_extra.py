@@ -42,6 +42,11 @@ def _strip(s):
 def apply(url, doc, cdir, seg=None):
     """seg: the site's slug-map function (sites built from another site's generators write e.g. /acciones/e/estados-financieros/
     and rename it to /azioni/e/bilanci/ afterwards); files may be named after either URL."""
+    try:   # official company website under the <h1> of main stock pages (30 Dec 2026): tools/websites.py
+        import websites
+        doc = websites.box(doc, url)
+    except Exception as _we:
+        print('page_extra: websites failed on', url, _we)
     m = _load(cdir)
     x = m.get(url)
     if not x and seg:

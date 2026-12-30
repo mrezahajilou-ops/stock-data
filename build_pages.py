@@ -82,6 +82,17 @@ def month_fa(ym):
         return None
 OUT = os.path.join(ROOT, 'pages')
 
+
+def _web(t):
+    """Official company website (tools/websites.py, 30 Dec 2026); '' when unknown."""
+    try:
+        if os.path.join(ROOT, 'tools') not in _sys.path:
+            _sys.path.append(os.path.join(ROOT, 'tools'))
+        import websites
+        return websites.url_for(ROOT, t)
+    except Exception:
+        return ''
+
 FA_NAME = {
     'AAPL': 'اپل', 'MSFT': 'مایکروسافت', 'NVDA': 'انویدیا', 'AMZN': 'آمازون', 'GOOGL': 'آلفابت گوگل',
     'GOOG': 'آلفابت گوگل', 'META': 'متا', 'TSLA': 'تسلا', 'NFLX': 'نتفلیکس', 'AMD': 'ای‌ام‌دی',
@@ -273,7 +284,7 @@ def page(d, related):
         'yields': {k: num(r.get(k), 4) for k in ('div_yield', 'fcf_yield', 'shareholder_yield')},
         'fair_gap': num(r['fair_mcap'] / m['mcap'] - 1, 4) if (r.get('fair_mcap') and m.get('mcap')) else None,
         'growth': {k: num(s.get(k), 4) for k in ('rev_cagr_1y', 'rev_cagr_5y', 'eps_cagr_5y', 'fcf_cagr_3y', 'roic_avg_5y', 'net_margin_avg_5y')},
-        'hist': hist, 'related': related,
+        'hist': hist, 'related': related, 'web': _web(t),
     }
     ab = about(t)
     try:   # 23 Dec 2026: the questions people search, answered with this company's numbers (qa_fa below)

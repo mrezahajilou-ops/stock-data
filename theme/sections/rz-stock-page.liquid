@@ -111,6 +111,10 @@
         {%- if d.industry_fa != blank %} · {{ d.industry_fa | escape }}{%- endif -%}
         · <bdi dir="ltr">{{ d.name | escape }}</bdi>
       </div>
+      {%- if d.web != blank -%}
+      {%- assign webd = d.web | remove: 'https://' | remove: 'http://' | remove: 'www.' | split: '/' | first -%}
+      <div class="meta cweb">🌐 وب‌سایت رسمی: <a href="{{ d.web | escape }}" target="_blank" rel="noopener"><bdi dir="ltr">{{ webd | escape }}</bdi></a></div>
+      {%- endif -%}
     </div>
     <div class="px">
       <b id="rzx-p">{% if d.price %}${{ d.price | round: 2 }}{% endif %}</b><span class="ch" id="rzx-c"></span>

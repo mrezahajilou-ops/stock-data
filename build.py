@@ -2740,6 +2740,11 @@ def reconcile_per_share(rec, mk, ref):
         if yeps and len(_qn) >= 5 and all((x[2] or "USD").upper() == "USD" for x in _qn[-5:]) and _qn[-1][0] == t.get("end"):
             _prev = sum(x[1] for x in _qn[-5:-1]) / sh
             _stale = agree(_prev, yeps, 0.05) and not agree(e2, yeps, 0.05)
+            # 30 Dec 2026: not stale when the SEC-filed diluted EPS of the same window confirms it. The previous four
+            # quarters can land close to the current figure by chance (HUT -4.47 vs -4.60, RIVN, APG, PAYC), and NI /
+            # shares on the latest share count then replaced the printed EPS (HUT -3.87 instead of -4.66)
+            if _stale and eps_rep is not None and agree(eps_rep, yeps, 0.02):
+                _stale = False
         if _stale:
             rec["_yeps_stale"] = True   # read (and removed) by score(): the same stale EPS must not set the P/E either
             yeps = None

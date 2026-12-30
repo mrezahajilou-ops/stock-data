@@ -2755,7 +2755,12 @@ def reconcile_per_share(rec, mk, ref):
         # mixes share bases - Amphenol), or it is missing / far from NI / shares without an independent witness
         if t.get("rolled_from") and ours and agree(ours, e2, 0.05):
             pass   # TTM was just rolled forward with a fresh quarter; the filed EPS sum and Yahoo both still end a quarter earlier
-        elif eps_rep is not None and yeps is not None and agree(eps_rep, yeps, 0.02) and not agree(ours, yeps, 0.02):
+        elif eps_rep is not None and yeps is not None and not agree(ours, yeps, 0.02) and (
+                agree(eps_rep, yeps, 0.02) or
+                # 30 Dec 2026: Yahoo's trailing EPS for Devon alternates between 4.27 and 4.37 from one hour to the next;
+                # at 4.37 the printed 4.26 lost to our 4.00 and the P/E flipped between 10.4 and 11.0 every hour. A witness
+                # within 4% of the printed EPS that is at least twice as close to it as to ours still confirms it.
+                (ours is not None and agree(eps_rep, yeps, 0.04) and abs(yeps - eps_rep) * 2 < abs(yeps - ours))):
             t["eps"] = eps_rep   # the printed EPS of the latest filings, confirmed by the independent figure (Devon)
             t["eps_src"] = "sec-reported"
         elif agree(ours, yeps, 0.05) or agree(ours, e2, 0.05):

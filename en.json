@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "id": "us-open-dec31",
+   "t": "2026-12-31T14:34:00Z",
+   "text": "US stocks open lower on 2026's final session as oil rises on US-Iran tensions: Dow -0.4%, S&P 500 -0.3%, Nasdaq -0.4%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+  },
+  {
    "id": "us-futures-dec31",
    "t": "2026-12-31T13:07:00Z",
    "text": "US stock futures fall before 2026's last session: Dow and S&P 500 futures -0.5%, Nasdaq-100 -0.6%, as oil rises on concerns about renewed US hostilities with Iran. The S&P 500 has closed lower three sessions in a row.",
@@ -8,11 +15,25 @@
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
   },
   {
+   "id": "europe-close-dec31",
+   "t": "2026-12-31T13:00:00Z",
+   "text": "STOXX 600 ends 2026 at 662.73, slightly lower on the day, with an 11.9% annual gain, its fourth straight; it beat the S&P 500 for a second year running, only the fourth time in its 40-year history.",
+   "src": "Reuters",
+   "url": "https://www.devdiscourse.com/article/international/4027592-european-shares-end-2026-with-fourth-straight-annual-gain"
+  },
+  {
    "id": "ftse-close-dec31",
    "t": "2026-12-31T12:35:00Z",
    "text": "FTSE 100 ends 2026 at 10,954, +5.5 points (+0.05%) in the shortened session, up 10% for the year: a sixth straight annual gain, matching the index's longest winning streak (1984-1989).",
    "src": "Share Talk",
    "url": "https://www.share-talk.com/ftse-100-closes-2026-at-10954-as-london-matches-historic-six-year-winning-streak/"
+  },
+  {
+   "id": "oil-iran-dec31",
+   "t": "2026-12-31T11:12:00Z",
+   "text": "Oil jumps 6% after the New York Times reported President Trump is weighing a fresh round of strikes on Iran, on top of Houthi attacks on Saudi Arabia: Brent (March) +$5.10 (+6.05%) to $89.42.",
+   "src": "Reuters",
+   "url": "https://www.brecorder.com/news/40456135/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes"
   },
   {
    "id": "europe-morning-dec31",
@@ -5097,5 +5118,5 @@
    "url": "https://www.tipranks.com/news/stock-market-today-nov-27-markets-reopen-for-shortened-black-friday-trading"
   }
  ],
- "updated": "2026-12-31T13:21:55Z"
+ "updated": "2026-12-31T14:46:02Z"
 }

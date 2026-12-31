@@ -231,44 +231,6 @@
 "revenue"
 ]
 },
-"ABPWW": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-1238718,
-"shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
--1.3,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
--1.3,
-"USD/shares"
-],
-"us-gaap:ExciseAndSalesTaxes": [
-"2025-03-31",
-4401000,
-"USD"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
 "ACET": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -634,98 +596,7 @@
 "revenue"
 ]
 },
-"ADZCF": {
-"candidates": {
-"ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare": [
-"2025-12-31",
-1,
-"EUR/shares"
-],
-"ifrs-full:IncreaseDecreaseThroughCumulativeCatchupAdjustmentsToRevenueArisingFromChangeInMeasureOfProgressContractAssets": [
-"2025-12-31",
-165000000,
-"EUR"
-],
-"ifrs-full:InterestRevenueExpense": [
-"2025-12-31",
-15673000000,
-"EUR"
-],
-"ifrs-full:Revenue": [
-"2025-12-31",
-31434000000,
-"EUR"
-],
-"ifrs-full:SalesAndMarketingExpense": [
-"2025-12-31",
-195000000,
-"EUR"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "AEAE": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-04-23",
-0.0001,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrent": [
-"2025-12-31",
-2346016,
-"USD"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"AEAEU": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-04-23",
-0.0001,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrent": [
-"2025-12-31",
-2346016,
-"USD"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"AEAEW": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
 "2025-04-23",
@@ -805,49 +676,6 @@
 ]
 },
 "AEG": {
-"candidates": {
-"ifrs-full:BasicEarningsLossPerShare": [
-"2025-12-31",
-0.59,
-"EUR/shares"
-],
-"ifrs-full:InsuranceRevenue": [
-"2025-12-31",
-9097000000,
-"EUR"
-],
-"ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod": [
-"2025-12-31",
-3320000000,
-"EUR"
-],
-"ifrs-full:ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities": [
-"2025-12-31",
-0,
-"EUR"
-],
-"ifrs-full:ProceedsFromSalesOfInvestmentsAccountedForUsingEquityMethod": [
-"2025-12-31",
-756000000,
-"EUR"
-],
-"ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": [
-"2025-12-31",
-5000000,
-"EUR"
-],
-"ifrs-full:TaxEffectOfRevenuesExemptFromTaxation2011": [
-"2025-12-31",
-76000000,
-"EUR"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"AEGOF": {
 "candidates": {
 "ifrs-full:BasicEarningsLossPerShare": [
 "2025-12-31",
@@ -1015,54 +843,6 @@
 ]
 },
 "AFJKF": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-12-31",
-11.63,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"AFJRF": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-12-31",
-11.63,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"AFJUF": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
 "2025-12-31",
@@ -1690,44 +1470,6 @@
 "revenue"
 ]
 },
-"ALCUF": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-5750000,
-"shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"ALCWF": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-5750000,
-"shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "ALCYF": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -1882,78 +1624,6 @@
 ]
 },
 "ALSAF": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.001,
-"USD/shares"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-12-31",
-12.5,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-12-31",
-31.68,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"ALSTF": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.001,
-"USD/shares"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-12-31",
-12.5,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-12-31",
-31.68,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"ALSUF": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.001,
-"USD/shares"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-12-31",
-12.5,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-12-31",
-31.68,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"ALSWF": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
 "2025-12-31",
@@ -2537,34 +2207,6 @@
 "revenue"
 ]
 },
-"APCRF": {
-"candidates": {
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"APCUF": {
-"candidates": {
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "APGH": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
@@ -2591,30 +2233,6 @@
 "fy": 2025,
 "missing": [
 "revenue"
-]
-},
-"APHD": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2023-04-30",
-984228889,
-"shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2023-04-30",
-0.001,
-"USD/shares"
-],
-"us-gaap:OtherCostOfOperatingRevenue": [
-"2023-04-30",
-19639,
-"USD"
-]
-},
-"fy": 2023,
-"missing": [
-"revenue",
-"eps_diluted"
 ]
 },
 "APRE": {
@@ -3206,22 +2824,6 @@
 "eps_diluted"
 ]
 },
-"ASCRF": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"ASCWF": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "ASII": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
@@ -3315,14 +2917,6 @@
 "fy": 2025,
 "missing": [
 "revenue"
-]
-},
-"ASUUF": {
-"candidates": {},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
 ]
 },
 "ATEX": {
@@ -3986,34 +3580,6 @@
 "eps_diluted"
 ]
 },
-"AXICY": {
-"candidates": {
-"ifrs-full:OperatingExpenseExcludingCostOfSales": [
-"2024-12-31",
-26702164000,
-"BRL"
-],
-"ifrs-full:OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities": [
-"2024-12-31",
-57665000,
-"BRL"
-],
-"ifrs-full:OtherRevenue": [
-"2024-12-31",
-337166000,
-"BRL"
-],
-"ifrs-full:Revenue": [
-"2024-12-31",
-40181552000,
-"BRL"
-]
-},
-"fy": 2024,
-"missing": [
-"eps_diluted"
-]
-},
 "AXNX": {
 "candidates": {
 "us-gaap:ContractWithCustomerAssetCumulativeCatchUpAdjustmentToRevenueChangeInMeasureOfProgress": [
@@ -4172,67 +3738,6 @@
 "2025-12-31",
 915442000,
 "BRL"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
-"AZUXY": {
-"candidates": {
-"ifrs-full:PercentageOfEntitysRevenue": [
-"2025-12-31",
-1,
-"pure"
-],
-"ifrs-full:Revenue": [
-"2025-12-31",
-21640393000,
-"BRL"
-],
-"ifrs-full:RevenueFromContractsWithCustomers": [
-"2025-12-31",
-21783874000,
-"BRL"
-],
-"ifrs-full:RevenueFromRenderingOfCargoAndMailTransportServices": [
-"2025-12-31",
-1642667000,
-"BRL"
-],
-"ifrs-full:RevenueFromRenderingOfPassengerTransportServices": [
-"2025-12-31",
-19997726000,
-"BRL"
-],
-"ifrs-full:SalesAndMarketingExpense": [
-"2025-12-31",
-915442000,
-"BRL"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
-"BAIDF": {
-"candidates": {
-"us-gaap:NonmonetaryTransactionGrossOperatingRevenueRecognized": [
-"2025-12-31",
-450000000,
-"CNY"
-],
-"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax": [
-"2025-12-31",
-129079000000,
-"CNY"
-],
-"us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax": [
-"2025-12-31",
-129079000000,
-"CNY"
 ]
 },
 "fy": 2025,
@@ -4691,84 +4196,6 @@
 ]
 },
 "BBVA": {
-"candidates": {
-"ifrs-full:BasicEarningsLossPerShare": [
-"2025-12-31",
-1.76,
-"EUR/shares"
-],
-"ifrs-full:BasicEarningsLossPerShareFromContinuingOperations": [
-"2025-12-31",
-1.76,
-"EUR/shares"
-],
-"ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations": [
-"2025-12-31",
-0,
-"EUR/shares"
-],
-"ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations": [
-"2025-12-31",
-1.76,
-"EUR/shares"
-],
-"ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations": [
-"2025-12-31",
-0,
-"EUR/shares"
-],
-"ifrs-full:InsuranceRevenue": [
-"2025-12-31",
--3627000000,
-"EUR"
-],
-"ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod": [
-"2025-12-31",
-52816000000,
-"EUR"
-],
-"ifrs-full:InterestRevenueExpense": [
-"2025-12-31",
-26280000000,
-"EUR"
-],
-"ifrs-full:OtherCashReceiptsFromSalesOfInterestsInJointVenturesClassifiedAsInvestingActivities": [
-"2025-12-31",
-83000000,
-"EUR"
-],
-"ifrs-full:ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities": [
-"2025-12-31",
-0,
-"EUR"
-],
-"ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": [
-"2025-12-31",
-83000000,
-"EUR"
-],
-"ifrs-full:RevenueAndOperatingIncome": [
-"2025-12-31",
-316000000,
-"EUR"
-],
-"ifrs-full:RevenueFromDividends": [
-"2025-12-31",
-123000000,
-"EUR"
-],
-"ifrs-full:RevenueFromInterest": [
-"2025-12-31",
-58345000000,
-"EUR"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"BBVXF": {
 "candidates": {
 "ifrs-full:BasicEarningsLossPerShare": [
 "2025-12-31",
@@ -6476,72 +5903,6 @@
 "eps_diluted"
 ]
 },
-"BPAQF": {
-"candidates": {
-"ifrs-full:DividendsPaidOrdinarySharesPerShare": [
-"2025-12-31",
-0.24509,
-"GBP/shares"
-],
-"ifrs-full:OtherRevenue": [
-"2025-12-31",
-30456000000,
-"USD"
-],
-"ifrs-full:Revenue": [
-"2025-12-31",
-192549000000,
-"USD"
-],
-"ifrs-full:RevenueAndOperatingIncome": [
-"2025-12-31",
-189335000000,
-"USD"
-],
-"ifrs-full:RevenueFromContractsWithCustomers": [
-"2025-12-31",
-158879000000,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
-"BPPFF": {
-"candidates": {
-"ifrs-full:DividendsPaidOrdinarySharesPerShare": [
-"2025-12-31",
-0.24509,
-"GBP/shares"
-],
-"ifrs-full:OtherRevenue": [
-"2025-12-31",
-30456000000,
-"USD"
-],
-"ifrs-full:Revenue": [
-"2025-12-31",
-192549000000,
-"USD"
-],
-"ifrs-full:RevenueAndOperatingIncome": [
-"2025-12-31",
-189335000000,
-"USD"
-],
-"ifrs-full:RevenueFromContractsWithCustomers": [
-"2025-12-31",
-158879000000,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "BPYPM": {
 "candidates": {
 "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare": [
@@ -7293,74 +6654,6 @@
 "revenue"
 ]
 },
-"BWVTF": {
-"candidates": {
-"ifrs-full:AdjustmentsToReconcileProfitLossAttributableToOwnersOfParentToNumeratorUsedInCalculatingBasicEarningsPerShare": [
-"2025-12-31",
-783000000,
-"GBP"
-],
-"ifrs-full:DividendsPaidOrdinarySharesPerShare": [
-"2025-12-31",
-1.1,
-"GBP/shares"
-],
-"ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod": [
-"2025-12-31",
-23409000000,
-"GBP"
-],
-"ifrs-full:InterestRevenueExpense": [
-"2025-12-31",
-7294000000,
-"GBP"
-],
-"ifrs-full:InterestRevenueForFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome": [
-"2025-12-31",
-1844000000,
-"GBP"
-],
-"ifrs-full:ProceedsFromSalesOrMaturityOfFinancialAssetsMeasuredAtAmortisedCostClassifiedAsInvestingActivities": [
-"2025-12-31",
-9828000000,
-"GBP"
-],
-"ifrs-full:ProceedsFromSalesOrMaturityOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncomeClassifiedAsInvestingActivities": [
-"2025-12-31",
-38246000000,
-"GBP"
-],
-"ifrs-full:RevenueFromContractsWithCustomers": [
-"2025-12-31",
-9707000000,
-"GBP"
-],
-"ifrs-full:RevenueFromDividends": [
-"2025-12-31",
-0,
-"GBP"
-],
-"ifrs-full:SalesAndMarketingExpense": [
-"2025-12-31",
-355000000,
-"GBP"
-],
-"ifrs-full:TaxEffectOfRevenuesExemptFromTaxation2011": [
-"2025-12-31",
-29000000,
-"GBP"
-],
-"ifrs-full:TaxRateEffectOfRevenuesExemptFromTaxation": [
-"2025-12-31",
-0.005,
-"pure"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "BXBL": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
@@ -7459,64 +6752,6 @@
 ]
 },
 "BYNO": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrentAndNoncurrent": [
-"2025-12-31",
-70197,
-"USD"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-08-06",
-12.29,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"BYNOU": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrentAndNoncurrent": [
-"2025-12-31",
-70197,
-"USD"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-08-06",
-12.29,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"BYNOW": {
 "candidates": {
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
 "2025-12-31",
@@ -7757,20 +6992,6 @@
 "revenue"
 ]
 },
-"CBGGF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "CBIO": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -7791,20 +7012,6 @@
 },
 "fy": 2025,
 "missing": [
-"eps_diluted"
-]
-},
-"CBRGF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
 "eps_diluted"
 ]
 },
@@ -8240,25 +7447,6 @@
 ]
 },
 "CERO": {
-"candidates": {
-"us-gaap:CommonStockDividendsPerShareDeclared": [
-"2025-12-31",
-10.37,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"CEROW": {
 "candidates": {
 "us-gaap:CommonStockDividendsPerShareDeclared": [
 "2025-12-31",
@@ -9511,34 +8699,6 @@
 "revenue"
 ]
 },
-"CLDWW": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-5454000,
-"shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
--5.95,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
--5.95,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
 "CLOQ": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
@@ -9609,48 +8769,6 @@
 "eps_diluted"
 ]
 },
-"CLRRF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"CLRUF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"CLRWF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "CLYM": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -9680,34 +8798,6 @@
 ]
 },
 "CMCAF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2026-03-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2026,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"CMCUF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2026-03-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2026,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"CMCWF": {
 "candidates": {
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
 "2026-03-31",
@@ -9796,54 +8886,6 @@
 ]
 },
 "CNDA": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrent": [
-"2025-12-31",
-2856011,
-"USD"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"CNDAU": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrent": [
-"2025-12-31",
-2856011,
-"USD"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"CNDAW": {
 "candidates": {
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
 "2025-12-31",
@@ -10260,20 +9302,6 @@
 "revenue"
 ]
 },
-"CPTKW": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "CQP": {
 "candidates": {
 "us-gaap:DeferredRevenueCurrent": [
@@ -10542,24 +9570,6 @@
 "revenue"
 ]
 },
-"CRTMF": {
-"candidates": {
-"ifrs-full:BasicEarningsLossPerShare": [
-"2025-06-30",
--0.56,
-"USD/shares"
-],
-"ifrs-full:DilutedEarningsLossPerShare": [
-"2025-06-30",
--0.56,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
 "CRVS": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -10704,44 +9714,6 @@
 ]
 },
 "CSTAF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"CSTUF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"CSTWF": {
 "candidates": {
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
 "2025-12-31",
@@ -11018,87 +9990,6 @@
 "revenue"
 ]
 },
-"CTRVP": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-3484721,
-"shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
--0.88,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
--0.88,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-03-18",
-0.1,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"CTSUF": {
-"candidates": {
-"us-gaap:CostOfRevenue": [
-"2025-12-31",
-143000,
-"USD"
-],
-"us-gaap:NetAssetValuePerShare": [
-"2025-12-31",
-1,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"CTSWF": {
-"candidates": {
-"us-gaap:CostOfRevenue": [
-"2025-12-31",
-143000,
-"USD"
-],
-"us-gaap:NetAssetValuePerShare": [
-"2025-12-31",
-1,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "CTTH": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
@@ -11117,78 +10008,7 @@
 "revenue"
 ]
 },
-"CTTRF": {
-"candidates": {
-"ifrs-full:BasicEarningsLossPerShare": [
-"2024-12-31",
-0.11,
-"USD/shares"
-],
-"ifrs-full:DilutedEarningsLossPerShare": [
-"2024-12-31",
-0.108,
-"USD/shares"
-],
-"ifrs-full:ParValuePerShare": [
-"2024-12-31",
-0,
-"USD/shares"
-],
-"ifrs-full:RevenueFromRenderingOfCargoAndMailTransportServices": [
-"2024-12-31",
-20626000,
-"USD"
-],
-"ifrs-full:RevenueFromRenderingOfPassengerTransportServices": [
-"2024-12-31",
-3009699000,
-"USD"
-],
-"ifrs-full:RevenueFromRenderingOfTransportServices": [
-"2024-12-31",
-3141876000,
-"USD"
-]
-},
-"fy": 2024,
-"missing": [
-"revenue"
-]
-},
 "CUEN": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-2428035,
-"shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
--0.53,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
--0.53,
-"USD/shares"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-11-30",
-0.42,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"CUENW": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
 "2025-12-31",
@@ -11501,44 +10321,6 @@
 ]
 },
 "fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"CYTOD": {
-"candidates": {
-"ifrs-full:BasicEarningsLossPerShare": [
-"2024-12-31",
--2.99,
-"USD/shares"
-],
-"ifrs-full:BasicEarningsLossPerShareFromContinuingOperations": [
-"2024-12-31",
--2.99,
-"USD/shares"
-],
-"ifrs-full:DilutedEarningsLossPerShare": [
-"2024-12-31",
--2.99,
-"USD/shares"
-],
-"ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations": [
-"2024-12-31",
--2.99,
-"USD/shares"
-],
-"ifrs-full:ParValuePerShare": [
-"2024-12-31",
-0.72,
-"USD/shares"
-],
-"ifrs-full:RevenueFromInterest": [
-"2024-12-31",
-3327,
-"USD"
-]
-},
-"fy": 2024,
 "missing": [
 "revenue"
 ]
@@ -11947,39 +10729,6 @@
 "2025-12-31",
 24359888000,
 "CNY"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
-"DEENF": {
-"candidates": {
-"ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare": [
-"2025-12-31",
-1,
-"EUR/shares"
-],
-"ifrs-full:IncreaseDecreaseThroughCumulativeCatchupAdjustmentsToRevenueArisingFromChangeInMeasureOfProgressContractAssets": [
-"2025-12-31",
-165000000,
-"EUR"
-],
-"ifrs-full:InterestRevenueExpense": [
-"2025-12-31",
-15673000000,
-"EUR"
-],
-"ifrs-full:Revenue": [
-"2025-12-31",
-31434000000,
-"EUR"
-],
-"ifrs-full:SalesAndMarketingExpense": [
-"2025-12-31",
-195000000,
-"EUR"
 ]
 },
 "fy": 2025,
@@ -14192,81 +12941,7 @@
 "eps_diluted"
 ]
 },
-"EVAWF": {
-"candidates": {
-"ifrs-full:BasicEarningsLossPerShare": [
-"2025-12-31",
-2.63,
-"GBP/shares"
-],
-"ifrs-full:DilutedEarningsLossPerShare": [
-"2025-12-31",
--0.57,
-"GBP/shares"
-],
-"ifrs-full:RevenueFromGovernmentGrants": [
-"2025-12-31",
-5722000,
-"GBP"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"EVBWF": {
-"candidates": {
-"ifrs-full:BasicEarningsLossPerShare": [
-"2025-12-31",
-2.63,
-"GBP/shares"
-],
-"ifrs-full:DilutedEarningsLossPerShare": [
-"2025-12-31",
--0.57,
-"GBP/shares"
-],
-"ifrs-full:RevenueFromGovernmentGrants": [
-"2025-12-31",
-5722000,
-"GBP"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
 "EVEX": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-52157,
-"shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
--0.7,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
--0.7,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"EVEXW": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
 "2025-12-31",
@@ -14602,34 +13277,6 @@
 ]
 },
 "FEAM": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2026-06-30",
-0.01,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2026-06-30",
--1.43,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2026-06-30",
--1.43,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2026-06-30",
-0.01,
-"USD/shares"
-]
-},
-"fy": 2026,
-"missing": [
-"revenue"
-]
-},
-"FEAV": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
 "2026-06-30",
@@ -15080,49 +13727,6 @@
 "eps_diluted"
 ]
 },
-"FOXOW": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-297168948042,
-"shares"
-],
-"us-gaap:BusinessAcquisitionProFormaEarningsPerShareBasic": [
-"2025-12-31",
--0.13,
-"USD/shares"
-],
-"us-gaap:BusinessAcquisitionProFormaEarningsPerShareDiluted": [
-"2025-12-31",
--0.13,
-"USD/shares"
-],
-"us-gaap:BusinessAcquisitionsProFormaRevenue": [
-"2025-12-31",
-16870931,
-"USD"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax": [
-"2025-12-31",
-16367617,
-"USD"
-],
-"us-gaap:Revenues": [
-"2025-12-31",
-16367617,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "FPH": {
 "candidates": {
 "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax": [
@@ -15247,64 +13851,6 @@
 "revenue"
 ]
 },
-"FRFFF": {
-"candidates": {
-"ifrs-full:BasicEarningsLossPerShare": [
-"2025-12-31",
-230.07,
-"USD/shares"
-],
-"ifrs-full:CostOfSales": [
-"2025-12-31",
-5194400000,
-"USD"
-],
-"ifrs-full:DilutedEarningsLossPerShare": [
-"2025-12-31",
-213.78,
-"USD/shares"
-],
-"ifrs-full:DividendsPaidOrdinarySharesPerShare": [
-"2025-12-31",
-15,
-"USD/shares"
-],
-"ifrs-full:InsuranceRevenue": [
-"2025-12-31",
-31595000000,
-"USD"
-],
-"ifrs-full:PercentageOfEntitysRevenue": [
-"2025-12-31",
-1,
-"pure"
-],
-"ifrs-full:ProceedsFromSalesOfInterestsInAssociates": [
-"2025-12-31",
-630000000,
-"USD"
-],
-"ifrs-full:RevenueFromDividends": [
-"2025-12-31",
-227200000,
-"USD"
-],
-"ifrs-full:RevenueFromInterest": [
-"2025-12-31",
-2426900000,
-"USD"
-],
-"ifrs-full:TaxEffectOfRevenuesExemptFromTaxation2011": [
-"2025-12-31",
-163000000,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
 "FRFHF": {
 "candidates": {
 "ifrs-full:BasicEarningsLossPerShare": [
@@ -15359,29 +13905,6 @@
 ]
 },
 "fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"FRSPF": {
-"candidates": {
-"ifrs-full:BasicEarningsLossPerShare": [
-"2024-02-29",
--0.15,
-"CAD/shares"
-],
-"ifrs-full:ParValuePerShare": [
-"2024-02-29",
-0.8,
-"CAD/shares"
-],
-"ifrs-full:RevenueFromInterest": [
-"2024-02-29",
-57713,
-"CAD"
-]
-},
-"fy": 2024,
 "missing": [
 "revenue"
 ]
@@ -15635,24 +14158,6 @@
 ]
 },
 "FWONA": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.01,
-"USD/shares"
-],
-"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax": [
-"2025-12-31",
-4482000000,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
-"FWONB": {
 "candidates": {
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
 "2025-12-31",
@@ -16759,47 +15264,6 @@
 "eps_diluted"
 ]
 },
-"GGBY": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2023-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2023-12-31",
--0.05,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2023-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2023,
-"missing": [
-"revenue"
-]
-},
-"GGROU": {
-"candidates": {
-"us-gaap:CostOfRevenue": [
-"2025-12-31",
-62293000,
-"USD"
-],
-"us-gaap:Revenues": [
-"2025-12-31",
-62279000,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "GHG": {
 "candidates": {
 "us-gaap:CommonStockDividendsPerShareCashPaid": [
@@ -17635,29 +16099,6 @@
 "revenue"
 ]
 },
-"GPLL": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2023-07-31",
-0.001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasicAndDiluted": [
-"2023-07-31",
-0,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2023-07-31",
-0.001,
-"USD/shares"
-]
-},
-"fy": 2023,
-"missing": [
-"revenue"
-]
-},
 "GPOD": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
@@ -17910,44 +16351,6 @@
 "fy": 2025,
 "missing": [
 "revenue"
-]
-},
-"GRPFF": {
-"candidates": {
-"ifrs-full:CostOfSales": [
-"2024-12-31",
-41117033000,
-"MXN"
-],
-"ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": [
-"2024-12-31",
-627973000,
-"MXN"
-],
-"ifrs-full:Revenue": [
-"2024-12-31",
-62260864000,
-"MXN"
-],
-"ifrs-full:RevenueFromInterest": [
-"2024-12-31",
-3343856000,
-"MXN"
-],
-"ifrs-full:RevenueFromRenderingOfServices": [
-"2024-12-31",
-50128039000,
-"MXN"
-],
-"ifrs-full:RevenueFromSaleOfGoods": [
-"2024-12-31",
-229589000,
-"MXN"
-]
-},
-"fy": 2024,
-"missing": [
-"eps_diluted"
 ]
 },
 "GRTUF": {
@@ -18552,24 +16955,6 @@
 "eps_diluted"
 ]
 },
-"HGASW": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:Revenues": [
-"2025-12-31",
-33012,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "HGTY": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -18935,63 +17320,6 @@
 "eps_diluted"
 ]
 },
-"HSPRF": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"HSPUF": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"HSPWF": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "HSY": {
 "candidates": {
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
@@ -19207,34 +17535,6 @@
 ]
 },
 "HYMC": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-17110000,
-"shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
--0.94,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
--0.94,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"HYMCW": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
 "2025-12-31",
@@ -19639,135 +17939,6 @@
 ]
 },
 "IMAQ": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2026-03-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2026-03-31",
--0.05,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2026-03-31",
--0.05,
-"USD/shares"
-],
-"us-gaap:ExciseAndSalesTaxes": [
-"2026-03-31",
-205388,
-"USD"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2026-03-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrent": [
-"2026-03-31",
-12727,
-"USD"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2026-03-31",
-11.91,
-"USD/shares"
-]
-},
-"fy": 2026,
-"missing": [
-"revenue"
-]
-},
-"IMAQR": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2026-03-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2026-03-31",
--0.05,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2026-03-31",
--0.05,
-"USD/shares"
-],
-"us-gaap:ExciseAndSalesTaxes": [
-"2026-03-31",
-205388,
-"USD"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2026-03-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrent": [
-"2026-03-31",
-12727,
-"USD"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2026-03-31",
-11.91,
-"USD/shares"
-]
-},
-"fy": 2026,
-"missing": [
-"revenue"
-]
-},
-"IMAQU": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2026-03-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2026-03-31",
--0.05,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2026-03-31",
--0.05,
-"USD/shares"
-],
-"us-gaap:ExciseAndSalesTaxes": [
-"2026-03-31",
-205388,
-"USD"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2026-03-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrent": [
-"2026-03-31",
-12727,
-"USD"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2026-03-31",
-11.91,
-"USD/shares"
-]
-},
-"fy": 2026,
-"missing": [
-"revenue"
-]
-},
-"IMAQW": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
 "2026-03-31",
@@ -20511,44 +18682,6 @@
 "revenue"
 ]
 },
-"ISLUF": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-14375000,
-"shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"ISLWF": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-14375000,
-"shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "ISOU": {
 "candidates": {
 "ifrs-full:BasicEarningsLossPerShare": [
@@ -20671,54 +18804,6 @@
 "eps_diluted"
 ]
 },
-"IXQUF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10.05,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-10-10",
-12.35,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"IXQWF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10.05,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-10-10",
-12.35,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "JAGU": {
 "candidates": {
 "us-gaap:EarningsPerShareBasic": [
@@ -20798,74 +18883,6 @@
 "eps_diluted"
 ]
 },
-"JJETF": {
-"candidates": {
-"ifrs-full:AdjustmentsToReconcileProfitLossAttributableToOwnersOfParentToNumeratorUsedInCalculatingBasicEarningsPerShare": [
-"2025-12-31",
-783000000,
-"GBP"
-],
-"ifrs-full:DividendsPaidOrdinarySharesPerShare": [
-"2025-12-31",
-1.1,
-"GBP/shares"
-],
-"ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod": [
-"2025-12-31",
-23409000000,
-"GBP"
-],
-"ifrs-full:InterestRevenueExpense": [
-"2025-12-31",
-7294000000,
-"GBP"
-],
-"ifrs-full:InterestRevenueForFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome": [
-"2025-12-31",
-1844000000,
-"GBP"
-],
-"ifrs-full:ProceedsFromSalesOrMaturityOfFinancialAssetsMeasuredAtAmortisedCostClassifiedAsInvestingActivities": [
-"2025-12-31",
-9828000000,
-"GBP"
-],
-"ifrs-full:ProceedsFromSalesOrMaturityOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncomeClassifiedAsInvestingActivities": [
-"2025-12-31",
-38246000000,
-"GBP"
-],
-"ifrs-full:RevenueFromContractsWithCustomers": [
-"2025-12-31",
-9707000000,
-"GBP"
-],
-"ifrs-full:RevenueFromDividends": [
-"2025-12-31",
-0,
-"GBP"
-],
-"ifrs-full:SalesAndMarketingExpense": [
-"2025-12-31",
-355000000,
-"GBP"
-],
-"ifrs-full:TaxEffectOfRevenuesExemptFromTaxation2011": [
-"2025-12-31",
-29000000,
-"GBP"
-],
-"ifrs-full:TaxRateEffectOfRevenuesExemptFromTaxation": [
-"2025-12-31",
-0.005,
-"pure"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "JOB": {
 "candidates": {
 "us-gaap:BusinessAcquisitionsProFormaRevenue": [
@@ -20933,34 +18950,6 @@
 ]
 },
 "JWSMF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"JWSUF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"JWSWF": {
 "candidates": {
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
 "2025-12-31",
@@ -21549,54 +19538,6 @@
 ]
 },
 "KVACF": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-07-22",
-11.43,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"KVAUF": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-07-22",
-11.43,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"KVAWF": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
 "2025-12-31",
@@ -22686,64 +20627,6 @@
 ]
 },
 "MCAG": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrent": [
-"2025-11-24",
-3401,
-"USD"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrentAndNoncurrent": [
-"2025-12-31",
-0,
-"USD"
-],
-"us-gaap:TemporaryEquityParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"MCAGR": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrent": [
-"2025-11-24",
-3401,
-"USD"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrentAndNoncurrent": [
-"2025-12-31",
-0,
-"USD"
-],
-"us-gaap:TemporaryEquityParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"MCAGU": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
 "2025-12-31",
@@ -24224,34 +22107,6 @@
 ]
 },
 "fy": 2026,
-"missing": [
-"revenue"
-]
-},
-"MTTCF": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-4863926930,
-"shares"
-],
-"us-gaap:DisposalGroupIncludingDiscontinuedOperationRevenue": [
-"2025-12-31",
-248000,
-"USD"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
--0.005,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
--0.005,
-"USD/shares"
-]
-},
-"fy": 2025,
 "missing": [
 "revenue"
 ]
@@ -26197,42 +24052,6 @@
 "eps_diluted"
 ]
 },
-"NSARO": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2011-12-31",
-1,
-"USD/shares"
-],
-"us-gaap:ElectricUtilityRevenue": [
-"2011-12-31",
-2487288000,
-"USD"
-]
-},
-"fy": 2011,
-"missing": [
-"eps_diluted"
-]
-},
-"NSARP": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2011-12-31",
-1,
-"USD/shares"
-],
-"us-gaap:ElectricUtilityRevenue": [
-"2011-12-31",
-2487288000,
-"USD"
-]
-},
-"fy": 2011,
-"missing": [
-"eps_diluted"
-]
-},
 "NSLR": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
@@ -26488,54 +24307,6 @@
 ]
 },
 "fy": 2026,
-"missing": [
-"revenue"
-]
-},
-"NVACW": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-1938033,
-"shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
--107.01,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
--107.01,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-10-20",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-12-31",
-166.5,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrent": [
-"2025-12-31",
-1953000,
-"USD"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-0.75,
-"USD/shares"
-]
-},
-"fy": 2025,
 "missing": [
 "revenue"
 ]
@@ -27503,39 +25274,6 @@
 "revenue"
 ]
 },
-"OLOXF": {
-"candidates": {
-"ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare": [
-"2025-12-31",
-1,
-"EUR/shares"
-],
-"ifrs-full:IncreaseDecreaseThroughCumulativeCatchupAdjustmentsToRevenueArisingFromChangeInMeasureOfProgressContractAssets": [
-"2025-12-31",
-165000000,
-"EUR"
-],
-"ifrs-full:InterestRevenueExpense": [
-"2025-12-31",
-15673000000,
-"EUR"
-],
-"ifrs-full:Revenue": [
-"2025-12-31",
-31434000000,
-"EUR"
-],
-"ifrs-full:SalesAndMarketingExpense": [
-"2025-12-31",
-195000000,
-"EUR"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "OMER": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -28263,29 +26001,6 @@
 ]
 },
 "PAA": {
-"candidates": {
-"us-gaap:ContractWithCustomerLiabilityRevenueRecognized": [
-"2025-12-31",
-42000000,
-"USD"
-],
-"us-gaap:GainLossOnSalesOfAssetsAndAssetImpairmentCharges": [
-"2025-12-31",
-54000000,
-"USD"
-],
-"us-gaap:Revenues": [
-"2025-12-31",
-44262000000,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
-"PAAPU": {
 "candidates": {
 "us-gaap:ContractWithCustomerLiabilityRevenueRecognized": [
 "2025-12-31",
@@ -29486,20 +27201,6 @@
 "eps_diluted"
 ]
 },
-"PMVCW": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "PMVP": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -29681,39 +27382,6 @@
 "fy": 2025,
 "missing": [
 "revenue"
-]
-},
-"PREJF": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2023-12-31",
-0,
-"USD/shares"
-],
-"us-gaap:FairValueInvestmentsEntitiesThatCalculateNetAssetValuePerShareUnfundedCommittments": [
-"2023-12-31",
-444907000,
-"USD"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2023-12-31",
-1,
-"USD/shares"
-],
-"us-gaap:Revenues": [
-"2023-12-31",
-9122836000,
-"USD"
-],
-"us-gaap:SupplementaryInsuranceInformationPremiumRevenue": [
-"2023-12-31",
-7918760000,
-"USD"
-]
-},
-"fy": 2023,
-"missing": [
-"eps_diluted"
 ]
 },
 "PROK": {
@@ -30026,59 +27694,6 @@
 "revenue"
 ]
 },
-"PTCHF": {
-"candidates": {
-"ifrs-full:BasicEarningsLossPerShare": [
-"2024-12-31",
-0.21,
-"USD/shares"
-],
-"ifrs-full:DilutedEarningsLossPerShare": [
-"2024-12-31",
-0.21,
-"USD/shares"
-],
-"ifrs-full:OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities": [
-"2024-12-31",
-298109000,
-"USD"
-],
-"ifrs-full:ParValuePerShare": [
-"2024-12-31",
-0.01,
-"GBP/shares"
-],
-"ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": [
-"2024-12-31",
-255000,
-"USD"
-],
-"ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities": [
-"2024-12-31",
-357447000,
-"USD"
-],
-"ifrs-full:Revenue": [
-"2024-12-31",
-4828000,
-"USD"
-],
-"ifrs-full:RevenueFromContractsWithCustomers": [
-"2024-12-31",
-4315000,
-"USD"
-],
-"ifrs-full:RevenueFromGovernmentGrants": [
-"2024-12-31",
-513000,
-"USD"
-]
-},
-"fy": 2024,
-"missing": [
-"revenue"
-]
-},
 "PTIX": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -30273,84 +27888,6 @@
 ]
 },
 "QETA": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:NetAssetValuePerShare": [
-"2025-12-31",
-10.1,
-"USD/shares"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-12-31",
-0.1,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrent": [
-"2025-12-31",
-551522,
-"USD"
-],
-"us-gaap:TemporaryEquityParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-12-31",
-11.34,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"QETAR": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:NetAssetValuePerShare": [
-"2025-12-31",
-10.1,
-"USD/shares"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-12-31",
-0.1,
-"USD/shares"
-],
-"us-gaap:SalesAndExciseTaxPayableCurrent": [
-"2025-12-31",
-551522,
-"USD"
-],
-"us-gaap:TemporaryEquityParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-12-31",
-11.34,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"QETAU": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
 "2025-12-31",
@@ -30971,54 +28508,6 @@
 "revenue"
 ]
 },
-"REEUF": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-0,
-"shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-11-03",
-12.27,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"REEWF": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-0,
-"shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-11-03",
-12.27,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "REFI": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -31537,69 +29026,6 @@
 "revenue"
 ]
 },
-"RSTRF": {
-"candidates": {
-"us-gaap:ContractWithCustomerLiabilityRevenueRecognized": [
-"2025-12-31",
-59000000,
-"USD"
-],
-"us-gaap:GainLossOnSalesOfAssetsAndAssetImpairmentCharges": [
-"2025-12-31",
--35000000,
-"USD"
-],
-"us-gaap:RevenueRemainingPerformanceObligation": [
-"2025-12-31",
-517000000,
-"USD"
-],
-"us-gaap:Revenues": [
-"2025-12-31",
-9434000000,
-"USD"
-],
-"us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceived": [
-"2025-12-31",
-101000000,
-"USD"
-],
-"us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedFiveYears": [
-"2025-12-31",
-6000000,
-"USD"
-],
-"us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedFourYears": [
-"2025-12-31",
-6000000,
-"USD"
-],
-"us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedNextTwelveMonths": [
-"2025-12-31",
-7000000,
-"USD"
-],
-"us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedThereafter": [
-"2025-12-31",
-68000000,
-"USD"
-],
-"us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedThreeYears": [
-"2025-12-31",
-7000000,
-"USD"
-],
-"us-gaap:SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedTwoYears": [
-"2025-12-31",
-7000000,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "RTGN": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
@@ -31906,29 +29332,6 @@
 "fy": 2025,
 "missing": [
 "revenue"
-]
-},
-"RWDMU": {
-"candidates": {
-"us-gaap:GainLossOnSalesOfLoansNet": [
-"2025-12-31",
-8000,
-"USD"
-],
-"us-gaap:InterestRevenueExpenseNet": [
-"2025-12-31",
-4991000,
-"USD"
-],
-"us-gaap:Revenues": [
-"2025-12-31",
-5078000,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
 ]
 },
 "RYAN": {
@@ -33196,34 +30599,6 @@
 ]
 },
 "SDST": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
--2.13,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
--2.13,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"SDSTW": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
 "2025-12-31",
@@ -34590,64 +31965,6 @@
 "revenue"
 ]
 },
-"SMFNF": {
-"candidates": {
-"ifrs-full:BasicEarningsLossPerShare": [
-"2025-03-31",
-122.4,
-"JPY/shares"
-],
-"ifrs-full:DilutedEarningsLossPerShare": [
-"2025-03-31",
-122.36,
-"JPY/shares"
-],
-"ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare": [
-"2025-03-31",
-62,
-"JPY/shares"
-],
-"ifrs-full:InterestRevenueExpense": [
-"2025-03-31",
-2514434000000,
-"JPY"
-],
-"ifrs-full:ProceedsFromSalesOfInvestmentsAccountedForUsingEquityMethod": [
-"2025-03-31",
-6834000000,
-"JPY"
-],
-"ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": [
-"2025-03-31",
-7016000000,
-"JPY"
-],
-"ifrs-full:RevenueFromDividends": [
-"2025-03-31",
-124326000000,
-"JPY"
-],
-"ifrs-full:RevenueFromInterest": [
-"2025-03-31",
-6716741000000,
-"JPY"
-],
-"ifrs-full:RevenueFromRenderingOfInformationTechnologyServices": [
-"2025-03-31",
-19453000000,
-"JPY"
-],
-"ifrs-full:SalesAndMarketingExpense": [
-"2025-03-31",
-203347000000,
-"JPY"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
 "SMMT": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -34682,39 +31999,6 @@
 ]
 },
 "SMNR": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-12-31",
-69932122,
-"shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
--0.78,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
--0.78,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"SMNRW": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
 "2025-12-31",
@@ -34844,92 +32128,6 @@
 "revenue"
 ]
 },
-"SNNRF": {
-"candidates": {
-"ifrs-full:CostOfSales": [
-"2025-12-31",
-831200000,
-"CHF"
-],
-"ifrs-full:RevenueFromContractsWithCustomers": [
-"2025-12-31",
-2983400000,
-"CHF"
-],
-"ifrs-full:RevenueFromDividends": [
-"2025-12-31",
-0,
-"CHF"
-],
-"ifrs-full:RevenueFromInterest": [
-"2025-12-31",
-3500000,
-"CHF"
-],
-"ifrs-full:RevenueFromRenderingOfServicesRelatedPartyTransactions": [
-"2025-12-31",
-300000,
-"CHF"
-],
-"ifrs-full:TaxEffectOfRevenuesExemptFromTaxation2011": [
-"2025-12-31",
-0,
-"CHF"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
-"SNTUF": {
-"candidates": {
-"ifrs-full:DividendsPaidOrdinarySharesPerShare": [
-"2025-12-31",
-0.08,
-"GBP/shares"
-],
-"ifrs-full:InterestRevenueExpense": [
-"2025-12-31",
-4380000000,
-"GBP"
-],
-"ifrs-full:InterestRevenueForFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome": [
-"2025-12-31",
-274000000,
-"GBP"
-],
-"ifrs-full:ParValuePerShare": [
-"2025-12-31",
-0.1,
-"GBP/shares"
-],
-"ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities": [
-"2025-12-31",
-5184000000,
-"GBP"
-],
-"ifrs-full:RevenueAndOperatingIncome": [
-"2025-12-31",
-4729000000,
-"GBP"
-],
-"ifrs-full:RevenueFromContractsWithCustomers": [
-"2025-12-31",
-4729000000,
-"GBP"
-],
-"ifrs-full:RevenueFromInterest": [
-"2025-12-31",
-11541000000,
-"GBP"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "SONM": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -34983,54 +32181,6 @@
 ]
 },
 "SPKLF": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-01-28",
-0.0001,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"SPKUF": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-01-28",
-0.0001,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SharesIssuedPricePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"SPKWF": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
 "2025-01-28",
@@ -35280,54 +32430,6 @@
 "fy": 2026,
 "missing": [
 "revenue"
-]
-},
-"STNDF": {
-"candidates": {
-"ifrs-full:DividendsPaidOrdinarySharesPerShare": [
-"2025-12-31",
-0.08,
-"GBP/shares"
-],
-"ifrs-full:InterestRevenueExpense": [
-"2025-12-31",
-4380000000,
-"GBP"
-],
-"ifrs-full:InterestRevenueForFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome": [
-"2025-12-31",
-274000000,
-"GBP"
-],
-"ifrs-full:ParValuePerShare": [
-"2025-12-31",
-0.1,
-"GBP/shares"
-],
-"ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities": [
-"2025-12-31",
-5184000000,
-"GBP"
-],
-"ifrs-full:RevenueAndOperatingIncome": [
-"2025-12-31",
-4729000000,
-"GBP"
-],
-"ifrs-full:RevenueFromContractsWithCustomers": [
-"2025-12-31",
-4729000000,
-"GBP"
-],
-"ifrs-full:RevenueFromInterest": [
-"2025-12-31",
-11541000000,
-"GBP"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
 ]
 },
 "STQN": {
@@ -36263,44 +33365,6 @@
 ]
 },
 "TIC": {
-"candidates": {
-"us-gaap:CommonStockDividendsPerShareDeclared": [
-"2025-12-31",
-10.28,
-"USD/shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:CostOfRevenue": [
-"2025-12-31",
-1080937000,
-"USD"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax": [
-"2025-12-31",
-1530296000,
-"USD"
-],
-"us-gaap:RevenueRemainingPerformanceObligation": [
-"2025-12-31",
-1100000000,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
-"TICAW": {
 "candidates": {
 "us-gaap:CommonStockDividendsPerShareDeclared": [
 "2025-12-31",
@@ -38615,39 +35679,6 @@
 "revenue"
 ]
 },
-"VICP": {
-"candidates": {
-"us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2023-12-31",
-2780682,
-"shares"
-],
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2023-12-31",
-0.001,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2023-12-31",
--0.03,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2023-12-31",
--0.03,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2023-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2023,
-"missing": [
-"revenue"
-]
-},
 "VINP": {
 "candidates": {
 "ifrs-full:BasicEarningsLossPerShare": [
@@ -38925,34 +35956,6 @@
 ]
 },
 "VMCAF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"VMCUF": {
-"candidates": {
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
-"VMCWF": {
 "candidates": {
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
 "2025-12-31",
@@ -39436,52 +36439,6 @@
 "eps_diluted"
 ]
 },
-"WELPM": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-],
-"us-gaap:ProceedsFromSalesOfBusinessAffiliateAndProductiveAssets": [
-"2025-12-31",
-200000,
-"USD"
-],
-"us-gaap:Revenues": [
-"2025-12-31",
-4493600000,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
-"WELPP": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-10,
-"USD/shares"
-],
-"us-gaap:ProceedsFromSalesOfBusinessAffiliateAndProductiveAssets": [
-"2025-12-31",
-200000,
-"USD"
-],
-"us-gaap:Revenues": [
-"2025-12-31",
-4493600000,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "WES": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -39742,35 +36699,6 @@
 "eps_diluted"
 ]
 },
-"WINVR": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-09-16",
-13.37,
-"USD/shares"
-],
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-12-31",
-14.47,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "WLKP": {
 "candidates": {
 "us-gaap:Revenues": [
@@ -39944,39 +36872,6 @@
 "revenue"
 ]
 },
-"WSKEF": {
-"candidates": {
-"us-gaap:DeferredRevenue": [
-"2025-12-31",
-106000,
-"USD"
-],
-"us-gaap:DeferredRevenueRevenueRecognized1": [
-"2025-12-31",
-79000,
-"USD"
-],
-"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax": [
-"2025-12-31",
-19289000,
-"USD"
-],
-"us-gaap:RevenueRemainingPerformanceObligation": [
-"2025-12-31",
-653000,
-"USD"
-],
-"us-gaap:Revenues": [
-"2025-12-31",
-19289000,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
-]
-},
 "WTTR": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -40112,24 +37007,6 @@
 "fy": 2025,
 "missing": [
 "revenue"
-]
-},
-"XAEIU": {
-"candidates": {
-"us-gaap:IncreaseDecreaseInDeferredRevenue": [
-"2025-12-31",
--15540,
-"USD"
-],
-"us-gaap:Revenues": [
-"2025-12-31",
-417382,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"eps_diluted"
 ]
 },
 "XBIT": {
@@ -40416,20 +37293,6 @@
 "eps_diluted"
 ]
 },
-"YHNUF": {
-"candidates": {
-"us-gaap:TemporaryEquityRedemptionPricePerShare": [
-"2025-12-31",
-10.67,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue",
-"eps_diluted"
-]
-},
 "YOU": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
@@ -40669,29 +37532,6 @@
 "revenue"
 ]
 },
-"ZNOGW": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.01,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
--0.01,
-"USD/shares"
-],
-"us-gaap:Revenues": [
-"2025-12-31",
-0,
-"USD"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
 "ZONE": {
 "candidates": {
 "us-gaap:CostOfRevenue": [
@@ -40711,34 +37551,6 @@
 ]
 },
 "ZPTA": {
-"candidates": {
-"us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-12-31",
-0.0001,
-"USD/shares"
-],
-"us-gaap:DeferredRevenueCurrent": [
-"2025-12-31",
-406000,
-"USD"
-],
-"us-gaap:EarningsPerShareBasic": [
-"2025-12-31",
-0.09,
-"USD/shares"
-],
-"us-gaap:EarningsPerShareDiluted": [
-"2025-12-31",
-0.04,
-"USD/shares"
-]
-},
-"fy": 2025,
-"missing": [
-"revenue"
-]
-},
-"ZPTAW": {
 "candidates": {
 "us-gaap:CommonStockParOrStatedValuePerShare": [
 "2025-12-31",
@@ -40915,12 +37727,11 @@
 "us-gaap:SecuredDebt": {
 "ex": [
 "GPMT",
-"GPMTP",
 "INTG",
 "KRC",
 "SGST"
 ],
-"n": 5
+"n": 4
 },
 "us-gaap:ShortTermBorrowings": {
 "ex": [

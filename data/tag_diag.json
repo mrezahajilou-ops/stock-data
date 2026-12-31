@@ -17502,37 +17502,37 @@
 "GNVR": {
 "candidates": {
 "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount": [
-"2025-09-30",
-18750246,
+"2026-09-30",
+16480246,
 "shares"
 ],
 "us-gaap:CommonStockParOrStatedValuePerShare": [
-"2025-09-30",
+"2026-09-30",
 0.001,
+"USD/shares"
+],
+"us-gaap:EarningsPerShareBasic": [
+"2026-09-30",
+-0.12,
 "USD/shares"
 ],
 "us-gaap:EarningsPerShareDiluted": [
-"2025-09-30",
--0.22,
+"2026-09-30",
+-0.12,
 "USD/shares"
 ],
 "us-gaap:PreferredStockParOrStatedValuePerShare": [
-"2025-09-30",
+"2026-09-30",
 0.001,
 "USD/shares"
 ],
-"us-gaap:ProceedsFromSalesOfAssetsInvestingActivities": [
-"2025-09-30",
-525000,
-"USD"
-],
-"us-gaap:SaleOfStockPricePerShare": [
-"2025-09-30",
-0.25,
+"us-gaap:SharesIssuedPricePerShare": [
+"2026-09-30",
+1,
 "USD/shares"
 ]
 },
-"fy": 2025,
+"fy": 2026,
 "missing": [
 "revenue"
 ]

@@ -2747,9 +2747,19 @@ def reconcile_per_share(rec, mk, ref):
                 _stale = False
         if _stale:
             rec["_yeps_stale"] = True   # read (and removed) by score(): the same stale EPS must not set the P/E either
-            yeps = None
+            _ys, yeps = yeps, None
             if ours is not None and not agree(ours, e2, 0.05):
                 ours = None
+                # 1 Jan 2027: a stale Yahoo figure is no witness, but it must not demote the printed EPS either. Hut 8's
+                # share count grew all year (weighted -4.66 printed, NI / year-end shares -3.87); when Yahoo moved from
+                # -4.60 to -4.35 (the previous four quarters) the printed figure was dropped for NI / shares. Keep the
+                # printed sum when our TTM came from the filings, it is not the stale figure itself and it is within the
+                # 30% a share count moving inside the year explains (the same tolerance as the no-witness path below).
+                if eps_rep is not None and t.get("src") != "yahoo" and not agree(eps_rep, _ys, 0.05) \
+                        and agree(eps_rep, e2, 0.30):
+                    ours = eps_rep
+                    t["eps"] = eps_rep
+                    t["eps_src"] = "sec-reported"
         # the sum of the four reported quarterly EPS is authoritative (it is what the company printed); it is replaced
         # only when it is not confirmed: Yahoo's trailing EPS agrees with NI / shares instead (a split inside the window
         # mixes share bases - Amphenol), or it is missing / far from NI / shares without an independent witness

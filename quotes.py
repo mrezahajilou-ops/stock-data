@@ -86,7 +86,10 @@ def official_closes(q):
             ts = _utc(dt.datetime.fromisoformat(str(o[3]).replace('Z', '+00:00'))) if o else None
         except Exception:
             ts = None
-        if o and ts and ts <= cs and v and v[0]:
+        # 2 Jan 2027: a last sale printed seconds after 16:00 (FCX 56.25 at 16:00:59 against the official 56.30 close,
+        # BRK-B 581.29 against 587.01; 227 tickers) was stamped after the close and kept, and it overwrote the official
+        # closes that close_fix.py had written. Any quote from the same New York session as the close gets the close.
+        if o and ts and (ts <= cs or ts.astimezone(cs.tzinfo).date().isoformat() == c.get('d')) and v and v[0]:
             q[t] = [v[0], round((v[0] / v[1] - 1) * 100, 2) if v[1] else None, v[1], c['stamp']]
             n += 1
     print('official closes applied:', n, c.get('d'), flush=True)

@@ -1755,6 +1755,32 @@ def load_market():
                     q, q_best = qq, newest
             except Exception as e:
                 log("quotes source failed", url, e)
+        # 2 Jan 2027: the worker's quotes keep the last sale, which can be printed seconds after 16:00 and differ from the
+        # official close (FCX 56.25 against 56.30, BRK-B 581.29 against 587.01; 227 tickers on 31 Dec). Quotes from the
+        # same New York session as the official closes (branch "closes", written by close_fix.py) take the close.
+        try:
+            url = "https://raw.githubusercontent.com/" + os.environ.get("GITHUB_REPOSITORY", "mrezahajilou-ops/stock-data") + "/closes/closes.json"
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "stock-data-build"}), timeout=60) as r:
+                cj = json.loads(r.read())
+            cs = dt.datetime.fromisoformat(cj["stamp"].replace("Z", "+00:00"))
+            nc = 0
+            for t, c in (cj.get("c") or {}).items():
+                v = q.get(t)
+                if not v or len(v) < 4 or not c or not c[0]:
+                    continue
+                try:
+                    ts = dt.datetime.fromisoformat(str(v[3]).replace("Z", "+00:00"))
+                    if ts.tzinfo is None:
+                        ts = ts.replace(tzinfo=dt.timezone.utc)
+                except Exception:
+                    continue
+                if ts <= cs or ts.astimezone(cs.tzinfo).date().isoformat() == cj.get("d"):
+                    if abs((v[0] or 0) - c[0]) > 1e-9:
+                        nc += 1
+                    q[t] = [c[0], round((c[0] / c[1] - 1) * 100, 2) if c[1] else None, c[1], cj["stamp"]]
+            log("official closes applied to quotes:", nc, "changed, closes of", cj.get("d"))
+        except Exception as e:
+            log("official closes unavailable", e)
         n = 0
         for t, v in q.items():
             m, p = out.get(t), (v[0] if v else None)

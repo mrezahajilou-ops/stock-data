@@ -187,9 +187,33 @@ def nasdaq_one(t):
     return t, None
 
 
+# NYSE full-day closures. 2 Jan 2027: Yahoo's daily series for 116 OTC tickers carried a bar dated 1 Jan 2027 (New Year's
+# Day) with the 31 Dec close, so their files showed a trading day that never happened. A bar on a weekend or on one of
+# these days is dropped when its close only repeats the previous bar (a carried bar, not a trade).
+NYSE_CLOSED = {
+    '2025-01-01', '2025-01-09', '2025-01-20', '2025-02-17', '2025-04-18', '2025-05-26', '2025-06-19', '2025-07-04',
+    '2025-09-01', '2025-11-27', '2025-12-25',
+    '2026-01-01', '2026-01-19', '2026-02-16', '2026-04-03', '2026-05-25', '2026-06-19', '2026-07-03', '2026-09-07',
+    '2026-11-26', '2026-12-25',
+    '2027-01-01', '2027-01-18', '2027-02-15', '2027-03-26', '2027-05-31', '2027-06-18', '2027-07-05', '2027-09-06',
+    '2027-11-25', '2027-12-24',
+}
+
+
+def drop_carried(rows):
+    out = []
+    for d, c in rows:
+        if out and c == out[-1][1] and (d in NYSE_CLOSED or dt.date.fromisoformat(d).weekday() >= 5):
+            FILL['carried'] = FILL.get('carried', 0) + 1
+            continue
+        out.append([d, c])
+    return out
+
+
 def write(t, rows, src):
     # 'd' = the last 40 daily closes: official closes for the live-quote fix (close_fix.py), the portfolio
     # history and the stock contest; 'w' = weekly closes for the long charts
+    rows = drop_carried(rows)
     json.dump({'t': t, 'as_of': TODAY.isoformat(), 'src': src, 'w': weekly(rows), 'd': rows[-40:]},
               open(os.path.join(OUT, t + '.json'), 'w'), separators=(',', ':'))
 
@@ -218,7 +242,7 @@ def main():
                 fail += 1
             if i % 100 == 0:
                 print('%d/%d ok=%s fail=%d %.0fs' % (i, len(missing), ok, fail, time.time() - t0), flush=True)
-    json.dump({'as_of': TODAY.isoformat(), 'ok': ok, 'fail': fail, 'tickers': len(tickers), 'meta_close': FILL['n'], 'log': LOG[-60:]},
+    json.dump({'as_of': TODAY.isoformat(), 'ok': ok, 'fail': fail, 'tickers': len(tickers), 'meta_close': FILL['n'], 'carried_dropped': FILL.get('carried', 0), 'log': LOG[-60:]},
               open(os.path.join(OUT, 'meta.json'), 'w'))
     print('done', ok, 'fail', fail, 'meta closes', FILL['n'])
 
